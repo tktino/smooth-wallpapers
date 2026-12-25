@@ -419,6 +419,32 @@ class Shot:
     def cut(self, sheet, rows, depth, **more):
         return sheet.cut(rows, self.cell, depth, self.at, (0, 0), self.hold, **more)
 
+    def islands(self, sheet, rows, depth, near=8, **more):
+        """Cuts a picture that is mostly empty: parts that do not touch become sprites of their own."""
+        w = max(map(len, rows))
+        a = np.array([[c != "." for c in r.ljust(w, ".")] for r in rows])
+        h, w2 = a.shape[0] // near + 1, w // near + 1
+        b = np.zeros((h * near, w2 * near), bool)
+        b[:a.shape[0], :w] = a
+        b = b.reshape(h, near, w2, near).any((1, 3))
+        name, out = np.zeros((h, w2), int), []
+        for j, i in zip(*np.where(b)):
+            if name[j, i]:
+                continue
+            todo, k = [(j, i)], name.max() + 1
+            name[j, i] = k
+            while todo:
+                p, q = todo.pop()
+                for u in range(max(0, p - 1), min(h, p + 2)):
+                    for v in range(max(0, q - 1), min(w2, q + 2)):
+                        if b[u, v] and not name[u, v]:
+                            name[u, v] = k
+                            todo.append((u, v))
+        for k in range(1, name.max() + 1):
+            on = (name == k).repeat(near, 0).repeat(near, 1)
+            out += self.cut(sheet, ["".join(c if on[j, i] else "." for i, c in enumerate(r)) for j, r in enumerate(rows)], depth, **more)
+        return out
+
     def water(self, sheet, rows, first, cuts, depth=0.25, times=(6, 4, 8, 6, 12, 8), sway=0.35):
         """The water below row `first`, in strips that move a little against each other."""
         blank, out = "." * self.wide, []

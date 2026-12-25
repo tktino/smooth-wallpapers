@@ -423,6 +423,9 @@ def write(file, layers, ground, places, loop, fps=30, clock=1.0, still=0.0, calm
             layers = stars(110, 8, 0.6) + layers
         calm = (hue(calm[0]), *calm[1:]) if calm else calm
     layers = [spell({k: v for k, v in l.items() if k[0] != "_"}) for l in looped(layers, loop)]
+    if len(layers) > 64 - 2 * bool(calm):                        # the format allows 64
+        from people import fit
+        layers = fit(layers, 64 - 2 * bool(calm))
     layers += hush(*calm, bands=max(2, min(9, 64 - len(layers)))) if calm else []
     o = {"format": 1, "loop": loop, "fps": fps, "clock": clock, "still": still % loop, "ground": {"colors": ground, "at": places}, "layers": layers}
     text = json.dumps(o, separators=(",", ":")) + "\n"

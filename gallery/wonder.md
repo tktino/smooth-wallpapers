@@ -6,11 +6,13 @@ For whoever loves a song, a ride, a map or a good book.
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/balloon-morning/preview/motion.webp" width="200" alt="Balloon Morning"> | <img src="../wallpapers/coast-road/preview/motion.webp" width="200" alt="Coast Road"> | <img src="../wallpapers/front-row/preview/motion.webp" width="200" alt="Front Row"> | <img src="../wallpapers/lift-off/preview/motion.webp" width="200" alt="Lift-off"> |
 | Hot-air balloons over a valley that is still asleep. | The top is down, and the sun is in no hurry. | Lights, hands and the song everybody knows. | Past the clouds and on to the stars. |
+| <img src="../wallpapers/balloon-morning/preview/thumb-night.webp" width="100" alt="Balloon Morning, night"> | <img src="../wallpapers/coast-road/preview/thumb-night.webp" width="100" alt="Coast Road, night"> | <img src="../wallpapers/front-row/preview/thumb-day.webp" width="100" alt="Front Row, day"> | <img src="../wallpapers/lift-off/preview/thumb-night.webp" width="100" alt="Lift-off, night"> |
 
 | **Loop Coaster** | **Six Strings** | **Knight Moves** | **Yarn Basket** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/loop-coaster/preview/motion.webp" width="200" alt="Loop Coaster"> | <img src="../wallpapers/six-strings/preview/motion.webp" width="200" alt="Six Strings"> | <img src="../wallpapers/knight-move/preview/motion.webp" width="200" alt="Knight Moves"> | <img src="../wallpapers/yarn-basket/preview/motion.webp" width="200" alt="Yarn Basket"> |
 | Hands up! | A guitar hums, and the notes float off. | Two up, one over. | A kitten, and a ball that will not stay in the basket. |
+| <img src="../wallpapers/loop-coaster/preview/thumb-night.webp" width="100" alt="Loop Coaster, night"> |  |  |  |
 
 | **Fresh Kicks** | **Orbit Window** | **Book Nook** | **Chip Town** |
 | :---: | :---: | :---: | :---: |

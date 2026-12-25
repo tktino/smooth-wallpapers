@@ -127,3 +127,130 @@ def tint(pic, wet, dark, light, share=0.5, fine=1.0):
     if kit.MOOD == "night":
         c = c * V(0.10, 0.14, 0.30)
     return (np.clip(pic, 0, 1) ** 2.2 * (1 - a) + c * a) ** (1 / 2.2)
+
+
+# A sprite turns and grows around its own middle. These two keep the right point in place.
+def hang(rows, ink, cell, depth, at, off, every, *angles, phase=0.0, top=0.0, **more):
+    """Hangs from `off` (top: that share of its height above) and swings there."""
+    l = len(rows) * cell * (0.5 - top)
+    s = [math.sin(math.radians(a)) for a in angles]
+    c = [math.cos(math.radians(a)) for a in angles]
+    return pixels(rows, ink, cell, depth, at, (off[0], round(off[1] + l, 2)), (0.5, 0.5), moves=[move("turn", every, *angles, phase=phase), move("x", every, *[-l * a for a in s], phase=phase), move("y", every, *[l * (a - 1) for a in c], phase=phase)], **more)
+
+
+def stroll(sprite, every, times, places, sizes, phase=0.0, more=()):
+    """A sprite made with lone() walks through `places`; its point `hold` stays on the ground whatever its size."""
+    w, h = max(map(len, sprite["rows"])) * sprite["cell"], len(sprite["rows"]) * sprite["cell"]
+    dx, dy = (0.5 - sprite["hold"][0]) * w, (0.5 - sprite["hold"][1]) * h
+    x = [(k, round(p[0] + dx * (s - 1), 1)) for k, p, s in zip(times, places, sizes)]
+    y = [(k, round(p[1] + dy * (s - 1), 1)) for k, p, s in zip(times, places, sizes)]
+    return dict(sprite, moves=[move("x", every, *x, phase=phase, ease="line"), move("y", every, *y, phase=phase, ease="line"), move("scale", every, *[(k, round(s, 3)) for k, s in zip(times, sizes)], phase=phase, ease="line"), *more])
+
+
+def disc(r):
+    """A round, filled picture; r in dots."""
+    n = 2 * r + 1
+    return ["".join("x" if math.hypot(i - r, j - r) < r + 0.3 else "." for i in range(n)) for j in range(n)]
+
+
+def burst(n=22, r=21, seed=1, rings=(1.0, 0.72, 0.42)):
+    """A firework as dots: long sparks from the middle to a round edge. Letters a (edge), b, c (middle)."""
+    w = 2 * r + 1
+    g = [["."] * w for _ in range(w)]
+    for k, q in enumerate(rings):
+        m = round(n * (0.55 + 0.45 * q))
+        for i in range(m):
+            a = 6.28319 * (i + 0.5 * (k % 2)) / m + 0.10 * float(chance(i, seed, k))
+            l = r * q * (0.90 + 0.10 * float(chance(i, seed, k + 9)))
+            for t in np.linspace(0.62, 1.0, 9):
+                if t > 0.9 or float(chance(i, t * 50, k + seed)) < 0.62:
+                    g[round(r + l * t * math.sin(a))][round(r + l * t * math.cos(a))] = "abc"[k]
+    return ["".join(v) for v in g]
+
+
+def fireworks(at, places, loop, cell, depth=0.12, seed=1):
+    """places: (x, y, second, size, colors a b c). Each opens, falls a little and goes out; once in the loop."""
+    out = []
+    for i, (x, y, t, s, c) in enumerate(places):
+        a, b, z = t / loop, (t + 0.7) / loop, (t + 2.6) / loop
+        ink = dict(zip("abc", c))
+        kit.OWN.update(c)
+        out.append(dict(pixels(burst(20 + 3 * (i % 3), 19 + 2 * (i % 3), seed + i), ink, cell, depth, at, (x, y), moves=[
+            move("scale", loop, (0, 0.05), (a, 0.05), (b, 0.92 * s), (z, 1.12 * s), (min(z + 0.004, 0.999), 0.05), (1, 0.05)),
+            move("y", loop, (0, 0), (b, 0), (z, 20), (min(z + 0.004, 0.999), 0), (1, 0)),
+            move("alpha", loop, (0, 0), (a, 0), (a + 0.004, 1), (b, 1), (z, 0), (1, 0))]), _glow="fire"))
+        out.append(dict(pixels(["x"] * 7, {"x": c[2]}, cell * 0.8, depth, at, (x, y), moves=[
+            move("y", loop, (0, 150), (max(a - 0.045, 0.001), 150), (a, 0), (1, 0)), move("alpha", loop, (0, 0), (max(a - 0.046, 0.0005), 0), (max(a - 0.04, 0.002), 0.9), (a - 0.002, 0.7), (a, 0), (1, 0))]), _glow="fire"))
+    return out
+
+
+def lowest(layers):
+    """The color that is most common along the lower edge of a picture: for the ground under it."""
+    from collections import Counter
+    l = max((q for q in layers if q["kind"] == "pixels"), key=lambda q: q["off"][1] + len(q["rows"]) * q["cell"] * (1 - q["hold"][1]))
+    k = Counter(c for r in l["rows"][-3:] for c in r if c != ".").most_common(1)[0][0]
+    kit.OWN.add(l["colors"][k])
+    return l["colors"][k]
+
+
+def fit(layers, most=64):
+    """At most `most` layers: small lights that stay in their place and burn in the same way become one sprite, then the
+    smallest specks that drift go, spread over the picture."""
+    out, groups = [], {}
+    for l in layers:
+        m = l.get("moves", [])
+        if l["kind"] == "pixels" and m and all(q["what"] == "alpha" for q in m) and max(len(l["rows"]), len(l["rows"][0])) <= 26:
+            w, h, (a, b) = len(l["rows"][0]), len(l["rows"]), l["hold"]     # the same place, said from its middle
+            l = {**l, "hold": [0.5, 0.5], "off": [l["off"][0] + (0.5 - a) * w * l["cell"], l["off"][1] + (0.5 - b) * h * l["cell"]]}
+            quiet = [{**q, "phase": round(round(q["phase"] * 4) / 4 % 1, 4)} for q in m]
+            key = repr([l["cell"], l["depth"], l["at"], l["colors"], l.get("_glow"), l.get("alpha"), quiet])
+            groups.setdefault(key, []).append(l)
+            l = {**l, "moves": quiet, "_key": key}
+        out.append(l)
+    def grows(key):
+        """How much emptier a sprite gets for each layer that is saved."""
+        q = [(l["off"][i] / l["cell"], len(l["rows"][0]) if i == 0 else len(l["rows"])) for l in groups[key] for i in (0, 1)]
+        side = lambda r: max(a + b / 2 for a, b in r) - min(a - b / 2 for a, b in r)
+        return side(q[::2]) * side(q[1::2]) / max(1, len(groups[key]) - 1)
+    done, spare = set(), len(out) - most
+    for key in sorted((k for k in groups if len(groups[k]) > 1), key=grows):
+        if spare <= 0:
+            for l in out:
+                if l.get("_key") == key:
+                    del l["_key"]
+        spare -= len(groups[key]) - 1
+    if len(out) > most:
+        merged = []
+        for l in out[::-1]:                                      # from the front, so that they lie where the last one lay
+            key = l.pop("_key", None)
+            if key is None:
+                merged.append(l)
+            elif key not in done:
+                done.add(key)
+                c = l["cell"]
+                todo = sorted(groups[key], key=lambda q: q["off"][0])
+                while todo:
+                    side = lambda q, i: q["off"][i] / c - (len(q["rows"][0]) if i == 0 else len(q["rows"])) / 2
+                    x0 = side(todo[0], 0)
+                    now = [q for q in todo if side(q, 0) + len(q["rows"][0]) - x0 <= 250]
+                    todo = [q for q in todo if not any(q is e for e in now)]
+                    y0 = min(side(q, 1) for q in now)
+                    w = max(round(side(q, 0) - x0) + len(q["rows"][0]) for q in now)
+                    h = max(round(side(q, 1) - y0) + len(q["rows"]) for q in now)
+                    g = [["."] * w for _ in range(h)]
+                    for q in now:
+                        i, j = round(side(q, 0) - x0), round(side(q, 1) - y0)
+                        for b, r in enumerate(q["rows"]):
+                            for a, s in enumerate(r):
+                                if s != ".":
+                                    g[j + b][i + a] = s
+                    merged.append({**l, "rows": ["".join(r) for r in g], "off": [round((x0 + w / 2) * c, 2), round((y0 + h / 2) * c, 2)]})
+        out = merged[::-1]
+    for l in out:
+        l.pop("_key", None)
+    size = lambda l: len(l["rows"]) * len(l["rows"][0]) if l["kind"] == "pixels" and any(q["what"] in "xy" for q in l.get("moves", [])) else 999
+    order = []
+    for few, many in ((0, 24), (24, 60), (60, 240)):             # the smallest first; larger ones only when it must be
+        order += sorted((k for k in range(len(out)) if few < size(out[k]) <= many), key=lambda k: (size(out[k]) > 8, k * 0.618 % 1))
+    drop = set(order[:max(0, len(out) - most)])
+    return [l for k, l in enumerate(out) if k not in drop]

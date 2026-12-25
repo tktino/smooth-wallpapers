@@ -1,34 +1,95 @@
-"""Writes live.json: jellyfish that breathe, far below the surface. Run it after changing anything here, then tools/build.py."""
-import math, pathlib, random, sys
+"""Writes live.json: Three jellyfish breathe in the last light from above; their bells open and close, long threads trail behind. Run it after changing anything here, then tools/build.py."""
+import math, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
+import kit
 from kit import *
+from paint import *
+from tale import *
+from people import *
+from sport import *
+from world import clouds as puffs
 
-def jelly(x, y, s, depth, every, phase, ink, light, core):
-    """A bell that opens and closes, with arms that follow it."""
-    rise = [move("y", every * 4, 26, -34, 26, phase=phase), move("x", every * 6.3, -14, 14, -14, phase=phase), move("turn", every * 5, -7, 8, -7, phase=phase)]
-    pulse = move("scale", every, (0, 1), (0.3, 0.9), (0.42, 0.89), (1, 1), phase=phase)
-    m = rise + [pulse]
-    bell = [(-40, 8), (-43, -8), (-33, -32), (0, -46), (33, -32), (43, -8), (40, 8), (27, 3), (14, 10), (0, 4), (-14, 10), (-27, 3)]
-    z = lambda l: [(a * s, b * s) for a, b in l]
-    r = random.Random(int(s * 100))
-    arms = []
-    for k in range(3):
-        d = "".join(curve(z([(a, 4), (a + r.uniform(-9, 9), 34), (a * 0.8 + r.uniform(-14, 14), 74), (a * 0.7 + r.uniform(-18, 18), 116 + 26 * r.random())])) for a in range(-30 + k * 7, 34, 20))
-        arms.append(path(d, None, depth, (x, y), stroke=light if k else ink, width=(1.1 + 0.3 * k) * s, alpha=0.45 + 0.12 * k, moves=m + [move("turn", every * 1.7, -4 - k, 4 + k, -4 - k, phase=phase + k * 0.23)]))
-    frill = path("".join(curve(z([(a, 2), (a - 7, 24), (a + 5, 46), (a - 4, 70), (a + 2, 80), (a + 7, 68), (a + 10, 44), (a + 5, 22), (a + 9, 2)]), True) for a in (-17, -3, 11)), light, depth, (x, y), alpha=0.5, moves=m + [move("turn", every * 1.4, 3, -3, 3, phase=phase)])
-    return glow(ink, 92 * s, 0.05, 5, depth, (x, y), (0, -10 * s), rise[:2], near=0.35) + arms + [frill, path(curve(z(bell), True), ink, depth, (x, y), alpha=0.72, moves=m), path(curve(z([(-31, -8), (-24, -28), (0, -38), (24, -28), (31, -8), (0, -2)]), True), light, depth, (x, y), alpha=0.4, moves=m),
-            path("".join(oval(a * s, b * s, 6.5 * s, 8 * s) for a, b in ((-10, -18), (10, -18), (-5, -26), (6, -27))), core, depth, (x, y), alpha=0.75, moves=m), path(curve(z([(-27, -20), (-17, -33), (-4, -39)])), None, depth, (x, y), stroke="#FFFFFF", width=2.4 * s, alpha=0.6, moves=m)]
-BUBBLE = [{"rows": [".xx.", "x..x", "x..x", ".xx."], "colors": {"x": "#9FE3F2"}}, {"rows": [".x.", "x.x", ".x."], "colors": {"x": "#7CC9E8"}}]
-def shaft(x, wide, turn, every, a):
-    return path(poly([(-wide * 0.3, -60), (wide * 0.3, -60), (wide * 1.6, 900), (-wide * 1.6, 900)]), "#8FE0F0", 0.05, (x, 0), alpha=a, moves=[move("turn", every, turn - 3, turn + 3, turn - 3), move("alpha", every * 0.7, 0.5, 1, 0.5)])
-r = random.Random(3)
-weed = lambda x, tall, w_: curve([(x - w_, 40), (x - w_ - 8, -tall * 0.3), (x + 7, -tall * 0.62), (x, -tall), (x + 13, -tall * 0.6), (x + w_ * 0.4, -tall * 0.28), (x + w_, 40)], True)
-layers = [
-    shaft(0.2, 26, 12, 19, 0.10), shaft(0.42, 44, 5, 23, 0.09), shaft(0.72, 30, -8, 17, 0.10),
-    {"kind": "scatter", "depth": 0.1, "seed": 2, "count": 90, "cell": 1.5, "colors": ["#6FC7E0", "#B8F0F2"], "every": [4, 11], "glow": [0, 0.7]},
-    *jelly(0.80, 0.24, 0.42, 0.15, 4.6, 0.6, "#5C7FE0", "#A9C4FF", "#E3EBFF"), *jelly(0.20, 0.60, 0.58, 0.3, 5.2, 0.25, "#8A6BE8", "#C9B4FF", "#F2E8FF"),
-    {"kind": "fall", "depth": 0.45, "seed": 6, "count": 16, "cell": 1.5, "speed": [-26, -14], "sway": [2, 7], "swing": [2, 5], "sprites": BUBBLE, "alpha": 0.7},
-    *jelly(0.60, 0.44, 1.12, 0.7, 6.0, 0.0, "#F0679E", "#FFB8D2", "#FFF0D8"),
-    path("".join(weed(x, r.uniform(60, 170), 7) for x in (14, 40, 58, 300, 330, 352, 470, 500)), "#062638", 0.8, (0, 1), tile=560, moves=[move("x", 8, -4, 4, -4)]), path(hills(560, [22, 46, 14, 30, 10, 40]), "#041C2C", 0.82, (0, 1), tile=560),
-    {"kind": "fall", "depth": 0.92, "seed": 16, "count": 7, "cell": 3, "speed": [-44, -26], "sway": [3, 10], "swing": [2, 5], "sprites": BUBBLE, "alpha": 0.6}]
-write(__file__, layers, ["#1F8FB0", "#0F5A8C", "#0A2F62", "#051A38"], [0, 0.28, 0.65, 1], 30, still=1)
+DAY = kit.MOOD == "day" or (kit.MOOD == "" and False)
+far = lambda c: c if kit.MOOD != "day" else np.maximum(c - V(0.05, 0.08, 0.10), 0) / V(3.4, 3.1, 2.3)     # picture() lights up by day what is far away
+L = 24
+
+AT, C = (0.5, 0.60), 5 / 3
+WAT = ["#0E1E58", "#122C70", "#1A2E78", "#0A1238"] if not DAY else ["#2A7AB8", "#1E68A8", "#1A5490", "#123A70"]
+kit.OWN.update(WAT)
+N = 8
+
+
+def jelly(k, tone, s=1.0, seed=0):
+    """One picture of the bell: glass one can look through, with a bright edge, ribs, a heart of light and frilled arms."""
+    W, H = round(74 * s), round(150 * s)
+    yy, xx = (np.mgrid[0:H * 3, 0:W * 3].astype(F) + 0.5) / 3
+    x, y = (xx - W / 2) / s, yy / s - 6
+    t = 6.28319 * k / N
+    beat = 0.5 - 0.5 * math.cos(t)                                # 0 open, 1 pressed together
+    wide = 31 - 7 * beat
+    high = 30 + 5 * beat
+    hem = high + 2.0 * np.cos(x / wide * 9) * (1 - 0.4 * beat)
+    u = np.clip(y / high, 0, 1.2)
+    half = wide * np.sqrt(np.clip(1 - (1 - np.clip(u, 0, 1)) ** 2.3, 0, 1)) * (1 - 0.16 * beat * np.clip(u - 0.6, 0, 1) * 2.5)
+    q = np.abs(x) / np.maximum(half, 0.5)
+    bell = (y > 0) & (y < hem) & (q < 1)
+    dark, mid, light, core = [rgb(c) for c in tone]
+    out = np.zeros((*x.shape, 3), F)
+    a = np.zeros(x.shape, F)
+    rim = np.clip((q - 0.55) / 0.45, 0, 1) ** 1.6
+    top_ = np.exp(-((x + 9) / 9) ** 2 - ((y - 7) / 5) ** 2)
+    rib = np.abs(np.modf(np.abs(np.arcsin(np.clip(x / np.maximum(half, 1), -1, 1)) * 3.8 + 20.5))[0] - 0.5) < 0.07
+    c = mix(dark, mid, np.clip(0.25 + rim * 0.9 + 0.3 * u, 0, 1))
+    c = mix(c, np.broadcast_to(light, c.shape), np.clip(rim ** 2 * 0.75 + top_ * 0.9 + rib * 0.30 + (np.abs(y - hem + 2) < 1.3) * 0.8, 0, 1))
+    heart = np.exp(-(x / 12) ** 2 - ((y - high * 0.60) / 7) ** 2)
+    R = np.hypot(x / 1.5, y - high * 0.50)                       # its four rings, seen from the side
+    lobes = np.exp(-((np.abs(np.abs(x) - 4.2) - 3.4) / 1.5) ** 2 - ((y - high * 0.50) / 4.0) ** 2) + 0.8 * np.exp(-((np.abs(x) - 13) / 2.0) ** 2 - ((y - high * 0.56) / 3.4) ** 2)
+    c = mix(c, np.broadcast_to(core, c.shape), np.clip(heart * 0.55 + lobes * 0.45, 0, 1))
+    out[bell], a[bell] = c[bell], 1
+    # frilled arms in the middle
+    for i in range(4):
+        cx = (i - 1.5) * 6.5 * (1 - 0.25 * beat) + 4.5 * np.sin(y / 15 - t + i * 1.3) * np.clip((y - high) / 45, 0, 1)
+        w = (3.6 + 1.5 * np.sin(y / 3.1 + i * 2 - t * 2)) * np.clip(1.10 - (y - high * 0.6) / (72 + 9 * (i % 2)), 0, 1)
+        on = (np.abs(x - cx) < w) & (y > high * 0.75) & ~bell
+        e = np.abs(x - cx) / np.maximum(w, 0.3)
+        cc = mix(mid, light, np.clip(e * 1.1 + 0.25 * np.sin(y / 2.2 + i), 0, 1))
+        out[on], a[on] = cc[on], 1
+    # thin threads
+    for i in range(10):
+        b = (i - 4.5) / 4.5
+        cx = b * wide * 0.92 + (5 + 3 * abs(b)) * np.sin(y / 21 - t + i * 0.9) * np.clip((y - high) / 40, 0, 1.3) - b * 5 * beat * np.clip((y - high) / 60, 0, 1)
+        on = (np.abs(x - cx) < 0.62) & (y > hem - 1) & (y < 134 - 14 * ((i * 0.618 + seed) % 1)) & ~bell & (a < 0.5)
+        dots = np.modf(y / 6 + i * 0.3)[0] < 0.22
+        cc = np.where(dots[..., None], light, mid)
+        out[on], a[on] = cc[on], 1
+    m = a.reshape(H, 3, W, 3).mean((1, 3))
+    p = (out * a[..., None]).reshape(H, 3, W, 3, 3).mean((1, 3)) / np.maximum(m, 1e-3)[..., None]
+    return np.clip(p, 0, 1) ** (1 / 2.2), m > 0.36
+
+
+T = [("#3A2A8A", "#8A5AD0", "#F0C0FF", "#FF9AC8"), ("#1A4A98", "#3A9AD8", "#C0F4FF", "#FFE0A0"), ("#6A2A78", "#D05A98", "#FFD0D8", "#FFE8A8")]
+if DAY:
+    T = [("#4A5AB8", "#A88AE8", "#FFFFFF", "#FFB0D8"), ("#2A7AB8", "#6AC8F0", "#FFFFFF", "#FFF0B0"), ("#9A5AA8", "#F090B8", "#FFFFFF", "#FFF0C0")]
+SET = [(-38, -78, 1.0, 0, 6, 0.0, 0.55), (92, 40, 0.74, 1, 6, 0.4, 0.50), (-104, 118, 0.60, 2, 4, 0.2, 0.45)]
+layers = []
+ray = "#8AA8FF" if not DAY else "#C8F0FF"
+kit.OWN.add(ray)
+for i in range(6):
+    w, h = 28 + 8 * (i % 3), 170
+    rows = ["".join("x" if BAYER[j % 4, k % 4] + 0.5 < 0.75 * min(1, j / 30) * (1 - j / h) * (1 - abs(2 * (k - 0.5 * w) / w)) else "." for k in range(w)) for j in range(h)]
+    layers.append(dict(pixels(rows, {"x": ray}, 2.6, 0.05, AT, (-230 + 90 * i, -270), alpha=0.30, moves=[move("alpha", (8, 12, 6)[i % 3], 0.10, 0.30, 0.10, phase=i * 0.3 % 1), move("turn", 12, 16, 19, 16, phase=i * 0.2)]), _glow="fire"))
+for x0, y0, s, t, every, ph, dep in SET:
+    P = [jelly(k, T[t], s, t * 0.3) for k in range(N)]
+    sh = Sheet(P, 30)
+    kit.OWN.update(sh.ink.values())
+    # it rises a little with every beat and sinks again; over all it stays in its place
+    drift_ = [move("y", every, 12 * s, -14 * s, 12 * s, phase=ph + 0.12), move("x", 24, -14, 16, -14, phase=ph), move("turn", 24, -5, 6, -5, phase=ph + 0.2), move("y", 24, -18, 20, -18, phase=ph + 0.5)]
+    layers += halo(AT, [(x0, y0 - 40 * s, round(130 * s))], T[t][1], 0.40, every=every, depth=dep - 0.05, levels=4, alpha=(0.5, 1, 0.5))
+    for q, (a, b) in enumerate(P):
+        k = [(0, 1), (1 / N, 0), (1, 0)] if q == 0 else [(0, 0), (1 - 1 / N, 1), (1, 1)] if q == N - 1 else [(0, 0), (q / N, 1), ((q + 1) / N, 0), (1, 0)]
+        layers.append(lone(sh.rows(a, b), sh.ink, C, dep, AT, (x0, y0), (0.5, 0.45), alpha=0.94, moves=[*drift_, move("alpha", every, *k, phase=ph, ease="step")]))
+# small things that float in the water and shine
+kit.OWN.update(["#A8D8FF", "#E8C8FF"])
+for i in range(20):
+    layers.append(dict(pixels([["x"], [".x.", "xxx", ".x."]][i % 5 == 0], {"x": ("#A8D8FF", "#E8C8FF")[i % 2]}, C * (0.6 + 0.25 * (i % 3)), 0.2 + 0.05 * (i % 9), AT, (round(-200 + 400 * ((i * 0.618) % 1), 1), round(-190 + 460 * ((i * i * 0.382 + 0.1) % 1), 1)), moves=[move("y", 12, 14, -14, 14, phase=i * 0.38 % 1), move("x", 24, -10, 12, -10, phase=i * 0.21 % 1), move("alpha", (4, 6, 8)[i % 3], 0.1, 0.9, 0.1, phase=i * 0.27 % 1)]), _glow="fire"))
+write(__file__, fit(layers), WAT, [0, 0.30, 0.55, 1], L, still=2.0)

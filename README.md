@@ -125,6 +125,7 @@ Good company for every time you look at the clock.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/sleepy-dog/preview/motion.webp" width="200" alt="Sleepy Dog"> | <img src="wallpapers/rooftop-cat/preview/motion.webp" width="200" alt="Rooftop Cat"> | <img src="wallpapers/hamster/preview/motion.webp" width="200" alt="Hamster Wheel"> | <img src="wallpapers/budgies/preview/motion.webp" width="200" alt="Budgies"> |
 | A nap in the warm spot. Watch the ear. | A black cat, a large moon and one moth too many. | Going nowhere, very fast. | Four birds sit on a wire. The fifth has other plans. |
+| <img src="wallpapers/sleepy-dog/preview/thumb-night.webp" width="100" alt="Sleepy Dog, night"> | <img src="wallpapers/rooftop-cat/preview/thumb-day.webp" width="100" alt="Rooftop Cat, day"> | <img src="wallpapers/hamster/preview/thumb-night.webp" width="100" alt="Hamster Wheel, night"> | <img src="wallpapers/budgies/preview/thumb-night.webp" width="100" alt="Budgies, night"> |
 
 [See all 5](gallery/pets.md)
 
@@ -147,7 +148,7 @@ Days that people look forward to, all over the world.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/seven-candles/preview/motion.webp" width="200" alt="Seven Candles"> | <img src="wallpapers/onam-boats/preview/motion.webp" width="200" alt="Onam"> | <img src="wallpapers/moon-rabbit/preview/motion.webp" width="200" alt="Moon Rabbit"> | <img src="wallpapers/star-wishes/preview/motion.webp" width="200" alt="Star Wishes"> |
 | Kwanzaa: one more candle every night. | Onam: a snake boat on the backwaters, and a carpet of flowers. | Mooncakes, lanterns and the rabbit in the moon, for Mid-Autumn. | Tanabata: paper wishes on bamboo, while two stars meet. |
-|  | <img src="wallpapers/onam-boats/preview/thumb-night.webp" width="100" alt="Onam, night"> |  |  |
+| <img src="wallpapers/seven-candles/preview/thumb-day.webp" width="100" alt="Seven Candles, day"> | <img src="wallpapers/onam-boats/preview/thumb-night.webp" width="100" alt="Onam, night"> | <img src="wallpapers/moon-rabbit/preview/thumb-day.webp" width="100" alt="Moon Rabbit, day"> | <img src="wallpapers/star-wishes/preview/thumb-day.webp" width="100" alt="Star Wishes, day"> |
 
 [See all 11](gallery/holidays.md)
 
@@ -171,6 +172,7 @@ From the village green to the big final.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/cricket-evening/preview/motion.webp" width="200" alt="Cricket Evening"> | <img src="wallpapers/hoop-sunset/preview/motion.webp" width="200" alt="Sunset Hoop"> | <img src="wallpapers/clay-court/preview/motion.webp" width="200" alt="Clay Court"> | <img src="wallpapers/ballpark-above/preview/motion.webp" width="200" alt="Over the Ballpark"> |
 | The stumps, a bat and a red ball under the floodlights. | The ball drops through the net, again and again. | A rally that never ends. | A long fly ball, seen from very high up. |
+| <img src="wallpapers/cricket-evening/preview/thumb-day.webp" width="100" alt="Cricket Evening, day"> | <img src="wallpapers/hoop-sunset/preview/thumb-day.webp" width="100" alt="Sunset Hoop, day"> | <img src="wallpapers/clay-court/preview/thumb-night.webp" width="100" alt="Clay Court, night"> | <img src="wallpapers/ballpark-above/preview/thumb-night.webp" width="100" alt="Over the Ballpark, night"> |
 
 [See all 23](gallery/sports.md)
 
@@ -182,6 +184,7 @@ Do not look at these before lunch.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/latte-art/preview/motion.webp" width="200" alt="Latte Art"> | <img src="wallpapers/sushi-belt/preview/motion.webp" width="200" alt="Sushi Belt"> | <img src="wallpapers/pizza-night/preview/motion.webp" width="200" alt="Pizza Night"> | <img src="wallpapers/boba-tea/preview/motion.webp" width="200" alt="Bubble Tea"> |
 | A leaf in the foam. Too nice to stir. | Little plates go by. Take your time. | Somebody always takes the first slice. | Pearls go up, pearls come down. |
+| <img src="wallpapers/latte-art/preview/thumb-night.webp" width="100" alt="Latte Art, night"> | <img src="wallpapers/sushi-belt/preview/thumb-day.webp" width="100" alt="Sushi Belt, day"> | <img src="wallpapers/pizza-night/preview/thumb-day.webp" width="100" alt="Pizza Night, day"> | <img src="wallpapers/boba-tea/preview/thumb-night.webp" width="100" alt="Bubble Tea, night"> |
 
 [See all 5](gallery/food.md)
 
@@ -215,6 +218,7 @@ Water, gardens and creatures that take their time.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/coral-reef/preview/motion.webp" width="200" alt="Coral Reef"> | <img src="wallpapers/butterfly-garden/preview/motion.webp" width="200" alt="Butterfly Garden"> | <img src="wallpapers/panda-snack/preview/motion.webp" width="200" alt="Panda Snack"> | <img src="wallpapers/koi/preview/motion.webp" width="200" alt="Koi"> |
 | A sea turtle glides over a bright reef. | Two butterflies, and more flowers than they can visit. | Bamboo for breakfast. Bamboo for lunch. | Three koi circle under lily pads, seen from above. |
+| <img src="wallpapers/coral-reef/preview/thumb-night.webp" width="100" alt="Coral Reef, night"> | <img src="wallpapers/butterfly-garden/preview/thumb-night.webp" width="100" alt="Butterfly Garden, night"> | <img src="wallpapers/panda-snack/preview/thumb-night.webp" width="100" alt="Panda Snack, night"> | <img src="wallpapers/koi/preview/thumb-night.webp" width="100" alt="Koi, night"> |
 
 [See all 10](gallery/nature.md)
 
@@ -226,6 +230,7 @@ For whoever loves a song, a ride, a map or a good book.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/balloon-morning/preview/motion.webp" width="200" alt="Balloon Morning"> | <img src="wallpapers/coast-road/preview/motion.webp" width="200" alt="Coast Road"> | <img src="wallpapers/front-row/preview/motion.webp" width="200" alt="Front Row"> | <img src="wallpapers/lift-off/preview/motion.webp" width="200" alt="Lift-off"> |
 | Hot-air balloons over a valley that is still asleep. | The top is down, and the sun is in no hurry. | Lights, hands and the song everybody knows. | Past the clouds and on to the stars. |
+| <img src="wallpapers/balloon-morning/preview/thumb-night.webp" width="100" alt="Balloon Morning, night"> | <img src="wallpapers/coast-road/preview/thumb-night.webp" width="100" alt="Coast Road, night"> | <img src="wallpapers/front-row/preview/thumb-day.webp" width="100" alt="Front Row, day"> | <img src="wallpapers/lift-off/preview/thumb-night.webp" width="100" alt="Lift-off, night"> |
 
 [See all 15](gallery/wonder.md)
 

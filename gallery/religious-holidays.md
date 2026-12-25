@@ -66,23 +66,24 @@ Days of light, food and quiet from many traditions.
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/prayer-flags/preview/motion.webp" width="200" alt="Prayer Flags"> | <img src="../wallpapers/river-krathong/preview/motion.webp" width="200" alt="Loy Krathong"> | <img src="../wallpapers/songkran-splash/preview/motion.webp" width="200" alt="Songkran"> | <img src="../wallpapers/obon-dance/preview/motion.webp" width="200" alt="Obon"> |
 | Losar: strings of five colors in the wind around a great stupa in Kathmandu. | Lights on the river, lights in the sky. | An elephant, a lot of water and the hottest days of the year. | A tower, a drum and red lanterns for those who came home. |
-| <img src="../wallpapers/prayer-flags/preview/thumb-night.webp" width="100" alt="Prayer Flags, night"> | <img src="../wallpapers/river-krathong/preview/thumb-day.webp" width="100" alt="Loy Krathong, day"> |  |  |
+| <img src="../wallpapers/prayer-flags/preview/thumb-night.webp" width="100" alt="Prayer Flags, night"> | <img src="../wallpapers/river-krathong/preview/thumb-day.webp" width="100" alt="Loy Krathong, day"> | <img src="../wallpapers/songkran-splash/preview/thumb-night.webp" width="100" alt="Songkran, night"> | <img src="../wallpapers/obon-dance/preview/thumb-day.webp" width="100" alt="Obon, day"> |
 
 | **First Shrine Visit** | **Garden of Roses** | **Yazidi New Year** | **Feast of the Sun** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/first-shrine/preview/motion.webp" width="200" alt="First Shrine Visit"> | <img src="../wallpapers/garden-of-roses/preview/motion.webp" width="200" alt="Garden of Roses"> | <img src="../wallpapers/yazidi-new-year/preview/motion.webp" width="200" alt="Yazidi New Year"> | <img src="../wallpapers/feast-of-the-sun/preview/motion.webp" width="200" alt="Feast of the Sun"> |
 | Shogatsu: the first sunrise of the year behind Mount Fuji, seen through a shrine gate with a straw rope. | Ridván: a garden by the river, full of roses. | Colored eggs and red spring flowers by the old temple towers. | Inti Raymi: the sun of the Andes on the shortest day. |
-| <img src="../wallpapers/first-shrine/preview/thumb-night.webp" width="100" alt="First Shrine Visit, night"> |  |  |  |
+| <img src="../wallpapers/first-shrine/preview/thumb-night.webp" width="100" alt="First Shrine Visit, night"> | <img src="../wallpapers/garden-of-roses/preview/thumb-night.webp" width="100" alt="Garden of Roses, night"> | <img src="../wallpapers/yazidi-new-year/preview/thumb-night.webp" width="100" alt="Yazidi New Year, night"> | <img src="../wallpapers/feast-of-the-sun/preview/thumb-night.webp" width="100" alt="Feast of the Sun, night"> |
 
 | **Queen of the Sea** | **Summer Stones** | **Maypole** | **Grounation Day** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/queen-of-the-sea/preview/motion.webp" width="200" alt="Queen of the Sea"> | <img src="../wallpapers/summer-stones/preview/motion.webp" width="200" alt="Summer Stones"> | <img src="../wallpapers/maypole/preview/motion.webp" width="200" alt="Maypole"> | <img src="../wallpapers/drum-circle/preview/motion.webp" width="200" alt="Grounation Day"> |
 | White flowers and small blue boats for Iemanjá. | Litha: the longest day, seen through very old stones. | Beltane and May Day: ribbons go in, ribbons come out. | Drums that beat like a heart, all night long. |
+| <img src="../wallpapers/queen-of-the-sea/preview/thumb-night.webp" width="100" alt="Queen of the Sea, night"> | <img src="../wallpapers/summer-stones/preview/thumb-night.webp" width="100" alt="Summer Stones, night"> | <img src="../wallpapers/maypole/preview/thumb-night.webp" width="100" alt="Maypole, night"> | <img src="../wallpapers/drum-circle/preview/thumb-day.webp" width="100" alt="Grounation Day, day"> |
 
 | **Crescent Nights** | **Eight Lights** | **Rangoli** | **Festival of Colors** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/crescent-nights/preview/motion.webp" width="200" alt="Crescent Nights"> | <img src="../wallpapers/eight-lights/preview/motion.webp" width="200" alt="Eight Lights"> | <img src="../wallpapers/rangoli/preview/motion.webp" width="200" alt="Rangoli"> | <img src="../wallpapers/festival-of-colors/preview/motion.webp" width="200" alt="Festival of Colors"> |
 | Lanterns over an old street on a night of Ramadan. | The last night of Hanukkah: eight candles and the one that lights them. | Diwali: petals of colored powder at the door, ringed by small lamps. | Holi: powder flies up, drifts and settles. |
-| <img src="../wallpapers/crescent-nights/preview/thumb-day.webp" width="100" alt="Crescent Nights, day"> | <img src="../wallpapers/eight-lights/preview/thumb-day.webp" width="100" alt="Eight Lights, day"> | <img src="../wallpapers/rangoli/preview/thumb-day.webp" width="100" alt="Rangoli, day"> |  |
+| <img src="../wallpapers/crescent-nights/preview/thumb-day.webp" width="100" alt="Crescent Nights, day"> | <img src="../wallpapers/eight-lights/preview/thumb-day.webp" width="100" alt="Eight Lights, day"> | <img src="../wallpapers/rangoli/preview/thumb-day.webp" width="100" alt="Rangoli, day"> | <img src="../wallpapers/festival-of-colors/preview/thumb-night.webp" width="100" alt="Festival of Colors, night"> |
 
 [Back to all categories](../README.md)

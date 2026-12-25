@@ -1,18 +1,152 @@
-"""Writes live.json: Golf: a long putt on an island green. Run it after changing anything here, then tools/build.py."""
-import math, pathlib, random, sys
+"""Writes live.json: The last putt on a quiet green: the white ball rolls over the long way, bends, and drops into the hole. Run it after changing anything here, then tools/build.py."""
+import math, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
+import kit
 from kit import *
+from paint import *
+from tale import *
+from people import *
+from sport import *
+from world import clouds as puffs
 
-L, A = 24, (0.5, 0.66)
-q = random.Random(11)
-def tree(x, y, s):
-    return oval(x, y - 44 * s, 26 * s, 28 * s) + oval(x - 16 * s, y - 30 * s, 18 * s, 18 * s) + oval(x + 17 * s, y - 30 * s, 18 * s, 18 * s), oval(x - 8 * s, y - 52 * s, 13 * s, 12 * s), rect(x - 3 * s, y - 16 * s, 6 * s, 18 * s)
-TR = [tree(*v) for v in ((-160, -92, 1.0), (-118, -102, 0.8), (-78, -106, 0.7), (150, -94, 1.0), (112, -104, 0.75), (76, -108, 0.6), (188, -84, 1.2), (-196, -82, 1.2))]
-green = [(-170, 30), (-120, -22), (-20, -38), (90, -26), (172, 20), (160, 78), (60, 112), (-70, 108), (-160, 78)]
-shift = lambda l, x, y, k=1.0: [(a * k + x, b * k + y) for a, b in l]
-layers = [*sun((0.24, 0.14), 32, "#FFF9DC", "#FFF0A8", 3.4), *clouds([(0.10, 460, 1), (0.24, 520, 1), (0.36, 580, 1)], "#FFFFFF", L, 0.85), path(hills(560, [60, 110, 76, 124, 90]), "#A4D0B8", 0.06, (0.2, 0.56), tile=560), path(hills(480, [24, 46, 30, 52]), "#7FBF8A", 0.1, (0.5, 0.565), tile=480), path(rect(-2000, -96, 4000, 1200), "#8FCC6F", 0.12, A), path("".join(t[2] for t in TR), "#7A5A3F", 0.13, A), path("".join(t[0] for t in TR), "#3F9058", 0.14, A), path("".join(t[1] for t in TR), "#62B06F", 0.15, A),
-          path(curve([(-400, -40), (-190, -58), (0, -66), (190, -58), (400, -40), (400, 900), (-400, 900)], True), "#5FB8DC", 0.2, A), *[path("".join(curve([(x, y), (x + 14, y - 4), (x + 28, y), (x + 42, y - 4), (x + 56, y)]) for x, y in ((q.uniform(0, 340), y) for y in range(-34 + 20 * k, 400, 40))), None, 0.21, A, (-200, 0), tile=400, stroke="#A8E0F2", width=2.4, alpha=0.8, moves=[move("x", 24, 0, w * 400, ease="line")]) for k, w in ((0, 1), (1, -1))],
-          path(curve(shift(green, 0, 24, 1.04), True), "#8A6A48", 0.3, A), path(curve(shift(green, 0, 12, 1.05), True), "#B08A5C", 0.3, A), path(curve(shift(green, 0, 0, 1.06), True), "#5CA84F", 0.31, A), path(curve(green, True), "#86D06A", 0.32, A), path("".join(curve([(x - 26, 100 - abs(x) * 0.12), (x * 0.86 - 22, 40), (x * 0.72 - 18, -26 + abs(x) * 0.08), (x * 0.72 + 0, -26 + abs(x) * 0.08), (x * 0.86, 40), (x, 100 - abs(x) * 0.12)]) + "Z" for x in (-90, -30, 30, 90)), "#93DA76", 0.33, A), path(curve([(-150, 60), (-128, 44), (-100, 52), (-92, 72), (-112, 88), (-140, 82)], True) + curve([(98, -12), (124, -14), (142, 0), (134, 14), (110, 12)], True), "#D9BE86", 0.34, A), path(curve([(-146, 62), (-126, 50), (-102, 56), (-96, 72), (-114, 84), (-138, 78)], True) + curve([(102, -8), (122, -10), (137, 1), (130, 11), (112, 9)], True), "#F7E6B8", 0.35, A),
-          path(oval(26, 6, 9, 3.6), "#2F5A34", 0.36, A), path(poly([(26, 5), (96, 26), (95, 28), (26, 8)]), "#6FB858", 0.36, A), *art(A, (-34, 78), 0.45, [(oval(0, 0, 6), "#FFFFFF"), (oval(1.6, 1.8, 3.4), "#DDE3EA")], [move("x", 12, (0, -16), (0.12, -16), (0.40, 60), (1, 60)), move("y", 12, (0, 0), (0.12, 0), (0.40, -73), (0.43, -68), (1, -68)), move("scale", 12, (0, 1.2), (0.12, 1.2), (0.40, 0.72), (1, 0.72)), move("alpha", 12, (0, 0), (0.03, 1), (0.415, 1), (0.43, 0), (1, 0))]), path(rect(24.6, -150, 3, 156), "#F7F7F2", 0.5, A), path(curve([(0, 0), (22, -5), (44, 3), (62, -2), (60, 34), (42, 38), (22, 30), (0, 35)], True), "#E8404A", 0.5, A, (28, -149), moves=[move("turn", 3, -3, 4, -3)]),
-          *[path(d, "#FFFFFF", 0.8, (0.5, 0.30), off, moves=[*along(24, lambda t: (240 * math.sin(6.28319 * t), 50 * math.sin(12.5664 * t)), 48, p), f]) for off, p in (((0, 0), 0.3), ((16, 26), 0.33)) for d, f in zip(BIRD, flick(2, 0.5, p))]]
-write(__file__, layers, ["#6FC4EE", "#C4EAF5", "#F5F7DC"], [0, 0.36, 0.56], L, still=2.4)
+DAY = kit.MOOD == "day" or (kit.MOOD == "" and True)
+far = lambda c: c if kit.MOOD != "day" else np.maximum(c - V(0.05, 0.08, 0.10), 0) / V(3.4, 3.1, 2.3)     # picture() lights up by day what is far away
+SKY_ = fade([(0, "#8A5A98"), (1, "#141C50")]) if not DAY else fade([(0, "#D8ECF8"), (1, "#5AA0E0")])
+LIGHT = dict(sun=(-0.42, 0.66, 0.60), warm="#EEF0FF" if not DAY else "#FFF4DC", bright=1.0 if not DAY else 1.12, cool="#6A6AB8" if not DAY else "#90B0E0", dim=0.60)
+L = 24
+def drift(seed=4, y=-300):
+    clo, cm = puffs(300, 84, seed, "#FFFFFF", "#E8F2FA", "#B8D0E8", many=3)
+    cs = Sheet([(clo, cm)], 14)
+    kit.OWN.update(cs.ink.values())
+    return [dict(q_, moves=[move("x", 24, -8, 8, -8)]) for q_ in cs.cut(cs.rows(clo, cm), 2.5, 0.08, shot.at, (0, y))]
+
+shot = Shot((0.5, 0.78), (0, 3.6, 13), 0, 42, 216, 98)
+GRASS, SANDM, TREEM, TRUNK, WATERM, FLAGM, POLE, CUP, HOUSE, ROOFM, PUTT, GRIP = range(12)
+HOLE = (0.95, -3.4)
+
+
+def green(x, z):
+    return np.hypot((x - 0.1) / 3.9, (z + 0.6) / 5.4) + 0.16 * (rough(x * 0.35, z * 0.35, 0.0, 2) - 0.5)
+
+
+def bunker(x, z):
+    return np.minimum(np.hypot((x + 3.9) / 1.35, (z + 2.8) / 1.5), np.hypot((x - 4.6) / 1.2, (z + 0.6) / 1.5)) + 0.35 * (rough(x * 0.9, z * 0.9, 3.0, 2) - 0.5)
+
+
+def pond(x, z):
+    return np.hypot((x - 1.5) / 5.5, (z + 11.5) / 2.2) + 0.2 * (rough(x * 0.5, z * 0.5, 5.0, 2) - 0.5)
+
+
+r_ = np.random.RandomState(6)
+TR = [(-6.4 + 13.0 * i / 10 + r_.rand() * 0.7, -15.5 - 2.5 * r_.rand(), 1.1 + 0.6 * r_.rand(), i % 3) for i in range(11)] + [(-6.6, -6.5, 1.5, 0), (6.6, -7.0, 1.6, 1)]
+
+
+def parts(x, y, z):
+    g, b, w = green(x, z), bunker(x, z), pond(x, z)
+    h = 0.10 * np.clip(1.3 - g, 0, 1) * 0 + 0.16 * step(1.0, 1.35, g) * rough(x * 0.7, z * 0.7, 0.0, 2) * 1.5 - 0.30 * np.clip(1.05 - b, 0, 1) - 0.30 * np.clip(1.1 - w, 0, 0.6)
+    blade = 0.05 * chance(np.floor(x * 18), np.floor(z * 12)) * step(1.08, 1.2, g) * (b > 1.1) * (w > 1.1)
+    yield np.maximum((y - h - blade) * 0.6, 0.115 - np.hypot(x - HOLE[0], z - HOLE[1])), GRASS
+    yield np.maximum(y + 0.14, w - 1.25), WATERM
+    yield np.maximum(np.maximum(np.abs(np.hypot(x - HOLE[0], z - HOLE[1]) - 0.115) - 0.012, np.abs(y + 0.09) - 0.09), -9), CUP
+    yield stick(x, y, z, (HOLE[0], -0.15, HOLE[1]), (HOLE[0], 3.0, HOLE[1]), 0.028), POLE
+    t = k = None
+    for u, v, s, kind in TR:
+        if kind == 2:
+            d = np.maximum(np.hypot(x - u, z - v) - 0.62 * s * np.clip((3.1 * s - y) / (2.6 * s), 0, 1) - 0.08 * np.modf(np.abs(y * 2.2))[0], np.maximum(y - 3.1 * s, 0.4 - y)) * 0.7
+        else:
+            d = np.minimum(ball(x - u, y - 1.75 * s, z - v, 0.95 * s, 0.85 * s, 0.9 * s), ball(x - u - 0.5 * s, y - 1.35 * s, z - v - 0.2, 0.62 * s))
+        t = d if t is None else np.minimum(t, d)
+        q = stick(x, y, z, (u, 0, v), (u, 1.2 * s, v), 0.15 * s, 0.1 * s)
+        k = q if k is None else np.minimum(k, q)
+    yield (t + 0.16 * (rough(x * 3, y * 3, z * 3, 3) - 0.5)) * 0.7, TREEM
+    yield k, TRUNK
+    a, c = spin(x + 3.4, z + 14.2, 12)
+    yield box(a, y - 0.6, c, 1.5, 0.6, 0.9), HOUSE
+    yield np.maximum(np.abs(np.abs(c) * 0.62 + (y - 1.95) * 0.80) - 0.07, np.maximum(np.abs(a) - 1.75, np.abs(c) - 1.25)), ROOFM
+    # the putter lies beside the way
+    a, c = spin(x + 1.75, z - 3.1, 40)
+    yield np.minimum(stick(a, y, c, (-0.55, 0.10, 0), (0.45, 0.07, 0), 0.026), box(a + 0.62, y - 0.075, c - 0.12, 0.055, 0.07, 0.24, 0.02)), PUTT
+    yield stick(a, y, c, (0.45, 0.075, 0), (1.05, 0.085, 0), 0.042, 0.052), GRIP
+
+
+def surface(p, n, m):
+    x, y, z = p.T
+    base = np.stack([rgb(c) for c in ("#5AA046", "#F0DCA8", "#4A8A42", "#7A5A42", "#4AA0D0", "#F0484A", "#FFF8E8", "#F8F8F8", "#F8F0E0", "#B85A48", "#C8CCD8", "#2A2A38")])[m].copy()
+    g = m == GRASS
+    if g.any():
+        X, Z = x[g], z[g]
+        e, b, w = green(X, Z), bunker(X, Z), pond(X, Z)
+        c = mix(rgb("#3E8A38"), rgb("#7AB84A"), np.clip(rough(X * 2.2, Z * 2.2, 0.0, 4) * 1.6 - 0.3, 0, 1)) * (0.78 + 0.34 * chance(np.floor(X * 18), np.floor(Z * 12)))[:, None]
+        k = np.floor(X / 0.8 + Z * 0.12 + 40) % 2
+        fine_ = np.where((k > 0)[:, None], rgb("#6CC254"), rgb("#7ECC62")) * (0.92 + 0.12 * rough(X * 7, Z * 7, 0.0, 2))[:, None]
+        c = np.where((e < 1.12)[:, None], rgb("#5AAA48") * (0.90 + 0.16 * rough(X * 7, Z * 7, 0.0, 2))[:, None], c)
+        c = np.where((e < 1.0)[:, None], fine_, c)
+        c = np.where((b < 1.0)[:, None], rgb("#F4E0B0") * (0.88 + 0.18 * (np.modf(np.abs(Z * 4 + 0.4 * np.sin(X * 3) + 40))[0] < 0.6))[:, None], c)
+        c = np.where(((w < 1.2) & (w > 1.0))[:, None], rgb("#C8B88A"), c)
+        base[g] = c
+    w = m == WATERM
+    v = rough(x * 0.8, z * 5, 0.0, 3)
+    base = np.where(w[:, None], mix(rgb("#3A84B8"), rgb("#8ACBE8"), np.clip(v * 2.2 - 0.6, 0, 1)), base)
+    t = m == TREEM
+    k = chance(np.argmin([np.hypot((x - u) / s, (z - v) / s) for u, v, s, _ in TR], 0) * 1.0)
+    base = np.where(t[:, None], np.where((k < 0.3)[:, None], rgb("#7E9A3E"), base) * (0.64 + 0.66 * rough(x * 4, y * 4, z * 4, 3))[:, None], base)
+    h = m == HOUSE
+    a, c = spin(x + 3.4, z + 14.2, 12)
+    wi = h & (np.abs(np.abs(a) - 0.75) < 0.28) & (np.abs(y - 0.8) < 0.26) & (c > 0.85)
+    base = np.where(wi[:, None], rgb("#6A8AB0"), base)
+    em = np.where(wi[:, None], rgb("#FFC060") * (0.0 if DAY else 1.0), 0)
+    q = (m == POLE) & (np.modf(np.abs(y * 1.6))[0] < 0.3)
+    base = np.where(q[:, None], rgb("#F0484A"), base)
+    return dict(base=base, emit=em * np.ones((len(x), 1)), gloss=np.where(w, 0.5, np.where((m == PUTT) | (m == CUP), 0.5, 0.03)))
+
+
+def back(o, d):
+    x, y, ok = far_away(d)
+    a, b = ("#7AA08A", "#A8C8A8") if DAY else ("#26305E", "#3A4A7E")
+    t = 3.0 + 12 * (rough(x / 18 + 3, 2.0, 0.0, 4) - 0.36) * 2
+    return layer([(far(mix(rgb(a), rgb(b), rough(x * 0.5, y * 0.5, 0.0, 4))), ok & (y < t))])
+
+
+pic, cover, _ = shot.take(Scene(parts, surface, [((-11, -0.6, -19), (11, 5.6, 6.2))], SKY_, **LIGHT), back)
+mask = cover > 0.5
+BALLS = orb(9, lambda x, y, z: rgb("#FFFFFF") * np.where((np.modf(np.abs(np.arctan2(z, x) * 3.2 + np.floor(y * 5) * 0.5 + 40))[0] - 0.5) ** 2 + (np.modf(np.abs(y * 5 + 40))[0] - 0.5) ** 2 < 0.08, 0.72, 1.0)[:, None], 4, (1, 0.0, 0.3), warm=LIGHT["warm"], bright=1.1)
+sheet = Sheet([(pic, mask), *BALLS], 89)
+kit.OWN.update(sheet.ink.values())
+C = shot.cell
+layers = [*stars(60, 12, 0.36)] if not DAY else drift(5, -300)
+layers += shot.cut(sheet, sheet.rows(pic, mask), 0.3)
+# the flag, two pictures of its wave
+def flag(ph):
+    rows = [["."] * 26 for _ in range(20)]
+    for i in range(24):
+        o = 2.2 * math.sin(i * 0.36 - ph) * min(1, i / 6) + 3
+        for j in range(12 - i // 5):
+            rows[round(o + j + i * 0.12)][i] = "a" if math.cos(i * 0.36 - ph) > -0.1 else "b"
+    return ["".join(r) for r in rows]
+kit.OWN.update(["#F0484A", "#B82A38"])
+a, b = shot.spot(HOLE[0], 2.95, HOLE[1])
+fc = ("#F0484A", "#B82A38") if DAY else ("#B83E5A", "#7E2A4E")
+kit.OWN.update(fc)
+layers += frames([flag(6.28319 * k / 6) for k in range(6)], {"a": fc[0], "b": fc[1]}, C * 0.9, 1.5, 0.4, shot.at, (round(a + 0.5, 1), round(b, 1)), (0, 0.1))
+# the putt
+T0, T1 = 0.12, 0.60
+A_ = (-1.35, 3.7)
+def way(t):
+    e = 1 - (1 - t) ** 1.9
+    x = A_[0] + (HOLE[0] - A_[0]) * e + 0.95 * math.sin(math.pi * e) * (1 - 0.3 * e)
+    return x, 0.11, A_[1] + (HOLE[1] - A_[1]) * e
+go = fly(shot, 12, way, 40, T0, T1)
+vis = move("alpha", 12, (0, 0), (0.02, 0), (0.06, 1), (T1 - 0.002, 1), (T1 + 0.004, 0), (1, 0))
+kit.OWN.add("#2A5A2E")
+layers.append(pixels([".xxxxxxxx.", "xxxxxxxxxx", ".xxxxxxxx."], {"x": "#2A5A2E"}, C * 0.9, 0.4, shot.at, (3, 6), alpha=0.55, moves=[*go, vis]))
+roll = lambda on: move("alpha", 12, *([(0, 1), (T0, 0), (1, 0)] if on else [(0, 0), (T0, 1), (T1, 1), (1, 1)]), ease="step")
+layers.append(lone(sheet.rows(*BALLS[0]), sheet.ink, C * 0.62, 0.45, shot.at, (0, 0), (0.5, 0.5), moves=[*go, vis, roll(True)]))
+layers += turning(sheet, BALLS, C * 0.62, 0.45, shot.at, (0, 0), 0.5, [*go, vis, roll(False)])
+kit.OWN.add("#FFF8D0")
+a, b = shot.spot(HOLE[0], 0.1, HOLE[1])
+for i in range(8):                                               # a small cheer out of the hole
+    t = 6.28319 * i / 8
+    layers.append(dict(pixels(["x"], {"x": "#FFF8D0"}, C * 1.2, 0.5, shot.at, (round(a, 1), round(b, 1)), moves=[move("x", 12, (0, 0), (T1, 0), (T1 + 0.06, 26 * math.cos(t)), (1, 26 * math.cos(t))), move("y", 12, (0, 0), (T1, 0), (T1 + 0.03, -26 + 12 * math.sin(t)), (T1 + 0.06, -14 + 14 * math.sin(t)), (1, -14 + 14 * math.sin(t))), move("alpha", 12, (0, 0), (T1, 0), (T1 + 0.004, 1), (T1 + 0.06, 0), (1, 0))]), _glow="fire"))
+low = "#%02X%02X%02X" % tuple(int(255 * v) for v in np.median(pic[-4:][mask[-4:]], 0))
+kit.OWN.add(low)
+write(__file__, fit([*layers, shot.under(low)]), ["#0E1440", "#1E2A68", "#4A4488", "#8A5A90"] if not DAY else ["#3A86D0", "#6AACE4", "#A8D2F0", "#D8ECF8"], [0, 0.32, 0.50, 0.62], L, still=4.0)

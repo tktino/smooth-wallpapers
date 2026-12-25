@@ -1,27 +1,119 @@
-"""Writes live.json: a black cat on a roof under a large moon. Run it after changing anything here, then tools/build.py."""
-import math, pathlib, random, sys
+"""Writes live.json: A black cat on the ridge of a tiled roof before a large moon; its eyes follow a moth. Run it after changing anything here, then tools/build.py."""
+import math, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
+import kit
 from kit import *
+from paint import *
+from tale import *
+from people import *
+from world import clouds as puffs
+from cats import *
+from cats import dress
 
-L, M, A = 20, (0.5, 0.40), (0.5, 0.70)
-NIGHT, COAT = "#141433", "#1B1A33"
-tail = lambda k: curve([(0, 0), (22, 6), (40, -6), (44 + 10 * k, -34), (34 + 26 * k, -58), (40 + 30 * k, -62), (54 + 12 * k, -34), (50, 2), (26, 18), (0, 12)], True)
-wag = [flick(5, 4)[i] for i in range(5)]
-roof = lambda w, h: "".join(curve([(x, y), (x + 9, y + 11), (x + 18, y)]) + "Z" for y in range(0, h, 14) for x in range(-(y // 14 % 2) * 9, w, 18))
-moth = lambda s: poly([(0, 0), (-9, -9 * s), (-12, 2 * s), (0, 3)]) + poly([(0, 0), (9, -9 * s), (12, 2 * s), (0, 3)])
-trip = along(10, lambda t: (70 * math.sin(6.28318 * t) + 16 * math.sin(18.85 * t), 34 * math.sin(12.566 * t) - 12), 48, turn=False)
-layers = [
-    {"kind": "scatter", "seed": 9, "count": 150, "cell": 1.5, "colors": ["#FFFFFF", "#C9D0FF", "#FFE9B8"], "every": [2, 8], "glow": [0.1, 1], "between": [0, 0.7]},
-    *glow("#F7E9B8", 250, 0.05, 6, 0.02, M, near=0.5), path(oval(0, 0, 122), "#FBEFC6", 0.03, M), path(oval(-44, -40, 22) + oval(36, -62, 14) + oval(54, 10, 26) + oval(-20, 50, 17) + oval(-74, 22, 10) + oval(6, -14, 8), "#EBD9A0", 0.03, M),
-    path(poly([(0, 0), (-64, 22)], False), None, 0.04, (0.9, 0.05), stroke="#FFFFFF", width=2, moves=[move("x", 20, (0, 60), (0.3, 60), (0.345, -300), (1, -300)), move("y", 20, (0, -20), (0.3, -20), (0.345, 104), (1, 104)), move("alpha", 20, (0, 0), (0.3, 0), (0.31, 1), (0.34, 0), (1, 0))]),
-    *[path(rect(0, 0, w, 8) + rect(20, -8, w * 0.5, 8) + rect(-14, 8, w * 0.7, 6), "#3A3A70", 0.05, (0, y), alpha=0.55, tile=t, moves=[move("x", 20, 0, t, ease="line")]) for y, w, t in ((0.30, 120, 380), (0.47, 90, 300))],
-    path("".join(rect(x, -h, w, h + 400) + poly([(x - 6, -h), (x + w / 2, -h - w * 0.5), (x + w + 6, -h)]) for x, w, h in ((10, 70, 60), (100, 54, 96), (170, 84, 40), (270, 60, 84), (346, 66, 52))), "#26264F", 0.15, A, tile=430), path("".join(rect(x, y, 10, 14) for x, y in ((30, -40), (54, -40), (118, -74), (118, -44), (200, -18), (228, -18), (290, -60), (370, -30))), "#FFD27A", 0.15, A, tile=430, moves=[move("alpha", 10, 1, 0.7, 1)]),
-    path(poly([(-2000, 0), (2000, 0), (2000, 900), (-2000, 900)]), NIGHT, 0.4, A), path(roof(432, 420), "#2A2A58", 0.4, A, (0, 6), tile=432), path(rect(-2000, -7, 4000, 14), "#3F3F78", 0.42, A), path("".join(oval(x, 0, 15, 9) for x in range(15, 360, 36)), "#33336A", 0.42, A, tile=360),
-    path(rect(92, -84, 50, 90), "#33305E", 0.38, A), path(rect(86, -94, 62, 14), "#4A467E", 0.38, A), *[path(oval(0, 0, 11) + oval(9, -6, 9), "#8F8FC0", 0.37, A, (116, -100), moves=[move("y", 5, 0, -120, phase=i / 4, ease="line"), move("x", 5, 0, 10, 40, phase=i / 4), move("scale", 5, 0.4, 1.8, phase=i / 4), move("alpha", 5, (0, 0), (0.15, 0.4), (1, 0), phase=i / 4)]) for i in range(4)],
-    *[path(tail(math.sin(2 * math.pi * k / 5)), COAT, 0.5, A, (22, -20), moves=[wag[k]]) for k in range(5)],
-    path(curve([(-32, -4), (-34, -40), (-20, -78), (6, -82), (26, -48), (34, -4)], True), COAT, 0.5, A, moves=[move("scale", 4, 1, 1.02, 1)]), path(rect(-24, -14, 12, 14) + rect(0, -14, 12, 14), COAT, 0.5, A),
-    path(curve([(-38, -98), (-30, -118), (-8, -124), (14, -118), (22, -98), (12, -78), (-8, -72), (-28, -78)], True) + poly([(-36, -104), (-34, -138), (-12, -120)]) + poly([(20, -104), (18, -138), (-4, -120)]), COAT, 0.55, A, moves=[move("x", 10, -1, 3, -1)]), path(poly([(-31, -112), (-31, -128), (-20, -118)]) + poly([(15, -112), (15, -128), (4, -118)]), "#7A4A6A", 0.55, A, moves=[move("x", 10, -1, 3, -1)]),
-    *[path(d, c, 0.56, A, moves=[move("x", 10, -1, 3, -1), move("alpha", 5, *k, ease="step")]) for d, c, k in ((oval(-20, -98, 6, 7.5) + oval(5, -98, 6, 7.5), "#FFE07A", [(0, 1), (0.8, 0), (0.83, 1), (0.88, 0), (0.91, 1), (1, 1)]), (oval(-19, -98, 2, 6) + oval(6, -98, 2, 6), NIGHT, [(0, 1), (0.8, 0), (0.83, 1), (0.88, 0), (0.91, 1), (1, 1)]))],
-    path(poly([(-11, -88), (-4, -88), (-7.5, -84)]), "#F2A6B8", 0.56, A, moves=[move("x", 10, -1, 3, -1)]), path(poly([(-26, -86), (-48, -90)], False) + poly([(-26, -83), (-48, -81)], False) + poly([(11, -86), (33, -90)], False) + poly([(11, -83), (33, -81)], False), None, 0.56, A, stroke="#8F8FC0", width=1, moves=[move("x", 10, -1, 3, -1)]), path(oval(-8, -70, 19, 4.5), "#E8483F", 0.56, A), path(oval(-8, -64, 5), "#FFD24B", 0.57, A),
-    *[path(moth(s), "#FFF6D8", 0.8, A, (-20, -190), moves=trip + [m]) for s, m in zip((1, 0.2), flick(2, 0.4, 0.13))]]
-write(__file__, layers, ["#0F1036", "#262A68", "#4F4A98"], [0, 0.4, 0.75], L, still=3)
+DAY = kit.MOOD == "day" or (kit.MOOD == "" and False)
+far = lambda c: c if kit.MOOD != "day" else np.maximum(c - V(0.05, 0.08, 0.10), 0) / V(3.4, 3.1, 2.3)     # picture() lights up by day what is far away
+L = 24
+shot = Shot((0.5, 0.80), (0, 3.2, 13), 0, 42, 216, 92)
+TILE, RIDGE, BRICK, POTM, METAL = range(5)
+AT = (0.0, 0.86, 0.0, 0.92)
+
+
+class Night(Cat):
+    """All black, with the light of the moon in its fur."""
+    def coat(self, p, n):
+        c, e = super().coat(p, n)
+        x, Y, z = self.body(*p.T)
+        u, v, w = self.skull(x, Y, z)
+        eye = (np.abs(v - 0.02) < 0.19) & (np.abs(np.abs(u) - 0.20) < 0.17) & (w > 0.2)
+        top, low = c.max(1), c.min(1)
+        plain = (top - low < 0.34 * top) & ~(eye & (top > 0.25))
+        hair = rough(x * 15, Y * 6, z * 15, 3)
+        c = np.where(plain[:, None], mix(rgb("#14121C"), rgb("#3A3448"), np.clip(hair * 1.7 - 0.6, 0, 1)), c)
+        return c, e
+
+
+def cast(s):
+    return [Night(BLACK, AT, turn=s.get("turn", (0, -2, 0)), gaze=s.get("see", (0, 0)), closed=bool(s.get("shut")), swing=s.get("wag", 0), wide=0.045, way=[(0.35, 0.10, -0.10), (0.72, -0.14, 0.18), (0.86 + 0.08 * s.get("wag", 0), -0.52, 0.36), (0.72 + 0.26 * s.get("wag", 0), -0.86, 0.50)], paw=s.get("paw"))]
+
+
+def build(s):
+    who = cast(s)
+
+    def tiles(x, y, z):
+        """Rows of round tiles that go down to the viewer."""
+        d = (y - 0.80 + 0.62 * np.clip(z, 0, 99)) * 0.85
+        back_ = (y - 0.80 - 0.62 * np.minimum(z, 0)) * 0.85
+        k = np.abs(np.modf(np.abs(x * 2.1 + 40))[0] - 0.5) * 2
+        t = z * 1.55
+        lip = np.modf(np.abs(t + 20))[0]
+        return np.where(z > 0, d - 0.075 * np.sqrt(np.clip(1 - k * k, 0, 1)) - 0.045 * lip, back_ - 0.075 * np.sqrt(np.clip(1 - k * k, 0, 1)))
+
+    def parts(x, y, z):
+        yield who[0].dist(x, y, z), 80
+        if s.get("alone"):
+            return
+        yield tiles(x, y, z) * 0.7, TILE
+        seg = np.modf(np.abs(x * 1.25 + 40))[0]
+        yield np.maximum(np.hypot((y - 0.76), z) - 0.135 - 0.03 * (seg < 0.18), -9) * 0.9, RIDGE
+        c = np.minimum(box(x + 3.0, y - 1.3, z + 0.7, 0.42, 1.1, 0.36, 0.01), box(x + 3.0, y - 2.38, z + 0.7, 0.50, 0.09, 0.44, 0.02))
+        yield c, BRICK
+        yield np.minimum(np.maximum(np.hypot(x + 3.18, z + 0.7) - 0.15, np.abs(y - 2.66) - 0.22), np.maximum(np.hypot(x + 2.80, z + 0.7) - 0.13, np.abs(y - 2.60) - 0.16)), POTM
+        m = np.min([stick(x, y, z, (3.3, 0.6, -0.4), (3.3, 3.0, -0.4), 0.035), stick(x, y, z, (2.62, 2.85, -0.4), (3.98, 2.85, -0.4), 0.025)] + [stick(x, y, z, (u, 2.85, -0.75), (u, 2.85, -0.05), 0.020) for u in (2.7, 3.0, 3.6, 3.9)] + [stick(x, y, z, (2.9, 2.45, -0.4), (3.7, 2.45, -0.4), 0.022)], 0)
+        yield m, METAL
+
+    def surface(p, n, m):
+        x, y, z = p.T
+        base = np.stack([rgb(c) for c in ("#A8503C", "#B85C44", "#9A5A4A", "#B86A48", "#7A7A90") + ("#808080",) * 80])[m].copy()
+        emit = np.zeros_like(base)
+        t = m == TILE
+        i, j = np.floor(x * 2.1 + 40.5), np.floor(z * 1.55 + 20)
+        base = np.where(t[:, None], base * (0.66 + 0.55 * chance(i, j))[:, None] * (0.85 + 0.25 * rough(x * 6, z * 6))[:, None], base)
+        base = np.where((t & (np.modf(np.abs(z * 1.55 + 20))[0] < 0.09))[:, None], base * 0.45, base)
+        moss = t & (rough(x * 1.4 + 3, z * 1.4, 2.0, 4) > 0.60)
+        base = np.where(moss[:, None], mix(base, np.broadcast_to(rgb("#6A8A4A"), base.shape), np.full(len(x), 0.6)), base)
+        r = m == RIDGE
+        base = np.where(r[:, None], base * (0.75 + 0.4 * chance(np.floor(x * 1.25 + 40)))[:, None], base)
+        b = m == BRICK
+        base = np.where(b[:, None], base * blocks(p, n, 0.30, 0.13)[:, None], base)
+        dress(p, n, m, base, emit, who)
+        return dict(base=base, emit=emit, gloss=np.where(t | r, 0.22, 0.05), thin=(m >= 80) * 0.15)
+    return Scene(parts, surface, [((-6.5, -4.2, -1.6), (6.5, 3.5, 7.6))], fade([(0, "#7A6AB8"), (1, "#141440")]), sun=(0.35, 0.66, -0.35) if not DAY else (-0.45, 0.62, 0.62), warm="#C8D0FF" if not DAY else "#FFF0D8", bright=1.0 if not DAY else 1.15, cool="#5A5AB0" if not DAY else "#90A8D8", dim=0.72, lamps=[((-2.6, 3.6, 5.2), "#8A9AF0", 3.4)] if not DAY else [])
+
+
+view = lambda o, d: town(far=60, tall=(2, 8), wide=5.4, wall="#23265A" if not DAY else "#8A90B8", lit="#FFC870" if not DAY else "#C8D8E8", share=0.26, dome=0.12, mist="#3E3E82" if not DAY else "#B8C4DC")(o + V(0, 12, 0), d)
+C = shot.cell
+MOON = (8, -262)
+w = 118
+yy, xx = (np.mgrid[0:w * 3, 0:w * 3].astype(F) + 0.5) / 3 - w / 2
+q = np.hypot(xx, yy)
+sea = np.clip((rough(xx / 15 + 2, yy / 15 + 5, 0.0, 4) - 0.50) * 5, 0, 1)
+c = mix(rgb("#FFF6DC"), rgb("#D8C09A"), (sea * 0.65 + 0.22 * np.clip(q / 56, 0, 1) ** 4).ravel()).reshape(*xx.shape, 3) * (0.93 + 0.14 * rough(xx / 3, yy / 3, 0.0, 2))[..., None]
+on = q < 55
+mm = on.reshape(w, 3, w, 3).mean((1, 3))
+moon = (np.clip((c * on[..., None]).reshape(w, 3, w, 3, 3).mean((1, 3)) / np.maximum(mm, 1e-3)[..., None], 0, 1) ** (1 / 2.2), mm > 0.5)
+ms = Sheet([moon], 24)
+if DAY:
+    ms.ink = {k: "#%02X%02X%02X" % tuple(int(0.40 * int(v[i:i + 2], 16) + 0.60 * t) for i, t in ((1, 200), (3, 224), (5, 250))) for k, v in ms.ink.items()}
+kit.OWN.update(ms.ink.values())
+sky = ([*stars(80, 12, 0.5), *halo(shot.at, [(*MOON, 170)], "#C8D0FF", 0.34, every=12, depth=0.06, levels=5, alpha=(0.8, 1, 0.8))] if not DAY else []) + ms.cut(ms.rows(*moon), C, 0.08, shot.at, MOON)
+
+pic, cover, _ = shot.take(build({}), view)
+mask = cover > 0.5
+stage = Stage(shot, build, cast, 190, 40, 200, 0.95, room=None, back=view)
+sheet = Sheet([(pic, mask)] + stage.pics(), 90)
+kit.OWN.update(sheet.ink.values())
+layers = sky + shot.cut(sheet, sheet.rows(pic, mask), 0.35) + stage.layers(sheet)
+layers += stage.act(sheet, 8, dict(shut=1), (0, 0), (0.42, 1), (0.442, 0), (0.80, 1), (0.822, 0), (1, 0))
+layers += stage.act(sheet, 6, dict(wag=1.0), (0, 0), (0.25, 1), (0.5, 0), (1, 0))
+layers += stage.act(sheet, 6, dict(wag=-1.0), (0, 0), (0.75, 1), (1, 1))
+# the moth: it goes around the head; the eyes go with it
+path_ = lambda t: ((66 + 10 * math.sin(12.56637 * t)) * math.sin(6.28319 * t), -186 - 26 * math.cos(6.28319 * t) + 9 * math.sin(6.28319 * 3 * t))
+layers += stage.act(sheet, 12, dict(see=(0.040, 0.010)), (0, 0), (0.09, 1), (0.42, 0), (1, 0))
+layers += stage.act(sheet, 12, dict(see=(-0.040, 0.010)), (0, 0), (0.59, 1), (0.92, 0), (1, 0))
+MO = [["w.....w", "ww.b.ww", "wwwbwww", ".wwbww.", "..wbw.."], [".......", "..wbw..", ".wwbww.", ".wwbww.", "..wbw.."]]
+kit.OWN.update(["#F4EED8", "#8A7A6A"])
+layers += frames(MO, {"w": "#F4EED8", "b": "#8A7A6A"}, C, 0.25, 0.6, shot.at, moves=along(12, path_, 48, turn=False))
+low = "#%02X%02X%02X" % tuple(int(255 * v) for v in np.median(pic[-4:][mask[-4:]], 0))
+kit.OWN.add(low)
+GROUND = ["#0E1038", "#22265E", "#3E3E82", "#5A4E96"] if not DAY else ["#4A8AD0", "#7AB0E4", "#B8D4EC", "#D8E0E8"]
+write(__file__, [*layers, shot.under(low)], GROUND, [0, 0.35, 0.56, 0.74], L, still=1)
