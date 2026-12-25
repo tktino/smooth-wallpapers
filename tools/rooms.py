@@ -244,3 +244,38 @@ class Room:
                 r += "x" if q < 0.80 + 0.36 * (BAYER[j % 4][i % 4]) else "."
             rows.append(r)
         return [pixels(rows, {"x": color}, self.shot.cell, depth, self.shot.at, (0, 62), alpha=alpha)]
+
+
+# ---- The same for any picture: what is different from the quiet one, and belts that pass by
+def changed(shot, scene, pic, mask, back=None, sharp=3, least=0.05):
+    """(picture, mask) of what looks different in another state of a scene."""
+    p, c, _ = shot.take(scene, back, sharp)
+    new = (np.abs(p - pic).sum(-1) > least) & (c > 0.5)
+    n = np.pad(new, 1).astype(int)
+    new &= n[:-2, 1:-1] + n[2:, 1:-1] + n[1:-1, :-2] + n[1:-1, 2:] + n[:-2, :-2] + n[2:, 2:] + n[:-2, 2:] + n[2:, :-2] > 1
+    return p, grown(new) & (c > 0.5)
+
+
+def showing(shot, sheet, what, every, *keys, depth=0.4, phase=0.0, moves=()):
+    """The changed parts, there while the keys (time, 0 or 1) say so."""
+    p, on = what
+    out = []
+    for y0, y1, x0, x1 in islands(on):
+        one = np.zeros_like(on)
+        one[y0:y1, x0:x1] = on[y0:y1, x0:x1]
+        if one.sum() > 3:
+            out += shot.cut(sheet, sheet.rows(p, one), depth, moves=[*moves, move("alpha", every, *keys, phase=phase, ease="step")])
+    return out
+
+
+def paste(belt, on, thing, x, foot):
+    """Puts a (picture, mask) onto a belt whose ends meet; x is its middle, foot the row it stands on."""
+    p, m = thing
+    ys, xs = np.where(m)
+    y1 = ys.max() + 1
+    H, W = on.shape
+    for y, u in zip(ys, xs):
+        r = foot - (y1 - y)
+        if 0 <= r < H:
+            q = int(x + u - p.shape[1] // 2) % W
+            belt[r, q], on[r, q] = p[y, u], True
