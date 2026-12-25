@@ -1,0 +1,16 @@
+{
+  "id": "prism-cave",
+  "name": "Crystal Cave",
+  "kind": "live",
+  "category": "prism",
+  "order": 6,
+  "about": "Deep in the rock, something has been shining all along.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "cave",
+    "crystals"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

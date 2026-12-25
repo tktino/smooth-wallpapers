@@ -1,0 +1,16 @@
+{
+  "id": "prism-mandala",
+  "name": "Kaleidoscope",
+  "kind": "live",
+  "category": "prism",
+  "order": 8,
+  "about": "Turn it a little, and it is a new picture every time.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "kaleidoscope",
+    "calm"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "prism-globe",
+  "name": "Snow Globe",
+  "kind": "live",
+  "category": "prism",
+  "order": 12,
+  "about": "Shake it once, and winter sparkles in every color.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "snow globe",
+    "winter",
+    "cozy"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

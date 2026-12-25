@@ -1,0 +1,17 @@
+{
+  "id": "prism-light",
+  "name": "First Light",
+  "kind": "live",
+  "category": "prism",
+  "order": 1,
+  "about": "White light goes in, every color comes out.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "glass",
+    "rainbow",
+    "dark"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

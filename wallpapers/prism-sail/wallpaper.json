@@ -1,0 +1,17 @@
+{
+  "id": "prism-sail",
+  "name": "Glass Sail",
+  "kind": "live",
+  "category": "prism",
+  "order": 4,
+  "about": "A small boat with a sail of colored light, on its way home.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "sea",
+    "boat",
+    "sunset"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

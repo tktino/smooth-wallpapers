@@ -4,6 +4,11 @@
  "updated": "2026-12-25",
  "categories": [
   {
+   "id": "prism",
+   "name": "Prism",
+   "about": "One stone of glass, and every color inside it"
+  },
+  {
    "id": "retro-games",
    "name": "Retro games",
    "about": "Games that never existed, in pixels and neon"
@@ -105,6 +110,901 @@
   }
  ],
  "wallpapers": [
+  {
+   "id": "prism-light",
+   "name": "First Light",
+   "kind": "live",
+   "category": "prism",
+   "about": "White light goes in, every color comes out.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "glass",
+    "rainbow",
+    "dark"
+   ],
+   "needs": 1,
+   "colors": [
+    "#070709",
+    "#1F728B",
+    "#6E6527",
+    "#D2C192"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-light/preview/thumb.webp",
+     "bytes": 4598,
+     "sha256": "9e022fddba4f4aaf526173577f3b87c35308d993bd713906c2879fba9cdad07b",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-light/preview/tall.webp",
+     "bytes": 24388,
+     "sha256": "547dfba2cdfd1588bf655e607649bdcc27a6a060ec4abad9bab13d0e127f9ba4",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-light/preview/wide.webp",
+     "bytes": 28658,
+     "sha256": "07e82ed56e30c6469110e2d4e0e836010bb25fe4d5b8436339add875590a8674",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-light/preview/motion.webp",
+     "bytes": 294952,
+     "sha256": "36b78c29cd0ae281f98438d644798fcc112f715f7869a1bd7118949f0ff671b9",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-light/live.json",
+     "bytes": 208941,
+     "sha256": "201c8bedee27d68500cdaba6b1e8d4a0f17d18385977fcb18787a22211f30546"
+    },
+    "tall": {
+     "path": "wallpapers/prism-light/still-tall.webp",
+     "bytes": 153880,
+     "sha256": "9cb828aade24a033a6826e280f4a673dfacbebb4e1439cb33414a1412fc55e2f",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-light/still-wide.webp",
+     "bytes": 175974,
+     "sha256": "2f7eb9e60d03ea5c425f63aee184a5a48db5172ac5ab911ad74fcdb220b74dec",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-dunes",
+   "name": "Desert Glass",
+   "kind": "live",
+   "category": "prism",
+   "about": "A stone of glass in the sand, and its colors at its feet.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "desert",
+    "sunrise"
+   ],
+   "needs": 1,
+   "colors": [
+    "#5A66B1",
+    "#A389BA",
+    "#AD644D",
+    "#E4C08D"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-dunes/preview/thumb.webp",
+     "bytes": 5442,
+     "sha256": "ba19bd57880d22ce3b3c4028310dea42c524b52c8facf6020554c57577f2b714",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-dunes/preview/tall.webp",
+     "bytes": 26028,
+     "sha256": "5fa7f211dc9f777ca4667142c6f2b01a56f43a0a42a3cba8c3eb82359406b54f",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-dunes/preview/wide.webp",
+     "bytes": 32946,
+     "sha256": "c0f21d911fae0096e122c2632931844bfc707df2751d859c7637dc829d1c4c7b",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-dunes/preview/motion.webp",
+     "bytes": 343600,
+     "sha256": "290da296f8401822f376064ee20f64be03eff4a1d5e3590c1fac5f529048d1d3",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-dunes/live.json",
+     "bytes": 199161,
+     "sha256": "e1bef36ae2c78d670af17d48d69c22292f87212e16836c4062c14ca5df245db9"
+    },
+    "tall": {
+     "path": "wallpapers/prism-dunes/still-tall.webp",
+     "bytes": 170336,
+     "sha256": "623f9eb0993e5f2812b54320bcc592c7a819797b8ccf91d65f26b62888df550e",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-dunes/still-wide.webp",
+     "bytes": 230630,
+     "sha256": "922fda42973e64aa6b976a56f406e565c69bc6662be7a6af3a877bb50934a557",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-aurora",
+   "name": "Northern Glass",
+   "kind": "live",
+   "category": "prism",
+   "about": "A mountain of glass in a frozen lake, under green and violet skies.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "aurora",
+    "winter",
+    "lake"
+   ],
+   "needs": 1,
+   "colors": [
+    "#0A153D",
+    "#29446E",
+    "#5895B4",
+    "#D4B076"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-aurora/preview/thumb.webp",
+     "bytes": 12442,
+     "sha256": "cc0d785d6723327454821679dc083b2fc535c65b7a6ce925f06c8b991c07e764",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-aurora/preview/tall.webp",
+     "bytes": 56510,
+     "sha256": "d039a65db8fb8014216a32b919c611ebb13c53176693066baedda67f28946cdd",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-aurora/preview/wide.webp",
+     "bytes": 49894,
+     "sha256": "7112adf82ece857f9fb73eab90aaa17dea037eb88af85114227cda3855932abf",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-aurora/preview/motion.webp",
+     "bytes": 996206,
+     "sha256": "b0eb9d50ccb3d6b6015e96c197543ccade74d1a1967c87dd9d267c3b84a5c12c",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-aurora/live.json",
+     "bytes": 251479,
+     "sha256": "0889fd29dae1a5d32ab4ed657922fc177606f00ceee2ffcbb5c852222c700daa"
+    },
+    "tall": {
+     "path": "wallpapers/prism-aurora/still-tall.webp",
+     "bytes": 278870,
+     "sha256": "d7f4d996bdb322c2c099b90696d84684de7f19d7b01a6d6e9a708cb1e6d39126",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-aurora/still-wide.webp",
+     "bytes": 311002,
+     "sha256": "36b516aa4c61be9a7ac68266622d25d25b1deb932002ffcdeb49bedc9b648163",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-sail",
+   "name": "Glass Sail",
+   "kind": "live",
+   "category": "prism",
+   "about": "A small boat with a sail of colored light, on its way home.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "sea",
+    "boat",
+    "sunset"
+   ],
+   "needs": 1,
+   "colors": [
+    "#41408B",
+    "#9B728F",
+    "#E0C9A1",
+    "#44AECA"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-sail/preview/thumb.webp",
+     "bytes": 7180,
+     "sha256": "127743f5ed60120656523ab0c0dffa3764372ef573349f9032a58fe4f6cf7456",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-sail/preview/tall.webp",
+     "bytes": 29400,
+     "sha256": "fd41059bbbe48063e93015251ac2452766546d0903a4084dd541d3ffb5917cca",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-sail/preview/wide.webp",
+     "bytes": 29276,
+     "sha256": "8f14af18f9e44c64503d6e6ecff9781c3028c1731b6f832b68b0a29b2d6d945e",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-sail/preview/motion.webp",
+     "bytes": 393462,
+     "sha256": "ee20edafbfea3f0dda1cb042f8c927b3e3a1badcd1c1ec0f9b06b9f13f75ed24",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-sail/live.json",
+     "bytes": 200372,
+     "sha256": "53ee241bba6e386dcd95fa6d7545b2f1985429e351f1c7e7dc60b56d34102e28"
+    },
+    "tall": {
+     "path": "wallpapers/prism-sail/still-tall.webp",
+     "bytes": 198160,
+     "sha256": "92ec35b09dbaa9d8eda6ca7a3b600e884c5ca2fad7be3af8fe4b9992facce5d3",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-sail/still-wide.webp",
+     "bytes": 228506,
+     "sha256": "de28e6f9e5c3093c157898f5756df8e912dc9cab350ead374f2b7b7e89a56d0e",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-city",
+   "name": "Glass City",
+   "kind": "live",
+   "category": "prism",
+   "about": "Dusk on the river, and one tower that holds every color.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "city",
+    "dusk"
+   ],
+   "needs": 1,
+   "colors": [
+    "#2C2F68",
+    "#6A518C",
+    "#D3B97C",
+    "#44B1C5"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-city/preview/thumb.webp",
+     "bytes": 10586,
+     "sha256": "9d378218c3033e28a5ce24433a4d479f46675103860e3d5cd9ef0c46f528db6c",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-city/preview/tall.webp",
+     "bytes": 41842,
+     "sha256": "b4d72d4adc04a32242240182f7a9954ed0457795ca7c746d9d9085497c57ec1c",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-city/preview/wide.webp",
+     "bytes": 56390,
+     "sha256": "ef63ca4840573f8c353cc95fe28fc7156b095311bd7ab7ba60bc3809c3e5a72e",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-city/preview/motion.webp",
+     "bytes": 571040,
+     "sha256": "a3266ddf493f7036dff7a7b5d4e5ea9d691eae4402966d3256683e62475e9fb1",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-city/live.json",
+     "bytes": 205405,
+     "sha256": "1662495ba1292c56e11514a3107e7e21029959aaac0c5b741754bd7ad1701410"
+    },
+    "tall": {
+     "path": "wallpapers/prism-city/still-tall.webp",
+     "bytes": 221778,
+     "sha256": "e9b0ff738ce47959ce75a047c146c08987faa119aa6ca33cfe5be3225d6257cc",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-city/still-wide.webp",
+     "bytes": 298020,
+     "sha256": "406e77624191c1d565b6a8d1827f472c781f9b6ea5ee055a3cf5b32fcc71e799",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-cave",
+   "name": "Crystal Cave",
+   "kind": "live",
+   "category": "prism",
+   "about": "Deep in the rock, something has been shining all along.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "cave",
+    "crystals"
+   ],
+   "needs": 1,
+   "colors": [
+    "#0F0D26",
+    "#443764",
+    "#5876BA",
+    "#D9B78E"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-cave/preview/thumb.webp",
+     "bytes": 6940,
+     "sha256": "6ce702bd4f2ab9c3531648f34e0680ff81fe3f49988f41eaae2616c9eb994a39",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-cave/preview/tall.webp",
+     "bytes": 35774,
+     "sha256": "e45619dbcba09c37cafc260887b9b6e268f0008506481d6c346b46420d803288",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-cave/preview/wide.webp",
+     "bytes": 47472,
+     "sha256": "720b45970aff6cb953dac55df2b48ddde51014e43423315d2683e3a587d8b4a5",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-cave/preview/motion.webp",
+     "bytes": 435386,
+     "sha256": "e113e598038a00ca429a3a577dd635cfc58fb193f7309e8040488e03573ec530",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-cave/live.json",
+     "bytes": 194977,
+     "sha256": "d8dc304cc550a500071b21645f98a9a2a53fd5d122bb04068e35ec52f3d50439"
+    },
+    "tall": {
+     "path": "wallpapers/prism-cave/still-tall.webp",
+     "bytes": 249626,
+     "sha256": "ee68e1a47bd7d3a7bc632c417d075daae419601e8ff936fb18bd835cbe9c62ba",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-cave/still-wide.webp",
+     "bytes": 299480,
+     "sha256": "733ca00d7f0a2f37577794c3ad8d3585a58ec8e9d0734e682116e800257280d1",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-window",
+   "name": "Leaded Glass",
+   "kind": "live",
+   "category": "prism",
+   "about": "Afternoon sun through an old window, and a cat who knows the best spot.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "stained glass",
+    "cat",
+    "cozy"
+   ],
+   "needs": 1,
+   "colors": [
+    "#362947",
+    "#6F4D4D",
+    "#B8BFB5",
+    "#AB7F66"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-window/preview/thumb.webp",
+     "bytes": 9208,
+     "sha256": "dae124fe65c4cf414547c9d2e9541b806bb4a3df6395d9a5ba25a9e851587fe5",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-window/preview/tall.webp",
+     "bytes": 45298,
+     "sha256": "9646ee9eaa4aa59217e732dcc9d86053baf46b32de261dcb1c45ad581e0a1729",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-window/preview/wide.webp",
+     "bytes": 46736,
+     "sha256": "37261140896461195d46e985cbce840d17c56b67bfb2e62498cc2f918b84c4dd",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-window/preview/motion.webp",
+     "bytes": 519274,
+     "sha256": "36beb114dccb8b19e7e72d804ddc7ed33116bd3277202c9e889dc82ae486ee80",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-window/live.json",
+     "bytes": 203094,
+     "sha256": "ee8fc88229cc7c12d840a96d28e247b8067665d06684f0e4a2325f9e7a39f22b"
+    },
+    "tall": {
+     "path": "wallpapers/prism-window/still-tall.webp",
+     "bytes": 277532,
+     "sha256": "fff67778f0ab33c0ae86e0c68f6a65299849d0996bfc2581a05327291590db3d",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-window/still-wide.webp",
+     "bytes": 332566,
+     "sha256": "c816a3b866424d673dcc087e46c954790250fb9fcfbf1b3d276d5f08a0339254",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-mandala",
+   "name": "Kaleidoscope",
+   "kind": "live",
+   "category": "prism",
+   "about": "Turn it a little, and it is a new picture every time.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "kaleidoscope",
+    "calm"
+   ],
+   "needs": 1,
+   "colors": [
+    "#0F0B2D",
+    "#181243",
+    "#CFAF7A",
+    "#4D8FBB"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-mandala/preview/thumb.webp",
+     "bytes": 13050,
+     "sha256": "2013c4d730cd1cde835258ff644dde63f0668dfec94426914c487a5248419bc4",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-mandala/preview/tall.webp",
+     "bytes": 52148,
+     "sha256": "ffe19b24e9abe2372723d515e3cb13a7b8d036e9299e842f44696ce9587a5812",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-mandala/preview/wide.webp",
+     "bytes": 54854,
+     "sha256": "2e8407b7d4057ff95d358c5d3d7b4416554e3da15ce3cc844a73f9e25c746588",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-mandala/preview/motion.webp",
+     "bytes": 766402,
+     "sha256": "545b216cfb80d4aa02fab383453943387eafba1a4f400ebf007f7c868fcc12e1",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-mandala/live.json",
+     "bytes": 240493,
+     "sha256": "a7ca6d1c18fed414220189d6708eea675b0138fef3406d2955e6b2b8ec25ef8d"
+    },
+    "tall": {
+     "path": "wallpapers/prism-mandala/still-tall.webp",
+     "bytes": 212860,
+     "sha256": "41078a9267394897ccd8926a448da955c7f24abbe2df0fe03b5a773bf2ae5cfa",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-mandala/still-wide.webp",
+     "bytes": 260212,
+     "sha256": "de04f36093077dcc135979e3d751dcef563a565532109f93296e8272593130ea",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-planet",
+   "name": "Ringed Stone",
+   "kind": "live",
+   "category": "prism",
+   "about": "Somewhere far out, a world of glass with a ring of its own splinters.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "space",
+    "planet"
+   ],
+   "needs": 1,
+   "colors": [
+    "#0D0B2C",
+    "#08071B",
+    "#1D1748",
+    "#AFADA2"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-planet/preview/thumb.webp",
+     "bytes": 7450,
+     "sha256": "ab7503732c730d58598946090e2ed05e8cbd7668f09c3a4e121bdc6397d5a817",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-planet/preview/tall.webp",
+     "bytes": 30338,
+     "sha256": "48b8ea9e422833f801b72296c497b801fc6e971548ccdedd4385a261fe364991",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-planet/preview/wide.webp",
+     "bytes": 32184,
+     "sha256": "f7a9c08e8db8f0b0b2afc8158d20879ea8496652523f3681d3f569b684d27a70",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-planet/preview/motion.webp",
+     "bytes": 1142020,
+     "sha256": "908b8220629cb5b21efc0cd88a6a7330714a9b78a59b11dc0e9b2103386f82bc",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 48,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-planet/live.json",
+     "bytes": 180437,
+     "sha256": "aa3d4d8ea8be8b1b634a73daabf6a703aebf45a05c588ed135d95ad6c74d78ae"
+    },
+    "tall": {
+     "path": "wallpapers/prism-planet/still-tall.webp",
+     "bytes": 145632,
+     "sha256": "130d4705acb4e2b17c8a217f2154f2c7f2815804a37bc479c70f4ab85c45d92e",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-planet/still-wide.webp",
+     "bytes": 196034,
+     "sha256": "65a67dd59353a788440f2851206bb60c1adf6a33d94120d8a071f84eb415e4e5",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-room",
+   "name": "Rainbow Room",
+   "kind": "live",
+   "category": "prism",
+   "about": "A small room, a sunny sill, and a rainbow over the bed.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "room",
+    "isometric",
+    "cozy"
+   ],
+   "needs": 1,
+   "colors": [
+    "#8C85C3",
+    "#DEB1C1",
+    "#B58466",
+    "#65514C"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-room/preview/thumb.webp",
+     "bytes": 7802,
+     "sha256": "fb8caeea89bf44232ede5b6bbc6febfdf760fbd0656127cbfe715295a56635fb",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-room/preview/tall.webp",
+     "bytes": 34556,
+     "sha256": "2980bdd9ee31a99a244acec1c2aa76e862539e53bf719b19b970f81ec887cb00",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-room/preview/wide.webp",
+     "bytes": 34564,
+     "sha256": "195a63c1d6e86744839c8c88251db10b1b02d1ff26f9bc76c44188ce5c805f96",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-room/preview/motion.webp",
+     "bytes": 327102,
+     "sha256": "ba2e7e5727696196f7cd31ebbf8db364cd90e047fc8a769f86d60868c6d6bf26",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-room/live.json",
+     "bytes": 68204,
+     "sha256": "6851bb7e2f52a2fbc0fd5575965e5994106418a3e8328e8be9c743da6b2c0fa2"
+    },
+    "tall": {
+     "path": "wallpapers/prism-room/still-tall.webp",
+     "bytes": 188744,
+     "sha256": "ac06a535485090bf652bfa5806374904ce7c83867fe345596229446fdecb944f",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-room/still-wide.webp",
+     "bytes": 200368,
+     "sha256": "5cc59e775e83c6483ab9b41728896996f485805bd0da693f51dec621916f5989",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-balloons",
+   "name": "Glass Balloons",
+   "kind": "live",
+   "category": "prism",
+   "about": "Up early, over the clouds, with all the colors on board.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "balloon",
+    "sky",
+    "mountains"
+   ],
+   "needs": 1,
+   "colors": [
+    "#D2AAAE",
+    "#EBD1D2",
+    "#728BC9",
+    "#5064AF"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-balloons/preview/thumb.webp",
+     "bytes": 8006,
+     "sha256": "4559bb06b68832272cd9d5a991641fd6243d3161e458beb32ab665c863c9884e",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-balloons/preview/tall.webp",
+     "bytes": 36004,
+     "sha256": "42749af3e61e6b954d101cfec7c327a83dfc9db01f5490423e655817edc42d12",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-balloons/preview/wide.webp",
+     "bytes": 42524,
+     "sha256": "be6e6463553871d16be2a54fcb4459034fb2173d4793832e430e8945423ad849",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-balloons/preview/motion.webp",
+     "bytes": 588468,
+     "sha256": "65696d218456164832645e52257d985635a514ca16f786250b15b882c356d45f",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-balloons/live.json",
+     "bytes": 234045,
+     "sha256": "7c68c23c91df109e7344ec4745960151478bb6a6305c03cd797371a5f36f7592"
+    },
+    "tall": {
+     "path": "wallpapers/prism-balloons/still-tall.webp",
+     "bytes": 237800,
+     "sha256": "0ab4e317fe26fe9b16346f09803e846582e50a3ad41731c8d0e44b0b3053d43e",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-balloons/still-wide.webp",
+     "bytes": 295056,
+     "sha256": "f7a39da736e28aa4b88a75949757abea578d86013ede917cc29d92d44b5a18ee",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-globe",
+   "name": "Snow Globe",
+   "kind": "live",
+   "category": "prism",
+   "about": "Shake it once, and winter sparkles in every color.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "snow globe",
+    "winter",
+    "cozy"
+   ],
+   "needs": 1,
+   "colors": [
+    "#272041",
+    "#834B37",
+    "#61455E",
+    "#B2B6A9"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-globe/preview/thumb.webp",
+     "bytes": 6776,
+     "sha256": "1b0fc9edbd8b828e68a2ff525d9bcca178ba55cb3adc28fa7712d45fa3b755c4",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-globe/preview/tall.webp",
+     "bytes": 32196,
+     "sha256": "950f07d54bacccebf6a60569b467f9c051d05afa73679b93afcf505777d4a296",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-globe/preview/wide.webp",
+     "bytes": 35094,
+     "sha256": "92db4ca491fc00269f5fdb3647cb7e5deeb4c02c7c94bc570eff47f0b9cf83fa",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-globe/preview/motion.webp",
+     "bytes": 446844,
+     "sha256": "b10820cd056a0ef6969837fee36f2e35f3f6b70f825186c875f0731b00e654f4",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-globe/live.json",
+     "bytes": 177251,
+     "sha256": "4208f0c86fbed534a8462b03c99362ec667733876e51479870fc608452061372"
+    },
+    "tall": {
+     "path": "wallpapers/prism-globe/still-tall.webp",
+     "bytes": 235706,
+     "sha256": "9227b4efcfe2bb19845322cb1d5bd72c0ee604bb613edd1ee1395ce08128eaca",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-globe/still-wide.webp",
+     "bytes": 283856,
+     "sha256": "8af8c09a28879d53c98f723bfc54bd8d2dd6e63ea0bfe754fdd2e1cff8f2ab2a",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
   {
    "id": "seven-candles",
    "name": "Seven Candles",

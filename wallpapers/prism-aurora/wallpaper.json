@@ -1,0 +1,17 @@
+{
+  "id": "prism-aurora",
+  "name": "Northern Glass",
+  "kind": "live",
+  "category": "prism",
+  "order": 3,
+  "about": "A mountain of glass in a frozen lake, under green and violet skies.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "aurora",
+    "winter",
+    "lake"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

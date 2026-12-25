@@ -1,0 +1,17 @@
+{
+  "id": "prism-room",
+  "name": "Rainbow Room",
+  "kind": "live",
+  "category": "prism",
+  "order": 10,
+  "about": "A small room, a sunny sill, and a rainbow over the bed.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "room",
+    "isometric",
+    "cozy"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

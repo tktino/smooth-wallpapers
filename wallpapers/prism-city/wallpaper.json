@@ -1,0 +1,16 @@
+{
+  "id": "prism-city",
+  "name": "Glass City",
+  "kind": "live",
+  "category": "prism",
+  "order": 5,
+  "about": "Dusk on the river, and one tower that holds every color.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "city",
+    "dusk"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}
