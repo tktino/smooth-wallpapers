@@ -1,0 +1,20 @@
+{
+  "id": "cats-nap",
+  "name": "Nap Pile",
+  "kind": "live",
+  "category": "socks-and-tiny",
+  "order": 4,
+  "about": "All mischief is over for today. Tiny keeps one eye open, just in case.",
+  "added": "2026-12-25",
+  "tags": [
+    "cats",
+    "pets",
+    "sleep",
+    "sofa",
+    "cozy",
+    "cuddle"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

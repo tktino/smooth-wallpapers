@@ -1,0 +1,19 @@
+{
+  "id": "cats-mug",
+  "name": "Not My Mug",
+  "kind": "live",
+  "category": "socks-and-tiny",
+  "order": 3,
+  "about": "Socks would like to know what happens if. Tiny already knows.",
+  "added": "2026-12-25",
+  "tags": [
+    "cats",
+    "pets",
+    "kitchen",
+    "mug",
+    "funny"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

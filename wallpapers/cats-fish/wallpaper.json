@@ -1,0 +1,19 @@
+{
+  "id": "cats-fish",
+  "name": "Just Looking",
+  "kind": "live",
+  "category": "socks-and-tiny",
+  "order": 9,
+  "about": "Socks only wants to say hello. Tiny counts the fish. Still one.",
+  "added": "2026-12-25",
+  "tags": [
+    "cats",
+    "pets",
+    "fish",
+    "aquarium",
+    "evening"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

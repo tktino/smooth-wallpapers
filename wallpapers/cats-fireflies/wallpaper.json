@@ -1,0 +1,20 @@
+{
+  "id": "cats-fireflies",
+  "name": "Firefly on the Nose",
+  "kind": "live",
+  "category": "socks-and-tiny",
+  "order": 10,
+  "about": "Socks has tried to catch one all evening. Tiny just sat still.",
+  "added": "2026-12-25",
+  "tags": [
+    "cats",
+    "pets",
+    "garden",
+    "fireflies",
+    "summer",
+    "evening"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

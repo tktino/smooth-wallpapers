@@ -1,0 +1,19 @@
+{
+  "id": "cats-birds",
+  "name": "Bird Television",
+  "kind": "live",
+  "category": "socks-and-tiny",
+  "order": 7,
+  "about": "The best program is on every day. Tiny takes notes. Socks has other plans.",
+  "added": "2026-12-25",
+  "tags": [
+    "cats",
+    "pets",
+    "birds",
+    "window",
+    "garden"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

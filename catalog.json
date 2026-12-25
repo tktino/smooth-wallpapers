@@ -417,6 +417,82 @@
    }
   },
   {
+   "id": "cats-mug",
+   "name": "Not My Mug",
+   "kind": "live",
+   "category": "socks-and-tiny",
+   "about": "Socks would like to know what happens if. Tiny already knows.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "cats",
+    "pets",
+    "kitchen",
+    "mug",
+    "funny"
+   ],
+   "needs": 1,
+   "colors": [
+    "#848A7E",
+    "#724E3C",
+    "#37282A",
+    "#C1AEAC"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/cats-mug/preview/thumb.webp",
+     "bytes": 7812,
+     "sha256": "6bb920d711af6f6c44aeda689873d3c4bc219e0d01194ef4198b6e52c6e235d5",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/cats-mug/preview/tall.webp",
+     "bytes": 33464,
+     "sha256": "e4d66075302b87bbef778cc9e3c1409b62c4d3d1dfe22f06f541a00394c5e734",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/cats-mug/preview/wide.webp",
+     "bytes": 40242,
+     "sha256": "3f8f0576925fe59f4cc6f89ae1d250cd7f74da20448ed8b1a165df4b6d88fdb6",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/cats-mug/preview/motion.webp",
+     "bytes": 95872,
+     "sha256": "5f53f5f5fda28f9df56dc7c89ac7f85d3e8a1bd4a93950b5b67d9118bd6004d6",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/cats-mug/live.json",
+     "bytes": 255417,
+     "sha256": "75c2c40600221dcb37ad951740269d23f3df778c5a7e42b591258feab16d7799"
+    },
+    "tall": {
+     "path": "wallpapers/cats-mug/still-tall.webp",
+     "bytes": 213432,
+     "sha256": "ad4cf561aaa283bfed0c4a58bdcf6eb193add8b6396438c13699c16f238f86a4",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/cats-mug/still-wide.webp",
+     "bytes": 287466,
+     "sha256": "383a00d04a7723f073645545f3a362af41c9626dc44fce6d4a86b1d66a335874",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "prism-aurora",
    "name": "Northern Glass",
    "kind": "live",
@@ -486,6 +562,83 @@
      "path": "wallpapers/prism-aurora/still-wide.webp",
      "bytes": 311002,
      "sha256": "36b516aa4c61be9a7ac68266622d25d25b1deb932002ffcdeb49bedc9b648163",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "cats-nap",
+   "name": "Nap Pile",
+   "kind": "live",
+   "category": "socks-and-tiny",
+   "about": "All mischief is over for today. Tiny keeps one eye open, just in case.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "cats",
+    "pets",
+    "sleep",
+    "sofa",
+    "cozy",
+    "cuddle"
+   ],
+   "needs": 1,
+   "colors": [
+    "#6E4E67",
+    "#A38178",
+    "#374C53",
+    "#261C1B"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/cats-nap/preview/thumb.webp",
+     "bytes": 8908,
+     "sha256": "82380ed81fdfaa641cd03b341da72d62f87f7efe06424c2113c33bbd52fa7aaa",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/cats-nap/preview/tall.webp",
+     "bytes": 39784,
+     "sha256": "6d4ab777e5b3d3294d8c647fcb06dc6394b3341da79004b31176b195425b2c66",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/cats-nap/preview/wide.webp",
+     "bytes": 37936,
+     "sha256": "d3c8dee64f46a8d14616f65dca26a15ee0186a381446275731b684eee5837a14",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/cats-nap/preview/motion.webp",
+     "bytes": 293644,
+     "sha256": "eb2299ef062ff8984ece59da3d4bb5184c99e92e19057a16073629c461b19f1c",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/cats-nap/live.json",
+     "bytes": 200276,
+     "sha256": "f60e84ed569341994fd008bf96dce7b68c61f90c646981309c71b8633c6a0878"
+    },
+    "tall": {
+     "path": "wallpapers/cats-nap/still-tall.webp",
+     "bytes": 231812,
+     "sha256": "c838b22cdbf38c4c7f14a1c24d08d2ca55e9addd6cea0b20c582d921a73a2b07",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/cats-nap/still-wide.webp",
+     "bytes": 260562,
+     "sha256": "e4e1fb1f8eef27ee7e27474efcd822f37cce0277a0a9b99a97dcb92b1a200363",
      "w": 2560,
      "h": 1600
     }
@@ -567,6 +720,82 @@
    }
   },
   {
+   "id": "cats-box",
+   "name": "If I Fits",
+   "kind": "live",
+   "category": "socks-and-tiny",
+   "about": "The toy cost a lot. The box was free. Guess what Socks likes.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "cats",
+    "pets",
+    "box",
+    "funny",
+    "hide and seek"
+   ],
+   "needs": 1,
+   "colors": [
+    "#A76B4A",
+    "#844F34",
+    "#3E3635",
+    "#B5A09F"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/cats-box/preview/thumb.webp",
+     "bytes": 7380,
+     "sha256": "5dc583273eddf4e420628b414f95e8bac51cf8a61a4382962957b865d82dd1f2",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/cats-box/preview/tall.webp",
+     "bytes": 30910,
+     "sha256": "1e68ed4879106e9e87152a3388c63c98eba3a3032606a8ad41215bb32e025a3f",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/cats-box/preview/wide.webp",
+     "bytes": 35742,
+     "sha256": "c4a6b34e5435b111f003def62717db1f999bc3a929b4f5503311b8da1c80590d",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/cats-box/preview/motion.webp",
+     "bytes": 53452,
+     "sha256": "ffadf7fc3f4a7d53cd6d0a862d9f9c216e2c9c949d642b589a1fa9a0fb20e7b1",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/cats-box/live.json",
+     "bytes": 238580,
+     "sha256": "6e064888b7533981d3592aa8bde654435bb824dd65eedd828028152f18567141"
+    },
+    "tall": {
+     "path": "wallpapers/cats-box/still-tall.webp",
+     "bytes": 226564,
+     "sha256": "6276db61a73300f5c65e32c4c7b5a1644c9c57823bd8783b14ff72d978b0521a",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/cats-box/still-wide.webp",
+     "bytes": 285424,
+     "sha256": "783b141b7c3e1c372e7f5e4eeb1f4b197fbb1233210cc2420de1051314d8364c",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "prism-city",
    "name": "Glass City",
    "kind": "live",
@@ -641,6 +870,82 @@
    }
   },
   {
+   "id": "cats-laundry",
+   "name": "The Sock Thief",
+   "kind": "live",
+   "category": "socks-and-tiny",
+   "about": "Every wash, one goes missing. Tiny knows where they are.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "cats",
+    "pets",
+    "laundry",
+    "socks",
+    "funny"
+   ],
+   "needs": 1,
+   "colors": [
+    "#6D818C",
+    "#59646D",
+    "#BCAAA8",
+    "#4C342B"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/cats-laundry/preview/thumb.webp",
+     "bytes": 9744,
+     "sha256": "8558802715d30460f376fbbe344729c2b67a85446f29976253dd16dcd4ab0337",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/cats-laundry/preview/tall.webp",
+     "bytes": 37916,
+     "sha256": "40527bd249ff7f665d11cff7d081011358320a83afa57609d5eb21c8d0f022e9",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/cats-laundry/preview/wide.webp",
+     "bytes": 45260,
+     "sha256": "7a72803251093bf55897a9fa5a1f27ba0797cd34f62dae7df79e82969b0ae3e0",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/cats-laundry/preview/motion.webp",
+     "bytes": 159274,
+     "sha256": "aa5a153bc033efe685dd3fada250ed86a1775a605b1eeb1767097c8b3cfa2b02",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/cats-laundry/live.json",
+     "bytes": 234218,
+     "sha256": "3a7b63d91420d6f7f26a276e4bcaf45e99a7a4993bdb33e3ab755ef218507407"
+    },
+    "tall": {
+     "path": "wallpapers/cats-laundry/still-tall.webp",
+     "bytes": 244446,
+     "sha256": "b884e2d145b3f7276dbc2e27efc90e4b7aeb4d647ad2e0df9e516f2940e5ed45",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/cats-laundry/still-wide.webp",
+     "bytes": 322242,
+     "sha256": "ed77b6c40e11d229e525b7e49c898d3f8ca052da227aa9fbf0cff3ff5e07d016",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "prism-cave",
    "name": "Crystal Cave",
    "kind": "live",
@@ -709,6 +1014,82 @@
      "path": "wallpapers/prism-cave/still-wide.webp",
      "bytes": 299480,
      "sha256": "733ca00d7f0a2f37577794c3ad8d3585a58ec8e9d0734e682116e800257280d1",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "cats-birds",
+   "name": "Bird Television",
+   "kind": "live",
+   "category": "socks-and-tiny",
+   "about": "The best program is on every day. Tiny takes notes. Socks has other plans.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "cats",
+    "pets",
+    "birds",
+    "window",
+    "garden"
+   ],
+   "needs": 1,
+   "colors": [
+    "#A96867",
+    "#372522",
+    "#5F5568",
+    "#B79B9D"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/cats-birds/preview/thumb.webp",
+     "bytes": 8284,
+     "sha256": "9abb0ff04ac2c05d18828b7e3055e0a5157bd551e96d87f4819d8f968f1d4547",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/cats-birds/preview/tall.webp",
+     "bytes": 34464,
+     "sha256": "c7984e56b9c4441013bf021a70053bceaa657af92880c0d99a553fa451570deb",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/cats-birds/preview/wide.webp",
+     "bytes": 40318,
+     "sha256": "7fb364dfd3eceea53104212e9a09e5d44c8f0294a01629453a87e4ccdd3a8215",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/cats-birds/preview/motion.webp",
+     "bytes": 169486,
+     "sha256": "d1f69828670e696ed5108d0820adeee67d276785ef0e8ef482eba09c6721f964",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/cats-birds/live.json",
+     "bytes": 220663,
+     "sha256": "4b67b1af7997b0218db6c26ecd62826e51bcf910aa997b5815ee73ace72bf13c"
+    },
+    "tall": {
+     "path": "wallpapers/cats-birds/still-tall.webp",
+     "bytes": 211280,
+     "sha256": "96fa6936bc29e31189a6f24781a9c8e88797da11e6f35dbfe58cdd87f2b403b6",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/cats-birds/still-wide.webp",
+     "bytes": 259054,
+     "sha256": "77365fca38b143f65e16f9eeabacbb5403ca936aa564f9757f4903a20cfa6dd2",
      "w": 2560,
      "h": 1600
     }
@@ -790,6 +1171,82 @@
    }
   },
   {
+   "id": "cats-paper",
+   "name": "Nothing Happened Here",
+   "kind": "live",
+   "category": "socks-and-tiny",
+   "about": "A whole roll, one afternoon. Tiny would like to make a statement.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "cats",
+    "pets",
+    "bathroom",
+    "funny",
+    "paper"
+   ],
+   "needs": 1,
+   "colors": [
+    "#758D8A",
+    "#C0B7B6",
+    "#8E968E",
+    "#2C2725"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/cats-paper/preview/thumb.webp",
+     "bytes": 8126,
+     "sha256": "440d51e658f6429f328932ca7f6271e0575f64886d8b2a749d7c904ecfde2d5f",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/cats-paper/preview/tall.webp",
+     "bytes": 33000,
+     "sha256": "668e54537c1a52df486ba062e6b80f34910fc74659faf9b2a66be2c3f6c8b81c",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/cats-paper/preview/wide.webp",
+     "bytes": 39172,
+     "sha256": "3dd35969b91398dd97a261006c16b12e92ebbfd0121c543b50dc3784262dfc7d",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/cats-paper/preview/motion.webp",
+     "bytes": 75400,
+     "sha256": "9658e8b0912a81b87489fa22a90a235209123cc26c32f22704e84c979a2ac5b9",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/cats-paper/live.json",
+     "bytes": 213034,
+     "sha256": "82760bdb088c0982c9bf57dafae43d7751e5ced26c9c0d3428dd8de0b475c1dd"
+    },
+    "tall": {
+     "path": "wallpapers/cats-paper/still-tall.webp",
+     "bytes": 225242,
+     "sha256": "d186ff9d7f3673764d7c2b082fc23738bcd41c1f5b421bc64f0f56611c481d8f",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/cats-paper/still-wide.webp",
+     "bytes": 282520,
+     "sha256": "16bb400347b2973d5065c2db391909369f45b8371bee7737095b823d8402328a",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "prism-mandala",
    "name": "Kaleidoscope",
    "kind": "live",
@@ -864,6 +1321,82 @@
    }
   },
   {
+   "id": "cats-fish",
+   "name": "Just Looking",
+   "kind": "live",
+   "category": "socks-and-tiny",
+   "about": "Socks only wants to say hello. Tiny counts the fish. Still one.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "cats",
+    "pets",
+    "fish",
+    "aquarium",
+    "evening"
+   ],
+   "needs": 1,
+   "colors": [
+    "#405C6C",
+    "#4F3225",
+    "#7B7F7A",
+    "#C8B7A7"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/cats-fish/preview/thumb.webp",
+     "bytes": 7862,
+     "sha256": "c996205341e189fec558c44e19eb2598cdde55707224e3d4920426191af0b029",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/cats-fish/preview/tall.webp",
+     "bytes": 34996,
+     "sha256": "a9bec7c1635011eb681fe4268ad217308493b217e33665e4be5af5c6c392c694",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/cats-fish/preview/wide.webp",
+     "bytes": 39754,
+     "sha256": "c8859d4b24302f226e3098f0e56c8f2397e669b53260cd8341e7c58df1b04ff9",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/cats-fish/preview/motion.webp",
+     "bytes": 286366,
+     "sha256": "f004333d0996bb3560b30f57835e310656dc6ffe0ca7169a799efcba5651ebeb",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/cats-fish/live.json",
+     "bytes": 209559,
+     "sha256": "d4e45a203daf356c464c55905ba38d61eee4dc005f2d6f00239e75f01feb8b39"
+    },
+    "tall": {
+     "path": "wallpapers/cats-fish/still-tall.webp",
+     "bytes": 236098,
+     "sha256": "58d773e0da687235200f662babf43535b2622f47d00bbfbc95a5b84a08e94d76",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/cats-fish/still-wide.webp",
+     "bytes": 284032,
+     "sha256": "e53b7b538e25aaa9e51266284bb7ea3a3b142c5c86e5872faa7f2e9d4fe99e7a",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "prism-planet",
    "name": "Ringed Stone",
    "kind": "live",
@@ -932,6 +1465,83 @@
      "path": "wallpapers/prism-planet/still-wide.webp",
      "bytes": 196034,
      "sha256": "65a67dd59353a788440f2851206bb60c1adf6a33d94120d8a071f84eb415e4e5",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "cats-fireflies",
+   "name": "Firefly on the Nose",
+   "kind": "live",
+   "category": "socks-and-tiny",
+   "about": "Socks has tried to catch one all evening. Tiny just sat still.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "cats",
+    "pets",
+    "garden",
+    "fireflies",
+    "summer",
+    "evening"
+   ],
+   "needs": 1,
+   "colors": [
+    "#48407E",
+    "#576A46",
+    "#B38287",
+    "#24281F"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/cats-fireflies/preview/thumb.webp",
+     "bytes": 9754,
+     "sha256": "00ac5a1683add8ecbc2fddfaac2746aa58f5d2afc61382765846e2a1c7526a7d",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/cats-fireflies/preview/tall.webp",
+     "bytes": 42984,
+     "sha256": "1a0cf2d3fbaf3f5a3954ebd4c8b2f22ed1a68df99ec844cdfb32331521ce6f5f",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/cats-fireflies/preview/wide.webp",
+     "bytes": 50276,
+     "sha256": "0a554d5e63f837a0808ca0c82e5f9d4c2fd00d1963451f380ba456188027e69e",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/cats-fireflies/preview/motion.webp",
+     "bytes": 479224,
+     "sha256": "92119a3726430f6c5cb0b743941605b892e97f43f555fc4b00ee7a58d015635d",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/cats-fireflies/live.json",
+     "bytes": 250675,
+     "sha256": "76a2fdd85b93b043930c3824e5e0811922bc28fdc40733460189a2bafc116730"
+    },
+    "tall": {
+     "path": "wallpapers/cats-fireflies/still-tall.webp",
+     "bytes": 267160,
+     "sha256": "4893fc7cf9759cc179223b0b0b836bf317d834db2ecd8ba951162c49731555b1",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/cats-fireflies/still-wide.webp",
+     "bytes": 315282,
+     "sha256": "3a6df6c35f4b876783af6f66a5f0402df3fb957b267d022086ea23cc79fcd37c",
      "w": 2560,
      "h": 1600
     }

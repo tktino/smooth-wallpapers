@@ -1,0 +1,19 @@
+{
+  "id": "cats-box",
+  "name": "If I Fits",
+  "kind": "live",
+  "category": "socks-and-tiny",
+  "order": 5,
+  "about": "The toy cost a lot. The box was free. Guess what Socks likes.",
+  "added": "2026-12-25",
+  "tags": [
+    "cats",
+    "pets",
+    "box",
+    "funny",
+    "hide and seek"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

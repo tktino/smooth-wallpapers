@@ -23,10 +23,12 @@ One stone of glass, and every color inside it.
 
 Two cats, one home: Socks is up to something, and Tiny sees everything.
 
-| **Christmas by the Fire** | **The Best Seat** |
-| :---: | :---: |
-| <img src="wallpapers/christmas-cats/preview/motion.webp" width="200" alt="Christmas by the Fire"> | <img src="wallpapers/two-cats/preview/motion.webp" width="200" alt="The Best Seat"> |
-| It is night, the fire is warm. Tiny watches the lights. Socks watches the gifts. | Tiny has seen something outside. Socks has seen that this seat is the best one. |
+| **Christmas by the Fire** | **The Best Seat** | **Not My Mug** | **Nap Pile** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/christmas-cats/preview/motion.webp" width="200" alt="Christmas by the Fire"> | <img src="wallpapers/two-cats/preview/motion.webp" width="200" alt="The Best Seat"> | <img src="wallpapers/cats-mug/preview/motion.webp" width="200" alt="Not My Mug"> | <img src="wallpapers/cats-nap/preview/motion.webp" width="200" alt="Nap Pile"> |
+| It is night, the fire is warm. Tiny watches the lights. Socks watches the gifts. | Tiny has seen something outside. Socks has seen that this seat is the best one. | Socks would like to know what happens if. Tiny already knows. | All mischief is over for today. Tiny keeps one eye open, just in case. |
+
+[See all 10](gallery/socks-and-tiny.md)
 
 ### Retro games
 

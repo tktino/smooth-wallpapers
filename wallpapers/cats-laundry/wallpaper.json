@@ -1,0 +1,19 @@
+{
+  "id": "cats-laundry",
+  "name": "The Sock Thief",
+  "kind": "live",
+  "category": "socks-and-tiny",
+  "order": 6,
+  "about": "Every wash, one goes missing. Tiny knows where they are.",
+  "added": "2026-12-25",
+  "tags": [
+    "cats",
+    "pets",
+    "laundry",
+    "socks",
+    "funny"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}
