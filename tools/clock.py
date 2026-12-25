@@ -43,11 +43,12 @@ def judge(pics, fronts, still):
             "stir": round(max([100 * float((np.abs(a - b) > 9).mean()) for a, b in zip(tone, tone[1:])] or [0]), 1)}
 
 
-def look(name):
+def look(name, file="live.json", o=None):
+    """o: a live wallpaper that is not in a file of its own."""
     d = ROOT / name
-    if (d / "live.json").exists():
+    if o or (d / file).exists():
         from smooth_live import Live
-        l = Live(d / "live.json")
+        l = Live(o or d / file)
         times = [l.o["loop"] * i / MOMENTS for i in range(MOMENTS)] if "loop" in l.o else [2.7 * i for i in range(MOMENTS)]
         return judge([l.draw(W, H, t).convert("RGB") for t in times], [l.draw(W, H, t, front=True) for t in times], l.draw(W, H, l.still).convert("RGB"))
     out = []

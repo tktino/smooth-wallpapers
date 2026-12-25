@@ -3,6 +3,9 @@ Its own space is u to the right and v up, with corners about 0.64 from the middl
 import numpy as np
 from kit import hollow, move, pixels, poly
 from paint import BAYER, Sheet, F, V, chance, mix, rgb, spin, step
+import kit
+
+kit.PLAIN.add("the stone is light")                             # day and night change what is around it
 
 _k = np.linspace(0, 1.6, 400)
 UNTONE = lambda c: np.interp(c, _k * (1 + _k / 6) / (1 + _k * 0.62), _k)    # what picture() must be given to show exactly this color

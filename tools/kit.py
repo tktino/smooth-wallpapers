@@ -1,5 +1,85 @@
 """Small helpers for the make.py of a live wallpaper: shapes, moves, soft light, pixel pictures. Units are those of docs/FORMAT.md."""
-import json, math, pathlib, random, re
+import colorsys, os, json, math, pathlib, random, re
+
+
+MOOD = os.environ.get("MOOD", "")                                # "day" or "night": the same picture in the other light, see tools/moods.py
+PLAIN = set()                                                    # not empty: colors that are light, and never change (prism.py)
+OWN = set()                                                      # colors that hue() has already changed
+SKIES = {"night": ((0, (0.006, 0.010, 0.045)), (0.45, (0.012, 0.022, 0.100)), (0.75, (0.030, 0.052, 0.200)), (1, (0.060, 0.085, 0.260))),
+         "day": ((0, (0.050, 0.270, 0.640)), (0.45, (0.200, 0.520, 0.830)), (0.75, (0.560, 0.780, 0.900)), (1, (0.720, 0.850, 0.900)))}
+
+
+def shift(c, mood=None):
+    """A linear color as it looks in the other light."""
+    mood = mood or MOOD
+    l = c[0] * 0.21 + c[1] * 0.72 + c[2] * 0.07
+    if mood == "night":
+        return tuple((v + (l - v) * 0.30) * k + a for v, k, a in zip(c, (0.10, 0.15, 0.36), (0.002, 0.004, 0.014)))
+    return tuple(min(1.0, (v + (l - v) * 0.10) * k + a) for v, k, a in zip(c, (3.4, 3.1, 2.3), (0.05, 0.08, 0.10)))
+
+
+def hue(h):
+    """A plain color, #RRGGBB, for this light."""
+    if not MOOD or h in OWN:
+        return h
+    c = shift([(int(h[i:i + 2], 16) / 255) ** 2.2 for i in (1, 3, 5)])
+    if MOOD == "night":
+        c = [v * k for v, k in zip(c, (2.0, 1.7, 1.35))]           # what is near gets more of the moon
+    out = "#%02X%02X%02X" % tuple(round(255 * max(0, min(1, v)) ** (1 / 2.2)) for v in c)
+    OWN.add(out)
+    return out
+
+
+def plaster(h):
+    """The plain wall over a room, in this light."""
+    r, g, b = (int(h[i:i + 2], 16) / 255 for i in (1, 3, 5))
+    a, s, v = colorsys.rgb_to_hsv(r, g, b)
+    r, g, b = colorsys.hsv_to_rgb(a, s * 0.62, 0.52 + 0.15 * v) if MOOD == "day" else colorsys.hsv_to_rgb((a + (0.66 - a) * 0.5) if s > 0.05 else 0.66, max(s, 0.35), 0.10 + 0.16 * v)
+    out = "#%02X%02X%02X" % tuple(round(255 * v) for v in (r, g, b))
+    OWN.add(out)
+    return out
+
+
+def heaven(places, colors):
+    """The sky behind everything for this light, with a little of what it was."""
+    out = []
+    for p, h in zip(places, colors):
+        if h in OWN:
+            out.append(h)
+            continue
+        q = min(1, p / 0.78)
+        a, b = next((a, b) for a, b in zip(SKIES[MOOD], SKIES[MOOD][1:]) if q <= b[0])
+        t = (q - a[0]) / (b[0] - a[0])
+        was = shift([(int(h[i:i + 2], 16) / 255) ** 2.2 for i in (1, 3, 5)])
+        c = [(x + (y - x) * t) * 0.72 + w * 0.28 for x, y, w in zip(a[1], b[1], was)]
+        out.append("#%02X%02X%02X" % tuple(round(255 * max(0, min(1, v)) ** (1 / 2.2)) for v in c))
+    return out
+
+
+def relight(layers):
+    """Everything that is not a lit picture (those come in the right light already) and does not shine by itself."""
+    out = []
+    for l in layers:
+        l = dict(l)
+        if not PLAIN and "_lit" not in l and "_glow" not in l:
+            for k in ("fill", "stroke"):
+                if k in l:
+                    l[k] = hue(l[k])
+            if isinstance(l.get("colors"), dict):
+                l["colors"] = {a: hue(b) for a, b in l["colors"].items()}
+        if MOOD == "day" and "_glow" in l:
+            if l["_glow"] == "star":
+                continue
+            l["alpha"] = round(l.get("alpha", 1) * (0.30 if l["_glow"] == "halo" else 1), 3)
+        out.append(l)
+    return out
+
+
+def shining(layers, what="lamp"):
+    """Marks layers that make light: fire, stars, windows."""
+    for l in layers:
+        l.setdefault("_glow", what)
+    return layers
 
 
 def n(v):
@@ -323,12 +403,17 @@ def hush(color, to=0.28, soft=0.14, much=0.96, bands=9):
 
 def write(file, layers, ground, places, loop, fps=30, clock=1.0, still=0.0, calm=None):
     """The clock stands before everything (1.0), so that nothing can cover the time. calm: the arguments of hush()."""
-    layers = looped(layers, loop)
+    if MOOD:
+        file, layers, ground = pathlib.Path(file).with_name(f"live-{MOOD}.json"), relight(layers), heaven(places, ground)
+        if MOOD == "night" and not any(l.get("_glow") == "star" for l in layers) and not OWN & set(ground):
+            layers = stars(110, 8, 0.6) + layers
+        calm = (hue(calm[0]), *calm[1:]) if calm else calm
+    layers = [{k: v for k, v in l.items() if k[0] != "_"} for l in looped(layers, loop)]
     layers += hush(*calm, bands=max(2, min(9, 64 - len(layers)))) if calm else []
     o = {"format": 1, "loop": loop, "fps": fps, "clock": clock, "still": still % loop, "ground": {"colors": ground, "at": places}, "layers": layers}
     text = json.dumps(o, separators=(",", ":")) + "\n"
-    print(f"{pathlib.Path(file).resolve().parent.name}: {len(layers)} layers, {len(text) // 1024} KB, {loop} s" + (" - TOO BIG, 256 KB at most" if len(text) > 256 * 1024 else ""))
-    pathlib.Path(file).with_name("live.json").write_text(text)
+    print(f"{pathlib.Path(file).resolve().parent.name}{MOOD and ' ' + MOOD}: {len(layers)} layers, {len(text) // 1024} KB, {loop} s" + (" - TOO BIG, 256 KB at most" if len(text) > 256 * 1024 else ""))
+    pathlib.Path(file).with_name(f"live-{MOOD}.json" if MOOD else "live.json").write_text(text)
 
 
 # ---- Things many pictures need
@@ -397,7 +482,7 @@ def leaf(x, y, long, wide, turn):
 
 
 def stars(count=110, seed=1, until=0.7, colors=("#FFFFFF", "#C9D8FF", "#FFE9B8"), cell=1.5):
-    return [{"kind": "scatter", "seed": seed, "count": count, "cell": cell, "colors": list(colors), "every": [3, 8], "glow": [0.1, 1], "between": [0, until]}]
+    return [{"kind": "scatter", "_glow": "star", "seed": seed, "count": count, "cell": cell, "colors": list(colors), "every": [3, 8], "glow": [0.1, 1], "between": [0, until]}]
 
 
 def sun(at, r, c, light, far=3.0, depth=0.02, off=(0, 0)):

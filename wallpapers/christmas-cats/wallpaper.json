@@ -1,0 +1,21 @@
+{
+  "id": "christmas-cats",
+  "name": "Christmas by the Fire",
+  "kind": "live",
+  "category": "socks-and-tiny",
+  "order": 1,
+  "about": "It is night, the fire is warm. Tiny watches the lights. Socks watches the gifts.",
+  "added": "2026-12-25",
+  "tags": [
+    "christmas",
+    "cats",
+    "fireplace",
+    "tree",
+    "gifts",
+    "cozy"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night",
+  "one light": true
+}

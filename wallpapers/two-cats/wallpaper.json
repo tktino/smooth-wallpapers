@@ -1,0 +1,18 @@
+{
+  "id": "two-cats",
+  "name": "The Best Seat",
+  "kind": "live",
+  "category": "socks-and-tiny",
+  "order": 2,
+  "about": "Tiny has seen something outside. Socks has seen that this seat is the best one.",
+  "added": "2026-12-25",
+  "tags": [
+    "cats",
+    "pets",
+    "window",
+    "cozy"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

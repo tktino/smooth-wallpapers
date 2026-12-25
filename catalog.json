@@ -9,6 +9,11 @@
    "about": "One stone of glass, and every color inside it"
   },
   {
+   "id": "socks-and-tiny",
+   "name": "Socks and Tiny",
+   "about": "Two cats, one home: Socks is up to something, and Tiny sees everything"
+  },
+  {
    "id": "retro-games",
    "name": "Retro games",
    "about": "Games that never existed, in pixels and neon"
@@ -110,6 +115,83 @@
   }
  ],
  "wallpapers": [
+  {
+   "id": "christmas-cats",
+   "name": "Christmas by the Fire",
+   "kind": "live",
+   "category": "socks-and-tiny",
+   "about": "It is night, the fire is warm. Tiny watches the lights. Socks watches the gifts.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "christmas",
+    "cats",
+    "fireplace",
+    "tree",
+    "gifts",
+    "cozy"
+   ],
+   "needs": 1,
+   "colors": [
+    "#692B2A",
+    "#905232",
+    "#343C24",
+    "#BE9680"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/christmas-cats/preview/thumb.webp",
+     "bytes": 10502,
+     "sha256": "eb04e4be2549b14aa6652e058e91e24caec87ba14552759b34642ca8f84590e5",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/christmas-cats/preview/tall.webp",
+     "bytes": 48464,
+     "sha256": "2022dd9d255dbd989c8069b93c86341b606b4765de6e1847be9096bc00e84e83",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/christmas-cats/preview/wide.webp",
+     "bytes": 60912,
+     "sha256": "d4bf77c6f16658649292f6dd6aea8c796ad6f6df498e9b44e1b81bb0922d19ac",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/christmas-cats/preview/motion.webp",
+     "bytes": 574096,
+     "sha256": "3d9fbd1614c0d0eaa06ec58b0d3c25474eb3099760fcdf301bc8886df952f03f",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/christmas-cats/live.json",
+     "bytes": 235869,
+     "sha256": "0fc2bd8988603eb90bd7fbef65849ae449fa17945010056081778a984b9dc36c"
+    },
+    "tall": {
+     "path": "wallpapers/christmas-cats/still-tall.webp",
+     "bytes": 288316,
+     "sha256": "c8c085dbeabb8f5d5f627c0330f628b68c9a1b5b9406605007de3531f8a55808",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/christmas-cats/still-wide.webp",
+     "bytes": 385470,
+     "sha256": "f112b2fa329bbe54867afc1515a923dd1dabdc14bac621b648b746d7d139ce5c",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
   {
    "id": "prism-light",
    "name": "First Light",
@@ -254,6 +336,81 @@
      "path": "wallpapers/prism-dunes/still-wide.webp",
      "bytes": 230630,
      "sha256": "922fda42973e64aa6b976a56f406e565c69bc6662be7a6af3a877bb50934a557",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "two-cats",
+   "name": "The Best Seat",
+   "kind": "live",
+   "category": "socks-and-tiny",
+   "about": "Tiny has seen something outside. Socks has seen that this seat is the best one.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "cats",
+    "pets",
+    "window",
+    "cozy"
+   ],
+   "needs": 1,
+   "colors": [
+    "#62728E",
+    "#774839",
+    "#252131",
+    "#B09E9A"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/two-cats/preview/thumb.webp",
+     "bytes": 8766,
+     "sha256": "1b3916d973f7ebfac8faeb1d9031757202f8a0b4f8a50af8a30b05ae4bb3c00b",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/two-cats/preview/tall.webp",
+     "bytes": 39230,
+     "sha256": "f91a26de3ad7bb894fe57d37070c0a81f52821b2f1fb7e4c79ae1fcd26e6b7e0",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/two-cats/preview/wide.webp",
+     "bytes": 50966,
+     "sha256": "0b9d6299fb37313b98beee17e4c09888db89c6a58862bb4f7d37c6ca4fac1f02",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/two-cats/preview/motion.webp",
+     "bytes": 323624,
+     "sha256": "d01ac5a6036172da9d92e5588af6faf45af0fec4b069192c4964c1cc4ea070c3",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/two-cats/live.json",
+     "bytes": 226579,
+     "sha256": "7c3da0b84d20b51a79f6d1ea669a00392cfa8b03e808228ecd7da8e377e82aba"
+    },
+    "tall": {
+     "path": "wallpapers/two-cats/still-tall.webp",
+     "bytes": 236356,
+     "sha256": "e5e670cb441eb002bb00cb771bfb112634b3926cb85b691fbdda4b5291ee1f35",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/two-cats/still-wide.webp",
+     "bytes": 316224,
+     "sha256": "06464afe70ee8b505085f3f0210f29eb771f820938259633d937988558f59873",
      "w": 2560,
      "h": 1600
     }

@@ -5,6 +5,7 @@ Metres; x to the right, y up, z to the viewer. Colors inside are linear, 0 to 1.
 import math
 import numpy as np
 from PIL import Image
+import kit
 from kit import pixels
 
 F = np.float32
@@ -111,6 +112,12 @@ class Scene:
         self.parts, self.surface, self.boxes, self.sky, self.lamps, self.water, self.steps, self.ripple = parts, surface, boxes, sky, lamps, water, steps, ripple
         self.airy = airy                                         # materials that throw no shadow: flags, strings
         self.sun = V(*sun) / np.linalg.norm(sun)
+        if kit.MOOD == "night":                                  # the moon stands where the sun was
+            warm, bright, cool, dim, deep = "#B4CCFF", 0.62, "#4460CC", 0.40, "#04102C"
+            self.sky = nightly(sky)
+        elif kit.MOOD == "day":
+            warm, bright, cool, dim, deep = "#FFF0D2", max(bright, 1.25), "#A6C8F4", 0.85, "#1C5A86"
+            self.sky, self.lamps = nightly(sky), [(a, c, r * 0.35) for a, c, r in lamps]
         self.warm, self.cool, self.deep = rgb(warm) * bright, rgb(cool) * dim, rgb(deep)
 
     def dist(self, p, solid=False):
@@ -208,6 +215,11 @@ class Scene:
         """wide x high pixels. scale: pixels a metre at the distance of `to`, which stands at the share `still` of the
         picture. Upright lines stay upright. back(o, d) may give (color, cover) for what is far away.
         Returns colors for the eye, cover and the share of water."""
+        global LIT
+        LIT = True
+        if back and kit.MOOD:
+            plain = back
+            back = lambda o, d: moody(*plain(o, d))
         s, eye, to = sharp, V(*eye), V(*to)
         x, y = np.meshgrid((np.arange(wide * s) + 0.5) / s - wide * still[0], high * still[1] - (np.arange(high * s) + 0.5) / s)
         fw = to - eye
@@ -248,6 +260,24 @@ class Scene:
         part = lambda v: v.reshape(high, s, wide, s, -1)
         cover = part(a).mean((1, 3))
         return part(c * a[:, None]).mean((1, 3)) / np.maximum(cover, 1e-6), cover[..., 0], part(wet.astype(F)).mean((1, 3))[..., 0]
+
+
+LIT = False                                                      # has a Scene been drawn? Then the sheets have their light from it
+
+
+def nightly(sky):
+    """A sky for kit.MOOD, with a little of the one that was asked for."""
+    at, cs = [a for a, _ in kit.SKIES[kit.MOOD]], np.array([c for _, c in kit.SKIES[kit.MOOD]], F)
+    return lambda d: np.stack([np.interp(1 - np.clip(d[:, 1], 0, 1), at, cs[:, k]) for k in range(3)], 1).astype(F) * 0.75 + moody(sky(d), None)[0] * 0.25
+
+
+def moody(c, on):
+    """What is far away in the light of kit.MOOD. Lights stay as bright as they are at night."""
+    c = np.asarray(c, F)
+    l = (c * V(0.21, 0.72, 0.07)).sum(-1, keepdims=True)
+    if kit.MOOD == "night":
+        return (c + (l - c) * 0.30) * V(0.10, 0.15, 0.36) + V(0.002, 0.004, 0.014), on
+    return np.minimum((c + (l - c) * 0.10) * V(3.4, 3.1, 2.3) + V(0.05, 0.08, 0.10), 1.6), on
 
 
 def fade(stops):
@@ -292,11 +322,12 @@ class Sheet:
                 wide = max(map(len, part))
                 used = set("".join(part)) - {"."}
                 out.append(pixels([r.ljust(wide, ".") for r in part], {k: v for k, v in self.ink.items() if k in used}, cell, depth, at, (off[0] + (a + left - w * hold[0]) * cell, off[1] + (b + full[0] - h * hold[1]) * cell), (0, 0), **more))
-        return out
+        return kit.shining(out, "lit") if LIT else out
 
     def tile(self, rows, cell, depth, at, off=(0, 0), hold=(0.5, 0.5), **more):
         used = set("".join(rows)) - {"."}
-        return [pixels(rows, {k: v for k, v in self.ink.items() if k in used}, cell, depth, at, off, hold, tile=True, **more)]
+        out = [pixels(rows, {k: v for k, v in self.ink.items() if k in used}, cell, depth, at, off, hold, tile=True, **more)]
+        return kit.shining(out, "lit") if LIT else out
 
 
 # ---- Light that lives: flames and the soft shine around them, in the same pixels as the picture
@@ -318,7 +349,7 @@ def burning(at, off, cell, size=1.0, phase=0.0, depth=0.7, every=1.0):
     """A flame of four pictures; off is its foot."""
     from kit import frames
     pics = [tongue(l, t * size, 5.0 * size ** 0.8, h=round(22 * size) + 1) for l, t in ((0, 19), (0.8, 17), (0.2, 21), (-0.8, 18))]
-    return frames(pics, {"r": "#E8622A", "o": "#FF9A32", "y": "#FFD25A", "w": "#FFF6D2"}, cell, every, depth, at, off, (0.5, 1), phase=phase)
+    return frames(pics, {"r": "#E8622A", "o": "#FF9A32", "y": "#FFD25A", "w": "#FFF6D2"}, cell, every, depth, at, off, (0.5, 1), phase=phase, _glow="fire")
 
 
 def halo(at, places, color="#FFB45A", most=0.32, alpha=(0.7, 1, 0.78, 0.95, 0.7), every=3, depth=0.29, cell=3.0, levels=5):
@@ -337,7 +368,7 @@ def halo(at, places, color="#FFB45A", most=0.32, alpha=(0.7, 1, 0.78, 0.95, 0.7)
         if len(ys):
             part = on[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
             out.append(pixels(["".join("x" if c else "." for c in r) for r in part], {"x": color}, cell, depth, at, (x0 + xs.min() * cell, y0 + ys.min() * cell), (0, 0), alpha=round(most / levels * 1.4, 3), moves=[move("alpha", every, *alpha)]))
-    return out
+    return kit.shining(out, "halo")
 
 
 def town(far=60.0, tall=(3, 9), wide=5.0, wall="#2A2A58", lit="#FFC56E", share=0.35, dome=0.25, mist="#4A4478", seed=0.0):
