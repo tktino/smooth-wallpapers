@@ -1,0 +1,84 @@
+# The format, version 1
+
+What Smooth Launcher and this repository have agreed on. `tools/build.py` writes and checks all of it.
+
+## catalog.json
+
+| Field | What it says |
+| --- | --- |
+| `format` | 1. A launcher that does not know the number leaves the list alone and keeps what it has. |
+| `home` | What every `path` is added to. For people and other tools: the launcher has this address built in and does not follow another. |
+| `updated` | The day the newest wallpaper was added |
+| `wallpapers` | Newest first |
+
+One wallpaper:
+
+| Field | What it says |
+| --- | --- |
+| `id` | Its folder. Never changes, because devices remember it. |
+| `name`, `about`, `by`, `license`, `added`, `tags` | For people |
+| `kind` | `live`, `picture` or `scene` |
+| `needs` | The version of the format it needs. A launcher leaves out what is too new for it, and any kind it does not know. |
+| `builtin` | The launcher ships this one under this name, so nothing has to be downloaded |
+| `colors` | Four main colors, for a tile whose picture is still on its way |
+| `preview` | `thumb`, `tall`, `wide`, and `motion` for live ones |
+| `files` | The wallpaper itself: `live`, `tall`, `wide`, `depthTall`, `depthWide` |
+| `lights` | Only scenes: the pictures by time of day, `at` 0 first light, 1 day, 2 evening, 3 night |
+| `peak` | Only scenes: where the top of the subject is, as a share of width and height, in `tall` and `wide` |
+
+A file is `{"path", "bytes", "sha256"}`, and `w` and `h` for a picture.
+
+## Depth maps
+
+Gray, any size, stretched over the picture. Black is far, white is near. 96 × 96 is enough for soft shapes; use up to 448 on the long side for sharp edges.
+
+## live.json
+
+A live wallpaper is a pure function of time: the same file, window and second always give the same picture. It fills any window by itself, so one file does for phones, tablets and foldables.
+
+**Units.** The short side of the window is 360 units. Pixels, paths and speeds are in units. Places (`at`) are shares of the window, 0 to 1.
+
+| Field | What it says |
+| --- | --- |
+| `format` | 1 |
+| `fps` | How often it has to be drawn, 5 to 60. Lower is kinder to the battery. |
+| `clock` | How deep the clock stands. Layers with a greater `depth` are drawn in front of it. |
+| `still` | The second that makes the best picture: for previews, less motion and battery saving |
+| `ground` | `colors` from top to bottom, and `at`, where each one is |
+| `layers` | Drawn in order, 64 at most |
+
+Every layer may have `depth` (0 far to 1 near, 0 if left out), `alpha` and `moves`.
+
+**`pixels`**: a small bitmap.
+`rows` are lines of text, one letter for each pixel; `colors` gives each letter its color, and letters without one are clear. `cell` is the width of a pixel. `at` and `off` (units) place it, `hold` is the point of it that goes there (`[0.5, 1]` is the middle of its lower edge). `tile` repeats it across the window.
+
+**`path`**: a vector shape.
+`d` is an SVG path in units with capital M L H V C Q Z only. `fill`, `stroke` and `width` paint it, `at` and `off` place its zero point. `tile` is a number: repeat it every so many units.
+
+**`fall`**: snow, confetti, leaves.
+`count` things for a window of 360 × 780 units, more in a larger one. `sprites` take turns, each with `rows` and `colors`. `speed` is units a second downward. `sway` is how far they swing and `swing` how many seconds that takes. `drift` is wind, in units a second. `snap` moves them from pixel to pixel instead of smoothly.
+
+**`scatter`**: stars, lights in windows.
+`count` as above, one pixel each. `colors` are picked from. `every` is how long one twinkle takes, `glow` its lowest and highest alpha, `between` the part of the height they are in.
+
+**`burst`**: fireworks.
+Every `every` seconds, shifted by `phase`, a spark climbs for `rise` seconds from `from` units below, then `sparks` fly out to `reach` over `life` seconds and sink by `fall`. `wander` moves each one a little. `colors` take turns, `tip` is the color of fresh sparks.
+
+**`moves`** change a layer over time: `what` is `x`, `y`, `scale`, `turn` (degrees) or `alpha`. It runs through `keys`, pairs of time (0 to 1) and value, once `every` seconds, shifted by `phase`. `ease` is `smooth`, `line` or `step`. Moves that change the same thing add up; `scale` and `alpha` multiply.
+
+**Chance.** Where things are scattered has to be the same everywhere, so it comes from this, in 32 bit whole numbers that wrap around (`>>>` fills with zeros):
+
+```
+h = seed * 374761393 + i * 668265263 + k * 1274126177
+h = (h ^ (h >>> 13)) * 1274126177
+h = h ^ (h >>> 16)
+chance = (h & 0xFFFFFF) / 16777216
+```
+
+`i` is the number of the thing and `k` the number of the question asked about it. [`tools/smooth_live.py`](../tools/smooth_live.py) is the reference: when in doubt, what it draws is right.
+
+**Limits.** 256 KB, 64 layers, sprites up to 256 × 256, and 800 moving dots in all.
+
+## Changing the format
+
+New fields and kinds get a new number in `needs`, so launchers that are already out there leave those wallpapers out and keep working. A field never changes its meaning.

@@ -1,0 +1,43 @@
+{
+  "id": "wave",
+  "name": "Wave",
+  "kind": "scene",
+  "order": 4,
+  "builtin": "Wave",
+  "about": "One long wave of color, by day and by night.",
+  "added": "2026-12-24",
+  "tags": [
+    "abstract",
+    "day and night"
+  ],
+  "lights": [
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp",
+      "frontTall": "front-tall-1.webp",
+      "frontWide": "front-wide-1.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp",
+      "frontTall": "front-tall-3.webp",
+      "frontWide": "front-wide-3.webp"
+    }
+  ],
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "peak": {
+    "tall": [
+      0.5,
+      0.2831
+    ],
+    "wide": [
+      0.36,
+      0.2743
+    ]
+  },
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

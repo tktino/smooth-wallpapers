@@ -1,0 +1,197 @@
+#!/usr/bin/env python3
+"""Makes the quick grabs, checks every wallpaper and writes catalog.json.
+
+  python3 tools/build.py            make everything that is missing or out of date
+  python3 tools/build.py --all      make everything again
+  python3 tools/build.py --check    change nothing, fail when something is wrong (CI runs this)
+"""
+import hashlib, json, math, pathlib, re, sys
+from PIL import Image
+from smooth_live import Live, outline
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+HOME = "https://raw.githubusercontent.com/tktino/smooth-wallpapers/main/"
+FORMAT = 1
+THUMB, TALL, WIDE, MOTION = (216, 468), (540, 1170), (880, 560), (270, 585)
+HIFI_TALL, HIFI_WIDE = (1440, 3120), (2560, 1600)
+KINDS = {"scene", "picture", "live"}
+MOST = {"live": 256 * 1024, "image": 8 * 1024 * 1024, "thumb": 24 * 1024, "preview": 160 * 1024}
+wrong = []
+
+
+def need(ok, why):
+    if not ok:
+        wrong.append(why)
+    return ok
+
+
+# ---- Checking a live file. The launcher refuses what does not pass here.
+HEX = re.compile(r"#[0-9A-Fa-f]{6}$")
+FIELDS = {  # what each kind has to have, and what it may have
+    "pixels": ({"rows", "colors", "cell"}, {"at", "off", "hold", "tile"}),
+    "path": ({"d"}, {"fill", "stroke", "width", "at", "off", "tile"}),
+    "fall": ({"count", "sprites", "cell", "speed"}, {"seed", "sway", "swing", "drift", "snap"}),
+    "scatter": ({"count", "cell", "colors", "every"}, {"seed", "glow", "between"}),
+    "burst": ({"every", "rise", "from", "life", "sparks", "reach", "cell", "colors"}, {"seed", "at", "off", "phase", "fall", "wander", "tip"}),
+}
+
+
+def check_live(name, o):
+    need(o.get("format") == FORMAT, f"{name}: format has to be {FORMAT}")
+    need(5 <= o.get("fps", 0) <= 60, f"{name}: fps has to be 5 to 60")
+    need(0 <= o.get("clock", .5) <= 1, f"{name}: clock has to be 0 to 1")
+    g = o["ground"]
+    need(g["colors"] and all(HEX.match(c) for c in g["colors"]), f"{name}: ground colors")
+    need(len(g.get("at", g["colors"])) == len(g["colors"]), f"{name}: ground has as many places as colors")
+    need(0 < len(o["layers"]) <= 64, f"{name}: 1 to 64 layers")
+    dots = 0
+    for i, n in enumerate(o["layers"]):
+        w = f"{name}: layer {i} ({n.get('kind')})"
+        if not need(n.get("kind") in FIELDS, f"{w}: no such kind"):
+            continue
+        must, may = FIELDS[n["kind"]]
+        need(must <= n.keys(), f"{w}: needs {sorted(must - n.keys())}")
+        extra = n.keys() - must - may - {"kind", "depth", "alpha", "moves"}
+        need(not extra, f"{w}: does not know {sorted(extra)}")
+        need(0 <= n.get("depth", 0) <= 1, f"{w}: depth has to be 0 to 1")
+        need(n.get("cell", 1) >= 1, f"{w}: cell has to be 1 or more")
+        for s in [n] if n["kind"] == "pixels" else n.get("sprites", []):
+            need(1 <= len(s["rows"]) <= 256 and all(len(r) <= 256 for r in s["rows"]), f"{w}: a sprite is at most 256 by 256")
+            need(all(HEX.match(c) for c in s["colors"].values()), f"{w}: colors are #RRGGBB")
+        if isinstance(n.get("colors"), list):
+            need(n["colors"] and all(HEX.match(c) for c in n["colors"]), f"{w}: colors are #RRGGBB")
+        for k in ("fill", "stroke", "tip"):
+            need(k not in n or HEX.match(n[k]), f"{w}: {k} is #RRGGBB")
+        if n["kind"] == "path":
+            need(not re.search(r"[a-zABD-GI-KN-PR-UW-Y]", n["d"]), f"{w}: only M L H V C Q Z, in capitals")
+            need(outline(n["d"]), f"{w}: draws nothing")
+        dots += n.get("count", 0) + n.get("sparks", 0) * 3
+        for m in n.get("moves", []):
+            k = m["keys"]
+            need(m["what"] in ("x", "y", "scale", "turn", "alpha") and m["every"] > 0, f"{w}: a move")
+            need(m.get("ease", "smooth") in ("smooth", "line", "step"), f"{w}: ease")
+            need(k[0][0] == 0 and k[-1][0] == 1 and all(a[0] < b[0] for a, b in zip(k, k[1:])), f"{w}: keys run from 0 to 1")
+    need(dots <= 800, f"{name}: {dots} moving dots, 800 at most, for the battery")
+
+
+# ---- Making pictures
+def save(im, path, quality=82):
+    im.convert("RGB").save(path, "WEBP", quality=quality, method=6)
+    print("made", path.relative_to(ROOT))
+
+
+def fit(im, size):
+    """Fills the size, cut evenly on all sides."""
+    k = max(size[0] / im.width, size[1] / im.height)
+    im = im.resize((math.ceil(im.width * k), math.ceil(im.height * k)), Image.LANCZOS)
+    x, y = (im.width - size[0]) // 2, (im.height - size[1]) // 2
+    return im.crop((x, y, x + size[0], y + size[1]))
+
+
+def motion(live, path, start, seconds=6, fps=15):
+    frames = [live.draw(*MOTION, start + i / fps).convert("RGB") for i in range(seconds * fps)]
+    frames[0].save(path, "WEBP", save_all=True, append_images=frames[1:], duration=round(1000 / fps), loop=0, quality=60, method=4)
+    print("made", path.relative_to(ROOT))
+
+
+def make(d, o, again):
+    pre = d / "preview"
+    pre.mkdir(exist_ok=True)
+    if o["kind"] == "live":
+        src = d / "live.json"
+        jobs = {pre / "thumb.webp": (THUMB, 78), pre / "tall.webp": (TALL, 82), pre / "wide.webp": (WIDE, 82), d / "still-tall.webp": (HIFI_TALL, 92), d / "still-wide.webp": (HIFI_WIDE, 92)}
+        old = lambda p: again or not p.exists() or p.stat().st_mtime < src.stat().st_mtime
+        live = Live(src)
+        for p, (size, q) in jobs.items():
+            if old(p):
+                save(live.draw(*size, live.still), p, q)
+        if old(pre / "motion.webp"):
+            motion(live, pre / "motion.webp", o.get("motionFrom", live.still))
+    else:
+        if o["kind"] == "scene":
+            day = next((x for x in o["lights"] if x["at"] == 1), o["lights"][0])
+        else:
+            day = o
+        for name, src, size, q in (("thumb", "tall", THUMB, 78), ("tall", "tall", TALL, 82), ("wide", "wide", WIDE, 82)):
+            p = pre / f"{name}.webp"
+            if src in day and (again or not p.exists()):
+                save(fit(Image.open(d / day[src]), size), p, q)
+
+
+# ---- The catalog
+def entry(path, kind):
+    if not need(path.exists(), f"{path.relative_to(ROOT)} is missing"):
+        return None
+    b = path.read_bytes()
+    need(len(b) <= MOST[kind], f"{path.relative_to(ROOT)} is {len(b)} bytes, {MOST[kind]} at most")
+    e = {"path": path.relative_to(ROOT).as_posix(), "bytes": len(b), "sha256": hashlib.sha256(b).hexdigest()}
+    if path.suffix != ".json":
+        with Image.open(path) as im:
+            e["w"], e["h"] = im.size
+    return e
+
+
+def colors(path):
+    """Four main colors, for a tile that has not loaded yet."""
+    q = Image.open(path).convert("RGB").quantize(4, kmeans=2)
+    p = q.getpalette()
+    return ["#%02X%02X%02X" % tuple(p[i * 3:i * 3 + 3]) for _, i in sorted(q.getcolors(), reverse=True)]
+
+
+def describe(d, o):
+    w = o["id"]
+    need(w == d.name and re.fullmatch(r"[a-z0-9][a-z0-9-]{0,39}", w), f"{d.name}: id is the name of its folder, a-z 0-9 -")
+    need(o["kind"] in KINDS, f"{w}: kind is one of {sorted(KINDS)}")
+    need(0 < len(o["name"]) <= 24, f"{w}: a name of at most 24 letters")
+    for k in ("by", "license", "added", "about"):
+        need(o.get(k), f"{w}: {k} is missing")
+    x = {k: o[k] for k in ("id", "name", "kind", "about", "by", "license", "added", "tags") if k in o}
+    x["needs"] = o.get("needs", 1)
+    if "builtin" in o:
+        x["builtin"] = o["builtin"]
+    x["colors"] = colors(d / "preview/thumb.webp") if (d / "preview/thumb.webp").exists() else []
+    x["preview"] = {"thumb": entry(d / "preview/thumb.webp", "thumb"), "tall": entry(d / "preview/tall.webp", "preview")}
+    if (d / "preview/wide.webp").exists():
+        x["preview"]["wide"] = entry(d / "preview/wide.webp", "preview")
+    if o["kind"] == "live":
+        live = json.loads((d / "live.json").read_text())
+        check_live(w, live)
+        x["preview"]["motion"] = entry(d / "preview/motion.webp", "image")
+        x["files"] = {"live": entry(d / "live.json", "live"), "tall": entry(d / "still-tall.webp", "image"), "wide": entry(d / "still-wide.webp", "image")}
+    elif o["kind"] == "picture":
+        x["files"] = {k: entry(d / o[k], "image") for k in ("tall", "wide", "depthTall", "depthWide") if k in o}
+        need("tall" in x["files"], f"{w}: a picture needs tall")
+    else:
+        x["lights"] = [{"at": l["at"], **{k: entry(d / l[k], "image") for k in ("tall", "wide", "frontTall", "frontWide") if k in l}} for l in o["lights"]]
+        x["files"] = {k: entry(d / o[k], "image") for k in ("depthTall", "depthWide") if k in o}
+        x["peak"] = o["peak"]
+    return x
+
+
+def main():
+    check, again = "--check" in sys.argv, "--all" in sys.argv
+    all_ = []
+    for f in sorted(ROOT.glob("wallpapers/*/wallpaper.json")):
+        o = json.loads(f.read_text())
+        if not check:
+            make(f.parent, o, again)
+        all_.append((o.get("order", 100), describe(f.parent, o)))
+    # Newest first. Among those of one day, the order they ask for.
+    walls = [x for _, x in sorted(sorted(all_, key=lambda p: (p[0], p[1]["id"])), key=lambda p: p[1]["added"], reverse=True)]
+    text = json.dumps({"format": FORMAT, "home": HOME, "updated": max(x["added"] for x in walls), "wallpapers": walls}, indent=1) + "\n"
+    cat = ROOT / "catalog.json"
+    if check:
+        # Colors are read from pictures and may differ by a hair between versions of Pillow.
+        plain = lambda s: [{k: v for k, v in x.items() if k != "colors"} for x in json.loads(s)["wallpapers"]]
+        need(cat.exists() and plain(cat.read_text()) == plain(text), "catalog.json is out of date: run python3 tools/build.py")
+    elif not wrong:
+        cat.write_text(text)
+    for w in wrong:
+        print("WRONG", w)
+    if wrong:
+        sys.exit(1)
+    print(f"{len(walls)} wallpapers, all fine")
+
+
+if __name__ == "__main__":
+    main()

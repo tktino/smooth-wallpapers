@@ -1,0 +1,16 @@
+{
+  "id": "snowfall",
+  "name": "Snowfall",
+  "kind": "live",
+  "order": 2,
+  "about": "Bitmap snow on gray. The near flakes fall in front of the clock, the far ones behind it.",
+  "added": "2026-12-24",
+  "tags": [
+    "live",
+    "pixel",
+    "winter",
+    "gray"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

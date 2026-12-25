@@ -1,0 +1,617 @@
+{
+ "format": 1,
+ "home": "https://raw.githubusercontent.com/tktino/smooth-wallpapers/main/",
+ "updated": "2026-12-24",
+ "wallpapers": [
+  {
+   "id": "2027",
+   "name": "2027",
+   "kind": "live",
+   "about": "The old year drops out, the new one falls into place. Pixel numbers and fireworks over a smooth night.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "live",
+    "pixel",
+    "vector",
+    "new year"
+   ],
+   "needs": 1,
+   "colors": [
+    "#3A2960",
+    "#211B4D",
+    "#111237",
+    "#F0C28A"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/2027/preview/thumb.webp",
+     "bytes": 7842,
+     "sha256": "a6b031c8a2fd0930e98da53ca1584d29ff00382964ab23b4aa1a840cf88f1e79",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/2027/preview/tall.webp",
+     "bytes": 21648,
+     "sha256": "19921e903ca58b1bf56f001e2b2ce2595017215bdcf6627b7a653e4da7f4bab9",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/2027/preview/wide.webp",
+     "bytes": 20446,
+     "sha256": "d1627c14bd67feb2398d83faa2ab1e81f12a91cee34cd5f389db71ea6370d2af",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/2027/preview/motion.webp",
+     "bytes": 449126,
+     "sha256": "dee8fa9baf986a795501bf851cc4448d37bb874c0c9de160325ea143b4f807be",
+     "w": 270,
+     "h": 585
+    }
+   },
+   "files": {
+    "live": {
+     "path": "wallpapers/2027/live.json",
+     "bytes": 6350,
+     "sha256": "ba8f59d5712ca4c9f4b3abb0630d8810c0072d8450954a2ac276faf5cf77e398"
+    },
+    "tall": {
+     "path": "wallpapers/2027/still-tall.webp",
+     "bytes": 73884,
+     "sha256": "e1ec2b68b2050e0a1029885fd0c20f2257013b90c537f6c47facfb10d77f51f6",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/2027/still-wide.webp",
+     "bytes": 69864,
+     "sha256": "4423d3d9a8d213920a26f9c5bf513d0f6a17a8ff09bc30b839cebf298c4896fd",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "snowfall",
+   "name": "Snowfall",
+   "kind": "live",
+   "about": "Bitmap snow on gray. The near flakes fall in front of the clock, the far ones behind it.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "live",
+    "pixel",
+    "winter",
+    "gray"
+   ],
+   "needs": 1,
+   "colors": [
+    "#52575E",
+    "#61676E",
+    "#838992",
+    "#C0C5CD"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/snowfall/preview/thumb.webp",
+     "bytes": 4468,
+     "sha256": "fe92f82eab1b133c7d90df2d9ec1f533bd65c18ee13a553ba323aaa806bdc35a",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/snowfall/preview/tall.webp",
+     "bytes": 12530,
+     "sha256": "bd5d25d83cd4f4579aba4ef3e6ece05abb90e61a33cb837d88433a69b1fd35e3",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/snowfall/preview/wide.webp",
+     "bytes": 12442,
+     "sha256": "1ded71c02e8761baa5794c9d9e69f3efa080b4e9c62804b18ec86d814ec37491",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/snowfall/preview/motion.webp",
+     "bytes": 363482,
+     "sha256": "e12d268b369f523c7d90f46da43fc1e504e13994a9fe77a3f15c705edadaafcc",
+     "w": 270,
+     "h": 585
+    }
+   },
+   "files": {
+    "live": {
+     "path": "wallpapers/snowfall/live.json",
+     "bytes": 10621,
+     "sha256": "0833be2152b0abbad49b528e1d1f8c9d1ae30839b2026787d979e4cd8cb7ef05"
+    },
+    "tall": {
+     "path": "wallpapers/snowfall/still-tall.webp",
+     "bytes": 28106,
+     "sha256": "faabed340f9b26e1d8b489cd3890a7c6660034e8e2e6bf789789569e8c788a59",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/snowfall/still-wide.webp",
+     "bytes": 34738,
+     "sha256": "aa6de0b94f2187086ada0234ccef0b094ac387593bff88a439bbb156eb17f8ea",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "ridge",
+   "name": "Ridge",
+   "kind": "scene",
+   "about": "A mountain by a lake, from first light to a night of stars.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "mountain",
+    "day and night"
+   ],
+   "needs": 1,
+   "builtin": "Ridge",
+   "colors": [
+    "#9FB1BF",
+    "#589BD1",
+    "#4C7694",
+    "#CFD7E0"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/ridge/preview/thumb.webp",
+     "bytes": 10554,
+     "sha256": "e7e060d5dbbc6ed399d3449f21c5cab1cf47b0a5f0fca7933a5ebc9356aa2a2b",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/ridge/preview/tall.webp",
+     "bytes": 52296,
+     "sha256": "7440d74d0b7723c62bda915c8d091d77a8b54182963731e1fe09e03c5194b3ea",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/ridge/preview/wide.webp",
+     "bytes": 33308,
+     "sha256": "100ac939a64a27d96027a5a1e111448c438a62dc872e463850edd597a8df6218",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/ridge/tall-0.webp",
+      "bytes": 144542,
+      "sha256": "1b424e804e5292b9abf8ddae5b24a79ff8ecae9ced4d38dcaf2e3da952a41bf2",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/ridge/wide-0.webp",
+      "bytes": 87636,
+      "sha256": "247e2d8dfa1c25190b88e338fccd23ad91a31be9815387b99a2572616c4c5006",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/ridge/front-tall-0.webp",
+      "bytes": 62354,
+      "sha256": "992b60850d93d775968d5454ec58f5a9ae60282e35a1cd3de25ad28cc29e4eed",
+      "w": 1082,
+      "h": 1238
+     },
+     "frontWide": {
+      "path": "wallpapers/ridge/front-wide-0.webp",
+      "bytes": 45648,
+      "sha256": "1625ee02998ef22084e413cc7260115165ded798b6adcdf83e43ac758f9cbd19",
+      "w": 2200,
+      "h": 811
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/ridge/tall-1.webp",
+      "bytes": 256112,
+      "sha256": "5c289d22d04e89d40b28c681168ddaaf908fa35f2a183cc32ff5aa7084a39791",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/ridge/wide-1.webp",
+      "bytes": 185684,
+      "sha256": "7529f2a21dfc7b7b3930d278b9788eeae847388ae1c0f26549ed8bb27ed91423",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/ridge/front-tall-1.webp",
+      "bytes": 72336,
+      "sha256": "2d054c39cf199fca9a63347bcd183495478d01960bdf1716a4aa11463cda41c0",
+      "w": 1082,
+      "h": 1238
+     },
+     "frontWide": {
+      "path": "wallpapers/ridge/front-wide-1.webp",
+      "bytes": 63954,
+      "sha256": "27b08e3d768be87800032f7e137f4cc294045b248bedac57631373abda4a9ff0",
+      "w": 2200,
+      "h": 811
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/ridge/tall-2.webp",
+      "bytes": 116668,
+      "sha256": "a0bb455d0c59a14166ba99c8ad4a587a7ddb55e033584c73db24616dad39602b",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/ridge/wide-2.webp",
+      "bytes": 84494,
+      "sha256": "af2d417e4475bde0214fa1fb5cfab2e66c7bc8e8932e38fade277c61fe2c6243",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/ridge/front-tall-2.webp",
+      "bytes": 62982,
+      "sha256": "2558ef6a7e5a45b07ef8114258c1964996b41f05589759c021be07eb48e0fd07",
+      "w": 1082,
+      "h": 1238
+     },
+     "frontWide": {
+      "path": "wallpapers/ridge/front-wide-2.webp",
+      "bytes": 46848,
+      "sha256": "e90ed9d046475c0093b1ccf58146f8931c98d6d31ccab34c901a958733233932",
+      "w": 2200,
+      "h": 811
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/ridge/tall-3.webp",
+      "bytes": 215860,
+      "sha256": "8429538a4464076e8cfcb93b84678242039d65fb4be54deae358db107abb1d46",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/ridge/wide-3.webp",
+      "bytes": 151842,
+      "sha256": "92fdc2e020ebcd3675c053a41ab4db9cfb66e642b87621ff449a21c84e6235b7",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/ridge/front-tall-3.webp",
+      "bytes": 78196,
+      "sha256": "ed2de2e9446bec56a408077080caf9703172b57a1c8c299b9e23e58e3227ed73",
+      "w": 1082,
+      "h": 1238
+     },
+     "frontWide": {
+      "path": "wallpapers/ridge/front-wide-3.webp",
+      "bytes": 64702,
+      "sha256": "f7dc4ad2d81e4a82b520b609122dce1427765207cdf7fa776c575c10ebdc7ff5",
+      "w": 2200,
+      "h": 811
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/ridge/depth-tall.webp",
+     "bytes": 460,
+     "sha256": "7556c15aadc5058ede9130f8324c3fbf6f72eaeaf1219f52e057e2d24f669f19",
+     "w": 96,
+     "h": 96
+    },
+    "depthWide": {
+     "path": "wallpapers/ridge/depth-wide.webp",
+     "bytes": 670,
+     "sha256": "d876298571b2101d238f16818eedc0887484b8b7688cc07522ed761a015be7b5",
+     "w": 96,
+     "h": 96
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2788
+    ],
+    "wide": [
+     0.31,
+     0.2793
+    ]
+   }
+  },
+  {
+   "id": "wave",
+   "name": "Wave",
+   "kind": "scene",
+   "about": "One long wave of color, by day and by night.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "abstract",
+    "day and night"
+   ],
+   "needs": 1,
+   "builtin": "Wave",
+   "colors": [
+    "#3C6CD1",
+    "#F29A81",
+    "#3D349F",
+    "#A5444A"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/wave/preview/thumb.webp",
+     "bytes": 4034,
+     "sha256": "6822a094365f0acdc196b513c504bd93f1cd691faa525572fbc9e3df6abfa482",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/wave/preview/tall.webp",
+     "bytes": 13524,
+     "sha256": "57154026ac29e9635fa6c548180f2040dac0ce1f0897162f2d696059410f257d",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/wave/preview/wide.webp",
+     "bytes": 17670,
+     "sha256": "9842e4f44cc954c6e9e0fdb2af5b95d1dae25ad142844aca86a23419973fa7bf",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/wave/tall-1.webp",
+      "bytes": 48696,
+      "sha256": "f0efd0e47b6656664afaba2f238350a930a562b9c4ed39bb01af840a2a26a053",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/wave/wide-1.webp",
+      "bytes": 65278,
+      "sha256": "e013167903ad53e1c933027a0ea8e00a2e331e416cbe42ca5d365ec6e54af18d",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/wave/front-tall-1.webp",
+      "bytes": 22894,
+      "sha256": "20e22caa748a39d6b19003b40293000d77be9bd203c2bb86ba648bee8ef0d027",
+      "w": 1082,
+      "h": 1248
+     },
+     "frontWide": {
+      "path": "wallpapers/wave/front-wide-1.webp",
+      "bytes": 33864,
+      "sha256": "9e723c2ee7a00f9ddca14ae080b0bd65538aacfc9810b42442e3212f76e11b40",
+      "w": 2200,
+      "h": 804
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/wave/tall-3.webp",
+      "bytes": 39924,
+      "sha256": "90e86da477ffcc196da54ce66008240692a62392b740889d8e555c87ad7ad8e4",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/wave/wide-3.webp",
+      "bytes": 55028,
+      "sha256": "2e8ada838feff923262578bd927743967b978f0f226681088f2a27848386ef26",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/wave/front-tall-3.webp",
+      "bytes": 20666,
+      "sha256": "6832c82eeb21d6bf66625c251716ab4dcae841b0c7d9c9914e562c779c001a21",
+      "w": 1082,
+      "h": 1248
+     },
+     "frontWide": {
+      "path": "wallpapers/wave/front-wide-3.webp",
+      "bytes": 30970,
+      "sha256": "3d090b0b61482ade939bc3c5023515b6c3cbd16f3c1f335b0a20df2fcd85f039",
+      "w": 2200,
+      "h": 804
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/wave/depth-tall.webp",
+     "bytes": 488,
+     "sha256": "9a08f4d242d4e4d5f15b18e50b27966106aa5ed1c81993044dbbdee2338f0575",
+     "w": 96,
+     "h": 96
+    },
+    "depthWide": {
+     "path": "wallpapers/wave/depth-wide.webp",
+     "bytes": 520,
+     "sha256": "a2f96f2bf02f0b46ee6c8b0b1c55b984066d56ce3440fc530e4b249575b4d73b",
+     "w": 96,
+     "h": 96
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2831
+    ],
+    "wide": [
+     0.36,
+     0.2743
+    ]
+   }
+  },
+  {
+   "id": "orbit",
+   "name": "Orbit",
+   "kind": "scene",
+   "about": "The edge of a planet, by day and by night.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "space",
+    "day and night"
+   ],
+   "needs": 1,
+   "builtin": "Orbit",
+   "colors": [
+    "#22203F",
+    "#AAB9BC",
+    "#2B578D",
+    "#528DBF"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/orbit/preview/thumb.webp",
+     "bytes": 6190,
+     "sha256": "c3d3dba39d040bcb7e53bcd36cc32a62471ed30abaf270bf38d19cdec1390f9e",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/orbit/preview/tall.webp",
+     "bytes": 21076,
+     "sha256": "59fefec663a2d3b375b3079ee03f5ac6758f44383e3dadcd716333524b28e757",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/orbit/preview/wide.webp",
+     "bytes": 29748,
+     "sha256": "fb1918cde74c7b3f46c4c95036d271a06601ff6e73c68a3aec0383d89c46170b",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/orbit/tall-1.webp",
+      "bytes": 88740,
+      "sha256": "e1aaf237037148815871dd96778ce3fffb79ece252b9845cd698394ec858026e",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/orbit/wide-1.webp",
+      "bytes": 125138,
+      "sha256": "faa8e627af0cc0e1b0828e261ee4508f8f8593ddc164bd2439ee4b94cdbe81bf",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/orbit/front-tall-1.webp",
+      "bytes": 48652,
+      "sha256": "2fc03b715bdbf859ae6b9b3b96446ef65c44c74e995621dca3c300dfe81fad10",
+      "w": 1082,
+      "h": 1335
+     },
+     "frontWide": {
+      "path": "wallpapers/orbit/front-wide-1.webp",
+      "bytes": 80784,
+      "sha256": "a4c2f98789337681753260eb3340d9ae614261564ba0330d6d2cb5da76c3acaa",
+      "w": 2200,
+      "h": 868
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/orbit/tall-3.webp",
+      "bytes": 83598,
+      "sha256": "68f5c160fa0468e7334d5181b6d27c3c06909e74c86201bb78aaa2f071711fa9",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/orbit/wide-3.webp",
+      "bytes": 130532,
+      "sha256": "e2c798587caee4a86c66ed49a1640c084b20d92652ffb95feae4d161065d4d76",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/orbit/front-tall-3.webp",
+      "bytes": 47436,
+      "sha256": "17190ea21a06cda6262bc1ccde2d91926ec1971971f46d945b076926b7e06623",
+      "w": 1082,
+      "h": 1335
+     },
+     "frontWide": {
+      "path": "wallpapers/orbit/front-wide-3.webp",
+      "bytes": 91478,
+      "sha256": "f8b16b3096de6186d75760b92f3eaaf837f609ba3e2a019c8f1d65675101586f",
+      "w": 2200,
+      "h": 868
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/orbit/depth-tall.webp",
+     "bytes": 400,
+     "sha256": "315b247b9f831d7cedd21ec494a6c30df5e486339738cbaf953776d3168cbcec",
+     "w": 96,
+     "h": 96
+    },
+    "depthWide": {
+     "path": "wallpapers/orbit/depth-wide.webp",
+     "bytes": 426,
+     "sha256": "94fe98d577c09e4564af8654de0f0212e321c0894daad40a0f919143ca66d10c",
+     "w": 96,
+     "h": 96
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.3202
+    ],
+    "wide": [
+     0.3,
+     0.32
+    ]
+   }
+  }
+ ]
+}
