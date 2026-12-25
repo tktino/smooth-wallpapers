@@ -1,0 +1,15 @@
+{
+  "id": "ping-pong",
+  "name": "Ping Pong",
+  "kind": "live",
+  "category": "sports",
+  "order": 102,
+  "about": "Tick, tock, over the net.",
+  "added": "2026-12-25",
+  "tags": [
+    "table-tennis",
+    "sports"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

@@ -3,7 +3,7 @@
   "name": "Wave",
   "kind": "scene",
   "category": "day-and-night",
-  "order": 69,
+  "order": 165,
   "builtin": "Wave",
   "about": "One long wave of color, by day and by night.",
   "added": "2026-12-24",

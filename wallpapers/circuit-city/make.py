@@ -51,4 +51,4 @@ layers += [path(pins, "#D9DEE0", 0.5, AT, tile=384), path("".join(poly(rounded(c
 X, Y = 5 * G + 72, 9 * G + 72
 layers += [path(rect(X - 24, Y - 14, 9, 16), "#5FF0C8", 0.55, AT, tile=384), path(rect(X + 15, Y - 14, 9, 16), "#5FF0C8", 0.55, AT, tile=384, moves=[move("alpha", 12, (0, 1), (0.7, 0), (0.74, 1), (1, 1), ease="step")]), path(rect(X + 13, Y - 7, 13, 4), "#5FF0C8", 0.55, AT, tile=384, moves=[move("alpha", 12, (0, 0), (0.7, 1), (0.74, 0), (1, 0), ease="step")]), path(rect(X - 18, Y + 14, 6, 6) + rect(X - 12, Y + 20, 24, 6) + rect(X + 12, Y + 14, 6, 6), "#5FF0C8", 0.55, AT, tile=384)]
 layers += [path(oval(x * G + 12, y * G + 12, 5), c, 0.56, AT, tile=384, moves=[move("alpha", e, 0.15, 1, 0.15, phase=p)]) for x, y, c, e, p in ((2.5, 24, "#FF6F6F", 2, 0), (12, 26.5, "#FFD26B", 3, 0.3), (12.5, 3, "#8FC8FF", 4, 0.6))]
-write(__file__, layers, ["#0F3F42", "#0D3338", "#0A282E"], [0, 0.5, 1], L, still=2)
+write(__file__, layers, ["#0F3F42", "#0D3338", "#0A282E"], [0, 0.5, 1], L, still=2, calm=("#0F3F42", 0.30))

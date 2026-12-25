@@ -1,0 +1,14 @@
+"""Writes live.json: Festa de Iemanja: white flowers and small blue boats for the queen of the sea. Run it after changing anything here, then tools/build.py."""
+import math, pathlib, random, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
+from kit import *
+
+L, H = 24, (0.5, 0.44)
+q = random.Random(6)
+def boat(x, y, s, c, p, d):
+    m = [move("y", 4, 0, -5 * s, 0, phase=p), move("turn", 4, -3, 3, -3, phase=p + 0.2), move("x", 24, -8, 8, -8, phase=p)]
+    fl = [(-26, -14), (-13, -20), (0, -23), (13, -20), (26, -14), (-6, -13), (8, -12)]
+    return art(H, (x, y), d, [("".join(leaf(a * s, b * s + 4 * s, 22 * s, 5 * s, a / 22 + e) for a, b in fl for e in (-0.5, 0.5)), "#4F9A6B"), ("".join(bloom(a * s, b * s, 9 * s, 6) for a, b in fl), "#FFFFFF"), ("".join(oval(a * s, b * s, 3.4 * s) for a, b in fl), "#FFD45F"), (curve([(-50 * s, -14 * s), (-36 * s, -7 * s), (0, -4 * s), (36 * s, -7 * s), (50 * s, -14 * s), (36 * s, 14 * s), (0, 19 * s), (-36 * s, 14 * s)], True), c), (ribbon([(-46 * s, -9 * s, 1.4 * s), (0, 2 * s, 2.4 * s), (46 * s, -9 * s, 1.4 * s)]), "#FFFFFF")], m) + flame(H, x, y - 36 * s, 0.7 * s, p, d + 0.01, 0, m)[0:0]
+wave = lambda y, c, deep, t, w, d: [path(hills(360, [0, 12 * deep, 4, 14 * deep]), c, d, (0, y), tile=360, moves=[move("x", t, 0, w * 360, ease="line")])]
+layers = [*sun((0.5, 0.40), 54, "#FFE9D0", "#FFF9EC", 4), *clouds([(0.10, 460, 1), (0.22, 540, -1), (0.32, 480, 1)], "#FFFFFF", L, 0.75), path(ALL(0), "#5FB0D8", 0.1, H), path(rect(-2000, 0, 4000, 26), "#8FCDE8", 0.1, H), path("".join(rect(-w / 2, y, w, 3.4) for y, w in ((6, 100), (16, 76), (28, 90), (42, 56), (58, 66))), "#FFFDF0", 0.11, H, alpha=0.9, moves=[move("x", 4, -4, 4, -4)]), *wave(0.56, "#3F98C8", 1, 12, 1, 0.2), *boat(-100, 78, 0.6, "#2F6FC0", 0.1, 0.25), *boat(92, 88, 0.66, "#6FB8E8", 0.6, 0.25), *wave(0.62, "#2F85B8", 1.2, 12, -1, 0.3), *boat(-20, 142, 1.0, "#2F5FB8", 0.4, 0.35), *wave(0.71, "#2572A5", 1.3, 8, 1, 0.4), *boat(-104, 212, 1.05, "#7FC4F0", 0.8, 0.45), *boat(100, 222, 1.15, "#3F7FD0", 0.2, 0.45), *wave(0.81, "#1F6496", 1.4, 8, -1, 0.5), path(hills(360, [0, 16, 5, 18]), "#FFFFFF", 0.6, (0, 0.935), tile=360, moves=[move("y", 8, 6, -8, 6), move("x", 24, 0, 360, ease="line")]), path(hills(360, [0, 16, 5, 18]), "#F7E3BC", 0.6, (0, 0.95), tile=360, moves=[move("y", 8, 6, -4, 6), move("x", 24, 0, 360, ease="line")]), path("".join(bloom(x, y, 8, 6) for x, y in ((50, 24), (130, 38), (240, 20), (320, 36))), "#FFFFFF", 0.65, (0, 0.95), tile=360), path("".join(oval(x, y, 3) for x, y in ((50, 24), (130, 38), (240, 20), (320, 36))), "#FFD45F", 0.65, (0, 0.95), tile=360), *falling(16, (20, 30), [[(oval(0, 0, 5, 3), "#FFFFFF")], [(oval(0, 0, 3, 5), "#D3ECFA")]], L, 5, 6, (10, 18), (4, 6), 0.9)]
+write(__file__, layers, ["#8FC8F0", "#D9ECF7", "#FFE9DC"], [0, 0.28, 0.44], L, still=1)

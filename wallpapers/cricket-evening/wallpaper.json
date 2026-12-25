@@ -1,0 +1,15 @@
+{
+  "id": "cricket-evening",
+  "name": "Cricket Evening",
+  "kind": "live",
+  "category": "sports",
+  "order": 90,
+  "about": "The stumps, a bat and a red ball under the floodlights.",
+  "added": "2026-12-25",
+  "tags": [
+    "cricket",
+    "sports"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

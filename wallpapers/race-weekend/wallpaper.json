@@ -1,0 +1,16 @@
+{
+  "id": "race-weekend",
+  "name": "Race Weekend",
+  "kind": "live",
+  "category": "sports",
+  "order": 98,
+  "about": "Little cars on a winding circuit.",
+  "added": "2026-12-25",
+  "tags": [
+    "racing",
+    "cars",
+    "sports"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

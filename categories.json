@@ -25,6 +25,46 @@
     "about": "Days that people look forward to, all over the world"
   },
   {
+    "id": "christian",
+    "name": "Christian holidays",
+    "about": "From Advent to Pentecost, in the West and in the East"
+  },
+  {
+    "id": "muslim",
+    "name": "Muslim holidays",
+    "about": "Ramadan, both Eids and other nights to remember"
+  },
+  {
+    "id": "jewish",
+    "name": "Jewish holidays",
+    "about": "A year of candles, bread, books and trees"
+  },
+  {
+    "id": "indian-faiths",
+    "name": "Hindu, Sikh and Jain",
+    "about": "Lamps, colors, drums and rivers"
+  },
+  {
+    "id": "asian-festivals",
+    "name": "Buddhist and East Asian",
+    "about": "Lanterns, wishes and the full moon"
+  },
+  {
+    "id": "more-faiths",
+    "name": "Faiths of the world",
+    "about": "Old and young traditions, each with its own day"
+  },
+  {
+    "id": "sports",
+    "name": "Sports",
+    "about": "From the village green to the big final"
+  },
+  {
+    "id": "food",
+    "name": "Food and drinks",
+    "about": "Do not look at these before lunch"
+  },
+  {
     "id": "pastel",
     "name": "Pastel paintings",
     "about": "Soft colors, loose strokes and slow skies"
@@ -42,7 +82,7 @@
   {
     "id": "wonder",
     "name": "Hobbies and wonders",
-    "about": "For whoever loves a match, a wave, a map or a good book"
+    "about": "For whoever loves a song, a ride, a map or a good book"
   },
   {
     "id": "calm",

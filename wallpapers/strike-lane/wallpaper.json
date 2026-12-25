@@ -1,0 +1,16 @@
+{
+  "id": "strike-lane",
+  "name": "Strike",
+  "kind": "live",
+  "category": "sports",
+  "order": 110,
+  "about": "All ten, every time.",
+  "added": "2026-12-25",
+  "tags": [
+    "bowling",
+    "neon",
+    "sports"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

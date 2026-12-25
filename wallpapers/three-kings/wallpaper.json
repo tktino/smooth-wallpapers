@@ -1,0 +1,17 @@
+{
+  "id": "three-kings",
+  "name": "Three Kings",
+  "kind": "live",
+  "category": "christian",
+  "order": 30,
+  "about": "Epiphany: three crowned riders follow a star.",
+  "added": "2026-12-25",
+  "tags": [
+    "christian",
+    "epiphany",
+    "star",
+    "desert"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

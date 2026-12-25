@@ -22,4 +22,4 @@ layers += [*rock(0.02, 0.16, 1, 92, 78), *rock(0.98, 0.34, 3, 84, 100), *rock(0.
            *[path(d, c, 0.5, (0.36, 0.60), moves=walk, **({} if c else {"stroke": "#C8432F", "width": 3})) for d, c in crab],
            *[path(web(s), None, 0.8, (0, 0), tile=420, stroke="#FFFFFF", width=w, alpha=al, moves=[move("x", 8, -9, 9, -9, phase=p), move("y", 16, -12, 12, -12, phase=p), move("alpha", 4, 1, 0.55, 1, phase=p)]) for s, w, al, p in ((1, 2.2, 0.30, 0), (2, 1.4, 0.26, 0.4))],
            *[path(poly(around(0, 0, 50, 50, 12)), None, 0.85, (x, y), stroke="#FFFFFF", width=1.6, moves=[move("scale", 8, 0.05, 1.3, phase=p, ease="line"), move("alpha", 8, (0, 0), (0.06, 0.6), (0.7, 0), (1, 0), phase=p)]) for x, y, p in ((0.62, 0.36, 0), (0.62, 0.36, 0.1), (0.40, 0.88, 0.55))]]
-write(__file__, layers, ["#7FC8C4", "#5FB0B8", "#4F9AAE"], [0, 0.5, 1], L, still=3)
+write(__file__, layers, ["#7FC8C4", "#5FB0B8", "#4F9AAE"], [0, 0.5, 1], L, still=3, calm=("#78C2C1", 0.27, 0.11, 0.75))

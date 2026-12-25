@@ -1,0 +1,17 @@
+{
+  "id": "durga-puja",
+  "name": "Durga Puja",
+  "kind": "live",
+  "category": "indian-faiths",
+  "order": 60,
+  "about": "The goddess comes home to the sound of drums.",
+  "added": "2026-12-25",
+  "tags": [
+    "hindu",
+    "durga",
+    "navratri",
+    "drums"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

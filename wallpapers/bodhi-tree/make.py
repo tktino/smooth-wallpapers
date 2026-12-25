@@ -1,0 +1,16 @@
+"""Writes live.json: Bodhi Day: a very old fig tree, and the morning star. Run it after changing anything here, then tools/build.py."""
+import math, pathlib, random, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
+from kit import *
+
+L, A = 24, (0.5, 0.70)
+q = random.Random(6)
+heart = lambda x, y, s, t: (lambda f: curve([f(0, -9), f(8, -13), f(13, -3), f(5, 9), f(0, 22), f(-5, 9), f(-13, -3), f(-8, -13)], True))(lambda a, b: (x + (a * math.cos(t) - b * math.sin(t)) * s, y + (a * math.sin(t) + b * math.cos(t)) * s))
+crown = [(-110, -190, 74), (-50, -250, 86), (40, -262, 90), (110, -196, 76), (0, -190, 100), (-140, -140, 50), (142, -140, 52)]
+leaves = [(cx + r * math.sqrt(q.random()) * math.cos(a), cy + r * 0.8 * math.sqrt(q.random()) * math.sin(a), q.uniform(0.7, 1.05), q.uniform(-0.6, 0.6)) for cx, cy, r in crown for _ in range(19) for a in [q.uniform(0, 6.28)]]
+sway = lambda p: [move("x", 6, -2, 2, -2, phase=p)]
+lamps = [(-116, -60), (-72, -96), (-30, -76), (34, -84), (78, -104), (122, -64)]
+layers = [*stars(120, 8, 0.45), *glow("#FFE9A8", 230, 0.12, 6, 0.03, (0.5, 0.66), near=0.3), path(star(4, 34, 4) + star(4, 14, 4, turn=0.785), "#FFFFFF", 0.04, (0.82, 0.12), moves=[move("scale", 6, 0.7, 1.15, 0.7)]), path(hills(520, [30, 64, 40, 78]), "#7A6FA8", 0.08, (0.3, 0.70), tile=520), path(hills(440, [16, 36, 22, 40]), "#5F7F8A", 0.14, (0.1, 0.72), tile=440), path(ALL(0), "#3F6A5A", 0.2, A), path(oval(0, 26, 190, 26), "#2F5548", 0.21, A),
+          *art(A, (0, 0), 0.3, [(ribbon([(-70, 30, 5), (-36, 14, 12), (-20, -30, 24), (-14, -90, 22), (-40, -150, 14), (-90, -200, 7)]) + ribbon([(70, 30, 5), (36, 14, 12), (20, -30, 24), (14, -90, 22), (44, -150, 14), (100, -204, 7)]) + ribbon([(0, 24, 26), (0, -60, 26), (4, -140, 18), (0, -230, 8)]), "#6B4A3F"), ("".join(ribbon([(x, 20, 1.6), (x * 0.7, -40, 2), (x * 0.6 + 2, -110, 1.4)]) for x in (-34, -14, 8, 30)), "#4F352F")]), path("".join(oval(x, y, r, r * 0.82) for x, y, r in crown), "#2F6A4A", 0.4, A, moves=sway(0)), *[path("".join(heart(*v) for i, v in enumerate(leaves) if i % 3 == k), c, 0.42 + 0.01 * k, A, moves=sway(0.1 + 0.15 * k)) for k, c in enumerate(("#3F8A56", "#5FA85F", "#A8C860"))],
+          *[l for i, (x, y) in enumerate(lamps) for l in art(A, (x, y), 0.5, [(rect(-0.6, -46, 1.2, 46), "#D9C49A"), (curve([(-9, 0), (-11, 10), (-7, 20), (7, 20), (11, 10), (9, 0)]) + "Z", ("#FFD27A", "#FFB86B", "#FFE9A8")[i % 3])], [move("turn", 4, -5, 5, -5, phase=i / 6)])], path("".join(oval(x, y + 10, 26) for x, y in lamps), "#FFD98A", 0.49, A, alpha=0.18, moves=[move("alpha", 4, 0.6, 1, 0.6)]), *art(A, (0, 30), 0.6, [(rect(-52, 0, 104, 16) + rect(-60, 14, 120, 10), "#B8A8B8"), (curve([(-40, 0), (-32, -10), (32, -10), (40, 0)]) + "Z", "#D9803F"), ("".join(leaf(-22 + x, 2, 16, 4, a) for x, a in ((0, -0.8), (0, 0), (0, 0.8))) + "".join(leaf(22 + x, 2, 16, 4, a) for x, a in ((0, -0.8), (0, 0), (0, 0.8))), "#F7BFD0")]), *candles(A, [(-44, 22, "#FFF6E0"), (44, 22, "#FFF6E0")], 0.62, 6, 44, 30), *falling(12, (18, 26), [[(heart(0, 0, 0.7, 0.5), "#A8C860")], [(heart(0, 0, 0.7, -0.6), "#F2C860")]], L, 4, 6, (14, 26), (5, 6), 0.8, groups=2)]
+write(__file__, layers, ["#2A2F6B", "#7A5F98", "#F2A88F", "#FFE0A8"], [0, 0.35, 0.6, 0.72], L, still=1, calm=("#33346D", 0.29, 0.13, 0.99))

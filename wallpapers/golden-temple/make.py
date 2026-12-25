@@ -1,0 +1,18 @@
+"""Writes live.json: Gurpurab: the Golden Temple and its lights, twice, in still water. Run it after changing anything here, then tools/build.py."""
+import math, pathlib, random, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
+from kit import *
+
+L, A = 24, (0.5, 0.56)
+G1, G2, G3 = "#F7C948", "#D99A2F", "#FFE79A"
+dome = lambda x, y, w: curve([(x - w, y), (x - w * 1.12, y - w * 0.5), (x - w * 0.7, y - w * 1.05), (x, y - w * 1.45), (x + w * 0.7, y - w * 1.05), (x + w * 1.12, y - w * 0.5), (x + w, y)]) + "Z"
+arch = lambda x, y, w, h: curve([(x - w, y), (x - w, y - h * 0.6), (x, y - h), (x + w, y - h * 0.6), (x + w, y)]) + "Z"
+def house(k):
+    """k is 1 for the temple and below 0 for its picture in the water."""
+    f = lambda d: d if k > 0 else re.sub(r"(-?[\d.]+) (-?[\d.]+)", lambda v: f"{v[1]} {n(-float(v[2]) * 0.8)}", d)
+    return [(f(rect(-84, -66, 168, 66)), "#FFF6E4"), (f(rect(-84, -122, 168, 58) + rect(-52, -150, 104, 30)), G1), (f(dome(0, -148, 34) + "".join(dome(x, -120, 9) for x in (-76, 76)) + "".join(dome(x, -149, 6) for x in (-47, 47))), G1), (f(rect(-88, -124, 176, 5) + rect(-88, -68, 176, 5) + rect(-56, -152, 112, 4) + "".join(curve([(x, -148), (x * 1.1, -166), (x * 0.6, -186), (0, -196)]) + curve([(0, -196), (x * 0.5, -186), (x * 0.95, -166), (x * 0.86, -148)])[0:0] for x in (0,))[0:0] + rect(-1.4, -214, 2.8, 18) + oval(0, -206, 4, 2.6)), G2), (f("".join(arch(x, -72, 8, 38) for x in (-66, -40, -14, 14, 40, 66)) + "".join(arch(x, -126, 5, 18) for x in (-36, -12, 12, 36)) + arch(0, 0, 15, 54) + "".join(arch(x, -6, 9, 42) for x in (-60, -32, 32, 60))), "#8A4A1F")]
+q = random.Random(3)
+bulbs = [(x, 0) for x in range(6, 360, 12)]
+layers = [*stars(140, 6, 0.45), *glow("#FFC04F", 250, 0.13, 3, 0.05, A, (0, -90), [move("alpha", 6, 0.8, 1, 0.8)], near=0.3), *art(A, (0, 0), 0.1, [("".join(rect(x, -h, 60, h) for x, h in ((0, 34), (60, 44), (120, 34), (180, 34), (240, 44), (300, 34))), "#C9C0DC"), ("".join(dome(x, -h, 9) for x, h in ((30, 34), (90, 44), (210, 34), (270, 44), (330, 34))), "#E8E0F2"), ("".join(arch(x, 0, 6, 22) for x in range(12, 360, 24)), "#FFD98A")], tile=360), path(ALL(0), "#1A2A5F", 0.2, A), path(rect(-2000, -2, 4000, 6), "#F2E8F7", 0.2, A), *art(A, (0, 6), 0.21, house(-1), [move("x", 6, -1.4, 1.4, -1.4)], alpha=0.42), *[path("".join(rect(q.uniform(0, 330), y, q.uniform(26, 70), 2.6) for y in range(16 + 12 * k, 380, 24)), "#1A2A5F", 0.22, A, tile=400, alpha=0.75, moves=[move("x", 24, 0, s * 400, ease="line")]) for k, s in ((0, 1), (1, -1))],
+          *art(A, (0, 0), 0.3, [(rect(-106, -4, 212, 10), "#FFFFFF"), *house(1)]), path(arch(0, 0, 11, 46) + "".join(arch(x, -6, 6, 36) for x in (-60, -32, 32, 60)) + "".join(arch(x, -72, 5, 32) for x in (-66, -40, -14, 14, 40, 66)), "#FFE79A", 0.31, A, moves=[move("alpha", 6, 1, 0.8, 1)]), *[path("".join(oval(x, y, 2.2) for i, (x, y) in enumerate([(x, -124) for x in range(-86, 90, 8)] + [(x, -66) for x in range(-86, 90, 8)] + [(x, -152) for x in range(-54, 56, 8)]) if i % 3 == k), "#FFFFFF", 0.32, A, moves=[move("alpha", 3, 0.3, 1, 0.3, phase=k / 3)]) for k in range(3)], path(rect(-2000, 0, 4000, 900), "#E8E0EC", 0.6, (0.5, 0.86)), path(rect(-2000, 0, 4000, 5), "#FFFFFF", 0.6, (0.5, 0.86)), path("".join(poly([(x, 8), (x + 30, 8), (x + 30 + (x - 165) * 0.6, 200), (x + (x - 195) * 0.6, 200)]) for x in range(-15, 360, 60)), "#D3C8DC", 0.6, (0.5, 0.86), (-180, 0)), path("".join(oval(x, 20, 26, 7) for x in (-132, -66, 0, 66, 132)), "#FFE0A0", 0.61, (0.5, 0.86), alpha=0.5), *[l for x in (-132, -66, 0, 66, 132) for l in diya((0.5, 0.86), [(x, 8, 0.95)], 0.62)]]
+write(__file__, layers, ["#0F1444", "#2F2F78", "#6B4F98"], [0, 0.35, 0.56], L, still=5.6, calm=("#151A50", 0.27, 0.11, 0.75))

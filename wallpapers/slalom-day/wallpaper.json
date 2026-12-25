@@ -1,0 +1,16 @@
+{
+  "id": "slalom-day",
+  "name": "Slalom Day",
+  "kind": "live",
+  "category": "sports",
+  "order": 100,
+  "about": "Red gate, blue gate, and a slow gondola above.",
+  "added": "2026-12-25",
+  "tags": [
+    "skiing",
+    "sports",
+    "winter"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

@@ -1,0 +1,20 @@
+# Jewish holidays
+
+A year of candles, bread, books and trees.
+
+| **Friday Candles** | **Honey New Year** | **Seder Night** | **Yom Kippur** |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/friday-candles/preview/motion.webp" width="200" alt="Friday Candles"> | <img src="../wallpapers/honey-new-year/preview/motion.webp" width="200" alt="Honey New Year"> | <img src="../wallpapers/seder-night/preview/motion.webp" width="200" alt="Seder Night"> | <img src="../wallpapers/yom-kippur/preview/motion.webp" width="200" alt="Yom Kippur"> |
+| Shabbat: two candles, warm bread, and a street that goes quiet. | Rosh Hashanah: apples, honey and a shofar for a sweet year. | A set table, four cups and one door left open. | The gates, still open at the last light. |
+
+| **Night in the Sukkah** | **Simchat Torah** | **Almond Blossom** | **Purim** |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/sukkah-night/preview/motion.webp" width="200" alt="Night in the Sukkah"> | <img src="../wallpapers/torah-dance/preview/motion.webp" width="200" alt="Simchat Torah"> | <img src="../wallpapers/almond-blossom/preview/motion.webp" width="200" alt="Almond Blossom"> | <img src="../wallpapers/purim-masks/preview/motion.webp" width="200" alt="Purim"> |
+| A leafy hut under the stars, for Sukkot. | Scrolls in velvet and silver, and a reading that starts over. | Tu BiShvat: the almond trees wake up first. | A mask, noisemakers and three-cornered cookies. |
+
+| **The Parted Sea** | **Lag BaOmer** | **Mountain in Bloom** | **Eight Lights** |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/parted-sea/preview/motion.webp" width="200" alt="The Parted Sea"> | <img src="../wallpapers/lag-baomer/preview/motion.webp" width="200" alt="Lag BaOmer"> | <img src="../wallpapers/mountain-in-bloom/preview/motion.webp" width="200" alt="Mountain in Bloom"> | <img src="../wallpapers/eight-lights/preview/motion.webp" width="200" alt="Eight Lights"> |
+| Passover: the sea opens, and a road goes through. | Songs around the biggest fire of the year. | Shavuot: a desert mountain covered in flowers. | The candles of Hanukkah light one after another while the top spins. |
+
+[Back to all categories](../README.md)

@@ -1,0 +1,16 @@
+{
+  "id": "good-friday",
+  "name": "Good Friday",
+  "kind": "live",
+  "category": "christian",
+  "order": 33,
+  "about": "Three crosses on a hill as the light goes.",
+  "added": "2026-12-25",
+  "tags": [
+    "christian",
+    "cross",
+    "quiet"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

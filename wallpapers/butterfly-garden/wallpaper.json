@@ -1,0 +1,16 @@
+{
+  "id": "butterfly-garden",
+  "name": "Butterfly Garden",
+  "kind": "live",
+  "category": "nature",
+  "order": 136,
+  "about": "Two butterflies, and more flowers than they can visit.",
+  "added": "2026-12-25",
+  "tags": [
+    "butterflies",
+    "flowers",
+    "garden"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "coral-reef",
+  "name": "Coral Reef",
+  "kind": "live",
+  "category": "nature",
+  "order": 135,
+  "about": "A sea turtle glides over a bright reef.",
+  "added": "2026-12-25",
+  "tags": [
+    "turtle",
+    "fish",
+    "sea"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

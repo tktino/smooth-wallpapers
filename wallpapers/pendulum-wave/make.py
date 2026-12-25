@@ -3,7 +3,7 @@ import math, pathlib, random, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
 from kit import *
 
-L, A = 48, (0.5, 0.22)
+L, A = 48, (0.5, 0.30)
 N = 16
 layers = [path(rect(-150, -5, 300, 5), "#3A3F58", 0.2, A), path(rect(-150, 0, 300, 2), "#23273C", 0.2, A)]
 hue = lambda t: "#%02X%02X%02X" % tuple(round(a + (b - a) * (t * 3 % 1)) for a, b in zip(*[((0xF2, 0x5C, 0x54), (0xF7, 0xB2, 0x67), (0x4F, 0xB3, 0xA8), (0x5C, 0x6F, 0xC9))[min(3, int(t * 3) + k)] for k in (0, 1)]))

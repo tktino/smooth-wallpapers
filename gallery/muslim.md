@@ -1,0 +1,15 @@
+# Muslim holidays
+
+Ramadan, both Eids and other nights to remember.
+
+| **Eid Morning** | **Around the Kaaba** | **Mawlid Lights** | **Night of Power** |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/eid-morning/preview/motion.webp" width="200" alt="Eid Morning"> | <img src="../wallpapers/around-the-kaaba/preview/motion.webp" width="200" alt="Around the Kaaba"> | <img src="../wallpapers/mawlid-lights/preview/motion.webp" width="200" alt="Mawlid Lights"> | <img src="../wallpapers/night-of-power/preview/motion.webp" width="200" alt="Night of Power"> |
+| Sweets, lights and a new moon at the end of the fast. | Pilgrims walk around the Kaaba, at the time of Hajj and Eid al-Adha. | Strings of light over a green dome. | Laylat al-Qadr: light comes down until dawn. |
+
+| **First Crescent** | **Crescent Nights** |   |   |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/first-crescent/preview/motion.webp" width="200" alt="First Crescent"> | <img src="../wallpapers/crescent-nights/preview/motion.webp" width="200" alt="Crescent Nights"> |  |  |
+| The first thin moon of the Islamic new year. | Lanterns, stars and a quiet city on a night of Ramadan. |   |   |
+
+[Back to all categories](../README.md)

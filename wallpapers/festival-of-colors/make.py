@@ -19,4 +19,4 @@ SPOTS = [(0.24, 0.30, 120), (0.78, 0.42, 130), (0.40, 0.62, 140), (0.84, 0.78, 1
 layers = [path("".join(oval(q.uniform(0, 420), q.uniform(0, 1000), q.uniform(1.4, 4)) for _ in range(36)), c, 0.05, (0, 0), tile=420, alpha=0.45) for c in INKS[:5]]
 layers += [l for i, (x, y, r) in enumerate(SPOTS) for l in burst(x, y, r, i / 10, INKS[i % 8], i * 7 + 1)]
 layers += [*falling(24, (18, 34), [[(oval(0, 0, 2.2), INKS[0])], [(oval(0, 0, 1.8), INKS[2])], [(oval(0, 0, 2.4), INKS[1])]], L, 5, 5, (6, 14), (3, 6), 0.9)]
-write(__file__, layers, ["#FFFDF8", "#FFF6EE", "#FFF0F2"], [0, 0.5, 1], L, still=5)
+write(__file__, layers, ["#FFFDF8", "#FFF6EE", "#FFF0F2"], [0, 0.5, 1], L, still=5, calm=("#FFFDF8", 0.28))

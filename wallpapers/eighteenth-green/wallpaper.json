@@ -1,0 +1,15 @@
+{
+  "id": "eighteenth-green",
+  "name": "The Last Putt",
+  "kind": "live",
+  "category": "sports",
+  "order": 105,
+  "about": "A long one, on a quiet green.",
+  "added": "2026-12-25",
+  "tags": [
+    "golf",
+    "sports"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

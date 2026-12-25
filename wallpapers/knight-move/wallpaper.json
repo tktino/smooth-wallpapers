@@ -1,0 +1,15 @@
+{
+  "id": "knight-move",
+  "name": "Knight Moves",
+  "kind": "live",
+  "category": "wonder",
+  "order": 150,
+  "about": "Two up, one over.",
+  "added": "2026-12-25",
+  "tags": [
+    "chess",
+    "games"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

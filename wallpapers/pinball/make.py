@@ -43,4 +43,4 @@ sling = lambda s: [path(poly([(s * 112, 96), (s * 112, 156), (s * 72, 182)]), "#
 layers += [*sling(-1), *sling(1), path(paddle, "#FFD24B", 0.4, A, (-76, 232), moves=[flip([5.2], 20, -26)]), path(oval(0, 0, 4), "#B8602A", 0.41, A, (-76, 232)),
            path("".join([paddle.replace("M", "M")]), "#FFD24B", 0.4, A, (76, 232), moves=[flip([6], 160, 206, 0.5)]), path(oval(0, 0, 4), "#B8602A", 0.41, A, (76, 232)),
            path(oval(5, 8, 11), "#0D0830", 0.44, A, alpha=0.5, moves=ball()), path(oval(0, 0, 11), "#C9D3E6", 0.45, A, moves=ball()), path(oval(-3, -4, 4.5), "#FFFFFF", 0.46, A, moves=ball())]
-write(__file__, layers, ["#2A1A7A", "#3A2090", "#1F1560"], [0, 0.5, 1], L, fps=40, still=1.25)
+write(__file__, layers, ["#2A1A7A", "#3A2090", "#1F1560"], [0, 0.5, 1], L, fps=40, still=1.25, calm=("#2A1A7A", 0.27, 0.11, 0.75))

@@ -1,0 +1,16 @@
+{
+  "id": "last-stone",
+  "name": "The Last Stone",
+  "kind": "live",
+  "category": "sports",
+  "order": 111,
+  "about": "Granite glides into the rings.",
+  "added": "2026-12-25",
+  "tags": [
+    "curling",
+    "sports",
+    "winter"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

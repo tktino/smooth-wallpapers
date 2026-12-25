@@ -27,4 +27,4 @@ layers = [path(lines(0), None, 0.1, A, stroke="#CDBD9C", width=2.2), path(lines(
           path(branch, None, 0.2, (1, 0.03), (-8, 22), stroke="#8A7A60", width=6, alpha=0.22, moves=[move("turn", 12, -1, 1.2, -1)]),
           path("".join(oval(x, y, 15, 11) for x, y in ((-40, 14), (-70, 34), (-96, 16), (-124, 38), (-150, 30), (-176, 60), (-196, 50), (-20, 6))), "#8A7A60", 0.2, (1, 0.03), (-8, 22), alpha=0.18, moves=[move("turn", 12, -1, 1.2, -1)]),
           path(oval(4, 8, 7, 8), "#A8977C", 0.6, A, alpha=0.5, moves=fall_[:2] + [move("alpha", 24, (0, 0), (0.3, 0), (0.35, 1), (0.7, 1), (0.75, 0), (1, 0))]), path(leaf[0], "#D9643F", 0.7, A, moves=fall_), path(poly([(0, -9), (0, 12)], False), None, 0.71, A, stroke="#A8402F", width=1, moves=fall_)]
-write(__file__, layers, ["#EADFC6", "#E3D6B8"], [0, 1], L, still=12)
+write(__file__, layers, ["#EADFC6", "#E3D6B8"], [0, 1], L, still=12, calm=("#EADFC6", 0.30))

@@ -1,0 +1,17 @@
+{
+  "id": "coast-road",
+  "name": "Coast Road",
+  "kind": "live",
+  "category": "wonder",
+  "order": 145,
+  "about": "The top is down, and the sun is in no hurry.",
+  "added": "2026-12-25",
+  "tags": [
+    "car",
+    "sea",
+    "sunset",
+    "travel"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "loop-coaster",
+  "name": "Loop Coaster",
+  "kind": "live",
+  "category": "wonder",
+  "order": 148,
+  "about": "Hands up!",
+  "added": "2026-12-25",
+  "tags": [
+    "fair",
+    "rides",
+    "fun"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "sushi-belt",
+  "name": "Sushi Belt",
+  "kind": "live",
+  "category": "food",
+  "order": 113,
+  "about": "Little plates go by. Take your time.",
+  "added": "2026-12-25",
+  "tags": [
+    "sushi",
+    "food",
+    "japan"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

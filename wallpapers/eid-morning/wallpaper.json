@@ -1,0 +1,16 @@
+{
+  "id": "eid-morning",
+  "name": "Eid Morning",
+  "kind": "live",
+  "category": "muslim",
+  "order": 38,
+  "about": "Sweets, lights and a new moon at the end of the fast.",
+  "added": "2026-12-25",
+  "tags": [
+    "muslim",
+    "eid",
+    "moon"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

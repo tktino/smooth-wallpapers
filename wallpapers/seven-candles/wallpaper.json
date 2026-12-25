@@ -1,0 +1,15 @@
+{
+  "id": "seven-candles",
+  "name": "Seven Candles",
+  "kind": "live",
+  "category": "holidays",
+  "order": 26,
+  "about": "Kwanzaa: one more candle every night.",
+  "added": "2026-12-25",
+  "tags": [
+    "kwanzaa",
+    "candles"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

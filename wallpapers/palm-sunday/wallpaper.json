@@ -1,0 +1,15 @@
+{
+  "id": "palm-sunday",
+  "name": "Palm Sunday",
+  "kind": "live",
+  "category": "christian",
+  "order": 32,
+  "about": "Green palms at a city gate in the sun.",
+  "added": "2026-12-25",
+  "tags": [
+    "christian",
+    "palms"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

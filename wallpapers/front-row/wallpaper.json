@@ -1,0 +1,16 @@
+{
+  "id": "front-row",
+  "name": "Front Row",
+  "kind": "live",
+  "category": "wonder",
+  "order": 146,
+  "about": "Lights, hands and the song everybody knows.",
+  "added": "2026-12-25",
+  "tags": [
+    "music",
+    "concert",
+    "neon"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

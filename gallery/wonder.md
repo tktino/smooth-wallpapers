@@ -1,15 +1,25 @@
 # Hobbies and wonders
 
-For whoever loves a match, a wave, a map or a good book.
+For whoever loves a song, a ride, a map or a good book.
 
-| **Orbit Window** | **Night Match** | **Surf Break** | **Book Nook** |
+| **Balloon Morning** | **Coast Road** | **Front Row** | **Lift-off** |
 | :---: | :---: | :---: | :---: |
-| <img src="../wallpapers/orbit-window/preview/motion.webp" width="200" alt="Orbit Window"> | <img src="../wallpapers/night-match/preview/motion.webp" width="200" alt="Night Match"> | <img src="../wallpapers/surf-break/preview/motion.webp" width="200" alt="Surf Break"> | <img src="../wallpapers/book-nook/preview/motion.webp" width="200" alt="Book Nook"> |
-| The world goes by below. The cat has other things to do. | Full stands, bright lights, and a pass that always arrives. | One wave that never ends. Mind the fin. | Snow outside, a fire inside, one more chapter. |
+| <img src="../wallpapers/balloon-morning/preview/motion.webp" width="200" alt="Balloon Morning"> | <img src="../wallpapers/coast-road/preview/motion.webp" width="200" alt="Coast Road"> | <img src="../wallpapers/front-row/preview/motion.webp" width="200" alt="Front Row"> | <img src="../wallpapers/lift-off/preview/motion.webp" width="200" alt="Lift-off"> |
+| Hot-air balloons over a valley that is still asleep. | The top is down, and the sun is in no hurry. | Lights, hands and the song everybody knows. | Past the clouds and on to the stars. |
 
-| **Circuit City** | **Star Map** | **Night Drive** | **Orrery** |
+| **Loop Coaster** | **Six Strings** | **Knight Moves** | **Yarn Basket** |
 | :---: | :---: | :---: | :---: |
-| <img src="../wallpapers/circuit-city/preview/motion.webp" width="200" alt="Circuit City"> | <img src="../wallpapers/star-map/preview/motion.webp" width="200" alt="Star Map"> | <img src="../wallpapers/night-drive/preview/motion.webp" width="200" alt="Night Drive"> | <img src="../wallpapers/orrery/preview/motion.webp" width="200" alt="Orrery"> |
-| Every signal finds its way. The big chip is happy about it. | Made-up constellations draw themselves, one line at a time. | A striped sun, two palms and a grid that never ends. | A brass model of the planets on old paper, turning at its own pace. |
+| <img src="../wallpapers/loop-coaster/preview/motion.webp" width="200" alt="Loop Coaster"> | <img src="../wallpapers/six-strings/preview/motion.webp" width="200" alt="Six Strings"> | <img src="../wallpapers/knight-move/preview/motion.webp" width="200" alt="Knight Moves"> | <img src="../wallpapers/yarn-basket/preview/motion.webp" width="200" alt="Yarn Basket"> |
+| Hands up! | A guitar hums, and the notes float off. | Two up, one over. | A kitten, and a ball that will not stay in the basket. |
+
+| **Fresh Kicks** | **Orbit Window** | **Book Nook** | **Circuit City** |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/fresh-kicks/preview/motion.webp" width="200" alt="Fresh Kicks"> | <img src="../wallpapers/orbit-window/preview/motion.webp" width="200" alt="Orbit Window"> | <img src="../wallpapers/book-nook/preview/motion.webp" width="200" alt="Book Nook"> | <img src="../wallpapers/circuit-city/preview/motion.webp" width="200" alt="Circuit City"> |
+| Right out of the box, and not one crease. | The world goes by below. The cat has other things to do. | Snow outside, a fire inside, one more chapter. | Every signal finds its way. The big chip is happy about it. |
+
+| **Star Map** | **Night Drive** | **Orrery** |   |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/star-map/preview/motion.webp" width="200" alt="Star Map"> | <img src="../wallpapers/night-drive/preview/motion.webp" width="200" alt="Night Drive"> | <img src="../wallpapers/orrery/preview/motion.webp" width="200" alt="Orrery"> |  |
+| Made-up constellations draw themselves, one line at a time. | A striped sun, two palms and a grid that never ends. | A brass model of the planets on old paper, turning at its own pace. |   |
 
 [Back to all categories](../README.md)

@@ -1,0 +1,15 @@
+{
+  "id": "latte-art",
+  "name": "Latte Art",
+  "kind": "live",
+  "category": "food",
+  "order": 112,
+  "about": "A leaf in the foam. Too nice to stir.",
+  "added": "2026-12-25",
+  "tags": [
+    "coffee",
+    "food"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

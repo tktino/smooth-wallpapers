@@ -27,4 +27,4 @@ for k, ((name, (stars, joins)), (x, y)) in enumerate(zip(FIG.items(), S)):
     layers.append(path("".join(oval(*v, 2.6 + (i % 3) * 0.7) for i, v in enumerate(stars)), "#FFFFFF", 0.35, A, (x, y), moves=[move("alpha", 6, 1, 0.75, 1, phase=p)]))
     layers.append(path("".join(oval(*v, 9) for v in stars), "#9FC0FF", 0.34, A, (x, y), alpha=0.2, moves=[move("alpha", 48, (0, 0.2), (0.14, 1), (0.36, 1), (0.46, 0.2), (1, 0.2), phase=-p)]))
 layers += [path(poly([(0, 0), (-70, 26), (0, 2.4)]), "#FFFFFF", 0.4, (1, 0.12), moves=[move("x", 48, (0, 60), (0.7, 60), (0.72, -420), (1, -420)), move("y", 48, (0, -20), (0.7, -20), (0.72, 158), (1, 158)), move("alpha", 48, (0, 0), (0.7, 0), (0.705, 0.9), (0.72, 0), (1, 0))])]
-write(__file__, layers, ["#0C1633", "#142450", "#1D3160"], [0, 0.5, 1], L, still=7)
+write(__file__, layers, ["#0C1633", "#142450", "#1D3160"], [0, 0.5, 1], L, still=7, calm=("#0C1633", 0.30, 0.10, 0.85))

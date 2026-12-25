@@ -1,0 +1,16 @@
+{
+  "id": "first-shrine",
+  "name": "First Shrine Visit",
+  "kind": "live",
+  "category": "asian-festivals",
+  "order": 79,
+  "about": "Shogatsu: the first sunrise of the year.",
+  "added": "2026-12-25",
+  "tags": [
+    "japan",
+    "new-year",
+    "sunrise"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

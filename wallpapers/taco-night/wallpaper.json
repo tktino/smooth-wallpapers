@@ -1,0 +1,15 @@
+{
+  "id": "taco-night",
+  "name": "Taco Night",
+  "kind": "live",
+  "category": "food",
+  "order": 116,
+  "about": "Three tacos, two limes, no plans.",
+  "added": "2026-12-25",
+  "tags": [
+    "tacos",
+    "food"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

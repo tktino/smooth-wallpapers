@@ -17,6 +17,12 @@ def poly(pts, shut=True):
     return "M" + "L".join(f"{n(x)} {n(y)}" for x, y in pts) + ("Z" if shut else "")
 
 
+def dot(x, y, r):
+    """A small circle of two curves: hundreds of them cost a phone half of what oval() does."""
+    k = r * 4 / 3
+    return f"M{x - r:.1f} {y:.1f}C{x - r:.1f} {y - k:.1f} {x + r:.1f} {y - k:.1f} {x + r:.1f} {y:.1f}C{x + r:.1f} {y + k:.1f} {x - r:.1f} {y + k:.1f} {x - r:.1f} {y:.1f}Z"
+
+
 def oval(x, y, a, b=None):
     b = a if b is None else b
     k, l = a * 0.5523, b * 0.5523
@@ -50,10 +56,31 @@ def hills(wide, tops, deep=900):
     return d + f"L{n(wide)} {deep}L0 {deep}Z"
 
 
+def oneway(d):
+    """Turns shapes that run the other way around, see clockwise(). Only for M L C Z, which is all this kit writes."""
+    out = ""
+    for sub in re.findall(r"M[^M]*", d):
+        seg = [(k, [float(v) for v in re.findall(r"-?\d*\.?\d+", a)]) for k, a in re.findall(r"([MLCZ])([^MLCZ]*)", sub)]
+        seg = [(k, v) for k, v in seg if k != "Z"]
+        ends = [tuple(v[-2:]) for _, v in seg]
+        line = [q for (k, v), e in zip(seg, ends) for q in ([tuple(v[0:2]), tuple(v[2:4]), e] if k == "C" else [e])]
+        if sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(line, line[1:] + line[:1])) >= 0:
+            out += sub
+            continue
+        out += f"M{n(ends[-1][0])} {n(ends[-1][1])}"
+        for i in range(len(seg) - 1, 0, -1):
+            k, v = seg[i]
+            out += (f"C{n(v[2])} {n(v[3])} {n(v[0])} {n(v[1])} " if k == "C" else "L") + f"{n(ends[i - 1][0])} {n(ends[i - 1][1])}"
+        out += "Z"
+    return out
+
+
 def path(d, fill=None, depth=0.0, at=(0.5, 0.5), off=(0, 0), **more):
     o = {"kind": "path", "depth": depth, "d": d, "at": list(at), "off": [round(v, 2) for v in off], **more}
     if fill:
         o["fill"] = fill
+        if not re.search("[HVQ]", d):
+            o["d"] = oneway(d)
     return o
 
 
@@ -288,12 +315,120 @@ def looped(layers, loop, start=0.0):
     return out
 
 
-def write(file, layers, ground, places, loop, fps=30, clock=0.5, still=0.0):
+def hush(color, to=0.28, soft=0.14, much=0.96, bands=9):
+    """A calm sky for the clock: the top of the picture fades into one color, all of it down to `to` - `soft`, nothing below `to` (shares of the height)."""
+    c = [much * i / bands for i in range(bands + 1)]            # what is covered after each band: even steps, so none of them shows
+    return [path(rect(-2000, -1500, 4000, 1500), color, 0.0, (0.5, round(to - soft * i / (bands - 1), 4)), alpha=round(1 - (1 - c[i + 1]) / (1 - c[i]), 3)) for i in range(bands)]
+
+
+def write(file, layers, ground, places, loop, fps=30, clock=1.0, still=0.0, calm=None):
+    """The clock stands before everything (1.0), so that nothing can cover the time. calm: the arguments of hush()."""
     layers = looped(layers, loop)
+    layers += hush(*calm, bands=max(2, min(9, 64 - len(layers)))) if calm else []
     o = {"format": 1, "loop": loop, "fps": fps, "clock": clock, "still": still % loop, "ground": {"colors": ground, "at": places}, "layers": layers}
     text = json.dumps(o, separators=(",", ":")) + "\n"
     print(f"{pathlib.Path(file).resolve().parent.name}: {len(layers)} layers, {len(text) // 1024} KB, {loop} s")
     pathlib.Path(file).with_name("live.json").write_text(text)
+
+
+# ---- Things many pictures need
+def art(at, off, depth, parts, moves=(), **more):
+    """Several (path, color) that belong together and move as one."""
+    return [path(d, c, depth, at, off, **({"moves": list(moves)} if moves else {}), **more) for d, c in parts]
+
+
+def sides(pts):
+    """The right half of a shape, from top to bottom, becomes the whole of it."""
+    return pts + [(-x, y) for x, y in pts[::-1]]
+
+
+def star(k, r, s, x=0, y=0, turn=0):
+    return poly([(x + (r if i % 2 == 0 else s) * math.sin(math.pi * i / k + turn), y - (r if i % 2 == 0 else s) * math.cos(math.pi * i / k + turn)) for i in range(2 * k)])
+
+
+def bloom(x, y, s, k=5, far=0.62, fat=0.46, turn=0.0):
+    """The petals of a small flower."""
+    return "".join(oval(x + s * far * math.sin(turn + 6.28319 * i / k), y - s * far * math.cos(turn + 6.28319 * i / k), s * fat) for i in range(k))
+
+
+def ring(k, r0, r1, wide, shift=0.0):
+    """Petals side by side in a circle."""
+    at = lambda r, a: (r * math.cos(a), r * math.sin(a))
+    m, w = r0 + (r1 - r0) * 0.55, wide * math.pi / k
+    return "".join(curve([at(r0, a), at(m, a - w), at(r1, a), at(m, a + w)], True) for a in (2 * math.pi * (i + shift) / k for i in range(k)))
+
+
+def crescent(x, y, r, cut=0.82, away=0.36, turn=0.0):
+    """A moon that is open to the right, or `turn` degrees further. The tips are where the two circles meet."""
+    d, k = away * r, cut * r
+    ex = (d * d + r * r - k * k) / (2 * d)
+    ey = math.sqrt(r * r - ex * ex)
+    a, b = math.atan2(ey, ex), math.atan2(ey, ex - d)
+    pts = [(r * math.cos(a + (2 * math.pi - 2 * a) * i / 40), r * math.sin(a + (2 * math.pi - 2 * a) * i / 40)) for i in range(41)] + [(d + k * math.cos(b + (2 * math.pi - 2 * b) * i / 40), k * math.sin(b + (2 * math.pi - 2 * b) * i / 40)) for i in range(39, 0, -1)]
+    c, q = math.cos(math.radians(turn)), math.sin(math.radians(turn))
+    return poly([(x + u * c - v * q, y + u * q + v * c) for u, v in pts])
+
+
+# A white bird from above with its wings up and down; use it with flick(2, ...)
+BIRD = [curve([(0, -7), (-4, 0), (-16, -5), (-8, 3), (-3, 5), (0, 12), (3, 5), (8, 3), (16, -5), (4, 0)], True), curve([(0, -7), (-3, 0), (-8, 5), (-5, 7), (-2, 5), (0, 12), (2, 5), (5, 7), (8, 5), (3, 0)], True)]
+
+
+def ribbon(l):
+    """A shape along a line that changes its width. l is a list of x, y and half the width."""
+    out = [[], []]
+    for i, (x, y, w) in enumerate(l):
+        a, b = l[max(0, i - 1)], l[min(len(l) - 1, i + 1)]
+        d = math.hypot(b[0] - a[0], b[1] - a[1])
+        u, v = -(b[1] - a[1]) / d * w, (b[0] - a[0]) / d * w
+        out[0].append((x + u, y + v))
+        out[1].append((x - u, y - v))
+    return curve(out[0]) + "L" + curve(out[1][::-1])[1:] + "Z"
+
+
+def egg(x, y, s=1.0):
+    p = lambda a, b: f"{n(x + a * s)} {n(y + b * s)}"
+    return f"M{p(0, -23)}C{p(9, -23)} {p(16, -6)} {p(16, 3)}C{p(16, 12)} {p(9, 18)} {p(0, 18)}C{p(-9, 18)} {p(-16, 12)} {p(-16, 3)}C{p(-16, -6)} {p(-9, -23)} {p(0, -23)}Z"
+
+
+def leaf(x, y, long, wide, turn):
+    """From x, y to where `turn` (0 is up) points."""
+    s, c = math.sin(turn), -math.cos(turn)
+    return curve([(x, y), (x + s * long * 0.5 - c * wide, y + c * long * 0.5 + s * wide), (x + s * long, y + c * long), (x + s * long * 0.5 + c * wide, y + c * long * 0.5 - s * wide)], True)
+
+
+def stars(count=110, seed=1, until=0.7, colors=("#FFFFFF", "#C9D8FF", "#FFE9B8"), cell=1.5):
+    return [{"kind": "scatter", "seed": seed, "count": count, "cell": cell, "colors": list(colors), "every": [3, 8], "glow": [0.1, 1], "between": [0, until]}]
+
+
+def sun(at, r, c, light, far=3.0, depth=0.02, off=(0, 0)):
+    return [*glow(light, r * far, 0.1, 5, depth, at, off, near=0.4), path(oval(0, 0, r), c, depth, at, off)]
+
+
+def clouds(l, c, loop, alpha=0.8, depth=0.05, size=1.0):
+    """l is a list of height, distance and way (1 or -1)."""
+    s = size
+    d = oval(0, 0, 60 * s, 16 * s) + oval(-42 * s, 6 * s, 34 * s, 12 * s) + oval(46 * s, 7 * s, 38 * s, 12 * s) + oval(8 * s, -9 * s, 32 * s, 15 * s)
+    return [path(d, c, depth, (0, y), tile=t, alpha=alpha, moves=[move("x", loop, 0, way * t, ease="line")]) for y, t, way in l]
+
+
+def flame(at, x, y, s=1.0, p=0.0, depth=0.55, light=44, moves=(), c="#FFB03F"):
+    dance = [move("scale", 1.5, 1, 1.13, 0.93, 1.08, 1, phase=p), move("turn", 3, -4, 5, -4, phase=p)]
+    m = list(moves)
+    return ([path(oval(0, 0, light * s), "#FFC46B", round(depth - 0.01, 3), at, (x, y - 8 * s), alpha=0.15, moves=m + dance[:1])] if light else []) + [
+        path(curve([(0, -22 * s), (7.5 * s, -6 * s), (0, 5 * s), (-7.5 * s, -6 * s)], True), c, depth, at, (x, y), moves=m + dance), path(curve([(0, -12 * s), (3.8 * s, -3 * s), (0, 3 * s), (-3.8 * s, -3 * s)], True), "#FFF6D0", depth, at, (x, y), moves=m + dance)]
+
+
+def candles(at, l, depth=0.5, wide=10, light=44, y=0):
+    """l is a list of x, height and color. They stand on y."""
+    inks = {}
+    for x, h, c in l:
+        inks[c] = inks.get(c, "") + rect(x - wide / 2, y - h, wide, h)
+    return [path(d, c, depth, at) for c, d in inks.items()] + [f for i, (x, h, c) in enumerate(l) for f in flame(at, x, y - h - 4, wide / 10, i * 0.37 % 1, round(depth + 0.02, 3), light)]
+
+
+def diya(at, l, depth=0.5, bowl="#B8522F", rim="#E8874B", light=34):
+    """Small clay lamps at x, y with size s."""
+    return [path("".join(curve([(x - 15 * s, y - 2 * s), (x - 9 * s, y + 9 * s), (x, y + 11 * s), (x + 9 * s, y + 9 * s), (x + 15 * s, y - 2 * s)]) + "Z" for x, y, s in l), bowl, depth, at), path("".join(oval(x, y - 2 * s, 15 * s, 4 * s) for x, y, s in l), rim, depth, at)] + [f for i, (x, y, s) in enumerate(l) for f in flame(at, x, y - 3 * s, 0.8 * s, i * 0.37 % 1, round(depth + 0.02, 3), light)]
 
 
 class Room:
@@ -444,3 +579,8 @@ class Room:
         rows = ["".join(name[c] if c else "." for c in grid[y][x0:x1]) for y in range(y0, y1)]
         off = ((x0 + x1) / 2 * cell - self.at[0] * 360, (y0 + y1) / 2 * cell - self.at[1] * 360)
         return [pixels(rows, {signs[i]: "#%02X%02X%02X" % c for i, c in enumerate(keep)}, cell, 0.5, self.at, off)]
+
+
+def folk(l, tall=9):
+    """People from behind, as a crowd is seen. l is a list of x, y and the size of the head."""
+    return "".join(oval(x, y, r, r * 1.12) + curve([(x - r * 2.1, y + r * tall), (x - r * 2.1, y + r * 4.6), (x - r * 1.95, y + r * 2.6), (x - r * 1.2, y + r * 1.55), (x, y + r * 1.1), (x + r * 1.2, y + r * 1.55), (x + r * 1.95, y + r * 2.6), (x + r * 2.1, y + r * 4.6), (x + r * 2.1, y + r * tall)]) + "Z" for x, y, r in l)

@@ -1,0 +1,16 @@
+{
+  "id": "regatta",
+  "name": "Regatta",
+  "kind": "live",
+  "category": "sports",
+  "order": 108,
+  "about": "Bright sails on a windy bay.",
+  "added": "2026-12-25",
+  "tags": [
+    "sailing",
+    "sea",
+    "sports"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

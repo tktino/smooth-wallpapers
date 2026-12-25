@@ -1,0 +1,16 @@
+{
+  "id": "sukkah-night",
+  "name": "Night in the Sukkah",
+  "kind": "live",
+  "category": "jewish",
+  "order": 48,
+  "about": "A leafy hut under the stars, for Sukkot.",
+  "added": "2026-12-25",
+  "tags": [
+    "jewish",
+    "sukkot",
+    "stars"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

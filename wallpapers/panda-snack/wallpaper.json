@@ -1,0 +1,16 @@
+{
+  "id": "panda-snack",
+  "name": "Panda Snack",
+  "kind": "live",
+  "category": "nature",
+  "order": 137,
+  "about": "Bamboo for breakfast. Bamboo for lunch.",
+  "added": "2026-12-25",
+  "tags": [
+    "panda",
+    "bamboo",
+    "cute"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

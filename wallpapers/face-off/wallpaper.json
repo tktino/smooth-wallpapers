@@ -1,0 +1,16 @@
+{
+  "id": "face-off",
+  "name": "Fresh Ice",
+  "kind": "live",
+  "category": "sports",
+  "order": 97,
+  "about": "The puck slides, the net shakes.",
+  "added": "2026-12-25",
+  "tags": [
+    "ice-hockey",
+    "sports",
+    "winter"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

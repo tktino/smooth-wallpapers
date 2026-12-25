@@ -1,0 +1,15 @@
+{
+  "id": "lift-off",
+  "name": "Lift-off",
+  "kind": "live",
+  "category": "wonder",
+  "order": 147,
+  "about": "Past the clouds and on to the stars.",
+  "added": "2026-12-25",
+  "tags": [
+    "rocket",
+    "space"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

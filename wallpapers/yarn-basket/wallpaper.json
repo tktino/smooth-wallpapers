@@ -1,0 +1,16 @@
+{
+  "id": "yarn-basket",
+  "name": "Yarn Basket",
+  "kind": "live",
+  "category": "wonder",
+  "order": 151,
+  "about": "A kitten, and a ball that will not stay in the basket.",
+  "added": "2026-12-25",
+  "tags": [
+    "knitting",
+    "cat",
+    "cozy"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

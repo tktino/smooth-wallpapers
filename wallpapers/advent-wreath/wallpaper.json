@@ -1,0 +1,16 @@
+{
+  "id": "advent-wreath",
+  "name": "Advent Wreath",
+  "kind": "live",
+  "category": "christian",
+  "order": 29,
+  "about": "Four candles, three violet and one rose, one for each Sunday.",
+  "added": "2026-12-25",
+  "tags": [
+    "christian",
+    "advent",
+    "candles"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

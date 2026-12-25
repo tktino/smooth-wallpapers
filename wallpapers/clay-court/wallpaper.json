@@ -1,0 +1,15 @@
+{
+  "id": "clay-court",
+  "name": "Clay Court",
+  "kind": "live",
+  "category": "sports",
+  "order": 92,
+  "about": "A rally that never ends.",
+  "added": "2026-12-25",
+  "tags": [
+    "tennis",
+    "sports"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

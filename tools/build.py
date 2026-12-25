@@ -8,6 +8,7 @@
 import hashlib, os, json, math, pathlib, re, sys
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image, ImageChops
+import clock
 from smooth_live import Live, outline
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -205,6 +206,13 @@ def loops(d):
     return list(wrong)
 
 
+def quiet(d):
+    """What stands in the way of the time on the home screen, for every kind of wallpaper. Runs beside others."""
+    r = clock.look(d.name)
+    why = [("front", r["front"] > 0 and (d / "live.json").exists(), "something passes in front of the clock"), ("dim", r["dim"] < 2.5, "it gets too bright behind the clock"), ("busy", r["busy"] > 10, "too many hard edges behind the clock"), ("stir", r["stir"] > 12, "too much moves behind the clock")]
+    return [f"{d.name}: {w} ({k} {r[k]})" for k, bad, w in why if bad]
+
+
 # ---- The catalog
 def entry(path, kind):
     if not need(path.exists(), f"{path.relative_to(ROOT)} is missing"):
@@ -300,6 +308,8 @@ def main():
     found = [(f, json.loads(f.read_text())) for f in sorted(ROOT.glob("wallpapers/*/wallpaper.json"))]
     with ProcessPoolExecutor(os.cpu_count() - 1 if (os.cpu_count() or 1) > 4 else 2) as pool:
         for l in pool.map(loops, [f.parent for f, o in found if o["kind"] == "live"]):
+            wrong.extend(l)
+        for l in pool.map(quiet, [f.parent for f, _ in found]):
             wrong.extend(l)
     if not check:
         with ProcessPoolExecutor(os.cpu_count() - 1 if (os.cpu_count() or 1) > 4 else 2) as pool:

@@ -1,0 +1,17 @@
+{
+  "id": "boba-tea",
+  "name": "Bubble Tea",
+  "kind": "live",
+  "category": "food",
+  "order": 115,
+  "about": "Pearls go up, pearls come down.",
+  "added": "2026-12-25",
+  "tags": [
+    "boba",
+    "tea",
+    "food",
+    "cute"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

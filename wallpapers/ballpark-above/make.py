@@ -1,0 +1,17 @@
+"""Writes live.json: Baseball from high above: a long fly ball over the diamond. Run it after changing anything here, then tools/build.py."""
+import math, pathlib, random, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
+from kit import *
+
+L, A = 8, (0.5, 0.60)
+s = 150 / 2 ** 0.5
+H, B1, B2, B3 = (0, 130), (s * 1.0, 130 - s), (0, 130 - 2 * s), (-s, 130 - s)
+base = lambda p, r=6: poly([(p[0], p[1] - r), (p[0] + r, p[1]), (p[0], p[1] + r), (p[0] - r, p[1])])
+fan = lambda r, a0=-135, a1=-45, x=0, y=130: [(x + r * math.cos(math.radians(a)), y + r * math.sin(math.radians(a))) for a in range(a0, a1 + 1, 3)]
+fly = lambda: [move("x", 4, (0, 0), (1, 70), ease="line"), move("y", 4, (0, 120), (1, -560), ease="line")]
+stitch = "".join(poly([(k * (13 + 6 * math.cos(t)), 30 * math.sin(t)), (k * (20 + 6 * math.cos(t)), 30 * math.sin(t) + 4)], False) for k in (-1, 1) for t in [(-1.2 + 0.3 * i) for i in range(9)])
+layers = [path(poly([(0, 150)] + fan(520, -138, -42)), "#C98A54", 0.02, A), path(poly([(0, 118)] + fan(486, -135, -45)), "#4F9E50", 0.03, A), *[path("".join(poly(fan(r + 26, -135, -45) + fan(r, -135, -45)[::-1]) for r in range(230, 460, 52)), "#5DB05A", 0.03, A)], path(poly(fan(512, -138, -42) + fan(486, -138, -42)[::-1]), "#2F6B4A", 0.04, A), path(poly(fan(516, -138, -42) + fan(509, -138, -42)[::-1]), "#FFD45F", 0.04, A),
+          path(poly([(0, 150)] + fan(214, -138, -42, 0, 106)), "#C98A54", 0.05, A), path(poly([(0, 130 - 26), (s - 26, 130 - s), (0, 130 - 2 * s + 26), (-s + 26, 130 - s)]), "#5DB05A", 0.06, A), path(oval(0, 130 - s, 15), "#C98A54", 0.07, A), path(oval(0, 138, 30), "#C98A54", 0.05, A), path(poly([H, (0 + 360, 130 - 360)], False) + poly([H, (-360, 130 - 360)], False), None, 0.08, A, stroke="#FFFFFF", width=3),
+          path("".join(base(p) for p in (B1, B2, B3)) + poly([(-6, 124), (6, 124), (6, 131), (0, 137), (-6, 131)]) + rect(-5, 129 - s, 10, 3), "#FFFFFF", 0.09, A), path("".join(poly(l, False) for l in ([(-10, 118), (-22, 118), (-22, 144), (-10, 144)], [(10, 118), (22, 118), (22, 144), (10, 144)])), None, 0.09, A, stroke="#FFFFFF", width=2), *[path(oval(0, 0, 60, 26) + oval(40, 14, 44, 20) + oval(-40, 12, 40, 18), "#FFFFFF", 0.8, (0, y), tile=560, alpha=0.22, moves=[move("x", 8, 0, w * 560, ease="line")]) for y, w in ((0.24, 1), (0.86, -1))],
+          path(oval(0, 0, 13, 12), "#1F4A2F", 0.5, A, alpha=0.35, moves=[*fly(), move("scale", 4, 0.4, 1.3, 0.8), move("alpha", 4, (0, 0), (0.06, 1), (0.9, 1), (0.98, 0), (1, 0))]), *art(A, (0, 0), 0.7, [(oval(0, 0, 30), "#FFFDF6"), (poly(around(0, 0, 30, 30, 8, 10, 170) + [(-24, 12), (0, 20), (24, 12)]), "#E6DFD2")], [*fly()[:1], move("y", 4, (0, 120), (0.5, -330), (1, -600)), move("scale", 4, (0, 0.2), (0.5, 1.5), (1, 0.9)), move("turn", 4, 0, 360, ease="line"), move("alpha", 4, (0, 0), (0.04, 1), (0.97, 1), (1, 0))]), path(curve([(-20, -24), (-10, 0), (-20, 24)]) + curve([(20, -24), (10, 0), (20, 24)]) + "".join(poly([(k * (x - 4), y - 2), (k * (x + 3), y + 1)], False) for k in (-1, 1) for x, y in ((17.5, -18), (14, -11), (12, -4), (12, 4), (14, 11), (17.5, 18))), None, 0.71, A, stroke="#D9343F", width=1.8, moves=[*fly()[:1], move("y", 4, (0, 120), (0.5, -330), (1, -600)), move("scale", 4, (0, 0.2), (0.5, 1.5), (1, 0.9)), move("turn", 4, 0, 360, ease="line"), move("alpha", 4, (0, 0), (0.04, 1), (0.97, 1), (1, 0))])]
+write(__file__, layers, ["#3F8A4A", "#4A9850"], [0, 1], L, still=1.5, calm=("#2F7040", 0.27))

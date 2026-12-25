@@ -1,0 +1,17 @@
+{
+  "id": "red-eggs",
+  "name": "Red Eggs",
+  "kind": "live",
+  "category": "christian",
+  "order": 35,
+  "about": "Orthodox Easter: red eggs and candles below golden domes.",
+  "added": "2026-12-25",
+  "tags": [
+    "christian",
+    "orthodox",
+    "easter",
+    "candles"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

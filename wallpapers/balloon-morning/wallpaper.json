@@ -1,0 +1,16 @@
+{
+  "id": "balloon-morning",
+  "name": "Balloon Morning",
+  "kind": "live",
+  "category": "wonder",
+  "order": 144,
+  "about": "Hot-air balloons over a valley that is still asleep.",
+  "added": "2026-12-25",
+  "tags": [
+    "balloons",
+    "sky",
+    "travel"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

@@ -1,0 +1,18 @@
+"""Writes live.json: Rosh Hashanah: apples, honey and a shofar for a sweet year. Run it after changing anything here, then tools/build.py."""
+import math, pathlib, random, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
+from kit import *
+
+L, H = 24, (0.5, 0.66)
+apple = lambda x, y, s: curve([(x, y - 22 * s), (x + 17 * s, y - 29 * s), (x + 31 * s, y - 12 * s), (x + 24 * s, y + 18 * s), (x + 9 * s, y + 28 * s), (x, y + 25 * s), (x - 9 * s, y + 28 * s), (x - 24 * s, y + 18 * s), (x - 31 * s, y - 12 * s), (x - 17 * s, y - 29 * s)], True)
+A_ = [(-104, 48, 1.15, "#D9343F"), (-54, 70, 1.05, "#8FB83F"), (112, 60, 1.1, "#D9343F")]
+drop = lambda l, r, o: curve([(l, -40), (l, -8), ((l + r) / 2, o), (r, -8), (r, -40)]) + "Z"
+HORN = [(-92, -30, 3.4), (-74, -12, 5), (-50, 8, 7.5), (-22, 22, 10.5), (10, 26, 13.5), (40, 14, 16.5), (62, -14, 20), (75, -46, 23), (77, -64, 25)]
+layers = [*glow("#FFF6D0", 210, 0.12, 6, 0.03, (0.5, 0.30), near=0.3), path(ring(40, 60, 168, 0.4), "#FFE9A8", 0.04, (0.5, 0.30), alpha=0.5, moves=[move("turn", 24, 0, 9, 0)]), *art((0.5, 0.30), (0, 0), 0.1, [(ribbon(HORN), "#A8794A"), (ribbon([(x, y - w * 0.3, w * 0.5) for x, y, w in HORN]), "#D9B27F"), (oval(76, -66, 25, 13), "#4A3222"), ("".join(ribbon([(x - w * 0.35, y - w, 1.3), (x + w * 0.1, y, 1.6), (x + w * 0.35, y + w, 1.3)]) for x, y, w in HORN[2:7]), "#8A5F38")], [move("turn", 6, -2, 3, -2)]),
+          *[path(poly(around(0, 0, 24, 24, 12, 222, 318), False), None, 0.12, (0.5, 0.30), (76, -76), stroke="#C98F3F", width=3, moves=[move("y", 6, 0, -54, phase=k / 3, ease="line"), move("scale", 6, 0.5, 2, phase=k / 3, ease="line"), move("alpha", 6, (0, 0), (0.2, 0.7), (1, 0), phase=k / 3)]) for k in range(3)],
+          path(rect(-2000, 0, 4000, 1000), "#FFF9EE", 0.4, H), path("".join(poly([(x, 0), (x + 20, 16), (x + 40, 0)]) for x in range(0, 360, 40)), "#8FB8D9", 0.41, H, tile=360), path(rect(-2000, -4, 4000, 5), "#8FB8D9", 0.41, H), path("".join(oval(x, 180 + 40 * (x // 30 % 2), 4) for x in range(15, 360, 30)), "#C4DAEA", 0.41, H, tile=360),
+          path(oval(10, 92, 62, 13) + "".join(oval(x, y + 27 * s, 30 * s, 6 * s) for x, y, s, _ in A_), "#E0D3BC", 0.45, H), *art(H, (10, 20), 0.5, [(curve([(-40, -46), (-56, -20), (-56, 40), (-42, 72), (42, 72), (56, 40), (56, -20), (40, -46)]) + "Z", "#F2A93A"), (curve([(-46, -30), (-46, 40), (-34, 60), (-28, 60), (-36, 30), (-34, -36)], True), "#FFD57A"), (rect(-46, -58, 92, 14), "#FFF3D6"), (drop(-40, -22, 14) + drop(-8, 14, 32), "#F7BE55"), (poly([(16 * math.cos(math.radians(60 * i + 30)), 14 + 16 * math.sin(math.radians(60 * i + 30))) for i in range(6)]), "#D98A24")]),
+          *art(H, (10, 20), 0.52, [(poly([(-3, -20), (3, -20), (3, -96), (-3, -96)]), "#A8743F"), (oval(0, -106, 14, 17), "#C98F55"), ("".join(rect(-13, y, 26, 2.4) for y in (-116, -109, -102, -95)), "#8A5A30")], [move("turn", 6, 14, 18, 14)]),
+          *[path(apple(x, y, s), c, 0.55, H) for x, y, s, c in A_], path("".join(oval(x - 14 * s, y - 10 * s, 5 * s, 9 * s) for x, y, s, _ in A_), "#FFFFFF", 0.56, H, alpha=0.5), path("".join(rect(x - 1.5, y - 36 * s, 3, 15 * s) for x, y, s, _ in A_), "#6B4A30", 0.56, H), path("".join(leaf(x, y - 30 * s, 20 * s, 5 * s, 1.0) for x, y, s, _ in A_), "#5F9A4A", 0.56, H),
+          *[path(d, c, 0.8, (0.62, 0.50), moves=[*along(12, lambda t: (110 * math.sin(6.28319 * t), 34 * math.sin(12.5664 * t)), 32, turn=False)]) for d, c in ((oval(-3, -6, 7, 4) + oval(4, -6, 6, 4), "#E3F2FA"), (oval(0, 0, 8, 5.4), "#F2B52F"), (rect(-3, -5, 2.6, 10) + rect(2, -4.6, 2.4, 9.2), "#3A2A20"))]]
+write(__file__, layers, ["#BFE0F0", "#F2EBCF", "#FFE0A0"], [0, 0.4, 0.68], L, still=1)

@@ -35,4 +35,4 @@ layers = [
         {"kind": "fall", "depth": 0.75, "seed": 23, "count": 20, "cell": 3, "speed": [38, 50], "sway": [6, 14], "swing": [5, 9], "snap": True, "sprites": [{"rows": STAR, "colors": W}, {"rows": PLUS, "colors": W}]},
         {"kind": "fall", "depth": 0.95, "seed": 42, "count": 5, "cell": 3.5, "speed": [58, 70], "sway": [8, 18], "swing": [5, 8], "snap": True, "sprites": [{"rows": BIG, "colors": W}]},
 ]
-write(__file__, layers, ["#4B4F57", "#5C6169", "#6C717A"], [0, 0.55, 1], 24, fps=24, still=7)
+write(__file__, layers, ["#4B4F57", "#5C6169", "#6C717A"], [0, 0.55, 1], 24, fps=24, still=7, calm=("#4B4F57", 0.30, 0.10, 0.75))

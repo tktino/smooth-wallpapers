@@ -1,0 +1,17 @@
+{
+  "id": "first-crescent",
+  "name": "First Crescent",
+  "kind": "live",
+  "category": "muslim",
+  "order": 42,
+  "about": "The first thin moon of the Islamic new year.",
+  "added": "2026-12-25",
+  "tags": [
+    "muslim",
+    "new-year",
+    "moon",
+    "desert"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

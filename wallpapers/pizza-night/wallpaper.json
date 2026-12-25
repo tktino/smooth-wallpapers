@@ -1,0 +1,15 @@
+{
+  "id": "pizza-night",
+  "name": "Pizza Night",
+  "kind": "live",
+  "category": "food",
+  "order": 114,
+  "about": "Somebody always takes the first slice.",
+  "added": "2026-12-25",
+  "tags": [
+    "pizza",
+    "food"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

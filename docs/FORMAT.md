@@ -95,6 +95,20 @@ Every live wallpaper in this repository is a perfect loop. `loop` is 4 to 60 sec
 
 `tools/build.py` checks this by drawing the picture right before and right after every such point, in three window sizes, and by comparing the first picture with the one a loop later.
 
+## The clock
+
+The time and the date stand in the upper quarter of a tall screen: from 8 to 92 percent of the width and from 4.5 to 25.5 percent of the height. They are white, and the launcher darkens the picture behind them as much as the still picture needs. In this repository:
+
+- `clock` is 1 in every live wallpaper, so no layer is ever drawn in front of the time.
+- Nothing much brighter than the still picture may pass there, because the shade does not follow it.
+- Hard edges and things that move stay out of it.
+
+`tools/clock.py` measures all of that over one whole loop, and `tools/build.py` refuses a wallpaper that fails.
+
+## Shapes that overlap
+
+Shapes in one filled `path` that overlap have to run the same way around. Where one runs the other way, there is a hole. `tools/build.py` checks this too.
+
 ## Changing the format
 
 New fields and kinds get a new number in `needs`, so launchers that are already out there leave those wallpapers out and keep working. A field never changes its meaning.

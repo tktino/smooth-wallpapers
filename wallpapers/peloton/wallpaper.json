@@ -1,0 +1,15 @@
+{
+  "id": "peloton",
+  "name": "Peloton",
+  "kind": "live",
+  "category": "sports",
+  "order": 99,
+  "about": "The bunch rolls through the fields.",
+  "added": "2026-12-25",
+  "tags": [
+    "cycling",
+    "sports"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

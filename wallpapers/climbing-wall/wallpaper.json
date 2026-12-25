@@ -1,0 +1,15 @@
+{
+  "id": "climbing-wall",
+  "name": "Climbing Wall",
+  "kind": "live",
+  "category": "sports",
+  "order": 107,
+  "about": "Bright holds and a swinging rope.",
+  "added": "2026-12-25",
+  "tags": [
+    "climbing",
+    "sports"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

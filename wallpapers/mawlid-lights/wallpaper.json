@@ -1,0 +1,16 @@
+{
+  "id": "mawlid-lights",
+  "name": "Mawlid Lights",
+  "kind": "live",
+  "category": "muslim",
+  "order": 40,
+  "about": "Strings of light over a green dome.",
+  "added": "2026-12-25",
+  "tags": [
+    "muslim",
+    "mawlid",
+    "lights"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

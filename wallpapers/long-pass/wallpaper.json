@@ -1,0 +1,15 @@
+{
+  "id": "long-pass",
+  "name": "Long Pass",
+  "kind": "live",
+  "category": "sports",
+  "order": 95,
+  "about": "A tight spiral over the yard lines.",
+  "added": "2026-12-25",
+  "tags": [
+    "american-football",
+    "sports"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

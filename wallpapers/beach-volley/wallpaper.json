@@ -1,0 +1,16 @@
+{
+  "id": "beach-volley",
+  "name": "Beach Volley",
+  "kind": "live",
+  "category": "sports",
+  "order": 104,
+  "about": "The ball floats over the net, and the sea does not care.",
+  "added": "2026-12-25",
+  "tags": [
+    "volleyball",
+    "beach",
+    "sports"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

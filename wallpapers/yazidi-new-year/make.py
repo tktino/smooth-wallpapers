@@ -1,0 +1,16 @@
+"""Writes live.json: The Yazidi new year, with colored eggs and red spring flowers. Run it after changing anything here, then tools/build.py."""
+import math, pathlib, random, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
+from kit import *
+
+L, A = 24, (0.5, 0.56)
+q = random.Random(4)
+cone = lambda x, y, w, h: poly([(x - w, y), (x - w * 0.82, y - h * 0.16), (x, y - h), (x + w * 0.82, y - h * 0.16), (x + w, y)])
+folds = lambda x, y, w, h: "".join(poly([(x + w * u, y), (x + w * (u + 0.13), y), (x + 1, y - h * 0.97), (x, y - h)]) for u in (-0.8, -0.42, -0.06, 0.3, 0.66))
+C = [(0, -44, 48, 148), (-92, -30, 32, 98), (90, -34, 34, 106)]
+E_ = [(-96, 1.1, "#D9304F"), (-54, 1.2, "#F2B52F"), (-8, 1.3, "#D9304F"), (42, 1.2, "#3FA06B"), (88, 1.1, "#5F6FD0"), (-74, 1.0, "#7F4FA8"), (18, 1.05, "#F2752F")]
+anem = lambda x, y, s: bloom(x, y, 12 * s, 6, 0.6, 0.52)
+F_ = [(q.uniform(0, 410), q.uniform(60, 330), q.uniform(0.8, 1.4)) for _ in range(52)]
+layers = [*sun((0.5, 0.30), 52, "#FFF3C4", "#FFE48F", 4), path(ring(21, 58, 104, 0.4), "#FFD84F", 0.03, (0.5, 0.30), moves=[move("turn", 24, 0, 360 / 21 * 2, ease="line")]), *clouds([(0.09, 440, 1), (0.24, 520, -1)], "#FFFFFF", L, 0.75), path(poly([(-240, 60), (-170, -60), (-120, -20), (-50, -110), (10, -50), (80, -130), (150, -30), (190, -60), (240, 60)]), "#B8A8C0", 0.06, (0.5, 0.56)), path(hills(480, [34, 66, 40, 74]), "#A8B87F", 0.1, (0.3, 0.60), tile=480), *art(A, (0, 0), 0.2, [(rect(-132, -34, 264, 70) + rect(-50, -48, 100, 20), "#E8D3AE"), ("".join(cone(*v) for v in C), "#F7E8CC"), ("".join(folds(*v) for v in C), "#D9BE94"), ("".join(oval(x, y - h - 4, 4.4) for x, y, w, h in C), "#F2B52F"), ("".join(curve([(x - 9, 36), (x - 9, 8), (x, -4), (x + 9, 8), (x + 9, 36)]) + "Z" for x in (-100, -64, 64, 100)) + curve([(-15, 36), (-15, -4), (0, -20), (15, -4), (15, 36)]) + "Z", "#8A5F45"), (rect(-136, -38, 272, 6), "#C9A878")]), *[path(ribbon([(0, 0, 2), (16, 5, 5), (34, 0, 4), (52, 8, 2)]), c, 0.21, A, (x, y - h - 2), moves=[move("turn", 3, -8, 8, -8, phase=x / 200 + 0.5)]) for (x, y, w, h), c in zip(C, ("#D9304F", "#3FA06B", "#F2C04B"))], path(ALL(36), "#8FB06A", 0.3, A), path(ALL(90), "#7AA05A", 0.35, A), path("".join(rect(x - 1, y, 2, 24) + leaf(x, y + 24, 20, 4, a) for x, y, s in F_ for a in (0.6,)), "#4F8045", 0.4, A, tile=420), path("".join(anem(*v) for v in F_), "#D9304F", 0.41, A, tile=420, moves=[move("x", 4, -1.5, 1.5, -1.5)]), path("".join(oval(x, y, 4 * s) for x, y, s in F_), "#2A1A2F", 0.42, A, tile=420, moves=[move("x", 4, -1.5, 1.5, -1.5)]),
+          *art((0.5, 0.88), (0, 0), 0.6, [(oval(0, 24, 148, 34), "#8A5A3A"), (oval(0, 17, 148, 32), "#C98F5A"), (oval(0, 15, 134, 26), "#A8703F")]), *[path(egg(x, 0 if i < 5 else 20, s), c, 0.62, (0.5, 0.88)) for i, (x, s, c) in enumerate(E_)], path("".join(oval(x + a * s, (0 if i < 5 else 20) + b * s, 2 * s) for i, (x, s, _) in enumerate(E_) for a, b in ((-7, -3), (0, -8), (7, -3), (-5, 7), (5, 7))), "#FFF6E0", 0.63, (0.5, 0.88)), *falling(16, (20, 30), [[(oval(0, 0, 5, 3), "#E85F78")], [(oval(0, 0, 3, 5), "#F7A0B0")]], L, 5, 6, (10, 18), (4, 6), 0.9)]
+write(__file__, layers, ["#7FC4E8", "#D9ECE3", "#FFF0C4"], [0, 0.36, 0.58], L, still=1)

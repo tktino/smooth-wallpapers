@@ -1,0 +1,16 @@
+{
+  "id": "sumo-ring",
+  "name": "Sumo Ring",
+  "kind": "live",
+  "category": "sports",
+  "order": 106,
+  "about": "The clay ring and the hanging roof with its four tassels.",
+  "added": "2026-12-25",
+  "tags": [
+    "sumo",
+    "japan",
+    "sports"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

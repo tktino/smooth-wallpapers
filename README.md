@@ -56,12 +56,100 @@ Streets, rooftops and lights from around the world.
 
 Days that people look forward to, all over the world.
 
-| **2027** | **Under the Tree** | **Eight Lights** | **Dragon Parade** |
+| **Seven Candles** | **2027** | **Dragon Parade** | **Pumpkin Hill** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/2027/preview/motion.webp" width="200" alt="2027"> | <img src="wallpapers/under-the-tree/preview/motion.webp" width="200" alt="Under the Tree"> | <img src="wallpapers/eight-lights/preview/motion.webp" width="200" alt="Eight Lights"> | <img src="wallpapers/dragon-parade/preview/motion.webp" width="200" alt="Dragon Parade"> |
-| The old year drops out, the new one falls into place. Pixel numbers and fireworks over a smooth night. | Lights, presents, and a toy train that goes around and around. | The candles of Hanukkah light one after another while the top spins. | A dragon dances past the moon for the Lunar New Year. |
+| <img src="wallpapers/seven-candles/preview/motion.webp" width="200" alt="Seven Candles"> | <img src="wallpapers/2027/preview/motion.webp" width="200" alt="2027"> | <img src="wallpapers/dragon-parade/preview/motion.webp" width="200" alt="Dragon Parade"> | <img src="wallpapers/pumpkin-hill/preview/motion.webp" width="200" alt="Pumpkin Hill"> |
+| Kwanzaa: one more candle every night. | The old year drops out, the new one falls into place. Pixel numbers and fireworks over a smooth night. | A dragon dances past the moon for the Lunar New Year. | Three grins, a few bats, and a ghost who is a little shy. |
 
-[See all 9](gallery/holidays.md)
+[See all 5](gallery/holidays.md)
+
+### Christian holidays
+
+From Advent to Pentecost, in the West and in the East.
+
+| **Easter Morning** | **Advent Wreath** | **Three Kings** | **Saint Lucy** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/easter-morning/preview/motion.webp" width="200" alt="Easter Morning"> | <img src="wallpapers/advent-wreath/preview/motion.webp" width="200" alt="Advent Wreath"> | <img src="wallpapers/three-kings/preview/motion.webp" width="200" alt="Three Kings"> | <img src="wallpapers/saint-lucy/preview/motion.webp" width="200" alt="Saint Lucy"> |
+| Lilies, painted eggs and a church in the first sun. | Four candles, three violet and one rose, one for each Sunday. | Epiphany: three crowned riders follow a star. | A crown of candles by the window, on one of the darkest days. |
+
+[See all 10](gallery/christian.md)
+
+### Muslim holidays
+
+Ramadan, both Eids and other nights to remember.
+
+| **Eid Morning** | **Around the Kaaba** | **Mawlid Lights** | **Night of Power** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/eid-morning/preview/motion.webp" width="200" alt="Eid Morning"> | <img src="wallpapers/around-the-kaaba/preview/motion.webp" width="200" alt="Around the Kaaba"> | <img src="wallpapers/mawlid-lights/preview/motion.webp" width="200" alt="Mawlid Lights"> | <img src="wallpapers/night-of-power/preview/motion.webp" width="200" alt="Night of Power"> |
+| Sweets, lights and a new moon at the end of the fast. | Pilgrims walk around the Kaaba, at the time of Hajj and Eid al-Adha. | Strings of light over a green dome. | Laylat al-Qadr: light comes down until dawn. |
+
+[See all 6](gallery/muslim.md)
+
+### Jewish holidays
+
+A year of candles, bread, books and trees.
+
+| **Friday Candles** | **Honey New Year** | **Seder Night** | **Yom Kippur** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/friday-candles/preview/motion.webp" width="200" alt="Friday Candles"> | <img src="wallpapers/honey-new-year/preview/motion.webp" width="200" alt="Honey New Year"> | <img src="wallpapers/seder-night/preview/motion.webp" width="200" alt="Seder Night"> | <img src="wallpapers/yom-kippur/preview/motion.webp" width="200" alt="Yom Kippur"> |
+| Shabbat: two candles, warm bread, and a street that goes quiet. | Rosh Hashanah: apples, honey and a shofar for a sweet year. | A set table, four cups and one door left open. | The gates, still open at the last light. |
+
+[See all 12](gallery/jewish.md)
+
+### Hindu, Sikh and Jain
+
+Lamps, colors, drums and rivers.
+
+| **Golden Temple** | **Marble and Lotus** | **Ganesh Chaturthi** | **Durga Puja** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/golden-temple/preview/motion.webp" width="200" alt="Golden Temple"> | <img src="wallpapers/marble-lotus/preview/motion.webp" width="200" alt="Marble and Lotus"> | <img src="wallpapers/ganesh-chaturthi/preview/motion.webp" width="200" alt="Ganesh Chaturthi"> | <img src="wallpapers/durga-puja/preview/motion.webp" width="200" alt="Durga Puja"> |
+| Gurpurab: the Golden Temple and its lights, twice, in still water. | A white Jain temple and a lotus, for Paryushan and Mahavir Jayanti. | Modak, red hibiscus and fresh grass, set out for Ganesha. | The goddess comes home to the sound of drums. |
+
+[See all 16](gallery/indian-faiths.md)
+
+### Buddhist and East Asian
+
+Lanterns, wishes and the full moon.
+
+| **Vesak** | **Bodhi Tree** | **Moon Rabbit** | **Prayer Flags** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/vesak-lanterns/preview/motion.webp" width="200" alt="Vesak"> | <img src="wallpapers/bodhi-tree/preview/motion.webp" width="200" alt="Bodhi Tree"> | <img src="wallpapers/moon-rabbit/preview/motion.webp" width="200" alt="Moon Rabbit"> | <img src="wallpapers/prayer-flags/preview/motion.webp" width="200" alt="Prayer Flags"> |
+| Paper lanterns under the full moon of May. | An old fig tree and the morning star. | Mooncakes, lanterns and the rabbit in the moon, for Mid-Autumn. | Losar: five colors in the wind of the highest mountains. |
+
+[See all 10](gallery/asian-festivals.md)
+
+### Faiths of the world
+
+Old and young traditions, each with its own day.
+
+| **Seven S Table** | **Garden of Roses** | **Yazidi New Year** | **Feast of the Sun** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/seven-s-table/preview/motion.webp" width="200" alt="Seven S Table"> | <img src="wallpapers/garden-of-roses/preview/motion.webp" width="200" alt="Garden of Roses"> | <img src="wallpapers/yazidi-new-year/preview/motion.webp" width="200" alt="Yazidi New Year"> | <img src="wallpapers/feast-of-the-sun/preview/motion.webp" width="200" alt="Feast of the Sun"> |
+| Nowruz: seven things on the table for the first day of spring. | Ridván: a garden by the river, full of roses. | Colored eggs and red spring flowers by the old temple towers. | Inti Raymi: the sun of the Andes on the shortest day. |
+
+[See all 8](gallery/more-faiths.md)
+
+### Sports
+
+From the village green to the big final.
+
+| **Cricket Evening** | **Sunset Hoop** | **Clay Court** | **Over the Ballpark** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/cricket-evening/preview/motion.webp" width="200" alt="Cricket Evening"> | <img src="wallpapers/hoop-sunset/preview/motion.webp" width="200" alt="Sunset Hoop"> | <img src="wallpapers/clay-court/preview/motion.webp" width="200" alt="Clay Court"> | <img src="wallpapers/ballpark-above/preview/motion.webp" width="200" alt="Over the Ballpark"> |
+| The stumps, a bat and a red ball under the floodlights. | The ball drops through the net, again and again. | A rally that never ends. | A long fly ball, seen from very high up. |
+
+[See all 23](gallery/sports.md)
+
+### Food and drinks
+
+Do not look at these before lunch.
+
+| **Latte Art** | **Sushi Belt** | **Pizza Night** | **Bubble Tea** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/latte-art/preview/motion.webp" width="200" alt="Latte Art"> | <img src="wallpapers/sushi-belt/preview/motion.webp" width="200" alt="Sushi Belt"> | <img src="wallpapers/pizza-night/preview/motion.webp" width="200" alt="Pizza Night"> | <img src="wallpapers/boba-tea/preview/motion.webp" width="200" alt="Bubble Tea"> |
+| A leaf in the foam. Too nice to stir. | Little plates go by. Take your time. | Somebody always takes the first slice. | Pearls go up, pearls come down. |
+
+[See all 5](gallery/food.md)
 
 ### Pastel paintings
 
@@ -89,23 +177,23 @@ Small pictures of big pixels, always moving.
 
 Water, gardens and creatures that take their time.
 
-| **Koi** | **Tide Pool** | **Stone Garden** | **Blossom** |
+| **Coral Reef** | **Butterfly Garden** | **Panda Snack** | **Koi** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/koi/preview/motion.webp" width="200" alt="Koi"> | <img src="wallpapers/tide-pool/preview/motion.webp" width="200" alt="Tide Pool"> | <img src="wallpapers/stone-garden/preview/motion.webp" width="200" alt="Stone Garden"> | <img src="wallpapers/blossom/preview/motion.webp" width="200" alt="Blossom"> |
-| Three koi circle under lily pads, seen from above. | A crab goes for a walk under the ripples. | Raked sand, three stones, and now and then a leaf. | A cherry branch in front of a pale mountain, and petals on the wind. |
+| <img src="wallpapers/coral-reef/preview/motion.webp" width="200" alt="Coral Reef"> | <img src="wallpapers/butterfly-garden/preview/motion.webp" width="200" alt="Butterfly Garden"> | <img src="wallpapers/panda-snack/preview/motion.webp" width="200" alt="Panda Snack"> | <img src="wallpapers/koi/preview/motion.webp" width="200" alt="Koi"> |
+| A sea turtle glides over a bright reef. | Two butterflies, and more flowers than they can visit. | Bamboo for breakfast. Bamboo for lunch. | Three koi circle under lily pads, seen from above. |
 
-[See all 7](gallery/nature.md)
+[See all 10](gallery/nature.md)
 
 ### Hobbies and wonders
 
-For whoever loves a match, a wave, a map or a good book.
+For whoever loves a song, a ride, a map or a good book.
 
-| **Orbit Window** | **Night Match** | **Surf Break** | **Book Nook** |
+| **Balloon Morning** | **Coast Road** | **Front Row** | **Lift-off** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/orbit-window/preview/motion.webp" width="200" alt="Orbit Window"> | <img src="wallpapers/night-match/preview/motion.webp" width="200" alt="Night Match"> | <img src="wallpapers/surf-break/preview/motion.webp" width="200" alt="Surf Break"> | <img src="wallpapers/book-nook/preview/motion.webp" width="200" alt="Book Nook"> |
-| The world goes by below. The cat has other things to do. | Full stands, bright lights, and a pass that always arrives. | One wave that never ends. Mind the fin. | Snow outside, a fire inside, one more chapter. |
+| <img src="wallpapers/balloon-morning/preview/motion.webp" width="200" alt="Balloon Morning"> | <img src="wallpapers/coast-road/preview/motion.webp" width="200" alt="Coast Road"> | <img src="wallpapers/front-row/preview/motion.webp" width="200" alt="Front Row"> | <img src="wallpapers/lift-off/preview/motion.webp" width="200" alt="Lift-off"> |
+| Hot-air balloons over a valley that is still asleep. | The top is down, and the sun is in no hurry. | Lights, hands and the song everybody knows. | Past the clouds and on to the stars. |
 
-[See all 8](gallery/wonder.md)
+[See all 15](gallery/wonder.md)
 
 ### Shapes and calm
 
@@ -172,9 +260,9 @@ Every wallpaper comes in more than one size, so looking around is fast and the o
 
 ## Depth
 
-Wallpapers can say how near each part is, and the launcher uses that twice: the clock stands *in* the picture, behind what is near and in front of what is far, and everything shifts a little as you tilt the device.
+Wallpapers can say how near each part is, and the launcher uses that twice: the clock can stand *in* a still picture, behind the tip of what is near and in front of what is far, and everything shifts a little as you tilt the device.
 
-- **Live** wallpapers give every layer a depth from 0 (far) to 1 (near). In Snowfall the big flakes fall in front of the clock and the small ones behind it.
+- **Live** wallpapers give every layer a depth from 0 (far) to 1 (near). The clock stands before all of them, so nothing ever covers the time.
 - **Pictures** and **scenes** bring a gray map, `depth-*.webp`: black is far, white is near.
 - **Scenes** also bring `front-*.webp`, what stands before the clock, already cut out.
 
@@ -197,20 +285,24 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 3. Run the build. It makes the previews, checks everything, loops included, and writes the list and the gallery pages. It needs Python 3.9 or later.
 
 ```bash
-pip install pillow
+pip install pillow numpy
 ```
 
 ```bash
 python3 tools/build.py
 ```
 
-Most wallpapers are made by a short script, `make.py`, in their folder. Change it, run it, and build again. Live ones use the helpers in `tools/kit.py`: snow that loops, fireworks, animated sprites, and `Room` for the little rooms. Rendered ones use `tools/render.py`, which also needs `numpy`.
+Most wallpapers are made by a short script, `make.py`, in their folder. Change it, run it, and build again. Live ones use the helpers in `tools/kit.py`: snow that loops, fireworks, animated sprites, and `Room` for the little rooms. Rendered ones use `tools/render.py`.
 
 Only add pictures you made yourself or may share, and say who made them in `by`.
 
 ### Perfect loops
 
 A live wallpaper says in `loop` after how many seconds it starts over. The build draws the moment before and after every point where something jumps back, and refuses a wallpaper if one can see it. The rules are in [docs/FORMAT.md](docs/FORMAT.md#loops).
+
+### The clock comes first
+
+The upper quarter of the screen belongs to the time. Keep it calm: one color or a soft sky, nothing bright, nothing busy, nothing that moves behind the digits. `python3 tools/clock.py` measures that for a whole loop, and the build refuses what makes the time hard to read. `hush()` in `tools/kit.py` lets the top of a picture fade into one color.
 
 ### Retro games, holidays and places
 

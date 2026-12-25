@@ -1,0 +1,15 @@
+{
+  "id": "bullseye",
+  "name": "Bullseye",
+  "kind": "live",
+  "category": "sports",
+  "order": 109,
+  "about": "Arrow after arrow into the gold.",
+  "added": "2026-12-25",
+  "tags": [
+    "archery",
+    "sports"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

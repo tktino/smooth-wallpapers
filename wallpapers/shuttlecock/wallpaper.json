@@ -1,0 +1,15 @@
+{
+  "id": "shuttlecock",
+  "name": "Shuttlecock",
+  "kind": "live",
+  "category": "sports",
+  "order": 103,
+  "about": "It drifts down, and flies up again.",
+  "added": "2026-12-25",
+  "tags": [
+    "badminton",
+    "sports"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

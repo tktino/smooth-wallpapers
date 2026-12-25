@@ -3,7 +3,7 @@
   "name": "Cape",
   "kind": "scene",
   "category": "day-and-night",
-  "order": 74,
+  "order": 170,
   "about": "A lighthouse in flat shapes. Its beam comes on when the sun goes.",
   "added": "2026-12-24",
   "tags": [

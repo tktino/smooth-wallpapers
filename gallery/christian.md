@@ -1,0 +1,20 @@
+# Christian holidays
+
+From Advent to Pentecost, in the West and in the East.
+
+| **Easter Morning** | **Advent Wreath** | **Three Kings** | **Saint Lucy** |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/easter-morning/preview/motion.webp" width="200" alt="Easter Morning"> | <img src="../wallpapers/advent-wreath/preview/motion.webp" width="200" alt="Advent Wreath"> | <img src="../wallpapers/three-kings/preview/motion.webp" width="200" alt="Three Kings"> | <img src="../wallpapers/saint-lucy/preview/motion.webp" width="200" alt="Saint Lucy"> |
+| Lilies, painted eggs and a church in the first sun. | Four candles, three violet and one rose, one for each Sunday. | Epiphany: three crowned riders follow a star. | A crown of candles by the window, on one of the darkest days. |
+
+| **Palm Sunday** | **Good Friday** | **Pentecost** | **Red Eggs** |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/palm-sunday/preview/motion.webp" width="200" alt="Palm Sunday"> | <img src="../wallpapers/good-friday/preview/motion.webp" width="200" alt="Good Friday"> | <img src="../wallpapers/pentecost-dove/preview/motion.webp" width="200" alt="Pentecost"> | <img src="../wallpapers/red-eggs/preview/motion.webp" width="200" alt="Red Eggs"> |
+| Green palms at a city gate in the sun. | Three crosses on a hill as the light goes. | A white dove and tongues of fire, in colored glass. | Orthodox Easter: red eggs and candles below golden domes. |
+
+| **Timkat** | **Under the Tree** |   |   |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/timkat/preview/motion.webp" width="200" alt="Timkat"> | <img src="../wallpapers/under-the-tree/preview/motion.webp" width="200" alt="Under the Tree"> |  |  |
+| Bright umbrellas by the water for the Ethiopian Epiphany. | Lights, presents, and a toy train that goes around and around. |   |   |
+
+[Back to all categories](../README.md)
