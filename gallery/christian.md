@@ -10,7 +10,7 @@ From Advent to Pentecost, in the West and in the East.
 | **Palm Sunday** | **Good Friday** | **Pentecost** | **Red Eggs** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/palm-sunday/preview/motion.webp" width="200" alt="Palm Sunday"> | <img src="../wallpapers/good-friday/preview/motion.webp" width="200" alt="Good Friday"> | <img src="../wallpapers/pentecost-dove/preview/motion.webp" width="200" alt="Pentecost"> | <img src="../wallpapers/red-eggs/preview/motion.webp" width="200" alt="Red Eggs"> |
-| Green palms at a city gate in the sun. | Three crosses on a hill as the light goes. | A white dove and tongues of fire, in colored glass. | Orthodox Easter: red eggs and candles below golden domes. |
+| Green palms at a city gate in the sun. | Three crosses on a hill as the light goes. | A white dove and tongues of fire, in colored glass. | Orthodox Easter night: red eggs, kulich and candles below golden domes. |
 
 | **Timkat** | **Under the Tree** |   |   |
 | :---: | :---: | :---: | :---: |

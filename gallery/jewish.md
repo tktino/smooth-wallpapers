@@ -15,6 +15,6 @@ A year of candles, bread, books and trees.
 | **The Parted Sea** | **Lag BaOmer** | **Mountain in Bloom** | **Eight Lights** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/parted-sea/preview/motion.webp" width="200" alt="The Parted Sea"> | <img src="../wallpapers/lag-baomer/preview/motion.webp" width="200" alt="Lag BaOmer"> | <img src="../wallpapers/mountain-in-bloom/preview/motion.webp" width="200" alt="Mountain in Bloom"> | <img src="../wallpapers/eight-lights/preview/motion.webp" width="200" alt="Eight Lights"> |
-| Passover: the sea opens, and a road goes through. | Songs around the biggest fire of the year. | Shavuot: a desert mountain covered in flowers. | The candles of Hanukkah light one after another while the top spins. |
+| Passover: the sea opens, and a road goes through. | Songs around the biggest fire of the year. | Shavuot: a desert mountain covered in flowers. | The last night of Hanukkah: eight candles and the one that lights them. |
 
 [Back to all categories](../README.md)
