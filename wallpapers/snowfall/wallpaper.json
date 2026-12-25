@@ -2,6 +2,7 @@
   "id": "snowfall",
   "name": "Snowfall",
   "kind": "live",
+  "category": "live-pixels",
   "order": 2,
   "about": "Bitmap snow on gray. The near flakes fall in front of the clock, the far ones behind it.",
   "added": "2026-12-24",

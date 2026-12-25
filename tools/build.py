@@ -6,6 +6,7 @@
   python3 tools/build.py --check    change nothing, fail when something is wrong (CI runs this)
 """
 import hashlib, json, math, pathlib, re, sys
+from concurrent.futures import ProcessPoolExecutor
 from PIL import Image
 from smooth_live import Live, outline
 
@@ -16,6 +17,7 @@ THUMB, TALL, WIDE, MOTION = (216, 468), (540, 1170), (880, 560), (270, 585)
 HIFI_TALL, HIFI_WIDE = (1440, 3120), (2560, 1600)
 KINDS = {"scene", "picture", "live"}
 MOST = {"live": 256 * 1024, "image": 8 * 1024 * 1024, "thumb": 24 * 1024, "preview": 160 * 1024}
+CATEGORIES = json.loads((ROOT / "categories.json").read_text())
 wrong = []
 
 
@@ -76,7 +78,11 @@ def check_live(name, o):
 
 # ---- Making pictures
 def save(im, path, quality=82):
+    most = MOST["thumb"] if path.name == "thumb.webp" else MOST["preview"] if path.parent.name == "preview" else MOST["image"]
     im.convert("RGB").save(path, "WEBP", quality=quality, method=6)
+    while path.stat().st_size > most and quality > 40:      # busy pictures take more room
+        quality -= 6
+        im.convert("RGB").save(path, "WEBP", quality=quality, method=6)
     print("made", path.relative_to(ROOT))
 
 
@@ -142,10 +148,11 @@ def describe(d, o):
     w = o["id"]
     need(w == d.name and re.fullmatch(r"[a-z0-9][a-z0-9-]{0,39}", w), f"{d.name}: id is the name of its folder, a-z 0-9 -")
     need(o["kind"] in KINDS, f"{w}: kind is one of {sorted(KINDS)}")
+    need(o.get("category") in [c["id"] for c in CATEGORIES], f"{w}: category is one of those in categories.json")
     need(0 < len(o["name"]) <= 24, f"{w}: a name of at most 24 letters")
     for k in ("by", "license", "added", "about"):
         need(o.get(k), f"{w}: {k} is missing")
-    x = {k: o[k] for k in ("id", "name", "kind", "about", "by", "license", "added", "tags") if k in o}
+    x = {k: o[k] for k in ("id", "name", "kind", "category", "about", "by", "license", "added", "tags") if k in o}
     x["needs"] = o.get("needs", 1)
     if "builtin" in o:
         x["builtin"] = o["builtin"]
@@ -165,27 +172,53 @@ def describe(d, o):
         x["lights"] = [{"at": l["at"], **{k: entry(d / l[k], "image") for k in ("tall", "wide", "frontTall", "frontWide") if k in l}} for l in o["lights"]]
         x["files"] = {k: entry(d / o[k], "image") for k in ("depthTall", "depthWide") if k in o}
         x["peak"] = o["peak"]
+        at = [l["at"] for l in o["lights"]]
+        need(2 <= len(at) <= 4 and at == sorted(set(at)) and at[0] >= 0 and at[-1] <= 3, f"{w}: two to four lights, in the order of the day")
+        for l in x["lights"]:
+            for k, w_, h_ in (("tall", 1082, 2342), ("wide", 2200, 1400)):
+                need(l.get(k) and (l[k]["w"], l[k]["h"]) == (w_, h_), f"{w}: {k} has to be {w_} by {h_}")
+                f = l.get("front" + k.title())
+                need(f and f["w"] == w_ and o["peak"][k][1] * h_ < f["h"] <= h_, f"{w}: the front of {k} is as wide and reaches below the peak")
+        need({"depthTall", "depthWide"} <= x["files"].keys(), f"{w}: a scene needs both depth maps")
+        need(all(0.05 <= v <= 0.95 for k in ("tall", "wide") for v in o["peak"][k]), f"{w}: peak")
     return x
+
+
+def shelf(walls):
+    """The gallery in the README: a heading for each category, four to a row."""
+    out = []
+    for c in CATEGORIES:
+        l = [w for w in walls if w["category"] == c["id"]]
+        out += [f"### {c['name']}", "", c["about"] + ".", ""]
+        for i in range(0, len(l), 4):
+            row = l[i:i + 4] + [None] * (4 - len(l[i:i + 4]) if i else 0)
+            pic = lambda w: f'<img src="{w["preview"]["motion" if w["kind"] == "live" else "tall"]["path"]}" width="200" alt="{w["name"]}">' if w else ""
+            out += ["| " + " | ".join(f"**{w['name']}**" if w else " " for w in row) + " |", "|" + " :---: |" * len(row), "| " + " | ".join(map(pic, row)) + " |", "| " + " | ".join(w["about"] if w else " " for w in row) + " |", ""]
+    return "\n".join(out)
 
 
 def main():
     check, again = "--check" in sys.argv, "--all" in sys.argv
-    all_ = []
-    for f in sorted(ROOT.glob("wallpapers/*/wallpaper.json")):
-        o = json.loads(f.read_text())
-        if not check:
-            make(f.parent, o, again)
-        all_.append((o.get("order", 100), describe(f.parent, o)))
+    found = [(f, json.loads(f.read_text())) for f in sorted(ROOT.glob("wallpapers/*/wallpaper.json"))]
+    if not check:
+        with ProcessPoolExecutor(6) as pool:
+            list(pool.map(make, [f.parent for f, _ in found], [o for _, o in found], [again] * len(found)))
+    all_ = [(o.get("order", 100), describe(f.parent, o)) for f, o in found]
     # Newest first. Among those of one day, the order they ask for.
     walls = [x for _, x in sorted(sorted(all_, key=lambda p: (p[0], p[1]["id"])), key=lambda p: p[1]["added"], reverse=True)]
-    text = json.dumps({"format": FORMAT, "home": HOME, "updated": max(x["added"] for x in walls), "wallpapers": walls}, indent=1) + "\n"
-    cat = ROOT / "catalog.json"
+    text = json.dumps({"format": FORMAT, "home": HOME, "updated": max(x["added"] for x in walls), "categories": CATEGORIES, "wallpapers": walls}, indent=1) + "\n"
+    cat, read = ROOT / "catalog.json", ROOT / "README.md"
+    start, end = "<!-- gallery: tools/build.py writes this part -->\n", "<!-- end of gallery -->"
+    a, _, rest = read.read_text().partition(start)
+    page = a + start + "\n" + shelf(walls) + "\n" + end + rest.partition(end)[2]
     if check:
         # Colors are read from pictures and may differ by a hair between versions of Pillow.
-        plain = lambda s: [{k: v for k, v in x.items() if k != "colors"} for x in json.loads(s)["wallpapers"]]
+        plain = lambda s: [json.loads(s).get("categories")] + [{k: v for k, v in x.items() if k != "colors"} for x in json.loads(s)["wallpapers"]]
         need(cat.exists() and plain(cat.read_text()) == plain(text), "catalog.json is out of date: run python3 tools/build.py")
+        need(read.read_text() == page, "README.md is out of date: run python3 tools/build.py")
     elif not wrong:
         cat.write_text(text)
+        read.write_text(page)
     for w in wrong:
         print("WRONG", w)
     if wrong:

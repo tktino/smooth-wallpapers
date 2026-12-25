@@ -2,6 +2,7 @@
   "id": "ridge",
   "name": "Ridge",
   "kind": "scene",
+  "category": "day-and-night",
   "order": 3,
   "builtin": "Ridge",
   "about": "A mountain by a lake, from first light to a night of stars.",

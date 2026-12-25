@@ -1,0 +1,17 @@
+{
+  "id": "blossom",
+  "name": "Blossom",
+  "kind": "live",
+  "category": "live-art",
+  "order": 15,
+  "about": "A cherry branch in front of a pale mountain, and petals on the wind.",
+  "added": "2026-12-24",
+  "tags": [
+    "spring",
+    "flowers",
+    "light"
+  ],
+  "motionFrom": 9,
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

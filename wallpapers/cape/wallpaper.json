@@ -1,0 +1,58 @@
+{
+  "id": "cape",
+  "name": "Cape",
+  "kind": "scene",
+  "category": "day-and-night",
+  "order": 25,
+  "about": "A lighthouse in flat shapes. Its beam comes on when the sun goes.",
+  "added": "2026-12-24",
+  "tags": [
+    "sea",
+    "lighthouse",
+    "flat"
+  ],
+  "lights": [
+    {
+      "at": 0,
+      "tall": "tall-0.webp",
+      "wide": "wide-0.webp",
+      "frontTall": "front-tall-0.webp",
+      "frontWide": "front-wide-0.webp"
+    },
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp",
+      "frontTall": "front-tall-1.webp",
+      "frontWide": "front-wide-1.webp"
+    },
+    {
+      "at": 2,
+      "tall": "tall-2.webp",
+      "wide": "wide-2.webp",
+      "frontTall": "front-tall-2.webp",
+      "frontWide": "front-wide-2.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp",
+      "frontTall": "front-tall-3.webp",
+      "frontWide": "front-wide-3.webp"
+    }
+  ],
+  "peak": {
+    "tall": [
+      0.5,
+      0.2848
+    ],
+    "wide": [
+      0.31,
+      0.28
+    ]
+  },
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

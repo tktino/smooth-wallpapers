@@ -1,0 +1,19 @@
+{
+  "id": "marble",
+  "name": "Marble",
+  "kind": "picture",
+  "category": "depth",
+  "order": 26,
+  "about": "Teal ink, ivory and veins of gold.",
+  "added": "2026-12-24",
+  "tags": [
+    "abstract",
+    "gold"
+  ],
+  "tall": "tall.webp",
+  "wide": "wide.webp",
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

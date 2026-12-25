@@ -1,0 +1,20 @@
+{
+  "id": "papercut",
+  "name": "Paper Cut",
+  "kind": "picture",
+  "category": "depth",
+  "order": 27,
+  "about": "A valley cut from sheets of paper, each with its own shade.",
+  "added": "2026-12-24",
+  "tags": [
+    "paper",
+    "mountains",
+    "warm"
+  ],
+  "tall": "tall.webp",
+  "wide": "wide.webp",
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

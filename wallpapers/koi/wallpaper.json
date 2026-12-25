@@ -1,0 +1,17 @@
+{
+  "id": "koi",
+  "name": "Koi",
+  "kind": "live",
+  "category": "live-art",
+  "order": 14,
+  "about": "Three koi circle under lily pads, seen from above.",
+  "added": "2026-12-24",
+  "tags": [
+    "water",
+    "fish",
+    "calm"
+  ],
+  "motionFrom": 6,
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

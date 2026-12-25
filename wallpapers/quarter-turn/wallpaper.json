@@ -1,0 +1,17 @@
+{
+  "id": "quarter-turn",
+  "name": "Quarter Turn",
+  "kind": "live",
+  "category": "live-art",
+  "order": 21,
+  "about": "Bold tiles that turn a quarter, one after another.",
+  "added": "2026-12-24",
+  "tags": [
+    "geometric",
+    "color",
+    "bold"
+  ],
+  "motionFrom": 5,
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

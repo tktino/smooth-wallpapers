@@ -2,6 +2,7 @@
   "id": "wave",
   "name": "Wave",
   "kind": "scene",
+  "category": "day-and-night",
   "order": 4,
   "builtin": "Wave",
   "about": "One long wave of color, by day and by night.",

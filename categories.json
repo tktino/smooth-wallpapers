@@ -1,0 +1,22 @@
+[
+  {
+    "id": "live-pixels",
+    "name": "Live pixels",
+    "about": "Small pictures of big pixels, always moving"
+  },
+  {
+    "id": "live-art",
+    "name": "Live art",
+    "about": "Drawn with shapes instead of pixels, and just as alive"
+  },
+  {
+    "id": "day-and-night",
+    "name": "Day and night",
+    "about": "One place that follows the light, from morning to night"
+  },
+  {
+    "id": "depth",
+    "name": "Pictures with depth",
+    "about": "Still pictures the clock can stand in"
+  }
+]

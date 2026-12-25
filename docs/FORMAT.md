@@ -9,6 +9,7 @@ What Smooth Launcher and this repository have agreed on. `tools/build.py` writes
 | `format` | 1. A launcher that does not know the number leaves the list alone and keeps what it has. |
 | `home` | What every `path` is added to. For people and other tools: the launcher has this address built in and does not follow another. |
 | `updated` | The day the newest wallpaper was added |
+| `categories` | `id`, `name` and `about` of each, in the order they are shown |
 | `wallpapers` | Newest first |
 
 One wallpaper:
@@ -17,6 +18,7 @@ One wallpaper:
 | --- | --- |
 | `id` | Its folder. Never changes, because devices remember it. |
 | `name`, `about`, `by`, `license`, `added`, `tags` | For people |
+| `category` | The `id` of its category. A launcher puts one it does not know at the end. |
 | `kind` | `live`, `picture` or `scene` |
 | `needs` | The version of the format it needs. A launcher leaves out what is too new for it, and any kind it does not know. |
 | `builtin` | The launcher ships this one under this name, so nothing has to be downloaded |
@@ -27,6 +29,8 @@ One wallpaper:
 | `peak` | Only scenes: where the top of the subject is, as a share of width and height, in `tall` and `wide` |
 
 A file is `{"path", "bytes", "sha256"}`, and `w` and `h` for a picture.
+
+**Scenes** have two to four lights. Their pictures are 1082 × 2342 and 2200 × 1400, because a device holds all lights at once. `frontTall` and `frontWide` are the upper part of the same pictures, at full width, with everything behind the clock cut away. They end where no clock reaches, about a quarter of the height below `peak`. `peak` is where the clock comes to stand, so it has to be the highest point of the subject in every light.
 
 ## Depth maps
 
