@@ -5,7 +5,7 @@ Lanterns, wishes and the full moon.
 | **Vesak** | **Bodhi Tree** | **Moon Rabbit** | **Prayer Flags** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/vesak-lanterns/preview/motion.webp" width="200" alt="Vesak"> | <img src="../wallpapers/bodhi-tree/preview/motion.webp" width="200" alt="Bodhi Tree"> | <img src="../wallpapers/moon-rabbit/preview/motion.webp" width="200" alt="Moon Rabbit"> | <img src="../wallpapers/prayer-flags/preview/motion.webp" width="200" alt="Prayer Flags"> |
-| Paper lanterns and lotus lights by a white stupa, under the full moon of May. | An old fig tree and the morning star. | Mooncakes, lanterns and the rabbit in the moon, for Mid-Autumn. | Losar: strings of five colors in the wind around a great stupa in Kathmandu. |
+| Paper lanterns and lotus lights by a white stupa, under the full moon of May. | Bodhi Day: the great fig tree at dawn, rows of lamps and the morning star. | Mooncakes, lanterns and the rabbit in the moon, for Mid-Autumn. | Losar: strings of five colors in the wind around a great stupa in Kathmandu. |
 
 | **Loy Krathong** | **Songkran** | **Star Wishes** | **Obon** |
 | :---: | :---: | :---: | :---: |

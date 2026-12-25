@@ -12,9 +12,9 @@ For whoever loves a song, a ride, a map or a good book.
 | <img src="../wallpapers/loop-coaster/preview/motion.webp" width="200" alt="Loop Coaster"> | <img src="../wallpapers/six-strings/preview/motion.webp" width="200" alt="Six Strings"> | <img src="../wallpapers/knight-move/preview/motion.webp" width="200" alt="Knight Moves"> | <img src="../wallpapers/yarn-basket/preview/motion.webp" width="200" alt="Yarn Basket"> |
 | Hands up! | A guitar hums, and the notes float off. | Two up, one over. | A kitten, and a ball that will not stay in the basket. |
 
-| **Fresh Kicks** | **Orbit Window** | **Book Nook** | **Circuit City** |
+| **Fresh Kicks** | **Orbit Window** | **Book Nook** | **Chip Town** |
 | :---: | :---: | :---: | :---: |
-| <img src="../wallpapers/fresh-kicks/preview/motion.webp" width="200" alt="Fresh Kicks"> | <img src="../wallpapers/orbit-window/preview/motion.webp" width="200" alt="Orbit Window"> | <img src="../wallpapers/book-nook/preview/motion.webp" width="200" alt="Book Nook"> | <img src="../wallpapers/circuit-city/preview/motion.webp" width="200" alt="Circuit City"> |
+| <img src="../wallpapers/fresh-kicks/preview/motion.webp" width="200" alt="Fresh Kicks"> | <img src="../wallpapers/orbit-window/preview/motion.webp" width="200" alt="Orbit Window"> | <img src="../wallpapers/book-nook/preview/motion.webp" width="200" alt="Book Nook"> | <img src="../wallpapers/circuit-city/preview/motion.webp" width="200" alt="Chip Town"> |
 | Right out of the box, and not one crease. | The world goes by below. The cat has other things to do. | Snow outside, a fire inside, one more chapter. | Every signal finds its way. The big chip is happy about it. |
 
 | **Star Map** | **Night Drive** | **Orrery** |   |

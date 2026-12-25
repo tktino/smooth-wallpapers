@@ -5,7 +5,7 @@ From Advent to Pentecost, in the West and in the East.
 | **Easter Morning** | **Advent Wreath** | **Three Kings** | **Saint Lucy** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/easter-morning/preview/motion.webp" width="200" alt="Easter Morning"> | <img src="../wallpapers/advent-wreath/preview/motion.webp" width="200" alt="Advent Wreath"> | <img src="../wallpapers/three-kings/preview/motion.webp" width="200" alt="Three Kings"> | <img src="../wallpapers/saint-lucy/preview/motion.webp" width="200" alt="Saint Lucy"> |
-| Lilies, painted eggs and a church in the first sun. | Four candles, three violet and one rose, one for each Sunday. | Epiphany: three crowned riders cross the desert on camels, after the star over Bethlehem. | A crown of candles by the window, on one of the darkest days. |
+| White lilies, painted eggs and a village church in the first sun of Easter. | Four candles, three violet and one rose, one for each Sunday. | Epiphany: three crowned riders cross the desert on camels, after the star over Bethlehem. | Saint Lucy: a crown of seven candles and saffron buns, on one of the darkest days. |
 
 | **Palm Sunday** | **Good Friday** | **Pentecost** | **Red Eggs** |
 | :---: | :---: | :---: | :---: |

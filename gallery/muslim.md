@@ -5,7 +5,7 @@ Ramadan, both Eids and other nights to remember.
 | **Eid Morning** | **Around the Kaaba** | **Mawlid Lights** | **Night of Power** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/eid-morning/preview/motion.webp" width="200" alt="Eid Morning"> | <img src="../wallpapers/around-the-kaaba/preview/motion.webp" width="200" alt="Around the Kaaba"> | <img src="../wallpapers/mawlid-lights/preview/motion.webp" width="200" alt="Mawlid Lights"> | <img src="../wallpapers/night-of-power/preview/motion.webp" width="200" alt="Night of Power"> |
-| Coffee, dates and sweets on the first morning after the fast, for Eid al-Fitr. | Pilgrims walk around the Kaaba, at the time of Hajj and Eid al-Adha. | Strings of light over a green dome. | Laylat al-Qadr: light comes down until dawn. |
+| Coffee, dates and sweets on the first morning after the fast, for Eid al-Fitr. | Pilgrims walk around the Kaaba, at the time of Hajj and Eid al-Adha. | Strings of light above the Green Dome in Medina. | Laylat al-Qadr: the Quran lies open, and light comes down until dawn. |
 
 | **First Crescent** | **Crescent Nights** |   |   |
 | :---: | :---: | :---: | :---: |

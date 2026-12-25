@@ -70,7 +70,7 @@ From Advent to Pentecost, in the West and in the East.
 | **Easter Morning** | **Advent Wreath** | **Three Kings** | **Saint Lucy** |
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/easter-morning/preview/motion.webp" width="200" alt="Easter Morning"> | <img src="wallpapers/advent-wreath/preview/motion.webp" width="200" alt="Advent Wreath"> | <img src="wallpapers/three-kings/preview/motion.webp" width="200" alt="Three Kings"> | <img src="wallpapers/saint-lucy/preview/motion.webp" width="200" alt="Saint Lucy"> |
-| Lilies, painted eggs and a church in the first sun. | Four candles, three violet and one rose, one for each Sunday. | Epiphany: three crowned riders cross the desert on camels, after the star over Bethlehem. | A crown of candles by the window, on one of the darkest days. |
+| White lilies, painted eggs and a village church in the first sun of Easter. | Four candles, three violet and one rose, one for each Sunday. | Epiphany: three crowned riders cross the desert on camels, after the star over Bethlehem. | Saint Lucy: a crown of seven candles and saffron buns, on one of the darkest days. |
 
 [See all 10](gallery/christian.md)
 
@@ -81,7 +81,7 @@ Ramadan, both Eids and other nights to remember.
 | **Eid Morning** | **Around the Kaaba** | **Mawlid Lights** | **Night of Power** |
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/eid-morning/preview/motion.webp" width="200" alt="Eid Morning"> | <img src="wallpapers/around-the-kaaba/preview/motion.webp" width="200" alt="Around the Kaaba"> | <img src="wallpapers/mawlid-lights/preview/motion.webp" width="200" alt="Mawlid Lights"> | <img src="wallpapers/night-of-power/preview/motion.webp" width="200" alt="Night of Power"> |
-| Coffee, dates and sweets on the first morning after the fast, for Eid al-Fitr. | Pilgrims walk around the Kaaba, at the time of Hajj and Eid al-Adha. | Strings of light over a green dome. | Laylat al-Qadr: light comes down until dawn. |
+| Coffee, dates and sweets on the first morning after the fast, for Eid al-Fitr. | Pilgrims walk around the Kaaba, at the time of Hajj and Eid al-Adha. | Strings of light above the Green Dome in Medina. | Laylat al-Qadr: the Quran lies open, and light comes down until dawn. |
 
 [See all 6](gallery/muslim.md)
 
@@ -103,7 +103,7 @@ Lamps, colors, drums and rivers.
 | **Golden Temple** | **Marble and Lotus** | **Ganesh Chaturthi** | **Durga Puja** |
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/golden-temple/preview/motion.webp" width="200" alt="Golden Temple"> | <img src="wallpapers/marble-lotus/preview/motion.webp" width="200" alt="Marble and Lotus"> | <img src="wallpapers/ganesh-chaturthi/preview/motion.webp" width="200" alt="Ganesh Chaturthi"> | <img src="wallpapers/durga-puja/preview/motion.webp" width="200" alt="Durga Puja"> |
-| Gurpurab: the Golden Temple and its lights, twice, in still water. | A white Jain temple with carved towers mirrored in a lotus pond, for Paryushan and Mahavir Jayanti. | Modak, red hibiscus and fresh grass, set out for Ganesha. | The goddess comes home to the sound of drums. |
+| Gurpurab: the Golden Temple and its lights, twice, in still water. | A white Jain temple with carved towers mirrored in a lotus pond, for Paryushan and Mahavir Jayanti. | Ganesha under marigolds, with modak, red hibiscus and fresh grass. | The goddess comes home to the sound of drums. |
 
 [See all 16](gallery/indian-faiths.md)
 
@@ -114,7 +114,7 @@ Lanterns, wishes and the full moon.
 | **Vesak** | **Bodhi Tree** | **Moon Rabbit** | **Prayer Flags** |
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/vesak-lanterns/preview/motion.webp" width="200" alt="Vesak"> | <img src="wallpapers/bodhi-tree/preview/motion.webp" width="200" alt="Bodhi Tree"> | <img src="wallpapers/moon-rabbit/preview/motion.webp" width="200" alt="Moon Rabbit"> | <img src="wallpapers/prayer-flags/preview/motion.webp" width="200" alt="Prayer Flags"> |
-| Paper lanterns and lotus lights by a white stupa, under the full moon of May. | An old fig tree and the morning star. | Mooncakes, lanterns and the rabbit in the moon, for Mid-Autumn. | Losar: strings of five colors in the wind around a great stupa in Kathmandu. |
+| Paper lanterns and lotus lights by a white stupa, under the full moon of May. | Bodhi Day: the great fig tree at dawn, rows of lamps and the morning star. | Mooncakes, lanterns and the rabbit in the moon, for Mid-Autumn. | Losar: strings of five colors in the wind around a great stupa in Kathmandu. |
 
 [See all 10](gallery/asian-festivals.md)
 
@@ -199,9 +199,9 @@ For whoever loves a song, a ride, a map or a good book.
 
 Not much to look at, and hard to stop looking.
 
-| **Slow Tide** | **Pendulum Wave** | **Lava Lamp** | **Quarter Turn** |
+| **Slow Tide** | **Pendulum Wave** | **Warm Drops** | **Quarter Turn** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/slow-tide/preview/motion.webp" width="200" alt="Slow Tide"> | <img src="wallpapers/pendulum-wave/preview/motion.webp" width="200" alt="Pendulum Wave"> | <img src="wallpapers/lava-lamp/preview/motion.webp" width="200" alt="Lava Lamp"> | <img src="wallpapers/quarter-turn/preview/motion.webp" width="200" alt="Quarter Turn"> |
+| <img src="wallpapers/slow-tide/preview/motion.webp" width="200" alt="Slow Tide"> | <img src="wallpapers/pendulum-wave/preview/motion.webp" width="200" alt="Pendulum Wave"> | <img src="wallpapers/lava-lamp/preview/motion.webp" width="200" alt="Warm Drops"> | <img src="wallpapers/quarter-turn/preview/motion.webp" width="200" alt="Quarter Turn"> |
 | Seven soft colors pass through each other. | Sixteen pendulums fall out of step, and always meet again. | Warm drops go up, cool down and come back. | Bold tiles that turn a quarter, one after another. |
 
 [See all 5](gallery/calm.md)

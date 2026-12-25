@@ -10,7 +10,7 @@ A year of candles, bread, books and trees.
 | **Night in the Sukkah** | **Simchat Torah** | **Almond Blossom** | **Purim** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/sukkah-night/preview/motion.webp" width="200" alt="Night in the Sukkah"> | <img src="../wallpapers/torah-dance/preview/motion.webp" width="200" alt="Simchat Torah"> | <img src="../wallpapers/almond-blossom/preview/motion.webp" width="200" alt="Almond Blossom"> | <img src="../wallpapers/purim-masks/preview/motion.webp" width="200" alt="Purim"> |
-| Sukkot: a hut with a roof of branches, fruit and paper chains, and the lulav and etrog on the table. | Scrolls in velvet and silver, and a reading that starts over. | Tu BiShvat: the almond trees wake up first. | A mask, noisemakers and three-cornered cookies. |
+| Sukkot: a hut with a roof of branches, fruit and paper chains, and the lulav and etrog on the table. | Simchat Torah: the ark is open, the scrolls wait in velvet and silver. | Tu BiShvat: the almond trees wake up first. | A mask, noisemakers and three-cornered cookies. |
 
 | **The Parted Sea** | **Lag BaOmer** | **Mountain in Bloom** | **Eight Lights** |
 | :---: | :---: | :---: | :---: |

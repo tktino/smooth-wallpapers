@@ -12,10 +12,10 @@ From the village green to the big final.
 | <img src="../wallpapers/long-pass/preview/motion.webp" width="200" alt="Long Pass"> | <img src="../wallpapers/try-line/preview/motion.webp" width="200" alt="Between the Posts"> | <img src="../wallpapers/face-off/preview/motion.webp" width="200" alt="Fresh Ice"> | <img src="../wallpapers/race-weekend/preview/motion.webp" width="200" alt="Race Weekend"> |
 | A tight spiral over the yard lines. | The kick sails through. | The puck slides, the net shakes. | Little cars on a winding circuit. |
 
-| **Peloton** | **Slalom Day** | **Half Pipe** | **Ping Pong** |
+| **The Bunch** | **Slalom Day** | **Half Pipe** | **Table Tennis** |
 | :---: | :---: | :---: | :---: |
-| <img src="../wallpapers/peloton/preview/motion.webp" width="200" alt="Peloton"> | <img src="../wallpapers/slalom-day/preview/motion.webp" width="200" alt="Slalom Day"> | <img src="../wallpapers/half-pipe/preview/motion.webp" width="200" alt="Half Pipe"> | <img src="../wallpapers/ping-pong/preview/motion.webp" width="200" alt="Ping Pong"> |
-| The bunch rolls through the fields. | Red gate, blue gate, and a slow gondola above. | A board, a bowl and a very large sun. | Tick, tock, over the net. |
+| <img src="../wallpapers/peloton/preview/motion.webp" width="200" alt="The Bunch"> | <img src="../wallpapers/slalom-day/preview/motion.webp" width="200" alt="Slalom Day"> | <img src="../wallpapers/half-pipe/preview/motion.webp" width="200" alt="Half Pipe"> | <img src="../wallpapers/ping-pong/preview/motion.webp" width="200" alt="Table Tennis"> |
+| A colorful bunch of riders rolls through the fields. | Red gate, blue gate, and a slow gondola above. | A board, a bowl and a very large sun. | Tick, tock, over the net. |
 
 | **Shuttlecock** | **Beach Volley** | **The Last Putt** | **Sumo Ring** |
 | :---: | :---: | :---: | :---: |
