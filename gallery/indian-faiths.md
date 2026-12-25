@@ -10,16 +10,16 @@ Lamps, colors, drums and rivers.
 | **Butter Pot** | **Night of Shiva** | **Kite Sky** | **Pongal** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/butter-pot/preview/motion.webp" width="200" alt="Butter Pot"> | <img src="../wallpapers/shiva-night/preview/motion.webp" width="200" alt="Night of Shiva"> | <img src="../wallpapers/kite-sky/preview/motion.webp" width="200" alt="Kite Sky"> | <img src="../wallpapers/pongal-pot/preview/motion.webp" width="200" alt="Pongal"> |
-| Janmashtami: a flute, a peacock feather and the butter pots, at midnight. | Maha Shivaratri: a trident, a drum, and lamps on the river below the great mountain. | Makar Sankranti: a whole city flies its kites. | The pot boils over, just as it should: new rice, sugar cane and a kolam at sunrise. |
+| Janmashtami: a flute, a peacock feather and the butter pots, at midnight. | Maha Shivaratri: a trident, a drum, and lamps on the river below the great mountain. | Makar Sankranti: a whole city flies its kites from the roofs. | The pot boils over, just as it should: new rice, sugar cane and a kolam at sunrise. |
 
 | **Onam** | **Rakhi** | **Dussehra** | **Chhath** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/onam-boats/preview/motion.webp" width="200" alt="Onam"> | <img src="../wallpapers/rakhi-thread/preview/motion.webp" width="200" alt="Rakhi"> | <img src="../wallpapers/ten-heads/preview/motion.webp" width="200" alt="Dussehra"> | <img src="../wallpapers/chhath-dawn/preview/motion.webp" width="200" alt="Chhath"> |
-| Long snake boats on the backwaters, and a carpet of flowers. | Raksha Bandhan: a thread, a knot and a promise. | One arrow of light, and the giant with ten heads. | Baskets of fruit in the river, for the rising sun. |
+| Onam: a snake boat on the backwaters, and a carpet of flowers. | Raksha Bandhan: a thread, a knot and a promise. | Dussehra: one burning arrow, and the paper giant with ten heads. | Chhath: baskets of fruit and small lamps by the river, for the rising sun. |
 
 | **Vaisakhi** | **Chariot Day** | **Rangoli** | **Festival of Colors** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/wheat-drums/preview/motion.webp" width="200" alt="Vaisakhi"> | <img src="../wallpapers/chariot-day/preview/motion.webp" width="200" alt="Chariot Day"> | <img src="../wallpapers/rangoli/preview/motion.webp" width="200" alt="Rangoli"> | <img src="../wallpapers/festival-of-colors/preview/motion.webp" width="200" alt="Festival of Colors"> |
-| A drum beside the golden wheat. | Rath Yatra: three great chariots roll through a sea of people. | Petals of colored powder, ringed by the small lamps of Diwali. | Holi: powder flies up, drifts and settles. |
+| Vaisakhi: a drum beside the golden wheat. | Rath Yatra: three great chariots stand ready on the wide road. | Diwali: petals of colored powder at the door, ringed by small lamps. | Holi: powder flies up, drifts and settles. |
 
 [Back to all categories](../README.md)

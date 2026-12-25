@@ -3383,7 +3383,7 @@
    "name": "Kite Sky",
    "kind": "live",
    "category": "indian-faiths",
-   "about": "Makar Sankranti: a whole city flies its kites.",
+   "about": "Makar Sankranti: a whole city flies its kites from the roofs.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -3394,37 +3394,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#6AB6E3",
-    "#EAC4A4",
-    "#B0D8E0",
-    "#B0635C"
+    "#67ACDC",
+    "#C08F76",
+    "#704941",
+    "#4A8F88"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/kite-sky/preview/thumb.webp",
-     "bytes": 7406,
-     "sha256": "165fd8aa0d77f1b4469564c50b7ad740eafcc307a3ac2dd940652da879ea83c7",
+     "bytes": 9100,
+     "sha256": "6370a9df4f5146c2d85618a3171a369d0c0fbad8d20698a95e9a59419210d5f0",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/kite-sky/preview/tall.webp",
-     "bytes": 21684,
-     "sha256": "c341a45d96a5163a02d381619f5036cf799f348468f7ac725ef3075d5c90e994",
+     "bytes": 34330,
+     "sha256": "fdecb36d36d193fb2fb79919f06610a7e1b3dbe39b385bcfe0ebc19e2c425896",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/kite-sky/preview/wide.webp",
-     "bytes": 19870,
-     "sha256": "400bca59c0095bdabcf8b348f390ecde0994ca76fc4320e6de006f26592a80dd",
+     "bytes": 43348,
+     "sha256": "2968d51fd0e17d0557bbdaf22c1f20b482f5cd73afccf42cda03cd21fe8e95a5",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/kite-sky/preview/motion.webp",
-     "bytes": 763640,
-     "sha256": "71776d0e0e66e3d69d85b0cf84e6196fb78213dd6a3ba907eacf561bd383af2a",
+     "bytes": 586664,
+     "sha256": "e525332041b636f6fc34633553f60b95b259d394b6ff5b75454165c6c40b0915",
      "w": 216,
      "h": 468
     }
@@ -3433,20 +3433,20 @@
    "files": {
     "live": {
      "path": "wallpapers/kite-sky/live.json",
-     "bytes": 51485,
-     "sha256": "93001cac1647105440d609d758a3250d62381a78144d31dbd85b447840e6d5f4"
+     "bytes": 172648,
+     "sha256": "941302ca5e758da63d1377783dc7ccb40055e6400394a08bdb8a43cb2b16de62"
     },
     "tall": {
      "path": "wallpapers/kite-sky/still-tall.webp",
-     "bytes": 89878,
-     "sha256": "bf6b6d40b6dc8ef35dd01450f7e62978b45ca34f1b20f31ca74a3493eea42149",
+     "bytes": 198734,
+     "sha256": "cc86ad4042f27184222884ee6497700cf8a8c469a533269e14aee5045c8b19db",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/kite-sky/still-wide.webp",
-     "bytes": 92828,
-     "sha256": "dc3f485bfa7f4d7b030f0581383aae2cf70f7586b3b804129db5549b227cc6fd",
+     "bytes": 241452,
+     "sha256": "cd03458fdf021ea2341f92a64bd9c52082d631905e75192ac713fdb0a4bd64b5",
      "w": 2560,
      "h": 1600
     }
@@ -3531,7 +3531,7 @@
    "name": "Onam",
    "kind": "live",
    "category": "indian-faiths",
-   "about": "Long snake boats on the backwaters, and a carpet of flowers.",
+   "about": "Onam: a snake boat on the backwaters, and a carpet of flowers.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -3542,37 +3542,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#3C8A7F",
-    "#CAE8DD",
-    "#8CCCCE",
-    "#D08E57"
+    "#4D9DCC",
+    "#8E8458",
+    "#88BAC9",
+    "#3B4E30"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/onam-boats/preview/thumb.webp",
-     "bytes": 11126,
-     "sha256": "e6ec4ed619db7eb332358139d9fc1e70ae1c1e7d78301b67d5ced96ea933caaa",
+     "bytes": 11114,
+     "sha256": "39f704a7b62cf56abc7c6630b2377078e0d525468dff7ff22adf3b98174c784c",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/onam-boats/preview/tall.webp",
-     "bytes": 37242,
-     "sha256": "52e18846e0fa6b6dce3d4786de760829a24c0fec39f8996c52920bb828531d03",
+     "bytes": 43836,
+     "sha256": "fab7d3a992de360547036fe3e56135f9f40255c3152de8f15f05c1b620550dc1",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/onam-boats/preview/wide.webp",
-     "bytes": 27282,
-     "sha256": "1da2890e993a0c1c72c8bb215738a0cf7980657eedf15e6992c9cac087314ab7",
+     "bytes": 52922,
+     "sha256": "cbe2916275a76a9f0dfbca7e1d2b6e55036abec95e932927829d4a1e1941c439",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/onam-boats/preview/motion.webp",
-     "bytes": 1445886,
-     "sha256": "86d609ed14442fe762cea3ff48b23dad073015996670772baf5fd2bafd5185b9",
+     "bytes": 518884,
+     "sha256": "514a1b36f5dbe620643b33723d852c5fb22ae0e9a14eb24f1cb124fc00af174c",
      "w": 216,
      "h": 468
     }
@@ -3581,20 +3581,20 @@
    "files": {
     "live": {
      "path": "wallpapers/onam-boats/live.json",
-     "bytes": 42036,
-     "sha256": "729f6c02a2506e035acfa1a69a97359ac38d321eb650694ccd9005ac66cdd0ea"
+     "bytes": 176890,
+     "sha256": "4682598151a8221b6c0f44c53b4f5bb6216e0ce2649d09337fca306248feeb90"
     },
     "tall": {
      "path": "wallpapers/onam-boats/still-tall.webp",
-     "bytes": 159444,
-     "sha256": "4eae7e6791d368755a05587d60e8f3e1e1e0d94a340d29bb5ca5ab72cc3ee702",
+     "bytes": 208780,
+     "sha256": "c2be6946b64b2da833cc094ce15fe20efe1805501305ad5ba1a99a1b6d05bf6b",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/onam-boats/still-wide.webp",
-     "bytes": 125820,
-     "sha256": "3783133b5d9ad7d9b648e5d1c882d0bcc8676c6287a79b4d57e9f5553220e36b",
+     "bytes": 286966,
+     "sha256": "ee5710ca992ba100c802e8cd03fe09723b3cf501582ebd124627b6607911796e",
      "w": 2560,
      "h": 1600
     }
@@ -3616,37 +3616,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#FBD4A2",
-    "#F4AFA7",
-    "#B43858",
-    "#EAA34A"
+    "#4C1A3D",
+    "#B44C5B",
+    "#CF8E47",
+    "#834128"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/rakhi-thread/preview/thumb.webp",
-     "bytes": 9428,
-     "sha256": "875cd3d26471aaefcc8c0fa55efc5a4be0d88a61e8b460cef4721d4565159dfa",
+     "bytes": 11882,
+     "sha256": "febf3201533a8476d4a9318a21cccc533bf8f6688287794387fe40818e9751fa",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/rakhi-thread/preview/tall.webp",
-     "bytes": 32162,
-     "sha256": "be37b5b8acac76ab64505f3f3b45e5e115af30e298eacbfd68392616a703d29d",
+     "bytes": 51908,
+     "sha256": "17a0757d688b1643c4013a40af1c077a5e46c5e432a0d3764b8009832d95ca45",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/rakhi-thread/preview/wide.webp",
-     "bytes": 31220,
-     "sha256": "0c4d055eec8e7ab74cd8fd94744be96d16853808e557324e37330818f7351aaf",
+     "bytes": 59368,
+     "sha256": "19972b81feecbd7043d8be7895814dd057ff20011fd75c2a605a0ec784f8b315",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/rakhi-thread/preview/motion.webp",
-     "bytes": 1150750,
-     "sha256": "0cb23c860f8e9129845fdf7ba86be308317ca1b1085f4f8bfc51d042ee384a52",
+     "bytes": 669332,
+     "sha256": "e4accdf19f51a0c2274c11e7b78c9dacf8e51bdc414ed17fb63a128c18eac716",
      "w": 216,
      "h": 468
     }
@@ -3655,20 +3655,20 @@
    "files": {
     "live": {
      "path": "wallpapers/rakhi-thread/live.json",
-     "bytes": 137445,
-     "sha256": "996b511377ee2b5af74150eba0f6a557e73ccfd456d24bc8088d5101e2b53b39"
+     "bytes": 198022,
+     "sha256": "5760cbfc96463955de15c98868276fdecc11da026455aed2855a43b7c221f475"
     },
     "tall": {
      "path": "wallpapers/rakhi-thread/still-tall.webp",
-     "bytes": 146612,
-     "sha256": "de7628f2cda2aab572533bc5579355bb1fe21f29f6f8acccaba0b600862f57c4",
+     "bytes": 260470,
+     "sha256": "8dfe30e16e6738df7409bb0c8cdcc06cd504d5d886bdd1342041ba4d72f1f5db",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/rakhi-thread/still-wide.webp",
-     "bytes": 151040,
-     "sha256": "2ed8f95e49e9b2c894b84f5a85593bc535bc4f8c2c7d2c1e75d6d04372190301",
+     "bytes": 326616,
+     "sha256": "ef0a9b89405d796e877dd8e00f7fe13eaa91851fa5c17eb76741ac07cabc85cc",
      "w": 2560,
      "h": 1600
     }
@@ -3679,7 +3679,7 @@
    "name": "Dussehra",
    "kind": "live",
    "category": "indian-faiths",
-   "about": "One arrow of light, and the giant with ten heads.",
+   "about": "Dussehra: one burning arrow, and the paper giant with ten heads.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -3690,37 +3690,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#261343",
-    "#763853",
-    "#CB754E",
-    "#180A1E"
+    "#2E2756",
+    "#795535",
+    "#724A76",
+    "#BC7441"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/ten-heads/preview/thumb.webp",
-     "bytes": 6570,
-     "sha256": "d0122d2e4750e36ac4d4ed112f5dffd36972ec81b11b4a3eb47d9bbdc9ac7d49",
+     "bytes": 10674,
+     "sha256": "34a27ba4bfae5615f27479e1238ff89a35e9db87a47e6e51216af99151b92df7",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/ten-heads/preview/tall.webp",
-     "bytes": 20208,
-     "sha256": "cf7315da127cc792d4860b192133e402eeafc5d77c7da99a3688bdc45033784a",
+     "bytes": 43052,
+     "sha256": "a50bbad69e56e935fd163b676d84d7ecf9370a6afb8b0b5aef417036f84293e6",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/ten-heads/preview/wide.webp",
-     "bytes": 16164,
-     "sha256": "dfd25adf8e637f7d6aa40a985bd3f8dcf11238c03248c139ee9dc52c82ca389b",
+     "bytes": 55270,
+     "sha256": "044b32e04b7ff14952be80c9ae09ed1aed22ac9639a81992f70d83e12509d1ca",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/ten-heads/preview/motion.webp",
-     "bytes": 398180,
-     "sha256": "92710ad69b940198372b1c16b9f36f213d35e94b6834e73f118a0bf8c87c6ea8",
+     "bytes": 545082,
+     "sha256": "f2605dcafe8c872237f7e5ce370bb9114d5394c383ef896631cb71aaa2e59e0f",
      "w": 216,
      "h": 468
     }
@@ -3729,20 +3729,20 @@
    "files": {
     "live": {
      "path": "wallpapers/ten-heads/live.json",
-     "bytes": 71364,
-     "sha256": "dd76959e4494b0e9ba9e1b15268b1cb6ffd3994b765fa1f49ca33c86043dde53"
+     "bytes": 190132,
+     "sha256": "62533e32c420d6835ac99a82f0c8a30176188b0ec25e5cd45ce1ea3de5c4afc3"
     },
     "tall": {
      "path": "wallpapers/ten-heads/still-tall.webp",
-     "bytes": 89172,
-     "sha256": "b3eb07b649e6a4e25a35eb4759c76a1fb6136dcb50352b96156b2a67d8add1be",
+     "bytes": 236132,
+     "sha256": "8e72c64ccc1a3354f916a3f5f5380c25a33328b49840d760ce673e37b189354b",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/ten-heads/still-wide.webp",
-     "bytes": 82188,
-     "sha256": "7364fad06d7957c261e13253f89045df92aad940b9f0163b42f74dd7874ee0f3",
+     "bytes": 268440,
+     "sha256": "06cc30eae1e129a88621ceebced0fdb5c6926cd149fc3a171aef6b75c78c274a",
      "w": 2560,
      "h": 1600
     }
@@ -3753,7 +3753,7 @@
    "name": "Chhath",
    "kind": "live",
    "category": "indian-faiths",
-   "about": "Baskets of fruit in the river, for the rising sun.",
+   "about": "Chhath: baskets of fruit and small lamps by the river, for the rising sun.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -3764,59 +3764,59 @@
    ],
    "needs": 1,
    "colors": [
-    "#DB8971",
-    "#A8696D",
-    "#725C85",
-    "#F6B77A"
+    "#5D478C",
+    "#AF747B",
+    "#D3988D",
+    "#67472E"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/chhath-dawn/preview/thumb.webp",
-     "bytes": 5778,
-     "sha256": "ec1b945b4c9f75a9c0e0bc4c65605da1ab8454364af67a05e2f04b8d9bfd4dcd",
+     "bytes": 9838,
+     "sha256": "ae7b04bb05fdcba9afcb234e11708f9c1b556f237c82ea65470c84c21971e907",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/chhath-dawn/preview/tall.webp",
-     "bytes": 18462,
-     "sha256": "9f80ae493aa7cf8d5f2af6c20452a5a34719ca2117a5338714e090c61e9acbb1",
+     "bytes": 38538,
+     "sha256": "ab2b67e5289a6c2479f70578d8c1e62b9c9d8b6fc0bbfd5507d559eb64fdfc04",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/chhath-dawn/preview/wide.webp",
-     "bytes": 9970,
-     "sha256": "f74f1be00c916855fa986e296819b889c1ca9846b77f2f5517dcf361aee2e2dc",
+     "bytes": 34670,
+     "sha256": "095ea014698c104ab2916081135b04fbabdacd725fad7a247259efb914a50587",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/chhath-dawn/preview/motion.webp",
-     "bytes": 1092406,
-     "sha256": "7bf751d621ae6c40dda0384a44ed7693373dcf52ccdafb9dd14f635ec8b5f390",
+     "bytes": 517828,
+     "sha256": "f5ee9246604c936905163e51d5aca4ee579d229a47abcffdc9246c76e797f716",
      "w": 216,
      "h": 468
     }
    },
-   "loop": 48,
+   "loop": 24,
    "files": {
     "live": {
      "path": "wallpapers/chhath-dawn/live.json",
-     "bytes": 22414,
-     "sha256": "42c8a82eb89c911225951590d30cc333c69f273178b6a8f0e6169cb52800e9b6"
+     "bytes": 190832,
+     "sha256": "d1a1693233cc150a96d5c2b6fb0f3d901e2c1d8a6d4324c3094c1bf4626d00ee"
     },
     "tall": {
      "path": "wallpapers/chhath-dawn/still-tall.webp",
-     "bytes": 84272,
-     "sha256": "db75ad30162926aa52094a2c14e7c0283da56dce7fe0c8bc5c2981c6cb35d468",
+     "bytes": 209484,
+     "sha256": "d3d018267babfe5351efe712dc3fba962edf3a204dffe6bba12cc0ce53114216",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/chhath-dawn/still-wide.webp",
-     "bytes": 49750,
-     "sha256": "74bfa5b2da123b5039911e96945013e8040656368ae3d90a1a5e76ffc4c18187",
+     "bytes": 214116,
+     "sha256": "084ecee60ca72fb1fa580930bd472eb5307f21e1191540424e0d5bca0cd6339d",
      "w": 2560,
      "h": 1600
     }
@@ -3827,7 +3827,7 @@
    "name": "Vaisakhi",
    "kind": "live",
    "category": "indian-faiths",
-   "about": "A drum beside the golden wheat.",
+   "about": "Vaisakhi: a drum beside the golden wheat.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -3840,37 +3840,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#DEE1B1",
-    "#C18031",
-    "#7FC3DF",
-    "#E4B14A"
+    "#66ACD6",
+    "#AB8246",
+    "#824B2C",
+    "#ACCACC"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/wheat-drums/preview/thumb.webp",
-     "bytes": 7920,
-     "sha256": "abff6dffd17ef93182754ebe3bcd60da1eccad21c9b8335f63ec322aae50305c",
+     "bytes": 13236,
+     "sha256": "d615c756daf81fb4e7d522100ac95e5ab659bea22c7edc15c7636020d22204f8",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/wheat-drums/preview/tall.webp",
-     "bytes": 27376,
-     "sha256": "f83ea5adeb65a13408f78597292bcce00efbe5335e078475462071052b071d5c",
+     "bytes": 54212,
+     "sha256": "c92ab82048b553fd85611270540919281bea946ea3dfb67c22d7846a7593beb0",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/wheat-drums/preview/wide.webp",
-     "bytes": 29534,
-     "sha256": "b5abdafe7b375dc7d4ed59118696373028356fb100008c1d0dffe23aaa61529b",
+     "bytes": 71998,
+     "sha256": "4d5d5fee9f934489c10da54a1692643378fa65ef6a48f9857e9200ae2eefdfdc",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/wheat-drums/preview/motion.webp",
-     "bytes": 1030886,
-     "sha256": "b9275d73813671139709123efad3bd338e247cc13ad072a4158033483d8d3961",
+     "bytes": 690758,
+     "sha256": "65d37ee74fe17cb33c9957de7537b1c134e199223ea501b947ec33a1ab0f19aa",
      "w": 216,
      "h": 468
     }
@@ -3879,20 +3879,20 @@
    "files": {
     "live": {
      "path": "wallpapers/wheat-drums/live.json",
-     "bytes": 206225,
-     "sha256": "93df7a2c64dc98c76d365d57500b9cf58cd1cc8d5dd2cdefaf5f217b913b6c9a"
+     "bytes": 170826,
+     "sha256": "d9904396114d991ec7fdc38078a652a52c14ffb750b9a7d54f6074c2adc51702"
     },
     "tall": {
      "path": "wallpapers/wheat-drums/still-tall.webp",
-     "bytes": 129870,
-     "sha256": "ffbe4898cf192a41f63ea09f0cc68446da14afabe953f07b27a5505c08a48ae8",
+     "bytes": 265686,
+     "sha256": "d821d52da0792c0c225fe0047f5ff0cfdae74be3e2f433b0173a1ac774f7d248",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/wheat-drums/still-wide.webp",
-     "bytes": 157090,
-     "sha256": "24e85cc8a7d649741dac44802df9ba37b3f372f7cd0ef7c082a4de7b6ae35a32",
+     "bytes": 374836,
+     "sha256": "04524945685c5e129069ad5d24d9730b8bd02ff4eb7eb6a4ec06d829bb8187fe",
      "w": 2560,
      "h": 1600
     }
@@ -3903,7 +3903,7 @@
    "name": "Chariot Day",
    "kind": "live",
    "category": "indian-faiths",
-   "about": "Rath Yatra: three great chariots roll through a sea of people.",
+   "about": "Rath Yatra: three great chariots stand ready on the wide road.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -3914,37 +3914,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#94CFE7",
-    "#EBB169",
-    "#E3EADB",
-    "#8D3A39"
+    "#C1A17A",
+    "#4C9ED9",
+    "#85C4E7",
+    "#6D3B2D"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/chariot-day/preview/thumb.webp",
-     "bytes": 12570,
-     "sha256": "724ffc386c658892b607b4b9213a90dff3e5688b44a442e1a197036c07af8c78",
+     "bytes": 15838,
+     "sha256": "2b6c2831905628295199482563d73788782720d062a403d8b7a1a893b3114b0a",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/chariot-day/preview/tall.webp",
-     "bytes": 39364,
-     "sha256": "c2ed29d6c79471fec78428baa7ec8d16870be69b4de02bc74210e0068ae63269",
+     "bytes": 62922,
+     "sha256": "171f68f75c45f1f7d6bba67b9649100a88ed372e90e03fb812da4b782e8a631d",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/chariot-day/preview/wide.webp",
-     "bytes": 36122,
-     "sha256": "7f4402e6e125eb0fbb63e9859a271ce7bfbed915bfc267d4ad145552815d2e65",
+     "bytes": 64908,
+     "sha256": "03943db46371e365c3575d1f9324467cce1b6af0d0e63667047ddb64a312cb57",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/chariot-day/preview/motion.webp",
-     "bytes": 2142224,
-     "sha256": "1f8322139fc1ab019721e09f5a2fe0cebb56bd6712ff6d0beb244b23ccf64695",
+     "bytes": 892314,
+     "sha256": "b5c9246578001ca389723fa501156953aaaf0f9e3e5bf2948970324c0106f302",
      "w": 216,
      "h": 468
     }
@@ -3953,20 +3953,20 @@
    "files": {
     "live": {
      "path": "wallpapers/chariot-day/live.json",
-     "bytes": 56418,
-     "sha256": "7ad8d70537f832bb2e37722f5c2533d5284902e5d9a654aba822fee34e0000f6"
+     "bytes": 157863,
+     "sha256": "36bd65b82bf10793a7a8c583db3b6f29bdf3312175df1e0ea0e768ebeeb7080a"
     },
     "tall": {
      "path": "wallpapers/chariot-day/still-tall.webp",
-     "bytes": 163856,
-     "sha256": "9ad21fe7886682ea07cedfbdee0202ea9cc69fdcb0563ec696373c401e182aab",
+     "bytes": 285444,
+     "sha256": "a59763d4d38e3dece14497378eb986cf279b52995e722bf023852e1c74086c27",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/chariot-day/still-wide.webp",
-     "bytes": 163248,
-     "sha256": "670d92d06400a3f5ef9e22c079ca343c3f2a3fe079c3ca394e9aff931a8454e4",
+     "bytes": 301976,
+     "sha256": "30fe4082d6b34aa1de7f18d9fd6b59bad7c64d52623cfebbec26ca82e04aca21",
      "w": 2560,
      "h": 1600
     }
@@ -10180,7 +10180,7 @@
    "name": "Rangoli",
    "kind": "live",
    "category": "indian-faiths",
-   "about": "Petals of colored powder, ringed by the small lamps of Diwali.",
+   "about": "Diwali: petals of colored powder at the door, ringed by small lamps.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-24",
@@ -10191,37 +10191,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#3B1430",
-    "#5D2937",
-    "#EA9373",
-    "#7098B6"
+    "#241A43",
+    "#A2593D",
+    "#663322",
+    "#E08E7B"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/rangoli/preview/thumb.webp",
-     "bytes": 12146,
-     "sha256": "1dc38d070b6c0d497d5296188ca68798df283b654800326d56a71ae6fe9d2b4d",
+     "bytes": 13672,
+     "sha256": "8131d45738b17947f18a47a2f097aa51394d5d5259372ae2eaa474c9a4dbb965",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/rangoli/preview/tall.webp",
-     "bytes": 41050,
-     "sha256": "ea1a27aac8654c738c4ac025e1d7e7034f583460c9ab7b522cbc48c5e80b4fc6",
+     "bytes": 57488,
+     "sha256": "d530ea1f1267d4561da618940fd0f87c7d6ea859ed023e32c7b1443ff8a6d0ac",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/rangoli/preview/wide.webp",
-     "bytes": 42950,
-     "sha256": "ed9da5f36a85d34adb49170317f0822ab3541516c90ab7b1b5ce207beed5d62a",
+     "bytes": 55926,
+     "sha256": "7bd13166006133c9e9df900c9c04f639ddab9d5c55d8bb2eea499aee9eac2587",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/rangoli/preview/motion.webp",
-     "bytes": 2039396,
-     "sha256": "43371818d00a17ed3a5dc8e23f00a7cd52858c32877e08f2c06eb940feb88913",
+     "bytes": 663222,
+     "sha256": "cc93d03f2f8af3d52c1c1a28b416236650726cb17addbb9de797852fc1bae3a7",
      "w": 216,
      "h": 468
     }
@@ -10230,20 +10230,20 @@
    "files": {
     "live": {
      "path": "wallpapers/rangoli/live.json",
-     "bytes": 55640,
-     "sha256": "865def6aa162597d6ef3e1e245d909900a7decf187b93132bb0ab956a22414f8"
+     "bytes": 221724,
+     "sha256": "e20af9d11c4da5d1fcd8ce4ee50fc875f5f4cedd16695bae1fd8557a329ac257"
     },
     "tall": {
      "path": "wallpapers/rangoli/still-tall.webp",
-     "bytes": 179624,
-     "sha256": "cc8fc43ccd5f36f5ac9ac4de585539ce0c8573e811de157eb9d320dfb9503a06",
+     "bytes": 304044,
+     "sha256": "91a59bffb0edce43962aa4d99694ef62a654d9c46e9e9d5cf91a680e82cc3e25",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/rangoli/still-wide.webp",
-     "bytes": 194870,
-     "sha256": "f251e048576d6fdb898d41e466ae587e83c8c88377e75ecb9a3a5d49e1629b59",
+     "bytes": 336732,
+     "sha256": "d5a84cc00644d6b91350efca09d0f508f93b8dc6b4f7552bb81c14ba129dc3ba",
      "w": 2560,
      "h": 1600
     }

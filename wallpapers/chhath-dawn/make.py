@@ -1,16 +1,149 @@
-"""Writes live.json: Chhath: baskets of fruit held up to the rising sun. Run it after changing anything here, then tools/build.py."""
-import math, pathlib, random, sys
+"""Writes live.json: Chhath: a canopy of sugarcane over clay lamps on the river step, woven baskets of fruit, and the rising sun. Run it after changing anything here, then tools/build.py."""
+import math, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
 from kit import *
+from paint import *
 
-L, W_ = 48, (0.5, 0.56)
-q = random.Random(9)
-def soop(x, y, s, p):
-    """The bamboo tray with what the season gives: bananas, a coconut, apples, sweet thekua, and a lamp."""
-    z = lambda l: [(a * s, b * s) for a, b in l]
-    r = lambda l: ribbon([(a * s, b * s, w * s) for a, b, w in l])
-    return art(W_, (x, y), 0.5, [(oval(0, 24 * s, 88 * s, 11 * s), "#7F4058"), ("".join(leaf((40 + 5 * k) * s, 0, 86 * s, 6 * s, a) for k, a in enumerate((-0.1, 0.3, 0.62))), "#5F9A3F"), (oval(38 * s, -14 * s, 21 * s, 20 * s), "#7A4A2A"), (curve(z([(24, -28), (30, -42), (38, -50), (45, -42), (52, -28), (38, -20)]), True), "#A8743F"), ("".join(r([(-66 + 9 * k, -8, 5), (-62 + 9 * k, -28 - 2 * k, 7.4), (-44 + 8 * k, -42 - 2 * k, 2.4)]) for k in range(4)), "#F7C52F"), ("".join(r([(-63 + 9 * k, -10, 1), (-58 + 9 * k, -28 - 2 * k, 1.3), (-44 + 8 * k, -39 - 2 * k, 0.8)]) for k in range(4)), "#D99A1F"), (oval(2 * s, -14 * s, 14 * s, 13.4 * s) + oval(66 * s, -8 * s, 12 * s), "#D9343F"), (oval(-2 * s, -19 * s, 3.6 * s, 4.6 * s) + oval(62 * s, -12 * s, 3 * s, 4 * s), "#FF9A8F"), ("".join(oval(u * s, v * s, 11 * s, 8 * s) for u, v in ((-22, -7), (20, -3), (-44, -2))), "#C9803A"), ("".join(ribbon([((u + d - 1) * s, (v - 5) * s, 0.8 * s), ((u + d + 1) * s, (v + 5) * s, 0.8 * s)]) for u, v in ((-22, -7), (20, -3), (-44, -2)) for d in (-4, 0, 4)), "#8F5422"),
-                               (curve(z([(-88, -8), (-74, 16), (-50, 25), (50, 25), (74, 16), (88, -8), (60, 2), (0, 5), (-60, 2)]), True), "#D9A85F"), ("".join(poly(z([(u, 7), (u + 9, 7), (u + 5, 23), (u - 4, 23)])) for u in range(-58, 58, 18)), "#C08A42"), (r([(-88, -8, 2.6), (-60, 2, 2.6), (0, 5, 2.6), (60, 2, 2.6), (88, -8, 2.6)]), "#F2C98A")])
-layers = [*sun((0.5, 0.50), 62, "#FFE07A", "#FF9A4F", 4.2), *clouds([(0.36, 480, 1)], "#F7B0A0", L, 0.6, 0.05, 1.5), path(hills(560, [8, 22, 12, 28]), "#8A5A7F", 0.1, (0.3, 0.565), tile=560), path(ALL(0), "#D9806B", 0.2, W_), path(ALL(130), "#A85A78", 0.2, W_), *[path("".join(rect(-w / 2 + dx, y, w, 4) for y, w, dx in l), "#FFE07A", 0.21, W_, alpha=0.85, moves=[move("x", 4, -5, 5, -5, phase=k / 2)]) for k, l in enumerate((((6, 116, 0), (30, 84, 6), (58, 96, -8), (92, 60, 4), (132, 70, -4)), ((18, 98, -4), (44, 104, 4), (74, 66, 8), (112, 76, -6), (156, 44, 6))))],
-          *[path("".join(rect(q.uniform(0, 330), y, q.uniform(20, 56), 2.2) for y in range(10 + 10 * k, 380, 20)), "#FFC09A", 0.22, W_, tile=400, alpha=0.6, moves=[move("x", 48, 0, w * 400, ease="line")]) for k, w in ((0, 1), (1, -1))], *[path(ALL(250 + 46 * k), c, 0.4 + 0.02 * k, W_) for k, c in enumerate(("#C98A80", "#B87570", "#A86260"))], *[path(rect(-2000, 250 + 46 * k, 4000, 5), "#F2BFA8", 0.4 + 0.02 * k, W_) for k in range(3)], *soop(10, 232, 1.35, 0), *[l for x, y, s in ((-128, 240, 1.0), (134, 240, 1.0), (-96, 288, 1.15), (0, 292, 1.2), (98, 288, 1.15)) for l in diya(W_, [(x, y, s)], 0.6)], path("".join(poly([(x - 3, 0), (x + 3, 0), (x + 3 + l, -300), (x - 3 + l, -300)]) for x, l in ((-10, 34), (30, 8), (0, 60))), "#8A7A3F", 0.7, (0.0, 1.0)), path("".join(leaf(x + l, -290, 110, 6, a) for x, l in ((-10, 34), (30, 8), (0, 60)) for a in (-1.0, -0.2, 0.7, 1.3)), "#5F8A3F", 0.71, (0.0, 1.0), moves=[move("x", 8, -2, 2, -2)])]
-write(__file__, layers, ["#5A4A8F", "#D97F8F", "#FFC07A"], [0, 0.32, 0.56], L, still=2, calm=("#6A5290", 0.27, 0.11, 0.75))
+L = 24
+shot = Shot((0.5, 0.75), (0, 1.9, 12), 0, 46, 203, 145)
+STEP, CANE, LEAF, CLOTH, CLAY, BASKET, BANANA, NUT, FRUIT, COOKIE, FLAME, BRASS = range(12)
+CZ = 3.2
+CANES = [(math.cos(a) * 0.78, math.sin(a) * 0.55) for a in [0.55 + i * 1.2566 for i in range(5)]]
+TRAYS = [(-1.22, 4.75, -14), (1.22, 4.75, 14), (-3.3, 4.2, 5), (3.3, 4.2, -5)]
+LAMPS = [(-0.48, 4.75), (0.0, 4.95), (0.48, 4.75), (-0.30, 3.45), (0.30, 3.45), (-2.2, 5.3), (2.2, 5.3)]
+
+
+def parts(x, y, z):
+    d = box(x, y + 0.25, z - 6.2, 30, 0.35, 3.8, 0.02)
+    d = np.minimum(d, box(x, y + 0.42, z - 2.2, 30, 0.35, 0.45, 0.02))
+    yield d, STEP
+    # five canes, tied together at the top
+    c, l = None, None
+    for i, (a, b) in enumerate(CANES):
+        top = (a * 0.10, 2.75, CZ + b * 0.10)
+        end = (-a * 0.42, 3.35, CZ - b * 0.42)
+        q = np.minimum(stick(x, y, z, (a, 0.08, CZ + b), top, 0.047, 0.040), stick(x, y, z, top, end, 0.040, 0.026))
+        c = q if c is None else np.minimum(c, q)
+        for j in range(5):
+            g = i * 1.2566 + j * 1.3
+            X, Z = spin(x - end[0], z - end[2], math.degrees(g))
+            u = np.clip(X / 1.0, 0, 1)
+            e = np.maximum(np.maximum(np.abs(y - end[1] - 0.62 * u + 1.35 * u * u) - 0.012, np.abs(Z) - 0.055 * (1 - u) ** 0.6), np.maximum(-X, X - 1.0)) * 0.55
+            l = e if l is None else np.minimum(l, e)
+    yield c - 0.008 * (np.abs(np.modf(np.abs(y) / 0.27)[0] - 0.5) > 0.44), CANE
+    yield l, LEAF
+    # the yellow cloth at the knot
+    q = np.hypot(x, z - CZ)
+    k = ball(x, y - 2.74, z - CZ, 0.17, 0.14, 0.17) - 0.015 * np.sin(np.arctan2(z - CZ, x) * 9)
+    k = np.minimum(k, np.maximum(np.maximum(np.abs(np.abs(x) - 0.09 - (2.7 - y) * 0.20) - 0.04 - 0.05 * np.clip(2.7 - y, 0, 1), np.abs(z - CZ - 0.18 - 0.02 * np.sin(x * 40)) - 0.014), np.maximum(y - 2.72, 2.28 - y)) * 0.6)
+    yield k, CLOTH
+    # a clay elephant is hard to make well, a tall pot with lamps on its rim is just as right
+    e = turned(q, y - 0.10, [(0, 0.17), (0.06, 0.24), (0.24, 0.35), (0.42, 0.31), (0.54, 0.19), (0.60, 0.17), (0.66, 0.24), (0.69, 0.25)])
+    for j in range(5):
+        a = j * 1.2566 + 0.3
+        s = np.hypot(x - 0.25 * math.cos(a), z - CZ - 0.25 * math.sin(a))
+        e = np.minimum(e, np.maximum(turned(s, y - 0.79, [(0, 0.05), (0.03, 0.085), (0.07, 0.10)]), -np.maximum(s - 0.08, 0.83 - y)))
+    for a, b in LAMPS:
+        s = np.hypot(x - a, z - b)
+        e = np.minimum(e, np.maximum(turned(s, y - 0.10, [(0, 0.07), (0.03, 0.12), (0.08, 0.145), (0.09, 0.145)]), -np.maximum(s - 0.12, 0.155 - y)))
+    yield e, CLAY
+    # the woven trays: flat scoops with a high back, heaped with fruit
+    b, ba, nu, fr, co, lf = None, None, None, None, None, None
+    for i, (a, c_, turn) in enumerate(TRAYS):
+        X, Z = spin(x - a, z - c_, turn)
+        Y = y - 0.10
+        r = np.maximum(np.hypot(X * 0.92, np.maximum(-Z - 0.05, 0) * 1.05), np.abs(X))
+        out = np.maximum(np.maximum(np.where(Z < 0, np.hypot(X, Z * 1.25), np.abs(X)) - 0.62 - 0.20 * Y, Z - 0.52), np.maximum(-Y, Y - 0.13 - 0.16 * np.clip(0.2 - Z, 0, 1)))
+        inn = np.maximum(np.maximum(np.where(Z < 0, np.hypot(X, Z * 1.25), np.abs(X)) - 0.575 - 0.20 * Y, Z - 0.70), 0.045 - Y)
+        e = np.maximum(out, -inn) * 0.75
+        b = e if b is None else np.minimum(b, e)
+        # bananas in a hand
+        for j in range(6):
+            A, B = spin(X + 0.10, Z + 0.10, -36 + j * 13)
+            t = np.clip((A + 0.46) / 0.46, 0, 1)
+            e = np.maximum(np.hypot(B, Y - 0.17 - 0.05 * (j % 2) - 0.20 * (t - 0.4) ** 2) - 0.058 * np.sin(np.pi * np.clip(0.12 + 0.76 * t, 0, 1)) ** 0.5, np.maximum(-A - 0.46, A)) * 0.8
+            ba = e if ba is None else np.minimum(ba, e)
+        e = melt(ball(X - 0.18, Y - 0.24, Z + 0.20, 0.185, 0.20, 0.185) - 0.008 * np.sin(np.arctan2(Z + 0.2, X - 0.18) * 30), stick(X, Y, Z, (0.18, 0.38, -0.20), (0.19, 0.52, -0.20), 0.05, 0.012), 0.05)
+        nu = e if nu is None else np.minimum(nu, e)
+        for u, v, s in ((0.40, 0.10, 0.115), (0.22, 0.17, 0.105), (0.42, -0.16, 0.11)):
+            e = ball(X - u, Y - 0.045 - s, Z - v, s)
+            fr = e if fr is None else np.minimum(fr, e)
+        for u, v, h, t in ((-0.10, 0.30, 0.0, 10), (0.10, 0.36, 0.0, 50), (-0.30, 0.28, 0.0, 80), (0.0, 0.31, 0.055, 30), (0.34, 0.36, 0, 20)):
+            A, B = spin(X - u, Z - v, t)
+            e = ball(A, Y - 0.075 - h, B, 0.115, 0.034, 0.090) - 0.006 * np.sin(A * 90)
+            co = e if co is None else np.minimum(co, e)
+        for j in range(4):
+            A, B = spin(X - 0.18, Z + 0.32, -110 + j * 24)
+            u = np.clip(A / 0.75, 0, 1)
+            e = np.maximum(np.maximum(np.abs(Y - 0.22 - 0.75 * u + 0.45 * u * u) - 0.010, np.abs(B) - 0.10 * np.sin(np.pi * np.clip(0.15 + 0.85 * u, 0, 1))), np.maximum(-A, A - 0.75)) * 0.55
+            lf = e if lf is None else np.minimum(lf, e)
+    yield b, BASKET
+    yield ba, BANANA
+    yield nu, NUT
+    yield fr, FRUIT
+    yield co, COOKIE
+    yield lf, LEAF
+
+
+def surface(p, n, m):
+    x, y, z = p.T
+    base = np.stack([rgb(c) for c in ("#B08A80", "#8A6A9A", "#5E9A3E", "#FFC420", "#C8643A", "#D8A860", "#F8D030", "#8A6238", "#E8442E", "#B8702E", "#FFFFFF", "#F0BC50")])[m].copy()
+    s = m == STEP
+    a = x / 1.4 + 0.5 * (np.floor(z / 0.5) % 2)
+    joint = (np.abs(np.modf(np.abs(a + 40))[0] - 0.5) > 0.487) | (np.abs(np.modf(np.abs(z / 0.5 + 40))[0] - 0.5) > 0.475)
+    base = np.where(s[:, None], base * (0.75 + 0.28 * chance(np.floor(a), np.floor(z / 0.5)) + 0.22 * rough(x * 4, z * 4, y * 4))[:, None] * np.where(joint, 0.62, 1)[:, None], base)
+    # rice paste patterns in front of the canopy
+    r, t = np.hypot(x, (z - 5.9) * 1.0), np.arctan2(z - 5.9, x)
+    k = np.abs(np.modf(np.abs(t / 6.28319 * 8 + 16))[0] - 0.5) * 2
+    draw = (np.abs(r - 0.26 - 0.22 * np.sqrt(np.clip(1 - k * k, 0, 1))) < 0.020) | (np.abs(r - 0.20) < 0.016) | (r < 0.06) | (np.abs(r - 0.60) < 0.018)
+    base = np.where((s & draw & (n[:, 1] > 0.6))[:, None], rgb("#FFF2E0"), base)
+    c = m == CANE
+    ring = np.abs(np.modf(np.abs(y) / 0.27)[0] - 0.5) > 0.44
+    base = np.where(c[:, None], np.where(ring[:, None], rgb("#E8D8A8"), mix(rgb("#7A5A9A"), rgb("#A8B84A"), step(0.6, 2.4, y)) * (0.8 + 0.4 * rough(x * 9, y * 3, z * 9, 2))[:, None]), base)
+    b = m == BASKET
+    weave = (np.floor(x * 17) + np.floor((z + y) * 17)) % 2 == 0
+    base = np.where(b[:, None], np.where(weave[:, None], rgb("#E8BC74"), rgb("#B07E3E")), base)
+    rim = b & (n[:, 1] > 0.5) & (y > 0.2)
+    base = np.where(rim[:, None], rgb("#D8303A"), base)
+    f = m == FRUIT
+    kind = (chance(np.floor(x * 2.7 + 0.3), np.floor(z * 3.1)) * 3).astype(int) % 3
+    base = np.where(f[:, None], np.stack([rgb("#E03A2E"), rgb("#FF9A20"), rgb("#A8C83A")])[kind], base)
+    g = m == BANANA
+    base = np.where(g[:, None], mix(base, rgb("#7A9A2A"), step(0.55, 0.70, rough(x * 5, z * 5, 2.0)) * 0.6), base)
+    pot = (m == CLAY) & (np.hypot(x, z - CZ) < 0.4)
+    t = np.arctan2(z - CZ, x)
+    zig = np.abs(np.modf(np.abs(t / 6.28319 * 12 + 24))[0] - 0.5) * 2
+    white = (np.abs(y - 0.36 - 0.07 * zig) < 0.013) | (np.abs(y - 0.28) < 0.010) | (np.abs(y - 0.50) < 0.010)
+    base = np.where((pot & white)[:, None], rgb("#FFF0DC"), base)
+    mark = pot & (np.abs(y - 0.405) < 0.05) & (np.abs(x) < 0.016) | pot & (np.abs(y - 0.405) < 0.012) & (np.abs(x) < 0.05)
+    base = np.where((m == COOKIE)[:, None], base * (0.75 + 0.5 * rough(x * 16, z * 16, y * 16, 2))[:, None], base)
+    return dict(base=base, gloss=f * 0.6 + s * 0.2 + g * 0.2, thin=(m == LEAF) * 0.6 + (m == CLOTH) * 0.5)
+
+
+sky = fade([(0, "#FFD890"), (0.10, "#FFB070"), (0.28, "#E8788A"), (0.55, "#8A5AA0"), (1, "#3A3A80")])
+scene = Scene(parts, surface, [((-16, -0.9, 1.6), (16, 0.12, 10.2)), ((-1.3, 0, 2.1), (1.3, 4.0, 4.4)), ((-4.3, 0, 3.4), (4.3, 1.05, 5.6))], sky, sun=(0.34, 0.42, -0.58), warm="#FFC888", bright=1.25, cool="#A088D0", dim=0.95, lamps=[((0, 1.6, 7.6), "#FFC0A0", 1.9), ((0, 0.75, 4.9), "#FFA848", 0.6), ((-1.6, 1.5, 7.0), "#FFC8A8", 0.9), ((1.6, 1.5, 7.0), "#FFC8A8", 0.9)], water=-0.30, deep="#5A4A7A", ripple=1.0, steps=125)
+
+
+def back(o, d):
+    x, y, ok = far_away(d)
+    ok = ok & (y > 0)
+    r = np.hypot(x - 6.4, y - 4.4)
+    boat = (np.abs(x + 7.0) < 1.7 * np.clip((y - 0.1) / 0.6, 0, 1) ** 0.4) & (y < 0.7) & (y > 0.05) | (np.abs(x + 5.9) < 0.10) & (y < 2.0) & (y > 0.6)
+    return layer([(rgb("#FFF4D0") * 1.6, ok & (r < 2.6)), (rgb("#B06A8A"), ok & (y < 1.0 + 1.3 * rough(x * 0.10, 2.0) + 0.5 * rough(x * 0.7, 5.0) - 0.3)), (rgb("#5A3A5E"), ok & boat)])
+
+
+pic, cover, wet = shot.take(scene, back)
+mask = cover > 0.5
+sheet = Sheet([(pic, mask)], 90)
+layers = shot.cut(sheet, sheet.rows(pic, mask), 0.4)
+fire = []
+for i, (a, h, b) in enumerate([(a, 0.17, b) for a, b in LAMPS[:3]] + [(0.25 * math.cos(j * 1.2566 + 0.3), 0.85, CZ + 0.25 * math.sin(j * 1.2566 + 0.3)) for j in range(5)]):
+    x, y = shot.spot(a, h, b)
+    fire += burning(shot.at, (round(x, 1), round(y, 1)), shot.cell * 0.6, 0.70, i * 0.29 % 1, 0.6, 1.0)
+glitter = []
+pool = np.argwhere((wet > 0.9) & (np.abs(np.arange(shot.wide) - shot.wide / 2)[None] < 60))
+for i in range(12):
+    b, a = pool[int(chance(i, 7.0) * len(pool))]
+    glitter.append(pixels(["xxxx"] if i % 3 else ["xx"], {"x": "#FFF0C0"}, shot.cell, 0.45, shot.at, (round((a - shot.wide / 2) * shot.cell, 1), round((b - shot.up) * shot.cell, 1)), moves=[move("alpha", (4, 6, 8)[i % 3], (0, 0), (0.12, 0.9), (0.3, 0), (1, 0), phase=i * 0.381 % 1), move("x", 8, -4, 4, -4, phase=i * 0.2 % 1)]))
+sx, sy = shot.spot(0, 1.9 + 2.4, -20)
+write(__file__, [*stars(40, 8, 0.22), *halo(shot.at, [(66, -170, 150)], "#FFE8B0", 0.45, every=12, depth=0.1), *layers, *glitter, *fire, shot.under("#8A6A66")], ["#34367A", "#80569C", "#E0748A", "#FFB070", "#FFD890"], [0, 0.32, 0.50, 0.63, 0.72], L, still=3)
