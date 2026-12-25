@@ -5,12 +5,12 @@ A year of candles, bread, books and trees.
 | **Friday Candles** | **Honey New Year** | **Seder Night** | **Yom Kippur** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/friday-candles/preview/motion.webp" width="200" alt="Friday Candles"> | <img src="../wallpapers/honey-new-year/preview/motion.webp" width="200" alt="Honey New Year"> | <img src="../wallpapers/seder-night/preview/motion.webp" width="200" alt="Seder Night"> | <img src="../wallpapers/yom-kippur/preview/motion.webp" width="200" alt="Yom Kippur"> |
-| Shabbat: two candles, warm bread, and a street that goes quiet. | Rosh Hashanah: apples, honey and a shofar for a sweet year. | A set table, four cups and one door left open. | The gates, still open at the last light. |
+| Shabbat: two candles, warm bread, and a street that goes quiet. | Rosh Hashanah: apples, honey and a shofar for a sweet year. | Passover: the seder plate with its six foods, matzah, wine, and the large cup for Elijah. | The gates, still open at the last light. |
 
 | **Night in the Sukkah** | **Simchat Torah** | **Almond Blossom** | **Purim** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/sukkah-night/preview/motion.webp" width="200" alt="Night in the Sukkah"> | <img src="../wallpapers/torah-dance/preview/motion.webp" width="200" alt="Simchat Torah"> | <img src="../wallpapers/almond-blossom/preview/motion.webp" width="200" alt="Almond Blossom"> | <img src="../wallpapers/purim-masks/preview/motion.webp" width="200" alt="Purim"> |
-| A leafy hut under the stars, for Sukkot. | Scrolls in velvet and silver, and a reading that starts over. | Tu BiShvat: the almond trees wake up first. | A mask, noisemakers and three-cornered cookies. |
+| Sukkot: a hut with a roof of branches, fruit and paper chains, and the lulav and etrog on the table. | Scrolls in velvet and silver, and a reading that starts over. | Tu BiShvat: the almond trees wake up first. | A mask, noisemakers and three-cornered cookies. |
 
 | **The Parted Sea** | **Lag BaOmer** | **Mountain in Bloom** | **Eight Lights** |
 | :---: | :---: | :---: | :---: |

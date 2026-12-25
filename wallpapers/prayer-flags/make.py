@@ -1,26 +1,143 @@
-"""Writes live.json: Losar: five colors in the wind of the highest mountains. Run it after changing anything here, then tools/build.py."""
-import math, pathlib, random, sys
+"""Writes live.json: Losar at the great stupa of Boudhanath: strings of prayer flags, the snow of the Himalaya behind. Run it after changing anything here, then tools/build.py."""
+import math, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
 from kit import *
+from paint import *
 
-L = 12
-INK = ["#3F7FD0", "#FFFFFF", "#D9405A", "#4FA85F", "#F7C93F"]
-q = random.Random(5)
-def line(x0, y0, x1, y1, sag, s, p, d):
-    """Flags always hang in the same order: sky, wind, fire, water, earth."""
-    m = 10
-    pt = lambda t: (x0 + (x1 - x0) * t, y0 + (y1 - y0) * t + sag * 4 * t * (1 - t))
-    out = [path(curve([pt(i / 12) for i in range(13)]), None, d, (0.5, 0.5), stroke="#8A7A6A", width=1.6)]
-    for k, c in enumerate(INK):
-        sh = "".join(poly([(a[0], a[1]), (b[0], b[1]), (b[0] + 2 * s, b[1] + 34 * s), (a[0] + 2 * s, a[1] + 34 * s)]) for i in range(m) if i % 5 == k for a, b in [(pt((i + 0.08) / m), pt((i + 0.92) / m))])
-        ln = "".join(poly([(a[0] + (b[0] - a[0]) * u + 1 * s, a[1] + (b[1] - a[1]) * u + (9 + 7 * j + e) * s) for u, e in ((0.16, 0), (0.84, 0), (0.84, 1.4), (0.16, 1.4))]) for i in range(m) if i % 5 == k for a, b in [(pt((i + 0.08) / m), pt((i + 0.92) / m))] for j in range(3))
-        w = [move("x", 2, 0, 3 * s, -1 * s, 0, phase=p + k / 5), move("y", 2, 0, -2 * s, 1 * s, 0, phase=p + k / 5)]
-        out += [path(sh, c, d, (0.5, 0.5), moves=w), path(ln, "#2F3A5A", d, (0.5, 0.5), alpha=0.35, moves=w)]
-    return out
-peaks = lambda l, base: poly([(-420, base)] + l + [(420, base)])
-P1 = [(-300, -20), (-200, -110), (-150, -70), (-60, -210), (-20, -170), (30, -240), (90, -150), (140, -180), (230, -60), (320, -110)]
-M_ = (0.5, 0.60)
-snow = lambda x, y, s: poly([(x, y), (x + 34 * s, y + 50 * s), (x + 16 * s, y + 42 * s), (x + 4 * s, y + 62 * s), (x - 12 * s, y + 40 * s), (x - 30 * s, y + 48 * s)])
-layers = [*sun((0.18, 0.12), 26, "#FFFFFF", "#FFFFFF", 3.4), *clouds([(0.10, 460, 1), (0.30, 540, 1)], "#FFFFFF", L, 0.8), path(peaks(P1, 40), "#7F9AC8", 0.06, M_), path(poly([(30, -240), (90, -150), (140, -180), (230, -60), (420, 40), (60, 40), (40, -100)]), "#6A85B8", 0.06, M_), path(snow(30, -240, 1.2) + snow(-60, -210, 0.8) + snow(140, -180, 0.7) + snow(-200, -110, 0.6), "#FFFFFF", 0.07, M_), path(hills(520, [40, 84, 50, 96]), "#8FA87A", 0.12, (0.2, 0.68), tile=520), *art((0.72, 0.665), (0, 0), 0.2, [(rect(-70, -40, 140, 60) + rect(-46, -76, 92, 40) + rect(-24, -104, 48, 30), "#FFF9EE"), (rect(-74, -46, 148, 8) + rect(-50, -82, 100, 8) + rect(-28, -112, 56, 10), "#A8323F"), ("".join(poly([(x, y), (x + 9, y), (x + 10.5, y + 14), (x - 1.5, y + 14)]) for x, y in ((-58, -28), (-36, -28), (-14, -28), (8, -28), (30, -28), (50, -28), (-36, -64), (-12, -64), (10, -64), (30, -64), (-14, -92), (6, -92))), "#4A2F3A"), (oval(0, -116, 8, 6) + rect(-1, -132, 2, 14), "#F2C04B")]), path(hills(440, [24, 44, 30, 54]), "#6F9A62", 0.3, (0.6, 0.76), tile=440), path(ALL(0), "#6F9A62", 0.3, (0.5, 0.765)),
-          *line(-230, -330, 200, -190, 44, 0.8, 0, 0.35), *line(230, -260, -210, -30, 50, 1.0, 0.4, 0.45), *line(-230, 20, 220, 60, 64, 1.2, 0.7, 0.6), *art((0.24, 0.90), (0, 0), 0.7, [(oval(0, -26, 46, 28) + oval(-42, -34, 20, 18) + "".join(rect(x, -14, 9, 32) for x in (-34, -18, 14, 28)), "#3A2A2A"), ("".join(curve([(x, -30), (x - 6, 0), (x + 5, 6), (x + 7, -30)], True) for x in range(-36, 44, 9)), "#4A3633"), (curve([(-50, -48), (-64, -58), (-60, -72), (-56, -58), (-46, -52)], True) + curve([(-34, -48), (-22, -60), (-28, -72), (-30, -58), (-38, -52)], True), "#E8DCC8"), (oval(-46, -26, 9, 7), "#C9A89A"), (oval(0, -48, 24, 7), "#D9405A"), (oval(-48, -38, 2), "#FFFFFF")], [move("turn", 6, -1, 1, -1)])]
-write(__file__, layers, ["#3F8FD9", "#9ACBF0", "#E8F2F7"], [0, 0.4, 0.66], L, still=1)
+L = 24
+shot = Shot((0.5, 0.71), (0, 6, 62), 0, 5.5, 206, 138)
+WHITE, GOLD, RED, FLAG, FLOOR, HARMIKA, HOUSE = range(7)       # metres
+BLUE, SNOW, FIRE, GREEN, EARTH = "#2F62C8", "#F6F4F0", "#D8303A", "#2F9A56", "#F2C230"      # the order never changes
+STRINGS = [(math.radians(a), R, h) for a, R, h in ((12, 25, 2.2), (40, 24, 2.2), (66, 23, 2.2), (114, 23, 2.2), (140, 24, 2.2), (168, 25, 2.2), (-18, 25, 3.0), (198, 25, 3.0))]
+
+
+def parts(x, y, z):
+    yield y, FLOOR
+    a, b = np.abs(x), np.abs(z)
+    for half, notch, lo, hi in ((18.0, 11.0, 0, 2.0), (15.4, 9.2, 2.0, 3.7), (13.0, 7.6, 3.7, 5.3)):
+        f = np.minimum(np.maximum(a - half, b - notch), np.maximum(a - notch, b - half))
+        f = np.minimum(f, np.maximum(a, b) - (half + notch) / 2)
+        yield np.maximum(f, np.abs(y - (lo + hi) / 2) - (hi - lo) / 2), WHITE
+        yield np.maximum(f - 0.22, np.abs(y - hi) - 0.16), WHITE
+    r = np.hypot(x, z)
+    yield turned(r, y, [(5.2, 11.4), (6.6, 11.4), (6.7, 11.0), (7.0, 10.8)]), WHITE
+    yield turned(r, y, [(6.8, 10.6), (8.5, 10.55), (10.5, 9.8), (12.5, 8.2), (14.2, 5.6), (15.1, 3.2), (15.5, 1.0)]), WHITE
+    yield box(x, y - 16.9, z, 2.35, 1.9, 2.35, 0.05), HARMIKA
+    yield box(x, y - 19.0, z, 2.95, 0.42, 2.95, 0.05), RED
+    # thirteen steps to the top
+    k = np.clip(np.floor((y - 19.4) / 0.62), 0, 12)
+    yield np.maximum(np.maximum(a, b) - (2.75 - k * 0.165), np.abs(y - 19.4 - 4.03) - 4.03) * 0.8, GOLD
+    yield turned(r, y, [(27.3, 0.8), (27.7, 1.5), (28.3, 1.6), (28.8, 1.5), (29.0, 0.9)]), RED
+    yield turned(r, y, [(28.9, 1.2), (29.3, 1.35), (29.8, 0.7), (30.4, 0.55), (31.0, 0.75), (31.8, 0.4), (33.2, 0.06)]), GOLD
+    for t, R, h in STRINGS:
+        u, w = x * math.cos(t) + z * math.sin(t), z * math.cos(t) - x * math.sin(t)
+        q = np.clip((u - 1.2) / (R - 1.2), 0, 1)
+        line = 28.2 + (h - 28.2) * q - 5.0 * q * (1 - q)
+        yield np.maximum(np.maximum(np.abs(w) - 0.07, np.abs(y - line + 0.55) - 0.55), np.maximum(1.2 - u, u - R)) * 0.55, FLAG
+    # small white shrines at the corners, houses of the square behind
+    u, w = a - 15.6, z - 12.5
+    s = np.hypot(u, w)
+    yield turned(s, y - 1.8, [(0, 1.3), (0.7, 1.3), (0.8, 1.05), (1.7, 0.95), (2.3, 0.4), (2.4, 0.42), (2.8, 0.40)]), WHITE
+    yield turned(s, y - 1.8, [(2.75, 0.42), (3.9, 0.16), (4.6, 0.04)]), GOLD
+    k = np.clip(np.round(x / 5.2), -14, 14)
+    h = 3.6 + 2.6 * chance(k, 3)
+    yield box(x - k * 5.2, y - h / 2, z + 27 + 2 * chance(k, 8), 2.45, h / 2, 2.0), HOUSE
+    yield box(x - k * 5.2, y - h - 0.1, z + 26.8 + 2 * chance(k, 8), 2.6, 0.18, 2.4), RED
+
+
+def surface(p, n, m):
+    x, y, z = p.T
+    base = np.stack([rgb(c) for c in ("#F2EEE4", "#F0B432", "#A82A24", "#FFFFFF", "#B9A690", "#F0C050", "#D8B48A")])[m].copy()
+    g = rough(x * 0.7, y * 0.7, z * 0.7)
+    r, t = np.hypot(x, z), np.arctan2(z, x)
+    w = m == WHITE
+    base = np.where(w[:, None], base * (0.86 + 0.22 * g)[:, None], base)
+    # saffron water thrown over the dome in arcs
+    dome = w & (y > 7.0) & (r < 11)
+    k = t / 6.28319 * 16
+    arc = np.abs(np.modf(np.abs(k))[0] - 0.5) * 2
+    swag = dome & (np.abs((y - 9.4) - 2.6 * np.sqrt(np.clip(1 - arc ** 2, 0, 1))) < 0.42) & (y < 13)
+    base = np.where(swag[:, None], mix(base, rgb("#E8A83A"), np.full(len(p), 0.62)), base)
+    ring = w & (np.abs(y - 6.1) < 0.36) & (r < 11.6) & (np.abs(np.modf(np.abs(t / 6.28319 * 72))[0] - 0.5) < 0.26)
+    base = np.where(ring[:, None], rgb("#7A3A2A"), base)
+    # the eyes that look to all four sides
+    e = (m == HARMIKA) & (np.abs(n[:, 1]) < 0.5)
+    q = np.where(np.abs(n[:, 2]) > np.abs(n[:, 0]), x, z)
+    a, h = np.abs(q), y - 17.15
+    lid = 0.30 * np.sin(np.clip((a - 0.28) / 1.55, 0, 1) * 3.14159)
+    white = e & (a > 0.28) & (a < 1.83) & (h < lid) & (h > -0.16 - 0.10 * np.sin(np.clip((a - 0.28) / 1.55, 0, 1) * 6.28))
+    ball_ = white & (np.abs(a - 1.0) < 0.30)
+    brow = e & (a > 0.25) & (a < 1.95) & (np.abs(h - lid - 0.36) < 0.12)
+    nose = e & (np.abs(np.hypot(q, h + 0.95) - 0.26) < 0.085) & (h < -0.62) | e & (np.abs(q - 0.1) < 0.08) & (np.abs(h + 0.55) < 0.2)
+    base = np.where(white[:, None], rgb("#FFFFFF"), base)
+    base = np.where((ball_ | brow | nose)[:, None], rgb("#24407A"), base)
+    base = np.where((e & (np.abs(h - 0.98) < 0.12))[:, None], rgb("#B8322A"), base)
+    skirt = (m == RED) & (np.abs(y - 19.0) < 0.5)
+    base = np.where((skirt & (np.abs(np.modf(np.abs(np.where(np.abs(n[:, 2]) > 0.5, x, z)) * 1.1)[0] - 0.5) < 0.22))[:, None], rgb("#F0B432"), base)
+    five = np.stack([rgb(c) for c in (BLUE, SNOW, FIRE, GREEN, EARTH)])
+    k = np.floor((28.2 - y) * 0.45 + np.hypot(x, z) * 0.75).astype(int)
+    base = np.where((m == FLAG)[:, None], five[k % 5], base)
+    house = m == HOUSE
+    c = np.round(x / 5.2)
+    tint = np.stack([rgb(v) for v in ("#D8B48A", "#C98A6A", "#E8D8B8", "#B8A8A0")])[(chance(c, 5) * 3.99).astype(int)]
+    base = np.where(house[:, None], tint, base)
+    f = x - c * 5.2
+    win = house & (np.abs(np.modf(np.abs(f) / 1.4)[0] - 0.5) < 0.24) & (np.abs(np.modf(y / 1.7)[0] - 0.5) < 0.27)
+    base = np.where(win[:, None], rgb("#4A3A4A"), base)
+    fl = m == FLOOR
+    u, v = np.modf(np.abs(x / 1.8 + 40))[0], np.modf(np.abs(z / 1.8 + 40))[0]
+    joint = (np.minimum(u, 1 - u) < 0.035) | (np.minimum(v, 1 - v) < 0.05)
+    base = np.where(fl[:, None], base * np.where(joint, 0.68, 0.86 + 0.24 * chance(np.floor(x / 1.8 + 40), np.floor(z / 1.8 + 40)))[:, None], base)
+    return dict(base=base, metal=(m == GOLD) * 0.85, thin=(m == FLAG) * 0.8, size=3.0)
+
+
+sky = fade([(0, "#D8E6F4"), (0.12, "#8CBCE8"), (0.35, "#3E7CC8"), (1, "#1C4690")])
+
+
+def view(o, d):
+    x, y, ok = far_away(d)
+    a, on_a = mountains(x, y, 39, 26, 30, 4.3, light="#FFF6EC", shade="#8FA6DC", rock="#6E78A4", mist="#BCD2EE", snow=0.42)
+    b, on_b = mountains(x, y, 19, 13, 17, 9.1, light="#C9D2E8", shade="#6E82B4", rock="#5C6C98", mist="#B4CAE4", snow=0.02)
+    green = y < 6.5 * (0.5 + rough(x * 0.09, 4.0))
+    return layer([(a, ok & on_a), (b, ok & on_b), (mix(rgb("#4E7A5A"), rgb("#8AA878"), rough(x * 0.7, y * 1.4)), ok & green)])
+
+
+scene = Scene(parts, surface, [((-90, -0.05, -31), (90, 0.05, 57)), ((-19, 0, -19), (19, 6, 19)), ((-12, 5, -12), (12, 34, 12)), ((-27, 0, -13), (27, 29, 27)), ((-76, 0, -31), (76, 7, -24))], sky, sun=(-0.55, 0.55, 0.62), warm="#FFE6BE", bright=1.35, cool="#94AEE4", dim=0.62, steps=130, airy=(FLAG,))
+pic, cover, _ = shot.take(scene, view)
+mask = cover > 0.5
+sheet = Sheet([(pic, mask)], keep=(BLUE, FIRE, GREEN, EARTH, "#FFFFFF", "#24407A"))
+layers = shot.cut(sheet, sheet.rows(pic, mask), 0.3)
+
+
+# ---- a string of flags near the eye, in the wind: a tile of ten flags in six pictures
+def garland(t, wide=200, high=54):
+    img = np.zeros((high, wide, 3)); on = np.zeros((high, wide), bool)
+    x, y = np.meshgrid(np.arange(wide) + 0.5, np.arange(high) + 0.5)
+    line = 4 + 7 * np.sin(np.pi * np.modf(x / 100)[0])
+    k = np.floor(x / 20).astype(int)
+    f = (x - k * 20 - 10) / 8.2
+    q = (y - line) / 29
+    wave = np.sin(6.28319 * (t + k * 0.3) - q * 3.6 + f * 1.1)
+    side = wave * 2.6 * q
+    f = (x - k * 20 - 10 - side) / 8.4
+    q = (y - line - 0.9 * np.sin(6.28319 * (t + k * 0.3) + f * 2.4) * q) / 29
+    col = np.stack([rgb(c) for c in (BLUE, SNOW, FIRE, GREEN, EARTH)])[k % 5] ** (1 / 2.2)
+    flag = (np.abs(f) < 1) & (q > 0) & (q < 1)
+    light = 0.86 + 0.20 * np.cos(6.28319 * (t + k * 0.3) - q * 3.6 + f * 1.1 + 0.8)
+    ink = (np.abs(f) < 0.74) & (q > 0.12) & (q < 0.90) & ((np.modf(q * 9.4)[0] < 0.45) & (chance(np.floor(x / 2), np.floor(q * 9.4), 3.0) < 0.78)) & ~((np.abs(f) < 0.42) & (np.abs(q - 0.5) < 0.2))
+    horse = (np.abs(f) < 0.36) & (np.abs(q - 0.5) < 0.16) & (rough(f * 5 + k * 3, q * 14, 2.0, 2) > 0.47)
+    frame = ((np.abs(np.abs(f) - 0.86) < 0.07) | (np.abs(q - 0.05) < 0.025) | (np.abs(q - 0.95) < 0.025))
+    img[flag] = (col * light[..., None])[flag]
+    img[flag & (ink | horse)] *= 0.62
+    img[flag & frame] *= 0.8
+    cord = np.abs(y - line) < 1.1
+    img[cord] = (0.93, 0.88, 0.78)
+    on |= flag | cord
+    return img, on
+
+
+pics = [garland(i / 6) for i in range(6)]
+flags = Sheet(pics, 40)
+rows = [flags.rows(p, m, 0.03) for p, m in pics]
+layers += frames(rows, {k: v for k, v in flags.ink.items() if k in set("".join("".join(r) for r in rows))}, shot.cell, 1.5, 0.6, (0.5, 0.80), (0, 0), (0.5, 0), tile=True)
+write(__file__, [*layers, shot.under("#8E8074", 0.3)], ["#173C82", "#2E68B4", "#7CB0E2", "#D8E6F4"], [0, 0.28, 0.48, 0.64], L, still=2)

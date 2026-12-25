@@ -331,7 +331,7 @@
    "name": "Three Kings",
    "kind": "live",
    "category": "christian",
-   "about": "Epiphany: three crowned riders follow a star.",
+   "about": "Epiphany: three crowned riders cross the desert on camels, after the star over Bethlehem.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -343,59 +343,59 @@
    ],
    "needs": 1,
    "colors": [
-    "#645C84",
-    "#A87683",
-    "#453A67",
-    "#181945"
+    "#1A1F4F",
+    "#927679",
+    "#45437A",
+    "#675F9A"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/three-kings/preview/thumb.webp",
-     "bytes": 5050,
-     "sha256": "adf55eb148a44b6427ab97b178bf30ea962b32a8985e76717c406e5c2ea9a4a7",
+     "bytes": 9054,
+     "sha256": "d0f9bd96447333cc879b6667616cf362513c7054f9a1a35ddebb99c5f5064744",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/three-kings/preview/tall.webp",
-     "bytes": 15134,
-     "sha256": "f70852abb726be70c8d59a9381a185ad46840aa421f2dc7b9c9e6aa19bc6c5ae",
+     "bytes": 36416,
+     "sha256": "b0ebc2b22333ed636c8843a0dc0665c60c7d1494f0adef26d541212f4e0516eb",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/three-kings/preview/wide.webp",
-     "bytes": 13918,
-     "sha256": "0bd3e5a7c316c921ac58c714bff8fcde3f287e5f356fa2a9e229a67f843ef9dd",
+     "bytes": 37122,
+     "sha256": "862336a85e456ee18d96613d9c6d7ab87269d967a7de94ab51a91028ee9e4bf3",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/three-kings/preview/motion.webp",
-     "bytes": 1205084,
-     "sha256": "596dcba90b9e329cb70fb412b03c9d7eb15351cbd4c2388b28ae30d1350fd366",
+     "bytes": 940114,
+     "sha256": "aea3253c005e12504a72a4fba5f9977fc90d4305f0a646abcc8c86e76e7e7e83",
      "w": 216,
      "h": 468
     }
    },
-   "loop": 48,
+   "loop": 24,
    "files": {
     "live": {
      "path": "wallpapers/three-kings/live.json",
-     "bytes": 13932,
-     "sha256": "3656c519a20b482a65bbca72f4ffe8304c6ecb04b0ccf0c50f4eff03605d15d1"
+     "bytes": 175541,
+     "sha256": "fabec64b77adbd61f910719f7f5f79f0f85762e6cd2f31280d899a0d6e543c44"
     },
     "tall": {
      "path": "wallpapers/three-kings/still-tall.webp",
-     "bytes": 70866,
-     "sha256": "f86353b113d6a5727ec1816b086ec7381dce72088837bd80c1357b011fc0cc07",
+     "bytes": 200464,
+     "sha256": "040d0996a56dbdad420ac32d1f45dfd4a45aa5f9ca0f4b5130c52513606348f1",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/three-kings/still-wide.webp",
-     "bytes": 70628,
-     "sha256": "5691bb9baf41baec88c2495d0a7fb78425e8d1d93ebcad2879369d3a3a13d561",
+     "bytes": 245698,
+     "sha256": "253fbf02623d8ebf6d83bafcde708f077c90025150e7e20255c1de5ee66bca6e",
      "w": 2560,
      "h": 1600
     }
@@ -851,48 +851,49 @@
    "name": "Eid Morning",
    "kind": "live",
    "category": "muslim",
-   "about": "Sweets, lights and a new moon at the end of the fast.",
+   "about": "Coffee, dates and sweets on the first morning after the fast, for Eid al-Fitr.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
    "tags": [
     "muslim",
     "eid",
-    "moon"
+    "coffee",
+    "mosque"
    ],
    "needs": 1,
    "colors": [
-    "#F1F3DF",
-    "#CCE7DD",
-    "#328B81",
-    "#E0B664"
+    "#4B69AC",
+    "#BCABB4",
+    "#2A5144",
+    "#987A4B"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/eid-morning/preview/thumb.webp",
-     "bytes": 6486,
-     "sha256": "e01230225b3e2a18fc0b49654830b146b25ceda70cb64093fdd7dcf00c870f92",
+     "bytes": 13496,
+     "sha256": "daa445684585c6a93ed58f1a8813ddfd7ef10efa1c72ad3391225affa92c2408",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/eid-morning/preview/tall.webp",
-     "bytes": 24026,
-     "sha256": "4af1999f8ceb4ad58c428fb1bcb4c40eb3df7cee638d5895a20a6d84ea121235",
+     "bytes": 51638,
+     "sha256": "74cc78cc08831fce17cade62df2f687aa960df548238b11d3a527d48fc86f28b",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/eid-morning/preview/wide.webp",
-     "bytes": 22116,
-     "sha256": "7a0a4fe9b4827cd08cf9350eb56c97e81bcefdf1c0135a26d401e6488adcfe01",
+     "bytes": 59226,
+     "sha256": "18f216ee428af9276757e335dff0ccddb63f3b58b84359ce921a775bc5c3f507",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/eid-morning/preview/motion.webp",
-     "bytes": 467112,
-     "sha256": "549811dbfd54182bd31dedaa2e09b664a0d0a7039a330b857635d3cf043eb1f1",
+     "bytes": 467892,
+     "sha256": "486bf64c997661913ac1917f77914209423b48f636a568691af3307208fae5d4",
      "w": 216,
      "h": 468
     }
@@ -901,20 +902,20 @@
    "files": {
     "live": {
      "path": "wallpapers/eid-morning/live.json",
-     "bytes": 26075,
-     "sha256": "cb0d30f011b2a536aa80961d98067529c1b72dee0ed8b2a39034b4225ebfc4ca"
+     "bytes": 156887,
+     "sha256": "18a956db8f1c1d500e1d73c2e6aaee75785b23e8088306ac8b5187e400499318"
     },
     "tall": {
      "path": "wallpapers/eid-morning/still-tall.webp",
-     "bytes": 123310,
-     "sha256": "265fd1ec4acc7777d387577f1909a715cf292f499d30c4a143856be83f04106b",
+     "bytes": 257904,
+     "sha256": "ad61cdc9a0844dfb9a07968760a014bc3909576c5d811197d4fc9f7509920385",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/eid-morning/still-wide.webp",
-     "bytes": 110780,
-     "sha256": "d3644bfd8de3b42a4c79ab5af436f5c50d7fba3250c95e6c20f12fa9e498d1d0",
+     "bytes": 277750,
+     "sha256": "6ec85a58ea0cf92d9471ffdb48741fd8823a6ed66e6fd942369f9e4cd34c8e6b",
      "w": 2560,
      "h": 1600
     }
@@ -1371,7 +1372,7 @@
    "name": "Seder Night",
    "kind": "live",
    "category": "jewish",
-   "about": "A set table, four cups and one door left open.",
+   "about": "Passover: the seder plate with its six foods, matzah, wine, and the large cup for Elijah.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -1382,59 +1383,59 @@
    ],
    "needs": 1,
    "colors": [
-    "#43508B",
-    "#F9F7EE",
-    "#233366",
-    "#A3897E"
+    "#21254E",
+    "#E1B79D",
+    "#645055",
+    "#AA8469"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/seder-night/preview/thumb.webp",
-     "bytes": 6302,
-     "sha256": "bcb46c155d52293054d7d956c8359aff17da879ce494c760e94063039ead6123",
+     "bytes": 12072,
+     "sha256": "96b79164fbd5072e9c2b7884a4fdec1985661985bb0b22cfe2393a4a9a098e94",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/seder-night/preview/tall.webp",
-     "bytes": 19520,
-     "sha256": "6f282f70b3257ce5f1a677ad1ea0109db52024faababcfc23c0343246fae1083",
+     "bytes": 53758,
+     "sha256": "5a9fbdfe45bd2cc88ffff44bf5df33454368abdb533025d313a8ac5e3ed39f85",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/seder-night/preview/wide.webp",
-     "bytes": 14286,
-     "sha256": "d7c6b10aeefcffef822bb5f604f41ecfdd382c2dcf8f5accd57ded588d36bdc6",
+     "bytes": 42504,
+     "sha256": "3cc67ba4b2fc949c0f858e1bbd39e78af565941ed0e4cba0d4d1770049f065d7",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/seder-night/preview/motion.webp",
-     "bytes": 378016,
-     "sha256": "e2ee1ab21b7fddcf94bb2924b4408ba864196a58be571396f10b3165d8beefd5",
+     "bytes": 159374,
+     "sha256": "9b6ef3daffbd1b2a113da9a37b50434f08b01968412936227b7582a71b7ce4bc",
      "w": 216,
      "h": 468
     }
    },
-   "loop": 24,
+   "loop": 12,
    "files": {
     "live": {
      "path": "wallpapers/seder-night/live.json",
-     "bytes": 49536,
-     "sha256": "68d2d0778081326e848db7807042f8dab1df4eede0595d8981625d23ab8846d7"
+     "bytes": 185092,
+     "sha256": "0dfd36158451f594962347db786c4af700400fb7f51d8a9d4ecade81cbf4d1ab"
     },
     "tall": {
      "path": "wallpapers/seder-night/still-tall.webp",
-     "bytes": 89338,
-     "sha256": "280134336737d0c067e917c2475f689df50ef767c0ef3f7f32ea71208de11076",
+     "bytes": 271200,
+     "sha256": "3e37bce245f5c2989476c409e8ee9463290f8a406f5117c57dd4b624348b94ea",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/seder-night/still-wide.webp",
-     "bytes": 69588,
-     "sha256": "2b444305d7837f54891ab0d3c80d3ebc3b19f7be17c74617ba7a8c34e2e64e8c",
+     "bytes": 281790,
+     "sha256": "031f2b189c23d0025c7b3c23bdcfdbcdf8747eed4ff387ac8e5bab07db941df6",
      "w": 2560,
      "h": 1600
     }
@@ -1519,7 +1520,7 @@
    "name": "Night in the Sukkah",
    "kind": "live",
    "category": "jewish",
-   "about": "A leafy hut under the stars, for Sukkot.",
+   "about": "Sukkot: a hut with a roof of branches, fruit and paper chains, and the lulav and etrog on the table.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -1530,37 +1531,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#293569",
-    "#274332",
-    "#F0D5A4",
-    "#747E5B"
+    "#4E4E2F",
+    "#121841",
+    "#BF7D51",
+    "#20285D"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/sukkah-night/preview/thumb.webp",
-     "bytes": 5254,
-     "sha256": "913c68600ab8ad9f44fa51aae4d89753ad149e3f40c589b00f82a07019dd97ce",
+     "bytes": 10196,
+     "sha256": "9f686cf3eac24f01294e6128054327b89f4dc11d724cdc62a8d3a694b4b03dd0",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/sukkah-night/preview/tall.webp",
-     "bytes": 15826,
-     "sha256": "fe4165e1135f36c79fb3bed335ec098b8fecb7846e9b9cfafbec55c495ebe331",
+     "bytes": 44232,
+     "sha256": "dd112b2e40810002fc92906c35c74f4ea86d7026d431838d233be03861d81aac",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/sukkah-night/preview/wide.webp",
-     "bytes": 14836,
-     "sha256": "44e47318b144a817abad8cd9c4495a3ab5c2d007c5b901a19223002af1e3426e",
+     "bytes": 49938,
+     "sha256": "ef0b753f050f25d07297ccee60c73f26a3ab16bceddd4ceb9e5773e8a8555f8a",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/sukkah-night/preview/motion.webp",
-     "bytes": 440470,
-     "sha256": "15913035da3576e3e798de64497c0b247c3219457d4e3133c2b1b442895129be",
+     "bytes": 448684,
+     "sha256": "f3a13bd97cd4346006288eb09c4aec0fde4888a99bcb7be41ab6fdd8c1a9c6b0",
      "w": 216,
      "h": 468
     }
@@ -1569,20 +1570,20 @@
    "files": {
     "live": {
      "path": "wallpapers/sukkah-night/live.json",
-     "bytes": 27197,
-     "sha256": "217a2c335a7de5d6bb000fb2061b0a1ad9ca7bd6ca8f8f5d1e287bc61051b400"
+     "bytes": 164920,
+     "sha256": "8b0671e75d5ce9d2676eb739b884806ceddfd325921561ce08c21c0c3b8503e3"
     },
     "tall": {
      "path": "wallpapers/sukkah-night/still-tall.webp",
-     "bytes": 68532,
-     "sha256": "aed1edc9eac4a993f6021c314befdd12856907da9c91f64de1a75a57ab314c52",
+     "bytes": 237480,
+     "sha256": "2dc0bca2115322e4e0bee010ec4604d1a5442b6156e2fd61b1f5792a7d7f4685",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/sukkah-night/still-wide.webp",
-     "bytes": 72944,
-     "sha256": "7facc681ec94a634dc5e181f0b0c1b717b576efbadab685bb7787e5bad6d16c8",
+     "bytes": 304316,
+     "sha256": "adf82a3fad46a50c432088331d763a07295dbe731ecc5b7b01be484d3cd5d8d0",
      "w": 2560,
      "h": 1600
     }
@@ -2111,7 +2112,7 @@
    "name": "Marble and Lotus",
    "kind": "live",
    "category": "indian-faiths",
-   "about": "A white Jain temple and a lotus, for Paryushan and Mahavir Jayanti.",
+   "about": "A white Jain temple with carved towers mirrored in a lotus pond, for Paryushan and Mahavir Jayanti.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -2122,37 +2123,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#DADCE3",
-    "#94C5CD",
-    "#FBF4F5",
-    "#D49EB0"
+    "#525E9F",
+    "#8F7A97",
+    "#C49FA2",
+    "#51574F"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/marble-lotus/preview/thumb.webp",
-     "bytes": 4656,
-     "sha256": "92c23cfcfde79c3bc73dd9883c072d51f5e576d79d92a7e5567a0954b3836264",
+     "bytes": 9572,
+     "sha256": "8eb8e6812506c7851b57d7f5540125a8cc4b40d290c1f8b113da09bf186433ee",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/marble-lotus/preview/tall.webp",
-     "bytes": 14142,
-     "sha256": "8f89869579b062e01d1f784abd60d721e9e50451a77c56f4550e1413a4b53478",
+     "bytes": 37710,
+     "sha256": "6e77c07d2a8b0b9cce5bab059e34dc57b2c364c60e246df444415e0de9b9c9ad",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/marble-lotus/preview/wide.webp",
-     "bytes": 12462,
-     "sha256": "6f33169796ca72cf9c854630fdd6edbed1dfed5112d077e4e7d1450d94321c02",
+     "bytes": 43740,
+     "sha256": "48817983c45e94cb5f4b1e01690c3097a33daae736626765d92d89858ec29ab7",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/marble-lotus/preview/motion.webp",
-     "bytes": 613574,
-     "sha256": "0457bcd86dab84aa14187e97ff818ca5845c9a0ebec5de06a842a16aeb4f07f6",
+     "bytes": 355988,
+     "sha256": "e60ca1a10f586cc397e44cf6f7a87020a1541d88b656817443897f51e31bba79",
      "w": 216,
      "h": 468
     }
@@ -2161,20 +2162,20 @@
    "files": {
     "live": {
      "path": "wallpapers/marble-lotus/live.json",
-     "bytes": 39856,
-     "sha256": "6c96634b335a33e43d106ef7db08a362791a7f01bd3145efc5d2d3f25be76808"
+     "bytes": 196661,
+     "sha256": "6edfc7f6ec602ae4e77256e0527a49c255da7c701e8bdcd0d419aa663e47ba36"
     },
     "tall": {
      "path": "wallpapers/marble-lotus/still-tall.webp",
-     "bytes": 60978,
-     "sha256": "e1640a58bcb5c5c9932063f1a2b2569aaceb271f6b4d8a580b1b9805c5033dae",
+     "bytes": 230728,
+     "sha256": "2458614f862f92401193021989c56875c06a9f4acd7f21878f1587b06813245d",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/marble-lotus/still-wide.webp",
-     "bytes": 60276,
-     "sha256": "397f3da78345b2f7876effb83016741c6b254cb10dc1e2727429d19d49e240b7",
+     "bytes": 246550,
+     "sha256": "151e7bf811a740982a38cacb3d138f6a81ce10c50012c3d437166300cb455e24",
      "w": 2560,
      "h": 1600
     }
@@ -3076,7 +3077,7 @@
    "name": "Vesak",
    "kind": "live",
    "category": "asian-festivals",
-   "about": "Paper lanterns under the full moon of May.",
+   "about": "Paper lanterns and lotus lights by a white stupa, under the full moon of May.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -3087,37 +3088,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#284379",
-    "#182252",
-    "#7A7B92",
-    "#EBE2DF"
+    "#1B224C",
+    "#C3B8B6",
+    "#40487E",
+    "#996766"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/vesak-lanterns/preview/thumb.webp",
-     "bytes": 8324,
-     "sha256": "a133d32a4c5414a373ad71cea38541f1c03e9ad2597a3a1c004d0997d75d5d4f",
+     "bytes": 9212,
+     "sha256": "ab3befe7b965764534ef0fe603d2a82538e6d83627a8791d461b6bdc589a5d3f",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/vesak-lanterns/preview/tall.webp",
-     "bytes": 25682,
-     "sha256": "804589bce2b0ac623d95209ad6500d08b38b23a12e3b496a8c47f458d6f24641",
+     "bytes": 38016,
+     "sha256": "c9d1e0138021cbb0c31da3895b635db6644fec042e6ce73316ff90f7724723b4",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/vesak-lanterns/preview/wide.webp",
-     "bytes": 25998,
-     "sha256": "dd15a5c3925bcdfc6ebf0eb69c7f39d58593042bd8a02e470d61941c0c5a254f",
+     "bytes": 43170,
+     "sha256": "476c5b37e6afbb324002732f57bc641b4672008fcf23afe05a5dab0fd7d87e72",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/vesak-lanterns/preview/motion.webp",
-     "bytes": 1022070,
-     "sha256": "089f7b28acf6982329f325be1c0d42fcace5a49ac0657ee7061a597061a68c94",
+     "bytes": 528062,
+     "sha256": "2bad51009a5b8be0522cef457cda1c3991101b1db00225771e0508034ef3b56e",
      "w": 216,
      "h": 468
     }
@@ -3126,20 +3127,20 @@
    "files": {
     "live": {
      "path": "wallpapers/vesak-lanterns/live.json",
-     "bytes": 25900,
-     "sha256": "85d4e79b30df19a43cf100c153579409756781bba4fbbfb3dc78d540b3d39c71"
+     "bytes": 201360,
+     "sha256": "06bfd76422061b5af9c8427e90d55253271f18ca7e9832b95c3cc7b3429d6f60"
     },
     "tall": {
      "path": "wallpapers/vesak-lanterns/still-tall.webp",
-     "bytes": 109856,
-     "sha256": "d034ba372945664a2439c54837bfd51dbff2ebb98caa24e8fca0d6024ffa9417",
+     "bytes": 198564,
+     "sha256": "1eb9208ad1f25517981102a13a6efdaa3b9b6b4f5d346951793ccf694eefcfe2",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/vesak-lanterns/still-wide.webp",
-     "bytes": 117076,
-     "sha256": "dbf2259b59fd7315a1685c0bca4ce8b78ca930cb938c8e88167445b88f6f9abe",
+     "bytes": 244154,
+     "sha256": "a7d729c4d5da912cf3242bc67357715714bd53ab41aa8c414855591e1c13cb1c",
      "w": 2560,
      "h": 1600
     }
@@ -3298,7 +3299,7 @@
    "name": "Prayer Flags",
    "kind": "live",
    "category": "asian-festivals",
-   "about": "Losar: five colors in the wind of the highest mountains.",
+   "about": "Losar: strings of five colors in the wind around a great stupa in Kathmandu.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -3309,59 +3310,59 @@
    ],
    "needs": 1,
    "colors": [
-    "#71A4D7",
-    "#789E66",
-    "#F0F4F5",
-    "#933D4A"
+    "#245395",
+    "#9D876F",
+    "#C1BDB8",
+    "#5185C4"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/prayer-flags/preview/thumb.webp",
-     "bytes": 7284,
-     "sha256": "c8d12a84ff56c00f37ee3f1e1222daac1ea5ede5cc6f23a527b077a0926c5d88",
+     "bytes": 11550,
+     "sha256": "758e1597658ebf718fb7ed56915e6c7af3ce9dd9fd07c2f86d62d5a840c4a787",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/prayer-flags/preview/tall.webp",
-     "bytes": 23808,
-     "sha256": "43bc8ef08eb98d8bc43ba7d37981626a2a36e3f4442e22c0381cb15f93579d9a",
+     "bytes": 44502,
+     "sha256": "c814304caae85ca2642340eab4cab2a5c2179c9a771fc19032c266ddf76cfa2d",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/prayer-flags/preview/wide.webp",
-     "bytes": 25238,
-     "sha256": "90471873b52d384f40b3bdc13102384b55b6d32b632da77107bf7b925e6539ab",
+     "bytes": 63736,
+     "sha256": "e2bd33b7a4a7af424685130a554708299e4bd115f3e043bf20242d856c61809b",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/prayer-flags/preview/motion.webp",
-     "bytes": 484426,
-     "sha256": "3963c5ea1794b09c531c5ce9bce7addc3b8cde291e7f1fe774cd3422d1e2ce47",
+     "bytes": 310074,
+     "sha256": "eb04c0368692e27dda7fbd7093a0262d1db2c536085be1bae1c7255f89a60adc",
      "w": 216,
      "h": 468
     }
    },
-   "loop": 12,
+   "loop": 24,
    "files": {
     "live": {
      "path": "wallpapers/prayer-flags/live.json",
-     "bytes": 24368,
-     "sha256": "775b05540da4c3d6c3c15e487f86e484445778aa6096f3723f4566b6480d73c7"
+     "bytes": 230695,
+     "sha256": "48af8ee5977279d82bb904262872f857c64b7fa8500216600af052756d1db5ec"
     },
     "tall": {
      "path": "wallpapers/prayer-flags/still-tall.webp",
-     "bytes": 112126,
-     "sha256": "f4a72ce256de1f6a640c1eacdd04b75407ebbc60a707b41c76d0362ae078ba55",
+     "bytes": 242754,
+     "sha256": "bd64787a5b6236a734fc5c75cc3da66816ac364bdc09bcfbd738cabdd386a95c",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/prayer-flags/still-wide.webp",
-     "bytes": 122826,
-     "sha256": "f9796548eac92697ad07eb2460ef9fc17afe81424c8270271179a47e1ab598b8",
+     "bytes": 325894,
+     "sha256": "e2b1f4c0d6f2f9a72b5b2347f19884fa50c3d979a61a0b3bc11beca5a315905d",
      "w": 2560,
      "h": 1600
     }
@@ -3668,7 +3669,7 @@
    "name": "First Shrine Visit",
    "kind": "live",
    "category": "asian-festivals",
-   "about": "Shogatsu: the first sunrise of the year.",
+   "about": "Shogatsu: the first sunrise of the year behind Mount Fuji, seen through a shrine gate with a straw rope.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -3679,37 +3680,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#F7D6C5",
-    "#E1BBAE",
-    "#B5B8CB",
-    "#995650"
+    "#947885",
+    "#4B5094",
+    "#7C3329",
+    "#D59B94"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/first-shrine/preview/thumb.webp",
-     "bytes": 7396,
-     "sha256": "b95b97f5695768dee4b433441f1b97a5f4c62b93dcc36a41e86bbe856099971d",
+     "bytes": 8466,
+     "sha256": "3e532200e829a486325f63c5de3f2688ad8dddab646aa2d877880d388b3d1777",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/first-shrine/preview/tall.webp",
-     "bytes": 22506,
-     "sha256": "2e9b5855b6addf2886ff76afc46ecb257f5e861247e86b2d7586ed1262d7e5ae",
+     "bytes": 30710,
+     "sha256": "0e08568e0687b16ead987305d4bef86effda69b43ce868841478ff2fcfaacfc5",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/first-shrine/preview/wide.webp",
-     "bytes": 21962,
-     "sha256": "f2ff105f238794fc92339d3aa9fdcef5dad889b41054d19e3c4dca60718f6b9e",
+     "bytes": 37000,
+     "sha256": "c110fccaaf20fc1c746e16743003cefa3bca53527555f6f6e0b1553b4b2fcfec",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/first-shrine/preview/motion.webp",
-     "bytes": 701520,
-     "sha256": "f1f008b387491f8a09f3020150e4948eb035b0d1cbecb71597a84d3cb5e8b67b",
+     "bytes": 649910,
+     "sha256": "57116430a630bc19315b9e3f13e6e339cbbdaedb1720c6446eb78c18231eb09e",
      "w": 216,
      "h": 468
     }
@@ -3718,20 +3719,20 @@
    "files": {
     "live": {
      "path": "wallpapers/first-shrine/live.json",
-     "bytes": 54074,
-     "sha256": "b9650ec14889a821a243d2b71ae788d76781e431a30eed13d269ddfb0ed2cddc"
+     "bytes": 174997,
+     "sha256": "a4372d9d0d02b5a21ec64413244ec28987563d69342b45e56d6f5026c6bb45ba"
     },
     "tall": {
      "path": "wallpapers/first-shrine/still-tall.webp",
-     "bytes": 95494,
-     "sha256": "a61cb7974c0337a09a07d901251344095c2a43126451113826954ace40a545e3",
+     "bytes": 173594,
+     "sha256": "d693eaa38461d0b2c98ab6f491b2b6a72bcb4299039ce4bfd3ca72a55cf6f1eb",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/first-shrine/still-wide.webp",
-     "bytes": 99058,
-     "sha256": "f2cc6d1834e1e2028cd9c960919648fab2c0b18197bb257385adb0ac690548b9",
+     "bytes": 220020,
+     "sha256": "2ee9c442fcca2d82aea28a943eba26f9d51792025e4d5196766fdbd2cedd66bd",
      "w": 2560,
      "h": 1600
     }

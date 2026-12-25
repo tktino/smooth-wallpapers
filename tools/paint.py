@@ -107,14 +107,17 @@ class Scene:
     """boxes: (low corner, high corner) around all there is, to look for things only there. sky(directions) gives colors.
     lamps: (place, color, reach). ground: the height of still water, or None."""
 
-    def __init__(self, parts, surface, boxes, sky, sun=(-0.45, 0.42, 0.79), warm="#FFD39A", bright=1.1, cool="#7078C8", dim=0.6, lamps=(), water=None, deep="#0E2348", steps=110, ripple=1.0):
+    def __init__(self, parts, surface, boxes, sky, sun=(-0.45, 0.42, 0.79), warm="#FFD39A", bright=1.1, cool="#7078C8", dim=0.6, lamps=(), water=None, deep="#0E2348", steps=110, ripple=1.0, airy=()):
         self.parts, self.surface, self.boxes, self.sky, self.lamps, self.water, self.steps, self.ripple = parts, surface, boxes, sky, lamps, water, steps, ripple
+        self.airy = airy                                         # materials that throw no shadow: flags, strings
         self.sun = V(*sun) / np.linalg.norm(sun)
         self.warm, self.cool, self.deep = rgb(warm) * bright, rgb(cool) * dim, rgb(deep)
 
-    def dist(self, p):
+    def dist(self, p, solid=False):
         d = None
-        for v, _ in self.parts(p[:, 0], p[:, 1], p[:, 2]):
+        for v, m in self.parts(p[:, 0], p[:, 1], p[:, 2]):
+            if solid and m in self.airy:
+                continue
             d = v if d is None else np.minimum(d, v)
         return d
 
@@ -163,11 +166,11 @@ class Scene:
         size = s.get("size", 1.0)
         occ = np.ones(len(p), F)
         for a in (0.12, 0.35, 0.8):
-            occ -= np.clip(a * size - self.dist(p + n * a * size), 0, a * size) / (a * size) * 0.30
+            occ -= np.clip(a * size - self.dist(p + n * a * size, True), 0, a * size) / (a * size) * 0.30
         occ = np.clip(occ, 0.12, 1)
         shade, t = np.ones(len(p), F), np.full(len(p), 0.06 * size, F)
         for _ in range(18):
-            q = self.dist(p + n * 0.03 * size + self.sun * t[:, None])
+            q = self.dist(p + n * 0.03 * size + self.sun * t[:, None], True)
             shade, t = np.minimum(shade, np.clip(7 * q / t, 0, 1)), t + np.clip(q, 0.05 * size, 0.7 * size)
         side = (m * self.sun).sum(1)
         lam = np.clip(side, 0, 1) * (0.2 + 0.8 * shade) + thin * np.clip(0.5 - side * 0.5, 0, 1) * 0.6
@@ -363,3 +366,96 @@ def town(far=60.0, tall=(3, 9), wide=5.0, wall="#2A2A58", lit="#FFC56E", share=0
             c[on], a[on] = col[on], 1
         return c, a
     return back
+
+
+# ---- Shorter ways to say what most pictures need
+class Shot:
+    """One view of a scene. The point (0, floor, 0) stands at `at` on the screen, up and down are pixels above and below it,
+    scale is pixels a metre there. spot() tells where a point in space is, in units from `at`."""
+
+    def __init__(self, at, eye, floor, scale, up, down, wide=486, cell=5 / 3):
+        self.at, self.eye, self.floor, self.scale, self.up, self.down, self.wide, self.cell = at, eye, floor, scale, up, down, wide, cell
+        self.hold = (0.5, up / (up + down))
+
+    def take(self, scene, back=None, sharp=3):
+        return scene.picture(self.wide, self.up + self.down, self.eye, (0, self.floor, 0), self.scale, self.hold, sharp, back)
+
+    def spot(self, x, y, z=0.0):
+        s, e = self.scale * self.cell, self.eye[2]
+        return (x - self.eye[0]) * e / (e - z) * s + self.eye[0] * s, -((y - self.eye[1]) * e / (e - z) + self.eye[1] - self.floor) * s
+
+    def cut(self, sheet, rows, depth, **more):
+        return sheet.cut(rows, self.cell, depth, self.at, (0, 0), self.hold, **more)
+
+    def water(self, sheet, rows, first, cuts, depth=0.25, times=(6, 4, 8, 6, 12, 8), sway=0.35):
+        """The water below row `first`, in strips that move a little against each other."""
+        blank, out = "." * self.wide, []
+        cuts = [first, *[first + c for c in cuts if first + c < len(rows)], len(rows)]
+        for i, (a, b) in enumerate(zip(cuts, cuts[1:])):
+            from kit import move
+            far = 0.5 + sway * i
+            out += self.cut(sheet, [blank] * (a - 1) + rows[a - 1:b] + [blank] * (len(rows) - b), depth, moves=[move("x", times[i % len(times)], -far, far, -far, phase=i * 0.37 % 1)])
+        return out
+
+    def under(self, color, depth=0.2, start=None):
+        """A plain color below the picture (or from pixel `start` below `at` on)."""
+        from kit import path, rect
+        return path(rect(-2000, (self.down if start is None else start) * self.cell - 2, 4000, 2500), color, depth, self.at)
+
+
+def far_away(d):
+    """Directions as places on a far wall: x and y in hundredths of its distance, and what looks that way."""
+    ok = d[:, 2] < -1e-4
+    z = np.where(ok, -d[:, 2], 1)
+    return d[:, 0] / z * 100, np.where(ok, d[:, 1] / z * 100, -999), ok
+
+
+def layer(pics):
+    """Puts (color, cover) pictures of a `back` over each other, the nearest last."""
+    c, a = np.zeros((len(pics[0][1]), 3), F), np.zeros(len(pics[0][1]), F)
+    for col, on in pics:
+        on = np.asarray(on, bool)
+        c[on], a[on] = np.broadcast_to(col, c.shape)[on], 1
+    return c, a
+
+
+def mountains(x, y, top, high, wide, seed, light="#F2F6FF", shade="#7C8FC4", rock="#5A6288", mist="#B9B4D8", snow=0.35):
+    """Folded mountains with snow and a lit side: (color, cover)."""
+    line = top - high * np.abs(rough(x / wide + seed, seed * 3.0, times=5) - 0.5) * 2.2
+    def fold(x, y):
+        return np.abs(rough((x + y * 0.25) / wide * 2.3 + seed, y / high * 1.1 + seed, times=5) - 0.5)
+    slope = (fold(x + 0.25, y) - fold(x - 0.25, y)) * wide
+    lit = np.clip(0.5 + slope * 1.1, 0, 1)
+    down = (line - y) / high
+    col = mix(rgb(shade), rgb(light), lit)
+    bare = np.clip((down - snow + (rough(x / wide * 6, y / high * 6, seed) - 0.5) * 0.9) * 4, 0, 1)
+    col = mix(col, rgb(rock) * (0.6 + 0.8 * lit)[:, None], bare * 0.85)
+    return mix(col, rgb(mist), np.clip(1.15 - y / (top * 0.75), 0, 0.9)), y < line
+
+
+def lotus(x, y, z, size=1.0, open_=1.0):
+    """An open lotus: distances to its petals, and to its heart."""
+    x, y, z = x / size, y / size, z / size
+    r, a = np.hypot(x, z), np.arctan2(z, x)
+    d = None
+    for k, (many, lean, long, wide, base) in enumerate(((6, 14, 1.0, 0.34, 0.02), (5, 36, 0.98, 0.35, 0.05), (4, 58, 0.90, 0.33, 0.08), (3, 76, 0.74, 0.27, 0.10))):
+        lean = 90 - (90 - lean) * open_
+        w = 6.28319 / many
+        for s in (0, 1):
+            b = a + (k * 0.31 + s * 0.5) * w
+            b = (b - np.round(b / w) * w) * np.maximum(r, 0.02)
+            u, v = spin(r - 0.06, y - base - s * 0.03, lean + s * 7)
+            q = np.clip(u / long, 0, 1)
+            v = v - 0.20 * q * q * long
+            half = wide * np.sin(3.14159 * np.clip(q * 0.92 + 0.08, 0, 1) ** 0.85) ** 0.75
+            e = np.maximum(np.maximum(np.abs(b) - half, np.abs(v - b * b * 1.1) - 0.022), np.maximum(u - long, -u)) * 0.5
+            d = e if d is None else np.minimum(d, e)
+    return d * size, turned(r, y, [(0.0, 0.1), (0.2, 0.13), (0.34, 0.2), (0.38, 0.19)]) * size
+
+
+def petals(p, size=1.0, inner="#FFF1EC", tip="#E8609A"):
+    """Colors for lotus(): pale at the heart, pink at the tips, with fine veins. p is measured from its middle."""
+    x, y, z = (p / size).T
+    r, a = np.hypot(x, z), np.arctan2(z, x)
+    q = np.clip(np.sqrt(r * r + y * y) * 1.15 - 0.22, 0, 1)
+    return mix(rgb(inner), rgb(tip), q ** 1.3) * (0.93 + 0.07 * np.sin(a * 90))[:, None]

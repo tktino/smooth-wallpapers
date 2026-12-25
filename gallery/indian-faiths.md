@@ -5,7 +5,7 @@ Lamps, colors, drums and rivers.
 | **Golden Temple** | **Marble and Lotus** | **Ganesh Chaturthi** | **Durga Puja** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/golden-temple/preview/motion.webp" width="200" alt="Golden Temple"> | <img src="../wallpapers/marble-lotus/preview/motion.webp" width="200" alt="Marble and Lotus"> | <img src="../wallpapers/ganesh-chaturthi/preview/motion.webp" width="200" alt="Ganesh Chaturthi"> | <img src="../wallpapers/durga-puja/preview/motion.webp" width="200" alt="Durga Puja"> |
-| Gurpurab: the Golden Temple and its lights, twice, in still water. | A white Jain temple and a lotus, for Paryushan and Mahavir Jayanti. | Modak, red hibiscus and fresh grass, set out for Ganesha. | The goddess comes home to the sound of drums. |
+| Gurpurab: the Golden Temple and its lights, twice, in still water. | A white Jain temple with carved towers mirrored in a lotus pond, for Paryushan and Mahavir Jayanti. | Modak, red hibiscus and fresh grass, set out for Ganesha. | The goddess comes home to the sound of drums. |
 
 | **Butter Pot** | **Night of Shiva** | **Kite Sky** | **Pongal** |
 | :---: | :---: | :---: | :---: |

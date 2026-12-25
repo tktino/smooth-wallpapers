@@ -5,7 +5,7 @@ Lanterns, wishes and the full moon.
 | **Vesak** | **Bodhi Tree** | **Moon Rabbit** | **Prayer Flags** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/vesak-lanterns/preview/motion.webp" width="200" alt="Vesak"> | <img src="../wallpapers/bodhi-tree/preview/motion.webp" width="200" alt="Bodhi Tree"> | <img src="../wallpapers/moon-rabbit/preview/motion.webp" width="200" alt="Moon Rabbit"> | <img src="../wallpapers/prayer-flags/preview/motion.webp" width="200" alt="Prayer Flags"> |
-| Paper lanterns under the full moon of May. | An old fig tree and the morning star. | Mooncakes, lanterns and the rabbit in the moon, for Mid-Autumn. | Losar: five colors in the wind of the highest mountains. |
+| Paper lanterns and lotus lights by a white stupa, under the full moon of May. | An old fig tree and the morning star. | Mooncakes, lanterns and the rabbit in the moon, for Mid-Autumn. | Losar: strings of five colors in the wind around a great stupa in Kathmandu. |
 
 | **Loy Krathong** | **Songkran** | **Star Wishes** | **Obon** |
 | :---: | :---: | :---: | :---: |
@@ -15,6 +15,6 @@ Lanterns, wishes and the full moon.
 | **First Shrine Visit** | **Dragon Boats** |   |   |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/first-shrine/preview/motion.webp" width="200" alt="First Shrine Visit"> | <img src="../wallpapers/dragon-boat/preview/motion.webp" width="200" alt="Dragon Boats"> |  |  |
-| Shogatsu: the first sunrise of the year. | A drum, a dragon and a boat full of paddles. |   |   |
+| Shogatsu: the first sunrise of the year behind Mount Fuji, seen through a shrine gate with a straw rope. | A drum, a dragon and a boat full of paddles. |   |   |
 
 [Back to all categories](../README.md)
