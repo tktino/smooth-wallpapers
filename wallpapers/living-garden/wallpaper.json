@@ -1,0 +1,17 @@
+{
+  "id": "living-garden",
+  "name": "Red Bridge Garden",
+  "kind": "live",
+  "category": "living",
+  "about": "A quiet garden: blossoms, green, fire-red maples, snow.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-25",
+  "tags": [
+    "weather",
+    "seasons",
+    "garden"
+  ],
+  "order": 6,
+  "one light": true
+}

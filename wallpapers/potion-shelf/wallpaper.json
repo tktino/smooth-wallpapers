@@ -1,0 +1,18 @@
+{
+  "id": "potion-shelf",
+  "name": "The Potion Bench",
+  "kind": "live",
+  "category": "magic",
+  "order": 2,
+  "about": "Something is bubbling, and it smells of raspberries.",
+  "added": "2026-12-25",
+  "tags": [
+    "magic",
+    "potion",
+    "glow",
+    "cozy"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

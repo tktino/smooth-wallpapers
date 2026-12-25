@@ -1,0 +1,17 @@
+{
+  "id": "living-oak",
+  "name": "The Old Oak",
+  "kind": "live",
+  "category": "living",
+  "about": "One tree on a hill, and a whole year around it.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-25",
+  "tags": [
+    "weather",
+    "seasons",
+    "tree"
+  ],
+  "order": 2,
+  "one light": true
+}

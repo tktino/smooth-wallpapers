@@ -150,5 +150,5 @@ x, y = np.meshgrid((np.arange(n_ * 4) + 0.5) / n_ / 2 - 1, 1 - (np.arange(n_ * 4
 part = lambda v: v.reshape(n_, 4, n_, 4).mean((1, 3))
 bow = part(((np.hypot(x, y) < 0.97) & (np.hypot(x + 0.30, y - 0.22) > 0.84)) * 1.0)
 rim = part((np.hypot(x, y) < 0.97) * 1.0)
-moon = pixels(["".join("#" if b > 0.6 else "o" if b > 0.25 else "x" if q > 0.5 else "." for b, q in zip(r, s)) for r, s in zip(bow, rim)], {"#": "#FFF4D0", "o": "#C8B8C0", "x": "#24265E"}, shot.cell, 0.2, shot.at, (-44, -306))
+moon = pixels(["".join("#" if b > 0.6 else "o" if b > 0.25 else "x" if q > 0.5 and MOOD != "day" else "." for b, q in zip(r, s)) for r, s in zip(bow, rim)], {"#": "#FFF4D0", "o": "#C8B8C0", "x": "#24265E"}, shot.cell, 0.2, shot.at, (-44, -306))
 write(__file__, [*stars(120, 8, 0.6), *halo(shot.at, [(-44, -306, 62)], "#FFE8C0", 0.22, every=12, depth=0.12), moon, *layers, *shine, *air, shot.under("#3A2E3C")], [DARK, "#161A4C", "#2A2C70", "#4A4488"], [0, 0.32, 0.55, 0.72], L, still=2)

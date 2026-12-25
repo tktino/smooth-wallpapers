@@ -151,6 +151,10 @@ def back(o, d):
 pic, cover, _ = shot.take(scene, back)
 mask = cover > 0.5
 H, W = mask.shape
+if MOOD == "day":                                                # by day the wall is lighter than its paint: the plain part above takes its color from there
+    from tale import plain_wall
+    WALL = plain_wall(pic, mask, 4, 60)
+    OWN.add(WALL)
 flat = np.array([int(WALL[i:i + 2], 16) / 255 for i in (1, 3, 5)])
 k = np.clip((np.arange(H) + 0.5) / 22, 0, 1)[:, None, None]
 tree_ = np.zeros((H, W, 1))

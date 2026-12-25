@@ -8,6 +8,33 @@ Every live one is a perfect loop: it ends exactly where it began, so it never ju
 
 <!-- gallery: tools/build.py writes this part -->
 
+### Living world
+
+Places that follow your season, your time of day and your weather.
+
+| **Cottage by the Lake** | **The Old Oak** | **Windmill Fields** | **Lighthouse Bay** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/living-lake/preview/motion.webp" width="200" alt="Cottage by the Lake"> | <img src="wallpapers/living-oak/preview/motion.webp" width="200" alt="The Old Oak"> | <img src="wallpapers/living-windmill/preview/motion.webp" width="200" alt="Windmill Fields"> | <img src="wallpapers/living-lighthouse/preview/motion.webp" width="200" alt="Lighthouse Bay"> |
+| A small house, a jetty and a boat, in every season and all weather. | One tree on a hill, and a whole year around it. | Tulips, wheat, stubble and snow around a mill that keeps turning. | Calm sea or storm, the light keeps turning. |
+
+**Cottage by the Lake** in other seasons, hours and weather:
+
+<img src="wallpapers/living-lake/preview/seasons.webp" width="640" alt="Cottage by the Lake in eight situations">
+
+**The Old Oak** in other seasons, hours and weather:
+
+<img src="wallpapers/living-oak/preview/seasons.webp" width="640" alt="The Old Oak in eight situations">
+
+**Windmill Fields** in other seasons, hours and weather:
+
+<img src="wallpapers/living-windmill/preview/seasons.webp" width="640" alt="Windmill Fields in eight situations">
+
+**Lighthouse Bay** in other seasons, hours and weather:
+
+<img src="wallpapers/living-lighthouse/preview/seasons.webp" width="640" alt="Lighthouse Bay in eight situations">
+
+[See all 6](gallery/living.md)
+
 ### Prism
 
 One stone of glass, and every color inside it.
@@ -16,6 +43,7 @@ One stone of glass, and every color inside it.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/prism-light/preview/motion.webp" width="200" alt="First Light"> | <img src="wallpapers/prism-dunes/preview/motion.webp" width="200" alt="Desert Glass"> | <img src="wallpapers/prism-aurora/preview/motion.webp" width="200" alt="Northern Glass"> | <img src="wallpapers/prism-sail/preview/motion.webp" width="200" alt="Glass Sail"> |
 | White light goes in, every color comes out. | A stone of glass in the sand, and its colors at its feet. | A mountain of glass in a frozen lake, under green and violet skies. | A small boat with a sail of colored light, on its way home. |
+|  | <img src="wallpapers/prism-dunes/preview/thumb-night.webp" width="100" alt="Desert Glass, night"> | <img src="wallpapers/prism-aurora/preview/thumb-day.webp" width="100" alt="Northern Glass, day"> | <img src="wallpapers/prism-sail/preview/thumb-night.webp" width="100" alt="Glass Sail, night"> |
 
 [See all 24](gallery/prism.md)
 
@@ -27,8 +55,21 @@ Two cats, one home: Socks is up to something, and Tiny sees everything.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/christmas-cats/preview/motion.webp" width="200" alt="Christmas by the Fire"> | <img src="wallpapers/two-cats/preview/motion.webp" width="200" alt="The Best Seat"> | <img src="wallpapers/cats-mug/preview/motion.webp" width="200" alt="Not My Mug"> | <img src="wallpapers/cats-nap/preview/motion.webp" width="200" alt="Nap Pile"> |
 | It is night, the fire is warm. Tiny watches the lights. Socks watches the gifts. | Tiny has seen something outside. Socks has seen that this seat is the best one. | Socks would like to know what happens if. Tiny already knows. | All mischief is over for today. Tiny keeps one eye open, just in case. |
+|  | <img src="wallpapers/two-cats/preview/thumb-day.webp" width="100" alt="The Best Seat, day"> | <img src="wallpapers/cats-mug/preview/thumb-day.webp" width="100" alt="Not My Mug, day"> | <img src="wallpapers/cats-nap/preview/thumb-day.webp" width="100" alt="Nap Pile, day"> |
 
 [See all 10](gallery/socks-and-tiny.md)
+
+### Cozy magic
+
+Candles, potions and restless books in a school that is in no book.
+
+| **Kitten in the Big Hat** | **The Potion Bench** | **The Star Room** | **Dragon at Nap Time** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/hat-kitten/preview/motion.webp" width="200" alt="Kitten in the Big Hat"> | <img src="wallpapers/potion-shelf/preview/motion.webp" width="200" alt="The Potion Bench"> | <img src="wallpapers/star-room/preview/motion.webp" width="200" alt="The Star Room"> | <img src="wallpapers/little-dragon/preview/motion.webp" width="200" alt="Dragon at Nap Time"> |
+| The hat is a little too big. The kitten is just right. | Something is bubbling, and it smells of raspberries. | Up here the lessons start when the stars come out. | Small dragons sleep on whatever is warm. This one likes stories. |
+| <img src="wallpapers/hat-kitten/preview/thumb-day.webp" width="100" alt="Kitten in the Big Hat, day"> | <img src="wallpapers/potion-shelf/preview/thumb-day.webp" width="100" alt="The Potion Bench, day"> | <img src="wallpapers/star-room/preview/thumb-day.webp" width="100" alt="The Star Room, day"> | <img src="wallpapers/little-dragon/preview/thumb-day.webp" width="100" alt="Dragon at Nap Time, day"> |
+
+[See all 10](gallery/magic.md)
 
 ### Retro games
 
@@ -93,6 +134,7 @@ From Advent to Pentecost, in the West and in the East.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/easter-morning/preview/motion.webp" width="200" alt="Easter Morning"> | <img src="wallpapers/advent-wreath/preview/motion.webp" width="200" alt="Advent Wreath"> | <img src="wallpapers/three-kings/preview/motion.webp" width="200" alt="Three Kings"> | <img src="wallpapers/saint-lucy/preview/motion.webp" width="200" alt="Saint Lucy"> |
 | White lilies, painted eggs and a village church in the first sun of Easter. | Four candles, three violet and one rose, one for each Sunday. | Epiphany: three crowned riders cross the desert on camels, after the star over Bethlehem. | Saint Lucy: a crown of seven candles and saffron buns, on one of the darkest days. |
+| <img src="wallpapers/easter-morning/preview/thumb-night.webp" width="100" alt="Easter Morning, night"> | <img src="wallpapers/advent-wreath/preview/thumb-day.webp" width="100" alt="Advent Wreath, day"> |  | <img src="wallpapers/saint-lucy/preview/thumb-day.webp" width="100" alt="Saint Lucy, day"> |
 
 [See all 10](gallery/christian.md)
 
@@ -104,6 +146,7 @@ Ramadan, both Eids and other nights to remember.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/eid-morning/preview/motion.webp" width="200" alt="Eid Morning"> | <img src="wallpapers/around-the-kaaba/preview/motion.webp" width="200" alt="Around the Kaaba"> | <img src="wallpapers/mawlid-lights/preview/motion.webp" width="200" alt="Mawlid Lights"> | <img src="wallpapers/night-of-power/preview/motion.webp" width="200" alt="Night of Power"> |
 | Coffee, dates and sweets on the first morning after the fast, for Eid al-Fitr. | Pilgrims walk around the Kaaba, at the time of Hajj and Eid al-Adha. | Strings of light above the Green Dome in Medina. | Laylat al-Qadr: the Quran lies open, and light comes down until dawn. |
+| <img src="wallpapers/eid-morning/preview/thumb-night.webp" width="100" alt="Eid Morning, night"> | <img src="wallpapers/around-the-kaaba/preview/thumb-day.webp" width="100" alt="Around the Kaaba, day"> | <img src="wallpapers/mawlid-lights/preview/thumb-day.webp" width="100" alt="Mawlid Lights, day"> |  |
 
 [See all 6](gallery/muslim.md)
 
@@ -115,6 +158,7 @@ A year of candles, bread, books and trees.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/friday-candles/preview/motion.webp" width="200" alt="Friday Candles"> | <img src="wallpapers/honey-new-year/preview/motion.webp" width="200" alt="Honey New Year"> | <img src="wallpapers/seder-night/preview/motion.webp" width="200" alt="Seder Night"> | <img src="wallpapers/yom-kippur/preview/motion.webp" width="200" alt="Yom Kippur"> |
 | Shabbat: two candles, warm bread, and a street that goes quiet. | Rosh Hashanah: apples, honey and a shofar for a sweet year. | Passover: the seder plate with its six foods, matzah, wine, and the large cup for Elijah. | Neilah: the ark stands open, all in white, until the last light. |
+| <img src="wallpapers/friday-candles/preview/thumb-day.webp" width="100" alt="Friday Candles, day"> | <img src="wallpapers/honey-new-year/preview/thumb-night.webp" width="100" alt="Honey New Year, night"> |  | <img src="wallpapers/yom-kippur/preview/thumb-day.webp" width="100" alt="Yom Kippur, day"> |
 
 [See all 12](gallery/jewish.md)
 
@@ -126,6 +170,7 @@ Lamps, colors, drums and rivers.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/golden-temple/preview/motion.webp" width="200" alt="Golden Temple"> | <img src="wallpapers/marble-lotus/preview/motion.webp" width="200" alt="Marble and Lotus"> | <img src="wallpapers/ganesh-chaturthi/preview/motion.webp" width="200" alt="Ganesh Chaturthi"> | <img src="wallpapers/durga-puja/preview/motion.webp" width="200" alt="Durga Puja"> |
 | Gurpurab: the Golden Temple and its lights, twice, in still water. | A white Jain temple with carved towers mirrored in a lotus pond, for Paryushan and Mahavir Jayanti. | Ganesha under marigolds, with modak, red hibiscus and fresh grass. | Drums, incense and lamps in the courtyard: the goddess comes home. |
+|  | <img src="wallpapers/marble-lotus/preview/thumb-night.webp" width="100" alt="Marble and Lotus, night"> | <img src="wallpapers/ganesh-chaturthi/preview/thumb-day.webp" width="100" alt="Ganesh Chaturthi, day"> | <img src="wallpapers/durga-puja/preview/thumb-day.webp" width="100" alt="Durga Puja, day"> |
 
 [See all 16](gallery/indian-faiths.md)
 
@@ -137,6 +182,7 @@ Lanterns, wishes and the full moon.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/vesak-lanterns/preview/motion.webp" width="200" alt="Vesak"> | <img src="wallpapers/bodhi-tree/preview/motion.webp" width="200" alt="Bodhi Tree"> | <img src="wallpapers/moon-rabbit/preview/motion.webp" width="200" alt="Moon Rabbit"> | <img src="wallpapers/prayer-flags/preview/motion.webp" width="200" alt="Prayer Flags"> |
 | Paper lanterns and lotus lights by a white stupa, under the full moon of May. | Bodhi Day: the great fig tree at dawn, rows of lamps and the morning star. | Mooncakes, lanterns and the rabbit in the moon, for Mid-Autumn. | Losar: strings of five colors in the wind around a great stupa in Kathmandu. |
+| <img src="wallpapers/vesak-lanterns/preview/thumb-day.webp" width="100" alt="Vesak, day"> | <img src="wallpapers/bodhi-tree/preview/thumb-day.webp" width="100" alt="Bodhi Tree, day"> |  | <img src="wallpapers/prayer-flags/preview/thumb-night.webp" width="100" alt="Prayer Flags, night"> |
 
 [See all 10](gallery/asian-festivals.md)
 

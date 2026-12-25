@@ -1,0 +1,18 @@
+{
+  "id": "little-dragon",
+  "name": "Dragon at Nap Time",
+  "kind": "live",
+  "category": "magic",
+  "order": 4,
+  "about": "Small dragons sleep on whatever is warm. This one likes stories.",
+  "added": "2026-12-25",
+  "tags": [
+    "magic",
+    "dragon",
+    "cute",
+    "cozy"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

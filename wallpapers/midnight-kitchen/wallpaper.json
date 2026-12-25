@@ -1,0 +1,18 @@
+{
+  "id": "midnight-kitchen",
+  "name": "Kitchen After Midnight",
+  "kind": "live",
+  "category": "magic",
+  "order": 10,
+  "about": "The soup stirs itself. It has done so for years.",
+  "added": "2026-12-25",
+  "tags": [
+    "magic",
+    "kitchen",
+    "cozy",
+    "fire"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

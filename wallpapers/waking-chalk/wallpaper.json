@@ -1,0 +1,18 @@
+{
+  "id": "waking-chalk",
+  "name": "The Chalk Wakes Up",
+  "kind": "live",
+  "category": "magic",
+  "order": 9,
+  "about": "The lesson is over. The drawings are not.",
+  "added": "2026-12-25",
+  "tags": [
+    "magic",
+    "school",
+    "chalk",
+    "drawing"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

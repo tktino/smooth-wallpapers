@@ -1,0 +1,17 @@
+{
+  "id": "living-lake",
+  "name": "Cottage by the Lake",
+  "kind": "live",
+  "category": "living",
+  "about": "A small house, a jetty and a boat, in every season and all weather.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-25",
+  "tags": [
+    "weather",
+    "seasons",
+    "lake"
+  ],
+  "order": 1,
+  "one light": true
+}

@@ -1,0 +1,17 @@
+{
+  "id": "living-lighthouse",
+  "name": "Lighthouse Bay",
+  "kind": "live",
+  "category": "living",
+  "about": "Calm sea or storm, the light keeps turning.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-25",
+  "tags": [
+    "weather",
+    "seasons",
+    "sea"
+  ],
+  "order": 4,
+  "one light": true
+}

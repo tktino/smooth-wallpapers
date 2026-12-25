@@ -1,0 +1,18 @@
+{
+  "id": "moon-greenhouse",
+  "name": "The Night Greenhouse",
+  "kind": "live",
+  "category": "magic",
+  "order": 6,
+  "about": "These flowers open when the sun is gone.",
+  "added": "2026-12-25",
+  "tags": [
+    "magic",
+    "plants",
+    "glow",
+    "greenhouse"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

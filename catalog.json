@@ -4,6 +4,11 @@
  "updated": "2026-12-25",
  "categories": [
   {
+   "id": "living",
+   "name": "Living world",
+   "about": "Places that follow your season, your time of day and your weather"
+  },
+  {
    "id": "prism",
    "name": "Prism",
    "about": "One stone of glass, and every color inside it"
@@ -12,6 +17,11 @@
    "id": "socks-and-tiny",
    "name": "Socks and Tiny",
    "about": "Two cats, one home: Socks is up to something, and Tiny sees everything"
+  },
+  {
+   "id": "magic",
+   "name": "Cozy magic",
+   "about": "Candles, potions and restless books in a school that is in no book"
   },
   {
    "id": "retro-games",
@@ -114,6 +124,224 @@
    "about": "Still pictures the clock can stand in"
   }
  ],
+ "weather": [
+  {
+   "weather": "clear",
+   "part": "dawn",
+   "layers": {
+    "path": "weather/clear-dawn.json",
+    "bytes": 41467,
+    "sha256": "30fad4edc6ce1ca5c34515a6cb0e36fb89b31615ee0ec75cf0502bb0b019065b"
+   }
+  },
+  {
+   "weather": "clear",
+   "part": "day",
+   "layers": {
+    "path": "weather/clear-day.json",
+    "bytes": 41467,
+    "sha256": "6b18d1b7d975900250a4aaee98d70ab84565a50fdf2f01f26a4f99e289f21d3b"
+   }
+  },
+  {
+   "weather": "clear",
+   "part": "dusk",
+   "layers": {
+    "path": "weather/clear-dusk.json",
+    "bytes": 41467,
+    "sha256": "c287f533fff6c5bd3fbde60259e5a87d0fc37f8ac41e4b1ca06720b7467dbb21"
+   }
+  },
+  {
+   "weather": "clear",
+   "part": "night",
+   "layers": {
+    "path": "weather/clear-night.json",
+    "bytes": 46813,
+    "sha256": "e531ae14c681473b63e76837ec3c22d5fa8b4aafd76f05dd6a10c3d8d658e6e7"
+   }
+  },
+  {
+   "weather": "cloudy",
+   "part": "dawn",
+   "layers": {
+    "path": "weather/cloudy-dawn.json",
+    "bytes": 87491,
+    "sha256": "6135901b08f23c1180218f47a609d79b5a89ff6a435317e8a584a7e74cdd3fee"
+   }
+  },
+  {
+   "weather": "cloudy",
+   "part": "day",
+   "layers": {
+    "path": "weather/cloudy-day.json",
+    "bytes": 87491,
+    "sha256": "67fcd3160420e76f5dfd3e3156a521446376c69c42b422aabf910b34dc5f5e68"
+   }
+  },
+  {
+   "weather": "cloudy",
+   "part": "dusk",
+   "layers": {
+    "path": "weather/cloudy-dusk.json",
+    "bytes": 87491,
+    "sha256": "82f96d05632892b6d1ca42e119220cd517559c41184d086be097de2e8c709992"
+   }
+  },
+  {
+   "weather": "cloudy",
+   "part": "night",
+   "layers": {
+    "path": "weather/cloudy-night.json",
+    "bytes": 87491,
+    "sha256": "b57b581e99f6bf06449c61e2b714d6d339c125997eaea96d3843c06b50692608"
+   }
+  },
+  {
+   "weather": "rain",
+   "part": "dawn",
+   "layers": {
+    "path": "weather/rain-dawn.json",
+    "bytes": 112387,
+    "sha256": "a67bfc3fde6b0d514f62e995cf1ff25221283df3ff320e08e9c070b8692d2cfe"
+   }
+  },
+  {
+   "weather": "rain",
+   "part": "day",
+   "layers": {
+    "path": "weather/rain-day.json",
+    "bytes": 112387,
+    "sha256": "8034e6da1a304ebbbfb87af43a91b2a473169f27e13cbebf8fb2d8a0d6598bb2"
+   }
+  },
+  {
+   "weather": "rain",
+   "part": "dusk",
+   "layers": {
+    "path": "weather/rain-dusk.json",
+    "bytes": 112387,
+    "sha256": "fa3c70a9611a2fd4cd105dfbb467632fa17512b13861e4d48c9be1aa96494b36"
+   }
+  },
+  {
+   "weather": "rain",
+   "part": "night",
+   "layers": {
+    "path": "weather/rain-night.json",
+    "bytes": 112387,
+    "sha256": "60828667c75d9add6959201820472b7f916ecb4a2abea10de8ffc34aa3409a1e"
+   }
+  },
+  {
+   "weather": "storm",
+   "part": "dawn",
+   "layers": {
+    "path": "weather/storm-dawn.json",
+    "bytes": 172680,
+    "sha256": "5f6768db9c25e7fc0efd185ef198f0a94b54a842cb1f85efbf7f79ab2e29a08e"
+   }
+  },
+  {
+   "weather": "storm",
+   "part": "day",
+   "layers": {
+    "path": "weather/storm-day.json",
+    "bytes": 172680,
+    "sha256": "b990889945acac8c6a987ad8d21de435ea91efa3469dc9fad5b9f06941edae96"
+   }
+  },
+  {
+   "weather": "storm",
+   "part": "dusk",
+   "layers": {
+    "path": "weather/storm-dusk.json",
+    "bytes": 172680,
+    "sha256": "74727aaa896e5c722b601c4a009f68bbfb541be077b10dcc05e874cd7901708f"
+   }
+  },
+  {
+   "weather": "storm",
+   "part": "night",
+   "layers": {
+    "path": "weather/storm-night.json",
+    "bytes": 172680,
+    "sha256": "a230828ab64ca9bec5c7c69f28ee69b025070ae30c6edf1849bb0c1511a9249c"
+   }
+  },
+  {
+   "weather": "snow",
+   "part": "dawn",
+   "layers": {
+    "path": "weather/snow-dawn.json",
+    "bytes": 119897,
+    "sha256": "349864dba80d28f228a601ea9613b441ce475260fcd4ca67a377a9f81429399d"
+   }
+  },
+  {
+   "weather": "snow",
+   "part": "day",
+   "layers": {
+    "path": "weather/snow-day.json",
+    "bytes": 119897,
+    "sha256": "e18f0789c4838dab72af84bb20c05674bdfcab97e21dae4a93fafe95fbb76a5f"
+   }
+  },
+  {
+   "weather": "snow",
+   "part": "dusk",
+   "layers": {
+    "path": "weather/snow-dusk.json",
+    "bytes": 119897,
+    "sha256": "69e9118e90c7d9eb18592b43e0f5061f431ffc808fb54d607f05cf96446b443c"
+   }
+  },
+  {
+   "weather": "snow",
+   "part": "night",
+   "layers": {
+    "path": "weather/snow-night.json",
+    "bytes": 119897,
+    "sha256": "418ac264ce38ecdba663ee9d2225882484cdfe9c468971ce885b6eece39f2978"
+   }
+  },
+  {
+   "weather": "fog",
+   "part": "dawn",
+   "layers": {
+    "path": "weather/fog-dawn.json",
+    "bytes": 110340,
+    "sha256": "d676ae521cce7d7c13999326614d5b6a88805efdc0e6412ecf580c24aa0159dc"
+   }
+  },
+  {
+   "weather": "fog",
+   "part": "day",
+   "layers": {
+    "path": "weather/fog-day.json",
+    "bytes": 110340,
+    "sha256": "993907448eb7233d6718f46628d48335f71e8ebf70b4bdd2f9fd6ea4a3f3d33e"
+   }
+  },
+  {
+   "weather": "fog",
+   "part": "dusk",
+   "layers": {
+    "path": "weather/fog-dusk.json",
+    "bytes": 110340,
+    "sha256": "b8f71d0d20f6312e27af21ecd66c94f73f5ae1263eefeb39b40e9f299ed0f395"
+   }
+  },
+  {
+   "weather": "fog",
+   "part": "night",
+   "layers": {
+    "path": "weather/fog-night.json",
+    "bytes": 110340,
+    "sha256": "0345b6c95e521cff3b7c3aced8ebe507abf7898104abbcf22f8bd3b5293cbbab"
+   }
+  }
+ ],
  "wallpapers": [
   {
    "id": "christmas-cats",
@@ -187,6 +415,321 @@
      "path": "wallpapers/christmas-cats/still-wide.webp",
      "bytes": 385470,
      "sha256": "f112b2fa329bbe54867afc1515a923dd1dabdc14bac621b648b746d7d139ce5c",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "hat-kitten",
+   "name": "Kitten in the Big Hat",
+   "kind": "live",
+   "category": "magic",
+   "about": "The hat is a little too big. The kitten is just right.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "magic",
+    "cat",
+    "cute",
+    "books"
+   ],
+   "needs": 1,
+   "colors": [
+    "#5D3264",
+    "#7C442B",
+    "#4D262C",
+    "#BA8972"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/hat-kitten/preview/thumb.webp",
+     "bytes": 6204,
+     "sha256": "f496096c47b6a173402d9e274e45f5ced9b5b5ee9137c609fb0e1ad31279616c",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/hat-kitten/preview/tall.webp",
+     "bytes": 28552,
+     "sha256": "30751b6a0353966dd05d938e062fe12cff08ec2b1abe28ba200a7111dfdb4115",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/hat-kitten/preview/wide.webp",
+     "bytes": 39496,
+     "sha256": "338a529f974e8913aa685ba1ee2bd8e09fd38334d08ac4f4d4061f02166d246b",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/hat-kitten/preview/motion.webp",
+     "bytes": 327314,
+     "sha256": "ea8c8939a7928f76f45dbe09a539276f11a5a8615d09c5b9e06ecbb4250fd4b8",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/hat-kitten/live-day.json",
+      "bytes": 215152,
+      "sha256": "c2aa7b6ddf2442dae43606dea6d57aa959ddbdacdf635b72b66aea1ec95f6c32"
+     },
+     "thumb": {
+      "path": "wallpapers/hat-kitten/preview/thumb-day.webp",
+      "bytes": 6494,
+      "sha256": "4b20de21117598cd6ea3ff3997bac441e9f300416f9bb14dfba000eee2b7a7f7",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/hat-kitten/live.json",
+     "bytes": 212843,
+     "sha256": "c58eeb543b2dffb0932a2a913ef78f6a7cbc16033adc9ef2e0a728557e348ee1"
+    },
+    "tall": {
+     "path": "wallpapers/hat-kitten/still-tall.webp",
+     "bytes": 213414,
+     "sha256": "4fe95006599db4b3d95b9a80a70b1e96860d269fbaf4cad68fa2524d80852e93",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/hat-kitten/still-wide.webp",
+     "bytes": 292122,
+     "sha256": "02ce663bd6bd68a4f1e18a85212f2175fa192491239fe07486bba375e556afd7",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "living-lake",
+   "name": "Cottage by the Lake",
+   "kind": "live",
+   "category": "living",
+   "about": "A small house, a jetty and a boat, in every season and all weather.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "weather",
+    "seasons",
+    "lake"
+   ],
+   "needs": 1,
+   "colors": [
+    "#418BD3",
+    "#4F644E",
+    "#4781A4",
+    "#9EBBCF"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/living-lake/preview/thumb.webp",
+     "bytes": 8426,
+     "sha256": "042fb22664bfa1b03c38381a7f54ebc3ea90e33b304a972cc1ad3562e95c6683",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/living-lake/preview/tall.webp",
+     "bytes": 35192,
+     "sha256": "9d9d720a1bf8bb36a467645e8b3956e121152944bd3837b00cd0dd2461953ebe",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/living-lake/preview/wide.webp",
+     "bytes": 47888,
+     "sha256": "8348e733256dc8ffaaef4d492b4f43304188aaa07e4ba5ce9bb5d96199f62daf",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/living-lake/preview/motion.webp",
+     "bytes": 995660,
+     "sha256": "ee53a0e768a99ca233b7060e652c327cc0fe56a29d2f05b54cc10f651e3ae7d6",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 60,
+   "living": [
+    {
+     "season": "spring",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/spring-dawn.json",
+      "bytes": 190099,
+      "sha256": "77ac929899c529f50c326f563e58c847ef1cb0bd33290a07f85e52e57dbe7daf"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/spring-day.json",
+      "bytes": 188684,
+      "sha256": "760f1816a33e31eca08a2ae1da67afd769ab39d29f8e1f3bd875f8a275b78b16"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/spring-dusk.json",
+      "bytes": 190197,
+      "sha256": "17d8ebcbd9bcf09b90e1443e82e140b31f418b1c0ee297ee7b7454893ed75e54"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/spring-night.json",
+      "bytes": 190464,
+      "sha256": "77ba8c968abf0761e091ffdc69f0d89137418d3ac57acbdb8495bc4f5e8595d0"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/summer-dawn.json",
+      "bytes": 186527,
+      "sha256": "3f5cc263c03e6ddf38db1b7a12967a1dd05f350a7adb637b9f91b4f499c7019b"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/summer-day.json",
+      "bytes": 184594,
+      "sha256": "c93b723ad0ef02a53373b7171399cd4fb74df948150963cf5ca3b7bd52c0005e"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/summer-dusk.json",
+      "bytes": 189206,
+      "sha256": "77096e59dada8ce0654694a039cd638b59a6ff5aab5d09b965f7b91e3d20ebcd"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/summer-night.json",
+      "bytes": 189319,
+      "sha256": "6711304ebc964b3ce3a080a10d0eb951a84d0d6e9bd425537755e433650a641e"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/autumn-dawn.json",
+      "bytes": 190683,
+      "sha256": "ec880a91aede7eddd4437fafd252b666565017e46deb16431bd2cbb618bf06fc"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/autumn-day.json",
+      "bytes": 188750,
+      "sha256": "0b226a2e1a32f79140b1ff2c0cfcc8d04ce65a7f7b7bc4ae738f3487d27fef13"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/autumn-dusk.json",
+      "bytes": 190375,
+      "sha256": "98f3a6e77cb596c007e51dc2ea377bf1cecad963ee1f8b240b86b41971e275cb"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/autumn-night.json",
+      "bytes": 190488,
+      "sha256": "4b3b958b13ccc8a87e027190bcd1768f9d2e7a6540b35038eaba47a3cc94c46a"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/winter-dawn.json",
+      "bytes": 186667,
+      "sha256": "ce0aa4ef9be6810de4d8101d15c7032dd6e5ac9e92b8a9bc5d452d10afdc7e8c"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/winter-day.json",
+      "bytes": 185070,
+      "sha256": "8e9babd4041e483ec2d7d12b7964e6db04ac9d0574f44323a4a5f244a4fa9777"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/winter-dusk.json",
+      "bytes": 186695,
+      "sha256": "1a3add4dadbe41a75ba0cb246d8395f9a98bbd66f2dcb6b9ed16fe5d5533d502"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-lake/scenes/winter-night.json",
+      "bytes": 187969,
+      "sha256": "260a28e1c9c67a91bf9637c21840b507098650df0292b9fcf08b695131071bf6"
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/living-lake/live.json",
+     "bytes": 226010,
+     "sha256": "569a6300282a9b9ea7b1d005116c97d9ed9593c9ae5c301f2b18420939e0c1bc"
+    },
+    "tall": {
+     "path": "wallpapers/living-lake/still-tall.webp",
+     "bytes": 207322,
+     "sha256": "7f4eeadee3e118b534099cea36382a0a8008026463ecc4d05ea7b49b3d2f17d9",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/living-lake/still-wide.webp",
+     "bytes": 255444,
+     "sha256": "fae75af438e26f014b00d0f6afe7f275c09ffd23b393605ecf23e1b8998d92d2",
      "w": 2560,
      "h": 1600
     }
@@ -268,6 +811,321 @@
    }
   },
   {
+   "id": "living-oak",
+   "name": "The Old Oak",
+   "kind": "live",
+   "category": "living",
+   "about": "One tree on a hill, and a whole year around it.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "weather",
+    "seasons",
+    "tree"
+   ],
+   "needs": 1,
+   "colors": [
+    "#438CD3",
+    "#6C9A52",
+    "#A8BEBF",
+    "#345A29"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/living-oak/preview/thumb.webp",
+     "bytes": 9104,
+     "sha256": "f3c52b6809989b7b31533e4042de23596eab5ce19b46e5cae9fde16b3939d8e4",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/living-oak/preview/tall.webp",
+     "bytes": 38172,
+     "sha256": "faf31811b00f86ccbad0ef94a285bad37f82a9dc337bfe2826703373697f26b3",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/living-oak/preview/wide.webp",
+     "bytes": 49224,
+     "sha256": "a4bbde7bf6770a9d41722819abbe557d5983a580ceb59f20076871b3c70df01c",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/living-oak/preview/motion.webp",
+     "bytes": 863584,
+     "sha256": "cc76df448eb005c4927785179857f8820348a0acbedef800c13b15c7b0802620",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 60,
+   "living": [
+    {
+     "season": "spring",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/spring-dawn.json",
+      "bytes": 142938,
+      "sha256": "40b06dabac5c6d0930bff02df1b74960504702ff4d58d652274fbc0f1e78a2bd"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/spring-day.json",
+      "bytes": 143036,
+      "sha256": "ab812851109245b7246dbc57bcd4b737f86f165a97416cc1b334e5887da8e399"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/spring-dusk.json",
+      "bytes": 140204,
+      "sha256": "b0f43320c42fab5cf1a59716ac794e91bf547d686d2e8cc7c915d891a4c83862"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/spring-night.json",
+      "bytes": 140722,
+      "sha256": "6add0b3dd016e885cb5e69c248d3f01867641f345b2e2317f55bac7859ac9de2"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/summer-dawn.json",
+      "bytes": 138939,
+      "sha256": "6dd7ef1221c05cc6d334cd38de05b3e59e357082220e02b63579c9b66310edf0"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/summer-day.json",
+      "bytes": 138953,
+      "sha256": "f41c4e1faffa5094e0a0b981bdb1e170001b0e9b8430fbf6da0b52c86a197f40"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/summer-dusk.json",
+      "bytes": 139228,
+      "sha256": "c4b30383e12d869a13a62aee70a2e990caee769d3133161f663a25295ca13066"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/summer-night.json",
+      "bytes": 139550,
+      "sha256": "3c1a74acf83d1a48a01781121ab5fe0508ef14116f10581607ecdce907cdcecf"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/autumn-dawn.json",
+      "bytes": 142794,
+      "sha256": "f30cad43e6f8174339edcf4f841c687950f05d1d72836fee6e0a945e70b543aa"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/autumn-day.json",
+      "bytes": 142598,
+      "sha256": "314518c07a130cdb7700e2325ed4293f93e95645fa200bbadfa9c7d2a684d77d"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/autumn-dusk.json",
+      "bytes": 140508,
+      "sha256": "ee798c615a636a690c29741ba888f12eab8e8055d83c7e7591256ccc8d691045"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/autumn-night.json",
+      "bytes": 140578,
+      "sha256": "e198e2f3505a77279fc49922b9435521bdc0ee659cc65a3784fe70adcece265a"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/winter-dawn.json",
+      "bytes": 137894,
+      "sha256": "0db23f74a54349ec32f7d82ad09e5bb6087b32d915c9b64613f9abf246399b28"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/winter-day.json",
+      "bytes": 137922,
+      "sha256": "a0c7d8434db3cb76fd4eb6143a7e08d17c235661b710c73722a410c2eab93197"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/winter-dusk.json",
+      "bytes": 137684,
+      "sha256": "276bf382acc112134f8a61f942831b8b25388b336d69092f4a724bef6714c5c0"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-oak/scenes/winter-night.json",
+      "bytes": 138160,
+      "sha256": "657cd77fe859cc13156009477abf804e01d6b7d4544e5e2206171adf26d654c6"
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/living-oak/live.json",
+     "bytes": 180369,
+     "sha256": "6f0d252a246f50ac83410a475878f46ad94f83447c1fd097559d0aac0701512a"
+    },
+    "tall": {
+     "path": "wallpapers/living-oak/still-tall.webp",
+     "bytes": 235394,
+     "sha256": "8fb8307dc0ccb940accc210f01271e5368609d685364e2e1d0003971d3291a7f",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/living-oak/still-wide.webp",
+     "bytes": 279636,
+     "sha256": "eb9fcf7b22df3adca7adf561f2ba04acd4ff0346296972dcfca35b655523221a",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "potion-shelf",
+   "name": "The Potion Bench",
+   "kind": "live",
+   "category": "magic",
+   "about": "Something is bubbling, and it smells of raspberries.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "magic",
+    "potion",
+    "glow",
+    "cozy"
+   ],
+   "needs": 1,
+   "colors": [
+    "#304D4F",
+    "#5D5042",
+    "#313833",
+    "#A19F9D"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/potion-shelf/preview/thumb.webp",
+     "bytes": 6092,
+     "sha256": "57bed022f56c42032a106b2ff72761b3d632c44660288c045ab96d3b4d0729b6",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/potion-shelf/preview/tall.webp",
+     "bytes": 28936,
+     "sha256": "d86820681035d1960b820897c26d7b21de0ddc66534d440ec184f80e5f0b9e7f",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/potion-shelf/preview/wide.webp",
+     "bytes": 39710,
+     "sha256": "f3098db41c73906421e2f878cff09ce277cd0c1cb48b6c13df8eae16641c1eb0",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/potion-shelf/preview/motion.webp",
+     "bytes": 377950,
+     "sha256": "5aa1a9b4af0dc09cfc7ec77c2aa35507d3d46ee8a969072daee0210f44a6ba4b",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/potion-shelf/live-day.json",
+      "bytes": 180221,
+      "sha256": "8be15f4708d94802b155b638f4aee45d921d5a1f468c7be1d25e5480f2ad8c9b"
+     },
+     "thumb": {
+      "path": "wallpapers/potion-shelf/preview/thumb-day.webp",
+      "bytes": 6494,
+      "sha256": "ce17788a36a5ca090bcc18d33968aa412bf91671c2d3a3cfb453eb17e5b1e7f9",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/potion-shelf/live.json",
+     "bytes": 180138,
+     "sha256": "7dcec690c9d019260dffbc23eb449a294374735c1477c56c0409dac08998fc43"
+    },
+    "tall": {
+     "path": "wallpapers/potion-shelf/still-tall.webp",
+     "bytes": 195098,
+     "sha256": "b904de96fb52a6bf71a6ea3347a20dd2caf74791a8c56b7fb31f7446593a746f",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/potion-shelf/still-wide.webp",
+     "bytes": 284764,
+     "sha256": "591895bdc1df9688fce5c7803e0b040bbb0a7c6aff458be9f7a860b20ea79281",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "prism-dunes",
    "name": "Desert Glass",
    "kind": "live",
@@ -319,6 +1177,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/prism-dunes/live-night.json",
+      "bytes": 199789,
+      "sha256": "5f2188a6c106c82fbd7a3938169691c198a61ce338d273a4082e2ab8ce139e43"
+     },
+     "thumb": {
+      "path": "wallpapers/prism-dunes/preview/thumb-night.webp",
+      "bytes": 6822,
+      "sha256": "dcb7f19ea41a17fd9938e70e958f730df412d3fd1dde7dba5fe1aff2f77cebde",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/prism-dunes/live.json",
@@ -394,6 +1272,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/two-cats/live-day.json",
+      "bytes": 225585,
+      "sha256": "0a4e667f50bfbba9d6d25590e27faeb26b59cb0180ce2effae78289b53a792f0"
+     },
+     "thumb": {
+      "path": "wallpapers/two-cats/preview/thumb-day.webp",
+      "bytes": 9764,
+      "sha256": "2da21a7d00346e436cdcb3876d9611dd49c3ef49008ae565ea38dd8ce1041e16",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/two-cats/live.json",
@@ -470,6 +1368,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/cats-mug/live-day.json",
+      "bytes": 258865,
+      "sha256": "6fd302d2ba9f652d688cee65e382b9c8a70c0c02a9f7337ecf873cd3eefee666"
+     },
+     "thumb": {
+      "path": "wallpapers/cats-mug/preview/thumb-day.webp",
+      "bytes": 8408,
+      "sha256": "9a5f4ccbbaf34220908635f4bf02410d0cf2fe6a35815fc9ce54f3f60ac98143",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/cats-mug/live.json",
@@ -487,6 +1405,226 @@
      "path": "wallpapers/cats-mug/still-wide.webp",
      "bytes": 287466,
      "sha256": "383a00d04a7723f073645545f3a362af41c9626dc44fce6d4a86b1d66a335874",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "living-windmill",
+   "name": "Windmill Fields",
+   "kind": "live",
+   "category": "living",
+   "about": "Tulips, wheat, stubble and snow around a mill that keeps turning.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "weather",
+    "seasons",
+    "windmill"
+   ],
+   "needs": 1,
+   "colors": [
+    "#448CD0",
+    "#CBB76F",
+    "#6F7D47",
+    "#A2CEEC"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/living-windmill/preview/thumb.webp",
+     "bytes": 15082,
+     "sha256": "e25bdcbd4c8812d214b68248d0b122525c74bea910803b5bc0ade193096bd657",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/living-windmill/preview/tall.webp",
+     "bytes": 66066,
+     "sha256": "1f8a79371fb873b9e0d1c27dd84c75b60b9a42412696141a9d62fc8d7862d074",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/living-windmill/preview/wide.webp",
+     "bytes": 71562,
+     "sha256": "0c77519ac1f6bc6b953beea0d6264cc35171e12be424c65b79744b304fb34cc9",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/living-windmill/preview/motion.webp",
+     "bytes": 1981838,
+     "sha256": "5febad1ed431a7eafab5afa2db7521429aba02698cae622d5ef8a3542d1c30dd",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 60,
+   "living": [
+    {
+     "season": "spring",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/spring-dawn.json",
+      "bytes": 146212,
+      "sha256": "60cf759bd11391ca019a58cf8b09391faae82fb8bc6e11c1ed2ddf0148b6cc23"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/spring-day.json",
+      "bytes": 144792,
+      "sha256": "f6ac0afd838bb18b5e108ed27ef94cefea5dea15869ebc173f28d55be900cf79"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/spring-dusk.json",
+      "bytes": 143702,
+      "sha256": "094e9ffe93ffe1fc108bec91134dc7f96bc962ce1995735725e801e60c984c99"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/spring-night.json",
+      "bytes": 143800,
+      "sha256": "18c0b2ba8d99969afba092ef7572252699c7057dbb806b11333f7f43b5d31615"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/summer-dawn.json",
+      "bytes": 142584,
+      "sha256": "c9f555b173abc98fdcdd74d088e030aaf6cf22243173730b4a3d716f557a4240"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/summer-day.json",
+      "bytes": 141416,
+      "sha256": "4f0856d77451e545615103be782579738086bde3849b683b43ef2aab0004a5e3"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/summer-dusk.json",
+      "bytes": 142795,
+      "sha256": "25ab0545ef36bf7a61abc3ef76ee598c816883b2ebe5740bd57f41921f3fb3f3"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/summer-night.json",
+      "bytes": 142837,
+      "sha256": "54a484b627234caf7aed6c1e7ee4449625e3f050f8280f9c8bf963379d0aed29"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/autumn-dawn.json",
+      "bytes": 146572,
+      "sha256": "dade4e0564ffef1fc1c69bdbc45d56455731aa920e28b2d33fd56a77176478ee"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/autumn-day.json",
+      "bytes": 145278,
+      "sha256": "591c6df00d46d61cb3d6b6844892c40992a99798b92464537b811702fbb39be1"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/autumn-dusk.json",
+      "bytes": 144034,
+      "sha256": "d6306ce993fbce107d3da3a7f5a78106ab029b3b6e5aea6fe371c08200890658"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/autumn-night.json",
+      "bytes": 144244,
+      "sha256": "4c7313e8aa80c0bb951fddfbecef709d0c23b78f9e2a5491120788a6b4f21621"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/winter-dawn.json",
+      "bytes": 139789,
+      "sha256": "3136e2756c684604fc955885888109f51160b635bf12d22d8a3f2a3190fb9773"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/winter-day.json",
+      "bytes": 138341,
+      "sha256": "0e804496a8f07c20418857b4b6f60f10d83ab8d5d8f540660fef26d07133e79b"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/winter-dusk.json",
+      "bytes": 139649,
+      "sha256": "f291dd5483c7626986e6728fc5c11e1b9a8d879bec05fd72fe5609d23b5a1453"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-windmill/scenes/winter-night.json",
+      "bytes": 139117,
+      "sha256": "c666ec1b8c623f0fa0e5447ae5ffbc091f1fdc403978eb8a9855c0e4600b2da8"
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/living-windmill/live.json",
+     "bytes": 182832,
+     "sha256": "287e90cd58b011e289181b3de1e2c75de51283d7cdbf72289a509eb741571eb7"
+    },
+    "tall": {
+     "path": "wallpapers/living-windmill/still-tall.webp",
+     "bytes": 324434,
+     "sha256": "ce3ce2b0c59dd20f48185ce1f045ec0d3530981d8adf4dfd9d9c40f773aecafb",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/living-windmill/still-wide.webp",
+     "bytes": 378980,
+     "sha256": "bb40c7abbaba1c47b8b1166db6ddabd3fb74ee719e71965958938e3349417cf8",
      "w": 2560,
      "h": 1600
     }
@@ -545,6 +1683,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/prism-aurora/live-day.json",
+      "bytes": 249377,
+      "sha256": "02497f85c811d6118daaa9ca69cb8d49d749109e2af89b1aa80516b9215e18f9"
+     },
+     "thumb": {
+      "path": "wallpapers/prism-aurora/preview/thumb-day.webp",
+      "bytes": 8104,
+      "sha256": "b27e2bbad042d370f9df9913f63bf1f5b339702fa98c71652e3fb149111f8684",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/prism-aurora/live.json",
@@ -562,6 +1720,101 @@
      "path": "wallpapers/prism-aurora/still-wide.webp",
      "bytes": 311002,
      "sha256": "36b516aa4c61be9a7ac68266622d25d25b1deb932002ffcdeb49bedc9b648163",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "star-room",
+   "name": "The Star Room",
+   "kind": "live",
+   "category": "magic",
+   "about": "Up here the lessons start when the stars come out.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "magic",
+    "stars",
+    "telescope",
+    "planets"
+   ],
+   "needs": 1,
+   "colors": [
+    "#111441",
+    "#4B4374",
+    "#282767",
+    "#887578"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/star-room/preview/thumb.webp",
+     "bytes": 7066,
+     "sha256": "ba4062803255e7f77cf4eed1fdc44eeb8ff512589d29bc766276237f996fed3d",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/star-room/preview/tall.webp",
+     "bytes": 28406,
+     "sha256": "f1bc99e13991a0ec2bd13cc023109fa5937910dd032455b738510e7e2096dd84",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/star-room/preview/wide.webp",
+     "bytes": 32326,
+     "sha256": "ffa0e6c866e920130200af914d4c114f401b8d6e80dd8dbfc041d00dbbf9baa0",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/star-room/preview/motion.webp",
+     "bytes": 448790,
+     "sha256": "ff1f230174db49f2cf4f72571b6c4402e94f8b06c135c47b540a4acc6118c543",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/star-room/live-day.json",
+      "bytes": 98358,
+      "sha256": "9ce6b6120ad01f1ca30c3de540129a3e4aa6ada55be077187513ab576a4a1ad2"
+     },
+     "thumb": {
+      "path": "wallpapers/star-room/preview/thumb-day.webp",
+      "bytes": 6922,
+      "sha256": "79b6d7f14d8e94d94c2d734af013d964e7a8225960dee688d23829c4814f2326",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/star-room/live.json",
+     "bytes": 99281,
+     "sha256": "116769e4645b1b625aa32b2cc4b41e6b30c1a19f9171cd9177632b22365cc77b"
+    },
+    "tall": {
+     "path": "wallpapers/star-room/still-tall.webp",
+     "bytes": 175894,
+     "sha256": "198bd53183f47908bef1b4953d1d45e2678bed75a25638a8c30b4b5fe21a332a",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/star-room/still-wide.webp",
+     "bytes": 208166,
+     "sha256": "5da85cd15f8aa07472608bc8a4559e4eb6c5d0784b10f9f050d86fd9a42d27ca",
      "w": 2560,
      "h": 1600
     }
@@ -622,6 +1875,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/cats-nap/live-day.json",
+      "bytes": 201809,
+      "sha256": "7ca7351ed036048f0fffb41c1ffc1661c75e9ce42b7af376b15ce154c16442f8"
+     },
+     "thumb": {
+      "path": "wallpapers/cats-nap/preview/thumb-day.webp",
+      "bytes": 10366,
+      "sha256": "d7b2ee216d0343630f9e0fd2361256011d9b360b59776a1265fca537f277633d",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/cats-nap/live.json",
@@ -639,6 +1912,321 @@
      "path": "wallpapers/cats-nap/still-wide.webp",
      "bytes": 260562,
      "sha256": "e4e1fb1f8eef27ee7e27474efcd822f37cce0277a0a9b99a97dcb92b1a200363",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "little-dragon",
+   "name": "Dragon at Nap Time",
+   "kind": "live",
+   "category": "magic",
+   "about": "Small dragons sleep on whatever is warm. This one likes stories.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "magic",
+    "dragon",
+    "cute",
+    "cozy"
+   ],
+   "needs": 1,
+   "colors": [
+    "#364C78",
+    "#4F3128",
+    "#6E757B",
+    "#835836"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/little-dragon/preview/thumb.webp",
+     "bytes": 4592,
+     "sha256": "90d111d9ba78dd53414691121baf1c06069dc95e9f7e2baf360d9cd7a9547877",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/little-dragon/preview/tall.webp",
+     "bytes": 20726,
+     "sha256": "8153e4f460e1c9057dd5c96ed4900e13364f5b188f6fbea7d8ba7ff2170e2908",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/little-dragon/preview/wide.webp",
+     "bytes": 27314,
+     "sha256": "e926c33544e546e714d83ee6f5e39eec957be16f31c0791fddfc7d2644df6b83",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/little-dragon/preview/motion.webp",
+     "bytes": 256518,
+     "sha256": "2a5d4a82cf5c89686e1e28ea43eaf042deb7c796f110338531c9ae3adc714b33",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/little-dragon/live-day.json",
+      "bytes": 193217,
+      "sha256": "28b1901f510f01cdfdfc0359397416c3142f8dc73e8c82732811b00edad2c6a8"
+     },
+     "thumb": {
+      "path": "wallpapers/little-dragon/preview/thumb-day.webp",
+      "bytes": 5272,
+      "sha256": "3ca3971586d682b6686ef9aa9469e5cde0c6e72de143bed18962add5a993ed37",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/little-dragon/live.json",
+     "bytes": 192508,
+     "sha256": "a7b51a9bfebf657e53ad922657242c9f5cc1c4d923e30685968f95ffd4418a95"
+    },
+    "tall": {
+     "path": "wallpapers/little-dragon/still-tall.webp",
+     "bytes": 173902,
+     "sha256": "ec9be5020999de7658dc7266ca34d1beece8f7647bfc4d17c448216811b15b2d",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/little-dragon/still-wide.webp",
+     "bytes": 257452,
+     "sha256": "c443a67b8285858f9cf5974bc56aefc34c4391330a2b2af4e60fb6d20815359e",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "living-lighthouse",
+   "name": "Lighthouse Bay",
+   "kind": "live",
+   "category": "living",
+   "about": "Calm sea or storm, the light keeps turning.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "weather",
+    "seasons",
+    "sea"
+   ],
+   "needs": 1,
+   "colors": [
+    "#3E7FB3",
+    "#4F94D1",
+    "#97C1DE",
+    "#5C605E"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/living-lighthouse/preview/thumb.webp",
+     "bytes": 6860,
+     "sha256": "499bb758deb64f4a58175e40ba57db4fa6384d352b1ef803b6a40acdcedda153",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/living-lighthouse/preview/tall.webp",
+     "bytes": 26778,
+     "sha256": "63dda5eb1e2611899351e7eff6f77f92bac2ff72a4d59de89175cb256674b54f",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/living-lighthouse/preview/wide.webp",
+     "bytes": 30850,
+     "sha256": "a3f628d8f230fc29a5a26b398c5f7f74f22b698d3e5fb9ae085c323162f96f2e",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/living-lighthouse/preview/motion.webp",
+     "bytes": 896666,
+     "sha256": "6ba00d48a205e5dd50ae3d29d462fc38d06151c287139b216c28bb288e3236fd",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 60,
+   "living": [
+    {
+     "season": "spring",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/spring-dawn.json",
+      "bytes": 176521,
+      "sha256": "ad5d8970a9e51c68ab0b4405846a423a13d75699289c8519ee6c05334d279f2d"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/spring-day.json",
+      "bytes": 172160,
+      "sha256": "a00270b1f583b434a28b40a4abe1e1ebc47612000af868b51bd68a38f8cf21d1"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/spring-dusk.json",
+      "bytes": 174039,
+      "sha256": "6c69f11cb81ec4f4dafaba13d0138076443e3788c38d645e6013e2e57640142a"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/spring-night.json",
+      "bytes": 175005,
+      "sha256": "d89ed20f42c6a1c7b25a1831213c9fda0e77220cac00d44ca0224b7bac9abe36"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/summer-dawn.json",
+      "bytes": 176507,
+      "sha256": "c4c43fa75633a99ce28c0987cae80c24798bb42c2340cf7c7446423ca530fe50"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/summer-day.json",
+      "bytes": 171992,
+      "sha256": "f3040ca72cce8be807cc2c9f42b61cfc9ecb43b10e2d881bfc60b21d935dfc49"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/summer-dusk.json",
+      "bytes": 174053,
+      "sha256": "8dd817c9c962a366a16522cbbc599ffccaae4cfce1d2f16747bb2809824c2fbb"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/summer-night.json",
+      "bytes": 175075,
+      "sha256": "d5a80170a89dd2e81965e09dd5ea062551ebddcaf4dddb8cae16cbac211d46e2"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/autumn-dawn.json",
+      "bytes": 176535,
+      "sha256": "e85aa39f3421184eed49be91dec03123645914c810d2bed0ab9bf1783c665022"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/autumn-day.json",
+      "bytes": 172132,
+      "sha256": "818f32ab2aebed4c3c764d2a6b112fb48ace99cd48af37eefda3b20016c3a092"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/autumn-dusk.json",
+      "bytes": 173731,
+      "sha256": "01aab364180f2a0d9f830fd141b96f0c713d9e6d51fc5b201df4b31dbad54df0"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/autumn-night.json",
+      "bytes": 174963,
+      "sha256": "97c9a646cca284d817f2d55e96240ee5e58c2e62d73cdba25bdebaa6502a7c51"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/winter-dawn.json",
+      "bytes": 176927,
+      "sha256": "31686cfb6ba72cb2c4a661a8581902f99f99ccf3a14d3fc1abe17705efd75648"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/winter-day.json",
+      "bytes": 172272,
+      "sha256": "648a640172f14eca5714254f17a5b0f8f332161c2926dc7b39218e64ef78ae39"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/winter-dusk.json",
+      "bytes": 174137,
+      "sha256": "6a50990e7dcb5c8b020780828b790af9f2d36d03cd79218b59193d2f85fbd927"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-lighthouse/scenes/winter-night.json",
+      "bytes": 175103,
+      "sha256": "e4f84f019188b62f8835973b7b300cd751965ca9dcc95b2f960689e10f86c66b"
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/living-lighthouse/live.json",
+     "bytes": 213408,
+     "sha256": "5ae7ff45e970cd12f1faf47b540f1d6db4367c886f29011972ba5780e7535208"
+    },
+    "tall": {
+     "path": "wallpapers/living-lighthouse/still-tall.webp",
+     "bytes": 181240,
+     "sha256": "90bb35eb71fc52dd699a5a594b521f4e8cb996530d8b831b45f7866aa43cb164",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/living-lighthouse/still-wide.webp",
+     "bytes": 207300,
+     "sha256": "eaadd83e2f06f50cb25e159e5ea7a6d1f5be9ed93ad41d58a6fa5be478203c4a",
      "w": 2560,
      "h": 1600
     }
@@ -697,6 +2285,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/prism-sail/live-night.json",
+      "bytes": 202850,
+      "sha256": "d5b3726b18ef705eea7bf89bf255a55e8f9f31867213613b3e42b5d52697319d"
+     },
+     "thumb": {
+      "path": "wallpapers/prism-sail/preview/thumb-night.webp",
+      "bytes": 6984,
+      "sha256": "0ae023c903e8ead4fd783469c75373a6b8d9c92daead8e6185ed47bc6fd62054",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/prism-sail/live.json",
@@ -773,6 +2381,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/cats-box/live-day.json",
+      "bytes": 246865,
+      "sha256": "5347c5c697c4d28403a2a1b119feb14ec73460f4037d107fad797a527e768e62"
+     },
+     "thumb": {
+      "path": "wallpapers/cats-box/preview/thumb-day.webp",
+      "bytes": 7958,
+      "sha256": "daa667bb665f69439231bc83c44d0a766a25eeee1c01c23fbf2a77f2221945df",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/cats-box/live.json",
@@ -790,6 +2418,321 @@
      "path": "wallpapers/cats-box/still-wide.webp",
      "bytes": 285424,
      "sha256": "783b141b7c3e1c372e7f5e4eeb1f4b197fbb1233210cc2420de1051314d8364c",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "flying-books",
+   "name": "The Restless Library",
+   "kind": "live",
+   "category": "magic",
+   "about": "At night the books stretch their pages and fly a little.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "magic",
+    "books",
+    "library",
+    "cozy"
+   ],
+   "needs": 1,
+   "colors": [
+    "#4F335C",
+    "#532D26",
+    "#814C33",
+    "#B89276"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/flying-books/preview/thumb.webp",
+     "bytes": 7986,
+     "sha256": "ab8b2bea43cb03c428a65b61cefd972946e9a53ff9c243b98bb37a461333d514",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/flying-books/preview/tall.webp",
+     "bytes": 33400,
+     "sha256": "817a6d76fb7dc27f8aea0a3876eae6d8fb8d0fc3ad1d7c13c34824c74f21fd5e",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/flying-books/preview/wide.webp",
+     "bytes": 49810,
+     "sha256": "2f358706fca53844fda1c156689dd52a5cb99858b152566562a575816e012126",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/flying-books/preview/motion.webp",
+     "bytes": 471552,
+     "sha256": "826a5d2daad5f60bb0c25d763f2ff7764b5db31a3e7d3a4496f51ca60fa3cef1",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/flying-books/live-day.json",
+      "bytes": 197502,
+      "sha256": "b3e8a2e79aabf34cf54be7d3d9267886ff68096dae832e8ce2025e4e632a67c4"
+     },
+     "thumb": {
+      "path": "wallpapers/flying-books/preview/thumb-day.webp",
+      "bytes": 8386,
+      "sha256": "a07e8e38af892a995bbdf9c225740a4e2f6ceca535b5629c307b3cfa0da34947",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/flying-books/live.json",
+     "bytes": 197484,
+     "sha256": "fcffb13b3f1d61c8ed5f3354b2adcd0705217c356dcf05ea9766ccc3fccd11a6"
+    },
+    "tall": {
+     "path": "wallpapers/flying-books/still-tall.webp",
+     "bytes": 218324,
+     "sha256": "5f662ad9db82bea85f2b3a5c997f23f789e72543a43b98b274ed3a16526b0e4d",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/flying-books/still-wide.webp",
+     "bytes": 298592,
+     "sha256": "23d63bb439f97b7b78ccebec4bc36d30eef12c536c34a14a8767c2b7aa4f7dc7",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "living-cafe",
+   "name": "Corner Cafe",
+   "kind": "live",
+   "category": "living",
+   "about": "The little cafe on the corner opens in any weather.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "weather",
+    "seasons",
+    "city"
+   ],
+   "needs": 1,
+   "colors": [
+    "#418BD4",
+    "#949294",
+    "#5C5852",
+    "#A2C9E5"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/living-cafe/preview/thumb.webp",
+     "bytes": 12362,
+     "sha256": "6acbe76e08ee98504402121137e2b786f8cb7ea8fd73fbb7c6cd8f6c875f50ed",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/living-cafe/preview/tall.webp",
+     "bytes": 45904,
+     "sha256": "658c036d3549db43d89e715182349ddd2ee87115ea07ef97188d0d4ba1c83d77",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/living-cafe/preview/wide.webp",
+     "bytes": 52450,
+     "sha256": "d4e5f066c7381eb5dea858f09c59dbcb0747383fd8191315960407efb53c1fbc",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/living-cafe/preview/motion.webp",
+     "bytes": 1226032,
+     "sha256": "89e4158d4e88ba8f6a74874d63a44f3fca61bb7415267c6741058ab8dce4a74c",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 60,
+   "living": [
+    {
+     "season": "spring",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/spring-dawn.json",
+      "bytes": 145376,
+      "sha256": "d46c4bb6a7cce66f172f2f1e5fea77450a603adfd82619fd936123d417188323"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/spring-day.json",
+      "bytes": 138573,
+      "sha256": "a9ca747c4bf232664b05debeafae27f2a658ce8e0d8c7bf75fd86c2fbc057884"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/spring-dusk.json",
+      "bytes": 145488,
+      "sha256": "2b453e3fa29d58ff261e34f0972edc2e5083d4b441be484b4dff2e2ea70cef1a"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/spring-night.json",
+      "bytes": 146118,
+      "sha256": "b79f5a1720bc1ff1a64f5a4976b8f172a819ee9d5e2ede5ce8156e7d12b7e87f"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/summer-dawn.json",
+      "bytes": 141566,
+      "sha256": "6c807cf41df0b8273df78f9459f2f4c65b13a5f80785b57ebdf297ad41a5021a"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/summer-day.json",
+      "bytes": 134833,
+      "sha256": "7a9cbfb1a086a8b157f915d90c82de94bcbba09e18388fd2c6edfb1ea917ac98"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/summer-dusk.json",
+      "bytes": 144273,
+      "sha256": "65c8e36608b3f865d4a10538423ecc0c7eb1a4753e5cc12cc476c7f10236333c"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/summer-night.json",
+      "bytes": 145029,
+      "sha256": "047316d4fd0a4b39c82725acad355864103ea96af678d96ceb7ee19e21503bbb"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/autumn-dawn.json",
+      "bytes": 145848,
+      "sha256": "e5846ddc383a5debf5098b14fae7cc5feda2163ae0f2ec0361ad1ea486375009"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/autumn-day.json",
+      "bytes": 139031,
+      "sha256": "0d8492e5275f94dca6ad0268f1099bb85e328f95c48be212e90ea6e488646071"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/autumn-dusk.json",
+      "bytes": 145736,
+      "sha256": "237e01ae078d40cc8e5010f64a6670673467fb50cf5bea375ccc8da1bcd8572e"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/autumn-night.json",
+      "bytes": 146324,
+      "sha256": "ad7a1c8561fa49ae9d11dc4fd6d092d8f398ac8ce9eb62503528be7dbd9e7fec"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/winter-dawn.json",
+      "bytes": 141398,
+      "sha256": "63284a3ad4e0362c47d4dfdf0144a1ab84b94aeb0f3ae2ee8893b19fd44e7081"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/winter-day.json",
+      "bytes": 134735,
+      "sha256": "9e97dece68efec6a63c48d780bf2191a24e6278d0010945c897a10ae6d9e012e"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/winter-dusk.json",
+      "bytes": 141356,
+      "sha256": "6027e1e15e30bdb94d10afbec0429afb825a83e9eaeeec9f3e640d19aab2540d"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-cafe/scenes/winter-night.json",
+      "bytes": 141846,
+      "sha256": "21e8c9ed7add18b2ae797078809a7a2145edbb7c50f41ececf75a56360d455dd"
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/living-cafe/live.json",
+     "bytes": 176249,
+     "sha256": "328bdc52fdc1b3e6a38d43b48f2242e45994949064033e58e24c6469c90cf897"
+    },
+    "tall": {
+     "path": "wallpapers/living-cafe/still-tall.webp",
+     "bytes": 215828,
+     "sha256": "23e91b78eda7ec32be75ecf1edbec10f149dc3d2ecfc92d4fe7bd3acec5a22bd",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/living-cafe/still-wide.webp",
+     "bytes": 254776,
+     "sha256": "f3b7f2a88532da737b7edd51d49ace428e950c205e7b37788f75bcee17559dbe",
      "w": 2560,
      "h": 1600
     }
@@ -847,6 +2790,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/prism-city/live-day.json",
+      "bytes": 204083,
+      "sha256": "3a077f58ae53409e88120b6ba89fa18ffa692ea2290786e10a0989badeec7e23"
+     },
+     "thumb": {
+      "path": "wallpapers/prism-city/preview/thumb-day.webp",
+      "bytes": 9538,
+      "sha256": "6095be8a67cfbe369f4c7117dae27669aecfe0d2e3d88e049dd40b1687b713e7",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/prism-city/live.json",
@@ -923,6 +2886,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/cats-laundry/live-day.json",
+      "bytes": 242948,
+      "sha256": "cd645cd75900178b9116607c985e507143c39cbb3d892f9b6b167574f3c1d4c4"
+     },
+     "thumb": {
+      "path": "wallpapers/cats-laundry/preview/thumb-day.webp",
+      "bytes": 10650,
+      "sha256": "d61dffcf7c24a34af3919566f9b4ec28d463dcd9fcc81890122d92a9df40c998",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/cats-laundry/live.json",
@@ -940,6 +2923,321 @@
      "path": "wallpapers/cats-laundry/still-wide.webp",
      "bytes": 322242,
      "sha256": "ed77b6c40e11d229e525b7e49c898d3f8ca052da227aa9fbf0cff3ff5e07d016",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "living-garden",
+   "name": "Red Bridge Garden",
+   "kind": "live",
+   "category": "living",
+   "about": "A quiet garden: blossoms, green, fire-red maples, snow.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "weather",
+    "seasons",
+    "garden"
+   ],
+   "needs": 1,
+   "colors": [
+    "#418BD3",
+    "#4C6745",
+    "#518498",
+    "#94BFDF"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/living-garden/preview/thumb.webp",
+     "bytes": 10756,
+     "sha256": "1779d5734b34412fd84ec464c32d18c2b5eda4dffab92f861102ee3c53693b88",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/living-garden/preview/tall.webp",
+     "bytes": 44538,
+     "sha256": "f901e070e77e359c2fdeb67e90f2bd594beeed2e4bc96dd05e0288e60b0c9fba",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/living-garden/preview/wide.webp",
+     "bytes": 55080,
+     "sha256": "546551a6f1bb6bf45c84c49f9ed801df5c6b8a122defbb45fe1c22a6a1390e3d",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/living-garden/preview/motion.webp",
+     "bytes": 1131538,
+     "sha256": "6342d468d49f1e9c7fe841ce2cafa12e39bb7f65b16574844c96414bad9a9518",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 60,
+   "living": [
+    {
+     "season": "spring",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/spring-dawn.json",
+      "bytes": 162772,
+      "sha256": "03caefc263f689e8e895c3bfcd960b54c4254bb04c789416102383e7bcdde520"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/spring-day.json",
+      "bytes": 158170,
+      "sha256": "a68aa1dbf0dca924ccf05f4a5d02046433999ede7fd4ac7aa2ee3847eaf09c0c"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/spring-dusk.json",
+      "bytes": 162772,
+      "sha256": "e326569c59d123f9e763f1093ae6d5eca09b257d1a3b3d695e2c455bc7a129ee"
+     }
+    },
+    {
+     "season": "spring",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/spring-night.json",
+      "bytes": 162976,
+      "sha256": "4ee0b1879001f244a3e8ff3e8a82dd6fff609b39f66b2ef894b604773bd4972f"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/summer-dawn.json",
+      "bytes": 158738,
+      "sha256": "71cfba2ef0296840c060bd86fc760154ba24a2ab3600333f30867aba2af1162f"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/summer-day.json",
+      "bytes": 154066,
+      "sha256": "b618a8392de0ae5272cf37b957524b12fb35ec015f947be23974c1f25bd07fe7"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/summer-dusk.json",
+      "bytes": 161585,
+      "sha256": "1d9e0348a1ffbba3faeb7ad4db87fc2707f196d363c388aeeaa44ad3627f3388"
+     }
+    },
+    {
+     "season": "summer",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/summer-night.json",
+      "bytes": 161999,
+      "sha256": "4f40abe8ff49f689c34cdb87ce4c3bb31bbdebc5e0af2a2038facdc276188438"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/autumn-dawn.json",
+      "bytes": 162432,
+      "sha256": "b72a90e642173b376185fb92fa02034302b5710ef1a599c1f5aafdf0bc0a070a"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/autumn-day.json",
+      "bytes": 157788,
+      "sha256": "7e9663e603babd2c7e0a9d7ed6b3165658041b039e02a4a175a8e26a1c4ea491"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/autumn-dusk.json",
+      "bytes": 162404,
+      "sha256": "92f90440e678e1eae934f97bc6b3ed1bf0a111b5f25d4c4fd6e4620463e18be1"
+     }
+    },
+    {
+     "season": "autumn",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/autumn-night.json",
+      "bytes": 162776,
+      "sha256": "901cbad413d4d232351db56673dd1813a57080bc5104e25c932199c898420eea"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "dawn",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/winter-dawn.json",
+      "bytes": 148624,
+      "sha256": "11db5423d9051f59066bf94cc6b94ee2808a342200d930915906dd4b3c111928"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "day",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/winter-day.json",
+      "bytes": 144168,
+      "sha256": "080c1b0d8bfeb15eaa22130f53c7a043677ff4320d6e86ce94580caaaf836c07"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "dusk",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/winter-dusk.json",
+      "bytes": 148232,
+      "sha256": "adcb0e293eb024947d9baf333cb2db4502860c0c7239073b6ca5f5b88696804c"
+     }
+    },
+    {
+     "season": "winter",
+     "part": "night",
+     "scene": {
+      "path": "wallpapers/living-garden/scenes/winter-night.json",
+      "bytes": 148638,
+      "sha256": "dfd9f6f98d784d9caf92f2eefc95ebe7db3ea93bc356f3cadefb554a6a1d02b5"
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/living-garden/live.json",
+     "bytes": 195482,
+     "sha256": "a2584e7bec02551feab8bea5ba32a2f07882a8d5a0861d09f111c7ea77728375"
+    },
+    "tall": {
+     "path": "wallpapers/living-garden/still-tall.webp",
+     "bytes": 244280,
+     "sha256": "81d3e280e553ef2a1d6fbd1943702259a583d0728357718d8a5de76cd0338fe3",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/living-garden/still-wide.webp",
+     "bytes": 292002,
+     "sha256": "05adb740ba46888496a9bfdb305e2bcd0d1b90139ed88a17b1af7419d42a7ab2",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "moon-greenhouse",
+   "name": "The Night Greenhouse",
+   "kind": "live",
+   "category": "magic",
+   "about": "These flowers open when the sun is gone.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "magic",
+    "plants",
+    "glow",
+    "greenhouse"
+   ],
+   "needs": 1,
+   "colors": [
+    "#0D1841",
+    "#1C2C5E",
+    "#4B5C74",
+    "#889BB6"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/moon-greenhouse/preview/thumb.webp",
+     "bytes": 7638,
+     "sha256": "1701027a972e3c35216fdea68ca4502e9b57091c6d0f5d6143c3aa319f1d50d7",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/moon-greenhouse/preview/tall.webp",
+     "bytes": 30706,
+     "sha256": "327025fdbd95bd39a27893b07893e85563ca5dc95f663fb860c10dc725e9be40",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/moon-greenhouse/preview/wide.webp",
+     "bytes": 47086,
+     "sha256": "35aa8520596ecc117b4c53d010719813dae30b9d848249603d2e3efae1d4651b",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/moon-greenhouse/preview/motion.webp",
+     "bytes": 499624,
+     "sha256": "cf2c47e68a7aef3f96126931a7cfe5e7a06a75c3abdc09aca929ac4eb2af2e07",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/moon-greenhouse/live-day.json",
+      "bytes": 169523,
+      "sha256": "6826288d315476f7746c2a4fc3c4bf873ab2688d13240afb928edaf7367f15da"
+     },
+     "thumb": {
+      "path": "wallpapers/moon-greenhouse/preview/thumb-day.webp",
+      "bytes": 6178,
+      "sha256": "fba044f0861dd04d8bcbadff5fd42db0aab18a81c2953bcc33fe5e5ac54e6b10",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/moon-greenhouse/live.json",
+     "bytes": 169939,
+     "sha256": "cdf5f41c5ef464a9c1112a1c904cca83fc5ee2e74ebcf73aeedc0d79293ff92c"
+    },
+    "tall": {
+     "path": "wallpapers/moon-greenhouse/still-tall.webp",
+     "bytes": 185826,
+     "sha256": "58622e49e5c957e75ae1575a87669e756fa3f4feb03e0411160bf89116e1cd61",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/moon-greenhouse/still-wide.webp",
+     "bytes": 281430,
+     "sha256": "39d8f2a5ffdc616701c29c4b7bdd1232fd86e7b03d9c801c32d03057576a10f3",
      "w": 2560,
      "h": 1600
     }
@@ -1073,6 +3371,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/cats-birds/live-day.json",
+      "bytes": 221934,
+      "sha256": "141a465d1642f700454dadc4f0e739a03a54d790e4e8e70a6e85770682515c3f"
+     },
+     "thumb": {
+      "path": "wallpapers/cats-birds/preview/thumb-day.webp",
+      "bytes": 9888,
+      "sha256": "a1fc9acb1ebf75c087d67a3df6f4d7073a592dbfd2294f3be4374f0a613e5a0d",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/cats-birds/live.json",
@@ -1148,6 +3466,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/prism-window/live-day.json",
+      "bytes": 203252,
+      "sha256": "421d31747ba323515a2d222535db1bfe38e0b63b0bbdfb6423c3d5dbef0d8404"
+     },
+     "thumb": {
+      "path": "wallpapers/prism-window/preview/thumb-day.webp",
+      "bytes": 9318,
+      "sha256": "d87b2b62160b3d5387c9bf0990af040bcc68a9cf259c9d4c523576c2eb965823",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/prism-window/live.json",
@@ -1165,6 +3503,101 @@
      "path": "wallpapers/prism-window/still-wide.webp",
      "bytes": 332566,
      "sha256": "c816a3b866424d673dcc087e46c954790250fb9fcfbf1b3d276d5f08a0339254",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "treetop-school",
+   "name": "Treetop School",
+   "kind": "live",
+   "category": "magic",
+   "about": "Classrooms grow here, one branch at a time.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "magic",
+    "tree",
+    "school",
+    "lanterns"
+   ],
+   "needs": 1,
+   "colors": [
+    "#5B5F3C",
+    "#0E163C",
+    "#1B295F",
+    "#A18971"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/treetop-school/preview/thumb.webp",
+     "bytes": 11296,
+     "sha256": "30bc456dc16ce933bef22b710c0fa60243a41f9d07b390d59ddec73ff73add36",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/treetop-school/preview/tall.webp",
+     "bytes": 45094,
+     "sha256": "21149a190f855a938ddb3b81febd5d5aeaa8408e8be847bb88c9a81b7ac8310b",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/treetop-school/preview/wide.webp",
+     "bytes": 55406,
+     "sha256": "d8320835c349326d91a6b39bb0c399ff2bd3a4c36b68fbad12ae9d161ae75cf6",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/treetop-school/preview/motion.webp",
+     "bytes": 616318,
+     "sha256": "dff0a1f5c523038d3aa765b749b26ba33fe5191df3a43d49ea34da2a81f647a9",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/treetop-school/live-day.json",
+      "bytes": 174343,
+      "sha256": "ff3a39ade13c0779a03c34cfc482e5330fd5bbf3189b283edddd6201dae0884d"
+     },
+     "thumb": {
+      "path": "wallpapers/treetop-school/preview/thumb-day.webp",
+      "bytes": 11034,
+      "sha256": "01d8dfb653fa74916d45d1a0d05bcb8a8eb6cb607b375699ee3dbbe2af391cc3",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/treetop-school/live.json",
+     "bytes": 180195,
+     "sha256": "245116f9880c5b49b3ea796b578acd2bc2464d56a86c5c65be0e5f96ec22bc51"
+    },
+    "tall": {
+     "path": "wallpapers/treetop-school/still-tall.webp",
+     "bytes": 242558,
+     "sha256": "4bdf52ea8495408f9b90004adb265047b3708aafff31f924a0eae19b291f0796",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/treetop-school/still-wide.webp",
+     "bytes": 335152,
+     "sha256": "f1ec965df5a9a2a5adb7c5ec9eab518fbb44293bc7b1d934ac6b20fe5652472b",
      "w": 2560,
      "h": 1600
     }
@@ -1224,6 +3657,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/cats-paper/live-day.json",
+      "bytes": 213674,
+      "sha256": "aabb7004fb634138e013c3e91aaadd40df35bd669d85df8154af0e6c691b3870"
+     },
+     "thumb": {
+      "path": "wallpapers/cats-paper/preview/thumb-day.webp",
+      "bytes": 8626,
+      "sha256": "d7e183e9b7f1ae186270d500e4a5193eed7a9a7dbb56764f16184553afa0a389",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/cats-paper/live.json",
@@ -1241,6 +3694,101 @@
      "path": "wallpapers/cats-paper/still-wide.webp",
      "bytes": 282520,
      "sha256": "16bb400347b2973d5065c2db391909369f45b8371bee7737095b823d8402328a",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "crane-letters",
+   "name": "Letters by Paper Crane",
+   "kind": "live",
+   "category": "magic",
+   "about": "Fold it, whisper the name, let it go.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "magic",
+    "letters",
+    "origami",
+    "window"
+   ],
+   "needs": 1,
+   "colors": [
+    "#754D46",
+    "#573630",
+    "#B3938D",
+    "#595284"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/crane-letters/preview/thumb.webp",
+     "bytes": 6516,
+     "sha256": "9b6878bb8c6f4c92239d97358e402813e5bfbf77ed7742301cc6615972657926",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/crane-letters/preview/tall.webp",
+     "bytes": 28604,
+     "sha256": "0f59d80924b552a3a11f5b81676e61c259cba9e6871d2449ba4fe5c8c30ba613",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/crane-letters/preview/wide.webp",
+     "bytes": 30218,
+     "sha256": "d61f8c71b0da7971122c4dbbf8c628d7b91c2da79c5c607d5444739b8badbe53",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/crane-letters/preview/motion.webp",
+     "bytes": 396496,
+     "sha256": "7b557912ef57f1198d1b20a035ed58febd0d32a0718d578b722a484352a6de39",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/crane-letters/live-day.json",
+      "bytes": 234991,
+      "sha256": "f54c9c1d44c6dfbde651db76877a46257d4e68cbcd83f54e39ec110cb338be58"
+     },
+     "thumb": {
+      "path": "wallpapers/crane-letters/preview/thumb-day.webp",
+      "bytes": 6646,
+      "sha256": "5468b8881bc4a8a6ed36c35bef16bde8602b71f474eec9e56c2ffd67ee137ce3",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/crane-letters/live.json",
+     "bytes": 235003,
+     "sha256": "e873d709fa5a326adb052bd67e1ae62ef7f1d850df2fa77c46fb724462e52004"
+    },
+    "tall": {
+     "path": "wallpapers/crane-letters/still-tall.webp",
+     "bytes": 188626,
+     "sha256": "444f8a129195022bb9153a2722dec7f8abdb0509cee481643874641368bde68d",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/crane-letters/still-wide.webp",
+     "bytes": 239714,
+     "sha256": "e85ff90ab2ca9e16c4cabc455fe96459fd7aa7e7c175c08c1b0353cc19bfa692",
      "w": 2560,
      "h": 1600
     }
@@ -1298,6 +3846,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/prism-mandala/live-day.json",
+      "bytes": 240047,
+      "sha256": "2a95d7146e081376c21a83887b29012a9595366135660713b72303b9f991c85d"
+     },
+     "thumb": {
+      "path": "wallpapers/prism-mandala/preview/thumb-day.webp",
+      "bytes": 10538,
+      "sha256": "2f295bf6fd9b2c54017bf7789590e914d143b4808f92b20baaf6b168b9e8eefe",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/prism-mandala/live.json",
@@ -1374,6 +3942,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/cats-fish/live-day.json",
+      "bytes": 210112,
+      "sha256": "d79d7c3deb16e52b442500ace85e1eb9fffbbe7a44e9233d9863cb708ba3bf6c"
+     },
+     "thumb": {
+      "path": "wallpapers/cats-fish/preview/thumb-day.webp",
+      "bytes": 8112,
+      "sha256": "036807e87339089ce92de8307b388b737e5507bf7fd384c91ac903d04f4c1f59",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/cats-fish/live.json",
@@ -1471,6 +4059,101 @@
    }
   },
   {
+   "id": "waking-chalk",
+   "name": "The Chalk Wakes Up",
+   "kind": "live",
+   "category": "magic",
+   "about": "The lesson is over. The drawings are not.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "magic",
+    "school",
+    "chalk",
+    "drawing"
+   ],
+   "needs": 1,
+   "colors": [
+    "#576C56",
+    "#744524",
+    "#293C2C",
+    "#BDAC88"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/waking-chalk/preview/thumb.webp",
+     "bytes": 6174,
+     "sha256": "80ffa937c8231073e5318a7cd15f2a73156471f8c91b459b2da237d217cdd2d6",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/waking-chalk/preview/tall.webp",
+     "bytes": 26492,
+     "sha256": "66372f16617a12ade5b309aa7616045e253fc0c502a1b725d8c3286135b2ed6e",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/waking-chalk/preview/wide.webp",
+     "bytes": 27414,
+     "sha256": "7a7001319b6a992e3c2c700d9f670fb1dbdb40db808fec32ac9a65c6fe2a7c2b",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/waking-chalk/preview/motion.webp",
+     "bytes": 518692,
+     "sha256": "91485f7b69b5ef998aefd5bfdd0b66cf9a981666e1d86783b6bee83b13c2ebff",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/waking-chalk/live-day.json",
+      "bytes": 190590,
+      "sha256": "b89365f67cba23cc5f94277caef3a6c7ce20755cf5a9f331e8a7e55f8a8a06e7"
+     },
+     "thumb": {
+      "path": "wallpapers/waking-chalk/preview/thumb-day.webp",
+      "bytes": 6082,
+      "sha256": "656f6256a27766b67a4444367e74ee9928e8bcd386582ec100ca6500e3e53675",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/waking-chalk/live.json",
+     "bytes": 190644,
+     "sha256": "fb0247ebfb1eed136707425ba5a33a4a15105eae155be3443a387e3166f7f682"
+    },
+    "tall": {
+     "path": "wallpapers/waking-chalk/still-tall.webp",
+     "bytes": 192770,
+     "sha256": "a4aa8b8d3d3607392e8acce84d924303047803d231ca403a3f1b220e1fbebab0",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/waking-chalk/still-wide.webp",
+     "bytes": 245016,
+     "sha256": "630203e9ba37a26956dd28f829bb452b6cee5ded0c4b6e8cb23f0335836f977d",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "cats-fireflies",
    "name": "Firefly on the Nose",
    "kind": "live",
@@ -1525,6 +4208,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/cats-fireflies/live-day.json",
+      "bytes": 255974,
+      "sha256": "932a43bcdc1194db05438511f8e23fa442beb896f3b1026207e55a8feea55e19"
+     },
+     "thumb": {
+      "path": "wallpapers/cats-fireflies/preview/thumb-day.webp",
+      "bytes": 10612,
+      "sha256": "c7cb83e7d3fa4ffe262b3571cd3b16f56f4b0078de9898ca23c1fd0e7ed49201",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/cats-fireflies/live.json",
@@ -1542,6 +4245,101 @@
      "path": "wallpapers/cats-fireflies/still-wide.webp",
      "bytes": 315282,
      "sha256": "3a6df6c35f4b876783af6f66a5f0402df3fb957b267d022086ea23cc79fcd37c",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "midnight-kitchen",
+   "name": "Kitchen After Midnight",
+   "kind": "live",
+   "category": "magic",
+   "about": "The soup stirs itself. It has done so for years.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "magic",
+    "kitchen",
+    "cozy",
+    "fire"
+   ],
+   "needs": 1,
+   "colors": [
+    "#7D4A40",
+    "#A86C56",
+    "#5F3222",
+    "#D6A68C"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/midnight-kitchen/preview/thumb.webp",
+     "bytes": 7676,
+     "sha256": "4feebde613858548986ea072cdda1d700ba465f1c7aa833122c6d582e4e1823f",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/midnight-kitchen/preview/tall.webp",
+     "bytes": 33688,
+     "sha256": "ea93f4193ad92ead72bd4435c01962a50cc79d9924b4255b03446f6fc4cbc8e0",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/midnight-kitchen/preview/wide.webp",
+     "bytes": 45760,
+     "sha256": "c88815b742dc7374758a3d11e456695f35b59239b6ec8e06f893ca1a9cfaf782",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/midnight-kitchen/preview/motion.webp",
+     "bytes": 508486,
+     "sha256": "de25ed107c58c2dafd2c967fc9bf333e2f9560d0bb74f7622fa98742363570df",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/midnight-kitchen/live-day.json",
+      "bytes": 185369,
+      "sha256": "9c3bd98aab557fa99987a9ac12a281e19cd5724ede99272d32792fb3bdb32f99"
+     },
+     "thumb": {
+      "path": "wallpapers/midnight-kitchen/preview/thumb-day.webp",
+      "bytes": 8388,
+      "sha256": "b5dd3a01aacc9feaaf4329414ebb65563844e9d56b2b1d6b6052ef1dae5603af",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/midnight-kitchen/live.json",
+     "bytes": 185895,
+     "sha256": "de4f6d277ea70a3425e4148a3b913a13fe33c6f1f8d225696dfe1cf27ebc499c"
+    },
+    "tall": {
+     "path": "wallpapers/midnight-kitchen/still-tall.webp",
+     "bytes": 230238,
+     "sha256": "1166486ce3923bfcb77d46fe235364065d2537af9c682d6c669c2f358a00d95f",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/midnight-kitchen/still-wide.webp",
+     "bytes": 322460,
+     "sha256": "f5a1c1fde1847cd505522c0017891b9ff16cb58d5c836e53d896f9792b6ad296",
      "w": 2560,
      "h": 1600
     }
@@ -1600,6 +4398,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/prism-room/live-night.json",
+      "bytes": 68482,
+      "sha256": "47f0a1dc17accc6e39290ae0f6fbbe1d19b7de154be39d7386101692b39d29e3"
+     },
+     "thumb": {
+      "path": "wallpapers/prism-room/preview/thumb-night.webp",
+      "bytes": 7246,
+      "sha256": "23691e8ec4b6e9e8435a8700edf51bf5336cdd14c2f72f517814475853949ded",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/prism-room/live.json",
@@ -1675,6 +4493,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/prism-balloons/live-night.json",
+      "bytes": 234491,
+      "sha256": "d5b3da2c0a5b098a72c7effc4336f91cd87d8d5e9d6eae812fb97fc56e3a83cf"
+     },
+     "thumb": {
+      "path": "wallpapers/prism-balloons/preview/thumb-night.webp",
+      "bytes": 9856,
+      "sha256": "c201c874eaf588ec964e11aff1a2dba4a1872ce392515793324fe6888c943b4d",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/prism-balloons/live.json",
@@ -1750,6 +4588,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/prism-globe/live-day.json",
+      "bytes": 177387,
+      "sha256": "85e6fb6c42852454c37f622cf18f4167b18da7afd7a052e1d8f3bd3fe87fc6a9"
+     },
+     "thumb": {
+      "path": "wallpapers/prism-globe/preview/thumb-day.webp",
+      "bytes": 6720,
+      "sha256": "b70847c9b15e2f0a8899ed49dbae59ac7453babefc47f3b92253edb8d0ecdfbb",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/prism-globe/live.json",
@@ -1865,36 +4723,36 @@
    "needs": 1,
    "colors": [
     "#0A0C1C",
-    "#1B2629",
-    "#224F57",
-    "#B9ABE8"
+    "#1C272A",
+    "#2D565B",
+    "#BCB1E7"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/prism-splash/preview/thumb.webp",
-     "bytes": 4568,
-     "sha256": "eeed0908b3004a02dfc9fc27c4a3744f1b2e81083100332b0f92e547f51c92cb",
+     "bytes": 4614,
+     "sha256": "13a301b7e4b9f8d334080ece8fb6e2cab3dd9569fa8a1b07213571e7d10a3506",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/prism-splash/preview/tall.webp",
-     "bytes": 18064,
-     "sha256": "276d20c568e1c8f6b04c0a3a0b4ca8386b23b981228958acf8329868dd7ca306",
+     "bytes": 18028,
+     "sha256": "1e52e143b9381bdb7d4a354ca931b287df353e20777f410bd63b71efa67619c0",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/prism-splash/preview/wide.webp",
-     "bytes": 12230,
-     "sha256": "eab3841eabe50002ba1ce8fbfb792be1554e78e818cb4a76adfe2f37f5c6a60f",
+     "bytes": 12480,
+     "sha256": "ac9277c004c99945e1a5f0869502c404fae045169efec7d1da2ceb1919987ac0",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/prism-splash/preview/motion.webp",
-     "bytes": 109646,
-     "sha256": "f49a63af1354915a09d0c36dc1953428a40c201b6ed99630512ac0a8acdcbdfe",
+     "bytes": 111674,
+     "sha256": "141bab226a3b0c0722fb8a7624f08e9acb70d62e1323867d7b717222a1b58021",
      "w": 216,
      "h": 468
     }
@@ -1903,20 +4761,20 @@
    "files": {
     "live": {
      "path": "wallpapers/prism-splash/live.json",
-     "bytes": 257331,
-     "sha256": "a1a1794d4e48357babf8e18bd3afe0780f1ad0d103c061df8f699208794b108c"
+     "bytes": 259287,
+     "sha256": "042960f94c3d9ace4cdcb034ff24b959d288c395de59933122e5baddd4ad5966"
     },
     "tall": {
      "path": "wallpapers/prism-splash/still-tall.webp",
-     "bytes": 111572,
-     "sha256": "9b81e2e84b14f21d396b01f6210267dab24fb46655c275a21d5ac44cfaa0e8e4",
+     "bytes": 107928,
+     "sha256": "625ebd1e6e6651cadc6370a51618aba07c98ba055b6e9987f31d30f5415cbfa4",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/prism-splash/still-wide.webp",
-     "bytes": 82878,
-     "sha256": "4537cf703d714feb5c4a2329f0a160f120409eaf159905af0fde883f2ff884ea",
+     "bytes": 85936,
+     "sha256": "8eeb529acfb2e237eb18bd02d386ab43d27b7327dadb4f6fd69484fabea74041",
      "w": 2560,
      "h": 1600
     }
@@ -2425,6 +5283,26 @@
     }
    },
    "loop": 12,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/prism-dragon/live-day.json",
+      "bytes": 185307,
+      "sha256": "cda0db7788dadcc30573c045d9fd12f8dc3d7c4abd708261a09c2f2de7652f7b"
+     },
+     "thumb": {
+      "path": "wallpapers/prism-dragon/preview/thumb-day.webp",
+      "bytes": 8222,
+      "sha256": "38638f794f2ff7bdb8a1e3312358a76b28f5d424f7927e420475c2983c3cba6e",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/prism-dragon/live.json",
@@ -2615,58 +5493,78 @@
    "needs": 1,
    "colors": [
     "#1E1529",
-    "#6E3624",
-    "#865F5A",
-    "#D0B09C"
+    "#6E3623",
+    "#855F5B",
+    "#D0AD9A"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/prism-musicbox/preview/thumb.webp",
-     "bytes": 6024,
-     "sha256": "d03eda806c30bc2ecdc5c37263b53f4cf42955c4fb56973c0676ed08ea55f3f5",
+     "bytes": 5936,
+     "sha256": "22db9fe6c7fbcf72ca1536e8e289f37e9b1cfc07dbd1be582472f2f7e3cc3936",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/prism-musicbox/preview/tall.webp",
-     "bytes": 26678,
-     "sha256": "473ae0b9b49477f91bee518399533f5f1c7269ba835738d3febe7acb115b0c5e",
+     "bytes": 25332,
+     "sha256": "1a0605d236429b5447e1850179dfafdae55cda8b0dca4f32f1240b6ec6053723",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/prism-musicbox/preview/wide.webp",
-     "bytes": 29562,
-     "sha256": "c8f053dbb8ba431d46e3adf773759b6f94b470d48978168e5b62f6cfb6cdeee8",
+     "bytes": 27216,
+     "sha256": "1e568a2ebd4af4b5082c5cae38ed0c1fdb2862d4ec0ba63ebacc685185c33ac4",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/prism-musicbox/preview/motion.webp",
-     "bytes": 226766,
-     "sha256": "c80b2944522b4bcf38a326f42def4ff1b5a0da8bac9e8cf63e0a466a93a2c281",
+     "bytes": 227572,
+     "sha256": "eca616907bb31312dd0f0dc75a7d39da2e72573a7f277cdac0e14b26e570bb38",
      "w": 216,
      "h": 468
     }
    },
    "loop": 12,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/prism-musicbox/live-day.json",
+      "bytes": 250794,
+      "sha256": "e6eae99c6f810b91680cf37620dc887819726b0ce9ebfa60e78901f1b00274d3"
+     },
+     "thumb": {
+      "path": "wallpapers/prism-musicbox/preview/thumb-day.webp",
+      "bytes": 5782,
+      "sha256": "06169d202b8f012576a9da176218474624571e4bbb859fa4324c6e2cb845c17f",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/prism-musicbox/live.json",
-     "bytes": 261324,
-     "sha256": "53798c78a4f1a7c038ac2beb612a2540a4021960109267dd3a1b36fcd74f0d4a"
+     "bytes": 245627,
+     "sha256": "aa3e6df3284bf125d40b6c4a00cd054ea180433fe4a7857133433021cdd6f061"
     },
     "tall": {
      "path": "wallpapers/prism-musicbox/still-tall.webp",
-     "bytes": 150946,
-     "sha256": "0ef1c79ce5d51e7edbefc54a0fc53ea7dd33f5211a1fec2bbce51817604db5b5",
+     "bytes": 153890,
+     "sha256": "003f0b1ed758ba65b306de24d650802d02ba777752ca992f51e631a71df39ec8",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/prism-musicbox/still-wide.webp",
-     "bytes": 157106,
-     "sha256": "6aedc93cd2c901b893daf873dc666c605fd49e9933114a2afaff382dd7dc995e",
+     "bytes": 155982,
+     "sha256": "ce74e767e2a13d09e7376c2b14401febb74e49b412e3aa559a422e0e17f63448",
      "w": 2560,
      "h": 1600
     }
@@ -2797,6 +5695,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/easter-morning/live-night.json",
+      "bytes": 185451,
+      "sha256": "c2071bdb2458e575b82bd12e73d91777708330e8eab4109d42e618925c53208f"
+     },
+     "thumb": {
+      "path": "wallpapers/easter-morning/preview/thumb-night.webp",
+      "bytes": 9424,
+      "sha256": "cdcb1c796bd035389e46b62ac8de276c22587a000ce36ff8364b86fec89b0c89",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/easter-morning/live.json",
@@ -2871,6 +5789,26 @@
     }
    },
    "loop": 12,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/advent-wreath/live-day.json",
+      "bytes": 214142,
+      "sha256": "df6f89f11f68ddd96064c5bf70e107ef0ddae443363b1ec10504c2f59ae75733"
+     },
+     "thumb": {
+      "path": "wallpapers/advent-wreath/preview/thumb-day.webp",
+      "bytes": 7820,
+      "sha256": "7789b38ce1c9471b3c55f11a9b813c9244248d82b41f798caa1bb9a36623c247",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/advent-wreath/live.json",
@@ -3021,6 +5959,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/saint-lucy/live-day.json",
+      "bytes": 245219,
+      "sha256": "532e9fa88fdf0948215e94df4533d987f3defb138215de757bb5e0e0a5118cd8"
+     },
+     "thumb": {
+      "path": "wallpapers/saint-lucy/preview/thumb-day.webp",
+      "bytes": 13200,
+      "sha256": "99e16035e5f06b9815fa59d2a3016e9b7a47ffe716ebeff17664aeccd30aa8c7",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/saint-lucy/live.json",
@@ -3094,6 +6052,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/palm-sunday/live-night.json",
+      "bytes": 200048,
+      "sha256": "1a2af6c0645576aa587f2c9f290e75e60e72e4186fdfbfff27a1c5b278094683"
+     },
+     "thumb": {
+      "path": "wallpapers/palm-sunday/preview/thumb-night.webp",
+      "bytes": 7734,
+      "sha256": "ea818bf06f5b9443bfc7f556d2ff022c4b5f7716e20d52a562a086be49ed3cb0",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/palm-sunday/live.json",
@@ -3168,6 +6146,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/good-friday/live-day.json",
+      "bytes": 231314,
+      "sha256": "042658d319a4f6ef7e748e6bcfdf842a78fb195f6798d8325896de21e6dbfae9"
+     },
+     "thumb": {
+      "path": "wallpapers/good-friday/preview/thumb-day.webp",
+      "bytes": 9402,
+      "sha256": "ef6b3011732a30172c2baf41b8f257345afd89c276dfdef1344c18af51356b2b",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/good-friday/live.json",
@@ -3242,6 +6240,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/pentecost-dove/live-day.json",
+      "bytes": 218610,
+      "sha256": "2edb440aa8b8436916fd550e7ee678cdef2a918e317144b283467e0a51e6d888"
+     },
+     "thumb": {
+      "path": "wallpapers/pentecost-dove/preview/thumb-day.webp",
+      "bytes": 12348,
+      "sha256": "09a43303f5bda9dcceba087239da5e71d8bd9c4a7a317f88ed9b6a16aa7241b6",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/pentecost-dove/live.json",
@@ -3317,6 +6335,26 @@
     }
    },
    "loop": 12,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/red-eggs/live-day.json",
+      "bytes": 194321,
+      "sha256": "f0263ddc9d6b42ed4a829fdfddf4d4f7a99d21f45d391e836ca20d8df20f0200"
+     },
+     "thumb": {
+      "path": "wallpapers/red-eggs/preview/thumb-day.webp",
+      "bytes": 12526,
+      "sha256": "f5014b56619a783f00ed7c0e6e30c0a2a333d9471efd6b97de9032f0b5ed31ff",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/red-eggs/live.json",
@@ -3391,6 +6429,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/timkat/live-night.json",
+      "bytes": 191959,
+      "sha256": "8cb82fcdb2b3393f5c6444064b1e0baa74f2d82bc325fd11fbd41a86eeb2aaf6"
+     },
+     "thumb": {
+      "path": "wallpapers/timkat/preview/thumb-night.webp",
+      "bytes": 8448,
+      "sha256": "6c930499db1e8bf1cdb0f5b77d7bbb5cc8986d60a037b61d703d184d875fab5e",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/timkat/live.json",
@@ -3466,6 +6524,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/eid-morning/live-night.json",
+      "bytes": 157235,
+      "sha256": "36edd2678be9d7388fbd46d5ca1668bbd33f1ae936748034ce5850fc99f105f6"
+     },
+     "thumb": {
+      "path": "wallpapers/eid-morning/preview/thumb-night.webp",
+      "bytes": 9434,
+      "sha256": "a88e99bc93a6d7136768dfd4e4cb1c61ada8790732a7e88733bdbdd8795a1e15",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/eid-morning/live.json",
@@ -3541,6 +6619,26 @@
     }
    },
    "loop": 60,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/around-the-kaaba/live-day.json",
+      "bytes": 253351,
+      "sha256": "157b268fc83b021743d69aa1be3017e1275faacfef1ef0a47744a46157764a03"
+     },
+     "thumb": {
+      "path": "wallpapers/around-the-kaaba/preview/thumb-day.webp",
+      "bytes": 16796,
+      "sha256": "5686f9301bcf0dcaf3c156b85318210af3002ac83978a343feb1957b7862cff3",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/around-the-kaaba/live.json",
@@ -3615,6 +6713,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/mawlid-lights/live-day.json",
+      "bytes": 169083,
+      "sha256": "b1522bb871ab969a642da23fa8d5747cf7e8b32b40de95dc3a5f04067810b305"
+     },
+     "thumb": {
+      "path": "wallpapers/mawlid-lights/preview/thumb-day.webp",
+      "bytes": 9442,
+      "sha256": "a1c9dcec85207b41ab2cdc5560f1a62d6d6c5b1be338f438d3b566318b4406a7",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/mawlid-lights/live.json",
@@ -3764,6 +6882,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/first-crescent/live-day.json",
+      "bytes": 190593,
+      "sha256": "833988bfc3628b2acaade1eef79174adbe94e81058ec3206ce41b87266cb1ac6"
+     },
+     "thumb": {
+      "path": "wallpapers/first-crescent/preview/thumb-day.webp",
+      "bytes": 6414,
+      "sha256": "69ecd38ff0a106fb236875f39a66320d3813eac658a07717dd51f8825385986b",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/first-crescent/live.json",
@@ -3838,6 +6976,26 @@
     }
    },
    "loop": 12,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/friday-candles/live-day.json",
+      "bytes": 242156,
+      "sha256": "1e400bce99b77d2edebd1859d85150c2891b6ccaf8fb0b92552734f19e7ae1f7"
+     },
+     "thumb": {
+      "path": "wallpapers/friday-candles/preview/thumb-day.webp",
+      "bytes": 9946,
+      "sha256": "b8eacbc2a4cfb31dc225f63388977acd85d1d32afbf1346f569ff326dca23a3a",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/friday-candles/live.json",
@@ -3912,6 +7070,26 @@
     }
    },
    "loop": 12,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/honey-new-year/live-night.json",
+      "bytes": 203740,
+      "sha256": "913c25a00659a04270c2e3795f2b14d080c197e59b9882c8657f07f82d8c1eba"
+     },
+     "thumb": {
+      "path": "wallpapers/honey-new-year/preview/thumb-night.webp",
+      "bytes": 7148,
+      "sha256": "414b734e9c943eb416ecb567768f3f01781bb754e7e5442e55d765f089f9e185",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/honey-new-year/live.json",
@@ -4060,6 +7238,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/yom-kippur/live-day.json",
+      "bytes": 201569,
+      "sha256": "42b6b1c696d5fa9d395cad388177f113b18b565ec4d4565f0f8a94ea55acd5ba"
+     },
+     "thumb": {
+      "path": "wallpapers/yom-kippur/preview/thumb-day.webp",
+      "bytes": 10638,
+      "sha256": "0d0d408edfa85fa0633dd5de31003491e5247cabd99f5eec28efd06aeff96f2c",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/yom-kippur/live.json",
@@ -4134,6 +7332,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/sukkah-night/live-day.json",
+      "bytes": 164488,
+      "sha256": "1204f784879e72b36ae7ee63f2bc6273cc1f2bca7141c9eaf1735f2862e0c516"
+     },
+     "thumb": {
+      "path": "wallpapers/sukkah-night/preview/thumb-day.webp",
+      "bytes": 8988,
+      "sha256": "a9476a947b4118c5884cd958cbd15c5e3bae7b25551c3dbf63a54b69455c8f7d",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/sukkah-night/live.json",
@@ -4207,6 +7425,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/torah-dance/live-day.json",
+      "bytes": 196733,
+      "sha256": "ea8e403fbb0f2df997f8da5542e7299d99db232468f7f4c4e2522c600bc740e2"
+     },
+     "thumb": {
+      "path": "wallpapers/torah-dance/preview/thumb-day.webp",
+      "bytes": 12514,
+      "sha256": "7df0e050303d411fed3aacb6a80e0e2ded28943fa8ddbbaabf9d70f5025002b9",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/torah-dance/live.json",
@@ -4281,6 +7519,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/almond-blossom/live-night.json",
+      "bytes": 177829,
+      "sha256": "e036a75c264582c67d46b69309db0c3bd5a49ed2dd7cae693afd4e245de903ae"
+     },
+     "thumb": {
+      "path": "wallpapers/almond-blossom/preview/thumb-night.webp",
+      "bytes": 10312,
+      "sha256": "1e045c12985b23bc88023b8ee2a61aefe6818809894704a0d9a792b0dcd74310",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/almond-blossom/live.json",
@@ -4355,6 +7613,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/purim-masks/live-day.json",
+      "bytes": 196543,
+      "sha256": "b4c741abffba5a92d6dac75b5b9934d7738c9922ef5d37ed1be86c37fbc9c426"
+     },
+     "thumb": {
+      "path": "wallpapers/purim-masks/preview/thumb-day.webp",
+      "bytes": 12102,
+      "sha256": "45300d1d83b26b20cbdc86ae7568ea09077e5456efda29d1db3474b8e2b51218",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/purim-masks/live.json",
@@ -4429,6 +7707,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/parted-sea/live-night.json",
+      "bytes": 201202,
+      "sha256": "8a0e9bc13fbe9a41af6c36093630c66ee8399aad88b4e59018fb0ab7f920099b"
+     },
+     "thumb": {
+      "path": "wallpapers/parted-sea/preview/thumb-night.webp",
+      "bytes": 8394,
+      "sha256": "e59102cf05245a7a0b3ecf008ca7620a1d1cef3ff336e83dc7278ce6e1637e13",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/parted-sea/live.json",
@@ -4503,6 +7801,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/lag-baomer/live-day.json",
+      "bytes": 258998,
+      "sha256": "156d9ce3c28fbc8faeed24c372ac33ca3b816d638ff1a5ac6c50045f8618fc20"
+     },
+     "thumb": {
+      "path": "wallpapers/lag-baomer/preview/thumb-day.webp",
+      "bytes": 11312,
+      "sha256": "5e46877d45f20fee7ab50cfd40ccf77c6f5962d732021657ff75662e7c1110f0",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/lag-baomer/live.json",
@@ -4577,6 +7895,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/mountain-in-bloom/live-night.json",
+      "bytes": 191028,
+      "sha256": "0e70864655164bc872f286481df53b37bc0a141b173ac03e8ffa97d706b1da3b"
+     },
+     "thumb": {
+      "path": "wallpapers/mountain-in-bloom/preview/thumb-night.webp",
+      "bytes": 11498,
+      "sha256": "83e9b34247ccfee84538e51503fab291e40899dee9619a11b2e0a759f30a6a20",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/mountain-in-bloom/live.json",
@@ -4726,6 +8064,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/marble-lotus/live-night.json",
+      "bytes": 199767,
+      "sha256": "0cba081a35703257eea97226179942b98193664258053f234d788ace57718656"
+     },
+     "thumb": {
+      "path": "wallpapers/marble-lotus/preview/thumb-night.webp",
+      "bytes": 7300,
+      "sha256": "6d03150f89e986a50b4b6d225f1d3da0cb12033b7dc3a64f205f1184165529fc",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/marble-lotus/live.json",
@@ -4800,6 +8158,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/ganesh-chaturthi/live-day.json",
+      "bytes": 209385,
+      "sha256": "9c937994e275c6d471d2938709aeffc51810f59ec861308cabe3a93738f2e8da"
+     },
+     "thumb": {
+      "path": "wallpapers/ganesh-chaturthi/preview/thumb-day.webp",
+      "bytes": 15584,
+      "sha256": "f8192f4ad2f04539ca70aff5d92075b5611ce4d694f0cd1764c5cec51451cae4",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/ganesh-chaturthi/live.json",
@@ -4875,6 +8253,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/durga-puja/live-day.json",
+      "bytes": 201665,
+      "sha256": "ace50aaf975a333f4bc8e59451e3a412d9baf6fe548324572b16a40ae8b8d91c"
+     },
+     "thumb": {
+      "path": "wallpapers/durga-puja/preview/thumb-day.webp",
+      "bytes": 14772,
+      "sha256": "52197d81ef793f2801ecae337a669b491224397887b7c6399a590a8ddbd8e855",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/durga-puja/live.json",
@@ -4949,6 +8347,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/butter-pot/live-day.json",
+      "bytes": 198013,
+      "sha256": "6ca7c331329514868d71057e0384d828b6ec9bd540d649ef20ca7a184b671891"
+     },
+     "thumb": {
+      "path": "wallpapers/butter-pot/preview/thumb-day.webp",
+      "bytes": 9956,
+      "sha256": "e746b97a0cde522f0c1aec8d1a2ba23d153f232f7bf2c260941f435be1a607d8",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/butter-pot/live.json",
@@ -5097,6 +8515,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/kite-sky/live-night.json",
+      "bytes": 173080,
+      "sha256": "c26d992b562a5e321b975ecad4047499b3656a472a9452d8ed3fc610c8019b37"
+     },
+     "thumb": {
+      "path": "wallpapers/kite-sky/preview/thumb-night.webp",
+      "bytes": 6960,
+      "sha256": "3b1e864a48d7ddc499a0d2bd06d184afd24d1effd63e50c18f82e865246b30d5",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/kite-sky/live.json",
@@ -5171,6 +8609,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/pongal-pot/live-night.json",
+      "bytes": 204542,
+      "sha256": "ad7289c808933159ca7e395eaa443b98bc39171c8483c31e8a8e8266bc479f0a"
+     },
+     "thumb": {
+      "path": "wallpapers/pongal-pot/preview/thumb-night.webp",
+      "bytes": 12630,
+      "sha256": "402180abb21e6989493866a1853db8a97eeb4be59abb7748fc7b8171e544e80b",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/pongal-pot/live.json",
@@ -5245,6 +8703,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/onam-boats/live-night.json",
+      "bytes": 177504,
+      "sha256": "2f998bea4dc773d8124f245a5042fffdbb8d67ca24599fd609b2532cc527e37d"
+     },
+     "thumb": {
+      "path": "wallpapers/onam-boats/preview/thumb-night.webp",
+      "bytes": 7692,
+      "sha256": "74d8f7fa8628b98b7e89ed5e0b34feace626ce643506aa563bb462fc8c183c2d",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/onam-boats/live.json",
@@ -5319,6 +8797,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/rakhi-thread/live-day.json",
+      "bytes": 197814,
+      "sha256": "66edf2ba56a5cab20d1bb6913458ca4510e9649e95efb683c3d07529a5f0226d"
+     },
+     "thumb": {
+      "path": "wallpapers/rakhi-thread/preview/thumb-day.webp",
+      "bytes": 12782,
+      "sha256": "e9c7960fbcc33219ab5d1a820940f01adf6f435ee60b03610b0f720dd6402d6e",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/rakhi-thread/live.json",
@@ -5393,6 +8891,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/ten-heads/live-day.json",
+      "bytes": 189732,
+      "sha256": "d49ebe7fbe14b09d86e5010462ba57f8d918f5c818cfaab6e7fcb7d94959e1c7"
+     },
+     "thumb": {
+      "path": "wallpapers/ten-heads/preview/thumb-day.webp",
+      "bytes": 10434,
+      "sha256": "d1e1426238f6f0ae5dffc82cfacfc594b2458fee9ba7acad6dc7dfbbc19d16e1",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/ten-heads/live.json",
@@ -5467,6 +8985,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/chhath-dawn/live-night.json",
+      "bytes": 190986,
+      "sha256": "5986cd007c809ec204683b8daf058acff698eb9c40f82521b81e406efde70049"
+     },
+     "thumb": {
+      "path": "wallpapers/chhath-dawn/preview/thumb-night.webp",
+      "bytes": 7732,
+      "sha256": "52d5ccb3f8ad8bb4132b14fd743a3dff667fa36290f68352131c3a35a090a827",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/chhath-dawn/live.json",
@@ -5543,6 +9081,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/wheat-drums/live-night.json",
+      "bytes": 171384,
+      "sha256": "e49c4077cf8513957c8eb233cdf7970d0838f104df3133350fcc3ebb31f9eca6"
+     },
+     "thumb": {
+      "path": "wallpapers/wheat-drums/preview/thumb-night.webp",
+      "bytes": 11562,
+      "sha256": "0efad8fe6860c0a7b28e9884c7d6def352020153e1f7907afa4ecde4177af9d2",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/wheat-drums/live.json",
@@ -5617,6 +9175,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/chariot-day/live-night.json",
+      "bytes": 158323,
+      "sha256": "6b2c9b84159d2cd79306e6f1368fd91306098b5c5c820ec1be68437e5211dfaa"
+     },
+     "thumb": {
+      "path": "wallpapers/chariot-day/preview/thumb-night.webp",
+      "bytes": 12142,
+      "sha256": "3701a7698517b6cfed03fc9bb1b73cedd775ec0f99edaf9d58498d23023ab58f",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/chariot-day/live.json",
@@ -5691,6 +9269,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/vesak-lanterns/live-day.json",
+      "bytes": 201529,
+      "sha256": "0148260f1afd4d562ec890e24507084d9d736b4f9ef48ea3dae28d35cb736eb9"
+     },
+     "thumb": {
+      "path": "wallpapers/vesak-lanterns/preview/thumb-day.webp",
+      "bytes": 7684,
+      "sha256": "bb02a332d525ee8236cbf623b364209769cf77478e5b4bddce29a2c1c035d056",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/vesak-lanterns/live.json",
@@ -5765,6 +9363,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/bodhi-tree/live-day.json",
+      "bytes": 192950,
+      "sha256": "ae6a2770ee18e1b46927cbf4793840ba468231d56a6cfe41b040072a19c2ee98"
+     },
+     "thumb": {
+      "path": "wallpapers/bodhi-tree/preview/thumb-day.webp",
+      "bytes": 11488,
+      "sha256": "e5c39fa646d1feea07f0262ee78d45ca87704e7506cbdad80d98928991e91f29",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/bodhi-tree/live.json",
@@ -5913,6 +9531,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/prayer-flags/live-night.json",
+      "bytes": 230973,
+      "sha256": "3749f87dd185edee17f50604ae23fbed7652dcc688b8b6c7dc4df89a4d72d50a"
+     },
+     "thumb": {
+      "path": "wallpapers/prayer-flags/preview/thumb-night.webp",
+      "bytes": 7984,
+      "sha256": "1070dcce298564f0faabc2a7b45690ca608e73e4f0e75a626d8be0bf86a89cbb",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/prayer-flags/live.json",
@@ -5987,6 +9625,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/river-krathong/live-day.json",
+      "bytes": 245769,
+      "sha256": "8be3c8f7adc886715bf9b64c4c520a8ed056f0552704aaad464120bea7c127ec"
+     },
+     "thumb": {
+      "path": "wallpapers/river-krathong/preview/thumb-day.webp",
+      "bytes": 9866,
+      "sha256": "fabaf915c0f64114d5d73a02aa8585961c5e3454a88f04a0f473f699e24edb8f",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/river-krathong/live.json",
@@ -6283,6 +9941,26 @@
     }
    },
    "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/first-shrine/live-night.json",
+      "bytes": 175667,
+      "sha256": "feebd08dcc9e58c17937988b79ec1083ecfd52a91483cc61e2acbc4a08d3ccd9"
+     },
+     "thumb": {
+      "path": "wallpapers/first-shrine/preview/thumb-night.webp",
+      "bytes": 7210,
+      "sha256": "e55b40e35cb992032fed47f7578453e4a9876d5c27393ab581832eadc774dad7",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/first-shrine/live.json",
@@ -11672,6 +15350,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/under-the-tree/live-day.json",
+      "bytes": 248469,
+      "sha256": "22645dc034ce7080b4396a3df8705916b6dd13bef288465530b703f894226988"
+     },
+     "thumb": {
+      "path": "wallpapers/under-the-tree/preview/thumb-day.webp",
+      "bytes": 10218,
+      "sha256": "8ac601d05540ce7cb475c222fc6532c4aea76a3ccc5f3212cfc2ae7f46052ef4",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/under-the-tree/live.json",
@@ -11747,6 +15445,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/crescent-nights/live-day.json",
+      "bytes": 196995,
+      "sha256": "13c131e51d42363291da8bb393ba66da3a78aa87c3f1a96e27a23a9221a739d5"
+     },
+     "thumb": {
+      "path": "wallpapers/crescent-nights/preview/thumb-day.webp",
+      "bytes": 10882,
+      "sha256": "91c7fd9b35ad46e3dfbe7165ecc6271e846cc24592079cb646a4535906b93f95",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/crescent-nights/live.json",
@@ -11820,6 +15538,26 @@
     }
    },
    "loop": 12,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/eight-lights/live-day.json",
+      "bytes": 235635,
+      "sha256": "0f6f63987228634ad6ea774f68dd6d761f147a17e14db980c7456042c56313d6"
+     },
+     "thumb": {
+      "path": "wallpapers/eight-lights/preview/thumb-day.webp",
+      "bytes": 10378,
+      "sha256": "ea0db0120b69d5cdd1c6a48abb4e7bfbff6fd312e184b5e303694efc98d3d543",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/eight-lights/live.json",
@@ -11894,6 +15632,26 @@
     }
    },
    "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/rangoli/live-day.json",
+      "bytes": 222509,
+      "sha256": "664f8a94581f76428467c2aef861c873b66b58abe4a2f3df6775c9dd6fc6994f"
+     },
+     "thumb": {
+      "path": "wallpapers/rangoli/preview/thumb-day.webp",
+      "bytes": 16016,
+      "sha256": "69c12d186e10b043207c42c35e5a1f14bca14ccd66bdb56608dcb0f2e25693ba",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
    "files": {
     "live": {
      "path": "wallpapers/rangoli/live.json",

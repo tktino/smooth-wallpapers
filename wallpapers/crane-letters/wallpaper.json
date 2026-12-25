@@ -1,0 +1,18 @@
+{
+  "id": "crane-letters",
+  "name": "Letters by Paper Crane",
+  "kind": "live",
+  "category": "magic",
+  "order": 8,
+  "about": "Fold it, whisper the name, let it go.",
+  "added": "2026-12-25",
+  "tags": [
+    "magic",
+    "letters",
+    "origami",
+    "window"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "star-room",
+  "name": "The Star Room",
+  "kind": "live",
+  "category": "magic",
+  "order": 3,
+  "about": "Up here the lessons start when the stars come out.",
+  "added": "2026-12-25",
+  "tags": [
+    "magic",
+    "stars",
+    "telescope",
+    "planets"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

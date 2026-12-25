@@ -12,5 +12,7 @@
     "planet"
   ],
   "by": "Smooth Launcher",
-  "license": "LicenseRef-Smooth-Wallpapers"
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night",
+  "one light": true
 }

@@ -97,8 +97,8 @@ H, W = mask.shape
 flat = np.array([int(WALL[i:i + 2], 16) / 255 for i in (1, 3, 5)])
 k = np.clip((np.arange(H) + 0.5) / 18, 0, 1)[:, None, None]
 pic = pic * k + flat * (1 - k)
-# ---- the dancer: the stone from all sides, 22 pictures for one turn, and what the mirror sees of it
-N, BIG = 22, 1.0
+# ---- the dancer: the stone from all sides, 20 pictures for one turn, and what the mirror sees of it
+N, BIG = 20, 1.0
 dance = []
 for i in range(N):
     th = 360 * i / N
@@ -121,7 +121,7 @@ for i in range(0, N, 2):                                         # in the mirror
     n_ = m[::1, ::-1]
     p2 = q[::2, ::2] * 0.42 + np.array([0.22, 0.17, 0.24])
     ghost.append((p2, n_[::2, ::2]))
-mirror = film(sheet, ghost, FINE_ * 1.45, EVERY, 0.45, shot.at, (round(rx, 1), round(ry, 1)), (0.5, 0.5), dither=0.03)
+mirror = film(sheet, ghost, FINE_ * 1.9, EVERY, 0.45, shot.at, (round(rx, 1), round(ry, 1)), (0.5, 0.5), dither=0.03)
 # ---- its colors go around: over the velvet, the wood and the cloth
 fan = []
 for i, c in enumerate(("#FF3A4C", "#FF8420", "#FFE02A", "#2FDB62", "#1FC6FF", "#2C66FF", "#9C3CFF")):

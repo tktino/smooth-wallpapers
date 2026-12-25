@@ -1,0 +1,17 @@
+{
+  "id": "living-cafe",
+  "name": "Corner Cafe",
+  "kind": "live",
+  "category": "living",
+  "about": "The little cafe on the corner opens in any weather.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-25",
+  "tags": [
+    "weather",
+    "seasons",
+    "city"
+  ],
+  "order": 5,
+  "one light": true
+}

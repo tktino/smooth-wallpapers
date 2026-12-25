@@ -6,7 +6,7 @@ from paint import *
 from prism import *
 
 L = 8
-CELL, AT, K = 2.4, (0.5, 0.62), 58.0
+CELL, AT, K = 2.45, (0.5, 0.62), 56.5
 POOL = -0.98                                                     # the water, in stones below the middle
 P = Plate(104, 47, 63, K)
 u, v = P.u, P.v
@@ -21,7 +21,7 @@ def paint_(d, cy=0.0, swirl=0.0):
     c = mix(np.broadcast_to(rgb("#39415F"), (*u.shape, 3)), rainbow(k), step(0.03, 0.24, r))
     # light runs through it like through water
     c = c * (0.86 + 0.34 * np.sin(u * 9 + 3 * np.sin(v * 6 + swirl * 0.1)) * 0.5 + 0.17)[..., None]
-    return P.look(glassy(d, c, P.px, 0.02), d)
+    return P.look(glassy(d, c, P.px, 0.02), np.maximum(d, POOL - v))
 
 
 pics = [P.look(glass(u, v), tri(u, v))]
@@ -36,28 +36,41 @@ for i in range(12):
     tail = np.maximum(np.abs(u) - 0.10 * np.clip(1 - (v - cy - 0.3) / 0.45, 0, 1), np.maximum(v - cy - 0.75, cy - v))
     soft = tri(u, v - cy * 0.94, 0.05 + 0.10 * m) + 0.03 * np.sin(u * 7 + t * 8) * m * (1 - m) * 3
     d = soft * (1 - m) + join(ball_, tail, 0.07) * m
-    pics.append(paint_(np.maximum(d, wet), cy, t * 20))
-# ---- the splash: a crown that opens, with drops from its points: 12 pictures
+    pics.append(paint_(d, cy, t * 20))
+# ---- the splash: a thin bowl of water opens, its rim breaks into fingers, and beads fly off them: 12 pictures
 for i in range(12):
-    t = (i + 0.6) / 12
-    wide, tall = 0.26 + 0.56 * t ** 0.7, 0.95 * math.sin(math.pi * min(1, t * 1.02) ** 0.62)
-    lean = 0.10 + 0.26 * t
-    d = None
-    for j in range(9):
-        a = (j - 4) / 4
-        fx = math.sin(a * 1.45) * wide
-        long = tall * (0.62 + 0.38 * float(chance(j, 3.0))) * (0.78 + 0.22 * abs(a))
-        s = np.clip((v - POOL) / max(long, 0.05), 0, 1)
-        x = u - fx - math.sin(a * 1.45) * lean * s ** 1.6 * tall
-        e = np.maximum(np.abs(x) - (0.115 * (1 - s) ** 0.8 + 0.030), v - POOL - long) * 0.8
-        d = e if d is None else join(d, e, 0.035)
-        r = 0.052 * (0.7 + 0.6 * float(chance(j, 6.0)))
-        h = 1.55 * t * (0.8 + 0.5 * float(chance(j, 8.0))) - 1.62 * t * t
-        if h > 0.03:
-            d = np.minimum(d, drop(u - fx * (1 + 1.05 * t), v - POOL - h, r))
-    hump = v - POOL - 0.10 * tall * np.exp(-((np.abs(u) - wide) / 0.12) ** 2)
-    d = np.minimum(d, np.maximum(hump, np.abs(u) - 1.0))
-    pics.append(paint_(np.maximum(d, wet), POOL + 0.45, 30 + t * 20))
+    t = (i + 0.7) / 12
+    R, H = 0.26 + 0.44 * t ** 0.6, 0.62 * math.sin(math.pi * min(1, t) ** 0.70)
+    deep, foot = 0.24 * R + 0.02, 0.22 + 0.34 * t ** 0.7          # how round the rim looks from here, and where the wall stands
+    s = np.clip((v - POOL) / max(H, 0.03), 0, 1)
+    side = np.abs(u) - (foot + (R - foot) * s ** 1.7)
+    arc = deep * np.sqrt(np.clip(1 - (u / R) ** 2, 0, 1))
+    wave = 0.022 * np.sin(np.arcsin(np.clip(u / R, -1, 1)) * 9 + 1)
+    front = np.maximum(side, v - (POOL + H - arc + wave)) * 0.8
+    hole = (np.hypot(u / R, (v - POOL - H) / deep) - 1) * deep * 0.9
+    d = np.minimum(front, hole)
+    beads = None
+    for j in range(13):
+        g = 6.28319 * (j + 0.35 * float(chance(j, 2.0))) / 13
+        cx, sy = math.cos(g), math.sin(g)
+        x0, y0 = R * cx, POOL + H + deep * sy
+        long = (0.10 + 0.13 * float(chance(j, 3.0))) * math.sin(math.pi * min(1, t * 1.05)) * (1.15 if sy < 0 else 0.85)
+        x1, y1 = x0 + long * cx * 0.75, y0 + long
+        f = stick(u, v, 0 * u, (x0, y0 - 0.02, 0), (x1, y1, 0), 0.040, 0.018)
+        f = np.minimum(f, drop(u - x1, v - y1, 0.032 + 0.016 * float(chance(j, 4.0))))
+        d = join(d, f, 0.022)
+        fly = t - 0.22 - 0.22 * float(chance(j, 5.0))
+        if fly > 0 and j % 4:
+            h = 1.75 * fly - 2.5 * fly * fly
+            q = drop(u - x1 - cx * fly * 0.42, v - y1 - h * (0.7 + 0.5 * float(chance(j, 6.0))), 0.030 + 0.026 * float(chance(j, 7.0)))
+            beads = q if beads is None else np.minimum(beads, q)
+    d = np.where(hole < 0, np.minimum(d, hole), d)
+    if beads is not None:
+        d = np.minimum(d, beads)
+    pic_, mask_ = paint_(d, POOL + 0.35, 30 + t * 20)
+    dark = P.share((hole < -0.012) & (front > 0))[..., None]      # we look into the bowl: its far wall is in the shade
+    lip = P.share((np.abs(front) < 0.016) & (np.abs(u) < R))[..., None]
+    pics.append((pic_ * (1 - 0.48 * dark) * (1 - 0.7 * lip) + 0.7 * lip, mask_))
 # ---- a jet comes up from the middle and carries a drop: 9 pictures
 for i in range(9):
     t = (i + 1) / 9
@@ -68,7 +81,7 @@ for i in range(9):
     column = np.maximum(np.abs(u) - neck - foot - 0.02 * np.sin(v * 16 + t * 9) * (1 - t), v - top) * 0.85
     pull = 1 + 0.18 * (1 - t)
     d = join(column, drop(u * pull, (v - top + 0.02) / pull, r), 0.05) if t < 0.93 else np.minimum(drop(u, v - top, r), drop(u, v - POOL - 0.30, 0.05))
-    pics.append(paint_(np.maximum(d, wet), top, 20 * (1 - t)))
+    pics.append(paint_(d, top, 20 * (1 - t)))
 # ---- the drop remembers what it was, and shakes: 8 pictures
 for i in range(8):
     t = (i + 1) / 9

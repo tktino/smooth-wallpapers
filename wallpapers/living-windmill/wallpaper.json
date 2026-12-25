@@ -1,0 +1,17 @@
+{
+  "id": "living-windmill",
+  "name": "Windmill Fields",
+  "kind": "live",
+  "category": "living",
+  "about": "Tulips, wheat, stubble and snow around a mill that keeps turning.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-25",
+  "tags": [
+    "weather",
+    "seasons",
+    "windmill"
+  ],
+  "order": 3,
+  "one light": true
+}

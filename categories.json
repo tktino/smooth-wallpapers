@@ -1,5 +1,10 @@
 [
   {
+    "id": "living",
+    "name": "Living world",
+    "about": "Places that follow your season, your time of day and your weather"
+  },
+  {
     "id": "prism",
     "name": "Prism",
     "about": "One stone of glass, and every color inside it"
@@ -8,6 +13,11 @@
     "id": "socks-and-tiny",
     "name": "Socks and Tiny",
     "about": "Two cats, one home: Socks is up to something, and Tiny sees everything"
+  },
+  {
+    "id": "magic",
+    "name": "Cozy magic",
+    "about": "Candles, potions and restless books in a school that is in no book"
   },
   {
     "id": "retro-games",

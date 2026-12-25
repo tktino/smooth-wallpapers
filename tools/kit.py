@@ -178,6 +178,8 @@ def move(what, every, *keys, phase=0.0, ease="smooth"):
 def along(every, spot, steps=48, phase=0.0, turn=True):
     """Moves along any closed line. spot(0..1) gives x, y; turned to where it is going."""
     p = [spot(i / steps) for i in range(steps + 1)]
+    if math.dist(p[0][:2], p[-1][:2]) < 0.01:                     # closed: the same number, not one that is rounded another way
+        p[-1] = p[0]
     out = [move("x", every, *[q[0] for q in p], phase=phase, ease="line"), move("y", every, *[q[1] for q in p], phase=phase, ease="line")]
     if turn:
         out.append(move("turn", every, *headings(p), phase=phase, ease="line"))
@@ -401,6 +403,18 @@ def hush(color, to=0.28, soft=0.14, much=0.96, bands=9):
     return [path(rect(-2000, -1500, 4000, 1500), color, 0.0, (0.5, round(to - soft * i / (bands - 1), 4)), alpha=round(1 - (1 - c[i + 1]) / (1 - c[i]), 3)) for i in range(bands)]
 
 
+CHANCE = re.compile(r"A[A-Z0-9]{19}")
+
+
+def spell(l):
+    """Rows of dots can look like an access key by chance, and GitHub refuses those. Then the color A gets another letter; the picture stays the same."""
+    if l.get("kind") != "pixels" or not any(CHANCE.search(r) for r in l["rows"]):
+        return l
+    used = set(l["colors"]) | set("".join(l["rows"]))
+    new = next((chr(c) for c in [*range(97, 123), *range(33, 127), *range(161, 383)] if chr(c) not in used and chr(c) not in '"\\. '), None)
+    return {**l, "rows": [r.replace("A", new) for r in l["rows"]], "colors": {new if k == "A" else k: v for k, v in l["colors"].items()}}
+
+
 def write(file, layers, ground, places, loop, fps=30, clock=1.0, still=0.0, calm=None):
     """The clock stands before everything (1.0), so that nothing can cover the time. calm: the arguments of hush()."""
     if MOOD:
@@ -408,7 +422,7 @@ def write(file, layers, ground, places, loop, fps=30, clock=1.0, still=0.0, calm
         if MOOD == "night" and not any(l.get("_glow") == "star" for l in layers) and not OWN & set(ground):
             layers = stars(110, 8, 0.6) + layers
         calm = (hue(calm[0]), *calm[1:]) if calm else calm
-    layers = [{k: v for k, v in l.items() if k[0] != "_"} for l in looped(layers, loop)]
+    layers = [spell({k: v for k, v in l.items() if k[0] != "_"}) for l in looped(layers, loop)]
     layers += hush(*calm, bands=max(2, min(9, 64 - len(layers)))) if calm else []
     o = {"format": 1, "loop": loop, "fps": fps, "clock": clock, "still": still % loop, "ground": {"colors": ground, "at": places}, "layers": layers}
     text = json.dumps(o, separators=(",", ":")) + "\n"

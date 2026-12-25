@@ -126,6 +126,8 @@ seas = rough(x * 1.8 + 4, y * 1.8 + 2, 1.0)
 c = rgb("#FFF6DC") * (lit * 1.6)[..., None] + rgb("#5A4C90") * (0.75 + 0.4 * seas)[..., None] * (1 - lit)[..., None]
 part = lambda v: v.reshape(n_, 3, n_, 3, -1).mean((1, 3))
 pm, cm = np.clip(part(c), 0, 1) ** (1 / 2.2), part((r < 0.985)[..., None])[..., 0] > 0.5
+if MOOD == "day":                                                # by day one sees only the lit side
+    cm &= part(lit[..., None])[..., 0] > 0.25
 ms = Sheet([(pm, cm)], 24, keep=("#FFF8E4",))
 MX, MY = -34, -272
 moon = pixels(ms.rows(pm, cm, 0.03), ms.ink, shot.cell * 0.9, 0.2, shot.at, (MX, MY))

@@ -1,0 +1,18 @@
+{
+  "id": "treetop-school",
+  "name": "Treetop School",
+  "kind": "live",
+  "category": "magic",
+  "order": 7,
+  "about": "Classrooms grow here, one branch at a time.",
+  "added": "2026-12-25",
+  "tags": [
+    "magic",
+    "tree",
+    "school",
+    "lanterns"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

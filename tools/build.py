@@ -10,6 +10,7 @@ from concurrent.futures import ProcessPoolExecutor
 from PIL import Image, ImageChops
 import clock
 from smooth_live import Live, outline
+from world import LOOP, PARTS, SEASONS, WEATHERS, together
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 HOME = "https://raw.githubusercontent.com/tktino/smooth-wallpapers/main/"
@@ -186,6 +187,20 @@ def make(d, o, again):
                 save(live.draw(*size, live.still), p, q)
         if old(pre / "motion.webp"):
             motion(live, pre / "motion.webp")
+        if (d / "scenes").exists():
+            p = pre / "seasons.webp"
+            if again or not p.exists() or p.stat().st_mtime < src.stat().st_mtime:
+                show = [("spring", "dawn", "fog"), ("spring", "day", "clear"), ("summer", "day", "storm"), ("summer", "dusk", "clear"), ("autumn", "day", "cloudy"), ("autumn", "dusk", "rain"), ("winter", "day", "snow"), ("winter", "night", "clear")]
+                sheet = Image.new("RGB", (4 * 180 + 3 * 6, 2 * 390 + 6), "#FFFFFF")
+                for i, (season, part, kind) in enumerate(show):
+                    o_ = together(json.loads((d / "scenes" / f"{season}-{part}.json").read_text()), json.loads((ROOT / "weather" / f"{kind}-{part}.json").read_text()))
+                    sheet.paste(Live(o_).draw(180, 390, 7.32).convert("RGB"), (i % 4 * 186, i // 4 * 396))
+                save(sheet, p, 80)
+        for f in versions(d)[1:]:
+            p = pre / f"thumb{f.stem[4:]}.webp"
+            if again or not p.exists() or p.stat().st_mtime < f.stat().st_mtime:
+                other = Live(f)
+                save(other.draw(*THUMB, other.still), p, 78)
     else:
         if o["kind"] == "scene":
             day = next((x for x in o["lights"] if x["at"] == 1), o["lights"][0])
@@ -197,20 +212,47 @@ def make(d, o, again):
                 save(fit(Image.open(d / day[src]), size), p, q)
 
 
-def loops(d):
-    """What is wrong with the loop of one wallpaper. Runs beside others."""
+def versions(d):
+    """The live files of a wallpaper: its own, and the one for the other light if there is one."""
+    return [f for f in (d / "live.json", d / "live-day.json", d / "live-night.json") if f.exists()]
+
+
+def title(f):
+    return f.parent.name + f.stem[4:]
+
+
+def loops(f):
+    """What is wrong with the loop of one live file. Runs beside others."""
     wrong.clear()
-    o = json.loads((d / "live.json").read_text())
-    check_loop(d.name, o)
-    check_ways(d.name, o)
+    o = json.loads(f.read_text())
+    check_loop(title(f), o)
+    check_ways(title(f), o)
     return list(wrong)
 
 
-def quiet(d):
+def situation(job):
+    """A living place in one season, part of the day and weather: its loop and the clock. Runs beside others."""
+    wrong.clear()
+    place, kind = job
+    part = place.stem.split("-")[1]
+    o = together(json.loads(place.read_text()), json.loads((ROOT / "weather" / f"{kind}-{part}.json").read_text()))
+    name = f"{place.parent.parent.name} {place.stem} {kind}"
+    check_live(name, o)
+    check_loop(name, o)
+    check_ways(name, o)
+    return list(wrong) + unquiet(name, clock.look(name, o=o), True)
+
+
+def quiet(f):
     """What stands in the way of the time on the home screen, for every kind of wallpaper. Runs beside others."""
-    r = clock.look(d.name)
-    why = [("front", r["front"] > 0 and (d / "live.json").exists(), "something passes in front of the clock"), ("dim", r["dim"] < 2.5, "it gets too bright behind the clock"), ("busy", r["busy"] > 10, "too many hard edges behind the clock"), ("stir", r["stir"] > 12, "too much moves behind the clock")]
-    return [f"{d.name}: {w} ({k} {r[k]})" for k, bad, w in why if bad]
+    d, live = (f.parent, True) if f.suffix == ".json" else (f, False)
+    r = clock.look(d.name, f.name if live else "live.json")
+    return unquiet(title(f) if live else d.name, r, live)
+
+
+def unquiet(name, r, live):
+    why = [("front", r["front"] > 0 and live, "something passes in front of the clock"), ("dim", r["dim"] < 2.5, "it gets too bright behind the clock"), ("busy", r["busy"] > 10, "too many hard edges behind the clock"), ("stir", r["stir"] > 12, "too much moves behind the clock")]
+    return [f"{name}: {w} ({k} {r[k]})" for k, bad, w in why if bad]
 
 
 # ---- The catalog
@@ -253,6 +295,25 @@ def describe(d, o):
         live = json.loads((d / "live.json").read_text())
         check_live(w, live)
         x["loop"] = live.get("loop")
+        if (d / "scenes").exists():
+            x["living"] = []
+            for season in SEASONS:
+                for part in PARTS:
+                    f = d / "scenes" / f"{season}-{part}.json"
+                    if need(f.exists(), f"{w}: {season} {part} is missing: run its make.py"):
+                        s = json.loads(f.read_text())
+                        need(s["loop"] == LOOP and 0 <= s["sky"] <= len(s["layers"]) <= 38 and len(f.read_bytes()) <= 200 * 1024, f"{w}: {season} {part}: a loop of {LOOP}, 38 layers and 200 KB at most")
+                        x["living"].append({"season": season, "part": part, "scene": entry(f, "live")})
+        more = versions(d)[1:]
+        if more:
+            need(o.get("light") in ("day", "night") and [f.name for f in more] == [f"live-{'night' if o['light'] == 'day' else 'day'}.json"], f"{w}: `light` says which one live.json is, and there is one file for the other. Run tools/moods.py")
+            x["light"] = o.get("light")
+            x["versions"] = []
+            for f in more:
+                other = json.loads(f.read_text())
+                check_live(title(f), other)
+                need(other["loop"] == live["loop"], f"{title(f)}: both lights have the same loop")
+                x["versions"].append({"when": {"light": f.stem[5:]}, "live": entry(f, "live"), "thumb": entry(d / f"preview/thumb{f.stem[4:]}.webp", "thumb")})
         x["preview"]["motion"] = entry(d / "preview/motion.webp", "image")
         x["files"] = {"live": entry(d / "live.json", "live"), "tall": entry(d / "still-tall.webp", "image"), "wide": entry(d / "still-wide.webp", "image")}
     elif o["kind"] == "picture":
@@ -280,7 +341,13 @@ def table(l, up=""):
     for i in range(0, len(l), 4):
         row = l[i:i + 4] + [None] * (4 - len(l[i:i + 4]) if i else 0)
         pic = lambda w: f'<img src="{up}{w["preview"]["motion" if w["kind"] == "live" else "tall"]["path"]}" width="200" alt="{w["name"]}">' if w else ""
-        out += ["| " + " | ".join(f"**{w['name']}**" if w else " " for w in row) + " |", "|" + " :---: |" * len(row), "| " + " | ".join(map(pic, row)) + " |", "| " + " | ".join(w["about"] if w else " " for w in row) + " |", ""]
+        out += ["| " + " | ".join(f"**{w['name']}**" if w else " " for w in row) + " |", "|" + " :---: |" * len(row), "| " + " | ".join(map(pic, row)) + " |", "| " + " | ".join(w["about"] if w else " " for w in row) + " |"]
+        if any(w and w.get("versions") for w in row):              # the other light, small
+            out += ["| " + " | ".join(" ".join(f'<img src="{up}{v["thumb"]["path"]}" width="100" alt="{w["name"]}, {v["when"]["light"]}">' for v in w.get("versions", [])) if w else " " for w in row) + " |"]
+        for w in row:                                            # places that follow the weather: eight of their 96 situations
+            if w and w.get("living"):
+                out += ["", f'**{w["name"]}** in other seasons, hours and weather:', "", f'<img src="{up}wallpapers/{w["id"]}/preview/seasons.webp" width="640" alt="{w["name"]} in eight situations">']
+        out += [""]
     return out
 
 
@@ -307,9 +374,13 @@ def main():
     check, again = "--check" in sys.argv, "--all" in sys.argv
     found = [(f, json.loads(f.read_text())) for f in sorted(ROOT.glob("wallpapers/*/wallpaper.json"))]
     with ProcessPoolExecutor(os.cpu_count() - 1 if (os.cpu_count() or 1) > 4 else 2) as pool:
-        for l in pool.map(loops, [f.parent for f, o in found if o["kind"] == "live"]):
+        for l in pool.map(loops, [v for f, o in found if o["kind"] == "live" for v in versions(f.parent)]):
             wrong.extend(l)
-        for l in pool.map(quiet, [f.parent for f, _ in found]):
+        places = [f.parent / "scenes" for f, _ in found if (f.parent / "scenes").exists()]
+        jobs = [(p / f"{s}-{t}.json", "clear") for p in places for s in SEASONS for t in PARTS] + [(places[0] / f"summer-{t}.json", k) for k in WEATHERS[1:] for t in PARTS if places]
+        for l in pool.map(situation, [j for j in jobs if j[0].exists()]):
+            wrong.extend(l)
+        for l in pool.map(quiet, [v for f, o in found for v in (versions(f.parent) if o["kind"] == "live" else [f.parent])]):
             wrong.extend(l)
     if not check:
         with ProcessPoolExecutor(os.cpu_count() - 1 if (os.cpu_count() or 1) > 4 else 2) as pool:
@@ -317,7 +388,7 @@ def main():
     all_ = [(o.get("order", 100), describe(f.parent, o)) for f, o in found]
     # Newest first. Among those of one day, the order they ask for.
     walls = [x for _, x in sorted(sorted(all_, key=lambda p: (p[0], p[1]["id"])), key=lambda p: p[1]["added"], reverse=True)]
-    text = json.dumps({"format": FORMAT, "home": HOME, "updated": max(x["added"] for x in walls), "categories": CATEGORIES, "wallpapers": walls}, indent=1) + "\n"
+    text = json.dumps({"format": FORMAT, "home": HOME, "updated": max(x["added"] for x in walls), "categories": CATEGORIES, "weather": [{"weather": k, "part": t, "layers": entry(ROOT / "weather" / f"{k}-{t}.json", "live")} for k in WEATHERS for t in PARTS], "wallpapers": walls}, indent=1) + "\n"
     cat, read = ROOT / "catalog.json", ROOT / "README.md"
     start, end = "<!-- gallery: tools/build.py writes this part -->\n", "<!-- end of gallery -->"
     a, _, rest = read.read_text().partition(start)

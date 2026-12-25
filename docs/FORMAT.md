@@ -10,6 +10,7 @@ What Smooth Launcher and this repository have agreed on. `tools/build.py` writes
 | `home` | What every `path` is added to. For people and other tools: the launcher has this address built in and does not follow another. |
 | `updated` | The day the newest wallpaper was added |
 | `categories` | `id`, `name` and `about` of each, in the order they are shown |
+| `weather` | Layers for six kinds of weather, for the places that follow it. See [LIVING.md](LIVING.md). |
 | `wallpapers` | Newest first |
 
 One wallpaper:
@@ -27,6 +28,8 @@ One wallpaper:
 | `files` | The wallpaper itself: `live`, `tall`, `wide`, `depthTall`, `depthWide` |
 | `lights` | Only scenes: the pictures by time of day, `at` 0 first light, 1 day, 2 evening, 3 night |
 | `loop` | Only live ones: how many seconds one round takes |
+| `light`, `versions` | The light of `live` (`day` or `night`), and the same picture in the other one. See [LIVING.md](LIVING.md). |
+| `living` | A place with 16 pictures, for every season and part of the day. See [LIVING.md](LIVING.md). |
 | `peak` | Only scenes: where the top of the subject is, as a share of width and height, in `tall` and `wide` |
 
 A file is `{"path", "bytes", "sha256"}`, and `w` and `h` for a picture.

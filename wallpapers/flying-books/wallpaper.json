@@ -1,0 +1,18 @@
+{
+  "id": "flying-books",
+  "name": "The Restless Library",
+  "kind": "live",
+  "category": "magic",
+  "order": 5,
+  "about": "At night the books stretch their pages and fly a little.",
+  "added": "2026-12-25",
+  "tags": [
+    "magic",
+    "books",
+    "library",
+    "cozy"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "hat-kitten",
+  "name": "Kitten in the Big Hat",
+  "kind": "live",
+  "category": "magic",
+  "order": 1,
+  "about": "The hat is a little too big. The kitten is just right.",
+  "added": "2026-12-25",
+  "tags": [
+    "magic",
+    "cat",
+    "cute",
+    "books"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}
