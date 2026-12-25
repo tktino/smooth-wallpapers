@@ -1381,7 +1381,7 @@
    "name": "Palm Sunday",
    "kind": "live",
    "category": "christian",
-   "about": "Green palms at a city gate in the sun.",
+   "about": "Green palm branches on the road, and the city gate stands open.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -1391,59 +1391,59 @@
    ],
    "needs": 1,
    "colors": [
-    "#E8E8C5",
-    "#AADBE3",
-    "#D5BD89",
-    "#5B8249"
+    "#B6A37E",
+    "#686C40",
+    "#4F8EC7",
+    "#74AAD7"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/palm-sunday/preview/thumb.webp",
-     "bytes": 10360,
-     "sha256": "180c7275c7c5965e1d65b357265788841b67fa89f5eba566f2ecfc952fcb36bd",
+     "bytes": 10082,
+     "sha256": "8b7afc744fc3e4966b5f1ea54a86838e21f3c4676dc30b4267d3641cc8efdc27",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/palm-sunday/preview/tall.webp",
-     "bytes": 38824,
-     "sha256": "02d2cabf6ac912be762ad681ea08e630a1a06bde46d14defe95ef2ee8f592197",
+     "bytes": 41988,
+     "sha256": "114a83a96ae27e457bc81dec0e0b6b9de58c892ba6ccca23d899c979f7a6b5f3",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/palm-sunday/preview/wide.webp",
-     "bytes": 42334,
-     "sha256": "12adf0465254504eca2f1c11cf5204db4f09311d077903dfd649c839982d3a19",
+     "bytes": 47244,
+     "sha256": "14afe35a76b619d63fb734c40d2524c14f970040dcfab4c653fb23241abf86cf",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/palm-sunday/preview/motion.webp",
-     "bytes": 750828,
-     "sha256": "3bce4357bfeda049c7ddcc83946c42c5207dac61d4343dbc8c479a62fa35f0ba",
+     "bytes": 472808,
+     "sha256": "eb7c07cdaed1cd09fe0c99d99db9ac54f3265aa41adc8a637216d842b4c6e0d0",
      "w": 216,
      "h": 468
     }
    },
-   "loop": 12,
+   "loop": 24,
    "files": {
     "live": {
      "path": "wallpapers/palm-sunday/live.json",
-     "bytes": 43817,
-     "sha256": "a5a783e1ea26ff36f5e4e286db7f42d1515d70ae74b96a53881b2dd0a0ccf6e0"
+     "bytes": 199882,
+     "sha256": "ae76faa842caae55ad3bb8bb8b7d4d0931bd0dc6b28ec89abbeb4bb31b87caba"
     },
     "tall": {
      "path": "wallpapers/palm-sunday/still-tall.webp",
-     "bytes": 185334,
-     "sha256": "eee8fb9c2bc97dcbfdc2152b6a3330c1eb2da24a61afc728f17a590c021eff19",
+     "bytes": 231988,
+     "sha256": "eb7d62ad3a60f32b2da4117e981c79f9f9709f753efea4d35b5bd5f7a14b448d",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/palm-sunday/still-wide.webp",
-     "bytes": 213716,
-     "sha256": "1d62d0509f06717fb42f9d22ac9733156e75da2e52445865beac784df4504f22",
+     "bytes": 298016,
+     "sha256": "8a4636a86c7b24e881fb2d8282c01c54ca4d620603ea4e9d0c1323132d01ff54",
      "w": 2560,
      "h": 1600
     }
@@ -1465,59 +1465,59 @@
    ],
    "needs": 1,
    "colors": [
-    "#291C2E",
-    "#533C54",
-    "#915E68",
-    "#CC8B7B"
+    "#2C1F34",
+    "#42304E",
+    "#714C66",
+    "#B77E7F"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/good-friday/preview/thumb.webp",
-     "bytes": 2888,
-     "sha256": "e8fd01a1ff7189a0699d1691c5afa8e933596426ccb944ba9b80b3a74c26dbb7",
+     "bytes": 7988,
+     "sha256": "5f77b08e73d60d1005ae5128006b53c446f8a19aaf9f15bb2da12e5e0cd5f066",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/good-friday/preview/tall.webp",
-     "bytes": 9080,
-     "sha256": "f794e5dfee445f5152cf572c32c463e79dccc43161495e4cf0bd2c8392fde141",
+     "bytes": 32950,
+     "sha256": "9b04ea6336e8e6f8d221d1e691b06687cf2eb1a8572448b467eaf10fc2164383",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/good-friday/preview/wide.webp",
-     "bytes": 9816,
-     "sha256": "22ae462574b5d3e3d74f324cf0c8de7b1411c11137e5d2a5672984cec66dd0df",
+     "bytes": 39696,
+     "sha256": "95c9ec93913f421cc0361d86b46a74821ae0505200528cede48f3af399f7b527",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/good-friday/preview/motion.webp",
-     "bytes": 463920,
-     "sha256": "adb593dbe7957de99bf133c8356606faa4c14fc4b669f5246d8f37343f2dee00",
+     "bytes": 618284,
+     "sha256": "dc0686750cb7ac5fe6ca49b58dafa2b6387df049fc3787f77374a12b304ebee6",
      "w": 216,
      "h": 468
     }
    },
-   "loop": 48,
+   "loop": 24,
    "files": {
     "live": {
      "path": "wallpapers/good-friday/live.json",
-     "bytes": 11105,
-     "sha256": "2a7d4f76c4f40e5fb333a30d79098f458c1221d33739b81bd39b0ce0180bd503"
+     "bytes": 231812,
+     "sha256": "d547e47d738e8e7b0286e2609292d9c7fc6b758a5e23c7417a3585465c9b09ed"
     },
     "tall": {
      "path": "wallpapers/good-friday/still-tall.webp",
-     "bytes": 42358,
-     "sha256": "03257e0bbf7a5ec8de7f538bf17beeb64f00b32a29908ad1c13e1efdc4726b4f",
+     "bytes": 180770,
+     "sha256": "d24f373ed852554891b6a26b08a8917848e234ce0cdfe38b3438f30bc0efaccb",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/good-friday/still-wide.webp",
-     "bytes": 50248,
-     "sha256": "be407992b505f06f965e71828ff411e7a53eaab4a91b786d8cb880f6f1fc91e9",
+     "bytes": 229918,
+     "sha256": "920d2dc8a1811b768d45c99189614ce40310af45e8e2b5faadf49fa910e4c59e",
      "w": 2560,
      "h": 1600
     }
@@ -1528,7 +1528,7 @@
    "name": "Pentecost",
    "kind": "live",
    "category": "christian",
-   "about": "A white dove and tongues of fire, in colored glass.",
+   "about": "A white dove and tongues of fire in colored glass, over a quiet chapel.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -1539,37 +1539,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#7D2330",
-    "#C34743",
-    "#E19053",
-    "#F8E7CA"
+    "#3D1C34",
+    "#744343",
+    "#BA907B",
+    "#9C5A53"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/pentecost-dove/preview/thumb.webp",
-     "bytes": 13152,
-     "sha256": "0bde4010de50bf3fda3da1553bc60d452f86aa4e8ad4b9f7db148566fecc7108",
+     "bytes": 11462,
+     "sha256": "e309a1659a32b2041a9e87d86fbffa12f5c67533b25df0a6d0099ccb67b9175f",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/pentecost-dove/preview/tall.webp",
-     "bytes": 45742,
-     "sha256": "32b79a50b418269c16ac89cdc6130ff5607b5ea6e5bcd263af52f49ef86ec24b",
+     "bytes": 50986,
+     "sha256": "e3b9d5011a080745d327f365622df1872fd33d0633f61a507a3a2ed6570826ed",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/pentecost-dove/preview/wide.webp",
-     "bytes": 36706,
-     "sha256": "7b909d779a6e823a0fbce8a730458792c4c737c948b4f53024becc0ed4382d4b",
+     "bytes": 46838,
+     "sha256": "616e9cf982853c71d319a78d0c25d1ce22be9e6499619ac4ee3ad43aeec508d8",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/pentecost-dove/preview/motion.webp",
-     "bytes": 1358610,
-     "sha256": "d05eac9df2905b0cae55d64710284a4902a0ae8f4e800082a194184533b35cb7",
+     "bytes": 510204,
+     "sha256": "9a6650022857096f7aa2a4cd5ec9ae776f90f4bb12749ceb1ba52d40652291c7",
      "w": 216,
      "h": 468
     }
@@ -1578,20 +1578,20 @@
    "files": {
     "live": {
      "path": "wallpapers/pentecost-dove/live.json",
-     "bytes": 38086,
-     "sha256": "531822260e217a6ddcb988bc27c74f13c7e0762b7e09304a612f8fa977cd723a"
+     "bytes": 218513,
+     "sha256": "f0504bc75e0e868759e52a2371765ae6e6d520ddf2ecf0a0c5ba832f01746d26"
     },
     "tall": {
      "path": "wallpapers/pentecost-dove/still-tall.webp",
-     "bytes": 218974,
-     "sha256": "431917c4d3200385f039112a9bab2a8e8f6f6403d0b529e6a640a88888967b4b",
+     "bytes": 282568,
+     "sha256": "930e6fc44700293b23643590e9927ab030afd0cacc9583c710cee35c02a47f42",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/pentecost-dove/still-wide.webp",
-     "bytes": 190128,
-     "sha256": "8de2e9d1f948afeb20ebb8150aab4699a156325265c94e5ff724a9305e3917f7",
+     "bytes": 300724,
+     "sha256": "418f74eb610ca9d37ef543ffbadc9658270421a42aefa02fa82394a823116724",
      "w": 2560,
      "h": 1600
     }
@@ -1677,7 +1677,7 @@
    "name": "Timkat",
    "kind": "live",
    "category": "christian",
-   "about": "Bright umbrellas by the water for the Ethiopian Epiphany.",
+   "about": "Gold-fringed umbrellas and tall crosses by the stone bath, for the Ethiopian Epiphany.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -1688,37 +1688,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#A9AC6D",
-    "#C2E2E3",
-    "#84BDDF",
-    "#568CB6"
+    "#5195CF",
+    "#7E735F",
+    "#4F4438",
+    "#A89D86"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/timkat/preview/thumb.webp",
-     "bytes": 6678,
-     "sha256": "6125a182577067dd700b1dff6782fb0e6058c4a6b7c5cd4a6514a385ea149aa5",
+     "bytes": 11128,
+     "sha256": "34fcd88ad044cdda7fc92404146419b90cb8468efd5c6c765dfd02047dcbeb99",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/timkat/preview/tall.webp",
-     "bytes": 21572,
-     "sha256": "199de6c12d6936ee6ab512405e1b7ef927eb225b5675574288751eb7256449e7",
+     "bytes": 44890,
+     "sha256": "471a622339d2bcb1a69e228a89d41174b0215d8fede8cff7916677c55a6c3678",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/timkat/preview/wide.webp",
-     "bytes": 21802,
-     "sha256": "35327cc3c99c15843a1d0331efbd76efeca571815a38c928a43397373e8804bc",
+     "bytes": 62116,
+     "sha256": "447418825ee4f36bafa0230d20ce7e6e309d5c67c56544dc45cf96f3f78e39c8",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/timkat/preview/motion.webp",
-     "bytes": 883930,
-     "sha256": "f6155a5aa9aef4c2dd679f73da073c0e3fe77f76ae5a28dbd77fe6a7b9b73c7e",
+     "bytes": 402490,
+     "sha256": "846816be4149f1cb94d73258e066d4e79dbb49355205c33785bce81e904a1006",
      "w": 216,
      "h": 468
     }
@@ -1727,20 +1727,20 @@
    "files": {
     "live": {
      "path": "wallpapers/timkat/live.json",
-     "bytes": 23356,
-     "sha256": "4248d310c684951bb814a9b64424e47ee495500b3e7973b4edad839e7e85f297"
+     "bytes": 191247,
+     "sha256": "ad63e07cf202a0ebd1cc57e15f74ce5c711000fbc74e98c7bb7b28b4132b6592"
     },
     "tall": {
      "path": "wallpapers/timkat/still-tall.webp",
-     "bytes": 94026,
-     "sha256": "1f7b963750cb58220d1874f54737b10b39c321ed5efae3346289f46e70919b9e",
+     "bytes": 238888,
+     "sha256": "c4c3c3a7517ae9a08c06d01822ffa5f0e9017e50bf46c0982f0ca795aebf513e",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/timkat/still-wide.webp",
-     "bytes": 105118,
-     "sha256": "c1aa4f9779f64063b390412b472f884fb18081194d824f2e9bf1a25515c94312",
+     "bytes": 310682,
+     "sha256": "593d1e7d8e0d4fb390e43294ccc096197f95d22076f488f061fafc477fa89290",
      "w": 2560,
      "h": 1600
     }
@@ -2049,7 +2049,7 @@
    "name": "First Crescent",
    "kind": "live",
    "category": "muslim",
-   "about": "The first thin moon of the Islamic new year.",
+   "about": "The first thin moon of the Islamic new year, over the road to the oasis.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -2061,59 +2061,59 @@
    ],
    "needs": 1,
    "colors": [
-    "#704C76",
-    "#1F1942",
-    "#C7866C",
-    "#433465"
+    "#80484C",
+    "#241E3A",
+    "#2A2969",
+    "#694D83"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/first-crescent/preview/thumb.webp",
-     "bytes": 5638,
-     "sha256": "0d616760725b345ba0dd4bcf929140de6f0d7d56d032ffa471d13b4dbd454b10",
+     "bytes": 6938,
+     "sha256": "9bb6203be7594b0dd38fba32be9b3a2fcfa63edb797bd2a16a8f7ce95bae7455",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/first-crescent/preview/tall.webp",
-     "bytes": 16312,
-     "sha256": "ff5ba1ba19560fdeee0c3766b5b05206b088f0064dedc57704ae4a9f3baa9910",
+     "bytes": 26472,
+     "sha256": "0fb0ec8e762078efccd7bdf9d2bf242359ff8a90b57840fd69b88ee0756ed28a",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/first-crescent/preview/wide.webp",
-     "bytes": 13596,
-     "sha256": "2a1103ed5002e0a70fe4542a5b9841177f2fba717e4e7a1392ffcf3a451df744",
+     "bytes": 28292,
+     "sha256": "75c97381d6e2f00e373befc16a7d6e58ae1a0d9f543ae9961d36de178e28edd4",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/first-crescent/preview/motion.webp",
-     "bytes": 918570,
-     "sha256": "f4afd1546ec668dcbe9e6a7fb034aa7a7276bc1ed4992b4e4a376546b088f3bb",
+     "bytes": 484028,
+     "sha256": "8b109d793163dd999a582cd7b6eff3f875957ca5b162de216d037190dd57f723",
      "w": 216,
      "h": 468
     }
    },
-   "loop": 48,
+   "loop": 24,
    "files": {
     "live": {
      "path": "wallpapers/first-crescent/live.json",
-     "bytes": 10282,
-     "sha256": "9f458d1e7306b396b4a543f0bddb4fc894f70bba86851e27189059796685dfc7"
+     "bytes": 190674,
+     "sha256": "62471f2027a62a8656c2e3d1eb5d8c4ce22c942737ec5ca49c4175c8b0a3dfcc"
     },
     "tall": {
      "path": "wallpapers/first-crescent/still-tall.webp",
-     "bytes": 74990,
-     "sha256": "a234f4a6d60cce665f3574ca8a029a1f81082e332997ac5ec79182d078b9b0af",
+     "bytes": 181934,
+     "sha256": "7957a4b6d4de43a0b0606c2cff95b33c3d5943ba61082cdf195381ef8eb34934",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/first-crescent/still-wide.webp",
-     "bytes": 66784,
-     "sha256": "25c2c9ada04934cffa9f64bd259c3555b1744512228ed34749320c6ea16c78db",
+     "bytes": 212956,
+     "sha256": "6948e23dda76ad9a782888a3282d53e22b132cc8424bbc3b941c1d9c89d75636",
      "w": 2560,
      "h": 1600
     }
@@ -2346,7 +2346,7 @@
    "name": "Yom Kippur",
    "kind": "live",
    "category": "jewish",
-   "about": "The gates, still open at the last light.",
+   "about": "Neilah: the ark stands open, all in white, until the last light.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -2357,59 +2357,59 @@
    ],
    "needs": 1,
    "colors": [
-    "#FDFBF7",
-    "#EEDFD1",
-    "#BCC3DC",
-    "#CFAC72"
+    "#302550",
+    "#CFB095",
+    "#7B4B32",
+    "#B68A5D"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/yom-kippur/preview/thumb.webp",
-     "bytes": 2850,
-     "sha256": "3d44c2887a722f6d0e9feaf5e09d3de0c8f28fdf849b49fe6d6e538af947fcb3",
+     "bytes": 10208,
+     "sha256": "b0e447cf9302ebe02ac92e8906d89bb4e5d7aa9ca763f6e724fdddee3985fe1a",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/yom-kippur/preview/tall.webp",
-     "bytes": 9098,
-     "sha256": "ac3ce755281f3e0840a1534e1859dce23bb28afb27663ea7d065f5b71011dd13",
+     "bytes": 42990,
+     "sha256": "a238dcf65bb55f6f0d53c0efa384fb10911c14200b5549cc91adf6281c111e46",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/yom-kippur/preview/wide.webp",
-     "bytes": 6614,
-     "sha256": "350fe352f83bc3d8f72b73d3daeda269bee225967c1a00b067a4dc476cc715b6",
+     "bytes": 47064,
+     "sha256": "1fdde9839c845e3e04678f59536842e4860f3e879d326066a6014144afb2cb3c",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/yom-kippur/preview/motion.webp",
-     "bytes": 656994,
-     "sha256": "1cb2d02be240de1a6ba253e380ab4e226b71c81e5d9dc070a58a60d99da83105",
+     "bytes": 315632,
+     "sha256": "d2b3dcf4a091363633162bc90d109cda7dc963e747078bdbbe21b487d4c6ddf2",
      "w": 216,
      "h": 468
     }
    },
-   "loop": 48,
+   "loop": 24,
    "files": {
     "live": {
      "path": "wallpapers/yom-kippur/live.json",
-     "bytes": 16697,
-     "sha256": "33d8fa2ec8bc93b68af10bf4c70d061cb26888a3db16aa28647aadf58fb9fa16"
+     "bytes": 201329,
+     "sha256": "53d98978ff30d002159387ceb6da07f002b8fdf10b4178aff7c1f7c77c86c744"
     },
     "tall": {
      "path": "wallpapers/yom-kippur/still-tall.webp",
-     "bytes": 41138,
-     "sha256": "b06e12a399a4ade3618ff053137cdee4eda2b7fa0253f4340cd9202bfd26e94a",
+     "bytes": 247242,
+     "sha256": "4940cd096ce450288320a64b1785dae1192ba2548877a1cd98edb87dce078a26",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/yom-kippur/still-wide.webp",
-     "bytes": 35054,
-     "sha256": "6e1aac0dbf576dc2cc2bca9dabcb58178bc9e266f7d2cc1a151974dc6b9a555e",
+     "bytes": 296964,
+     "sha256": "3979aa9d6861234f04d1b4a74ebbf6db6f5c23eecf1d132a5e62ec5aad18d58a",
      "w": 2560,
      "h": 1600
     }
@@ -9958,7 +9958,7 @@
    "name": "Under the Tree",
    "kind": "live",
    "category": "christian",
-   "about": "Lights, presents, and a toy train that goes around and around.",
+   "about": "Lights, presents, and a toy train that comes around again and again.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-24",
@@ -9969,59 +9969,59 @@
    ],
    "needs": 1,
    "colors": [
-    "#23395D",
-    "#456168",
-    "#7F483A",
-    "#D2836B"
+    "#1F2B4B",
+    "#996343",
+    "#534C58",
+    "#364827"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/under-the-tree/preview/thumb.webp",
-     "bytes": 6960,
-     "sha256": "009e6f500aeeb6758bcfe0aee2a39f50e834e1766fd090134fb0b1d359037df2",
+     "bytes": 9966,
+     "sha256": "1b456a7532eaffdd12f17a3e489d01d4bf04b26d0bc8f5791229cf67123dc1fa",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/under-the-tree/preview/tall.webp",
-     "bytes": 24076,
-     "sha256": "3204ad3c6becd808d55195d48c6c59f67dd86e160b9a9dbfd4e4ce533e07017d",
+     "bytes": 43264,
+     "sha256": "849171b4b1d40bac2c5dbf8527252e2abc9b2df07224c210b77c2dd874d85de2",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/under-the-tree/preview/wide.webp",
-     "bytes": 22928,
-     "sha256": "53926cebcd98a4a3261d444ccd219d38463b163b86e223d4ed1b2829806137a3",
+     "bytes": 52986,
+     "sha256": "27f8097679c2edbd9b378f0b27bf7f83df795130f391a9bf92f092c3e54a6057",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/under-the-tree/preview/motion.webp",
-     "bytes": 314110,
-     "sha256": "cb1b1b6088bc11c9b8c638b03350e7738e3e0fe98cbf5904f8abc0837719d465",
+     "bytes": 522038,
+     "sha256": "ec321c5d67035b7a37c67c8ad1b9e3e0d627822cc06ba33290faea14180f3910",
      "w": 216,
      "h": 468
     }
    },
-   "loop": 12,
+   "loop": 24,
    "files": {
     "live": {
      "path": "wallpapers/under-the-tree/live.json",
-     "bytes": 95798,
-     "sha256": "6bf0889f0beb0c754ca19579b31f03231cbaf096c2df50acb193a749823d5c98"
+     "bytes": 248017,
+     "sha256": "1fc5dd63504a51bfe5ec8a5bc8915c94bb70d5eb8b466cfd24efb12e9d60c0c7"
     },
     "tall": {
      "path": "wallpapers/under-the-tree/still-tall.webp",
-     "bytes": 110738,
-     "sha256": "c81d637837d0a8a30b994602d839781cba9371a7f4bbed426b77edb1aa38277a",
+     "bytes": 266150,
+     "sha256": "265f0700bc7768d55e61737e1df838398e0e765606c0ae03dd1fe0185689b30a",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/under-the-tree/still-wide.webp",
-     "bytes": 113258,
-     "sha256": "f319caf83b4a225c0fe320cc3580c2d0af414a5d819334f321be724f9ac9c24b",
+     "bytes": 298372,
+     "sha256": "affdce7930bbd4c4a58dfd8ee7d9c7f0e30c56851afba114c3038ef14602ac16",
      "w": 2560,
      "h": 1600
     }
@@ -10032,7 +10032,7 @@
    "name": "Crescent Nights",
    "kind": "live",
    "category": "muslim",
-   "about": "Lanterns, stars and a quiet city on a night of Ramadan.",
+   "about": "Lanterns over an old street on a night of Ramadan.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-24",
@@ -10044,59 +10044,59 @@
    ],
    "needs": 1,
    "colors": [
-    "#0F2946",
-    "#46757C",
-    "#204661",
-    "#D3BE8D"
+    "#151845",
+    "#8B6762",
+    "#5E434F",
+    "#422728"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/crescent-nights/preview/thumb.webp",
-     "bytes": 7826,
-     "sha256": "e621f5c625673fea4077d93822c3730cdd0f51da8366429b694cb67cc7183b97",
+     "bytes": 11026,
+     "sha256": "76752e4f2d7cbf52542a0986e04c0b1846f89df7b7ec9dfa9be9ffb9e5e7f8ec",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/crescent-nights/preview/tall.webp",
-     "bytes": 23112,
-     "sha256": "8216a78db6f29caa3cb0571de37aac90446511a902fbea7be51fa3aa13a374cc",
+     "bytes": 48826,
+     "sha256": "81f86ba82c76b4c482106c3b50a42153b0eb5dc586370bf9bfcc25b60cc6b8e1",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/crescent-nights/preview/wide.webp",
-     "bytes": 22142,
-     "sha256": "082d1ba82fe625bac13acaf6a10038cd27ada59b2fdc58c7a02b20a0dc99617c",
+     "bytes": 56826,
+     "sha256": "96e3dd46e9ff6374bfaf403eced1e928a35813b78e22a4ab5fe8e75ea7075ca3",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/crescent-nights/preview/motion.webp",
-     "bytes": 458568,
-     "sha256": "2f0dc0e9fab62c77a8915e8a97ab16d3ed760ff55af82e63a39235efcfc7c935",
+     "bytes": 636174,
+     "sha256": "836527560e9f2d553da26df21b4bb5747b8323c0db101091da14ba70c1d4f3a7",
      "w": 216,
      "h": 468
     }
    },
-   "loop": 16,
+   "loop": 24,
    "files": {
     "live": {
      "path": "wallpapers/crescent-nights/live.json",
-     "bytes": 20111,
-     "sha256": "6081583f0a52e3808c907ad78c75ca2b42f1a3058f22580319060f5f1bd3dcb4"
+     "bytes": 197549,
+     "sha256": "eaabd330623a54ab5e1e3a89ca8ab85df7df1e78b62d85fe1557ac025cf863ba"
     },
     "tall": {
      "path": "wallpapers/crescent-nights/still-tall.webp",
-     "bytes": 102358,
-     "sha256": "924cc9b868355d586b0e5a2cb3ccd29ff4164ae0942a7b9504b8d2286d8c2750",
+     "bytes": 269056,
+     "sha256": "7258467d48c26ba9cf1a98ef7063644c9440aeec1775af33376a7152b8d17255",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/crescent-nights/still-wide.webp",
-     "bytes": 110658,
-     "sha256": "fcf5b67ce0b46b408f82114981545e50156aa87ce58f2d413eb4acbd6a787e22",
+     "bytes": 356580,
+     "sha256": "603d4c682a05855bc8d12b37512539311480b46fce556b2f5624083e1b2435f3",
      "w": 2560,
      "h": 1600
     }

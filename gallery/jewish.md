@@ -5,7 +5,7 @@ A year of candles, bread, books and trees.
 | **Friday Candles** | **Honey New Year** | **Seder Night** | **Yom Kippur** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/friday-candles/preview/motion.webp" width="200" alt="Friday Candles"> | <img src="../wallpapers/honey-new-year/preview/motion.webp" width="200" alt="Honey New Year"> | <img src="../wallpapers/seder-night/preview/motion.webp" width="200" alt="Seder Night"> | <img src="../wallpapers/yom-kippur/preview/motion.webp" width="200" alt="Yom Kippur"> |
-| Shabbat: two candles, warm bread, and a street that goes quiet. | Rosh Hashanah: apples, honey and a shofar for a sweet year. | Passover: the seder plate with its six foods, matzah, wine, and the large cup for Elijah. | The gates, still open at the last light. |
+| Shabbat: two candles, warm bread, and a street that goes quiet. | Rosh Hashanah: apples, honey and a shofar for a sweet year. | Passover: the seder plate with its six foods, matzah, wine, and the large cup for Elijah. | Neilah: the ark stands open, all in white, until the last light. |
 
 | **Night in the Sukkah** | **Simchat Torah** | **Almond Blossom** | **Purim** |
 | :---: | :---: | :---: | :---: |

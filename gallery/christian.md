@@ -10,11 +10,11 @@ From Advent to Pentecost, in the West and in the East.
 | **Palm Sunday** | **Good Friday** | **Pentecost** | **Red Eggs** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/palm-sunday/preview/motion.webp" width="200" alt="Palm Sunday"> | <img src="../wallpapers/good-friday/preview/motion.webp" width="200" alt="Good Friday"> | <img src="../wallpapers/pentecost-dove/preview/motion.webp" width="200" alt="Pentecost"> | <img src="../wallpapers/red-eggs/preview/motion.webp" width="200" alt="Red Eggs"> |
-| Green palms at a city gate in the sun. | Three crosses on a hill as the light goes. | A white dove and tongues of fire, in colored glass. | Orthodox Easter night: red eggs, kulich and candles below golden domes. |
+| Green palm branches on the road, and the city gate stands open. | Three crosses on a hill as the light goes. | A white dove and tongues of fire in colored glass, over a quiet chapel. | Orthodox Easter night: red eggs, kulich and candles below golden domes. |
 
 | **Timkat** | **Under the Tree** |   |   |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/timkat/preview/motion.webp" width="200" alt="Timkat"> | <img src="../wallpapers/under-the-tree/preview/motion.webp" width="200" alt="Under the Tree"> |  |  |
-| Bright umbrellas by the water for the Ethiopian Epiphany. | Lights, presents, and a toy train that goes around and around. |   |   |
+| Gold-fringed umbrellas and tall crosses by the stone bath, for the Ethiopian Epiphany. | Lights, presents, and a toy train that comes around again and again. |   |   |
 
 [Back to all categories](../README.md)

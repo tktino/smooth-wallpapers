@@ -10,6 +10,6 @@ Ramadan, both Eids and other nights to remember.
 | **First Crescent** | **Crescent Nights** |   |   |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/first-crescent/preview/motion.webp" width="200" alt="First Crescent"> | <img src="../wallpapers/crescent-nights/preview/motion.webp" width="200" alt="Crescent Nights"> |  |  |
-| The first thin moon of the Islamic new year. | Lanterns, stars and a quiet city on a night of Ramadan. |   |   |
+| The first thin moon of the Islamic new year, over the road to the oasis. | Lanterns over an old street on a night of Ramadan. |   |   |
 
 [Back to all categories](../README.md)
