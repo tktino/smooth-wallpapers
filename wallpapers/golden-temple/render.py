@@ -4,6 +4,7 @@ import sys, numpy as np
 from PIL import Image
 F = np.float32
 SS = int(sys.argv[1]) if len(sys.argv) > 1 else 2
+DAY = "day" in sys.argv                         # the sun instead of the floodlights, and no lamp is lit
 W, UP, DOWN, PX = 540, 172, 172, 10.6          # bitmap columns, rows above and below the waterline, pixels a metre
 D, YAW, EYE = 56.0, np.radians(24), 5.0
 V = lambda *a: np.array(a, F)
@@ -158,6 +159,8 @@ def march(o, d):
 
 # ---- light and surfaces
 SKY = [(0.0, "#F0A06A"), (0.05, "#C9788A"), (0.14, "#7A5A9C"), (0.32, "#363A80"), (1.0, "#12153F")]
+if DAY:
+    SKY = [(0.0, "#E4EEF0"), (0.05, "#CCE4F0"), (0.14, "#A0CEEC"), (0.32, "#62A8DC"), (1.0, "#2C74BC")]
 def sky(e):
     e = np.clip(e, 0, 1); c = np.zeros(e.shape + (3,), F)
     for k in range(3): c[..., k] = np.interp(e, [a for a, _ in SKY], [rgb(b)[k] for _, b in SKY])
@@ -168,27 +171,28 @@ def shore(x, y):
     on = y < t; c = np.broadcast_to(rgb("#A79FC4"), x.shape + (3,)).copy()
     c = mix(c, rgb("#5A4F86"), (y / t) * 0.55)
     q = 2.6; a = np.abs(x / q - np.round(x / q)) * q; low = (y > 0.4) & (y < 2.0 + 0.85 * np.sqrt(np.clip(1 - (a / 0.85) ** 2, 0, 1))) & (a < 0.85)
-    lit = hsh(np.round(x / q), 7.0); c = np.where(low[..., None], mix(rgb("#F2A24A"), rgb("#FFE0A0"), lit) * (0.45 + 0.75 * lit)[..., None], c)
+    lit = hsh(np.round(x / q), 7.0); c = np.where(low[..., None], (rgb("#5A5468") * 0.6 + 0 * c) if DAY else mix(rgb("#F2A24A"), rgb("#FFE0A0"), lit) * (0.45 + 0.75 * lit)[..., None], c)
     for f, h0 in ((0, 4.3), (1, 7.0), (2, 9.4)):
         q2 = 1.7; j = np.round(x / q2); a = np.abs(x / q2 - j) * q2; win = (np.abs(y - h0 - 0.45) < 0.62 + 0.0) & (a < 0.42) & (h0 + 1.4 < t)
-        s = hsh(j, h0); c = np.where(win[..., None], np.where((s > 0.58)[..., None], rgb("#FFC56E") * 1.05, rgb("#3B3468")), c)
+        s = hsh(j, h0); c = np.where(win[..., None], rgb("#5A5878") * 0.55 + 0 * c if DAY else np.where((s > 0.58)[..., None], rgb("#FFC56E") * 1.05, rgb("#3B3468")), c)
         c = np.where((np.abs(y - h0 + 0.75) < 0.13)[..., None], rgb("#D8CDE6"), c)
     c = np.where(((y > t - 0.35) & on)[..., None], rgb("#E6DAEC"), c)
     # small white domes on the roofs
     s = 5.2; j = np.round(x / s); a = (x - j * s) / 0.95; v = (y - t) / 1.5; far = hsh(j, 4.0) > 0.45
     dm = far & (v >= 0) & (np.abs(a) < np.sqrt(np.clip(1 - np.clip(v, 0, 1) ** 2, 0, 1)) * (1 + 0.15 * np.sin(np.clip(v, 0, 1) * 4))) & (v < 1) | far & (np.abs(a) < 0.08) & (v >= 0) & (v < 1.5)
     c = np.where((dm & ~on)[..., None], mix(rgb("#E4D8EE"), rgb("#7D6FA8"), a * 0.5 + 0.5), c); on = on | dm
+    if DAY: c = np.minimum(c * V(2.0, 2.1, 1.25), 1.05)
     # the two brick towers of the Ramgarhia Bunga
     for X in (-60.5, -10.0):
         a = x - X; r = np.abs(a); w = 2.5 - y * 0.012
-        sh = mix(rgb("#B87A86"), rgb("#4B3462"), a / w * 0.5 + 0.55)
+        sh = mix(rgb("#D09078"), rgb("#8A5450"), a / w * 0.5 + 0.55) if DAY else mix(rgb("#B87A86"), rgb("#4B3462"), a / w * 0.5 + 0.55)
         sh = np.where((np.abs(np.modf(np.abs(a / 1.25) + 0.5)[0] - 0.5) < 0.07)[..., None], sh * 0.7, sh)
         tw = (r < w) & (y < 25)
         band = np.zeros_like(tw)
         for b in (9.0, 17.5, 21.5): band |= (np.abs(y - b) < 0.55) & (r < w + 1.0)
-        op = (y > 22.2) & (y < 24.3) & (np.abs(np.abs(a) - 1.0) < 0.42); sh = np.where(op[..., None], rgb("#FFC56E"), sh)
+        op = (y > 22.2) & (y < 24.3) & (np.abs(np.abs(a) - 1.0) < 0.42); sh = np.where(op[..., None], rgb("#4A3430") if DAY else rgb("#FFC56E"), sh)
         v = (y - 25) / 4.2; o = (v > 0) & (v < 1) & (r < 2.6 * np.sqrt(np.clip(1 - v ** 2, 0, 1)) * (1 + 0.12 * np.sin(np.clip(v, 0, 1) * 4))); sp = (r < 0.22) & (y > 29) & (y < 32.5) | (np.hypot(r, y - 30.2) < 0.55)
-        dc = mix(rgb("#E9DDF0"), rgb("#6C5E9A"), a / 2.6 * 0.5 + 0.5) * (0.86 + 0.14 * np.cos(np.arcsin(np.clip(a / 2.7, -1, 1)) * 14))[..., None]
+        dc = mix(rgb("#FFFAF0") if DAY else rgb("#E9DDF0"), rgb("#A8A4B8") if DAY else rgb("#6C5E9A"), a / 2.6 * 0.5 + 0.5) * (0.86 + 0.14 * np.cos(np.arcsin(np.clip(a / 2.7, -1, 1)) * 14))[..., None]
         c = np.where(tw[..., None], sh, c); c = np.where((band | o | sp)[..., None], np.where(band[..., None], rgb("#CFC2DE"), dc), c); on = on | tw | band | o | sp
     return c, on
 
@@ -227,6 +231,7 @@ def shade(p, n, d, mat):
     tint = np.where(frame, 1.45, tint); bump = np.where(frame | glass, 0, bump)
     lat = (np.abs(np.modf(np.abs(u) * 5.2)[0] - 0.5) > 0.36) | (np.abs(np.modf(y * 5.2)[0] - 0.5) > 0.38)
     emit = np.where(glass[:, None], np.where(lat[:, None], rgb("#A8541C") * 0.5, rgb("#FFC04C") * (0.55 + 0.7 * step(4.4, 3.0, y))[:, None]), emit)
+    if DAY: emit = np.where(glass[:, None], np.where(lat[:, None], rgb("#A8642C") * 0.6, rgb("#4A4048") * 0.6), 0 * emit)
     # ground floor: white marble with framed panels and small inlaid flowers
     lo = body & (y < 2.45); marble |= lo
     a = np.modf(np.abs(u) / 1.02 + 0.5)[0] - 0.5; b = (y - 1.55) / 0.72; fr = np.maximum(np.abs(a) / 0.42, np.abs(b)); inl = np.zeros((len(p), 3), F) + rgb("#EFE6E4")
@@ -240,7 +245,7 @@ def shade(p, n, d, mat):
     i = np.round(x / 0.62); s = hsh(i, np.round(z)); cl = np.stack([rgb(c) for c in ("#F28C28", "#E8E0D8", "#2F5FA8", "#C8344A", "#F2C038", "#6A4A9A", "#3F8F7A", "#F0EAE4")]); head = y > 1.5
     base = np.where((mat == FOLK)[:, None], cl[(s * 7.99 * 1).astype(int)] * np.where(head, 1.0, 0.75)[:, None], base); base = np.where(((mat == FOLK) & ~head & (hsh(i, 2.0) > 0.4))[:, None], cl[(hsh(i, 6.0) * 7.99).astype(int)], base)
     # inside the doors
-    deep = house(x, y, z) < -0.3; door = deep & (y < 2.7) & (y > 0.4) & ((z > 5) | (x > 7)); emit = np.where(door[:, None], rgb("#F0A040") * 0.55, emit)
+    deep = house(x, y, z) < -0.3; door = deep & (y < 2.7) & (y > 0.4) & ((z > 5) | (x > 7)); emit = np.where(door[:, None], rgb("#8A5A34") * 0.6 if DAY else rgb("#F0A040") * 0.55, emit)
     gold = (mat == GOLD) & ~marble
     # bumps lean the normal a little; that is what makes gold glitter
     e = np.where(gold, 0.10, 0.03); nn = n + np.stack([np.sin(bump * 2.4) * e * 2.2, bump * e * 1.6, np.cos(bump * 2.4) * e], 1); nn /= np.linalg.norm(nn, axis=1, keepdims=True); R = d - 2 * (d * nn).sum(1, keepdims=True) * nn
@@ -251,6 +256,7 @@ def shade(p, n, d, mat):
     for _ in range(18): s = dist(p + n * 0.03 + SUN * t[:, None]); sh = np.minimum(sh, np.clip(7 * s / t, 0, 1)); t = t + np.clip(s, 0.05, 0.7)
     lam = np.clip(nn .dot(SUN), 0, 1) * (0.25 + 0.75 * sh); foot = np.exp(-np.clip(y - 0.6, 0, 9) / 4.2); fill = np.clip(0.55 + 0.45 * nn[:, 1], 0, 1)
     warm, cool = rgb("#FFD39A") * 1.12, rgb("#7078C8") * 0.62
+    if DAY: warm, cool, foot = rgb("#FFF0D4") * 1.30, rgb("#A8C4EC") * 0.62, foot * 0.12
     c = base * (warm * lam[:, None] + cool * (fill * occ)[:, None] + rgb("#FFB45A") * (foot * occ * 0.42)[:, None])
     env = np.where((R[:, 1] > 0)[:, None], sky(np.abs(R[:, 1])) * 0.9 + rgb("#FFE2B0") * (np.exp(-((R[:, 1] - 0.10) / 0.16) ** 2) * 0.55)[:, None], rgb("#8A4A1E") * 0.75)
     spec = np.clip(R .dot(SUN), 0, 1); g = base * (warm * (lam * 0.82)[:, None] + rgb("#FFC070") * (foot * occ * 0.26)[:, None] + cool * (fill * occ * 0.35)[:, None] + env * (0.95 * occ)[:, None]) + rgb("#FFF0C0") * (spec ** 24 * sh * 0.9 + spec ** 5 * 0.12 * sh)[:, None]
@@ -284,11 +290,11 @@ def picture():
     w = np.sin(p[:, 2] * 2.6 + np.sin(p[:, 0] * 0.55) * 1.6) * 0.5 + np.sin(p[:, 2] * 5.3 + p[:, 0] * 0.8) * 0.3
     r[:, 0] += w * 0.006; r[:, 1] = np.abs(r[:, 1] + w * 0.012); r /= np.linalg.norm(r, axis=1, keepdims=True); p[:, 1] = 0.004
     rc, ra = look(p.astype(F), r.astype(F)); rc = np.where(ra[:, None] > 0, rc, sky(r[:, 1])); fr = 0.42 + 0.5 * np.exp(-np.abs(d[i, 1]) * 5)
-    c[i] = rc * (fr * V(0.86, 0.92, 1.0)[:, None]).T + rgb("#0E2348") * 0.5; a[i] = 1
+    c[i] = rc * (fr * V(0.86, 0.92, 1.0)[:, None]).T + rgb("#2A7A98" if DAY else "#0E2348") * 0.5; a[i] = 1
     c = np.clip(c, 0, None); c = c * (1 + c / 6) / (1 + c * 0.62); c = np.clip(c, 0, 1) ** (1 / 2.2)
     sh = lambda v: v.reshape((UP + DOWN), s, W, s, -1)
     ca = sh(c * a[:, None]).sum((1, 3)); aa = sh(a).sum((1, 3)); return ca / np.maximum(aa, 1e-6), aa[..., 0] / s / s
 if __name__ == "__main__":
-    c, a = picture(); np.savez_compressed("pic.npz", c=c, a=a, w=WET[0])
+    (__import__("pathlib").Path("day").mkdir(exist_ok=True) if DAY else None); c, a = picture(); np.savez_compressed("day/pic.npz" if DAY else "pic.npz", c=c, a=a, w=WET[0])
     e = np.clip((UP - np.arange(UP + DOWN)) / PX / D, 0, 1); bg = sky(e)[:, None, :] ** (1 / 2.2); im = c * a[..., None] + bg * (1 - a[..., None])
-    Image.fromarray((np.clip(im, 0, 1) * 255).astype("uint8")).resize((W * 3, (UP + DOWN) * 3), 0).save("pic.png")
+    Image.fromarray((np.clip(im, 0, 1) * 255).astype("uint8")).resize((W * 3, (UP + DOWN) * 3), 0).save("day/pic.png" if DAY else "pic.png")

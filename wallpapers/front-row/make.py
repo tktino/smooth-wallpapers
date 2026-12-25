@@ -202,7 +202,7 @@ for i in range(7):
     rows = ["".join("x" if BAYER[j % 4, k % 4] + 0.5 < 0.80 * (1 - 0.85 * j / h) * np.clip(1.6 - 1.7 * abs(k - w / 2 + .5) / (3 + (w / 2 - 3) * j / h), 0, 1) else "." for k in range(w)) for j in range(h)]
     x, y = shot.spot(-3.15 + 1.05 * i, 4.4, -3.45)
     a = (18, -14, 22, -20, 14, -22, 16)[i]
-    layers.append(dict(pixels(rows, {"x": BC[i % 4]}, 2.1, 0.5, shot.at, (round(x, 1), round(y, 1)), (0.5, 0.0), moves=[move("turn", (6, 8, 12)[i % 3], a, -a, a, phase=i * 0.27 % 1), move("alpha", (3, 4, 6)[i % 3], *((0.62, 0.25, 0.62) if not DAY else (0.30, 0.10, 0.30)), phase=i * 0.4 % 1)]), _glow="fire"))
+    layers.append(about(dict(pixels(rows, {"x": BC[i % 4]}, 2.1, 0.5, shot.at, (round(x, 1), round(y, 1)), (0.5, 0.0), moves=[move("turn", (6, 8, 12)[i % 3], a, -a, a, phase=i * 0.27 % 1), move("alpha", (3, 4, 6)[i % 3], *((0.62, 0.25, 0.62) if not DAY else (0.30, 0.10, 0.30)), phase=i * 0.4 % 1)]), _glow="fire")))
 for j, (y, every, dx) in enumerate(((16, 1.5, 0), (74, 1.5, 40))):
     c = round(C * (1.0 + 0.12 * j), 3)
     layers += [dict(l_, moves=[move("y", every, 0, -7 - 2 * j, 0, phase=0.5 * j), move("x", 6, -4, 4, -4, phase=0.3 * j)]) for l_ in [folk_.tile(folk_.rows(*CR[j]), c, 0.6 + 0.2 * j, shot.at, (dx, y - 34), (0.5, 0))[0]]]

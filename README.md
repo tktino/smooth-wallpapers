@@ -103,6 +103,7 @@ Games that never existed, in pixels and neon.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/snack-time/preview/motion.webp" width="200" alt="Snack Time"> | <img src="wallpapers/gem-hop/preview/motion.webp" width="200" alt="Gem Hop"> | <img src="wallpapers/hover-race/preview/motion.webp" width="200" alt="Hover Race"> | <img src="wallpapers/lantern-mouse/preview/motion.webp" width="200" alt="Lantern Mouse"> |
 | A frog, a long tongue and flying snacks. Four of them never see it coming. | A small robot runs, jumps and never drops a gem. | A race on a road of light, below a city that never sleeps. | A mouse makes its rounds in an old dungeon. The slimes do not mind. |
+| <img src="wallpapers/snack-time/preview/thumb-day.webp" width="100" alt="Snack Time, day"> | <img src="wallpapers/gem-hop/preview/thumb-night.webp" width="100" alt="Gem Hop, night"> | <img src="wallpapers/hover-race/preview/thumb-day.webp" width="100" alt="Hover Race, day"> | <img src="wallpapers/lantern-mouse/preview/thumb-day.webp" width="100" alt="Lantern Mouse, day"> |
 
 [See all 5](gallery/retro-games.md)
 
@@ -138,6 +139,7 @@ Streets, rooftops and lights from around the world.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/paris-morning/preview/motion.webp" width="200" alt="Rooftop Morning"> | <img src="wallpapers/canal-houses/preview/motion.webp" width="200" alt="Canal Houses"> | <img src="wallpapers/yellow-cabs/preview/motion.webp" width="200" alt="Yellow Cabs"> | <img src="wallpapers/maple-pagoda/preview/motion.webp" width="200" alt="Maple Pagoda"> |
 | Gray roofs, a tall tower and the first balloon of the day. | Crooked houses, their mirror in the water, and somebody late for work. | The sun goes down at the very end of the avenue. | Red leaves come down around an old tower. |
+| <img src="wallpapers/paris-morning/preview/thumb-night.webp" width="100" alt="Rooftop Morning, night"> | <img src="wallpapers/canal-houses/preview/thumb-night.webp" width="100" alt="Canal Houses, night"> | <img src="wallpapers/yellow-cabs/preview/thumb-night.webp" width="100" alt="Yellow Cabs, night"> | <img src="wallpapers/maple-pagoda/preview/thumb-night.webp" width="100" alt="Maple Pagoda, night"> |
 
 [See all 5](gallery/cities.md)
 
@@ -197,6 +199,7 @@ Soft colors, loose strokes and slow skies.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/lavender-hills/preview/motion.webp" width="200" alt="Lavender Hills"> | <img src="wallpapers/lily-pond/preview/motion.webp" width="200" alt="Lily Pond"> | <img src="wallpapers/blossom-hill/preview/motion.webp" width="200" alt="Blossom Hill"> | <img src="wallpapers/cloud-harbor/preview/motion.webp" width="200" alt="Cloud Harbor"> |
 | Rows of purple up to a small house. Later on, somebody turns on a light. | Light on the water, and a frog that hops when it feels like it. | One pink tree, and a rabbit on the swing. | Sails between the clouds. Wait for the whale. |
+| <img src="wallpapers/lavender-hills/preview/thumb-night.webp" width="100" alt="Lavender Hills, night"> | <img src="wallpapers/lily-pond/preview/thumb-night.webp" width="100" alt="Lily Pond, night"> | <img src="wallpapers/blossom-hill/preview/thumb-night.webp" width="100" alt="Blossom Hill, night"> | <img src="wallpapers/cloud-harbor/preview/thumb-night.webp" width="100" alt="Cloud Harbor, night"> |
 
 [See all 6](gallery/pastel.md)
 
@@ -208,6 +211,7 @@ Small pictures of big pixels, always moving.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/campfire/preview/motion.webp" width="200" alt="Campfire"> | <img src="wallpapers/ramen/preview/motion.webp" width="200" alt="Ramen Stand"> | <img src="wallpapers/aquarium/preview/motion.webp" width="200" alt="Aquarium"> | <img src="wallpapers/night-train/preview/motion.webp" width="200" alt="Night Train"> |
 | A fire, a tent and more stars than you can count. | Rain on the roof, soup on the counter. | Fish go about their day around a sunken castle. | The seat by the window, on the last train home. |
+| <img src="wallpapers/campfire/preview/thumb-day.webp" width="100" alt="Campfire, day"> | <img src="wallpapers/ramen/preview/thumb-day.webp" width="100" alt="Ramen Stand, day"> | <img src="wallpapers/aquarium/preview/thumb-night.webp" width="100" alt="Aquarium, night"> | <img src="wallpapers/night-train/preview/thumb-day.webp" width="100" alt="Night Train, day"> |
 
 [See all 11](gallery/live-pixels.md)
 
@@ -243,6 +247,7 @@ Not much to look at, and hard to stop looking.
 | :---: | :---: | :---: | :---: |
 | <img src="wallpapers/slow-tide/preview/motion.webp" width="200" alt="Slow Tide"> | <img src="wallpapers/pendulum-wave/preview/motion.webp" width="200" alt="Pendulum Wave"> | <img src="wallpapers/lava-lamp/preview/motion.webp" width="200" alt="Warm Drops"> | <img src="wallpapers/quarter-turn/preview/motion.webp" width="200" alt="Quarter Turn"> |
 | Seven soft colors pass through each other. | Sixteen pendulums fall out of step, and always meet again. | Warm drops go up, cool down and come back. | Bold tiles that turn a quarter, one after another. |
+| <img src="wallpapers/slow-tide/preview/thumb-night.webp" width="100" alt="Slow Tide, night"> | <img src="wallpapers/pendulum-wave/preview/thumb-night.webp" width="100" alt="Pendulum Wave, night"> | <img src="wallpapers/lava-lamp/preview/thumb-day.webp" width="100" alt="Warm Drops, day"> | <img src="wallpapers/quarter-turn/preview/thumb-night.webp" width="100" alt="Quarter Turn, night"> |
 
 [See all 5](gallery/calm.md)
 

@@ -4,7 +4,7 @@
   "kind": "live",
   "category": "live-pixels",
   "order": 131,
-  "about": "Bitmap snow on gray. The near flakes fall in front of the clock, the far ones behind it.",
+  "about": "Bitmap snow on gray: soft flakes and big six-armed crystals fall on a quiet field.",
   "added": "2026-12-24",
   "tags": [
     "live",
@@ -13,5 +13,6 @@
     "gray"
   ],
   "by": "Smooth Launcher",
-  "license": "LicenseRef-Smooth-Wallpapers"
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
 }

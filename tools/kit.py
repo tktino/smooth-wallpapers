@@ -175,6 +175,29 @@ def move(what, every, *keys, phase=0.0, ease="smooth"):
     return {"what": what, "every": every, "phase": round(phase, 4), "ease": ease, "keys": [[round(a, 4), round(b, 3)] for a, b in keys]}
 
 
+def about(sprite, steps=8):
+    """Pixels turn around their own middle. This makes a sprite turn around its `hold` instead: something that hangs, or grows from the ground."""
+    w, h = max(map(len, sprite["rows"])) * sprite["cell"], len(sprite["rows"]) * sprite["cell"]
+    dx, dy = (0.5 - sprite["hold"][0]) * w, (0.5 - sprite["hold"][1]) * h
+    out = []
+    for m in sprite.get("moves", []):
+        if m["what"] != "turn":
+            out.append(m)
+            continue
+        keys = [tuple(m["keys"][0])]
+        for (a, u), (b, v) in zip(m["keys"], m["keys"][1:]):
+            some = steps if abs(u - v) > 0.01 else 1
+            for i in range(1, some + 1):
+                q = i / some
+                keys.append((a + (b - a) * q, u + (v - u) * (q * q * (3 - 2 * q) if m.get("ease") == "smooth" else q)))
+        s = [(math.sin(math.radians(k)), math.cos(math.radians(k))) for _, k in keys]
+        more = dict(phase=m.get("phase", 0), ease="line")
+        out += [move("turn", m["every"], *[(round(p, 4), round(k, 2)) for p, k in keys], **more),
+                move("x", m["every"], *[(round(p, 4), round(dx * c - dy * n_ - dx, 2)) for (p, _), (n_, c) in zip(keys, s)], **more),
+                move("y", m["every"], *[(round(p, 4), round(dx * n_ + dy * c - dy, 2)) for (p, _), (n_, c) in zip(keys, s)], **more)]
+    return dict(sprite, moves=out)
+
+
 def along(every, spot, steps=48, phase=0.0, turn=True):
     """Moves along any closed line. spot(0..1) gives x, y; turned to where it is going."""
     p = [spot(i / steps) for i in range(steps + 1)]

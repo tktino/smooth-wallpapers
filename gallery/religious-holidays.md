@@ -42,7 +42,7 @@ Days of light, food and quiet from many traditions.
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/mountain-in-bloom/preview/motion.webp" width="200" alt="Mountain in Bloom"> | <img src="../wallpapers/golden-temple/preview/motion.webp" width="200" alt="Golden Temple"> | <img src="../wallpapers/marble-lotus/preview/motion.webp" width="200" alt="Marble and Lotus"> | <img src="../wallpapers/ganesh-chaturthi/preview/motion.webp" width="200" alt="Ganesh Chaturthi"> |
 | Shavuot: the desert mountain, all in flower. | Gurpurab: the Golden Temple and its lights, twice, in still water. | A white Jain temple with carved towers mirrored in a lotus pond, for Paryushan and Mahavir Jayanti. | Ganesha under marigolds, with modak, red hibiscus and fresh grass. |
-| <img src="../wallpapers/mountain-in-bloom/preview/thumb-night.webp" width="100" alt="Mountain in Bloom, night"> |  | <img src="../wallpapers/marble-lotus/preview/thumb-night.webp" width="100" alt="Marble and Lotus, night"> | <img src="../wallpapers/ganesh-chaturthi/preview/thumb-day.webp" width="100" alt="Ganesh Chaturthi, day"> |
+| <img src="../wallpapers/mountain-in-bloom/preview/thumb-night.webp" width="100" alt="Mountain in Bloom, night"> | <img src="../wallpapers/golden-temple/preview/thumb-day.webp" width="100" alt="Golden Temple, day"> | <img src="../wallpapers/marble-lotus/preview/thumb-night.webp" width="100" alt="Marble and Lotus, night"> | <img src="../wallpapers/ganesh-chaturthi/preview/thumb-day.webp" width="100" alt="Ganesh Chaturthi, day"> |
 
 | **Durga Puja** | **Butter Pot** | **Night of Shiva** | **Kite Sky** |
 | :---: | :---: | :---: | :---: |
