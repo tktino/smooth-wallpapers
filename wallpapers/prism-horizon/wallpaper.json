@@ -1,0 +1,17 @@
+{
+  "id": "prism-horizon",
+  "name": "Event Horizon",
+  "kind": "live",
+  "category": "prism",
+  "order": 16,
+  "about": "A tiny stone circles something that swallows even light. Almost.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "glass",
+    "space",
+    "black hole"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

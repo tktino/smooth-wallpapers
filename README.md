@@ -17,7 +17,7 @@ One stone of glass, and every color inside it.
 | <img src="wallpapers/prism-light/preview/motion.webp" width="200" alt="First Light"> | <img src="wallpapers/prism-dunes/preview/motion.webp" width="200" alt="Desert Glass"> | <img src="wallpapers/prism-aurora/preview/motion.webp" width="200" alt="Northern Glass"> | <img src="wallpapers/prism-sail/preview/motion.webp" width="200" alt="Glass Sail"> |
 | White light goes in, every color comes out. | A stone of glass in the sand, and its colors at its feet. | A mountain of glass in a frozen lake, under green and violet skies. | A small boat with a sail of colored light, on its way home. |
 
-[See all 12](gallery/prism.md)
+[See all 24](gallery/prism.md)
 
 ### Retro games
 

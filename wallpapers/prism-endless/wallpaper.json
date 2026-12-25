@@ -1,0 +1,17 @@
+{
+  "id": "prism-endless",
+  "name": "Endless Glass",
+  "kind": "live",
+  "category": "prism",
+  "order": 17,
+  "about": "Fall into the stone, and find a stone in it, and a stone in that one.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "glass",
+    "tunnel",
+    "hypnotic"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

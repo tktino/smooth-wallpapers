@@ -1,0 +1,17 @@
+{
+  "id": "prism-splash",
+  "name": "Meltdown",
+  "kind": "live",
+  "category": "prism",
+  "order": 14,
+  "about": "The stone melts, drops into the pool, and the splash puts it together again.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "glass",
+    "water",
+    "splash"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

@@ -17,4 +17,19 @@ One stone of glass, and every color inside it.
 | <img src="../wallpapers/prism-planet/preview/motion.webp" width="200" alt="Ringed Stone"> | <img src="../wallpapers/prism-room/preview/motion.webp" width="200" alt="Rainbow Room"> | <img src="../wallpapers/prism-balloons/preview/motion.webp" width="200" alt="Glass Balloons"> | <img src="../wallpapers/prism-globe/preview/motion.webp" width="200" alt="Snow Globe"> |
 | Somewhere far out, a world of glass with a ring of its own splinters. | A small room, a sunny sill, and a rainbow over the bed. | Up early, over the clouds, with all the colors on board. | Shake it once, and winter sparkles in every color. |
 
+| **Shatter** | **Meltdown** | **Glass Flower** | **Event Horizon** |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/prism-shatter/preview/motion.webp" width="200" alt="Shatter"> | <img src="../wallpapers/prism-splash/preview/motion.webp" width="200" alt="Meltdown"> | <img src="../wallpapers/prism-bloom/preview/motion.webp" width="200" alt="Glass Flower"> | <img src="../wallpapers/prism-horizon/preview/motion.webp" width="200" alt="Event Horizon"> |
+| It bursts into floating splinters, thinks it over, and snaps back together. | The stone melts, drops into the pool, and the splash puts it together again. | At night one stone opens into seven petals, and closes again. | A tiny stone circles something that swallows even light. Almost. |
+
+| **Endless Glass** | **Light Organ** | **Painted by Light** | **Pocket City** |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/prism-endless/preview/motion.webp" width="200" alt="Endless Glass"> | <img src="../wallpapers/prism-beat/preview/motion.webp" width="200" alt="Light Organ"> | <img src="../wallpapers/prism-sweep/preview/motion.webp" width="200" alt="Painted by Light"> | <img src="../wallpapers/prism-unfold/preview/motion.webp" width="200" alt="Pocket City"> |
+| Fall into the stone, and find a stone in it, and a stone in that one. | A stone with a pulse, seven colors that jump, and a floor that knows the steps. | A gray valley, one stone on a hill, and a beam that brings the colors back. | Seven colors fold out of one stone, and every color is a street. |
+
+| **Spectrum** | **Metamorphosis** | **Chain Reaction** | **Music Box** |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/prism-dragon/preview/motion.webp" width="200" alt="Spectrum"> | <img src="../wallpapers/prism-butterflies/preview/motion.webp" width="200" alt="Metamorphosis"> | <img src="../wallpapers/prism-chain/preview/motion.webp" width="200" alt="Chain Reaction"> | <img src="../wallpapers/prism-musicbox/preview/motion.webp" width="200" alt="Music Box"> |
+| A dragon of pure color flies out of the stone, and never gets tired of circling it. | The stone falls into a cloud of butterflies. They always find their way back. | One flash of light, six small stones, and then the big one. | Lift the lid, and a small stone dances for you. |
+
 [Back to all categories](../README.md)

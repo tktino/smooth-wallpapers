@@ -1,0 +1,17 @@
+{
+  "id": "prism-musicbox",
+  "name": "Music Box",
+  "kind": "live",
+  "category": "prism",
+  "order": 24,
+  "about": "Lift the lid, and a small stone dances for you.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "glass",
+    "music",
+    "cozy"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

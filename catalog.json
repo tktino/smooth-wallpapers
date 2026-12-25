@@ -1006,6 +1006,906 @@
    }
   },
   {
+   "id": "prism-shatter",
+   "name": "Shatter",
+   "kind": "live",
+   "category": "prism",
+   "about": "It bursts into floating splinters, thinks it over, and snaps back together.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "glass",
+    "burst",
+    "rainbow"
+   ],
+   "needs": 1,
+   "colors": [
+    "#0F0F18",
+    "#2A3359",
+    "#67531E",
+    "#BDC1B0"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-shatter/preview/thumb.webp",
+     "bytes": 12298,
+     "sha256": "3a915663694b5885356d543c9b3545c97ae12e3f49a59fcbc0cf3b9d0bd0ef6f",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-shatter/preview/tall.webp",
+     "bytes": 56744,
+     "sha256": "0fa42a0a77d48aa0e2267300b13dcfd7a7653002ee55d5f1377a702afbdf9561",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-shatter/preview/wide.webp",
+     "bytes": 57544,
+     "sha256": "b9cb7b5df53474c1a804774440582d7fe5a441e0c1a32e1d5c19bd8c2c3f348e",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-shatter/preview/motion.webp",
+     "bytes": 459432,
+     "sha256": "99af70139b9833e837c980009d3b4614d0a192a7b41ef83a35f42ae0000a94ca",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-shatter/live.json",
+     "bytes": 233466,
+     "sha256": "de3185f0a9ed5cef2a1505f336307256db9da7dd93acedcd5c001f75a36523a0"
+    },
+    "tall": {
+     "path": "wallpapers/prism-shatter/still-tall.webp",
+     "bytes": 285042,
+     "sha256": "b9ef4a7b7638332cfcb923c859d2dd71ad70e69aa1e8a6501018d8d59586ecd3",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-shatter/still-wide.webp",
+     "bytes": 310854,
+     "sha256": "b187b69b57dc72d78e6df194eb23fedc45294529cd9073e716597305dfc8efe2",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-splash",
+   "name": "Meltdown",
+   "kind": "live",
+   "category": "prism",
+   "about": "The stone melts, drops into the pool, and the splash puts it together again.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "glass",
+    "water",
+    "splash"
+   ],
+   "needs": 1,
+   "colors": [
+    "#0A0C1C",
+    "#1B2629",
+    "#224F57",
+    "#B9ABE8"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-splash/preview/thumb.webp",
+     "bytes": 4568,
+     "sha256": "eeed0908b3004a02dfc9fc27c4a3744f1b2e81083100332b0f92e547f51c92cb",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-splash/preview/tall.webp",
+     "bytes": 18064,
+     "sha256": "276d20c568e1c8f6b04c0a3a0b4ca8386b23b981228958acf8329868dd7ca306",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-splash/preview/wide.webp",
+     "bytes": 12230,
+     "sha256": "eab3841eabe50002ba1ce8fbfb792be1554e78e818cb4a76adfe2f37f5c6a60f",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-splash/preview/motion.webp",
+     "bytes": 109646,
+     "sha256": "f49a63af1354915a09d0c36dc1953428a40c201b6ed99630512ac0a8acdcbdfe",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 8,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-splash/live.json",
+     "bytes": 257331,
+     "sha256": "a1a1794d4e48357babf8e18bd3afe0780f1ad0d103c061df8f699208794b108c"
+    },
+    "tall": {
+     "path": "wallpapers/prism-splash/still-tall.webp",
+     "bytes": 111572,
+     "sha256": "9b81e2e84b14f21d396b01f6210267dab24fb46655c275a21d5ac44cfaa0e8e4",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-splash/still-wide.webp",
+     "bytes": 82878,
+     "sha256": "4537cf703d714feb5c4a2329f0a160f120409eaf159905af0fde883f2ff884ea",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-bloom",
+   "name": "Glass Flower",
+   "kind": "live",
+   "category": "prism",
+   "about": "At night one stone opens into seven petals, and closes again.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "glass",
+    "flower",
+    "night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#081120",
+    "#264C4E",
+    "#867E85",
+    "#DCD6D3"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-bloom/preview/thumb.webp",
+     "bytes": 9190,
+     "sha256": "0da405ec77c5eaa6ab1c6ca6ecc6cb92d79af0860184d23086be72648ad68e6e",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-bloom/preview/tall.webp",
+     "bytes": 45810,
+     "sha256": "9fb210be1f1a0f921e0cbc59dfedbdb33d36b948171ed666969190ebdf634478",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-bloom/preview/wide.webp",
+     "bytes": 50154,
+     "sha256": "261fe0aa67d5d6820a1077f5d944837467deffb10cd38d1dba9b08b2bd4ba655",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-bloom/preview/motion.webp",
+     "bytes": 328130,
+     "sha256": "e739099be5197d758e7f2f47bb6233f54a91cfa39dd7279158f349ba55bd7f8f",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-bloom/live.json",
+     "bytes": 246245,
+     "sha256": "3b46c6560d3b2df4c46dd9e562ebef0bd74d570512f92314700c2c47f5a7809c"
+    },
+    "tall": {
+     "path": "wallpapers/prism-bloom/still-tall.webp",
+     "bytes": 209876,
+     "sha256": "9743f01679233975f6c43e5bc83aa43d7d11f8893c2c51a810ebd0c9eeb7a32e",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-bloom/still-wide.webp",
+     "bytes": 258956,
+     "sha256": "dd80721e7f4b5295f501e1c74ebb3f049dc7bfb5b0c9727b18e5d63c4cd8c7a1",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-horizon",
+   "name": "Event Horizon",
+   "kind": "live",
+   "category": "prism",
+   "about": "A tiny stone circles something that swallows even light. Almost.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "glass",
+    "space",
+    "black hole"
+   ],
+   "needs": 1,
+   "colors": [
+    "#070611",
+    "#163453",
+    "#20212F",
+    "#97A188"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-horizon/preview/thumb.webp",
+     "bytes": 10046,
+     "sha256": "ef001471a417aa8d97a692f99b2a82f98a67463b3803f113fd83cc9abbd96180",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-horizon/preview/tall.webp",
+     "bytes": 39178,
+     "sha256": "d0d1045e092f7538ac0a599cd14b72fd6fdc77ff0fe8b0fdc1cc7ad96087372d",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-horizon/preview/wide.webp",
+     "bytes": 47996,
+     "sha256": "1da70e05ba55c881cb2cfcf9c83379c1557a8a4d7075d48e7a3519c2f1fb77d6",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-horizon/preview/motion.webp",
+     "bytes": 499832,
+     "sha256": "704acfbfc9f3f3bbd34522ff2b023ff13fe94eb3aa72c927e9b9025d5ce9f69a",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-horizon/live.json",
+     "bytes": 257658,
+     "sha256": "e1b3f4ab0c75ee5ac674cfeac79f1109fe2bc745f2ee70d27a6a986e46796f3a"
+    },
+    "tall": {
+     "path": "wallpapers/prism-horizon/still-tall.webp",
+     "bytes": 105776,
+     "sha256": "514e6251fe73c79aaca913839164b9d02cf199845e0dd5645e78ba867821721d",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-horizon/still-wide.webp",
+     "bytes": 180192,
+     "sha256": "6b9b7877ed90ff598f3534eeb3834bb94b5f29e6c3863b7dd19786ed07c52763",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-endless",
+   "name": "Endless Glass",
+   "kind": "live",
+   "category": "prism",
+   "about": "Fall into the stone, and find a stone in it, and a stone in that one.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "glass",
+    "tunnel",
+    "hypnotic"
+   ],
+   "needs": 1,
+   "colors": [
+    "#090715",
+    "#6178A4",
+    "#D2C8CF",
+    "#B4844C"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-endless/preview/thumb.webp",
+     "bytes": 6026,
+     "sha256": "98d4e0785614345db899e7a548006f9fa47d482055be7506c3adcee45878c8c8",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-endless/preview/tall.webp",
+     "bytes": 22360,
+     "sha256": "fd80e08a51522cbbc93eb4662b6cf4ff5cac0cfac4c1792cad66b44ef9873ebc",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-endless/preview/wide.webp",
+     "bytes": 22382,
+     "sha256": "879b7d8d16f455ba5c391a0d9751147cbabedd1dbfa85d2226f3194d68994d52",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-endless/preview/motion.webp",
+     "bytes": 439616,
+     "sha256": "3014b6557bae937f7d3e349a1b36b8795d9de76ffaa267b332963516fc1bbfdd",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-endless/live.json",
+     "bytes": 236505,
+     "sha256": "95634d28487dea4ca73034b54cd1680e13d21dfc8f6208bb5f928809e65c557c"
+    },
+    "tall": {
+     "path": "wallpapers/prism-endless/still-tall.webp",
+     "bytes": 83736,
+     "sha256": "ed91945e4caa416ac02d77cfa47814cadb797c3890e303c06750d6572c8faa8b",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-endless/still-wide.webp",
+     "bytes": 84540,
+     "sha256": "ea0ae850d0bef667a3a63d22f8995d13ce485a21bf483a792178a20ed15e6c02",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-beat",
+   "name": "Light Organ",
+   "kind": "live",
+   "category": "prism",
+   "about": "A stone with a pulse, seven colors that jump, and a floor that knows the steps.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "glass",
+    "music",
+    "dance"
+   ],
+   "needs": 1,
+   "colors": [
+    "#0D091B",
+    "#31293F",
+    "#CD9E65",
+    "#557DB7"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-beat/preview/thumb.webp",
+     "bytes": 11630,
+     "sha256": "251c267ccf729c98f789ea396fdabdab39a857e53375e99719dda5db2b2df0e7",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-beat/preview/tall.webp",
+     "bytes": 45492,
+     "sha256": "07dc65dd0129dae76c0e82dd4a4cf5ff75ecd97893b649092961a9d85c359c7f",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-beat/preview/wide.webp",
+     "bytes": 40756,
+     "sha256": "c571d6110393771d4c1bea089008025a77c75175fe25a2f6df9f7d7bb7ffb05d",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-beat/preview/motion.webp",
+     "bytes": 581962,
+     "sha256": "7ea571a00f7cda05b7777c8be39e521016c22f18e18577b9b1480aabf2121536",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 8,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-beat/live.json",
+     "bytes": 243529,
+     "sha256": "71fc05a248a9ee8306dbaf76c7ec31bf1bcfcd2b93b527282d688880ef1a61f7"
+    },
+    "tall": {
+     "path": "wallpapers/prism-beat/still-tall.webp",
+     "bytes": 170660,
+     "sha256": "7736fd16c0b335dfe9cfe1806c7ad8f7c7d1006d181f891e93144a4049303231",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-beat/still-wide.webp",
+     "bytes": 173742,
+     "sha256": "d849c47a1c35d198729453645af2be2136d6cdf72d442e62c3be4b284e79a528",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-sweep",
+   "name": "Painted by Light",
+   "kind": "live",
+   "category": "prism",
+   "about": "A gray valley, one stone on a hill, and a beam that brings the colors back.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "glass",
+    "landscape",
+    "lighthouse"
+   ],
+   "needs": 1,
+   "colors": [
+    "#0F152F",
+    "#8F9A95",
+    "#1E2849",
+    "#4A5968"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-sweep/preview/thumb.webp",
+     "bytes": 6060,
+     "sha256": "0381f921f25722b1acac5fdab6e29dc24d43e1e5027b3b73b657180ea7048e01",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-sweep/preview/tall.webp",
+     "bytes": 23614,
+     "sha256": "e928983e247455f659e975958cc0f35b0e771940e7b34ec485cca99f9082d521",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-sweep/preview/wide.webp",
+     "bytes": 22966,
+     "sha256": "2e6d014ba612dd81a56c39e0c83d08318a9b4626779630916b009dd0d3b81a95",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-sweep/preview/motion.webp",
+     "bytes": 262354,
+     "sha256": "88c88b67ee616a2ee2a5d6070c0a7e9c213deada32ce8765c62f220a70f4a52c",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-sweep/live.json",
+     "bytes": 186945,
+     "sha256": "ab54382bafcaff58fce95ab27febf40bfb015d0d50e37a20fac8fc7d59580267"
+    },
+    "tall": {
+     "path": "wallpapers/prism-sweep/still-tall.webp",
+     "bytes": 132176,
+     "sha256": "9648a2a32c8ea50fd2e681a29be1bc447fa529be630323a5445bd812cf6edd74",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-sweep/still-wide.webp",
+     "bytes": 128324,
+     "sha256": "c545419d2a6945890c4584df9c0aa2df6f8a17b54835d802ec144ca874067268",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-unfold",
+   "name": "Pocket City",
+   "kind": "live",
+   "category": "prism",
+   "about": "Seven colors fold out of one stone, and every color is a street.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "glass",
+    "city",
+    "night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#12112C",
+    "#40536E",
+    "#906B54",
+    "#C4C5C2"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-unfold/preview/thumb.webp",
+     "bytes": 14522,
+     "sha256": "f839e83864d07fbd084b60169d87c2cae97b1a08fcc83d6b339195ccbae021d8",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-unfold/preview/tall.webp",
+     "bytes": 56462,
+     "sha256": "a4fa2df8507278905baa385fddb72eb32c88a61ac33e386a6b7a857f5b134dec",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-unfold/preview/wide.webp",
+     "bytes": 59032,
+     "sha256": "3c30781537ea0ca716d7516c231d5b8bc2ef4416552119972fc637848663e75e",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-unfold/preview/motion.webp",
+     "bytes": 488044,
+     "sha256": "576c478ff4d7121b822876fcb50f567ffe72cb0c52a3126a7d6cce42127a6ec1",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-unfold/live.json",
+     "bytes": 188465,
+     "sha256": "d910e1d962ebd419cc74e17291a3643c74672b5436ce9762b369661af909fbbf"
+    },
+    "tall": {
+     "path": "wallpapers/prism-unfold/still-tall.webp",
+     "bytes": 244746,
+     "sha256": "045d4409d2d1e6c1d2f3afbb700044b997add40688126d1fca5264fdf637436f",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-unfold/still-wide.webp",
+     "bytes": 257070,
+     "sha256": "2d34059d5810f9f79984e68e4a3ea6fd54123af7e4584c03123c914b2b180bef",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-dragon",
+   "name": "Spectrum",
+   "kind": "live",
+   "category": "prism",
+   "about": "A dragon of pure color flies out of the stone, and never gets tired of circling it.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "glass",
+    "dragon",
+    "mountains"
+   ],
+   "needs": 1,
+   "colors": [
+    "#14173D",
+    "#2F2F64",
+    "#565E95",
+    "#D5C09E"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-dragon/preview/thumb.webp",
+     "bytes": 8452,
+     "sha256": "7b88ca6b4ec7ab74321f286d04e9789f8d1722123e0cb8c2c6590175107e8103",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-dragon/preview/tall.webp",
+     "bytes": 37192,
+     "sha256": "c7e8ed8e9f60e3579bae36c606328c8737b7e5536e4710b082f9909b7bd5deef",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-dragon/preview/wide.webp",
+     "bytes": 38536,
+     "sha256": "695c71025f1d105ca47bfd1f25cd7280bea93b59966a23faaee6af65412d0ea7",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-dragon/preview/motion.webp",
+     "bytes": 382754,
+     "sha256": "cd1680c5d306b5403b660a3e791a12e686a946d2f1ab74f72b79036574a28fc7",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-dragon/live.json",
+     "bytes": 185593,
+     "sha256": "87281b2ca8ce189e41574dca76030f62b97b9d5a2506c85ffe9826816b9c56c5"
+    },
+    "tall": {
+     "path": "wallpapers/prism-dragon/still-tall.webp",
+     "bytes": 182758,
+     "sha256": "f3c15223a9f34cff32158fe48a1a2ee787a00376ce33a1dbc20428336e188851",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-dragon/still-wide.webp",
+     "bytes": 181166,
+     "sha256": "c01756c8165b47a80a717f0fc9de49d2ecc8f7fcd7e22115fb653177bc79ec02",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-butterflies",
+   "name": "Metamorphosis",
+   "kind": "live",
+   "category": "prism",
+   "about": "The stone falls into a cloud of butterflies. They always find their way back.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "glass",
+    "butterflies",
+    "forest"
+   ],
+   "needs": 1,
+   "colors": [
+    "#07181E",
+    "#183939",
+    "#2D6654",
+    "#97A199"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-butterflies/preview/thumb.webp",
+     "bytes": 7710,
+     "sha256": "472cc8228919b00d5b1bf70999c75d9257458e2aaab237157fad7ab8b08a9313",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-butterflies/preview/tall.webp",
+     "bytes": 37198,
+     "sha256": "91f50e02973fa3297e133f3629c65be48b7b29ae546fea1c7794c7d63cf1dcc3",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-butterflies/preview/wide.webp",
+     "bytes": 36782,
+     "sha256": "074b49cd3d5a1c8ceadd59c29fc3b6787a034d6fa8234b8507a83bf42b8559c8",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-butterflies/preview/motion.webp",
+     "bytes": 381324,
+     "sha256": "c9cd20866b29fc65f661580b01cd28af1440d86cd51e172a529e772ab7daa811",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-butterflies/live.json",
+     "bytes": 199213,
+     "sha256": "ce03544dc2a023cf0c1cf9634dfd7b028b2f519d8ab308a6ed4e3ceb61034ae5"
+    },
+    "tall": {
+     "path": "wallpapers/prism-butterflies/still-tall.webp",
+     "bytes": 231132,
+     "sha256": "bf42f7870b65dbba6b681e7fc3a617afde6fffed786076e7a6d3c410d9543bd9",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-butterflies/still-wide.webp",
+     "bytes": 207642,
+     "sha256": "2d90e591b30de9edb5b7c4fd38315d91e4a1abd30a0ab8397fbd640d51787689",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-chain",
+   "name": "Chain Reaction",
+   "kind": "live",
+   "category": "prism",
+   "about": "One flash of light, six small stones, and then the big one.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "glass",
+    "laser",
+    "machine"
+   ],
+   "needs": 1,
+   "colors": [
+    "#080A0E",
+    "#1F2129",
+    "#686052",
+    "#B4B298"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-chain/preview/thumb.webp",
+     "bytes": 13658,
+     "sha256": "0b2b1e7ddb890d20f2a92030fd0e26f842275800602dabff055ed97ec22dc5ee",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-chain/preview/tall.webp",
+     "bytes": 57660,
+     "sha256": "2ab6cf492140fb388abf9652b467a6509e3f21e59fab96d09e59879b4dfcd78e",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-chain/preview/wide.webp",
+     "bytes": 63546,
+     "sha256": "230e7a9a4a06a27dd0ca3fc1558144f0172d45583a58723e55dbfd2d84477ead",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-chain/preview/motion.webp",
+     "bytes": 369150,
+     "sha256": "584cd258de05312e7f02f539583c87c45645d9ceb646a092d2a4c782fb2a75e0",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 8,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-chain/live.json",
+     "bytes": 140616,
+     "sha256": "9a56627316748dbd94317064e541a40d38810e649de6b747bc6e4141b57287a3"
+    },
+    "tall": {
+     "path": "wallpapers/prism-chain/still-tall.webp",
+     "bytes": 283546,
+     "sha256": "8e4e4f929f6092b479ee4059fa041d8ff9bacfd564e347740b16c2633c6f233b",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-chain/still-wide.webp",
+     "bytes": 317864,
+     "sha256": "f7d7c8d85f4f1288781700ccabfbd81cee8237405514f36ecfbbef61c2d6d5e0",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "prism-musicbox",
+   "name": "Music Box",
+   "kind": "live",
+   "category": "prism",
+   "about": "Lift the lid, and a small stone dances for you.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "prism",
+    "glass",
+    "music",
+    "cozy"
+   ],
+   "needs": 1,
+   "colors": [
+    "#1E1529",
+    "#6E3624",
+    "#865F5A",
+    "#D0B09C"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/prism-musicbox/preview/thumb.webp",
+     "bytes": 6024,
+     "sha256": "d03eda806c30bc2ecdc5c37263b53f4cf42955c4fb56973c0676ed08ea55f3f5",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/prism-musicbox/preview/tall.webp",
+     "bytes": 26678,
+     "sha256": "473ae0b9b49477f91bee518399533f5f1c7269ba835738d3febe7acb115b0c5e",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/prism-musicbox/preview/wide.webp",
+     "bytes": 29562,
+     "sha256": "c8f053dbb8ba431d46e3adf773759b6f94b470d48978168e5b62f6cfb6cdeee8",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/prism-musicbox/preview/motion.webp",
+     "bytes": 226766,
+     "sha256": "c80b2944522b4bcf38a326f42def4ff1b5a0da8bac9e8cf63e0a466a93a2c281",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/prism-musicbox/live.json",
+     "bytes": 261324,
+     "sha256": "53798c78a4f1a7c038ac2beb612a2540a4021960109267dd3a1b36fcd74f0d4a"
+    },
+    "tall": {
+     "path": "wallpapers/prism-musicbox/still-tall.webp",
+     "bytes": 150946,
+     "sha256": "0ef1c79ce5d51e7edbefc54a0fc53ea7dd33f5211a1fec2bbce51817604db5b5",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/prism-musicbox/still-wide.webp",
+     "bytes": 157106,
+     "sha256": "6aedc93cd2c901b893daf873dc666c605fd49e9933114a2afaff382dd7dc995e",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "seven-candles",
    "name": "Seven Candles",
    "kind": "live",

@@ -1,0 +1,17 @@
+{
+  "id": "prism-shatter",
+  "name": "Shatter",
+  "kind": "live",
+  "category": "prism",
+  "order": 13,
+  "about": "It bursts into floating splinters, thinks it over, and snaps back together.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "glass",
+    "burst",
+    "rainbow"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "prism-bloom",
+  "name": "Glass Flower",
+  "kind": "live",
+  "category": "prism",
+  "order": 15,
+  "about": "At night one stone opens into seven petals, and closes again.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "glass",
+    "flower",
+    "night"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

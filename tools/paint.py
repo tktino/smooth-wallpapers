@@ -275,12 +275,13 @@ class Sheet:
         near = np.array([(((r[:, None] - self.pal[None]) * k) ** 2).sum(-1).argmin(1) for r in v])
         return ["".join(SIGNS[c] if m else "." for c, m in zip(a, b)) for a, b in zip(near, mask)]
 
-    def cut(self, rows, cell, depth, at, off=(0, 0), hold=(0.5, 0.5), most=180, **more):
-        """Sprites that are narrow enough, without empty edges. `off` is where the point `hold` of the whole goes."""
+    def cut(self, rows, cell, depth, at, off=(0, 0), hold=(0.5, 0.5), most=180, lap=1, **more):
+        """Sprites that are narrow enough, without empty edges. `off` is where the point `hold` of the whole goes.
+        lap: how many pixels they share; 0 for see-through ones, where the shared ones would show."""
         w, h, out = max(map(len, rows)), len(rows), []
         for a0 in range(0, w, most):
             for b0 in range(0, h, 250):
-                a, b = max(0, a0 - 1), max(0, b0 - 1)
+                a, b = max(0, a0 - lap), max(0, b0 - lap)
                 part = [r[a:a0 + most] for r in rows[b:b0 + 250]]
                 full = [i for i, r in enumerate(part) if set(r) - {"."}]
                 if not full:

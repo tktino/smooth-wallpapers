@@ -1,0 +1,17 @@
+{
+  "id": "prism-beat",
+  "name": "Light Organ",
+  "kind": "live",
+  "category": "prism",
+  "order": 18,
+  "about": "A stone with a pulse, seven colors that jump, and a floor that knows the steps.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "glass",
+    "music",
+    "dance"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

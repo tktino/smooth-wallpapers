@@ -1,0 +1,17 @@
+{
+  "id": "prism-chain",
+  "name": "Chain Reaction",
+  "kind": "live",
+  "category": "prism",
+  "order": 23,
+  "about": "One flash of light, six small stones, and then the big one.",
+  "added": "2026-12-25",
+  "tags": [
+    "prism",
+    "glass",
+    "laser",
+    "machine"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}
