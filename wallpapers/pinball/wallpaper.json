@@ -1,0 +1,16 @@
+{
+  "id": "pinball",
+  "name": "Star Pinball",
+  "kind": "live",
+  "category": "retro-games",
+  "order": 5,
+  "about": "One ball, three bumpers, and nobody ever loses.",
+  "added": "2026-12-24",
+  "tags": [
+    "pinball",
+    "space",
+    "neon"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

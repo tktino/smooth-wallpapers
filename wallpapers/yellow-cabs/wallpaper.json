@@ -1,0 +1,17 @@
+{
+  "id": "yellow-cabs",
+  "name": "Yellow Cabs",
+  "kind": "live",
+  "category": "cities",
+  "order": 19,
+  "about": "The sun goes down at the very end of the avenue.",
+  "added": "2026-12-24",
+  "tags": [
+    "new-york",
+    "city",
+    "cars",
+    "evening"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

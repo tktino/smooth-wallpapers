@@ -1,0 +1,16 @@
+{
+  "id": "slow-tide",
+  "name": "Slow Tide",
+  "kind": "live",
+  "category": "calm",
+  "order": 63,
+  "about": "Seven soft colors pass through each other.",
+  "added": "2026-12-24",
+  "tags": [
+    "minimal",
+    "gradient",
+    "calm"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

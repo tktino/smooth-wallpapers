@@ -1,0 +1,17 @@
+{
+  "id": "tiny-cafe",
+  "name": "Rainy Café",
+  "kind": "live",
+  "category": "little-rooms",
+  "order": 8,
+  "about": "It rains outside. The bear behind the counter has all day.",
+  "added": "2026-12-24",
+  "tags": [
+    "room",
+    "coffee",
+    "bear",
+    "rain"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

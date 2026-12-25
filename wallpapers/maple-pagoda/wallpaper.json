@@ -1,0 +1,16 @@
+{
+  "id": "maple-pagoda",
+  "name": "Maple Pagoda",
+  "kind": "live",
+  "category": "cities",
+  "order": 20,
+  "about": "Red leaves come down around an old tower.",
+  "added": "2026-12-24",
+  "tags": [
+    "japan",
+    "city",
+    "autumn"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

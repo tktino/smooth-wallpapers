@@ -1,0 +1,16 @@
+{
+  "id": "rooftop-cat",
+  "name": "Rooftop Cat",
+  "kind": "live",
+  "category": "pets",
+  "order": 13,
+  "about": "A black cat, a large moon and one moth too many.",
+  "added": "2026-12-24",
+  "tags": [
+    "cat",
+    "moon",
+    "night"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

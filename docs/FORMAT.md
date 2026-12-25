@@ -26,6 +26,7 @@ One wallpaper:
 | `preview` | `thumb`, `tall`, `wide`, and `motion` for live ones |
 | `files` | The wallpaper itself: `live`, `tall`, `wide`, `depthTall`, `depthWide` |
 | `lights` | Only scenes: the pictures by time of day, `at` 0 first light, 1 day, 2 evening, 3 night |
+| `loop` | Only live ones: how many seconds one round takes |
 | `peak` | Only scenes: where the top of the subject is, as a share of width and height, in `tall` and `wide` |
 
 A file is `{"path", "bytes", "sha256"}`, and `w` and `h` for a picture.
@@ -48,6 +49,7 @@ A live wallpaper is a pure function of time: the same file, window and second al
 | `fps` | How often it has to be drawn, 5 to 60. Lower is kinder to the battery. |
 | `clock` | How deep the clock stands. Layers with a greater `depth` are drawn in front of it. |
 | `still` | The second that makes the best picture: for previews, less motion and battery saving |
+| `loop` | After how many seconds it is back where it began, see [Loops](#loops). A launcher does not need it to draw. |
 | `ground` | `colors` from top to bottom, and `at`, where each one is |
 | `layers` | Drawn in order, 64 at most |
 
@@ -82,6 +84,16 @@ chance = (h & 0xFFFFFF) / 16777216
 `i` is the number of the thing and `k` the number of the question asked about it. [`tools/smooth_live.py`](../tools/smooth_live.py) is the reference: when in doubt, what it draws is right.
 
 **Limits.** 256 KB, 64 layers, sprites up to 256 × 256, and 800 moving dots in all.
+
+## Loops
+
+Every live wallpaper in this repository is a perfect loop. `loop` is 4 to 60 seconds, and after that the picture is the same again, with nothing to see at the seam.
+
+- The `every` of each move goes into `loop` a whole number of times. So does the `every` of a `scatter`, which is one time here: `[4, 4]` and not `[2, 7]`. The helpers in `tools/kit.py` split a sky of stars into three such layers.
+- `fall` and `burst` depend on chance and on the size of the window and never come back to where they were. The launcher can draw them, but they are not accepted here. `falling()` and `firework()` in `tools/kit.py` do the same with moves.
+- A move may jump from its last key to its first only where nobody sees it: outside the window, at `alpha` 0, by a whole `tile`, or by a turn that looks the same. `step` is fine for sprites that take turns.
+
+`tools/build.py` checks this by drawing the picture right before and right after every such point, in three window sizes, and by comparing the first picture with the one a loop later.
 
 ## Changing the format
 

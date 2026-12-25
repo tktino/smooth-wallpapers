@@ -1,0 +1,17 @@
+{
+  "id": "stone-garden",
+  "name": "Stone Garden",
+  "kind": "live",
+  "category": "nature",
+  "order": 50,
+  "about": "Raked sand, three stones, and now and then a leaf.",
+  "added": "2026-12-24",
+  "tags": [
+    "zen",
+    "garden",
+    "calm",
+    "minimal"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

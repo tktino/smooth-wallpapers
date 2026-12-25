@@ -1,0 +1,15 @@
+{
+  "id": "budgies",
+  "name": "Budgies",
+  "kind": "live",
+  "category": "pets",
+  "order": 15,
+  "about": "Four birds sit on a wire. The fifth has other plans.",
+  "added": "2026-12-24",
+  "tags": [
+    "birds",
+    "sky"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

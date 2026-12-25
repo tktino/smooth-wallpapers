@@ -1,0 +1,17 @@
+{
+  "id": "tide-pool",
+  "name": "Tide Pool",
+  "kind": "live",
+  "category": "nature",
+  "order": 49,
+  "about": "A crab goes for a walk under the ripples.",
+  "added": "2026-12-24",
+  "tags": [
+    "water",
+    "crab",
+    "sea",
+    "calm"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

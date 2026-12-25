@@ -1,0 +1,17 @@
+{
+  "id": "cloud-harbor",
+  "name": "Cloud Harbor",
+  "kind": "live",
+  "category": "pastel",
+  "order": 34,
+  "about": "Sails between the clouds. Wait for the whale.",
+  "added": "2026-12-24",
+  "tags": [
+    "pastel",
+    "sky",
+    "boats",
+    "whale"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

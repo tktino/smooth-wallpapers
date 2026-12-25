@@ -1,0 +1,17 @@
+{
+  "id": "canal-houses",
+  "name": "Canal Houses",
+  "kind": "live",
+  "category": "cities",
+  "order": 18,
+  "about": "Crooked houses, their mirror in the water, and somebody late for work.",
+  "added": "2026-12-24",
+  "tags": [
+    "amsterdam",
+    "city",
+    "water",
+    "bike"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

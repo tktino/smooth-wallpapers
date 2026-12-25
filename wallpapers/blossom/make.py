@@ -44,4 +44,4 @@ layers = [
     path("".join(flower(*f) for f in mid), "#F9C6D3", 0.74, HANG, moves=sway), path("".join(flower(*f) for f in top), "#FFE9EC", 0.76, HANG, moves=sway),
     path("".join(oval(x, y, s * 0.2) for x, y, s, _ in mid + top), "#D9587F", 0.77, HANG, moves=sway),
     {"kind": "fall", "depth": 0.9, "seed": 19, "count": 14, "cell": 3, "speed": [26, 42], "drift": -20, "sway": [14, 34], "swing": [4, 8], "sprites": petals}]
-write(__file__, layers, ["#F8D8E0", "#FCE8E4", "#FBDCD6", "#E9B6C8"], [0, 0.35, 0.66, 1], still=9)
+write(__file__, layers, ["#F8D8E0", "#FCE8E4", "#FBDCD6", "#E9B6C8"], [0, 0.35, 0.66, 1], 30, still=9)

@@ -2,8 +2,8 @@
   "id": "night-drive",
   "name": "Night Drive",
   "kind": "live",
-  "category": "live-art",
-  "order": 18,
+  "category": "wonder",
+  "order": 61,
   "about": "A striped sun, two palms and a grid that never ends.",
   "added": "2026-12-24",
   "tags": [
@@ -11,7 +11,6 @@
     "sunset",
     "neon"
   ],
-  "motionFrom": 4,
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers"
 }

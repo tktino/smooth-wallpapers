@@ -1,0 +1,17 @@
+{
+  "id": "corner-kitchen",
+  "name": "Corner Kitchen",
+  "kind": "live",
+  "category": "little-rooms",
+  "order": 9,
+  "about": "Soup on the stove, breakfast on the table, and somebody in the wall.",
+  "added": "2026-12-24",
+  "tags": [
+    "room",
+    "kitchen",
+    "mouse",
+    "food"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

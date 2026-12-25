@@ -1,0 +1,16 @@
+{
+  "id": "hover-race",
+  "name": "Hover Race",
+  "kind": "live",
+  "category": "retro-games",
+  "order": 3,
+  "about": "A race on a road of light, below a city that never sleeps.",
+  "added": "2026-12-24",
+  "tags": [
+    "race",
+    "neon",
+    "space"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "marigolds",
+  "name": "Marigolds",
+  "kind": "live",
+  "category": "holidays",
+  "order": 29,
+  "about": "Paper flags, candles and a crown of flowers for the Day of the Dead.",
+  "added": "2026-12-24",
+  "tags": [
+    "dia-de-muertos",
+    "flowers",
+    "candles"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

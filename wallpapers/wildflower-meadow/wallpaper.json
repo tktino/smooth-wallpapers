@@ -1,0 +1,16 @@
+{
+  "id": "wildflower-meadow",
+  "name": "Wildflowers",
+  "kind": "live",
+  "category": "pastel",
+  "order": 35,
+  "about": "A meadow in the wind and a very busy bee.",
+  "added": "2026-12-24",
+  "tags": [
+    "pastel",
+    "flowers",
+    "bee"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

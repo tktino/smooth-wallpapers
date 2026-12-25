@@ -2,8 +2,8 @@
   "id": "neon-rain",
   "name": "Neon Rain",
   "kind": "live",
-  "category": "live-pixels",
-  "order": 11,
+  "category": "cities",
+  "order": 21,
   "about": "A wet city at night. The signs flicker, the street mirrors them.",
   "added": "2026-12-24",
   "tags": [
@@ -11,7 +11,6 @@
     "city",
     "rain"
   ],
-  "motionFrom": 4,
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers"
 }

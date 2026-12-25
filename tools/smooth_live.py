@@ -1,5 +1,5 @@
 """Draws a Smooth live wallpaper at one moment. The reference for docs/FORMAT.md: same file, size and time, same picture."""
-import json, math, re
+import functools, json, math, re
 from PIL import Image, ImageDraw, ImageColor
 
 BASE_W, BASE_H, PAD = 360.0, 780.0, 24.0
@@ -66,6 +66,7 @@ def sprite(rows, colors):
     return im
 
 
+@functools.lru_cache(4096)
 def outline(d):
     """The shapes of a path as lists of points. M L H V C Q Z, capital letters only."""
     parts = re.findall(r"[MLHVCQZ]|-?\d*\.?\d+", d)
@@ -189,26 +190,38 @@ class Live:
                 x += step
         z = 3
         c, s = math.cos(math.radians(m["turn"])) * m["scale"], math.sin(math.radians(m["turn"])) * m["scale"]
-        mask = Image.new("L", (im.width * z, im.height * z))
-        line = Image.new("L", mask.size) if n.get("stroke") else None
-        shapes = outline(n["d"])
+        shapes = [(p, shut) for pts, shut in outline(n["d"]) for p in [[((a * c - b * s) * u * z, (y + a * s + b * c) * u * z) for a, b in pts]]]
+        pen = n.get("width", 1) * m["scale"] * u * z if n.get("stroke") else 0
+        # Only the part of the window that the shape touches.
+        big, all_ = pen / 2 + z, []
         for ox in spots:
-            for pts, shut in shapes:
-                p = [((ox + a * c - b * s) * u * z, (y + a * s + b * c) * u * z) for a, b in pts]
-                if n.get("fill") and len(p) > 2:
-                    ImageDraw.Draw(mask).polygon(p, fill=255)
-                if line:
-                    w = n.get("width", 1) * m["scale"] * u * z
-                    d = ImageDraw.Draw(line)
-                    d.line(p + p[:1] if shut else p, fill=255, width=max(1, round(w)), joint="curve")
-                    for e in p:
-                        d.ellipse([e[0] - w / 2, e[1] - w / 2, e[0] + w / 2, e[1] + w / 2], fill=255)
+            for p, shut in shapes:
+                q = [(a + ox * u * z, b) for a, b in p]
+                x0, y0, x1, y1 = min(a for a, _ in q) - big, min(b for _, b in q) - big, max(a for a, _ in q) + big, max(b for _, b in q) + big
+                if x1 > 0 and y1 > 0 and x0 < im.width * z and y0 < im.height * z:
+                    all_.append((q, shut, x0, y0, x1, y1))
+        if not all_:
+            return
+        X0, Y0 = max(0, math.floor(min(e[2] for e in all_) / z)), max(0, math.floor(min(e[3] for e in all_) / z))
+        X1, Y1 = min(im.width, math.ceil(max(e[4] for e in all_) / z)), min(im.height, math.ceil(max(e[5] for e in all_) / z))
+        mask = Image.new("L", ((X1 - X0) * z, (Y1 - Y0) * z))
+        line = Image.new("L", mask.size) if pen else None
+        fill, d = ImageDraw.Draw(mask), ImageDraw.Draw(line) if line else None
+        for q, shut, *_ in all_:
+            p = [(a - X0 * z, b - Y0 * z) for a, b in q]
+            if n.get("fill") and len(p) > 2:
+                fill.polygon(p, fill=255)
+            if line:
+                d.line(p + p[:1] if shut else p, fill=255, width=max(1, round(pen)), joint="curve")
+                for e in p:
+                    d.ellipse([e[0] - pen / 2, e[1] - pen / 2, e[0] + pen / 2, e[1] + pen / 2], fill=255)
+        size = (X1 - X0, Y1 - Y0)
         for k, a in (("fill", mask), ("stroke", line)):
             if a and n.get(k):
                 col = rgba(n[k], m["alpha"])
-                q = Image.new("RGBA", im.size, col[:3] + (0,))
-                q.putalpha(a.resize(im.size, Image.BOX).point(lambda v, f=col[3] / 255: round(v * f)))
-                im.alpha_composite(q)
+                q = Image.new("RGBA", size, col[:3] + (0,))
+                q.putalpha(a.resize(size, Image.BOX).point(lambda v, f=col[3] / 255: round(v * f)))
+                im.alpha_composite(q, (X0, Y0))
 
     def _fall(self, im, n, t, u):
         m = moved(n, t)

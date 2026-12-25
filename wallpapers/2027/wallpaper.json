@@ -2,8 +2,8 @@
   "id": "2027",
   "name": "2027",
   "kind": "live",
-  "category": "live-pixels",
-  "order": 1,
+  "category": "holidays",
+  "order": 22,
   "about": "The old year drops out, the new one falls into place. Pixel numbers and fireworks over a smooth night.",
   "added": "2026-12-24",
   "tags": [
@@ -12,7 +12,6 @@
     "vector",
     "new year"
   ],
-  "motionFrom": 1.5,
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers"
 }

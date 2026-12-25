@@ -2,8 +2,8 @@
   "id": "orrery",
   "name": "Orrery",
   "kind": "live",
-  "category": "live-art",
-  "order": 17,
+  "category": "wonder",
+  "order": 62,
   "about": "A brass model of the planets on old paper, turning at its own pace.",
   "added": "2026-12-24",
   "tags": [
@@ -11,7 +11,6 @@
     "paper",
     "light"
   ],
-  "motionFrom": 3,
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers"
 }

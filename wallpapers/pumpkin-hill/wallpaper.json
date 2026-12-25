@@ -1,0 +1,16 @@
+{
+  "id": "pumpkin-hill",
+  "name": "Pumpkin Hill",
+  "kind": "live",
+  "category": "holidays",
+  "order": 30,
+  "about": "Three grins, a few bats, and a ghost who is a little shy.",
+  "added": "2026-12-24",
+  "tags": [
+    "halloween",
+    "pumpkin",
+    "night"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

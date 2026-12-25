@@ -53,4 +53,4 @@ layers = [
     pixels(water, {"y": "#FFC46B", "c": "#5FE0E8", "p": "#FF7FC0", "b": "#2A1748"}, 4, 0.67, (0.5, 0.865), hold=(0.5, 0), tile=True, alpha=0.32, moves=[move("x", 3, 0, 2, 0, -2, 0)]),
     *[path(rect(-26, 0, 52, 5) + rect(-15, 12, 30, 4) + rect(-20, 24, 40, 4), c, 0.67, (0.5, 0.87), (x, 0), alpha=0.45, moves=[move("x", 2.6, -3, 3, -3, phase=x / 300), move("alpha", 4, 0.5, 1, 0.5, phase=x / 200)]) for x, c in ((-92, "#FF5FA2"), (104, "#5FE0E8"), (14, "#FFC46B"), (226, "#FF7F6B"))],
     {"kind": "fall", "depth": 0.9, "seed": 31, "count": 46, "cell": 1.5, "speed": [560, 720], "drift": -90, "sprites": [{"rows": ["x"] * 13, "colors": {"x": "#C9B8FF"}}], "alpha": 0.55}]
-write(__file__, layers, ["#0B0820", "#1F1140", "#4A1D5E", "#8A2F6E"], [0, 0.35, 0.62, 0.86], still=4)
+write(__file__, layers, ["#0B0820", "#1F1140", "#4A1D5E", "#8A2F6E"], [0, 0.35, 0.62, 0.86], 24, still=4)

@@ -1,0 +1,16 @@
+{
+  "id": "lantern-mouse",
+  "name": "Lantern Mouse",
+  "kind": "live",
+  "category": "retro-games",
+  "order": 4,
+  "about": "A mouse makes its rounds in an old dungeon. The slimes do not mind.",
+  "added": "2026-12-24",
+  "tags": [
+    "dungeon",
+    "mouse",
+    "pixels"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

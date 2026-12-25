@@ -2,8 +2,8 @@
   "id": "jellyfish",
   "name": "Jellyfish",
   "kind": "live",
-  "category": "live-art",
-  "order": 20,
+  "category": "nature",
+  "order": 52,
   "about": "Three jellyfish breathe in the last light from above.",
   "added": "2026-12-24",
   "tags": [
@@ -11,7 +11,6 @@
     "deep",
     "calm"
   ],
-  "motionFrom": 1,
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers"
 }

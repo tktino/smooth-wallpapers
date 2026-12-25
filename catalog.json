@@ -4,14 +4,54 @@
  "updated": "2026-12-24",
  "categories": [
   {
+   "id": "retro-games",
+   "name": "Retro games",
+   "about": "Games that never existed, in pixels and neon"
+  },
+  {
+   "id": "little-rooms",
+   "name": "Little rooms",
+   "about": "Small worlds with one corner cut open, and somebody at home"
+  },
+  {
+   "id": "pets",
+   "name": "Pets",
+   "about": "Good company for every time you look at the clock"
+  },
+  {
+   "id": "cities",
+   "name": "Cities",
+   "about": "Streets, rooftops and lights from around the world"
+  },
+  {
+   "id": "holidays",
+   "name": "Holidays",
+   "about": "Days that people look forward to, all over the world"
+  },
+  {
+   "id": "pastel",
+   "name": "Pastel paintings",
+   "about": "Soft colors, loose strokes and slow skies"
+  },
+  {
    "id": "live-pixels",
-   "name": "Live pixels",
+   "name": "Pixel scenes",
    "about": "Small pictures of big pixels, always moving"
   },
   {
-   "id": "live-art",
-   "name": "Live art",
-   "about": "Drawn with shapes instead of pixels, and just as alive"
+   "id": "nature",
+   "name": "Nature",
+   "about": "Water, gardens and creatures that take their time"
+  },
+  {
+   "id": "wonder",
+   "name": "Hobbies and wonders",
+   "about": "For whoever loves a match, a wave, a map or a good book"
+  },
+  {
+   "id": "calm",
+   "name": "Shapes and calm",
+   "about": "Not much to look at, and hard to stop looking"
   },
   {
    "id": "day-and-night",
@@ -26,10 +66,1569 @@
  ],
  "wallpapers": [
   {
+   "id": "snack-time",
+   "name": "Snack Time",
+   "kind": "live",
+   "category": "retro-games",
+   "about": "A frog, a long tongue and flying snacks. Four of them never see it coming.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "arcade",
+    "frog",
+    "food",
+    "pixels"
+   ],
+   "needs": 1,
+   "colors": [
+    "#3C8091",
+    "#44298B",
+    "#33206F",
+    "#241651"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/snack-time/preview/thumb.webp",
+     "bytes": 6234,
+     "sha256": "8b4f918784adc94f446a6b21f9267583e2f4f7a0576d2acc5d9d38ae1921f780",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/snack-time/preview/tall.webp",
+     "bytes": 17152,
+     "sha256": "af0f7fe27ffd3e8d6932ef0629c57aa875a54f3d619a045beb9e8b0911444f84",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/snack-time/preview/wide.webp",
+     "bytes": 16892,
+     "sha256": "53eca4957fc7bdfddfb82d2c1845d9e95911303aa2c7738f0955dbcdecbf4726",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/snack-time/preview/motion.webp",
+     "bytes": 547530,
+     "sha256": "b6b3cc2d3fc6cb91360cae7adbe81f171121cca5452f2fdf87f92d9bd48c52ad",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/snack-time/live.json",
+     "bytes": 19312,
+     "sha256": "93ee90ac0cad2033bd1d2407033de8bd42a204b358fdaad0c9fc4179a6924211"
+    },
+    "tall": {
+     "path": "wallpapers/snack-time/still-tall.webp",
+     "bytes": 52540,
+     "sha256": "e5179db4294324b0fbaad4089a3ee898c3a145bf32b8fbe0de60404caee2a548",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/snack-time/still-wide.webp",
+     "bytes": 57470,
+     "sha256": "b062c55bea412dbbbaac8eb211bc2a0168573487aab1ea5264244b52a7184ccd",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "gem-hop",
+   "name": "Gem Hop",
+   "kind": "live",
+   "category": "retro-games",
+   "about": "A small robot runs, jumps and never drops a gem.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "robot",
+    "jump",
+    "run",
+    "pixels"
+   ],
+   "needs": 1,
+   "colors": [
+    "#7AC7E9",
+    "#BBE6E8",
+    "#A76640",
+    "#51A972"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/gem-hop/preview/thumb.webp",
+     "bytes": 5442,
+     "sha256": "9d6a149669492bd44e7b365f2669474d651acecc0ae07c962723db579c85c0d5",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/gem-hop/preview/tall.webp",
+     "bytes": 16012,
+     "sha256": "301318efa87daac006251e00e23236cfaa0ea5fe8556cc9e7117341c5217c09c",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/gem-hop/preview/wide.webp",
+     "bytes": 19376,
+     "sha256": "21b53e90931bfe01ec6d0f65b7d5c153cdb1456c708abde825c34251a0effc5e",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/gem-hop/preview/motion.webp",
+     "bytes": 759948,
+     "sha256": "17af8760808cc4f4ec258094b642c27c49342554ba12590c413c5f4eea23389c",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 20,
+   "files": {
+    "live": {
+     "path": "wallpapers/gem-hop/live.json",
+     "bytes": 61531,
+     "sha256": "d95d178f4fb22d5a5c998a5fdd25100ea04bbde603b2ce1297376083dd2591ff"
+    },
+    "tall": {
+     "path": "wallpapers/gem-hop/still-tall.webp",
+     "bytes": 56338,
+     "sha256": "f268cc7bf3bda9eca826e1516e639f51805ce160465df85b9106d29abd526e30",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/gem-hop/still-wide.webp",
+     "bytes": 68398,
+     "sha256": "8d939fb7e3284dcfb1c57449f9f51139e99fd92b89e7feaba015faf7abfa6d6f",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "hover-race",
+   "name": "Hover Race",
+   "kind": "live",
+   "category": "retro-games",
+   "about": "A race on a road of light, below a city that never sleeps.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "race",
+    "neon",
+    "space"
+   ],
+   "needs": 1,
+   "colors": [
+    "#32227A",
+    "#201152",
+    "#763493",
+    "#E79DBD"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/hover-race/preview/thumb.webp",
+     "bytes": 6996,
+     "sha256": "93ab92b0bbde2b487650ebfc42557dc5c5daa62a5c4c082333aa72566350d637",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/hover-race/preview/tall.webp",
+     "bytes": 20032,
+     "sha256": "87c6bd6d07aac9e9d9b5287bf38d33f1f21915d49951ff8002238ffd68f97ead",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/hover-race/preview/wide.webp",
+     "bytes": 24666,
+     "sha256": "382890e37af72d10c5b7cf7e4f1bf6350fcb12206efe5f245ac7207d64ed3a4d",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/hover-race/preview/motion.webp",
+     "bytes": 448368,
+     "sha256": "5dbfe1ad4c8e14d3e91ccb735372bc90bfb8d761a9e46733cc833e49a120a727",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/hover-race/live.json",
+     "bytes": 39802,
+     "sha256": "e5d7ff345ca2efd8918a2f7e827c97024d9a72e4901d59aa1fcaa68c5b30de15"
+    },
+    "tall": {
+     "path": "wallpapers/hover-race/still-tall.webp",
+     "bytes": 77278,
+     "sha256": "e8634ae106d1d8945540ca4aed678f380c83c8c921257df409b8d40262722837",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/hover-race/still-wide.webp",
+     "bytes": 105678,
+     "sha256": "b183f48d7a323de68c0abc1ccfaad966fafaf3da14937e32f2db0532b9470e82",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "lantern-mouse",
+   "name": "Lantern Mouse",
+   "kind": "live",
+   "category": "retro-games",
+   "about": "A mouse makes its rounds in an old dungeon. The slimes do not mind.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "dungeon",
+    "mouse",
+    "pixels"
+   ],
+   "needs": 1,
+   "colors": [
+    "#1B1D3B",
+    "#434666",
+    "#827785",
+    "#18152C"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/lantern-mouse/preview/thumb.webp",
+     "bytes": 4226,
+     "sha256": "ed669542e20ab7c25911d0ec4293fe7a71df62ccc51b91f9e391d79b1f7a5dda",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/lantern-mouse/preview/tall.webp",
+     "bytes": 11012,
+     "sha256": "518750b40b73f24a927da84d9dcc5c3bced39233574eaa0059feac40ff5b5148",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/lantern-mouse/preview/wide.webp",
+     "bytes": 8988,
+     "sha256": "848a26ae7a3bfe6574ca26ec687591c90113308d3c5e786431479c108dc3df3b",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/lantern-mouse/preview/motion.webp",
+     "bytes": 491402,
+     "sha256": "4e8aed2ea433a96e184017973b71e8beeed889b38a672f994bb85f41c2bda49b",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/lantern-mouse/live.json",
+     "bytes": 26897,
+     "sha256": "902b43eddcdc33a2e31dc94cbe77a8e295525dd9d4bd08c1163e1f6b256de19b"
+    },
+    "tall": {
+     "path": "wallpapers/lantern-mouse/still-tall.webp",
+     "bytes": 39824,
+     "sha256": "7ed3fa9db2aa3b1300d454487810dc1b02ff91a574f4cec12c1282cb49f1ddeb",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/lantern-mouse/still-wide.webp",
+     "bytes": 35460,
+     "sha256": "0fececafaeaae3c97cff0cd814cf2704b85be1fcd4677efd45207687d3022d4a",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "pinball",
+   "name": "Star Pinball",
+   "kind": "live",
+   "category": "retro-games",
+   "about": "One ball, three bumpers, and nobody ever loses.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "pinball",
+    "space",
+    "neon"
+   ],
+   "needs": 1,
+   "colors": [
+    "#352085",
+    "#1B1454",
+    "#9D5E93",
+    "#C9E3E0"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/pinball/preview/thumb.webp",
+     "bytes": 6684,
+     "sha256": "6bdee6cd16f34274834d53d145f0a1c30eec7369fa67a86246495e2422c35929",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/pinball/preview/tall.webp",
+     "bytes": 22412,
+     "sha256": "4cffeb594588280ab5261283333d15e625d28df79cc95e4c745a11f667032c83",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/pinball/preview/wide.webp",
+     "bytes": 13624,
+     "sha256": "0fd92513d3f77a2cd257f229918e3066cda0b7aecfb4787a406159200272d3f9",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/pinball/preview/motion.webp",
+     "bytes": 346006,
+     "sha256": "a95f76f7d2e24310c558d456c0d532496d277a2a457f78afe095415a94d2e1bc",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/pinball/live.json",
+     "bytes": 20384,
+     "sha256": "44449107335a2755945b8de04d291f1d3163b30cc0458414cbf11a94fbca751a"
+    },
+    "tall": {
+     "path": "wallpapers/pinball/still-tall.webp",
+     "bytes": 100642,
+     "sha256": "d58ec5c378c76ef753597bbd7dcc9b8d7942903734ba30ed524ba8d864c1891f",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/pinball/still-wide.webp",
+     "bytes": 65548,
+     "sha256": "4d80062d84f7fe93057eb69d72564a103fb40a35217d897aca647998cb83196e",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "pixel-bedroom",
+   "name": "Up Too Late",
+   "kind": "live",
+   "category": "little-rooms",
+   "about": "A room for playing until late. The cat pretends to sleep.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "room",
+    "bedroom",
+    "cat",
+    "night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#4A3B81",
+    "#201B49",
+    "#342B69",
+    "#B6A3C2"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/pixel-bedroom/preview/thumb.webp",
+     "bytes": 5964,
+     "sha256": "49ddd7a1e549499c9864aa7e47fa51feda10066815ad9fafc48fe6bc34d52233",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/pixel-bedroom/preview/tall.webp",
+     "bytes": 19694,
+     "sha256": "8a2e566113895e0b2b197827d70269e9f32717f6da4296ff26bf0a7fa37fe623",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/pixel-bedroom/preview/wide.webp",
+     "bytes": 19586,
+     "sha256": "db76a775beb6e9458d1da12628b03d76ecc3da3cff32ae46ca7bb039a91c97c4",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/pixel-bedroom/preview/motion.webp",
+     "bytes": 298132,
+     "sha256": "5e1b55b12809d0d97e2b5f013c05fb3d26616774793a5a66537454edb6f04382",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/pixel-bedroom/live.json",
+     "bytes": 134116,
+     "sha256": "6ab68c8793d6cde1c0a7915d7b9c54eb620667e04fd5c9de734fb51d0b9f0131"
+    },
+    "tall": {
+     "path": "wallpapers/pixel-bedroom/still-tall.webp",
+     "bytes": 71508,
+     "sha256": "d6e53091abd30bd00e0ccea1eb9c39d4207dcfd3358b9bdacb4611c3fdc05247",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/pixel-bedroom/still-wide.webp",
+     "bytes": 73450,
+     "sha256": "40adf1f646a8fa706cb1d85c5510747f0ae345af3f4799640f14fe105095fba4",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "potion-attic",
+   "name": "Potion Attic",
+   "kind": "live",
+   "category": "little-rooms",
+   "about": "The cauldron bubbles, the broom floats and the owl keeps an eye on it all.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "room",
+    "magic",
+    "owl"
+   ],
+   "needs": 1,
+   "colors": [
+    "#2F2859",
+    "#1A1637",
+    "#6D526A",
+    "#BCAA96"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/potion-attic/preview/thumb.webp",
+     "bytes": 5458,
+     "sha256": "84ec7e4fbed3a36d5febc3e6f7db0377c99cc9b36095b6c5ffed54460630bcca",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/potion-attic/preview/tall.webp",
+     "bytes": 18768,
+     "sha256": "d2a0c5ca81a0719a6db6a25a24db8b3fb6f96a74a101820e2d68ca30136d766b",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/potion-attic/preview/wide.webp",
+     "bytes": 18472,
+     "sha256": "d5ce830d046cedd8d7e19564ae770e4ce16e753ba468a63e460bbdf557df7a30",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/potion-attic/preview/motion.webp",
+     "bytes": 321568,
+     "sha256": "012611effebd2d926456cd7b7225342b6b40754ef672c3e0f8649ce3200a2240",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/potion-attic/live.json",
+     "bytes": 86408,
+     "sha256": "75dcdad0b94795220fd5b2c5af01b464849412307b608f1707159de9ad3c91c1"
+    },
+    "tall": {
+     "path": "wallpapers/potion-attic/still-tall.webp",
+     "bytes": 74626,
+     "sha256": "fff9c087f4fc62aa6704ed73a77c21cc88a3690363303e07e588517123dd44d2",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/potion-attic/still-wide.webp",
+     "bytes": 76734,
+     "sha256": "e4f45edb12a29f6155fe852b0d1078fe1ff9809b56a270d40bedc410de3448f8",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "tiny-cafe",
+   "name": "Rainy Caf\u00e9",
+   "kind": "live",
+   "category": "little-rooms",
+   "about": "It rains outside. The bear behind the counter has all day.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "room",
+    "coffee",
+    "bear",
+    "rain"
+   ],
+   "needs": 1,
+   "colors": [
+    "#364B61",
+    "#4D6881",
+    "#976553",
+    "#E0C5AE"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/tiny-cafe/preview/thumb.webp",
+     "bytes": 5844,
+     "sha256": "fd5370dbcdccd405e31c3f7edec8c6d91e7a3ed3c3dcf0e6698f95235a281d60",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/tiny-cafe/preview/tall.webp",
+     "bytes": 19178,
+     "sha256": "5c36c5aa9f84fae5f688d6a09a32fb3dafed0ae6cd35019fd6ea61aaf4f91341",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/tiny-cafe/preview/wide.webp",
+     "bytes": 18896,
+     "sha256": "3af807fda5833fbb53ee74b205d2d822e67a0c576d32e3087e1a130bb47a942d",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/tiny-cafe/preview/motion.webp",
+     "bytes": 270876,
+     "sha256": "a3264ae51ee530626d31da5a3d97a588d92e92b07fcd0c1f4d3b9d04c25b41d5",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/tiny-cafe/live.json",
+     "bytes": 117521,
+     "sha256": "57906f989696de9d04534aa2562479de15bc82216752c6a56dbb16dc4ff64786"
+    },
+    "tall": {
+     "path": "wallpapers/tiny-cafe/still-tall.webp",
+     "bytes": 70358,
+     "sha256": "e2d38834b7c83e00c949e2ee913c22012b0329efb311e17b04cfec87b7235b5e",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/tiny-cafe/still-wide.webp",
+     "bytes": 72384,
+     "sha256": "9dbed67212fad4f47a86aec8356577bac1a0fc526f4c724bdf7ffff4dc1daad9",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "corner-kitchen",
+   "name": "Corner Kitchen",
+   "kind": "live",
+   "category": "little-rooms",
+   "about": "Soup on the stove, breakfast on the table, and somebody in the wall.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "room",
+    "kitchen",
+    "mouse",
+    "food"
+   ],
+   "needs": 1,
+   "colors": [
+    "#FEEED9",
+    "#FBDDC1",
+    "#B2D9CA",
+    "#AD8776"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/corner-kitchen/preview/thumb.webp",
+     "bytes": 5480,
+     "sha256": "b370b2baa4b5ece14090635f033fbdb9969c0c8ddb23bbf808b56ce3149747d7",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/corner-kitchen/preview/tall.webp",
+     "bytes": 18410,
+     "sha256": "c4e7eec2c2a853de1bc91be5eb47765b76f95792b36313aa2ef089305863f56c",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/corner-kitchen/preview/wide.webp",
+     "bytes": 18088,
+     "sha256": "341acce534b770d8198bbafe94c90fb29b9e7284d46da02793930917540e898e",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/corner-kitchen/preview/motion.webp",
+     "bytes": 153748,
+     "sha256": "548e3cd42d4dd07ec899984a6ed88fc3376775d10d8a88ecd35843b0b1982c1d",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/corner-kitchen/live.json",
+     "bytes": 135807,
+     "sha256": "8c5f8af739d26ff8a82b6fbda5eddafa27c4d1b214100102f66f65b77e4a4ef1"
+    },
+    "tall": {
+     "path": "wallpapers/corner-kitchen/still-tall.webp",
+     "bytes": 72616,
+     "sha256": "557d9b293bf65786f18dcf64431465454a1d4673d2348972f27bb9a79819dd55",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/corner-kitchen/still-wide.webp",
+     "bytes": 71492,
+     "sha256": "35ed6159e2be9c630d12eabd7cefb6af995244987082fd84790a57977e9958a0",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "record-corner",
+   "name": "Record Corner",
+   "kind": "live",
+   "category": "little-rooms",
+   "about": "A record, two loud speakers and a dog that knows the beat.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "room",
+    "music",
+    "dog"
+   ],
+   "needs": 1,
+   "colors": [
+    "#FBDCA8",
+    "#FEE7BF",
+    "#6C695A",
+    "#E6A768"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/record-corner/preview/thumb.webp",
+     "bytes": 7300,
+     "sha256": "e31c76e4f331c2fd18f486d82e8ed77990fb4e9539f6d27ac50dd5b5b54e4090",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/record-corner/preview/tall.webp",
+     "bytes": 24166,
+     "sha256": "79adca491d02f12d4f41e27c3cfd32151690b3709efd69f0b0b3dfa38e29ebe1",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/record-corner/preview/wide.webp",
+     "bytes": 24266,
+     "sha256": "697cb691c1eb80a2f5149d2f6ef64a7b00335abb1109412bbc17d628e983ed78",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/record-corner/preview/motion.webp",
+     "bytes": 240494,
+     "sha256": "96949d70508b138cc68de74cba07669a381b61e0cef94ebe2f18b7bb5294d4c3",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/record-corner/live.json",
+     "bytes": 110206,
+     "sha256": "719424c89b4d0828e968618f2f3295665df6d138807f95046ece7119ce8778ca"
+    },
+    "tall": {
+     "path": "wallpapers/record-corner/still-tall.webp",
+     "bytes": 87444,
+     "sha256": "abc1cc53960ab6e75edae7b7fab2bb6354c9851ecd1463a8d8524944bef3168c",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/record-corner/still-wide.webp",
+     "bytes": 91754,
+     "sha256": "d20fddb269087ffd4a087cb5c1992fbe5f6c7bb407cf0c46aec1967752970ea2",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "plant-room",
+   "name": "Plant Room",
+   "kind": "live",
+   "category": "little-rooms",
+   "about": "A little robot waters one pot, again and again, until it blooms.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "room",
+    "plants",
+    "robot"
+   ],
+   "needs": 1,
+   "colors": [
+    "#E5F6E7",
+    "#C6EBF0",
+    "#928F63",
+    "#D9C9A5"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/plant-room/preview/thumb.webp",
+     "bytes": 5282,
+     "sha256": "3e59e8f65e43521b78bf445b0b5863da4d3d137c909d008ef100de87572a9aa0",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/plant-room/preview/tall.webp",
+     "bytes": 18452,
+     "sha256": "028e585e3d903151bc10abe3f31bbe6b23eb9d7313cfd6a6c439c2f89f6b0629",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/plant-room/preview/wide.webp",
+     "bytes": 18848,
+     "sha256": "e00b16d074faa3cdd5711860290f4bda2a5bd7ac749360cd4d10712659b4739c",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/plant-room/preview/motion.webp",
+     "bytes": 338582,
+     "sha256": "1878d2d4f00f26cba4a4cee7c2b9dc63ff761acdd81761b18dc86792169cc9c4",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/plant-room/live.json",
+     "bytes": 117317,
+     "sha256": "31ab8003409a0f6faa4d3295a39e9bddbc10697ef3c609311e7296e3461e73d6"
+    },
+    "tall": {
+     "path": "wallpapers/plant-room/still-tall.webp",
+     "bytes": 73168,
+     "sha256": "3e3bc70446561433084c0fa1925f4dd48b7a952c6e715db50c161615d020bde8",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/plant-room/still-wide.webp",
+     "bytes": 78038,
+     "sha256": "581da2dec34646fc3ee5a6a328d24ee99e0e480dba5381c2c9c15b31cfe63678",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "sleepy-dog",
+   "name": "Sleepy Dog",
+   "kind": "live",
+   "category": "pets",
+   "about": "A nap in the warm spot. Watch the ear.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "dog",
+    "cozy",
+    "home"
+   ],
+   "needs": 1,
+   "colors": [
+    "#C2E1DA",
+    "#E8C48E",
+    "#9F956F",
+    "#FBF6E8"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/sleepy-dog/preview/thumb.webp",
+     "bytes": 3910,
+     "sha256": "afed108571de9d5cc4e457dd25c04a1e20aec48008fd83991eb1713cdf2aea86",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/sleepy-dog/preview/tall.webp",
+     "bytes": 12392,
+     "sha256": "53844b5afddd5fd2fac3523f8732c42064bff499967cf7fcf41684a38afca4e6",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/sleepy-dog/preview/wide.webp",
+     "bytes": 11016,
+     "sha256": "a846a653605f8df32926b919029553e94bfd3bec5bfde646020555889a385578",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/sleepy-dog/preview/motion.webp",
+     "bytes": 273730,
+     "sha256": "765fccd5476f11f578538f65e75186e655e54bd467df4cf131136c13fa84f057",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/sleepy-dog/live.json",
+     "bytes": 13451,
+     "sha256": "95f2f89c1b1406c636200a1b0eba57d2d27829c921ad3f59d880bb45fdff72b0"
+    },
+    "tall": {
+     "path": "wallpapers/sleepy-dog/still-tall.webp",
+     "bytes": 54352,
+     "sha256": "5617bc83dc0e512a0442bae24023d03b11e3cf05c7e99d2be3dec977ee815fab",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/sleepy-dog/still-wide.webp",
+     "bytes": 52654,
+     "sha256": "08fc12793068a739fd16a67cf452a480f3b93c2665ee0794f8dad8fa80374a33",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "rooftop-cat",
+   "name": "Rooftop Cat",
+   "kind": "live",
+   "category": "pets",
+   "about": "A black cat, a large moon and one moth too many.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "cat",
+    "moon",
+    "night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#2C2C55",
+    "#15163C",
+    "#55537A",
+    "#F6EAC0"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/rooftop-cat/preview/thumb.webp",
+     "bytes": 7994,
+     "sha256": "3091ccec8b6abd5214009789922c82a270bd19dc05c374f33f06fd58d3d97a7d",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/rooftop-cat/preview/tall.webp",
+     "bytes": 23092,
+     "sha256": "030ad12e556794f78419388635e184d757cc2c6c7732e61b0014c52c4bbdd5ff",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/rooftop-cat/preview/wide.webp",
+     "bytes": 20014,
+     "sha256": "142cabb19a246b90827eff4776a018b14b22b75cb3a82cf331346d102d8982c5",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/rooftop-cat/preview/motion.webp",
+     "bytes": 478060,
+     "sha256": "474f76bc7f5d49a0a1fcb7b7627467550018fa9f223fa6b46a84f4c584543059",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 20,
+   "files": {
+    "live": {
+     "path": "wallpapers/rooftop-cat/live.json",
+     "bytes": 62485,
+     "sha256": "a92fa94a04cb132cac4553140d0123546db022ba601f5607bc43453e35ee2917"
+    },
+    "tall": {
+     "path": "wallpapers/rooftop-cat/still-tall.webp",
+     "bytes": 106984,
+     "sha256": "1a3536477316b508eb62eaba5ee04020beabb8c7d3651c82d55ed95d914389ee",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/rooftop-cat/still-wide.webp",
+     "bytes": 97562,
+     "sha256": "508c4fe5f515f81f148c69b63517a27209f5e1cae37ec6ab20159ce53985a383",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "hamster",
+   "name": "Hamster Wheel",
+   "kind": "live",
+   "category": "pets",
+   "about": "Going nowhere, very fast.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "hamster",
+    "fun"
+   ],
+   "needs": 1,
+   "colors": [
+    "#FDDFC6",
+    "#CC895E",
+    "#EFCEB5",
+    "#578F98"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/hamster/preview/thumb.webp",
+     "bytes": 7480,
+     "sha256": "42f86add21120d1fa21f9f17221879db33b96dd93c27aa5f53ec23935b50b67a",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/hamster/preview/tall.webp",
+     "bytes": 24070,
+     "sha256": "ea3de0f02c5e4a3db59e89d6601f2267e9501442e14a6e7d2e43acd8a7ca5a8d",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/hamster/preview/wide.webp",
+     "bytes": 18958,
+     "sha256": "cc656ba7467b5df09fe16f3c528ebacf58cb393ce5dc4181307b589567c568b4",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/hamster/preview/motion.webp",
+     "bytes": 417628,
+     "sha256": "440972c00236bb3159bb939ce62e841684d9bcda1c97c047c3a1f65ea03ae5fa",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/hamster/live.json",
+     "bytes": 20693,
+     "sha256": "77c988546c8a5e280861d8aab3a91b64e87280de49e550d13fde0f2db647f6da"
+    },
+    "tall": {
+     "path": "wallpapers/hamster/still-tall.webp",
+     "bytes": 111470,
+     "sha256": "1fe0f640fe7b1da5b80c3fd58202bf6066776eb6509271999f4e41be8246791c",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/hamster/still-wide.webp",
+     "bytes": 97880,
+     "sha256": "005767e64c11ee29e5b45dfc7692cc9dd6489ed476a5759200f9ab682dd940f2",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "budgies",
+   "name": "Budgies",
+   "kind": "live",
+   "category": "pets",
+   "about": "Four birds sit on a wire. The fifth has other plans.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "birds",
+    "sky"
+   ],
+   "needs": 1,
+   "colors": [
+    "#F3F2DE",
+    "#CEEBEA",
+    "#A5DBD6",
+    "#82BA9F"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/budgies/preview/thumb.webp",
+     "bytes": 4540,
+     "sha256": "37fc2adba541abcbe4b6431714d5ac9715de7c591c8a3e35620583aa1892befb",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/budgies/preview/tall.webp",
+     "bytes": 14618,
+     "sha256": "63ac17e8d7fe1adcec1d05b9ce403412552f27f378c9f316ae9f66a1fa555775",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/budgies/preview/wide.webp",
+     "bytes": 14734,
+     "sha256": "2e36866881e79586dc3070617967eb40fa06123f3f86781f113840d262130f76",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/budgies/preview/motion.webp",
+     "bytes": 448114,
+     "sha256": "6c88b80c2376c54dc8978b21cea19ca8f74a083237fd6ba0f94b70efe0a28063",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/budgies/live.json",
+     "bytes": 30205,
+     "sha256": "9b6e1b16de5579112af9f4d86a7c5eaabd5fb5eeeedff07229de0330704be5ba"
+    },
+    "tall": {
+     "path": "wallpapers/budgies/still-tall.webp",
+     "bytes": 66908,
+     "sha256": "45ccf5f8fdff801cd5fac568c2faead340bf083d2444315712ff56aafa0830c3",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/budgies/still-wide.webp",
+     "bytes": 71978,
+     "sha256": "894bf5ba650c87f7276db0bc7eb3b3af9ae6392abb5428e052597b36670068fe",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "window-cat",
+   "name": "Window Cat",
+   "kind": "live",
+   "category": "pets",
+   "about": "A cat in the afternoon sun. It blinks, and its tail never rests.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "cat",
+    "cozy",
+    "day"
+   ],
+   "needs": 1,
+   "colors": [
+    "#EEC785",
+    "#E6B26D",
+    "#D2E6E2",
+    "#827152"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/window-cat/preview/thumb.webp",
+     "bytes": 4424,
+     "sha256": "da45d529e80cb4c1fe8cb9b044b5da8fd47d1fcb567a606f500bdfc7c0a18470",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/window-cat/preview/tall.webp",
+     "bytes": 11454,
+     "sha256": "9cdecef3ad4b7ad5b2761231341a99b3779e13c443c7b71cddf4bb4495713a7a",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/window-cat/preview/wide.webp",
+     "bytes": 10628,
+     "sha256": "56aaf627be497833572b00dee79e0a9014102cdbad9e9d884a891ddb103037d7",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/window-cat/preview/motion.webp",
+     "bytes": 613070,
+     "sha256": "b397270dca1d5a244e5f65c4a5664f10c94f08544009d3e5144a396c4d807039",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 48,
+   "files": {
+    "live": {
+     "path": "wallpapers/window-cat/live.json",
+     "bytes": 28698,
+     "sha256": "207b5024ba7611d65f937c1e188e6bfe8545257e746e37ece258065590101324"
+    },
+    "tall": {
+     "path": "wallpapers/window-cat/still-tall.webp",
+     "bytes": 24704,
+     "sha256": "df51f9d4583b842f2d242f0515698c81debfd442ad4fa7eb438178663b0d4b32",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/window-cat/still-wide.webp",
+     "bytes": 36520,
+     "sha256": "3d42a2f5a08ec60bb8069e9a2dcf25928bd6aaad84ed1a578ff9db235d5215b2",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "paris-morning",
+   "name": "Rooftop Morning",
+   "kind": "live",
+   "category": "cities",
+   "about": "Gray roofs, a tall tower and the first balloon of the day.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "paris",
+    "city",
+    "morning"
+   ],
+   "needs": 1,
+   "colors": [
+    "#F5D3C5",
+    "#C694A4",
+    "#BDB9DC",
+    "#7F6580"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/paris-morning/preview/thumb.webp",
+     "bytes": 7996,
+     "sha256": "762d9fe085945ed3b06348c96c3a4715ef8a556e9e4246604b1c8ce53a00e454",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/paris-morning/preview/tall.webp",
+     "bytes": 20362,
+     "sha256": "f6c3c324fbfc8e0d40b74857b91f11dcdcc72d23ed3ec6bd4e5f2cdf05a484a5",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/paris-morning/preview/wide.webp",
+     "bytes": 21922,
+     "sha256": "4a18b6159238ead2ea26c0d332efbb46e031e79d6cfd54b47b0938f822a00d7e",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/paris-morning/preview/motion.webp",
+     "bytes": 521798,
+     "sha256": "16dd89a3a9c9450ed4dfd0d1ff0e8a706b9fe2b6006f354d4c835c1ad2248766",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/paris-morning/live.json",
+     "bytes": 27935,
+     "sha256": "03d41506e07b8786e117167f5d4d1dbb1b6b5ba58df6d783eda2fda2364ee81a"
+    },
+    "tall": {
+     "path": "wallpapers/paris-morning/still-tall.webp",
+     "bytes": 72760,
+     "sha256": "524859b5cdeed972f24bacf33b42627339adcc478c70280a15d7413eca23946f",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/paris-morning/still-wide.webp",
+     "bytes": 84882,
+     "sha256": "f3a68f3876ae34b9725591a0b4d004c7a9cd5670d0317ef4e09e9f03cb678749",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "canal-houses",
+   "name": "Canal Houses",
+   "kind": "live",
+   "category": "cities",
+   "about": "Crooked houses, their mirror in the water, and somebody late for work.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "amsterdam",
+    "city",
+    "water",
+    "bike"
+   ],
+   "needs": 1,
+   "colors": [
+    "#CCD4CE",
+    "#4C7D90",
+    "#4F4A5A",
+    "#B89278"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/canal-houses/preview/thumb.webp",
+     "bytes": 9440,
+     "sha256": "870a186936167caf4f87fef9a349411d2e8baafb4aa3821263224bcfb0242155",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/canal-houses/preview/tall.webp",
+     "bytes": 25094,
+     "sha256": "1e4f022c837e0e2573b6f694198b6e27812754277c98b7ed50146411942d8080",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/canal-houses/preview/wide.webp",
+     "bytes": 26342,
+     "sha256": "ee066514b5fb875246a99e933241c24db33975b90ebb61cf603c3984a0d907b4",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/canal-houses/preview/motion.webp",
+     "bytes": 979270,
+     "sha256": "d4a2be8e5a7047defc09267104cd9fec6c5479e52691534ff07823015fce543d",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/canal-houses/live.json",
+     "bytes": 35472,
+     "sha256": "08923f028d1ffa61d1961f3ddb8dcf3c90df79701ed15534f5cd44b6b7e2a2bf"
+    },
+    "tall": {
+     "path": "wallpapers/canal-houses/still-tall.webp",
+     "bytes": 78124,
+     "sha256": "f93fe8877c4f0b2880cb7567b722afab61ba98a722c01175be54ed1ff83b0f36",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/canal-houses/still-wide.webp",
+     "bytes": 68878,
+     "sha256": "ecc1f24cd379c8c04a2dc5f5fc0aa299fdece5ea19ef960d8626d07f33382074",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "yellow-cabs",
+   "name": "Yellow Cabs",
+   "kind": "live",
+   "category": "cities",
+   "about": "The sun goes down at the very end of the avenue.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "new-york",
+    "city",
+    "cars",
+    "evening"
+   ],
+   "needs": 1,
+   "colors": [
+    "#34234F",
+    "#523F70",
+    "#2F1F42",
+    "#D79C7D"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/yellow-cabs/preview/thumb.webp",
+     "bytes": 8642,
+     "sha256": "6799d7acffb9dc8f0cb334d2f2869ca58cdffdc0b37e0474b4e18f63ff4ab5f0",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/yellow-cabs/preview/tall.webp",
+     "bytes": 25462,
+     "sha256": "69a295d145f0501a1fed8fbaf4b2d96545080fc7ca930951fc85694e8d977a3e",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/yellow-cabs/preview/wide.webp",
+     "bytes": 13104,
+     "sha256": "2d213519f011ebfff21d26bb9a9c4f9d0d61eb0695dea1c7bb2478a41a339ad9",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/yellow-cabs/preview/motion.webp",
+     "bytes": 354706,
+     "sha256": "0f5dc3e234bfa885d58a03b14c711b691daba75d2c8c8b83c0ed57b9499e1d9e",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/yellow-cabs/live.json",
+     "bytes": 66327,
+     "sha256": "7757adae1baa8efc1be05481c7b441ceb2c6d7544d9591dc37e39a9715de8df7"
+    },
+    "tall": {
+     "path": "wallpapers/yellow-cabs/still-tall.webp",
+     "bytes": 99924,
+     "sha256": "ea96fff32e7104bb8e7c5f37a3780e5c02e24133f0464db064b6be11bfb51bc8",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/yellow-cabs/still-wide.webp",
+     "bytes": 54600,
+     "sha256": "2f61c6565f2378e248659821751f0feaf0ba8de134730cc6eda788dc2e8b3e72",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "maple-pagoda",
+   "name": "Maple Pagoda",
+   "kind": "live",
+   "category": "cities",
+   "about": "Red leaves come down around an old tower.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "japan",
+    "city",
+    "autumn"
+   ],
+   "needs": 1,
+   "colors": [
+    "#F8DAC2",
+    "#87464F",
+    "#D3A19C",
+    "#E36E48"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/maple-pagoda/preview/thumb.webp",
+     "bytes": 7170,
+     "sha256": "129ed7238ddae2e7d342d26c5b3210bcffcd3e11e4982646c4d4ff91b8662291",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/maple-pagoda/preview/tall.webp",
+     "bytes": 21242,
+     "sha256": "55488630d3f84cb812c76fea2b3b910f45fca15a88b4dbdb93f573393fcfcef2",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/maple-pagoda/preview/wide.webp",
+     "bytes": 19552,
+     "sha256": "0e757b64c3e1f665de8608ab842bedd5d7ebfcceb65128cb0828a9fb2094b1bb",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/maple-pagoda/preview/motion.webp",
+     "bytes": 708818,
+     "sha256": "5f411ea50f298a96704d1b5405674915931411c14280b3900a0817a22c046aec",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/maple-pagoda/live.json",
+     "bytes": 67492,
+     "sha256": "e2a70206a2fc917815340bf367c2f2c1270c351245304ebc29ee64953c9e4192"
+    },
+    "tall": {
+     "path": "wallpapers/maple-pagoda/still-tall.webp",
+     "bytes": 87058,
+     "sha256": "47f2da635c9eeb9f34bafbb309ec8bb1759f400004aead4da794e1d1ce1d39dd",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/maple-pagoda/still-wide.webp",
+     "bytes": 85044,
+     "sha256": "7a4ff2061f348cdbc06e26dcbec81ee64abc1d773d81c87781b888bee5275a0c",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "neon-rain",
+   "name": "Neon Rain",
+   "kind": "live",
+   "category": "cities",
+   "about": "A wet city at night. The signs flicker, the street mirrors them.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "night",
+    "city",
+    "rain"
+   ],
+   "needs": 1,
+   "colors": [
+    "#130B2A",
+    "#22153D",
+    "#4D2A5C",
+    "#C0ABBE"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/neon-rain/preview/thumb.webp",
+     "bytes": 7834,
+     "sha256": "c580f3f9d8122efdfee3c31e91058d7f25ff2ab8c4533710af21b08b02b3529b",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/neon-rain/preview/tall.webp",
+     "bytes": 16306,
+     "sha256": "67a3880b4ffe8ed2c880a9c55b2f00cdbdd191c026959cf707e9f90b24559eba",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/neon-rain/preview/wide.webp",
+     "bytes": 18168,
+     "sha256": "ec5aee5db3758bfb8f0a02083fd8e771dec6625fc99d617c35b28c8126579c87",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/neon-rain/preview/motion.webp",
+     "bytes": 899252,
+     "sha256": "a890f323324f2df54f9bdf5c7c4414c8bef960af650d753c364a29b747bef980",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/neon-rain/live.json",
+     "bytes": 102133,
+     "sha256": "cb91947f5a13dd5dad78fea2ecadcf08a388ef48814df92b3322440159f3a798"
+    },
+    "tall": {
+     "path": "wallpapers/neon-rain/still-tall.webp",
+     "bytes": 42064,
+     "sha256": "ed85d06e45b68920e18eebfe13b16805f10227622f13093845a2ae4392f988a3",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/neon-rain/still-wide.webp",
+     "bytes": 52938,
+     "sha256": "a14ccb664e52b1c92fa8616b623355286cafa6c50853c21974822195093233ae",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "2027",
    "name": "2027",
    "kind": "live",
-   "category": "live-pixels",
+   "category": "holidays",
    "about": "The old year drops out, the new one falls into place. Pixel numbers and fireworks over a smooth night.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -42,58 +1641,1692 @@
    ],
    "needs": 1,
    "colors": [
-    "#3A2960",
-    "#211B4D",
-    "#111237",
-    "#F0C28A"
+    "#392760",
+    "#231D4E",
+    "#121338",
+    "#F1C287"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/2027/preview/thumb.webp",
-     "bytes": 7842,
-     "sha256": "a6b031c8a2fd0930e98da53ca1584d29ff00382964ab23b4aa1a840cf88f1e79",
+     "bytes": 7144,
+     "sha256": "ef685a71e2fa1afc20ef5e8b5adbd645265127e4eabae2484dbb85ca0469e245",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/2027/preview/tall.webp",
-     "bytes": 21648,
-     "sha256": "19921e903ca58b1bf56f001e2b2ce2595017215bdcf6627b7a653e4da7f4bab9",
+     "bytes": 20118,
+     "sha256": "bf58e21139f168d40e2c8f83db3d7d8d818f41dd3488da46a6529cbed7143748",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/2027/preview/wide.webp",
-     "bytes": 20446,
-     "sha256": "d1627c14bd67feb2398d83faa2ab1e81f12a91cee34cd5f389db71ea6370d2af",
+     "bytes": 18758,
+     "sha256": "9beae47b5f2a61eb7c5b77f505e450383dad83d4f930491eb5df40818a9bbdf3",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/2027/preview/motion.webp",
-     "bytes": 449126,
-     "sha256": "dee8fa9baf986a795501bf851cc4448d37bb874c0c9de160325ea143b4f807be",
-     "w": 270,
-     "h": 585
+     "bytes": 830396,
+     "sha256": "9eb982e8c386242d51c658a28d718e0c414a006021b8a1f2db9894b63d7db758",
+     "w": 216,
+     "h": 468
     }
    },
+   "loop": 24,
    "files": {
     "live": {
      "path": "wallpapers/2027/live.json",
-     "bytes": 6350,
-     "sha256": "ba8f59d5712ca4c9f4b3abb0630d8810c0072d8450954a2ac276faf5cf77e398"
+     "bytes": 81069,
+     "sha256": "9d97406554753af49b6d4613153e906f633457741a7e8511c005a1ca1a456436"
     },
     "tall": {
      "path": "wallpapers/2027/still-tall.webp",
-     "bytes": 73884,
-     "sha256": "e1ec2b68b2050e0a1029885fd0c20f2257013b90c537f6c47facfb10d77f51f6",
+     "bytes": 68476,
+     "sha256": "bb048dc13ca68d73c472d6204921dd4c3e226022a574fdb0f2d01c6cc0845a97",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/2027/still-wide.webp",
-     "bytes": 69864,
-     "sha256": "4423d3d9a8d213920a26f9c5bf513d0f6a17a8ff09bc30b839cebf298c4896fd",
+     "bytes": 67518,
+     "sha256": "1cbe7837830f907fdcaf981ed77f6fffc4622943a083c778680786858c3119eb",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "under-the-tree",
+   "name": "Under the Tree",
+   "kind": "live",
+   "category": "holidays",
+   "about": "Lights, presents, and a toy train that goes around and around.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "christmas",
+    "winter",
+    "train"
+   ],
+   "needs": 1,
+   "colors": [
+    "#23395D",
+    "#456168",
+    "#7F483A",
+    "#D2836B"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/under-the-tree/preview/thumb.webp",
+     "bytes": 6960,
+     "sha256": "009e6f500aeeb6758bcfe0aee2a39f50e834e1766fd090134fb0b1d359037df2",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/under-the-tree/preview/tall.webp",
+     "bytes": 24076,
+     "sha256": "3204ad3c6becd808d55195d48c6c59f67dd86e160b9a9dbfd4e4ce533e07017d",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/under-the-tree/preview/wide.webp",
+     "bytes": 22928,
+     "sha256": "53926cebcd98a4a3261d444ccd219d38463b163b86e223d4ed1b2829806137a3",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/under-the-tree/preview/motion.webp",
+     "bytes": 314110,
+     "sha256": "cb1b1b6088bc11c9b8c638b03350e7738e3e0fe98cbf5904f8abc0837719d465",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/under-the-tree/live.json",
+     "bytes": 95798,
+     "sha256": "9f3c2991629abdb33c82df2b3ebf3ba30ddd35f4ee755d046dcd07bb69787752"
+    },
+    "tall": {
+     "path": "wallpapers/under-the-tree/still-tall.webp",
+     "bytes": 110738,
+     "sha256": "c81d637837d0a8a30b994602d839781cba9371a7f4bbed426b77edb1aa38277a",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/under-the-tree/still-wide.webp",
+     "bytes": 113258,
+     "sha256": "f319caf83b4a225c0fe320cc3580c2d0af414a5d819334f321be724f9ac9c24b",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "eight-lights",
+   "name": "Eight Lights",
+   "kind": "live",
+   "category": "holidays",
+   "about": "The candles of Hanukkah light one after another while the top spins.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "hanukkah",
+    "candles"
+   ],
+   "needs": 1,
+   "colors": [
+    "#1D3263",
+    "#475478",
+    "#D7E4F6",
+    "#D1AA5B"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/eight-lights/preview/thumb.webp",
+     "bytes": 7462,
+     "sha256": "2ee838a7065890df4e39b2e213e8fac7757d1fededa1664782318ccf91f23166",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/eight-lights/preview/tall.webp",
+     "bytes": 24850,
+     "sha256": "5585e19d2e7dbd70a0d51a8b6f499868f1d28b9c19e19daf8608b076bd823e88",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/eight-lights/preview/wide.webp",
+     "bytes": 22328,
+     "sha256": "a15ea9175f5fb59b2006118d450313148c53c56d34aa6f323276b4e66cf71e5d",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/eight-lights/preview/motion.webp",
+     "bytes": 556598,
+     "sha256": "b646f29cf3edeee0bcaef27049824bb3e420942174a2262525d48aba67e6d1b4",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/eight-lights/live.json",
+     "bytes": 27697,
+     "sha256": "3649a14a5b9360fd4012f14c7e5eaedaab34fe9b6197da9606b3b5388ce848e9"
+    },
+    "tall": {
+     "path": "wallpapers/eight-lights/still-tall.webp",
+     "bytes": 123798,
+     "sha256": "fa5dc7c259fd52e2f68b4d07df31debcfcafbcbe3a5460001f49c1f4a976b3e0",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/eight-lights/still-wide.webp",
+     "bytes": 119650,
+     "sha256": "defa7f5c2d69158f03276d20035678f874e8a7905b2b184b1f971e2d7b4edd87",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "dragon-parade",
+   "name": "Dragon Parade",
+   "kind": "live",
+   "category": "holidays",
+   "about": "A dragon dances past the moon for the Lunar New Year.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "lunar-new-year",
+    "dragon",
+    "lanterns"
+   ],
+   "needs": 1,
+   "colors": [
+    "#DB573C",
+    "#911E33",
+    "#5F1428",
+    "#FBC55E"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/dragon-parade/preview/thumb.webp",
+     "bytes": 6522,
+     "sha256": "de24fae7c5eeb08704f4ae3b24b14adefdf6f4e95477f222d5ff423f8d2ef4e8",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/dragon-parade/preview/tall.webp",
+     "bytes": 20122,
+     "sha256": "446864508b149cabdbfad4e357e675649542209044d2ace977aa0c929277b523",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/dragon-parade/preview/wide.webp",
+     "bytes": 21216,
+     "sha256": "e721fb1f8da8e93ff7101903a3cf5407c0b860de23e9d46d1e169aafbfcea1b3",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/dragon-parade/preview/motion.webp",
+     "bytes": 471066,
+     "sha256": "16db78921cef2ab6faf73b0616aa71b60b4f50ae3155ca02e72618ef15a21539",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/dragon-parade/live.json",
+     "bytes": 137354,
+     "sha256": "cb6676cf9a2cf0c087fcabe77d73fdafd7f1fb9339685778ea5888d330a8d2e2"
+    },
+    "tall": {
+     "path": "wallpapers/dragon-parade/still-tall.webp",
+     "bytes": 92794,
+     "sha256": "ad99d39e2f4906e6f389621df83402078686e197ff785fcd002e21a62f2ee1b1",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/dragon-parade/still-wide.webp",
+     "bytes": 102650,
+     "sha256": "2812051359212dabd8b0bd814d987b03b3002056537d81be2723cc54e23d99cd",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "crescent-nights",
+   "name": "Crescent Nights",
+   "kind": "live",
+   "category": "holidays",
+   "about": "Lanterns, stars and a quiet city on a night of Ramadan.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "ramadan",
+    "eid",
+    "lanterns",
+    "moon"
+   ],
+   "needs": 1,
+   "colors": [
+    "#46757B",
+    "#214661",
+    "#0E2A47",
+    "#D5BC8E"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/crescent-nights/preview/thumb.webp",
+     "bytes": 8428,
+     "sha256": "89e63ee695ed9dae9ac9dda3742ae9484b33854a49dd4d7ed7d255104d72584d",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/crescent-nights/preview/tall.webp",
+     "bytes": 24976,
+     "sha256": "88db6ab55749625aa6940cb7bf5b7deab8c409db572cf92ac6bec516ef85be96",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/crescent-nights/preview/wide.webp",
+     "bytes": 23124,
+     "sha256": "e66bf20c11733c7847b8347258ceab3d00d32d258443b621868c85a8886e5dc7",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/crescent-nights/preview/motion.webp",
+     "bytes": 537524,
+     "sha256": "75eb6806c34066ae9e8d90bec98a54497446d64961e9a5b04f299a66c960f306",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/crescent-nights/live.json",
+     "bytes": 18906,
+     "sha256": "fda8ff5427fb8db5539afba8130ec713a2040e362debb2c73b36d34d82b07092"
+    },
+    "tall": {
+     "path": "wallpapers/crescent-nights/still-tall.webp",
+     "bytes": 110010,
+     "sha256": "0df74793230cc7c9f67869ea5a9ceaa142fa27e532f63b0d5471e4133a50582f",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/crescent-nights/still-wide.webp",
+     "bytes": 115932,
+     "sha256": "87fec6b712491c96f8e473b42af62c7d1da7f8b545c2a2927e52514b1560e9f2",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "rangoli",
+   "name": "Rangoli",
+   "kind": "live",
+   "category": "holidays",
+   "about": "Petals of colored powder, ringed by the small lamps of Diwali.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "diwali",
+    "lights",
+    "pattern"
+   ],
+   "needs": 1,
+   "colors": [
+    "#3B1430",
+    "#5D2937",
+    "#EA9373",
+    "#7098B6"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/rangoli/preview/thumb.webp",
+     "bytes": 12146,
+     "sha256": "1dc38d070b6c0d497d5296188ca68798df283b654800326d56a71ae6fe9d2b4d",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/rangoli/preview/tall.webp",
+     "bytes": 41050,
+     "sha256": "ea1a27aac8654c738c4ac025e1d7e7034f583460c9ab7b522cbc48c5e80b4fc6",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/rangoli/preview/wide.webp",
+     "bytes": 42950,
+     "sha256": "ed9da5f36a85d34adb49170317f0822ab3541516c90ab7b1b5ce207beed5d62a",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/rangoli/preview/motion.webp",
+     "bytes": 2039396,
+     "sha256": "43371818d00a17ed3a5dc8e23f00a7cd52858c32877e08f2c06eb940feb88913",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/rangoli/live.json",
+     "bytes": 55640,
+     "sha256": "6ed51a2a2d900e7a0c189ad172495ccbf2346fb470e5395a431a49e5d53ae2dc"
+    },
+    "tall": {
+     "path": "wallpapers/rangoli/still-tall.webp",
+     "bytes": 179624,
+     "sha256": "cc8fc43ccd5f36f5ac9ac4de585539ce0c8573e811de157eb9d320dfb9503a06",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/rangoli/still-wide.webp",
+     "bytes": 194870,
+     "sha256": "f251e048576d6fdb898d41e466ae587e83c8c88377e75ecb9a3a5d49e1629b59",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "festival-of-colors",
+   "name": "Festival of Colors",
+   "kind": "live",
+   "category": "holidays",
+   "about": "Holi: powder flies up, drifts and settles.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "holi",
+    "color",
+    "spring"
+   ],
+   "needs": 1,
+   "colors": [
+    "#FEF0EE",
+    "#FEFBF5",
+    "#9FC0E7",
+    "#FCD0B0"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/festival-of-colors/preview/thumb.webp",
+     "bytes": 6390,
+     "sha256": "db8ac2ad05e1a1c147986e6738ed5764db2aec89ab267b5ca738431476fbcbb5",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/festival-of-colors/preview/tall.webp",
+     "bytes": 18268,
+     "sha256": "9d679bf091988784c1ce2402587e16283db3a76db2d609bc67775911a7b8e00d",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/festival-of-colors/preview/wide.webp",
+     "bytes": 18084,
+     "sha256": "108f46bf1d5dc239f626562f929562c416211b08a11ae064882db5fd76bb6f48",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/festival-of-colors/preview/motion.webp",
+     "bytes": 438948,
+     "sha256": "edf8047fde987718a0d11f4f3f3ec56b15643127844f9bbbf115afabdb1e7182",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/festival-of-colors/live.json",
+     "bytes": 149108,
+     "sha256": "9747c32bba6b3a423b9138db049081b7c934e9b47e0539e53edb080cf7b3c3a7"
+    },
+    "tall": {
+     "path": "wallpapers/festival-of-colors/still-tall.webp",
+     "bytes": 77980,
+     "sha256": "48c63cc2ab65e55e33864e112075471f5cbf0058dc5210388572f8d24e63620f",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/festival-of-colors/still-wide.webp",
+     "bytes": 82334,
+     "sha256": "ec434a1f9cd0b9f9119538372b1d50289b1cd2d05b340987b5dc4851e223dc32",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "marigolds",
+   "name": "Marigolds",
+   "kind": "live",
+   "category": "holidays",
+   "about": "Paper flags, candles and a crown of flowers for the Day of the Dead.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "dia-de-muertos",
+    "flowers",
+    "candles"
+   ],
+   "needs": 1,
+   "colors": [
+    "#48184E",
+    "#873A6A",
+    "#EF9235",
+    "#FCEEE1"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/marigolds/preview/thumb.webp",
+     "bytes": 11356,
+     "sha256": "943f0545cdf8fdbb455ed36aea7dfaafa1efc3a3bbe048d4db6f9cd94633b286",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/marigolds/preview/tall.webp",
+     "bytes": 36590,
+     "sha256": "269658eba3e68f89b15cc4a047a99fda75e9ba30e2ed3b1cc7476613c0c55da4",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/marigolds/preview/wide.webp",
+     "bytes": 38862,
+     "sha256": "8149c3e839e5f1bdd1b3ea2f8581831a2abd97fa24ea7b88b1018cd89269918b",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/marigolds/preview/motion.webp",
+     "bytes": 1035132,
+     "sha256": "37b9139b798c8ca01042f19e6817988df48e7d0411f743d763771387cb9a2bab",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/marigolds/live.json",
+     "bytes": 200169,
+     "sha256": "883d6b483fd478b8af62d8aa6689d0b6c00d763b4463edcdf2e5870e6bae4eb1"
+    },
+    "tall": {
+     "path": "wallpapers/marigolds/still-tall.webp",
+     "bytes": 159492,
+     "sha256": "caf13e0d1fa7c34a5caf70f1742345bbfb8dc12ce58350d19681c6d32e53971b",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/marigolds/still-wide.webp",
+     "bytes": 179022,
+     "sha256": "2d03f7fccd61c2377e43e5f71342c5e0e4ba7dcacfcb39f22d234b2ab5037048",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "pumpkin-hill",
+   "name": "Pumpkin Hill",
+   "kind": "live",
+   "category": "holidays",
+   "about": "Three grins, a few bats, and a ghost who is a little shy.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "halloween",
+    "pumpkin",
+    "night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#744165",
+    "#30193F",
+    "#CC6D4A",
+    "#FAE0A8"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/pumpkin-hill/preview/thumb.webp",
+     "bytes": 7176,
+     "sha256": "4acd901acdbc9d4431d9c3e4be34eb76c3ccf889223061f9de898306a9f9f2e3",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/pumpkin-hill/preview/tall.webp",
+     "bytes": 22014,
+     "sha256": "7a5da2a8b80d04093abd4596144e69f5135475389317537ea07ddf61742628c1",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/pumpkin-hill/preview/wide.webp",
+     "bytes": 18636,
+     "sha256": "5041d58b13839f3226be740786093fe66a494bcce52a3877d80991f726bca18b",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/pumpkin-hill/preview/motion.webp",
+     "bytes": 444494,
+     "sha256": "9a1bf535a5c5961a67f9c074965f791e7128464fc91256d4adede30b29cc3b0d",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/pumpkin-hill/live.json",
+     "bytes": 28796,
+     "sha256": "2e1ddaf3f5b527d408b1909bfa1feae83622f1f77dabc95dd94a639b4d09574f"
+    },
+    "tall": {
+     "path": "wallpapers/pumpkin-hill/still-tall.webp",
+     "bytes": 99044,
+     "sha256": "ffeb2b35dce0236150d4be224a727d85daf6848928e688ac3b4456698033c30f",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/pumpkin-hill/still-wide.webp",
+     "bytes": 91974,
+     "sha256": "54dd51a4be23224cb3a628f12bf023801d0d3ef24329d44524077317053f967d",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "lavender-hills",
+   "name": "Lavender Hills",
+   "kind": "live",
+   "category": "pastel",
+   "about": "Rows of purple up to a small house. Later on, somebody turns on a light.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "pastel",
+    "field",
+    "flowers"
+   ],
+   "needs": 1,
+   "colors": [
+    "#DAD5EE",
+    "#AE9BCE",
+    "#F4E4E2",
+    "#C6BFE5"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/lavender-hills/preview/thumb.webp",
+     "bytes": 8210,
+     "sha256": "7e113666f5510416ba2c01e2221903a8bc6ba4952ae17131c199e28fd3b22beb",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/lavender-hills/preview/tall.webp",
+     "bytes": 30882,
+     "sha256": "b6372fec221f73da81ff1e7b8163dd82ed38d352b5b7899e1b2f2d3b4d850afa",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/lavender-hills/preview/wide.webp",
+     "bytes": 33342,
+     "sha256": "d1b0fa2ab368df2ee0a8270fb2a1ada76f3c985da2a03431ff4ee9e86fa8e237",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/lavender-hills/preview/motion.webp",
+     "bytes": 878378,
+     "sha256": "cdb62878707c7f74daa47082f0cd83190b7270bf52557561bf53c258007c488c",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/lavender-hills/live.json",
+     "bytes": 85857,
+     "sha256": "370b794e3217e3620aaf9152a54ca41b474c51c7edee1e267c094af2e80cb8cd"
+    },
+    "tall": {
+     "path": "wallpapers/lavender-hills/still-tall.webp",
+     "bytes": 176722,
+     "sha256": "c66d4b5a8a8cf068040103fb5bcb148d9eae77c83b5df74f7fb41fb6635c3c71",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/lavender-hills/still-wide.webp",
+     "bytes": 223108,
+     "sha256": "3fc5e0eb5b064e000a54277cff2337128a566e5603a8f723bbea8d85c04ca587",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "lily-pond",
+   "name": "Lily Pond",
+   "kind": "live",
+   "category": "pastel",
+   "about": "Light on the water, and a frog that hops when it feels like it.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "pastel",
+    "water",
+    "flowers",
+    "frog"
+   ],
+   "needs": 1,
+   "colors": [
+    "#B2CCE0",
+    "#BED9E2",
+    "#CAD0E6",
+    "#9DC9A9"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/lily-pond/preview/thumb.webp",
+     "bytes": 5078,
+     "sha256": "6077a8145e279716e80ff2ae1fc24131241f6ccea6fb5679febcc7f132a0efb4",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/lily-pond/preview/tall.webp",
+     "bytes": 20444,
+     "sha256": "5d2ba7254b712a463a33643ee59b345a467aebb11e700d16bf7f2db5b7e6fe19",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/lily-pond/preview/wide.webp",
+     "bytes": 19452,
+     "sha256": "3ee094b6233a6a93c9e185891bf9dd52efbef2aea29a4693426efa65cfe7bc00",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/lily-pond/preview/motion.webp",
+     "bytes": 576770,
+     "sha256": "90bf669c43afe9a518a38b57d26f1cd1f46160b503eb38f95e43107ca598ebde",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/lily-pond/live.json",
+     "bytes": 69528,
+     "sha256": "91922e14a2dee91f31c4b587b9549a7fa1fc313f6b5024e0b2df94f486f3dde1"
+    },
+    "tall": {
+     "path": "wallpapers/lily-pond/still-tall.webp",
+     "bytes": 118632,
+     "sha256": "afa8fc21feacc826b3297a1f4e3000d05ed56ecf17c820f5d27c3a5e5baca266",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/lily-pond/still-wide.webp",
+     "bytes": 125840,
+     "sha256": "60d00f854615034a4318fa79d03102cb3069c7966ff68cfdd39cde586f3e4002",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "blossom-hill",
+   "name": "Blossom Hill",
+   "kind": "live",
+   "category": "pastel",
+   "about": "One pink tree, and a rabbit on the swing.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "pastel",
+    "tree",
+    "spring",
+    "rabbit"
+   ],
+   "needs": 1,
+   "colors": [
+    "#EAE3EC",
+    "#BADBB8",
+    "#F0B4CB",
+    "#936B7A"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/blossom-hill/preview/thumb.webp",
+     "bytes": 4404,
+     "sha256": "4ef4f78e468cb676160afd63d80b0955b1b05c513f1ff6077fc0929cc41df499",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/blossom-hill/preview/tall.webp",
+     "bytes": 14748,
+     "sha256": "0f3d82528495e200711751c6b6949e65be852ba710685f909046312261a409dc",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/blossom-hill/preview/wide.webp",
+     "bytes": 11324,
+     "sha256": "d07288c4fee57c666fb1c94a399711ac26743075906c26508c7357ca451030e5",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/blossom-hill/preview/motion.webp",
+     "bytes": 353636,
+     "sha256": "8fd54533bd878eb9c010298f57e51081af6e24411550588283d314a46bb57354",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/blossom-hill/live.json",
+     "bytes": 67706,
+     "sha256": "30ad32b6daa8466faeb8d741da765a98fe8e2d70a20ccbab8382e5d8c02df3b0"
+    },
+    "tall": {
+     "path": "wallpapers/blossom-hill/still-tall.webp",
+     "bytes": 72396,
+     "sha256": "6c90f7561334b42dcf05975149995a409340252616576dc6b6289d1dee543a79",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/blossom-hill/still-wide.webp",
+     "bytes": 60082,
+     "sha256": "d46839543db7f57e46b9e99d353e44573b169b185d34d2777b24337b5eede636",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "cloud-harbor",
+   "name": "Cloud Harbor",
+   "kind": "live",
+   "category": "pastel",
+   "about": "Sails between the clouds. Wait for the whale.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "pastel",
+    "sky",
+    "boats",
+    "whale"
+   ],
+   "needs": 1,
+   "colors": [
+    "#DFDBF0",
+    "#F5DDE4",
+    "#FFF5E9",
+    "#B9A5BB"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/cloud-harbor/preview/thumb.webp",
+     "bytes": 3354,
+     "sha256": "d070894b721bec5af69a60bf3a6d692e4a4b942f2341127f395428046436ce42",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/cloud-harbor/preview/tall.webp",
+     "bytes": 11264,
+     "sha256": "945435d17eea4128bed98861ca648001c516a283be750403328a4c3ccfba83b2",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/cloud-harbor/preview/wide.webp",
+     "bytes": 11022,
+     "sha256": "e07886da8319c08fddfe160258e7e5ec08ddc613138a0180009ea307931e7567",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/cloud-harbor/preview/motion.webp",
+     "bytes": 508292,
+     "sha256": "ec9e7c8c326d2b33c8a62a08502de96c13fcf2eb7b0796a1c79e0ee45cf8c1f3",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/cloud-harbor/live.json",
+     "bytes": 79062,
+     "sha256": "a44956013290703d3d1a09d5f2ff838c9e20249763ccbbf69768a6999877c9bd"
+    },
+    "tall": {
+     "path": "wallpapers/cloud-harbor/still-tall.webp",
+     "bytes": 58426,
+     "sha256": "7c6a4cdb3ff7c2c3af71f8a80a55720e8c7fbcc4463960d84397b0e8b004d296",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/cloud-harbor/still-wide.webp",
+     "bytes": 62054,
+     "sha256": "531c85658352cedd168d6efe58b164441fa6cc98a2f15f298a7fe68c6a68621f",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "wildflower-meadow",
+   "name": "Wildflowers",
+   "kind": "live",
+   "category": "pastel",
+   "about": "A meadow in the wind and a very busy bee.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "pastel",
+    "flowers",
+    "bee"
+   ],
+   "needs": 1,
+   "colors": [
+    "#EAEDEE",
+    "#B9D1B8",
+    "#C8DCEF",
+    "#80B38F"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/wildflower-meadow/preview/thumb.webp",
+     "bytes": 6318,
+     "sha256": "ea03413c9265ef130a16bbcaa2ed2f9fe9f7fefd32f44bc1e90bcd55fc6d2cff",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/wildflower-meadow/preview/tall.webp",
+     "bytes": 23152,
+     "sha256": "05fc55d182f8b67a12d45447121acee1ee964dfc2db14f0a6eb9415fe11b7840",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/wildflower-meadow/preview/wide.webp",
+     "bytes": 26448,
+     "sha256": "412e54b6edf5b0e84e9896ebf7b4ef17444168600fc0630a8b6546b02f3f39c7",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/wildflower-meadow/preview/motion.webp",
+     "bytes": 618832,
+     "sha256": "cec8757165f38cf3eefdce67259404919083e85e2b27b1c5e9a00af0556c57be",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/wildflower-meadow/live.json",
+     "bytes": 126082,
+     "sha256": "5c10ea715ccbe4360fa934ad4926af28c3c179659103aa812717a70a4ed2725d"
+    },
+    "tall": {
+     "path": "wallpapers/wildflower-meadow/still-tall.webp",
+     "bytes": 120700,
+     "sha256": "bf88cfe48d4ab9f4a2e20a0dabb069ce825b3b65f37f550aa03358a76ec47f20",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/wildflower-meadow/still-wide.webp",
+     "bytes": 145802,
+     "sha256": "a887b0cc238cd6f9214bffc2a3620297dbbcc8ec8b8a699f87319585a41697c1",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "pancake-morning",
+   "name": "Pancake Morning",
+   "kind": "live",
+   "category": "pastel",
+   "about": "Four pancakes, a pot of tea and nowhere to be.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "pastel",
+    "food",
+    "breakfast"
+   ],
+   "needs": 1,
+   "colors": [
+    "#FDEDE5",
+    "#C4DCD0",
+    "#F0BDB3",
+    "#CDE1F2"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/pancake-morning/preview/thumb.webp",
+     "bytes": 4314,
+     "sha256": "14993fc264b8f3ffcdf929bd7d3d8a3ae0bb92324ec1e8f7f3fd6ece9c28ee42",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/pancake-morning/preview/tall.webp",
+     "bytes": 13264,
+     "sha256": "d6cbde0c9b1004432890cdd62176cca9ea918d2a2a032ed317c4b57c0399b221",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/pancake-morning/preview/wide.webp",
+     "bytes": 10506,
+     "sha256": "215f37cdae6e5511f0e63205486a831258be64781d3f1f167e3b4d9e770f6814",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/pancake-morning/preview/motion.webp",
+     "bytes": 183280,
+     "sha256": "457aa62b2246a5032d54861d09efd2c089eccc3c1795e0bbcbdb77083b6230dd",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/pancake-morning/live.json",
+     "bytes": 23841,
+     "sha256": "3b15264345e7460d934d8cdd61a23988d2103ba84dc6b8f1e83e8ea7e25fb97c"
+    },
+    "tall": {
+     "path": "wallpapers/pancake-morning/still-tall.webp",
+     "bytes": 58676,
+     "sha256": "bbd29fc50b941e88d307df4e0b9699a9171de49ae1389b10e87ca42ccb59fc9f",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/pancake-morning/still-wide.webp",
+     "bytes": 51932,
+     "sha256": "1f0a41fa1ee8a60a1fc8e3587a3a524829bdf9d8c3749f4f9cc7c9de56306fe8",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "campfire",
+   "name": "Campfire",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "A fire, a tent and more stars than you can count.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "fire",
+    "night",
+    "camping",
+    "pixels"
+   ],
+   "needs": 1,
+   "colors": [
+    "#1D2148",
+    "#0E1331",
+    "#4A3038",
+    "#D88C5B"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/campfire/preview/thumb.webp",
+     "bytes": 4866,
+     "sha256": "80124de578f35d72a9c705c5e7d2b9447cb41d0b67696381075ae0ff939ba2c2",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/campfire/preview/tall.webp",
+     "bytes": 14652,
+     "sha256": "ee212bf0386c1b4ea03387b9e0cff39a389e7d2704572052ac3848f286fa8ae4",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/campfire/preview/wide.webp",
+     "bytes": 16070,
+     "sha256": "779878a1728a87be6df25d9ce8b72aabaadf8a60943ea11624468625dd58caa5",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/campfire/preview/motion.webp",
+     "bytes": 243512,
+     "sha256": "60d36c4c6378d38171d03113e2c80ce39ec68f407fd49fcc706c3dfe5cd7e2e2",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/campfire/live.json",
+     "bytes": 41161,
+     "sha256": "d4eb4d878401bb8dc8bc7c32aff16bf73f95b1f021749b0c578955f7ebc590f8"
+    },
+    "tall": {
+     "path": "wallpapers/campfire/still-tall.webp",
+     "bytes": 54156,
+     "sha256": "24977a1075f956b98ba3299d446d7dcddbbe832646f265ed51b3dfa3c2ec0760",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/campfire/still-wide.webp",
+     "bytes": 68992,
+     "sha256": "a980c3a0d65a72daa2f5bb3747b003ef05e23de24baf965fd8aaa6da54bec6f8",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "ramen",
+   "name": "Ramen Stand",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "Rain on the roof, soup on the counter.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "food",
+    "rain",
+    "night",
+    "pixels"
+   ],
+   "needs": 1,
+   "colors": [
+    "#1A193B",
+    "#422D3F",
+    "#9D4A3F",
+    "#EDB784"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/ramen/preview/thumb.webp",
+     "bytes": 6846,
+     "sha256": "8a0a6e53d66db43194710c9d8100870aa4c26dd3f921f042c3ddeafb05bb9962",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/ramen/preview/tall.webp",
+     "bytes": 16608,
+     "sha256": "d14707ebc4477f6066b2c5d807598f7480df3eef5643ffe8f34658400cfec543",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/ramen/preview/wide.webp",
+     "bytes": 17188,
+     "sha256": "59531b7d1edd9505f61d9defcabd7caca70bd60763a360321b8b7389c6b98c64",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/ramen/preview/motion.webp",
+     "bytes": 654496,
+     "sha256": "ea25b97c3e780207c06ba7b4755fd5f669fca51ddaee86db81ef89be25f00264",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/ramen/live.json",
+     "bytes": 44913,
+     "sha256": "b4394c5703e1e23fae3fdb142a115f8da6f695cac41391c407d271dce671d775"
+    },
+    "tall": {
+     "path": "wallpapers/ramen/still-tall.webp",
+     "bytes": 42684,
+     "sha256": "c0c3624767fb2dd9692a2f73a74fad0c9672b52f255d3345cb5cf72d8338916d",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/ramen/still-wide.webp",
+     "bytes": 55478,
+     "sha256": "1f4c122017f218c8cd9d255c71c790db317cc3cf3a64f42956130a5ae583e0e5",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "aquarium",
+   "name": "Aquarium",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "Fish go about their day around a sunken castle.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "fish",
+    "water",
+    "pixels"
+   ],
+   "needs": 1,
+   "colors": [
+    "#3C85BF",
+    "#4FBADE",
+    "#285B91",
+    "#E1B894"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/aquarium/preview/thumb.webp",
+     "bytes": 8012,
+     "sha256": "3e26cda8cb207b8d376128795841fbee3365bb84571d21d9ea35485edea2962c",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/aquarium/preview/tall.webp",
+     "bytes": 19490,
+     "sha256": "813c75f0b0635c2d0be54870826ce76bbfc309da859277ece6ea0ebd4bccd0d8",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/aquarium/preview/wide.webp",
+     "bytes": 16964,
+     "sha256": "95d626b7fe3a0f9a9501d48808257d5f80a87e82e12f7a2792b1beb9723ef51a",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/aquarium/preview/motion.webp",
+     "bytes": 578878,
+     "sha256": "e83ae29a9691c7df48ac07e38d652961f78fdddc08f19f4c48776e9411d747d5",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/aquarium/live.json",
+     "bytes": 39532,
+     "sha256": "2f95410301db8cbe04e022b586ec6c2b442262508aef0d4188882cec8fd86096"
+    },
+    "tall": {
+     "path": "wallpapers/aquarium/still-tall.webp",
+     "bytes": 42044,
+     "sha256": "66e372def66fc78c8b66481e27321e71d54bdf5ef9195cebff1f500d5114b5b9",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/aquarium/still-wide.webp",
+     "bytes": 54036,
+     "sha256": "50f64e533d9117f6bf789623f71975ab36414e895d5b5c3918ee29af270934d8",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "night-train",
+   "name": "Night Train",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "The seat by the window, on the last train home.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "train",
+    "night",
+    "pixels"
+   ],
+   "needs": 1,
+   "colors": [
+    "#803E3C",
+    "#30366A",
+    "#5D2B33",
+    "#CD795A"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/night-train/preview/thumb.webp",
+     "bytes": 5468,
+     "sha256": "392a7c1935ddd78ec883bd923cf499e9a1ef65bb1276d3fa5c92818f42d16671",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/night-train/preview/tall.webp",
+     "bytes": 16934,
+     "sha256": "f20e1c18c36df2d33a81b5e122b46f419bb88afbd22861c73db26de10113f69a",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/night-train/preview/wide.webp",
+     "bytes": 15850,
+     "sha256": "017f26aee114e579c8065b2d45fe14fe28c5a2868ed3fcc9df283b0ff6d374b4",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/night-train/preview/motion.webp",
+     "bytes": 838914,
+     "sha256": "47af83032e8cc658a5de54d3a4d0a285f63cab8b0231f4fa828408e0cad20a21",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/night-train/live.json",
+     "bytes": 41106,
+     "sha256": "fd0823b8d272417df254e547651440c64adc1353a7f78211f82d4bb6c90222fc"
+    },
+    "tall": {
+     "path": "wallpapers/night-train/still-tall.webp",
+     "bytes": 66656,
+     "sha256": "3aebdd13e7fa531864a8b80d0f5e7888ff032c418934f2ae03b4f4fbd0ccf0ff",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/night-train/still-wide.webp",
+     "bytes": 72712,
+     "sha256": "6d4dc928f44d13c9c12b6405556ba3bbe1d9ab6baafe3b5603aa444805e372dd",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "cabin",
+   "name": "Winter Cabin",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "Snow outside, light inside.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "snow",
+    "winter",
+    "pixels"
+   ],
+   "needs": 1,
+   "colors": [
+    "#1B295C",
+    "#E8EBF2",
+    "#3D4D89",
+    "#7C4A38"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/cabin/preview/thumb.webp",
+     "bytes": 8354,
+     "sha256": "86b321722a013429b4f50a2766fad52f87e441105aec2b89b078ebeee083cf21",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/cabin/preview/tall.webp",
+     "bytes": 21542,
+     "sha256": "96b64772fe8927943bfd6b0a0246cd77e5ce82e67e4e8e9b523c9486b405446a",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/cabin/preview/wide.webp",
+     "bytes": 22564,
+     "sha256": "2be0d63039d33db09d14bbc56ea01ac0a0d9e25de3a3dd654791dc71c57854ef",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/cabin/preview/motion.webp",
+     "bytes": 984380,
+     "sha256": "55e31d118a9d5017728d64405e10209b93a21d0bf7980e27738d32aaaa2bdcec",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/cabin/live.json",
+     "bytes": 83199,
+     "sha256": "e24fcab07b56c5dd8f80a9c1947fc4670ea1f5950a31a8e43903cf3c9853cc53"
+    },
+    "tall": {
+     "path": "wallpapers/cabin/still-tall.webp",
+     "bytes": 64732,
+     "sha256": "370d39648098c756fc769ff70aa98b9555d3b0a7f272ceda10f19063ecce624a",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/cabin/still-wide.webp",
+     "bytes": 74824,
+     "sha256": "8d6b3a26bccb0e7e43b02a3be81238f650ce2da001e95dd65c7e6da224edb914",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "waterfall",
+   "name": "Waterfall",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "It has been falling for a long time, and it is not done.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "water",
+    "nature",
+    "pixels"
+   ],
+   "needs": 1,
+   "colors": [
+    "#35555B",
+    "#B8EAF0",
+    "#3B8791",
+    "#81CAD3"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/waterfall/preview/thumb.webp",
+     "bytes": 11482,
+     "sha256": "142184fcc4e27835f6e341bcb7e456de183745db92a22c98c68f47dd909e7635",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/waterfall/preview/tall.webp",
+     "bytes": 28628,
+     "sha256": "bf3c587f9c4c2badd366ccbdc61eebaaa248de8f8859d2587c091cd720f95848",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/waterfall/preview/wide.webp",
+     "bytes": 28956,
+     "sha256": "6233f71360e170522c4d11cac54102b7ed9131fd5100e5be17d469fb6224e567",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/waterfall/preview/motion.webp",
+     "bytes": 678408,
+     "sha256": "0cb98522f45b51d44fa1d8c7fe50b5eb17861b27f1f98e0c697e8cc53044eb2a",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/waterfall/live.json",
+     "bytes": 77821,
+     "sha256": "6ebebdf9acc5104f2619840f3ee445f05157e0b927fb7c6fc222781e37e2b7d3"
+    },
+    "tall": {
+     "path": "wallpapers/waterfall/still-tall.webp",
+     "bytes": 62968,
+     "sha256": "0bbc6299fae98e785ecdbae3d61635f4f2c2f4588244cca56fe2c4bcf3af6252",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/waterfall/still-wide.webp",
+     "bytes": 85358,
+     "sha256": "3bbf27a85de8a1a7f5332d78f9f34b5a160ab61fa817aa67c7aa0eeea27d1b26",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "caravan",
+   "name": "Caravan",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "Three camels cross the dunes in front of a huge sun.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "desert",
+    "sunset",
+    "pixels"
+   ],
+   "needs": 1,
+   "colors": [
+    "#D4776A",
+    "#86343D",
+    "#FBC687",
+    "#85477C"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/caravan/preview/thumb.webp",
+     "bytes": 5162,
+     "sha256": "9f950c7d69d9b43bbe75960584f20dd5fb14d93b2bea5306449eceadcbeeb472",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/caravan/preview/tall.webp",
+     "bytes": 19136,
+     "sha256": "afc9d70093c8c024a37875abfbc25cacdb36fd03962faa6b6537b4dbe3e03b93",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/caravan/preview/wide.webp",
+     "bytes": 19218,
+     "sha256": "a57b4af5a003b194537cfd06e941f00aa8fe417fd1c5b72879fb75005746e167",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/caravan/preview/motion.webp",
+     "bytes": 1114148,
+     "sha256": "90d72bba4056b1372da8762614c0cd0edd04cef694142622c1f404351b23c9e1",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 48,
+   "files": {
+    "live": {
+     "path": "wallpapers/caravan/live.json",
+     "bytes": 65458,
+     "sha256": "f02bed1fc7c7ec66a21c917a95ec292365c68f4b8e392a18fc5ed6156da9eb96"
+    },
+    "tall": {
+     "path": "wallpapers/caravan/still-tall.webp",
+     "bytes": 71698,
+     "sha256": "2324fccc58b290d34a886e85802ce31906d30a376b444b0a3b00e98e998823b8",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/caravan/still-wide.webp",
+     "bytes": 85896,
+     "sha256": "47d035457c7cca092e861644273062d5d1620f84536f6f4fad247d2b58d55920",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "cassette",
+   "name": "Mixtape",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "Side A, all the way through.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "music",
+    "retro",
+    "pixels"
+   ],
+   "needs": 1,
+   "colors": [
+    "#552D65",
+    "#815179",
+    "#2A1A3C",
+    "#EBD9C4"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/cassette/preview/thumb.webp",
+     "bytes": 7256,
+     "sha256": "232e7c1d7590efaed1e44d30baa23781c722d7ad918b718e35a4fdbb7995b786",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/cassette/preview/tall.webp",
+     "bytes": 19626,
+     "sha256": "7ef43f58c216a9605dda0438395b59765aa3b55761c9ecad59d85e5b8c2389c6",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/cassette/preview/wide.webp",
+     "bytes": 13332,
+     "sha256": "f8113c5731c8d06f9a2a0329cdc332843e6004e4eee88b526d929a23949858a1",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/cassette/preview/motion.webp",
+     "bytes": 539292,
+     "sha256": "32fb3c8dd77ace6f2ffc50b90eb8c895255b5d3b0ae2f0505a3cd75c576860fc",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/cassette/live.json",
+     "bytes": 28655,
+     "sha256": "1834b88b87668f43064b79ac9e0e21c78fed37e6c05627d24887bea09dde2eeb"
+    },
+    "tall": {
+     "path": "wallpapers/cassette/still-tall.webp",
+     "bytes": 55132,
+     "sha256": "07bd1303df4d1c2c83df3bccf31d0eb9b76910663946bd27b8827f732ae8d250",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/cassette/still-wide.webp",
+     "bytes": 47776,
+     "sha256": "d4137d0003d1751e45b25a6940e81ca85d72f6122be6492fa86169f5103cc822",
      "w": 2560,
      "h": 1600
     }
@@ -116,58 +3349,1690 @@
    ],
    "needs": 1,
    "colors": [
-    "#52575E",
-    "#61676E",
-    "#838992",
-    "#C0C5CD"
+    "#53585F",
+    "#626870",
+    "#838891",
+    "#BEC3CB"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/snowfall/preview/thumb.webp",
-     "bytes": 4468,
-     "sha256": "fe92f82eab1b133c7d90df2d9ec1f533bd65c18ee13a553ba323aaa806bdc35a",
+     "bytes": 4936,
+     "sha256": "40276e5969f5924473a5eafd4c9ded5082205b7094eb35d93330a2d710a951d3",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/snowfall/preview/tall.webp",
-     "bytes": 12530,
-     "sha256": "bd5d25d83cd4f4579aba4ef3e6ece05abb90e61a33cb837d88433a69b1fd35e3",
+     "bytes": 14532,
+     "sha256": "8255ad986ce5c13fb2926488cce0827f9af5655788a1832670c0c533f54de728",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/snowfall/preview/wide.webp",
-     "bytes": 12442,
-     "sha256": "1ded71c02e8761baa5794c9d9e69f3efa080b4e9c62804b18ec86d814ec37491",
+     "bytes": 12590,
+     "sha256": "96f728a35383b165486d04b437eeba8e2e7428381bc3a76c50a5c0480fb0b030",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/snowfall/preview/motion.webp",
-     "bytes": 363482,
-     "sha256": "e12d268b369f523c7d90f46da43fc1e504e13994a9fe77a3f15c705edadaafcc",
-     "w": 270,
-     "h": 585
+     "bytes": 846174,
+     "sha256": "e49adf5225e05760fe2eaf3c8a2606a600005e4b7bd88956fdb6434f8a2ee849",
+     "w": 216,
+     "h": 468
     }
    },
+   "loop": 24,
    "files": {
     "live": {
      "path": "wallpapers/snowfall/live.json",
-     "bytes": 10621,
-     "sha256": "0833be2152b0abbad49b528e1d1f8c9d1ae30839b2026787d979e4cd8cb7ef05"
+     "bytes": 102776,
+     "sha256": "30e93d1f17e14d44e28e6fe49a588556324df0e23e5c5bd781c9251122907f9d"
     },
     "tall": {
      "path": "wallpapers/snowfall/still-tall.webp",
-     "bytes": 28106,
-     "sha256": "faabed340f9b26e1d8b489cd3890a7c6660034e8e2e6bf789789569e8c788a59",
+     "bytes": 33570,
+     "sha256": "4d067dc4416590ed1cd3c1a750c1eceea37858243e51e626a93e3431b7982352",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/snowfall/still-wide.webp",
-     "bytes": 34738,
-     "sha256": "aa6de0b94f2187086ada0234ccef0b094ac387593bff88a439bbb156eb17f8ea",
+     "bytes": 37118,
+     "sha256": "4888d0a470d11e28fd67d31748418c982055e8097a6f8a1feabd41ba86f909b4",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "aurora",
+   "name": "Aurora",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "Northern lights in stepped curtains over a sleeping pixel forest.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "night",
+    "sky",
+    "forest"
+   ],
+   "needs": 1,
+   "colors": [
+    "#183755",
+    "#061223",
+    "#4C6C81",
+    "#0D223C"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/aurora/preview/thumb.webp",
+     "bytes": 5958,
+     "sha256": "a27ad2dea2e10ef3c8bd8410dbe09d7a4c1dc55088b68561e012eb648e2f6a79",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/aurora/preview/tall.webp",
+     "bytes": 17386,
+     "sha256": "71968270fe72e7d0fb76d9d99351e8149b421c5e1418c3d2d801abca9c63ad59",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/aurora/preview/wide.webp",
+     "bytes": 20834,
+     "sha256": "79ba7d4c1cd0c57a53b916df89de00397f3808cbda513855e12bf5cdc6c4b71a",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/aurora/preview/motion.webp",
+     "bytes": 1428628,
+     "sha256": "cb98cf7bd5b7843af45ef0970639e2121c4b2f64950c62b09dac3e6dc2eaec2d",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 54,
+   "files": {
+    "live": {
+     "path": "wallpapers/aurora/live.json",
+     "bytes": 52615,
+     "sha256": "f8f2ff6d6f6113442036fb0a5f188ede72755a05d33508f3af35f3c0afc4600e"
+    },
+    "tall": {
+     "path": "wallpapers/aurora/still-tall.webp",
+     "bytes": 52374,
+     "sha256": "6c84119ab99c7ace75d2ffa025ca3c8e9fe9e5c97702f9c8b528384d89385707",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/aurora/still-wide.webp",
+     "bytes": 71926,
+     "sha256": "ecd832ffe9f917c3e167cbdcb59cf0b4db3b24b4ff01bdf459bbb51f9ce4a594",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "autumn-line",
+   "name": "Autumn Line",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "A little red train crosses a viaduct while the leaves come down.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "autumn",
+    "train",
+    "day"
+   ],
+   "needs": 1,
+   "colors": [
+    "#F1E4C6",
+    "#CFA784",
+    "#924732",
+    "#D2E1D9"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/autumn-line/preview/thumb.webp",
+     "bytes": 6194,
+     "sha256": "894755e1a58e44c15ed573d4f943ab468cc4eeba21b5fe6aa725cf6ef898439e",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/autumn-line/preview/tall.webp",
+     "bytes": 15446,
+     "sha256": "9d2b5ef480ae233bf0a4fdcbd80affa25a7e4f60f660422c1962fbaa1bbce7f6",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/autumn-line/preview/wide.webp",
+     "bytes": 16378,
+     "sha256": "c885833f088060fa3de546e9752685f8fc12cd61dff4674eae694c85a4d272bc",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/autumn-line/preview/motion.webp",
+     "bytes": 871716,
+     "sha256": "a3dfaf5af2a59fedc60da6081c67717e4258be43cb96733c4b1256f693abfde1",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 48,
+   "files": {
+    "live": {
+     "path": "wallpapers/autumn-line/live.json",
+     "bytes": 43268,
+     "sha256": "bdcedc81b45b3a332babf265b8713fd78402fb8632eba1b129a6ba54eefd0d18"
+    },
+    "tall": {
+     "path": "wallpapers/autumn-line/still-tall.webp",
+     "bytes": 43778,
+     "sha256": "103835e0e4be06f57907b11479d56e14bf73e1fafb9a17476d8c14eba22d7cc2",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/autumn-line/still-wide.webp",
+     "bytes": 52642,
+     "sha256": "d0ad4c481872d4009ab10d79467b83187a916928453c4ee0c7fe950c24712d8d",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "koi",
+   "name": "Koi",
+   "kind": "live",
+   "category": "nature",
+   "about": "Three koi circle under lily pads, seen from above.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "water",
+    "fish",
+    "calm"
+   ],
+   "needs": 1,
+   "colors": [
+    "#104E52",
+    "#0C3E43",
+    "#438F5F",
+    "#E1AA8F"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/koi/preview/thumb.webp",
+     "bytes": 5158,
+     "sha256": "a69b0f65f526b684edf21f557f887288b77fa19e37f19c4f6aaeb8f6a655a1a2",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/koi/preview/tall.webp",
+     "bytes": 16834,
+     "sha256": "b8c8bb2b33eabe995d6b2b6aa3c5aa776240bf9d39b3643f6cc7432372980e9c",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/koi/preview/wide.webp",
+     "bytes": 16966,
+     "sha256": "1d7c96791536a7226347e742703416815f009cccf38442919b0f00c0bab3f44b",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/koi/preview/motion.webp",
+     "bytes": 808342,
+     "sha256": "c19aa78f9046511f6c0fab2942b4bf7712a4e27f603b79107b24f847f032b56d",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 30,
+   "files": {
+    "live": {
+     "path": "wallpapers/koi/live.json",
+     "bytes": 89807,
+     "sha256": "99c29ed97f42b887df7f4b7adea25ccf8fd508dcf1844b9d543d34bd3690cde2"
+    },
+    "tall": {
+     "path": "wallpapers/koi/still-tall.webp",
+     "bytes": 82144,
+     "sha256": "340ba2da0ba23978787094d50147f72cf39c8a6cc5fd4dfe2c193115cb620b1d",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/koi/still-wide.webp",
+     "bytes": 85124,
+     "sha256": "04d061e5bc33f440a0370b46ce89a29c3472c57292df7d8826a1018f0b36f8a6",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "tide-pool",
+   "name": "Tide Pool",
+   "kind": "live",
+   "category": "nature",
+   "about": "A crab goes for a walk under the ripples.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "water",
+    "crab",
+    "sea",
+    "calm"
+   ],
+   "needs": 1,
+   "colors": [
+    "#61ABB4",
+    "#7EC2C4",
+    "#A2ABA8",
+    "#808B8C"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/tide-pool/preview/thumb.webp",
+     "bytes": 14386,
+     "sha256": "65778383294ba97b159b3d88725910a15c01d3e757078a373d533cdd3de22154",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/tide-pool/preview/tall.webp",
+     "bytes": 57232,
+     "sha256": "dc9577cbf8bd703b91a6912c967a16638414b703f7f952049a124588e7fa450c",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/tide-pool/preview/wide.webp",
+     "bytes": 45248,
+     "sha256": "9f84d5f5c810ae679581596ce8a14efd802978b3fd318a8ea32688cd47bf7a2b",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/tide-pool/preview/motion.webp",
+     "bytes": 1266230,
+     "sha256": "8f5af0017684bdc3c72eb09d5c8d66c346d5f0d2f4d124666032464e845bc783",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/tide-pool/live.json",
+     "bytes": 134671,
+     "sha256": "83bef41ee34786dd498100012cfb60a260f8a6006f43a388409f9f1f1efb3365"
+    },
+    "tall": {
+     "path": "wallpapers/tide-pool/still-tall.webp",
+     "bytes": 355060,
+     "sha256": "7fb288b2db5dfa774338483c029e0aa86b1c0bc4c4855cd0d4b3fc39979f2062",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/tide-pool/still-wide.webp",
+     "bytes": 312260,
+     "sha256": "cb91ce3a1cfa867a453a8f9d868bcf0a1a50d6a1579972158ed13f6df7d63195",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "stone-garden",
+   "name": "Stone Garden",
+   "kind": "live",
+   "category": "nature",
+   "about": "Raked sand, three stones, and now and then a leaf.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "zen",
+    "garden",
+    "calm",
+    "minimal"
+   ],
+   "needs": 1,
+   "colors": [
+    "#E5D9BD",
+    "#CEC2A6",
+    "#F1E5C9",
+    "#7F8484"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/stone-garden/preview/thumb.webp",
+     "bytes": 7610,
+     "sha256": "746406355fead1245ce292697b0e16a31435f0251a5b743ff91b3871f366aae2",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/stone-garden/preview/tall.webp",
+     "bytes": 30678,
+     "sha256": "b4073fe4efcf00d3e71840bc25d77b455796b907293dbc8e199d81915d3df921",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/stone-garden/preview/wide.webp",
+     "bytes": 29044,
+     "sha256": "859496ae5679d946f0c522c87a9d5a591af20e3a3c936e73ecba839fc5dd27a8",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/stone-garden/preview/motion.webp",
+     "bytes": 180796,
+     "sha256": "5c34a780b573678596b36a2cdc0ca1a21a81a2006476197786cb828a062a79b8",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/stone-garden/live.json",
+     "bytes": 150909,
+     "sha256": "f0db765abf217c094175c6fe7b7ed98e386bf79f6c5ae7cdb70093a4162b17b6"
+    },
+    "tall": {
+     "path": "wallpapers/stone-garden/still-tall.webp",
+     "bytes": 227094,
+     "sha256": "e9c754c0227f8cffef15a37947f63c1ce195f8e41981efd7f11e56742b6af9c3",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/stone-garden/still-wide.webp",
+     "bytes": 219612,
+     "sha256": "a4df67891c4593a8daa7d0c5db0865921590ca7833ce0bae51fa775fe87a9cf0",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "blossom",
+   "name": "Blossom",
+   "kind": "live",
+   "category": "nature",
+   "about": "A cherry branch in front of a pale mountain, and petals on the wind.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "spring",
+    "flowers",
+    "light"
+   ],
+   "needs": 1,
+   "colors": [
+    "#C7A0BC",
+    "#FADFE0",
+    "#FEF1EA",
+    "#8F5B80"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/blossom/preview/thumb.webp",
+     "bytes": 3670,
+     "sha256": "35713932152496b380ca1362a7cd80cf4b2e2b4195cfacb5f824bae52a302ccd",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/blossom/preview/tall.webp",
+     "bytes": 11536,
+     "sha256": "4672c0cf115b5a022612757af96e23df0cad0c81df4fe85b3158f81c7bce5f0b",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/blossom/preview/wide.webp",
+     "bytes": 12236,
+     "sha256": "3a8d10e5379149d5fd05b87c694603cddd271fbd1d988be8afdffdceb4d9aa68",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/blossom/preview/motion.webp",
+     "bytes": 521698,
+     "sha256": "d0e9cbbdc09e2e5da9ad89ef60be7613ac8e611faecc92eb567c85bd7cff2e43",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 30,
+   "files": {
+    "live": {
+     "path": "wallpapers/blossom/live.json",
+     "bytes": 80101,
+     "sha256": "7af3205d9435e4c8f64fbcc7987fd25e08bd8fa9410498aae472594f4c94f651"
+    },
+    "tall": {
+     "path": "wallpapers/blossom/still-tall.webp",
+     "bytes": 52530,
+     "sha256": "d3ba8be72cf0dd5178d60879e4b4b36e5720152692e36bdd9262f3b1383a3cb2",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/blossom/still-wide.webp",
+     "bytes": 60674,
+     "sha256": "e3853787a50f23e8f5bd1e325bb2f34646ed1183018f4f27b4b8cca755b4e8e9",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "jellyfish",
+   "name": "Jellyfish",
+   "kind": "live",
+   "category": "nature",
+   "about": "Three jellyfish breathe in the last light from above.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "sea",
+    "deep",
+    "calm"
+   ],
+   "needs": 1,
+   "colors": [
+    "#0A2950",
+    "#194F81",
+    "#1C7BA3",
+    "#A788B9"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/jellyfish/preview/thumb.webp",
+     "bytes": 4364,
+     "sha256": "0bc53f9a6695f99a7a58f8dde86a0cf6bb8d4b18f3d40be110d3349b34074a7d",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/jellyfish/preview/tall.webp",
+     "bytes": 15652,
+     "sha256": "a6c736d38abd06e78fb14aa626f0e72b0203725d46e88b609eb7848cfa7214d3",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/jellyfish/preview/wide.webp",
+     "bytes": 14786,
+     "sha256": "bbc4c56493efea7b894fa5383819e13c406aee11ba3b20fe08b58d44a69d8c4b",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/jellyfish/preview/motion.webp",
+     "bytes": 673254,
+     "sha256": "5edb3c851382ce59ad6d81eef0a086950e4b0604b853b487ff983540700f7d05",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 30,
+   "files": {
+    "live": {
+     "path": "wallpapers/jellyfish/live.json",
+     "bytes": 47910,
+     "sha256": "85fb445e10aa4fdc78a003dbfa658f6a10471fb214b42854e13e97757050bdab"
+    },
+    "tall": {
+     "path": "wallpapers/jellyfish/still-tall.webp",
+     "bytes": 85392,
+     "sha256": "aeaedbd43023003eb336a09a0011a7e1bf2cfbe81047fc662137b975a31b6a30",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/jellyfish/still-wide.webp",
+     "bytes": 92740,
+     "sha256": "326c8e27f94fba50fc19e20f84de59bb9444de8e7197e8cc2c3da56e23745a4e",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "fireflies",
+   "name": "Fireflies",
+   "kind": "live",
+   "category": "nature",
+   "about": "A clearing at night, and the small lights that live there.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "forest",
+    "night",
+    "calm"
+   ],
+   "needs": 1,
+   "colors": [
+    "#133D3A",
+    "#477768",
+    "#295951",
+    "#082323"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/fireflies/preview/thumb.webp",
+     "bytes": 5830,
+     "sha256": "fa0b5f10f004f3e3afe80f2034f204e7fbd8d088ac0e80064f05e15b8a2650ef",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/fireflies/preview/tall.webp",
+     "bytes": 17240,
+     "sha256": "9dbb6db9f903096d9ff1115ea571a97e35a2165d3f52e1b4f3c1b7b939d6ec8e",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/fireflies/preview/wide.webp",
+     "bytes": 17824,
+     "sha256": "828f6cb301a1a82a33ab173ac70b018ff34b177dbe5b51c33a8d554a5329b673",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/fireflies/preview/motion.webp",
+     "bytes": 698650,
+     "sha256": "a1ed679845801771281c36cdb68d394fcf88259b6f1c8303c6931251a1abc8f1",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 48,
+   "files": {
+    "live": {
+     "path": "wallpapers/fireflies/live.json",
+     "bytes": 47328,
+     "sha256": "4deb09188c3e1358241351b82c793ef0f9a85c29e3a70af72a583dedeb8dc8d4"
+    },
+    "tall": {
+     "path": "wallpapers/fireflies/still-tall.webp",
+     "bytes": 56676,
+     "sha256": "58f23a7e0629128848cffb0472b2f84ba3e25c9e36c6ac836802e744dcb6d8df",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/fireflies/still-wide.webp",
+     "bytes": 68670,
+     "sha256": "98f1868ccad314b188bd9491d1e499fce45c4603b3b4528bc0c660848c84d7af",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "dino-valley",
+   "name": "Dino Valley",
+   "kind": "live",
+   "category": "nature",
+   "about": "Big friends in a green valley. One of the eggs is not empty.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "dinosaurs",
+    "kids",
+    "nature"
+   ],
+   "needs": 1,
+   "colors": [
+    "#82B98F",
+    "#CEECE5",
+    "#A5DDDA",
+    "#549C68"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/dino-valley/preview/thumb.webp",
+     "bytes": 4360,
+     "sha256": "481b70fe13a9e39ac6060cc491528471d54fb4c8ae9d2f19cf114554aacfd3cd",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/dino-valley/preview/tall.webp",
+     "bytes": 14240,
+     "sha256": "e3888b6519a86a383fb2086d958db283876a0bd0ed0b6781bd83502509eeb2c8",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/dino-valley/preview/wide.webp",
+     "bytes": 15846,
+     "sha256": "d3eb7b332601596d5367d61c84cd9843b791a1d368f86df172a52cbea558bf0d",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/dino-valley/preview/motion.webp",
+     "bytes": 535642,
+     "sha256": "02c7319684076f814c5902de7d71e5bf86338ddc02e9d0a8a97bdb6c76454664",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/dino-valley/live.json",
+     "bytes": 29009,
+     "sha256": "3156169dcd6c3bd2e2f777c196053491a94fa22cfc93cc8ba576540301cb7baf"
+    },
+    "tall": {
+     "path": "wallpapers/dino-valley/still-tall.webp",
+     "bytes": 69938,
+     "sha256": "e8975d1fd137424e067023d19b875a3d5eca465beb09efbd1071aa25fa9ba80b",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/dino-valley/still-wide.webp",
+     "bytes": 85750,
+     "sha256": "589fdd754c074c69e288a3950a82e6b56a2c49519af8523ea7e74eb351b2f314",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "orbit-window",
+   "name": "Orbit Window",
+   "kind": "live",
+   "category": "wonder",
+   "about": "The world goes by below. The cat has other things to do.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "space",
+    "earth",
+    "cat"
+   ],
+   "needs": 1,
+   "colors": [
+    "#3A4461",
+    "#698A9F",
+    "#0E1538",
+    "#262F4E"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/orbit-window/preview/thumb.webp",
+     "bytes": 5312,
+     "sha256": "680c40097a2b161ca1e49130093f82b1816a8a3fecdc76ec1ae79d786f98637f",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/orbit-window/preview/tall.webp",
+     "bytes": 16674,
+     "sha256": "4b2e4906cf8f2b4b15984d11e7629f595b4be8ee036a24ee9bf236f27619cbc9",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/orbit-window/preview/wide.webp",
+     "bytes": 11584,
+     "sha256": "e936fad6a99ca6940f92d9faeed05575fe270f095be994550ad1a65ffec4a34e",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/orbit-window/preview/motion.webp",
+     "bytes": 1112894,
+     "sha256": "839d6367939268facae0c813cb8e65a444e53709d4a4076d3662d95a488f77ec",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 48,
+   "files": {
+    "live": {
+     "path": "wallpapers/orbit-window/live.json",
+     "bytes": 30944,
+     "sha256": "8d0f86809f09fcc998cca1a083b044dba5c188bc0b9370b3a7f0148cc75b48e9"
+    },
+    "tall": {
+     "path": "wallpapers/orbit-window/still-tall.webp",
+     "bytes": 73336,
+     "sha256": "68a22fbae3471fe2d4c79c17d16140a074af5791aede4ca5303628d0bdebca60",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/orbit-window/still-wide.webp",
+     "bytes": 59090,
+     "sha256": "4fa11fe582db9eb553633ca2dc790fea542206a5b1121430b5497143594af1b7",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "night-match",
+   "name": "Night Match",
+   "kind": "live",
+   "category": "wonder",
+   "about": "Full stands, bright lights, and a pass that always arrives.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "football",
+    "soccer",
+    "sports"
+   ],
+   "needs": 1,
+   "colors": [
+    "#4FA66A",
+    "#121B3E",
+    "#353C5F",
+    "#C7DBD0"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/night-match/preview/thumb.webp",
+     "bytes": 10242,
+     "sha256": "59dfa4cae2a1c18071987642b8597cbcb2dfc673567d4ed48c722b3c383a3847",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/night-match/preview/tall.webp",
+     "bytes": 33642,
+     "sha256": "a411eb07eba6421bf3212425f1c4e6010ce5c8a7671d5edb47d1704ff794312d",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/night-match/preview/wide.webp",
+     "bytes": 43276,
+     "sha256": "f503530d62f7dbf8ea03506f10cfb04387bc4f6d0e6f8fb06d21d0ce9604d3c2",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/night-match/preview/motion.webp",
+     "bytes": 981554,
+     "sha256": "48204af320ac05475d03c7eeea10a789b086d7a883f5efe0ae444d71310bed85",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 16,
+   "files": {
+    "live": {
+     "path": "wallpapers/night-match/live.json",
+     "bytes": 121035,
+     "sha256": "9dcee1afd6846f3a6bdc36b8040a8736382ae469131040e9a5d369910be36524"
+    },
+    "tall": {
+     "path": "wallpapers/night-match/still-tall.webp",
+     "bytes": 135114,
+     "sha256": "128c7f2228ffe0c375bcd22d00c169c9d250cf50f39b6500f6510a5d57f36f47",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/night-match/still-wide.webp",
+     "bytes": 191664,
+     "sha256": "4660e041a2c29bc963e7973d25070f45945b0c0de0e6dcf10c13cea9ddea48b7",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "surf-break",
+   "name": "Surf Break",
+   "kind": "live",
+   "category": "wonder",
+   "about": "One wave that never ends. Mind the fin.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "surf",
+    "sea",
+    "sports"
+   ],
+   "needs": 1,
+   "colors": [
+    "#FCCA97",
+    "#207D98",
+    "#175B77",
+    "#47BCBF"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/surf-break/preview/thumb.webp",
+     "bytes": 4862,
+     "sha256": "580f3afc20254e819e47426419fcc3d99d8c6268894913e962ff8db7e4cf6068",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/surf-break/preview/tall.webp",
+     "bytes": 16204,
+     "sha256": "75b3fe03653b33d7ba35d3ae3a4459082e19bf1f3ec2bce96f4e9eb90e13631e",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/surf-break/preview/wide.webp",
+     "bytes": 16620,
+     "sha256": "b935540d5d73a21ccc62a5d7add60777d00fb410a3fd6d31832ab15e0e334529",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/surf-break/preview/motion.webp",
+     "bytes": 414372,
+     "sha256": "28264f41096cadbd9003cf457585bf5d65aee00b7413bb685d471ce3b27dcb31",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/surf-break/live.json",
+     "bytes": 20782,
+     "sha256": "32fddbbbfc31cf5f78d8011a1839bd094bbc80c82e92db0822787d6fa3a68953"
+    },
+    "tall": {
+     "path": "wallpapers/surf-break/still-tall.webp",
+     "bytes": 76656,
+     "sha256": "50e23a9a9a9cf2fed301a755bda8d8a3b0004df9ae3a769c704f7601ecf52f53",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/surf-break/still-wide.webp",
+     "bytes": 84354,
+     "sha256": "f40dc3ae9d0807c5e5f135a26e6204a06b21a6f221e7bc16cb24410b83b76d65",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "book-nook",
+   "name": "Book Nook",
+   "kind": "live",
+   "category": "wonder",
+   "about": "Snow outside, a fire inside, one more chapter.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "books",
+    "fire",
+    "cozy",
+    "cat"
+   ],
+   "needs": 1,
+   "colors": [
+    "#73453D",
+    "#3E2E39",
+    "#C58060",
+    "#527476"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/book-nook/preview/thumb.webp",
+     "bytes": 7062,
+     "sha256": "15add23a8e979d70b01db325b1be531aaa1583d3c2fda60ad7bb4e16c5597855",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/book-nook/preview/tall.webp",
+     "bytes": 19508,
+     "sha256": "956892be348d244272731093ec83c559dee03cb81e13f97baef1b5032e66a968",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/book-nook/preview/wide.webp",
+     "bytes": 14662,
+     "sha256": "cc513d4cc3166e33c6a66a790f20a411e62e67896e03f8fb1dd07420e4e6b37e",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/book-nook/preview/motion.webp",
+     "bytes": 595182,
+     "sha256": "cf06a7c2978a9bcaeab80453449b9490d411c6425730c84d49399b0cf38f0d9b",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/book-nook/live.json",
+     "bytes": 23481,
+     "sha256": "bbb74540fbfb6713ccb3188b67ee47da0b306342d42421945e1ade1747dd551e"
+    },
+    "tall": {
+     "path": "wallpapers/book-nook/still-tall.webp",
+     "bytes": 66940,
+     "sha256": "f0c1ba1ad99700028c3b14ef99bf7404cc26118b5be989c776a7910b1d2cbe66",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/book-nook/still-wide.webp",
+     "bytes": 61210,
+     "sha256": "feb96ddeb64a58e8e1163352dfd88ddbc01f03bb6f704327514fcd4e766926e0",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "circuit-city",
+   "name": "Circuit City",
+   "kind": "live",
+   "category": "wonder",
+   "about": "Every signal finds its way. The big chip is happy about it.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "technology",
+    "circuit",
+    "green"
+   ],
+   "needs": 1,
+   "colors": [
+    "#143B3D",
+    "#0C2D30",
+    "#9ABFB1",
+    "#4F8174"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/circuit-city/preview/thumb.webp",
+     "bytes": 15636,
+     "sha256": "0d04abbb12fd0efb9420f8cdf6ea56d1c4102ae0d5c0718aee0dad8dc4f2068d",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/circuit-city/preview/tall.webp",
+     "bytes": 42562,
+     "sha256": "91a16dbfdb0514f05f9cf238a3d8ab9cc60f9fd05b99f551ce70a97af49781ca",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/circuit-city/preview/wide.webp",
+     "bytes": 30896,
+     "sha256": "bb233d1547084770f7889113f4df8cce1abc014c790fd67d21294008064a49ae",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/circuit-city/preview/motion.webp",
+     "bytes": 498922,
+     "sha256": "f6e019743584305db7ea152aafb83875c6cd7266e58a294180996476bdfc42a8",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 12,
+   "files": {
+    "live": {
+     "path": "wallpapers/circuit-city/live.json",
+     "bytes": 69242,
+     "sha256": "770f510c427f0911f7b2f3a4db2bcf58a25ddf9a09878ef5a855f4fea8519f8a"
+    },
+    "tall": {
+     "path": "wallpapers/circuit-city/still-tall.webp",
+     "bytes": 169082,
+     "sha256": "663effcca826ab7d5ba498e8c7e00c0cf7279f7a0b205afcbb5089643478f6bb",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/circuit-city/still-wide.webp",
+     "bytes": 144528,
+     "sha256": "6985c16edb7b9b525a7b0d9f7973a2bfc8fcbc5eb3c6b1b0e75fd922eb62df2c",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "star-map",
+   "name": "Star Map",
+   "kind": "live",
+   "category": "wonder",
+   "about": "Made-up constellations draw themselves, one line at a time.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "space",
+    "stars",
+    "map"
+   ],
+   "needs": 1,
+   "colors": [
+    "#1C2E5C",
+    "#253A6B",
+    "#101D3F",
+    "#95A7C4"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/star-map/preview/thumb.webp",
+     "bytes": 7206,
+     "sha256": "bdb63698807ce13b19fd375da39dd385c77922798a1ef5f50d08bf6d166da38a",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/star-map/preview/tall.webp",
+     "bytes": 27162,
+     "sha256": "b6508aaa44c4d5082f661289a212fab0ab898979c94662ba3850ebdae5fcf489",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/star-map/preview/wide.webp",
+     "bytes": 21350,
+     "sha256": "cac5ae13610bcaf64377333136a5997f92eadc165c3361b5d00863779f0de250",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/star-map/preview/motion.webp",
+     "bytes": 1315202,
+     "sha256": "c2bbc05df1f1d43b3d1e623ecda7d6bc53449c07e25e11adef5ed61ed871f271",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 48,
+   "files": {
+    "live": {
+     "path": "wallpapers/star-map/live.json",
+     "bytes": 21909,
+     "sha256": "a344712e36717b5abec5a18176f4a215765d116c1f61d321ee47334fc556c871"
+    },
+    "tall": {
+     "path": "wallpapers/star-map/still-tall.webp",
+     "bytes": 143790,
+     "sha256": "ff255479ac18dd223d97c24abc6a44f88a86407c0c8304b5022ecf4a3828b600",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/star-map/still-wide.webp",
+     "bytes": 125188,
+     "sha256": "44245f6adb84efb54a71bcda49413b3abdba0e3414ace1213e07c185f144427b",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "night-drive",
+   "name": "Night Drive",
+   "kind": "live",
+   "category": "wonder",
+   "about": "A striped sun, two palms and a grid that never ends.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "retro",
+    "sunset",
+    "neon"
+   ],
+   "needs": 1,
+   "colors": [
+    "#140732",
+    "#3A155C",
+    "#81427D",
+    "#F1BA74"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/night-drive/preview/thumb.webp",
+     "bytes": 13228,
+     "sha256": "873ed33e55612a6abb8dd0c841199492aa03e7cbc143bbcba0b981c1b97dd12d",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/night-drive/preview/tall.webp",
+     "bytes": 52106,
+     "sha256": "64168a334184b5e0ed760668e00501888d7eb7e778fec319365ca5ab6211ee54",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/night-drive/preview/wide.webp",
+     "bytes": 68450,
+     "sha256": "e0dae562959fb919a05a3ed710d1ac34af954a86e8b83333b061a6b9b1e67485",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/night-drive/preview/motion.webp",
+     "bytes": 1205298,
+     "sha256": "30e53df103079973298c50a29f51f82194552ee3081d9b4a638c2811b203ddce",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "files": {
+    "live": {
+     "path": "wallpapers/night-drive/live.json",
+     "bytes": 28627,
+     "sha256": "74576102dbb00802dca944b64792f801c88dade53cf0049691baa4a25a3379d4"
+    },
+    "tall": {
+     "path": "wallpapers/night-drive/still-tall.webp",
+     "bytes": 261970,
+     "sha256": "7e25add19d4098893722c23446f63a030818a2c77ba00c28b8e73e55142e32eb",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/night-drive/still-wide.webp",
+     "bytes": 400486,
+     "sha256": "d85b581a29912be42917cb6b8be85d5da5904ac9b7c62ba2b206cfa7351a5383",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "orrery",
+   "name": "Orrery",
+   "kind": "live",
+   "category": "wonder",
+   "about": "A brass model of the planets on old paper, turning at its own pace.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "planets",
+    "paper",
+    "light"
+   ],
+   "needs": 1,
+   "colors": [
+    "#F0E6CC",
+    "#FAF3E2",
+    "#E8DBBD",
+    "#A49072"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/orrery/preview/thumb.webp",
+     "bytes": 6694,
+     "sha256": "dbd4c4cd52df7b20678f05ed5cc330f91d7a8ba632a4fa9274f737e9c8c68600",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/orrery/preview/tall.webp",
+     "bytes": 27444,
+     "sha256": "74346e21dbeaeeb418e5db7e0c4282be0f3d770d6409474f17e63c31b1233a81",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/orrery/preview/wide.webp",
+     "bytes": 25082,
+     "sha256": "89714735b1df5ab5038805a3909a62435345714777c0b2fce7a37e6f37cf029c",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/orrery/preview/motion.webp",
+     "bytes": 815788,
+     "sha256": "e25005af7e4210ef60dd986118f7c95f1cbebe5ab238171fe71341ac1dfe62d2",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 48,
+   "files": {
+    "live": {
+     "path": "wallpapers/orrery/live.json",
+     "bytes": 33859,
+     "sha256": "bfd8c20268d5fa169c143f43e8e3178706c6c59aea057407efcb265a8c4d6178"
+    },
+    "tall": {
+     "path": "wallpapers/orrery/still-tall.webp",
+     "bytes": 144632,
+     "sha256": "af63646a6adb6af4b8b0e1c6f8db2017254d0f525206e7f4744e448c6cd8c8b8",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/orrery/still-wide.webp",
+     "bytes": 138518,
+     "sha256": "ba75554f29010747cc10d5c989367575b635f3b11a814ffcac88979fa0406a12",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "slow-tide",
+   "name": "Slow Tide",
+   "kind": "live",
+   "category": "calm",
+   "about": "Seven soft colors pass through each other.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "minimal",
+    "gradient",
+    "calm"
+   ],
+   "needs": 1,
+   "colors": [
+    "#FBD1B3",
+    "#8F62A0",
+    "#E08E9D",
+    "#3D3C76"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/slow-tide/preview/thumb.webp",
+     "bytes": 1606,
+     "sha256": "83639574b97431adedbfe04a1cd02688459a647a09731d50f43c3c1cf7934c2b",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/slow-tide/preview/tall.webp",
+     "bytes": 5174,
+     "sha256": "88dcdc6413d8005c807ef335f563a428aebdc351ae4719ef2438f0e117f54e5e",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/slow-tide/preview/wide.webp",
+     "bytes": 5940,
+     "sha256": "1313ad3487da89b508363bec50482f783c334618a774d6b41fd5f596515c03b4",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/slow-tide/preview/motion.webp",
+     "bytes": 504778,
+     "sha256": "50f354782be66f7e674b3b5930448d39d1355fafc94eb049256385a3c629f0b1",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 48,
+   "files": {
+    "live": {
+     "path": "wallpapers/slow-tide/live.json",
+     "bytes": 3243,
+     "sha256": "d29b72062293ef547c314ed7189b4dec19bf43574105e57bfa29db076b405be7"
+    },
+    "tall": {
+     "path": "wallpapers/slow-tide/still-tall.webp",
+     "bytes": 26866,
+     "sha256": "a2c92fe5ad8086bd3910e6a7bc4e2be36a838dcbd3e697c85d0d2fb5e4ce2ecc",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/slow-tide/still-wide.webp",
+     "bytes": 34678,
+     "sha256": "32cbf781e15dc206611672e360b157017e25baa19065b4cfff89964e2b06c54d",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "pendulum-wave",
+   "name": "Pendulum Wave",
+   "kind": "live",
+   "category": "calm",
+   "about": "Sixteen pendulums fall out of step, and always meet again.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "physics",
+    "minimal",
+    "pattern"
+   ],
+   "needs": 1,
+   "colors": [
+    "#F1EBDD",
+    "#F4EFE6",
+    "#EDE5D5",
+    "#948D8C"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/pendulum-wave/preview/thumb.webp",
+     "bytes": 4108,
+     "sha256": "80620ecfcfc324b76bc753fe20ff96239ea10fb23a1cf3e838f23ca7587c92d9",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/pendulum-wave/preview/tall.webp",
+     "bytes": 14024,
+     "sha256": "b5c05098caa0870d0521c08779d78137a521eccc54782f0d705e2087593654ba",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/pendulum-wave/preview/wide.webp",
+     "bytes": 14156,
+     "sha256": "eb8427142c4af6ebb8ff9fa633de28d593788eab15888e0a06c050d86ad527db",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/pendulum-wave/preview/motion.webp",
+     "bytes": 1019876,
+     "sha256": "81c5ae4b78270c00233a14f1674cc5fe7bd7d7215780b4d74ca824a6b7fe7321",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 48,
+   "files": {
+    "live": {
+     "path": "wallpapers/pendulum-wave/live.json",
+     "bytes": 14645,
+     "sha256": "71d0a9b21c5fbcf7218cba8d2c2f0dfb2bb4de5d94ff1cbbb6298cb017b92a39"
+    },
+    "tall": {
+     "path": "wallpapers/pendulum-wave/still-tall.webp",
+     "bytes": 66496,
+     "sha256": "3ca9268262dfdab631603a5a6fc36944eabbcd097f36d2510e462f11bf6eaa08",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/pendulum-wave/still-wide.webp",
+     "bytes": 73186,
+     "sha256": "c15fd4c2038f4249f4fc9dc9b058341971961f9aaabcf34c3864b4db00e9bafd",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "lava-lamp",
+   "name": "Lava Lamp",
+   "kind": "live",
+   "category": "calm",
+   "about": "Warm drops go up, cool down and come back.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "retro",
+    "seventies",
+    "calm"
+   ],
+   "needs": 1,
+   "colors": [
+    "#6D3455",
+    "#9F4C5A",
+    "#421F45",
+    "#E8B798"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/lava-lamp/preview/thumb.webp",
+     "bytes": 6398,
+     "sha256": "ba95e8ac50fb7fc162e6b2d566bffebc619f1444e6301b531c8ea6170a71fe30",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/lava-lamp/preview/tall.webp",
+     "bytes": 20444,
+     "sha256": "9dae0730e9a8c9ac4469d2ea3fdeb708cbeab41db7dbd6e64a77c3c3132f05e5",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/lava-lamp/preview/wide.webp",
+     "bytes": 16802,
+     "sha256": "a5a8523b66c9e9d9ea9d26a91a2b14e396cf02ec0d29ad33a715986a41d83968",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/lava-lamp/preview/motion.webp",
+     "bytes": 662436,
+     "sha256": "ad66e544cc72046d3606138352227a092c875bbd0c984fcc58f8262b85c5fe6e",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 48,
+   "files": {
+    "live": {
+     "path": "wallpapers/lava-lamp/live.json",
+     "bytes": 17555,
+     "sha256": "d90b2a49660cd3bf3ad2bd9cb2523158a04951eca641b6ecb6c8e73b0a3fd401"
+    },
+    "tall": {
+     "path": "wallpapers/lava-lamp/still-tall.webp",
+     "bytes": 93478,
+     "sha256": "d65e15b1c74f6997f0996bae12c19a52c7d9b34d9a6e26c49f71e720de4976e5",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/lava-lamp/still-wide.webp",
+     "bytes": 87520,
+     "sha256": "21eade5e0df59f68eb415fa828327a61bf136a9fa1e2f1d34243ee2b6ec8c743",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "quarter-turn",
+   "name": "Quarter Turn",
+   "kind": "live",
+   "category": "calm",
+   "about": "Bold tiles that turn a quarter, one after another.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "geometric",
+    "color",
+    "bold"
+   ],
+   "needs": 1,
+   "colors": [
+    "#F3D4C3",
+    "#EA8F35",
+    "#26303B",
+    "#346F91"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/quarter-turn/preview/thumb.webp",
+     "bytes": 9826,
+     "sha256": "4c9d0d3ba1a9de255cdf2961546d760e7a70ee07e9841f5d23b662e3f06faf4c",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/quarter-turn/preview/tall.webp",
+     "bytes": 26256,
+     "sha256": "f0867ffdf08b53aaeec468ff1529ff72755c1e8c8aca37cb4894debb1002b9ba",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/quarter-turn/preview/wide.webp",
+     "bytes": 19590,
+     "sha256": "224211eaa833546a9adcdc06e11bb175d33062cb70f73e9a01e6edb948ce8693",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/quarter-turn/preview/motion.webp",
+     "bytes": 1634012,
+     "sha256": "657411739cb048e485ef2880b295489ff444d743bef30afe09163c653f5cdb72",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 48,
+   "files": {
+    "live": {
+     "path": "wallpapers/quarter-turn/live.json",
+     "bytes": 24616,
+     "sha256": "cce9fd97d020c2a236ebae8e636a5d6cc01df338a5735b2f6ea70894e3dae7e7"
+    },
+    "tall": {
+     "path": "wallpapers/quarter-turn/still-tall.webp",
+     "bytes": 98886,
+     "sha256": "9af5cc4da7097d5ac7de65c9e520ce60398a870d7a5d15313719d3a53ebcb50f",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/quarter-turn/still-wide.webp",
+     "bytes": 81818,
+     "sha256": "af5b78ebd812d5b163fda0eddf930a0fefc5e63910ad43654676ed77e8b94bf7",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "lanterns",
+   "name": "Lanterns",
+   "kind": "live",
+   "category": "calm",
+   "about": "Paper lanterns rise from a lake at dusk.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-24",
+   "tags": [
+    "dusk",
+    "lights",
+    "calm"
+   ],
+   "needs": 1,
+   "colors": [
+    "#281C48",
+    "#492C5B",
+    "#7F4163",
+    "#E68D5F"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/lanterns/preview/thumb.webp",
+     "bytes": 5592,
+     "sha256": "6aeeae729037b066ceb8d60b754fe015143a7a8a9c4fe25833e3364880784e8a",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/lanterns/preview/tall.webp",
+     "bytes": 16976,
+     "sha256": "281d96a7ed50b6884367cd40a6de6e43f3d83f92fc3a9426da223e83e4f5f66b",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/lanterns/preview/wide.webp",
+     "bytes": 15498,
+     "sha256": "f56c005d32bec92e051cbea2c76256c40ccd72805b3e2045a12299bd4aeeae48",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/lanterns/preview/motion.webp",
+     "bytes": 824472,
+     "sha256": "ece154cf0039bcc18ab8f58ee9449afeeb68be51ba6d09ac63634d7afde46f23",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 30,
+   "files": {
+    "live": {
+     "path": "wallpapers/lanterns/live.json",
+     "bytes": 57938,
+     "sha256": "86658fcb458094732279f3e39b197fd7bc75e67207d894bcabb7cf92e25ca531"
+    },
+    "tall": {
+     "path": "wallpapers/lanterns/still-tall.webp",
+     "bytes": 76444,
+     "sha256": "b7d042531d6a5676fea558aa586fb4cdc3b7962a1d98d05c08b1a9abfbec2f44",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/lanterns/still-wide.webp",
+     "bytes": 76044,
+     "sha256": "025d9421abbc059ade7ddb38421568acc5b8de1a4025f31968281c030a06c127",
      "w": 2560,
      "h": 1600
     }
@@ -638,882 +5503,6 @@
      0.3,
      0.32
     ]
-   }
-  },
-  {
-   "id": "aurora",
-   "name": "Aurora",
-   "kind": "live",
-   "category": "live-pixels",
-   "about": "Northern lights in stepped curtains over a sleeping pixel forest.",
-   "by": "Smooth Launcher",
-   "license": "LicenseRef-Smooth-Wallpapers",
-   "added": "2026-12-24",
-   "tags": [
-    "night",
-    "sky",
-    "forest"
-   ],
-   "needs": 1,
-   "colors": [
-    "#183654",
-    "#061223",
-    "#496A7F",
-    "#0D223B"
-   ],
-   "preview": {
-    "thumb": {
-     "path": "wallpapers/aurora/preview/thumb.webp",
-     "bytes": 6002,
-     "sha256": "ef20edd4da127a8b47099e6c8426b829edb0eec397f1bc5ccf70c1f9a65dfa7e",
-     "w": 216,
-     "h": 468
-    },
-    "tall": {
-     "path": "wallpapers/aurora/preview/tall.webp",
-     "bytes": 17378,
-     "sha256": "945426296ec79dd4b0d2da9d92847863cb8e6eaa9d3cd5d382210d81d594e8ca",
-     "w": 540,
-     "h": 1170
-    },
-    "wide": {
-     "path": "wallpapers/aurora/preview/wide.webp",
-     "bytes": 20556,
-     "sha256": "ad40212ff160a17f5f21e742aeff309418cdc20550be7fbae1bd1c36732f0727",
-     "w": 880,
-     "h": 560
-    },
-    "motion": {
-     "path": "wallpapers/aurora/preview/motion.webp",
-     "bytes": 423616,
-     "sha256": "253506b5dff0c5c00116765d4286988eb19e4d33a229881a33911887dd80f11e",
-     "w": 270,
-     "h": 585
-    }
-   },
-   "files": {
-    "live": {
-     "path": "wallpapers/aurora/live.json",
-     "bytes": 52217,
-     "sha256": "cc80a0069cd2a9057927b4321d1c7d28d749975c9651b402bbec262c0489ac2c"
-    },
-    "tall": {
-     "path": "wallpapers/aurora/still-tall.webp",
-     "bytes": 49526,
-     "sha256": "82b65b7ac586d351624163a12a21cf8982d34fcbdecde2467c0593b62e388795",
-     "w": 1440,
-     "h": 3120
-    },
-    "wide": {
-     "path": "wallpapers/aurora/still-wide.webp",
-     "bytes": 69870,
-     "sha256": "c9bd4b6717db6ee288eb84027f65d9ebdcbd8b7555c689b95026beef61c4a8ac",
-     "w": 2560,
-     "h": 1600
-    }
-   }
-  },
-  {
-   "id": "neon-rain",
-   "name": "Neon Rain",
-   "kind": "live",
-   "category": "live-pixels",
-   "about": "A wet city at night. The signs flicker, the street mirrors them.",
-   "by": "Smooth Launcher",
-   "license": "LicenseRef-Smooth-Wallpapers",
-   "added": "2026-12-24",
-   "tags": [
-    "night",
-    "city",
-    "rain"
-   ],
-   "needs": 1,
-   "colors": [
-    "#130B2A",
-    "#24143B",
-    "#4E295B",
-    "#CDA5B5"
-   ],
-   "preview": {
-    "thumb": {
-     "path": "wallpapers/neon-rain/preview/thumb.webp",
-     "bytes": 7712,
-     "sha256": "b580945d325edd91e7d35e7ac63cb10b8ecb4004843228813605c88ed38455f7",
-     "w": 216,
-     "h": 468
-    },
-    "tall": {
-     "path": "wallpapers/neon-rain/preview/tall.webp",
-     "bytes": 15988,
-     "sha256": "8309c86b0ddf18518441c9369bdbbec7d353ddf5ec66af0abeb9b73e0460545c",
-     "w": 540,
-     "h": 1170
-    },
-    "wide": {
-     "path": "wallpapers/neon-rain/preview/wide.webp",
-     "bytes": 18056,
-     "sha256": "cb990f8d35fd450c5f8d8736017f063eaff7a24a83f1886ff2c27de5078447ba",
-     "w": 880,
-     "h": 560
-    },
-    "motion": {
-     "path": "wallpapers/neon-rain/preview/motion.webp",
-     "bytes": 432262,
-     "sha256": "a9ff61947172d2c7c65f1c3ff96bf8a6039f6e4d0e0aafc50886add1006050e3",
-     "w": 270,
-     "h": 585
-    }
-   },
-   "files": {
-    "live": {
-     "path": "wallpapers/neon-rain/live.json",
-     "bytes": 82992,
-     "sha256": "211a820922dc6592637261b0e42e75b174741b6402e81193152f4332faa0467a"
-    },
-    "tall": {
-     "path": "wallpapers/neon-rain/still-tall.webp",
-     "bytes": 41984,
-     "sha256": "337c8b120f0678814376169edc5b363a7f42df3af11c0f26d5564df70a2f6570",
-     "w": 1440,
-     "h": 3120
-    },
-    "wide": {
-     "path": "wallpapers/neon-rain/still-wide.webp",
-     "bytes": 52980,
-     "sha256": "a809472a3d0a1bc9b3718bca6a46d9a2caa9b01ad6df7f894a06884c14cb872e",
-     "w": 2560,
-     "h": 1600
-    }
-   }
-  },
-  {
-   "id": "autumn-line",
-   "name": "Autumn Line",
-   "kind": "live",
-   "category": "live-pixels",
-   "about": "A little red train crosses a viaduct while the leaves come down.",
-   "by": "Smooth Launcher",
-   "license": "LicenseRef-Smooth-Wallpapers",
-   "added": "2026-12-24",
-   "tags": [
-    "autumn",
-    "train",
-    "day"
-   ],
-   "needs": 1,
-   "colors": [
-    "#F0E4C6",
-    "#D1A885",
-    "#D2E1D9",
-    "#924A33"
-   ],
-   "preview": {
-    "thumb": {
-     "path": "wallpapers/autumn-line/preview/thumb.webp",
-     "bytes": 5344,
-     "sha256": "74e704c61eee997cec5d74c5d7e8cf710ec25e86c327910f7296a11b07c8792c",
-     "w": 216,
-     "h": 468
-    },
-    "tall": {
-     "path": "wallpapers/autumn-line/preview/tall.webp",
-     "bytes": 14214,
-     "sha256": "f70e7f764fb9786aea6ce31a844335ef266fcf70f893e3129234cfca45527116",
-     "w": 540,
-     "h": 1170
-    },
-    "wide": {
-     "path": "wallpapers/autumn-line/preview/wide.webp",
-     "bytes": 15576,
-     "sha256": "a3c1246e8ae639ff21b351c696051e308079886570aeb9768226d6b0f223eed9",
-     "w": 880,
-     "h": 560
-    },
-    "motion": {
-     "path": "wallpapers/autumn-line/preview/motion.webp",
-     "bytes": 347522,
-     "sha256": "01b5b1948e5896073a41209ebef26b10fc550264311e55fea114a26e9bb5dc96",
-     "w": 270,
-     "h": 585
-    }
-   },
-   "files": {
-    "live": {
-     "path": "wallpapers/autumn-line/live.json",
-     "bytes": 35801,
-     "sha256": "a723843ad0e8246582785be2037eeba4b05a3538e3f58a0198be8a7118409748"
-    },
-    "tall": {
-     "path": "wallpapers/autumn-line/still-tall.webp",
-     "bytes": 41858,
-     "sha256": "32547aaee63a0e05b3b55d0fce0bcb177146beb376ac46467ac5936fae2dfc81",
-     "w": 1440,
-     "h": 3120
-    },
-    "wide": {
-     "path": "wallpapers/autumn-line/still-wide.webp",
-     "bytes": 51658,
-     "sha256": "bccec799ed947190135b9e455e3b91703f917910a2344e79661cebb2dc5df3d2",
-     "w": 2560,
-     "h": 1600
-    }
-   }
-  },
-  {
-   "id": "window-cat",
-   "name": "Window Cat",
-   "kind": "live",
-   "category": "live-pixels",
-   "about": "A cat in the afternoon sun. It blinks, and its tail never rests.",
-   "by": "Smooth Launcher",
-   "license": "LicenseRef-Smooth-Wallpapers",
-   "added": "2026-12-24",
-   "tags": [
-    "cat",
-    "cozy",
-    "day"
-   ],
-   "needs": 1,
-   "colors": [
-    "#EEC785",
-    "#E6B26D",
-    "#D2E6E2",
-    "#827152"
-   ],
-   "preview": {
-    "thumb": {
-     "path": "wallpapers/window-cat/preview/thumb.webp",
-     "bytes": 4452,
-     "sha256": "071f1201b8481ad4bca6bc56eac4e14f42ec96fe13ad09c94cf3575b9968014f",
-     "w": 216,
-     "h": 468
-    },
-    "tall": {
-     "path": "wallpapers/window-cat/preview/tall.webp",
-     "bytes": 11456,
-     "sha256": "47b7fc1ce2ddca2c719860fbd9fab6649439806381d9b1ddd35c042da63467f8",
-     "w": 540,
-     "h": 1170
-    },
-    "wide": {
-     "path": "wallpapers/window-cat/preview/wide.webp",
-     "bytes": 10570,
-     "sha256": "32509ddeb947869189db6cc466b627dd7af85c2ea5280e80825b12d155c1636f",
-     "w": 880,
-     "h": 560
-    },
-    "motion": {
-     "path": "wallpapers/window-cat/preview/motion.webp",
-     "bytes": 158872,
-     "sha256": "2de60bf091ecc5525585ef851bb1f7c14d0233e18a7ae549cc46905bfb3e747e",
-     "w": 270,
-     "h": 585
-    }
-   },
-   "files": {
-    "live": {
-     "path": "wallpapers/window-cat/live.json",
-     "bytes": 24661,
-     "sha256": "eb8913f00fdf06fed7b07feed34462b676536cf27d3b5b868223f830548699fe"
-    },
-    "tall": {
-     "path": "wallpapers/window-cat/still-tall.webp",
-     "bytes": 24644,
-     "sha256": "379a8287ecef6f05588ebfe753d0d0a10065f2caed8c740225c270e00089c852",
-     "w": 1440,
-     "h": 3120
-    },
-    "wide": {
-     "path": "wallpapers/window-cat/still-wide.webp",
-     "bytes": 36358,
-     "sha256": "c95bd58fe4ccd98bd4c8d344596c932d5cec209e466b8ff3fc2bc8b8cb603f79",
-     "w": 2560,
-     "h": 1600
-    }
-   }
-  },
-  {
-   "id": "koi",
-   "name": "Koi",
-   "kind": "live",
-   "category": "live-art",
-   "about": "Three koi circle under lily pads, seen from above.",
-   "by": "Smooth Launcher",
-   "license": "LicenseRef-Smooth-Wallpapers",
-   "added": "2026-12-24",
-   "tags": [
-    "water",
-    "fish",
-    "calm"
-   ],
-   "needs": 1,
-   "colors": [
-    "#104E52",
-    "#0C3E43",
-    "#438F5F",
-    "#E1AA90"
-   ],
-   "preview": {
-    "thumb": {
-     "path": "wallpapers/koi/preview/thumb.webp",
-     "bytes": 5270,
-     "sha256": "87ca2abc326bff5c3d22692b1059eacdd6258decd31b5b14e7034cf819646c51",
-     "w": 216,
-     "h": 468
-    },
-    "tall": {
-     "path": "wallpapers/koi/preview/tall.webp",
-     "bytes": 17016,
-     "sha256": "6e6631b6a76e03ebf5a7fad80a03a88f1a839b679995a4cd1e9c127dffb04221",
-     "w": 540,
-     "h": 1170
-    },
-    "wide": {
-     "path": "wallpapers/koi/preview/wide.webp",
-     "bytes": 16864,
-     "sha256": "e58068f5dee17df5bc55a274190a70cc13c520b2952ca98c64918111d3e86af3",
-     "w": 880,
-     "h": 560
-    },
-    "motion": {
-     "path": "wallpapers/koi/preview/motion.webp",
-     "bytes": 444464,
-     "sha256": "d5099d5d03c5d924ebcc25b366a349a0557ca6e8b095bdc421a4cc985756bc4c",
-     "w": 270,
-     "h": 585
-    }
-   },
-   "files": {
-    "live": {
-     "path": "wallpapers/koi/live.json",
-     "bytes": 89458,
-     "sha256": "9212e3a527d147d0e5229218bb74ee857c4d8c4b6b24d0e63cdea5c02fa70ebc"
-    },
-    "tall": {
-     "path": "wallpapers/koi/still-tall.webp",
-     "bytes": 82616,
-     "sha256": "21188d76f7f1c228301c51ae200a0d2086b17f6f08b086cbd73a13e1dbb5c706",
-     "w": 1440,
-     "h": 3120
-    },
-    "wide": {
-     "path": "wallpapers/koi/still-wide.webp",
-     "bytes": 84978,
-     "sha256": "3669ef8aa7f4767e6da1cb6666170a1512453004f27c07b295fe6a8782993097",
-     "w": 2560,
-     "h": 1600
-    }
-   }
-  },
-  {
-   "id": "blossom",
-   "name": "Blossom",
-   "kind": "live",
-   "category": "live-art",
-   "about": "A cherry branch in front of a pale mountain, and petals on the wind.",
-   "by": "Smooth Launcher",
-   "license": "LicenseRef-Smooth-Wallpapers",
-   "added": "2026-12-24",
-   "tags": [
-    "spring",
-    "flowers",
-    "light"
-   ],
-   "needs": 1,
-   "colors": [
-    "#FADFE1",
-    "#C7A0BC",
-    "#FEF2EA",
-    "#8F5B80"
-   ],
-   "preview": {
-    "thumb": {
-     "path": "wallpapers/blossom/preview/thumb.webp",
-     "bytes": 3654,
-     "sha256": "4a827e78a4eb4de2ad26c94818941ba7007e1a310ced6a78203e0c74baeee761",
-     "w": 216,
-     "h": 468
-    },
-    "tall": {
-     "path": "wallpapers/blossom/preview/tall.webp",
-     "bytes": 11394,
-     "sha256": "4eab066db22cd40907d16ace549e6e221354ffd9d250aa22424243942c763a79",
-     "w": 540,
-     "h": 1170
-    },
-    "wide": {
-     "path": "wallpapers/blossom/preview/wide.webp",
-     "bytes": 11982,
-     "sha256": "816e5fc0ae6e5e0c4d63692b006e5df42f4cb0c5ed9260cc81fbdcfff4bbb9cd",
-     "w": 880,
-     "h": 560
-    },
-    "motion": {
-     "path": "wallpapers/blossom/preview/motion.webp",
-     "bytes": 276818,
-     "sha256": "d6286694e09c37c24b14f4bb40baf37094422928692ca921d82c03bb56744bb0",
-     "w": 270,
-     "h": 585
-    }
-   },
-   "files": {
-    "live": {
-     "path": "wallpapers/blossom/live.json",
-     "bytes": 56930,
-     "sha256": "fcb1f46d329f5c1423c0524ec83a9fc447b99f6ab25791d21ef31be1acdb4db8"
-    },
-    "tall": {
-     "path": "wallpapers/blossom/still-tall.webp",
-     "bytes": 52422,
-     "sha256": "dec9206f56b5d1b342eff05f87b30b304fce80e02836655743b80d686c2b684c",
-     "w": 1440,
-     "h": 3120
-    },
-    "wide": {
-     "path": "wallpapers/blossom/still-wide.webp",
-     "bytes": 60170,
-     "sha256": "4a5f14d5901ef6edb9cc2689e57730265932908312590331c873cdfa0a745168",
-     "w": 2560,
-     "h": 1600
-    }
-   }
-  },
-  {
-   "id": "lanterns",
-   "name": "Lanterns",
-   "kind": "live",
-   "category": "live-art",
-   "about": "Paper lanterns rise from a lake at dusk.",
-   "by": "Smooth Launcher",
-   "license": "LicenseRef-Smooth-Wallpapers",
-   "added": "2026-12-24",
-   "tags": [
-    "dusk",
-    "lights",
-    "calm"
-   ],
-   "needs": 1,
-   "colors": [
-    "#281C48",
-    "#492C5B",
-    "#7F4163",
-    "#E88D5E"
-   ],
-   "preview": {
-    "thumb": {
-     "path": "wallpapers/lanterns/preview/thumb.webp",
-     "bytes": 5232,
-     "sha256": "557ba6e1fd472048c5969360860fb34e1fbbb430e2cf464ef297fe5236031ba7",
-     "w": 216,
-     "h": 468
-    },
-    "tall": {
-     "path": "wallpapers/lanterns/preview/tall.webp",
-     "bytes": 15792,
-     "sha256": "86935a631013d050d0537a35ab72dd47eb02b195093b3054253f117be6f629c2",
-     "w": 540,
-     "h": 1170
-    },
-    "wide": {
-     "path": "wallpapers/lanterns/preview/wide.webp",
-     "bytes": 14224,
-     "sha256": "821be2e91255a29e96b5a7c49c8072d79fa3ba08fc2f14bdd97f088a49d6116f",
-     "w": 880,
-     "h": 560
-    },
-    "motion": {
-     "path": "wallpapers/lanterns/preview/motion.webp",
-     "bytes": 352782,
-     "sha256": "b6b27a41f873b6f8962d415a333199257ffe0ac99ec28e16224de1cd88cd9db2",
-     "w": 270,
-     "h": 585
-    }
-   },
-   "files": {
-    "live": {
-     "path": "wallpapers/lanterns/live.json",
-     "bytes": 21841,
-     "sha256": "990ffe649bd3925c4c3bd048d73048a03a2cdbf68a4465c605eec6dc66b2f1b8"
-    },
-    "tall": {
-     "path": "wallpapers/lanterns/still-tall.webp",
-     "bytes": 72396,
-     "sha256": "7c9e31a9cfaa5fcdcb7ab124aa5c9f41bc65c264237daa0f7e33e0124fe702aa",
-     "w": 1440,
-     "h": 3120
-    },
-    "wide": {
-     "path": "wallpapers/lanterns/still-wide.webp",
-     "bytes": 73506,
-     "sha256": "b69abccfb6f5a2f456b7aefd5a78fdfa067efccb36c82ae05e7d091e29ba1e35",
-     "w": 2560,
-     "h": 1600
-    }
-   }
-  },
-  {
-   "id": "orrery",
-   "name": "Orrery",
-   "kind": "live",
-   "category": "live-art",
-   "about": "A brass model of the planets on old paper, turning at its own pace.",
-   "by": "Smooth Launcher",
-   "license": "LicenseRef-Smooth-Wallpapers",
-   "added": "2026-12-24",
-   "tags": [
-    "planets",
-    "paper",
-    "light"
-   ],
-   "needs": 1,
-   "colors": [
-    "#F0E6CC",
-    "#FAF3E2",
-    "#E8DBBD",
-    "#A39072"
-   ],
-   "preview": {
-    "thumb": {
-     "path": "wallpapers/orrery/preview/thumb.webp",
-     "bytes": 6770,
-     "sha256": "01523a45547592570e5d73ec41a69884029502ec9ae3444e18b80e94059b0485",
-     "w": 216,
-     "h": 468
-    },
-    "tall": {
-     "path": "wallpapers/orrery/preview/tall.webp",
-     "bytes": 27436,
-     "sha256": "a9ab17f89237cc425fb18776f28c57f463b1658a0a412b9f55083f5a5d60ae6c",
-     "w": 540,
-     "h": 1170
-    },
-    "wide": {
-     "path": "wallpapers/orrery/preview/wide.webp",
-     "bytes": 25110,
-     "sha256": "be5b3714dee4f2fe90c8f0f66defd8b17eb073ab9b53dbd92052ff426d02db37",
-     "w": 880,
-     "h": 560
-    },
-    "motion": {
-     "path": "wallpapers/orrery/preview/motion.webp",
-     "bytes": 302376,
-     "sha256": "961ba69ec09ea3508788d5505db62ec85d980196baec0ed6deefb07133678d19",
-     "w": 270,
-     "h": 585
-    }
-   },
-   "files": {
-    "live": {
-     "path": "wallpapers/orrery/live.json",
-     "bytes": 33803,
-     "sha256": "0af0f7ae13526bde38d30da01b03219c655947dcbac9553790a0d46dca7ba4b9"
-    },
-    "tall": {
-     "path": "wallpapers/orrery/still-tall.webp",
-     "bytes": 145252,
-     "sha256": "f862e1120e5f1d9bc284ce0ad283dd62c1adec929854aada25365ba04f291a4f",
-     "w": 1440,
-     "h": 3120
-    },
-    "wide": {
-     "path": "wallpapers/orrery/still-wide.webp",
-     "bytes": 139178,
-     "sha256": "04e7f4abe93509c362a5ce363586129a91616deee86412a89b0742264714bc91",
-     "w": 2560,
-     "h": 1600
-    }
-   }
-  },
-  {
-   "id": "night-drive",
-   "name": "Night Drive",
-   "kind": "live",
-   "category": "live-art",
-   "about": "A striped sun, two palms and a grid that never ends.",
-   "by": "Smooth Launcher",
-   "license": "LicenseRef-Smooth-Wallpapers",
-   "added": "2026-12-24",
-   "tags": [
-    "retro",
-    "sunset",
-    "neon"
-   ],
-   "needs": 1,
-   "colors": [
-    "#140732",
-    "#3C165E",
-    "#824881",
-    "#F8B96E"
-   ],
-   "preview": {
-    "thumb": {
-     "path": "wallpapers/night-drive/preview/thumb.webp",
-     "bytes": 13268,
-     "sha256": "8485f4b8ea97a5f3a6c175ca5ccc1f1504a23aecd4644eed1c2fc451b6c9b53f",
-     "w": 216,
-     "h": 468
-    },
-    "tall": {
-     "path": "wallpapers/night-drive/preview/tall.webp",
-     "bytes": 51994,
-     "sha256": "de70e2d38c232245d925e4d93a4d9a303d232f84db0ac3cc8680219118f80b8c",
-     "w": 540,
-     "h": 1170
-    },
-    "wide": {
-     "path": "wallpapers/night-drive/preview/wide.webp",
-     "bytes": 68432,
-     "sha256": "106207955ba22807753caf96cad07a28bd83bb63063c55e5e391ee93618c5997",
-     "w": 880,
-     "h": 560
-    },
-    "motion": {
-     "path": "wallpapers/night-drive/preview/motion.webp",
-     "bytes": 666662,
-     "sha256": "65f5f6f5436b0db6b0458534eda4ca778f63372e5ca00c357f9176da30323adb",
-     "w": 270,
-     "h": 585
-    }
-   },
-   "files": {
-    "live": {
-     "path": "wallpapers/night-drive/live.json",
-     "bytes": 28207,
-     "sha256": "3e9f3cd8fae8aa8a2e03a7de125fe771acfddbcea5b7b7b31c508a96a897a91c"
-    },
-    "tall": {
-     "path": "wallpapers/night-drive/still-tall.webp",
-     "bytes": 264276,
-     "sha256": "d6dddc3e2f9bc04a630dbd0487505f40abb45e0be83e03721c945a36da267f3f",
-     "w": 1440,
-     "h": 3120
-    },
-    "wide": {
-     "path": "wallpapers/night-drive/still-wide.webp",
-     "bytes": 400898,
-     "sha256": "ce74545799343b7d5a162935ea26d64ced65e2e16eda3f4162fdde7f146a3d8f",
-     "w": 2560,
-     "h": 1600
-    }
-   }
-  },
-  {
-   "id": "fireflies",
-   "name": "Fireflies",
-   "kind": "live",
-   "category": "live-art",
-   "about": "A clearing at night, and the small lights that live there.",
-   "by": "Smooth Launcher",
-   "license": "LicenseRef-Smooth-Wallpapers",
-   "added": "2026-12-24",
-   "tags": [
-    "forest",
-    "night",
-    "calm"
-   ],
-   "needs": 1,
-   "colors": [
-    "#133D3A",
-    "#487769",
-    "#295951",
-    "#082323"
-   ],
-   "preview": {
-    "thumb": {
-     "path": "wallpapers/fireflies/preview/thumb.webp",
-     "bytes": 5876,
-     "sha256": "6ccf470e8f7d88ddb62bcc325b3bb210b9950f446e65fd4a3741df971fe3abf3",
-     "w": 216,
-     "h": 468
-    },
-    "tall": {
-     "path": "wallpapers/fireflies/preview/tall.webp",
-     "bytes": 17238,
-     "sha256": "24601383b1f1a95cc418d86ceff7461f20c942e6c5fe9744c558d9220c71d735",
-     "w": 540,
-     "h": 1170
-    },
-    "wide": {
-     "path": "wallpapers/fireflies/preview/wide.webp",
-     "bytes": 17900,
-     "sha256": "69df2b27f01e7665927706685a6e3d4d21816d996d521bad330af58c6f0d8d7c",
-     "w": 880,
-     "h": 560
-    },
-    "motion": {
-     "path": "wallpapers/fireflies/preview/motion.webp",
-     "bytes": 240928,
-     "sha256": "f559e295ef64ce8d99ee12a97be53e07c1d6b5a583985a1df7ae556b26b6ba63",
-     "w": 270,
-     "h": 585
-    }
-   },
-   "files": {
-    "live": {
-     "path": "wallpapers/fireflies/live.json",
-     "bytes": 46838,
-     "sha256": "e4b7a42d496c23b5c43385987ac3bc873bfb75451a7f4b8a70d458ee21d44d86"
-    },
-    "tall": {
-     "path": "wallpapers/fireflies/still-tall.webp",
-     "bytes": 56792,
-     "sha256": "c4ec2035b696edabdcb9ac45d1e5c6b2b85cdc4c4bfbaea997eae246ad75fb36",
-     "w": 1440,
-     "h": 3120
-    },
-    "wide": {
-     "path": "wallpapers/fireflies/still-wide.webp",
-     "bytes": 68578,
-     "sha256": "57f391b7437b4b9966beaaf60218bae7ed37d8ea121bd7a63e726ba648b01d77",
-     "w": 2560,
-     "h": 1600
-    }
-   }
-  },
-  {
-   "id": "jellyfish",
-   "name": "Jellyfish",
-   "kind": "live",
-   "category": "live-art",
-   "about": "Three jellyfish breathe in the last light from above.",
-   "by": "Smooth Launcher",
-   "license": "LicenseRef-Smooth-Wallpapers",
-   "added": "2026-12-24",
-   "tags": [
-    "sea",
-    "deep",
-    "calm"
-   ],
-   "needs": 1,
-   "colors": [
-    "#0A2950",
-    "#194E80",
-    "#1B79A2",
-    "#A888B9"
-   ],
-   "preview": {
-    "thumb": {
-     "path": "wallpapers/jellyfish/preview/thumb.webp",
-     "bytes": 4202,
-     "sha256": "3190ad3da7df27d3ba79a0e74e74a8fa4e5ad409ebda7631d87a125bdfaba7f0",
-     "w": 216,
-     "h": 468
-    },
-    "tall": {
-     "path": "wallpapers/jellyfish/preview/tall.webp",
-     "bytes": 14916,
-     "sha256": "d4fab2e00a7e36468103490e055be15bcacdbbf401b59c7e7cf4c14b4c5de6fd",
-     "w": 540,
-     "h": 1170
-    },
-    "wide": {
-     "path": "wallpapers/jellyfish/preview/wide.webp",
-     "bytes": 14442,
-     "sha256": "a8f14d3fc26b07e113f2717673ffe35acf2f6f9babdd1d20418222fd153c637c",
-     "w": 880,
-     "h": 560
-    },
-    "motion": {
-     "path": "wallpapers/jellyfish/preview/motion.webp",
-     "bytes": 362178,
-     "sha256": "551f014b33c95e8b67cb8efea3a34a073fbb2d7f013250568ecc2c89cdc812ae",
-     "w": 270,
-     "h": 585
-    }
-   },
-   "files": {
-    "live": {
-     "path": "wallpapers/jellyfish/live.json",
-     "bytes": 31909,
-     "sha256": "81395ecbeac239bb6360b3c5cb0e17eff3c7f9c445d61ac1ae964629ba3ccca5"
-    },
-    "tall": {
-     "path": "wallpapers/jellyfish/still-tall.webp",
-     "bytes": 83350,
-     "sha256": "6df6bb64dfee619719ac16c7aca8c693d28752e126405ec4aa1bdc3940918140",
-     "w": 1440,
-     "h": 3120
-    },
-    "wide": {
-     "path": "wallpapers/jellyfish/still-wide.webp",
-     "bytes": 91352,
-     "sha256": "03966270204cbbe3f1157870cfb898ace41dacbb665b5b740d4e57342eb179bb",
-     "w": 2560,
-     "h": 1600
-    }
-   }
-  },
-  {
-   "id": "quarter-turn",
-   "name": "Quarter Turn",
-   "kind": "live",
-   "category": "live-art",
-   "about": "Bold tiles that turn a quarter, one after another.",
-   "by": "Smooth Launcher",
-   "license": "LicenseRef-Smooth-Wallpapers",
-   "added": "2026-12-24",
-   "tags": [
-    "geometric",
-    "color",
-    "bold"
-   ],
-   "needs": 1,
-   "colors": [
-    "#F3D4C3",
-    "#EA8F35",
-    "#26303B",
-    "#346F91"
-   ],
-   "preview": {
-    "thumb": {
-     "path": "wallpapers/quarter-turn/preview/thumb.webp",
-     "bytes": 9808,
-     "sha256": "4e74af557020d6d63266ecc6ac17a10b0126883708ac0102e1a72354065a7954",
-     "w": 216,
-     "h": 468
-    },
-    "tall": {
-     "path": "wallpapers/quarter-turn/preview/tall.webp",
-     "bytes": 26250,
-     "sha256": "9bb3f1203171b035886f7eaa40d6372ee268862d7afcd965bc9fe08ad2452b5b",
-     "w": 540,
-     "h": 1170
-    },
-    "wide": {
-     "path": "wallpapers/quarter-turn/preview/wide.webp",
-     "bytes": 19552,
-     "sha256": "5ba683648e60635bec4d40e8a62bca95d523cba17ec0f0896ba1fecf230313b0",
-     "w": 880,
-     "h": 560
-    },
-    "motion": {
-     "path": "wallpapers/quarter-turn/preview/motion.webp",
-     "bytes": 540786,
-     "sha256": "b2f89e97cdc3b20db077af14a554ca5fec1aaa6ecb396ff6b7ab44314d42d1ab",
-     "w": 270,
-     "h": 585
-    }
-   },
-   "files": {
-    "live": {
-     "path": "wallpapers/quarter-turn/live.json",
-     "bytes": 24526,
-     "sha256": "4d023c8d940322a4d33480398a229044c0b272b041e379d388df1b6827c58bf9"
-    },
-    "tall": {
-     "path": "wallpapers/quarter-turn/still-tall.webp",
-     "bytes": 98888,
-     "sha256": "2866c166a6cf4a3f26b641c1dfd5f76a2e663ea36091bfaa7e5cf49e3d810290",
-     "w": 1440,
-     "h": 3120
-    },
-    "wide": {
-     "path": "wallpapers/quarter-turn/still-wide.webp",
-     "bytes": 81784,
-     "sha256": "cee1973f1bbd1888f01ee67c38eb09d58565f2753ee74b5a0b35a85d43eb6c74",
-     "w": 2560,
-     "h": 1600
-    }
    }
   },
   {

@@ -3,7 +3,7 @@
   "name": "Orbit",
   "kind": "scene",
   "category": "day-and-night",
-  "order": 5,
+  "order": 70,
   "builtin": "Orbit",
   "about": "The edge of a planet, by day and by night.",
   "added": "2026-12-24",

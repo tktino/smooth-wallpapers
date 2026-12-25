@@ -3,7 +3,7 @@
   "name": "Aurora",
   "kind": "live",
   "category": "live-pixels",
-  "order": 10,
+  "order": 46,
   "about": "Northern lights in stepped curtains over a sleeping pixel forest.",
   "added": "2026-12-24",
   "tags": [
@@ -11,7 +11,6 @@
     "sky",
     "forest"
   ],
-  "motionFrom": 12,
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers"
 }

@@ -1,13 +1,53 @@
 [
   {
+    "id": "retro-games",
+    "name": "Retro games",
+    "about": "Games that never existed, in pixels and neon"
+  },
+  {
+    "id": "little-rooms",
+    "name": "Little rooms",
+    "about": "Small worlds with one corner cut open, and somebody at home"
+  },
+  {
+    "id": "pets",
+    "name": "Pets",
+    "about": "Good company for every time you look at the clock"
+  },
+  {
+    "id": "cities",
+    "name": "Cities",
+    "about": "Streets, rooftops and lights from around the world"
+  },
+  {
+    "id": "holidays",
+    "name": "Holidays",
+    "about": "Days that people look forward to, all over the world"
+  },
+  {
+    "id": "pastel",
+    "name": "Pastel paintings",
+    "about": "Soft colors, loose strokes and slow skies"
+  },
+  {
     "id": "live-pixels",
-    "name": "Live pixels",
+    "name": "Pixel scenes",
     "about": "Small pictures of big pixels, always moving"
   },
   {
-    "id": "live-art",
-    "name": "Live art",
-    "about": "Drawn with shapes instead of pixels, and just as alive"
+    "id": "nature",
+    "name": "Nature",
+    "about": "Water, gardens and creatures that take their time"
+  },
+  {
+    "id": "wonder",
+    "name": "Hobbies and wonders",
+    "about": "For whoever loves a match, a wave, a map or a good book"
+  },
+  {
+    "id": "calm",
+    "name": "Shapes and calm",
+    "about": "Not much to look at, and hard to stop looking"
   },
   {
     "id": "day-and-night",

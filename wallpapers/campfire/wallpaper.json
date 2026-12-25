@@ -1,0 +1,17 @@
+{
+  "id": "campfire",
+  "name": "Campfire",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 37,
+  "about": "A fire, a tent and more stars than you can count.",
+  "added": "2026-12-24",
+  "tags": [
+    "fire",
+    "night",
+    "camping",
+    "pixels"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

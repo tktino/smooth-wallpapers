@@ -2,8 +2,8 @@
   "id": "window-cat",
   "name": "Window Cat",
   "kind": "live",
-  "category": "live-pixels",
-  "order": 13,
+  "category": "pets",
+  "order": 16,
   "about": "A cat in the afternoon sun. It blinks, and its tail never rests.",
   "added": "2026-12-24",
   "tags": [
@@ -11,7 +11,6 @@
     "cozy",
     "day"
   ],
-  "motionFrom": 2,
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers"
 }

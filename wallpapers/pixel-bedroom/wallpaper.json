@@ -1,0 +1,17 @@
+{
+  "id": "pixel-bedroom",
+  "name": "Up Too Late",
+  "kind": "live",
+  "category": "little-rooms",
+  "order": 6,
+  "about": "A room for playing until late. The cat pretends to sleep.",
+  "added": "2026-12-24",
+  "tags": [
+    "room",
+    "bedroom",
+    "cat",
+    "night"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

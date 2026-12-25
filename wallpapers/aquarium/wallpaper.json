@@ -1,0 +1,16 @@
+{
+  "id": "aquarium",
+  "name": "Aquarium",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 39,
+  "about": "Fish go about their day around a sunken castle.",
+  "added": "2026-12-24",
+  "tags": [
+    "fish",
+    "water",
+    "pixels"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

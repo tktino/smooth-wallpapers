@@ -1,0 +1,16 @@
+{
+  "id": "orbit-window",
+  "name": "Orbit Window",
+  "kind": "live",
+  "category": "wonder",
+  "order": 55,
+  "about": "The world goes by below. The cat has other things to do.",
+  "added": "2026-12-24",
+  "tags": [
+    "space",
+    "earth",
+    "cat"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

@@ -1,5 +1,5 @@
 """Small helpers for the make.py of a live wallpaper: shapes, moves, soft light, pixel pictures. Units are those of docs/FORMAT.md."""
-import json, math, pathlib, random
+import json, math, pathlib, random, re
 
 
 def n(v):
@@ -7,7 +7,13 @@ def n(v):
     return "0" if s in ("-0", "") else s
 
 
+def clockwise(pts):
+    """Every closed shape runs the same way. Two that overlap in one path would leave a hole if they did not."""
+    return pts if sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(pts, pts[1:] + pts[:1])) >= 0 else pts[::-1]
+
+
 def poly(pts, shut=True):
+    pts = clockwise(list(pts)) if shut else pts
     return "M" + "L".join(f"{n(x)} {n(y)}" for x, y in pts) + ("Z" if shut else "")
 
 
@@ -24,6 +30,7 @@ def rect(x, y, w, h):
 
 def curve(pts, shut=False):
     """A smooth line through all points."""
+    pts = clockwise(list(pts)) if shut else pts
     m, d = len(pts), f"M{n(pts[0][0])} {n(pts[0][1])}"
     g = (lambda i: pts[i % m]) if shut else (lambda i: pts[max(0, min(m - 1, i))])
     for i in range(m if shut else m - 1):
@@ -115,6 +122,325 @@ class Grid:
         return ["".join(r) for r in self.a]
 
 
-def write(file, layers, ground, places, fps=30, clock=0.5, still=0.0):
-    o = {"format": 1, "fps": fps, "clock": clock, "still": still, "ground": {"colors": ground, "at": places}, "layers": layers}
-    pathlib.Path(file).with_name("live.json").write_text(json.dumps(o, separators=(",", ":")) + "\n")
+def frames(pics, colors, cell, every, depth=0.0, at=(0.5, 0.5), off=(0, 0), hold=(0.5, 0.5), moves=(), phase=0.0, **more):
+    """Pictures that take turns, like in an old game."""
+    k = len(pics)
+    show = lambda i: [(0, 1), (1 / k, 0), (1, 0)] if i == 0 else [(0, 0), (i / k, 1), (1, 1)] if i == k - 1 else [(0, 0), (i / k, 1), ((i + 1) / k, 0), (1, 0)]
+    return [pixels(q, colors, cell, depth, at, off, hold, moves=[*moves, move("alpha", every, *show(i), phase=phase, ease="step")], **more) for i, q in enumerate(pics)]
+
+
+def flick(shapes, every, phase=0.0):
+    """The same for shapes: gives the alpha moves, one for each of `shapes` pictures."""
+    return [m["moves"][-1] for m in frames([["x"]] * shapes, {}, 1, every, phase=phase)]
+
+
+def pines(w, h, lo, hi, step, seed):
+    """Fir trees in a row that repeats: a is dark, b is lit."""
+    q, g, x = random.Random(seed), Grid(w, h), 0
+    while x < w:
+        tall = q.randint(lo, hi)
+        for j in range(tall):
+            half = (j % 5 + j // 4 + 1) * 0.62
+            for i in range(int(-half), int(half) + 1):
+                g.dot((x + i) % w, h - tall - 4 + j, "a" if i > -half + 1.4 or j % 5 else "b")
+        g.box(x, h - 5, 1, 5, "a")
+        x += q.randint(*step)
+    g.box(0, h - 4, w, 4, "a")
+    return g.rows
+
+
+def bank(cols, high, waves, deep=16):
+    """Pixel hills that repeat, with a dithered edge: a light, b between, c shade. waves are (height, how many, shift)."""
+    g = Grid(cols, high + deep)
+    for x in range(cols):
+        top = high - 1 - round(sum(a * (.5 + .5 * math.sin(2 * math.pi * (k * x / cols + p))) for a, k, p in waves))
+        for y in range(top, high + deep):
+            d = y - top
+            g.dot(x, y, "a" if d < 2 or d < 5 and (x + y) % 2 == 0 else "b" if d < 9 or d < 13 and (x + y) % 2 == 0 else "c")
+    return g.rows
+
+
+def hollow(outer, inner):
+    """A shape with a hole: one line that runs around both."""
+    return poly(outer + outer[:1] + inner[::-1] + inner[-1:] + outer[:1])
+
+
+def around(x, y, a, b=None, step=6, start=0, end=360):
+    b = a if b is None else b
+    return [(x + a * math.cos(math.radians(t)), y + b * math.sin(math.radians(t))) for t in range(start, end + (end - start < 360), step)]
+
+
+def rounded(x, y, w, h, r):
+    """Points of a box with round corners."""
+    return around(x + w - r, y + h - r, r, r, 9, 0, 90) + around(x + r, y + h - r, r, r, 9, 90, 180) + around(x + r, y + r, r, r, 9, 180, 270) + around(x + w - r, y + r, r, r, 9, 270, 360)
+
+
+def stream(items, tall, every, color, depth, at, off=(0, 0), way=1, high=1000, extra=(), **more):
+    """Shapes (path, x, y) with y in 0..tall that run down (or up) in a band of its own, again and again."""
+    c = math.ceil(high / tall)
+    d = "".join(shifted(q, round(x, 1), round(y + j * tall, 1)) for j in range(-1, c + 1) for q, x, y in items)
+    return path(d, color, depth, at, off, moves=[move("y", every, 0, way * tall, ease="line"), *extra], **more)
+
+
+ALL = lambda y0=0: rect(-2000, y0, 4000, 1200)
+
+
+# ---- Loops. Every wallpaper comes back to where it started after `loop` seconds, to the pixel.
+def fit(every, loop):
+    """The nearest time that goes into the loop a whole number of times."""
+    return loop / max(1, round(loop / every))
+
+
+def cells(rows, letter, cell):
+    """The pixels of one letter as a shape around 0, 0. Neighbors become one block."""
+    w, h, open_, d = max(map(len, rows)), len(rows), {}, ""
+    for y in range(h + 1):
+        now = {m.span() for m in re.finditer(re.escape(letter) + "+", rows[y])} if y < h else set()
+        for a, b in [k for k in open_ if k not in now]:
+            top = open_.pop((a, b))
+            d += rect((a - w / 2) * cell, (top - h / 2) * cell, (b - a) * cell, (y - top) * cell)
+        for k in now:
+            open_.setdefault(k, y)
+    return d
+
+
+def shifted(d, x, y):
+    """The same shape somewhere else. Knows what poly, oval, rect and curve write: M L C Z."""
+    v = iter(range(10 ** 9))
+    return re.sub(r"-?\d+\.?\d*", lambda m: n(float(m[0]) + (y if next(v) % 2 else x)), d)
+
+
+def falling(count, speed, shapes, loop, seed=1, drift=0.0, sway=(0, 0), swing=(6, 6), depth=0.0, alpha=1.0, groups=3, wide=480, high=1000, pad=30):
+    """
+    Snow, rain, petals, bubbles: things that fall (or rise, with a speed below 0) forever and still repeat.
+    shapes is a list of things; each is a list of (path, color). Each group has a speed of its own and moves by exactly one field in a whole share of the loop.
+    """
+    q, out, groups = random.Random(seed), [], max(groups, len(shapes))
+    for g in range(groups):
+        v = speed[0] + (speed[1] - speed[0]) * (g + 0.5) / groups
+        times = max(1, round(abs(v) * loop / 430))
+        time = loop / times
+        tall = round(abs(v) * time, 1)                 # whole tenths, like every number in a path, or one could see the seam
+        assert tall > 60, "too slow for so short a loop"
+        way, slide = (1 if v > 0 else -1), round(drift * time, 1)
+        copies = math.ceil((high + 2 * pad) / tall) + 1
+        m = max(1, round(count / groups * wide * tall / (360 * 780)))
+        spots = [(round((i + q.random()) / m * wide, 1), round(q.random() * tall, 1)) for i in range(m)]
+        a, b = q.uniform(*sway), fit(q.uniform(*swing), loop)
+        moves = [move("y", time, 0, way * tall, ease="line")]
+        if slide:
+            moves.append(move("x", time, 0, slide, ease="line"))
+        if a:
+            moves.append(move("x", b, -a, a, -a, phase=q.random()))
+        for d, color in shapes[g % len(shapes)]:
+            field = "".join(shifted(d, round((x + way * j * slide) % wide, 1), y + j * tall - pad) for j in range(-1, copies) for x, y in spots if -pad - tall <= y + j * tall - pad <= high + tall)
+            out.append(path(field, color, depth, (0, 0), tile=wide, alpha=alpha, moves=moves))
+    return out
+
+
+def sprites(l, cell):
+    """Pixel sprites as shapes for falling(). Letters of one color become one shape: every layer costs time on a phone."""
+    out = []
+    for s in l:
+        inks = {}
+        for c, ink in s["colors"].items():
+            inks.setdefault(ink, set()).add(c)
+        out.append([(cells(["".join("x" if v in cs else "." for v in r) for r in s["rows"]], "x", cell), ink) for ink, cs in inks.items() if any(v in cs for r in s["rows"] for v in r)])
+    return out
+
+
+def firework(at, when, loop, color, tip="#FFFFFF", seed=1, rise=1.1, up=330, life=2.4, sparks=34, reach=88, fall=26, cell=3, depth=0.3, off=(0, 0)):
+    """One rocket that goes up once in a loop, `when` seconds after it began."""
+    q, a, b, c = random.Random(seed), when / loop, (when + rise) / loop, (when + rise + life) / loop
+    assert 0 < a and c < 1, "a rocket has to end before its loop does"
+    e = [i / 10 for i in range(11)]
+    keys = lambda f, first, last: [(0, first)] + [(b + (c - b) * k, f(k)) for k in e] + [(1, last)]
+    size = [move("scale", loop, *keys(lambda k: 0.02 + 0.98 * (1 - (1 - k) ** 3), 0.02, 1), ease="line"), move("y", loop, *keys(lambda k: fall * k * k, 0, fall), ease="line")]
+    far = [(2 * math.pi * (i + q.random() * 0.6) / sparks, reach * (0.45 + 0.55 * q.random())) for i in range(sparks)]
+    ring = lambda k, s: "".join(rect(f * k * math.cos(t) - s / 2, f * k * math.sin(t) - s / 2, s, s) for t, f in far)
+    on = lambda f: move("alpha", loop, (0, 0), (b - 0.0001, 0), *[(b + (c - b) * k, f(k)) for k in e], *([(1, 0)] if c < 1 else []), ease="line")
+    trail = "".join(rect(-cell / 2, j * cell * 2.2, cell, cell * (1.6 - 0.3 * j)) for j in range(4))
+    climb = [move("y", loop, (0, up), *[(a + (b - a) * k, up * (1 - k) ** 2) for k in e], (1, 0), ease="line"), move("alpha", loop, (0, 0), (a, 0), (a + 0.002, 0.9), (b - 0.002, 0.7), (b, 0), (1, 0), ease="line")]
+    return [path(trail, color, depth, at, off, moves=climb), path(ring(0.86, cell * 0.8) + ring(0.74, cell * 0.55), color, depth, at, off, moves=size + [on(lambda k: (1 - k * k) * 0.6)]),
+            path(ring(1, cell), color, depth, at, off, moves=size + [on(lambda k: 1 - k * k)]), path(ring(1, cell), tip, depth, at, off, moves=size + [on(lambda k: max(0, 1 - k / 0.4))])]
+
+
+def looped(layers, loop, start=0.0):
+    """Makes every part fit the loop: times are rounded to whole shares, and chance becomes something that repeats."""
+    out = []
+    for l in layers:
+        l = dict(l)
+        if "moves" in l:
+            l["moves"] = [{**m, "every": round(fit(m["every"], loop), 9)} for m in l["moves"]]
+        if l["kind"] == "scatter":
+            lo, hi = l["every"]
+            times = sorted({fit(lo + (hi - lo) * f, loop) for f in (0.12, 0.45, 0.85)})
+            left = l["count"]
+            for k, t in enumerate(times):
+                c = left // (len(times) - k)
+                left -= c
+                out.append({**l, "seed": l.get("seed", 1) + 100 * k, "count": c, "every": [round(t, 9)] * 2})
+        elif l["kind"] == "fall":
+            assert "moves" not in l
+            out += falling(l["count"], l["speed"], sprites(l["sprites"], l["cell"]), loop, l.get("seed", 1), l.get("drift", 0), l.get("sway", (0, 0)), l.get("swing", (6, 6)), l.get("depth", 0), l.get("alpha", 1), 3 if l["count"] > 24 else 2)
+        else:
+            out.append(l)
+    return out
+
+
+def write(file, layers, ground, places, loop, fps=30, clock=0.5, still=0.0):
+    layers = looped(layers, loop)
+    o = {"format": 1, "loop": loop, "fps": fps, "clock": clock, "still": still % loop, "ground": {"colors": ground, "at": places}, "layers": layers}
+    text = json.dumps(o, separators=(",", ":")) + "\n"
+    print(f"{pathlib.Path(file).resolve().parent.name}: {len(layers)} layers, {len(text) // 1024} KB, {loop} s")
+    pathlib.Path(file).with_name("live.json").write_text(text)
+
+
+class Room:
+    """A little room seen from a corner, built of blocks. x goes to the lower right, y to the lower left, z up.
+    Floor cells are `u` wide. Everything stands still ends up in one layer for each color and `depth`, so a room
+    full of things stays far below the 64 layers. Draw from the back to the front: what comes later covers."""
+
+    def __init__(self, at=(0.5, 0.52), u=20, wide=8, deep=8, high=6.4, floor="#C99A6B", left="#8FB8C8", right="#A9CEDA", edge="#F7EFE2"):
+        self.at, self.u, self.k, self.out, self.size = at, u, 0, [], (wide, deep, high)
+        w, d, h, t = wide, deep, high, 0.35
+        self.shade = lambda c, f: "#" + "".join(f"{max(0, min(255, round(int(c[i:i + 2], 16) * f if f <= 1 else 255 - (255 - int(c[i:i + 2], 16)) * (2 - f)))):02X}" for i in (1, 3, 5))
+        self.box(-t, -t, -0.7, w + t, d + t, 0.7, self.shade(floor, 0.8))
+        self.quad([(0, 0, 0), (w, 0, 0), (w, d, 0), (0, d, 0)], floor)
+        self.quad([(0, 0, 0), (0, d, 0), (0, d, h), (0, 0, h)], left)
+        self.quad([(0, 0, 0), (w, 0, 0), (w, 0, h), (0, 0, h)], right)
+        self.quad([(0, 0, h), (w, 0, h), (w, -t, h), (-t, -t, h), (-t, d, h), (0, d, h)], edge)
+        self.quad([(0, d, 0), (0, d, h), (-t, d, h), (-t, d, 0)], self.shade(edge, 0.82))
+        self.quad([(w, 0, 0), (w, 0, h), (w, -t, h), (w, -t, 0)], self.shade(edge, 0.9))
+        self.quad([(0, 0.01, 0), (0, d, 0), (0, d, 0.25), (0, 0, 0.25)], self.shade(edge, 0.9))
+        self.quad([(0, 0, 0), (w, 0, 0), (w, 0, 0.25), (0, 0, 0.25)], edge)
+
+    def p(self, x, y, z=0):
+        """Where a place in the room is on the screen, in units from the middle of the room."""
+        w, d, h = self.size
+        X, Y = (x - y) * self.u * 0.866, (x + y) * self.u * 0.5 - z * self.u
+        return X - (w - d) * self.u * 0.433, Y - ((w + d) * 0.25 - h * 0.45) * self.u
+
+    def add(self, d, c, moves=(), **more):
+        """A piece of path, drawn over all that was added before it."""
+        last = self.out[-1] if self.out else None
+        if not moves and not more:
+            # Joins an earlier layer of the same color when nothing in between touches it.
+            box = self.bounds(d)
+            for l in reversed(self.out):
+                if l.get("fill") == c and "moves" not in l and "alpha" not in l and "stroke" not in l:
+                    l["d"] += d
+                    return
+                if self.meet(box, self.bounds(l.get("d"), l)):
+                    break
+        self.k += 1
+        self.out.append(path(d, c, 0.5, self.at, **({"moves": list(moves)} if moves else {}), **more))
+
+    def bounds(self, d, l=None):
+        """Boxes around the pieces of a path, or one around all a layer can touch while it moves."""
+        o = []
+        for part in (d or "").split("M")[1:]:
+            v = [float(x) for x in re.findall(r"-?[\d.]+", part)]
+            if v:
+                o.append((min(v[0::2]), min(v[1::2]), max(v[0::2]), max(v[1::2])))
+        if not l or not ("moves" in l or "stroke" in l or "off" in l or l["kind"] != "path"):
+            return o
+        if l["kind"] == "pixels":
+            wide, high = len(l["rows"][0]) * l["cell"], len(l["rows"]) * l["cell"]
+            o = [(-wide, -high, wide, high)]
+        x0, y0, x1, y1 = min(v[0] for v in o), min(v[1] for v in o), max(v[2] for v in o), max(v[3] for v in o)
+        far = {w: [k[1] for m in l.get("moves", []) if m["what"] == w for k in m["keys"]] or [1 if w == "scale" else 0] for w in ("x", "y", "scale", "turn")}
+        if max(far["scale"]) != 1 or any(far["turn"]):
+            r = max(math.hypot(x, y) for x in (x0, x1) for y in (y0, y1)) * max(1, *far["scale"], 1)
+            x0, y0, x1, y1 = -r, -r, r, r
+        (x, y), w = l.get("off", (0, 0)), l.get("width", 0)
+        return [(x0 + x + min(far["x"]) - w, y0 + y + min(far["y"]) - w, x1 + x + max(far["x"]) + w, y1 + y + max(far["y"]) + w)]
+
+    def meet(self, a, b):
+        return any(p[0] < q[2] - 0.05 and q[0] < p[2] - 0.05 and p[1] < q[3] - 0.05 and q[1] < p[3] - 0.05 for p in a for q in b)
+
+    def quad(self, pts, c, moves=(), **more):
+        self.add(poly([self.p(*v) for v in pts]), c, moves, **more)
+
+    def box(self, x, y, z, w, d, h, c, top=None, moves=(), **more):
+        """A block that starts at x, y, z."""
+        self.quad([(x, y + d, z), (x + w, y + d, z), (x + w, y + d, z + h), (x, y + d, z + h)], self.shade(c, 0.88), moves, **more)
+        self.quad([(x + w, y, z), (x + w, y + d, z), (x + w, y + d, z + h), (x + w, y, z + h)], self.shade(c, 0.74), moves, **more)
+        self.quad([(x, y, z + h), (x + w, y, z + h), (x + w, y + d, z + h), (x, y + d, z + h)], top or self.shade(c, 1.12), moves, **more)
+
+    def rug(self, x, y, w, d, c, z=0, **more):
+        self.quad([(x, y, z), (x + w, y, z), (x + w, y + d, z), (x, y + d, z)], c, **more)
+
+    def disc(self, x, y, r, c, z=0, **more):
+        self.add(poly([self.p(x + r * math.cos(a * 0.349), y + r * math.sin(a * 0.349), z) for a in range(18)]), c, **more)
+
+    def pole(self, x, y, z, r, h, c, top=None):
+        """Something round that stands."""
+        X, Y = self.p(x, y, z)
+        a, b, up = r * self.u * 1.22, r * self.u * 0.71, h * self.u
+        half = [(X + a * math.cos(t * 0.349), Y + b * math.sin(t * 0.349)) for t in range(10)]
+        self.add(poly(half + [(X - a, Y - up), (X + a, Y - up)]), c)
+        self.add(poly([half[0], half[1], half[2], half[3], (half[3][0], half[3][1] - up), (X + a, Y - up)]), self.shade(c, 0.8))
+        self.add(oval(X, Y - up, a, b), top or self.shade(c, 1.2))
+
+    def left(self, y, z, d, h, c, x=0.0, **more):
+        """Flat on the left wall (or on anything that faces the same way): from y to y + d."""
+        self.quad([(x, y, z), (x, y + d, z), (x, y + d, z + h), (x, y, z + h)], c, **more)
+
+    def right(self, x, z, w, h, c, y=0.0, **more):
+        self.quad([(x, y, z), (x + w, y, z), (x + w, y, z + h), (x, y, z + h)], c, **more)
+
+    def sprite(self, rows, colors, cell, x, y, z=0, moves=(), base=(0.5, 1), **more):
+        """Pixels that stand at a place in the room."""
+        self.k += 1
+        self.out.append(pixels(rows, colors, cell, 0.5, self.at, self.p(x, y, z), base, **({"moves": list(moves)} if moves else {}), **more))
+
+    def shine(self, x, y, z, r, c, alpha=0.16, moves=()):
+        """A soft round light."""
+        for k in (1, 0.6):
+            self.k += 1
+            self.out.append(path(oval(0, 0, r * k), c, 0.5, self.at, self.p(x, y, z), alpha=alpha, **({"moves": list(moves)} if moves else {})))
+
+    def steam(self, x, y, z, every=4, m=3, size=5, high=34, c="#FFFFFF"):
+        for i in range(m):
+            self.k += 1
+            self.out.append(path(oval(0, 0, size), c, 0.5, self.at, self.p(x, y, z), moves=[move("y", every, 0, -high, phase=i / m, ease="line"), move("x", every, 0, 4, -3, 5, phase=i / m), move("scale", every, 0.4, 1.4, phase=i / m), move("alpha", every, (0, 0), (0.2, 0.7), (1, 0), phase=i / m)]))
+
+    def layers(self, cell=1.25):
+        """What moves stays as it is. All still things between two moving ones become one sprite, in pixels."""
+        out, still = [], []
+        for l in self.out + [None]:
+            if l and l["kind"] == "path" and "moves" not in l:
+                still.append(l)
+                continue
+            out += self.flat(still, cell) if len(still) > 1 else still
+            still = []
+            out += [l] if l else []
+        return out
+
+    def flat(self, layers, cell):
+        from collections import Counter
+        from smooth_live import Live
+        fine = 5                                                     # each pixel is the most common color of 5 by 5
+        side = round(360 / cell)
+        draw = lambda c: Live({"format": 1, "kind": "live", "clock": 0.5, "still": 0, "fps": 1, "ground": {"colors": [c]}, "layers": layers}).draw(side * fine, side * fine, 0).convert("RGB").load()
+        black, white = draw("#000000"), draw("#FFFFFF")
+        grid = []
+        for y in range(side):
+            row = []
+            for x in range(side):
+                seen = Counter(black[i, j] for j in range(y * fine, y * fine + fine) for i in range(x * fine, x * fine + fine) if black[i, j] == white[i, j])
+                row.append(seen.most_common(1)[0][0] if sum(seen.values()) > fine * fine / 2 else None)
+            grid.append(row)
+        ys = [y for y in range(side) if any(grid[y])]
+        xs = [x for x in range(side) if any(grid[y][x] for y in ys)]
+        if not ys:
+            return []
+        y0, y1, x0, x1 = ys[0], ys[-1] + 1, xs[0], xs[-1] + 1
+        signs = [chr(c) for c in range(33, 127) if chr(c) not in '."\\']
+        many = Counter(c for row in grid for c in row if c)
+        keep = [c for c, _ in many.most_common(len(signs))]
+        name = {c: signs[keep.index(c if c in keep else min(keep, key=lambda k: sum((a - b) ** 2 for a, b in zip(k, c))))] for c in many}
+        rows = ["".join(name[c] if c else "." for c in grid[y][x0:x1]) for y in range(y0, y1)]
+        off = ((x0 + x1) / 2 * cell - self.at[0] * 360, (y0 + y1) / 2 * cell - self.at[1] * 360)
+        return [pixels(rows, {signs[i]: "#%02X%02X%02X" % c for i, c in enumerate(keep)}, cell, 0.5, self.at, off)]

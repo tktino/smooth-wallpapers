@@ -2,37 +2,121 @@
 
 **The wallpapers that Smooth Launcher shows in its gallery, for everyone to see.**
 
+Every live one is a perfect loop: it ends exactly where it began, so it never jumps. And most of them hide something small. Give them a minute.
+
 ## The wallpapers
 
 <!-- gallery: tools/build.py writes this part -->
 
-### Live pixels
+### Retro games
+
+Games that never existed, in pixels and neon.
+
+| **Snack Time** | **Gem Hop** | **Hover Race** | **Lantern Mouse** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/snack-time/preview/motion.webp" width="200" alt="Snack Time"> | <img src="wallpapers/gem-hop/preview/motion.webp" width="200" alt="Gem Hop"> | <img src="wallpapers/hover-race/preview/motion.webp" width="200" alt="Hover Race"> | <img src="wallpapers/lantern-mouse/preview/motion.webp" width="200" alt="Lantern Mouse"> |
+| A frog, a long tongue and flying snacks. Four of them never see it coming. | A small robot runs, jumps and never drops a gem. | A race on a road of light, below a city that never sleeps. | A mouse makes its rounds in an old dungeon. The slimes do not mind. |
+
+[See all 5](gallery/retro-games.md)
+
+### Little rooms
+
+Small worlds with one corner cut open, and somebody at home.
+
+| **Up Too Late** | **Potion Attic** | **Rainy Café** | **Corner Kitchen** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/pixel-bedroom/preview/motion.webp" width="200" alt="Up Too Late"> | <img src="wallpapers/potion-attic/preview/motion.webp" width="200" alt="Potion Attic"> | <img src="wallpapers/tiny-cafe/preview/motion.webp" width="200" alt="Rainy Café"> | <img src="wallpapers/corner-kitchen/preview/motion.webp" width="200" alt="Corner Kitchen"> |
+| A room for playing until late. The cat pretends to sleep. | The cauldron bubbles, the broom floats and the owl keeps an eye on it all. | It rains outside. The bear behind the counter has all day. | Soup on the stove, breakfast on the table, and somebody in the wall. |
+
+[See all 6](gallery/little-rooms.md)
+
+### Pets
+
+Good company for every time you look at the clock.
+
+| **Sleepy Dog** | **Rooftop Cat** | **Hamster Wheel** | **Budgies** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/sleepy-dog/preview/motion.webp" width="200" alt="Sleepy Dog"> | <img src="wallpapers/rooftop-cat/preview/motion.webp" width="200" alt="Rooftop Cat"> | <img src="wallpapers/hamster/preview/motion.webp" width="200" alt="Hamster Wheel"> | <img src="wallpapers/budgies/preview/motion.webp" width="200" alt="Budgies"> |
+| A nap in the warm spot. Watch the ear. | A black cat, a large moon and one moth too many. | Going nowhere, very fast. | Four birds sit on a wire. The fifth has other plans. |
+
+[See all 5](gallery/pets.md)
+
+### Cities
+
+Streets, rooftops and lights from around the world.
+
+| **Rooftop Morning** | **Canal Houses** | **Yellow Cabs** | **Maple Pagoda** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/paris-morning/preview/motion.webp" width="200" alt="Rooftop Morning"> | <img src="wallpapers/canal-houses/preview/motion.webp" width="200" alt="Canal Houses"> | <img src="wallpapers/yellow-cabs/preview/motion.webp" width="200" alt="Yellow Cabs"> | <img src="wallpapers/maple-pagoda/preview/motion.webp" width="200" alt="Maple Pagoda"> |
+| Gray roofs, a tall tower and the first balloon of the day. | Crooked houses, their mirror in the water, and somebody late for work. | The sun goes down at the very end of the avenue. | Red leaves come down around an old tower. |
+
+[See all 5](gallery/cities.md)
+
+### Holidays
+
+Days that people look forward to, all over the world.
+
+| **2027** | **Under the Tree** | **Eight Lights** | **Dragon Parade** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/2027/preview/motion.webp" width="200" alt="2027"> | <img src="wallpapers/under-the-tree/preview/motion.webp" width="200" alt="Under the Tree"> | <img src="wallpapers/eight-lights/preview/motion.webp" width="200" alt="Eight Lights"> | <img src="wallpapers/dragon-parade/preview/motion.webp" width="200" alt="Dragon Parade"> |
+| The old year drops out, the new one falls into place. Pixel numbers and fireworks over a smooth night. | Lights, presents, and a toy train that goes around and around. | The candles of Hanukkah light one after another while the top spins. | A dragon dances past the moon for the Lunar New Year. |
+
+[See all 9](gallery/holidays.md)
+
+### Pastel paintings
+
+Soft colors, loose strokes and slow skies.
+
+| **Lavender Hills** | **Lily Pond** | **Blossom Hill** | **Cloud Harbor** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/lavender-hills/preview/motion.webp" width="200" alt="Lavender Hills"> | <img src="wallpapers/lily-pond/preview/motion.webp" width="200" alt="Lily Pond"> | <img src="wallpapers/blossom-hill/preview/motion.webp" width="200" alt="Blossom Hill"> | <img src="wallpapers/cloud-harbor/preview/motion.webp" width="200" alt="Cloud Harbor"> |
+| Rows of purple up to a small house. Later on, somebody turns on a light. | Light on the water, and a frog that hops when it feels like it. | One pink tree, and a rabbit on the swing. | Sails between the clouds. Wait for the whale. |
+
+[See all 6](gallery/pastel.md)
+
+### Pixel scenes
 
 Small pictures of big pixels, always moving.
 
-| **2027** | **Snowfall** | **Aurora** | **Neon Rain** |
+| **Campfire** | **Ramen Stand** | **Aquarium** | **Night Train** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/2027/preview/motion.webp" width="200" alt="2027"> | <img src="wallpapers/snowfall/preview/motion.webp" width="200" alt="Snowfall"> | <img src="wallpapers/aurora/preview/motion.webp" width="200" alt="Aurora"> | <img src="wallpapers/neon-rain/preview/motion.webp" width="200" alt="Neon Rain"> |
-| The old year drops out, the new one falls into place. Pixel numbers and fireworks over a smooth night. | Bitmap snow on gray. The near flakes fall in front of the clock, the far ones behind it. | Northern lights in stepped curtains over a sleeping pixel forest. | A wet city at night. The signs flicker, the street mirrors them. |
+| <img src="wallpapers/campfire/preview/motion.webp" width="200" alt="Campfire"> | <img src="wallpapers/ramen/preview/motion.webp" width="200" alt="Ramen Stand"> | <img src="wallpapers/aquarium/preview/motion.webp" width="200" alt="Aquarium"> | <img src="wallpapers/night-train/preview/motion.webp" width="200" alt="Night Train"> |
+| A fire, a tent and more stars than you can count. | Rain on the roof, soup on the counter. | Fish go about their day around a sunken castle. | The seat by the window, on the last train home. |
 
-| **Autumn Line** | **Window Cat** |   |   |
+[See all 11](gallery/live-pixels.md)
+
+### Nature
+
+Water, gardens and creatures that take their time.
+
+| **Koi** | **Tide Pool** | **Stone Garden** | **Blossom** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/autumn-line/preview/motion.webp" width="200" alt="Autumn Line"> | <img src="wallpapers/window-cat/preview/motion.webp" width="200" alt="Window Cat"> |  |  |
-| A little red train crosses a viaduct while the leaves come down. | A cat in the afternoon sun. It blinks, and its tail never rests. |   |   |
+| <img src="wallpapers/koi/preview/motion.webp" width="200" alt="Koi"> | <img src="wallpapers/tide-pool/preview/motion.webp" width="200" alt="Tide Pool"> | <img src="wallpapers/stone-garden/preview/motion.webp" width="200" alt="Stone Garden"> | <img src="wallpapers/blossom/preview/motion.webp" width="200" alt="Blossom"> |
+| Three koi circle under lily pads, seen from above. | A crab goes for a walk under the ripples. | Raked sand, three stones, and now and then a leaf. | A cherry branch in front of a pale mountain, and petals on the wind. |
 
-### Live art
+[See all 7](gallery/nature.md)
 
-Drawn with shapes instead of pixels, and just as alive.
+### Hobbies and wonders
 
-| **Koi** | **Blossom** | **Lanterns** | **Orrery** |
+For whoever loves a match, a wave, a map or a good book.
+
+| **Orbit Window** | **Night Match** | **Surf Break** | **Book Nook** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/koi/preview/motion.webp" width="200" alt="Koi"> | <img src="wallpapers/blossom/preview/motion.webp" width="200" alt="Blossom"> | <img src="wallpapers/lanterns/preview/motion.webp" width="200" alt="Lanterns"> | <img src="wallpapers/orrery/preview/motion.webp" width="200" alt="Orrery"> |
-| Three koi circle under lily pads, seen from above. | A cherry branch in front of a pale mountain, and petals on the wind. | Paper lanterns rise from a lake at dusk. | A brass model of the planets on old paper, turning at its own pace. |
+| <img src="wallpapers/orbit-window/preview/motion.webp" width="200" alt="Orbit Window"> | <img src="wallpapers/night-match/preview/motion.webp" width="200" alt="Night Match"> | <img src="wallpapers/surf-break/preview/motion.webp" width="200" alt="Surf Break"> | <img src="wallpapers/book-nook/preview/motion.webp" width="200" alt="Book Nook"> |
+| The world goes by below. The cat has other things to do. | Full stands, bright lights, and a pass that always arrives. | One wave that never ends. Mind the fin. | Snow outside, a fire inside, one more chapter. |
 
-| **Night Drive** | **Fireflies** | **Jellyfish** | **Quarter Turn** |
+[See all 8](gallery/wonder.md)
+
+### Shapes and calm
+
+Not much to look at, and hard to stop looking.
+
+| **Slow Tide** | **Pendulum Wave** | **Lava Lamp** | **Quarter Turn** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/night-drive/preview/motion.webp" width="200" alt="Night Drive"> | <img src="wallpapers/fireflies/preview/motion.webp" width="200" alt="Fireflies"> | <img src="wallpapers/jellyfish/preview/motion.webp" width="200" alt="Jellyfish"> | <img src="wallpapers/quarter-turn/preview/motion.webp" width="200" alt="Quarter Turn"> |
-| A striped sun, two palms and a grid that never ends. | A clearing at night, and the small lights that live there. | Three jellyfish breathe in the last light from above. | Bold tiles that turn a quarter, one after another. |
+| <img src="wallpapers/slow-tide/preview/motion.webp" width="200" alt="Slow Tide"> | <img src="wallpapers/pendulum-wave/preview/motion.webp" width="200" alt="Pendulum Wave"> | <img src="wallpapers/lava-lamp/preview/motion.webp" width="200" alt="Lava Lamp"> | <img src="wallpapers/quarter-turn/preview/motion.webp" width="200" alt="Quarter Turn"> |
+| Seven soft colors pass through each other. | Sixteen pendulums fall out of step, and always meet again. | Warm drops go up, cool down and come back. | Bold tiles that turn a quarter, one after another. |
+
+[See all 5](gallery/calm.md)
 
 ### Day and night
 
@@ -43,10 +127,7 @@ One place that follows the light, from morning to night.
 | <img src="wallpapers/ridge/preview/tall.webp" width="200" alt="Ridge"> | <img src="wallpapers/wave/preview/tall.webp" width="200" alt="Wave"> | <img src="wallpapers/orbit/preview/tall.webp" width="200" alt="Orbit"> | <img src="wallpapers/dunes/preview/tall.webp" width="200" alt="Dunes"> |
 | A mountain by a lake, from first light to a night of stars. | One long wave of color, by day and by night. | The edge of a planet, by day and by night. | A star dune, from first light to a night of stars. |
 
-| **Islands** | **Canyon** | **Cape** |   |
-| :---: | :---: | :---: | :---: |
-| <img src="wallpapers/islands/preview/tall.webp" width="200" alt="Islands"> | <img src="wallpapers/canyon/preview/tall.webp" width="200" alt="Canyon"> | <img src="wallpapers/cape/preview/tall.webp" width="200" alt="Cape"> |  |
-| A green rock in a warm sea, all day long. | A red butte above a canyon that glows in the evening. | A lighthouse in flat shapes. Its beam comes on when the sun goes. |   |
+[See all 7](gallery/day-and-night.md)
 
 ### Pictures with depth
 
@@ -73,7 +154,7 @@ It comes in three kinds:
 
 ## Categories
 
-The gallery is sorted into categories, and the launcher shows them in the same order as this page. They are listed in [`categories.json`](categories.json), and every wallpaper names the one it belongs to.
+The gallery is sorted into categories, and the launcher shows them in the same order as this page. Each has a page of its own in [`gallery/`](gallery). They are listed in [`categories.json`](categories.json), and every wallpaper names the one it belongs to.
 
 ## Quick grabs and hi-fi
 
@@ -83,8 +164,8 @@ Every wallpaper comes in more than one size, so looking around is fast and the o
 | --- | --- | --- |
 | `preview/thumb.webp` | 216 × 468, up to 24 KB | The tiles in the gallery |
 | `preview/tall.webp`, `preview/wide.webp` | 540 × 1170 and 880 × 560 | A closer look |
-| `preview/motion.webp` | 270 × 585, 6 seconds | Seeing a live one move, on this page |
-| `live.json` | 6 to 90 KB | The live wallpaper itself |
+| `preview/motion.webp` | 216 × 468, one whole loop | Seeing a live one move, on these pages |
+| `live.json` | 3 to 200 KB | The live wallpaper itself |
 | `still-tall.webp`, `still-wide.webp` | 1440 × 3120 and 2560 × 1600 | A live one standing still, in hi-fi |
 | `tall-*.webp`, `wide-*.webp` | 1082 × 2342 and 2200 × 1400 | Scenes, in every light |
 | `tall.webp`, `wide.webp` | 1440 × 3120 and 2560 × 1600 | Pictures, in hi-fi |
@@ -113,7 +194,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 1. Make a folder in `wallpapers/`, named with small letters, digits and dashes.
 2. Put your files and a `wallpaper.json` in it. The ones that are there are good to copy from.
-3. Run the build. It makes the previews, checks everything and writes the list. It needs Python 3.9 or later.
+3. Run the build. It makes the previews, checks everything, loops included, and writes the list and the gallery pages. It needs Python 3.9 or later.
 
 ```bash
 pip install pillow
@@ -123,9 +204,17 @@ pip install pillow
 python3 tools/build.py
 ```
 
-Most wallpapers are made by a short script, `make.py`, in their folder. Change it, run it, and build again. Live ones use the helpers in `tools/kit.py`. Rendered ones use `tools/render.py`, which also needs `numpy`.
+Most wallpapers are made by a short script, `make.py`, in their folder. Change it, run it, and build again. Live ones use the helpers in `tools/kit.py`: snow that loops, fireworks, animated sprites, and `Room` for the little rooms. Rendered ones use `tools/render.py`, which also needs `numpy`.
 
 Only add pictures you made yourself or may share, and say who made them in `by`.
+
+### Perfect loops
+
+A live wallpaper says in `loop` after how many seconds it starts over. The build draws the moment before and after every point where something jumps back, and refuses a wallpaper if one can see it. The rules are in [docs/FORMAT.md](docs/FORMAT.md#loops).
+
+### Retro games, holidays and places
+
+Games here are made up: own characters, own levels, no names or logos of real ones. Holidays are drawn the way the people who keep them do, so if something is wrong, please open an issue.
 
 ## License
 

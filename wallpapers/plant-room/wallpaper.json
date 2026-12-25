@@ -1,0 +1,16 @@
+{
+  "id": "plant-room",
+  "name": "Plant Room",
+  "kind": "live",
+  "category": "little-rooms",
+  "order": 11,
+  "about": "A little robot waters one pot, again and again, until it blooms.",
+  "added": "2026-12-24",
+  "tags": [
+    "room",
+    "plants",
+    "robot"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

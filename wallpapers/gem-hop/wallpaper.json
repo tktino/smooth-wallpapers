@@ -1,0 +1,17 @@
+{
+  "id": "gem-hop",
+  "name": "Gem Hop",
+  "kind": "live",
+  "category": "retro-games",
+  "order": 2,
+  "about": "A small robot runs, jumps and never drops a gem.",
+  "added": "2026-12-24",
+  "tags": [
+    "robot",
+    "jump",
+    "run",
+    "pixels"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

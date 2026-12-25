@@ -1,0 +1,17 @@
+{
+  "id": "snack-time",
+  "name": "Snack Time",
+  "kind": "live",
+  "category": "retro-games",
+  "order": 1,
+  "about": "A frog, a long tongue and flying snacks. Four of them never see it coming.",
+  "added": "2026-12-24",
+  "tags": [
+    "arcade",
+    "frog",
+    "food",
+    "pixels"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

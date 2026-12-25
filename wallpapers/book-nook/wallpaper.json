@@ -1,0 +1,17 @@
+{
+  "id": "book-nook",
+  "name": "Book Nook",
+  "kind": "live",
+  "category": "wonder",
+  "order": 58,
+  "about": "Snow outside, a fire inside, one more chapter.",
+  "added": "2026-12-24",
+  "tags": [
+    "books",
+    "fire",
+    "cozy",
+    "cat"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "sleepy-dog",
+  "name": "Sleepy Dog",
+  "kind": "live",
+  "category": "pets",
+  "order": 12,
+  "about": "A nap in the warm spot. Watch the ear.",
+  "added": "2026-12-24",
+  "tags": [
+    "dog",
+    "cozy",
+    "home"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

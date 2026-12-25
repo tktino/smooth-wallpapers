@@ -1,0 +1,17 @@
+{
+  "id": "crescent-nights",
+  "name": "Crescent Nights",
+  "kind": "live",
+  "category": "holidays",
+  "order": 26,
+  "about": "Lanterns, stars and a quiet city on a night of Ramadan.",
+  "added": "2026-12-24",
+  "tags": [
+    "ramadan",
+    "eid",
+    "lanterns",
+    "moon"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

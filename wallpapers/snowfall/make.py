@@ -1,5 +1,7 @@
 """Writes live.json: bitmap snow on gray. Run it after changing anything here, then tools/build.py."""
-import json, math, pathlib
+import math, pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
+from kit import *
 
 W = {"x": "#F4F6F9", "o": "#CDD2DA"}
 def soft(c): return {"x": c, "o": c}
@@ -25,16 +27,12 @@ def drift(cols, high, waves, light, shade):
 far, farc = drift(96, 26, [(12, 1, .1), (5, 3, .35)], "#8D929B", "#7D828B")
 near, nearc = drift(120, 24, [(9, 1, .6), (5, 2, .1), (2, 5, .3)], "#C3C8D0", "#A6ACB6")
 
-live = {
-    "format": 1, "fps": 24, "clock": 0.5, "still": 7,
-    "ground": {"colors": ["#4B4F57", "#5C6169", "#6C717A"], "at": [0, 0.55, 1]},
-    "layers": [
+layers = [
         {"kind": "fall", "depth": 0.1, "seed": 3, "count": 90, "cell": 1.5, "speed": [12, 18], "sway": [2, 6], "swing": [7, 12], "snap": True, "sprites": [{"rows": DOT, "colors": soft("#7F858E")}, {"rows": PLUS, "colors": soft("#7F858E")}]},
         {"kind": "pixels", "depth": 0.25, "rows": far, "colors": farc, "cell": 3, "at": [0.5, 1], "hold": [0.5, 1], "off": [0, 18], "tile": True},
         {"kind": "fall", "depth": 0.4, "seed": 11, "count": 46, "cell": 2, "speed": [22, 32], "sway": [4, 10], "swing": [6, 10], "snap": True, "sprites": [{"rows": PLUS, "colors": soft("#9BA1AB")}, {"rows": STAR, "colors": soft("#9BA1AB")}]},
         {"kind": "pixels", "depth": 0.6, "rows": near, "colors": nearc, "cell": 3, "at": [0.5, 1], "hold": [0.5, 1], "off": [0, 48], "tile": True},
         {"kind": "fall", "depth": 0.75, "seed": 23, "count": 20, "cell": 3, "speed": [38, 50], "sway": [6, 14], "swing": [5, 9], "snap": True, "sprites": [{"rows": STAR, "colors": W}, {"rows": PLUS, "colors": W}]},
         {"kind": "fall", "depth": 0.95, "seed": 42, "count": 5, "cell": 3.5, "speed": [58, 70], "sway": [8, 18], "swing": [5, 8], "snap": True, "sprites": [{"rows": BIG, "colors": W}]},
-    ],
-}
-pathlib.Path(__file__).with_name("live.json").write_text(json.dumps(live, separators=(",", ":")) + "\n")
+]
+write(__file__, layers, ["#4B4F57", "#5C6169", "#6C717A"], [0, 0.55, 1], 24, fps=24, still=7)

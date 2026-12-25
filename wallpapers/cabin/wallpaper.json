@@ -1,0 +1,16 @@
+{
+  "id": "cabin",
+  "name": "Winter Cabin",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 41,
+  "about": "Snow outside, light inside.",
+  "added": "2026-12-24",
+  "tags": [
+    "snow",
+    "winter",
+    "pixels"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

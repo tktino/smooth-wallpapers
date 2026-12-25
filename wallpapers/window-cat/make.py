@@ -61,5 +61,5 @@ layers = [
     pixels(cat.rows, CAT, 4, 0.62, A, (92, 2), (0.5, 1)),
     pixels(eyes.rows, CAT, 4, 0.63, A, (92, 2), (0.5, 1), moves=[move("alpha", 7, (0, 1), (0.46, 0), (0.485, 1), (0.52, 0), (0.545, 1), (1, 1), ease="step")]),
     pixels(shut.rows, CAT, 4, 0.63, A, (92, 2), (0.5, 1), moves=[move("alpha", 7, (0, 0), (0.46, 1), (0.485, 0), (0.52, 1), (0.545, 0), (1, 0), ease="step")]),
-    {"kind": "fall", "depth": 0.85, "seed": 3, "count": 26, "cell": 1.5, "speed": [-4, 5], "drift": 3, "sway": [6, 18], "swing": [7, 14], "sprites": [{"rows": ["x"], "colors": {"x": "#FFFBE6"}}], "alpha": 0.7}]
-write(__file__, layers, ["#F2CE8C", "#F0C37C", "#E2A862"], [0, 0.6, 1], fps=20, still=2)
+    {"kind": "fall", "depth": 0.85, "seed": 3, "count": 26, "cell": 1.5, "speed": [-6, -3], "drift": 3, "sway": [6, 18], "swing": [7, 14], "sprites": [{"rows": ["x"], "colors": {"x": "#FFFBE6"}}], "alpha": 0.7}]
+write(__file__, layers, ["#F2CE8C", "#F0C37C", "#E2A862"], [0, 0.6, 1], 48, fps=20, still=2)

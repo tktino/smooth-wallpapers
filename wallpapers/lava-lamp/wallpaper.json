@@ -1,0 +1,16 @@
+{
+  "id": "lava-lamp",
+  "name": "Lava Lamp",
+  "kind": "live",
+  "category": "calm",
+  "order": 65,
+  "about": "Warm drops go up, cool down and come back.",
+  "added": "2026-12-24",
+  "tags": [
+    "retro",
+    "seventies",
+    "calm"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

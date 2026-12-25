@@ -1,0 +1,16 @@
+{
+  "id": "potion-attic",
+  "name": "Potion Attic",
+  "kind": "live",
+  "category": "little-rooms",
+  "order": 7,
+  "about": "The cauldron bubbles, the broom floats and the owl keeps an eye on it all.",
+  "added": "2026-12-24",
+  "tags": [
+    "room",
+    "magic",
+    "owl"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

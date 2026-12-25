@@ -1,0 +1,16 @@
+{
+  "id": "cassette",
+  "name": "Mixtape",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 44,
+  "about": "Side A, all the way through.",
+  "added": "2026-12-24",
+  "tags": [
+    "music",
+    "retro",
+    "pixels"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

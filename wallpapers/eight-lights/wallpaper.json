@@ -1,0 +1,15 @@
+{
+  "id": "eight-lights",
+  "name": "Eight Lights",
+  "kind": "live",
+  "category": "holidays",
+  "order": 24,
+  "about": "The candles of Hanukkah light one after another while the top spins.",
+  "added": "2026-12-24",
+  "tags": [
+    "hanukkah",
+    "candles"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

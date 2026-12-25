@@ -1,0 +1,16 @@
+{
+  "id": "under-the-tree",
+  "name": "Under the Tree",
+  "kind": "live",
+  "category": "holidays",
+  "order": 23,
+  "about": "Lights, presents, and a toy train that goes around and around.",
+  "added": "2026-12-24",
+  "tags": [
+    "christmas",
+    "winter",
+    "train"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

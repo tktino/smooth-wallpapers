@@ -5,15 +5,15 @@
   python3 tools/build.py --all      make everything again
   python3 tools/build.py --check    change nothing, fail when something is wrong (CI runs this)
 """
-import hashlib, json, math, pathlib, re, sys
+import hashlib, os, json, math, pathlib, re, sys
 from concurrent.futures import ProcessPoolExecutor
-from PIL import Image
+from PIL import Image, ImageChops
 from smooth_live import Live, outline
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 HOME = "https://raw.githubusercontent.com/tktino/smooth-wallpapers/main/"
 FORMAT = 1
-THUMB, TALL, WIDE, MOTION = (216, 468), (540, 1170), (880, 560), (270, 585)
+THUMB, TALL, WIDE, MOTION = (216, 468), (540, 1170), (880, 560), (216, 468)
 HIFI_TALL, HIFI_WIDE = (1440, 3120), (2560, 1600)
 KINDS = {"scene", "picture", "live"}
 MOST = {"live": 256 * 1024, "image": 8 * 1024 * 1024, "thumb": 24 * 1024, "preview": 160 * 1024}
@@ -76,6 +76,74 @@ def check_live(name, o):
     need(dots <= 800, f"{name}: {dots} moving dots, 800 at most, for the battery")
 
 
+SEAMS = (181, 421), (401, 179), (197, 233)          # a tall phone, a tablet on its side, a foldable
+
+
+def seams(o):
+    """The moments when a layer jumps: a move that starts over somewhere else, or two keys with next to no time between them."""
+    out = {}
+    for i, n in enumerate(o["layers"]):
+        for m in n.get("moves", []):
+            k, e = m["keys"], m["every"]
+            same = lambda a, b: abs(a - b) < 1e-6 or m["what"] == "turn" and abs((a - b) % 360) < 1e-6
+            cuts = [] if same(k[0][1], k[-1][1]) else [(0, 0)]
+            cuts += [(a[0], b[0]) for a, b in zip(k, k[1:]) if b[0] - a[0] < 0.0015 and not same(a[1], b[1])]
+            if m.get("ease") == "step" and m["what"] == "alpha":        # pictures that take turns
+                cuts = []
+            for a, b in cuts:
+                for r in range(round(o["loop"] / e)):
+                    t0, t1 = ((a - m.get("phase", 0)) % 1 + r) * e, ((a - m.get("phase", 0)) % 1 + r + b - a) * e
+                    out.setdefault((round(t0, 7), round(t1, 7)), set()).add(i)
+    return out
+
+
+def differs(o, t0, t1, size):
+    a, b = (Live(o).draw(*size, t).convert("RGB") for t in (t0, t1))
+    return sum(ImageChops.difference(a, b).convert("L").histogram()[14:])
+
+
+def check_loop(name, o):
+    """After `loop` seconds everything is where it was, and nobody can see where it starts over."""
+    loop = o.get("loop", 0)
+    if not need(4 <= loop <= 60, f"{name}: loop has to be 4 to 60 seconds"):
+        return
+    whole = lambda e: abs(loop / e - round(loop / e)) < 1e-6 and loop / e > 0.5
+    for i, n in enumerate(o["layers"]):
+        w = f"{name}: layer {i} ({n['kind']})"
+        need(n["kind"] not in ("fall", "burst"), f"{w}: chance never repeats. tools/kit.py has falling() and firework()")
+        need(n["kind"] != "scatter" or n["every"][0] == n["every"][1] and whole(n["every"][0]), f"{w}: every has to be one time that fits the loop")
+        need(all(whole(m["every"]) for m in n.get("moves", [])), f"{w}: a move does not fit the loop")
+    if any(x.startswith(name + ":") for x in wrong):
+        return
+    e = 0.000001
+    # Off the middle a little: right on the edge of a pixel, rounding alone could look like a jump.
+    aside = lambda n: {**n, "off": [n.get("off", [0, 0])[0] + 0.137, n.get("off", [0, 0])[1] + 0.211]} if n["kind"] in ("path", "pixels") else n
+    o = {**o, "layers": [aside(n) for n in o["layers"]]}
+    for (t0, t1), which in seams(o).items():
+        few = {**o, "ground": {"colors": ["#808080"]}, "layers": [o["layers"][i] for i in sorted(which)]}
+        for size in SEAMS:
+            if differs(few, t0 - e, t1 + e, size) > 12 and differs(o, t0 - e, t1 + e, size) > 12:
+                need(False, f"{name}: one can see it jump at second {t0} (layers {sorted(which)}, {size[0]} by {size[1]})")
+                break
+    need(differs(o, o["still"], o["still"] + loop, SEAMS[0]) <= 12, f"{name}: the loop does not come back to where it was")
+
+
+def check_ways(name, o):
+    """Shapes in one filled path that overlap have to run the same way around: where they do not, the launcher leaves a hole."""
+    for i, l in enumerate(o["layers"]):
+        if l["kind"] != "path" or not l.get("fill"):
+            continue
+        two = [], []
+        for shape in outline(l["d"]):
+            p = shape[0]
+            if len(p) < 3:
+                continue
+            area = sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(p, p[1:] + p[:1]))
+            xs, ys = [v[0] for v in p], [v[1] for v in p]
+            two[area > 0].append((min(xs), min(ys), max(xs), max(ys)))
+        need(not any(a[0] < b[2] - 0.2 and b[0] < a[2] - 0.2 and a[1] < b[3] - 0.2 and b[1] < a[3] - 0.2 for a in two[0] for b in two[1]), f"{name}: layer {i}: shapes that overlap run in opposite ways, which leaves a hole")
+
+
 # ---- Making pictures
 def save(im, path, quality=82):
     most = MOST["thumb"] if path.name == "thumb.webp" else MOST["preview"] if path.parent.name == "preview" else MOST["image"]
@@ -94,9 +162,13 @@ def fit(im, size):
     return im.crop((x, y, x + size[0], y + size[1]))
 
 
-def motion(live, path, start, seconds=6, fps=15):
-    frames = [live.draw(*MOTION, start + i / fps).convert("RGB") for i in range(seconds * fps)]
-    frames[0].save(path, "WEBP", save_all=True, append_images=frames[1:], duration=round(1000 / fps), loop=0, quality=60, method=4)
+def motion(live, path):
+    """One whole loop, so the preview never jumps either."""
+    loop = live.o["loop"]
+    fps = 10 if loop <= 24 else 8
+    m = round(loop * fps)
+    frames = [live.draw(*MOTION, live.still + loop * i / m).convert("RGB") for i in range(m)]
+    frames[0].save(path, "WEBP", save_all=True, append_images=frames[1:], duration=round(1000 / fps), loop=0, quality=45, method=4)
     print("made", path.relative_to(ROOT))
 
 
@@ -112,7 +184,7 @@ def make(d, o, again):
             if old(p):
                 save(live.draw(*size, live.still), p, q)
         if old(pre / "motion.webp"):
-            motion(live, pre / "motion.webp", o.get("motionFrom", live.still))
+            motion(live, pre / "motion.webp")
     else:
         if o["kind"] == "scene":
             day = next((x for x in o["lights"] if x["at"] == 1), o["lights"][0])
@@ -122,6 +194,15 @@ def make(d, o, again):
             p = pre / f"{name}.webp"
             if src in day and (again or not p.exists()):
                 save(fit(Image.open(d / day[src]), size), p, q)
+
+
+def loops(d):
+    """What is wrong with the loop of one wallpaper. Runs beside others."""
+    wrong.clear()
+    o = json.loads((d / "live.json").read_text())
+    check_loop(d.name, o)
+    check_ways(d.name, o)
+    return list(wrong)
 
 
 # ---- The catalog
@@ -163,6 +244,7 @@ def describe(d, o):
     if o["kind"] == "live":
         live = json.loads((d / "live.json").read_text())
         check_live(w, live)
+        x["loop"] = live.get("loop")
         x["preview"]["motion"] = entry(d / "preview/motion.webp", "image")
         x["files"] = {"live": entry(d / "live.json", "live"), "tall": entry(d / "still-tall.webp", "image"), "wide": entry(d / "still-wide.webp", "image")}
     elif o["kind"] == "picture":
@@ -184,24 +266,43 @@ def describe(d, o):
     return x
 
 
+def table(l, up=""):
+    """Four to a row: name, picture, what it is."""
+    out = []
+    for i in range(0, len(l), 4):
+        row = l[i:i + 4] + [None] * (4 - len(l[i:i + 4]) if i else 0)
+        pic = lambda w: f'<img src="{up}{w["preview"]["motion" if w["kind"] == "live" else "tall"]["path"]}" width="200" alt="{w["name"]}">' if w else ""
+        out += ["| " + " | ".join(f"**{w['name']}**" if w else " " for w in row) + " |", "|" + " :---: |" * len(row), "| " + " | ".join(map(pic, row)) + " |", "| " + " | ".join(w["about"] if w else " " for w in row) + " |", ""]
+    return out
+
+
 def shelf(walls):
-    """The gallery in the README: a heading for each category, four to a row."""
+    """The gallery in the README: a heading and the first four of each category. More would be slow to open."""
     out = []
     for c in CATEGORIES:
         l = [w for w in walls if w["category"] == c["id"]]
-        out += [f"### {c['name']}", "", c["about"] + ".", ""]
-        for i in range(0, len(l), 4):
-            row = l[i:i + 4] + [None] * (4 - len(l[i:i + 4]) if i else 0)
-            pic = lambda w: f'<img src="{w["preview"]["motion" if w["kind"] == "live" else "tall"]["path"]}" width="200" alt="{w["name"]}">' if w else ""
-            out += ["| " + " | ".join(f"**{w['name']}**" if w else " " for w in row) + " |", "|" + " :---: |" * len(row), "| " + " | ".join(map(pic, row)) + " |", "| " + " | ".join(w["about"] if w else " " for w in row) + " |", ""]
+        out += [f"### {c['name']}", "", c["about"] + ".", "", *table(l[:4])]
+        if len(l) > 4:
+            out += [f"[See all {len(l)}](gallery/{c['id']}.md)", ""]
     return "\n".join(out)
+
+
+def pages(walls):
+    """A page for each category, with everything in it."""
+    out = {}
+    for c in CATEGORIES:
+        out[ROOT / "gallery" / f"{c['id']}.md"] = "\n".join([f"# {c['name']}", "", c["about"] + ".", "", *table([w for w in walls if w["category"] == c["id"]], "../"), "[Back to all categories](../README.md)", ""])
+    return out
 
 
 def main():
     check, again = "--check" in sys.argv, "--all" in sys.argv
     found = [(f, json.loads(f.read_text())) for f in sorted(ROOT.glob("wallpapers/*/wallpaper.json"))]
+    with ProcessPoolExecutor(os.cpu_count() - 1 if (os.cpu_count() or 1) > 4 else 2) as pool:
+        for l in pool.map(loops, [f.parent for f, o in found if o["kind"] == "live"]):
+            wrong.extend(l)
     if not check:
-        with ProcessPoolExecutor(6) as pool:
+        with ProcessPoolExecutor(os.cpu_count() - 1 if (os.cpu_count() or 1) > 4 else 2) as pool:
             list(pool.map(make, [f.parent for f, _ in found], [o for _, o in found], [again] * len(found)))
     all_ = [(o.get("order", 100), describe(f.parent, o)) for f, o in found]
     # Newest first. Among those of one day, the order they ask for.
@@ -216,9 +317,17 @@ def main():
         plain = lambda s: [json.loads(s).get("categories")] + [{k: v for k, v in x.items() if k != "colors"} for x in json.loads(s)["wallpapers"]]
         need(cat.exists() and plain(cat.read_text()) == plain(text), "catalog.json is out of date: run python3 tools/build.py")
         need(read.read_text() == page, "README.md is out of date: run python3 tools/build.py")
+        for p, t in pages(walls).items():
+            need(p.exists() and p.read_text() == t, f"gallery/{p.name} is out of date: run python3 tools/build.py")
+        need({p for p in (ROOT / "gallery").glob("*.md")} == set(pages(walls)), "gallery/ has a page for no category")
     elif not wrong:
         cat.write_text(text)
         read.write_text(page)
+        (ROOT / "gallery").mkdir(exist_ok=True)
+        for p in (ROOT / "gallery").glob("*.md"):
+            p.unlink()
+        for p, t in pages(walls).items():
+            p.write_text(t)
     for w in wrong:
         print("WRONG", w)
     if wrong:

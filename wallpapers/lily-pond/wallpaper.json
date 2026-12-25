@@ -1,0 +1,17 @@
+{
+  "id": "lily-pond",
+  "name": "Lily Pond",
+  "kind": "live",
+  "category": "pastel",
+  "order": 32,
+  "about": "Light on the water, and a frog that hops when it feels like it.",
+  "added": "2026-12-24",
+  "tags": [
+    "pastel",
+    "water",
+    "flowers",
+    "frog"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

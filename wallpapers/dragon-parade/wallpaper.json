@@ -1,0 +1,16 @@
+{
+  "id": "dragon-parade",
+  "name": "Dragon Parade",
+  "kind": "live",
+  "category": "holidays",
+  "order": 25,
+  "about": "A dragon dances past the moon for the Lunar New Year.",
+  "added": "2026-12-24",
+  "tags": [
+    "lunar-new-year",
+    "dragon",
+    "lanterns"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

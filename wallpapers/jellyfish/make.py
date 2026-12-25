@@ -31,4 +31,4 @@ layers = [
     *jelly(0.60, 0.44, 1.12, 0.7, 6.0, 0.0, "#F0679E", "#FFB8D2", "#FFF0D8"),
     path("".join(weed(x, r.uniform(60, 170), 7) for x in (14, 40, 58, 300, 330, 352, 470, 500)), "#062638", 0.8, (0, 1), tile=560, moves=[move("x", 8, -4, 4, -4)]), path(hills(560, [22, 46, 14, 30, 10, 40]), "#041C2C", 0.82, (0, 1), tile=560),
     {"kind": "fall", "depth": 0.92, "seed": 16, "count": 7, "cell": 3, "speed": [-44, -26], "sway": [3, 10], "swing": [2, 5], "sprites": BUBBLE, "alpha": 0.6}]
-write(__file__, layers, ["#1F8FB0", "#0F5A8C", "#0A2F62", "#051A38"], [0, 0.28, 0.65, 1], still=1)
+write(__file__, layers, ["#1F8FB0", "#0F5A8C", "#0A2F62", "#051A38"], [0, 0.28, 0.65, 1], 30, still=1)

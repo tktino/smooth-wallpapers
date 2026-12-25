@@ -1,0 +1,16 @@
+{
+  "id": "star-map",
+  "name": "Star Map",
+  "kind": "live",
+  "category": "wonder",
+  "order": 60,
+  "about": "Made-up constellations draw themselves, one line at a time.",
+  "added": "2026-12-24",
+  "tags": [
+    "space",
+    "stars",
+    "map"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

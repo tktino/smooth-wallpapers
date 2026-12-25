@@ -56,7 +56,7 @@ run = [move("x", 38, (0, -420), (0.06, -420), (0.94, 980), (1, 980), ease="line"
 smoke = {"rows": [".xx.", "xxxx", "xxxx", ".xx."], "colors": {"x": "#FFF4E2"}}
 layers = [
     path(oval(0, 0, 54), "#FFF3D0", 0, (0.7, 0.2)), *glow("#FFF3D0", 150, 0.09, 5, 0, (0.7, 0.2), near=0.45),
-    *[path(rect(x, 0, l, 9) + rect(x + 14, -9, l * 0.55, 9), "#FFF6E4", 0.06, (0, y), alpha=0.75, tile=760, moves=[move("x", 170 + 40 * k, 0, 760, ease="line")]) for k, (x, y, l) in enumerate(((60, 0.13, 92), (410, 0.27, 120), (250, 0.36, 70)))],
+    *[path(rect(x, 0, l, 9) + rect(x + 14, -9, l * 0.55, 9), "#FFF6E4", 0.06, (0, y), alpha=0.75, tile=w, moves=[move("x", 48, 0, w, ease="line")]) for x, y, l, w in ((60, 0.13, 92, 300), (110, 0.27, 120, 380), (150, 0.36, 70, 240))],
     path(hills(600, [60, 150, 96, 176, 84, 128]), "#E3BFA2", 0.12, (0.2, 0.66), tile=600), path(hills(500, [40, 98, 60, 120, 52]), "#D6A588", 0.18, (0.5, 0.68), tile=500),
     pixels(wood(170, 56, 5, "royy", 4, 7, (7, 12)), FAR, 3, 0.3, (0.5, 0.71), hold=(0.5, 1), tile=True), path(rect(-2000, 0, 4000, 900), "#C49A78", 0.3, (0.5, 0.709)),
     pixels(train, RAIL, 3, 0.55, AT, (0, 2), (1, 1), moves=run),
@@ -65,4 +65,4 @@ layers = [
     pixels(wood(120, 60, 21, "rro", 7, 12, (15, 30)), {**LEAF, "g": "#5E3B2E", "r": "#8F2F2A", "R": "#C2492F", "o": "#B8602A", "O": "#DE8636"}, 5, 0.85, (0.62, 1.03), hold=(0.5, 1), tile=True),
     {"kind": "fall", "depth": 0.9, "seed": 14, "count": 22, "cell": 3, "speed": [18, 34], "drift": -16, "sway": [10, 28], "swing": [4, 8], "snap": True,
      "sprites": [{"rows": rows, "colors": {"x": c}} for rows, c in ((["xx", ".x"], "#D9562F"), (["x.", "xx"], "#F2A541"), ([".x", "xx"], "#E0AE3A"), (["xx"], "#B8432F"))]}]
-write(__file__, layers, ["#BFDCE0", "#E6E3CF", "#F9DDB4", "#F3BE94"], [0, 0.3, 0.52, 0.7], still=23)
+write(__file__, layers, ["#BFDCE0", "#E6E3CF", "#F9DDB4", "#F3BE94"], [0, 0.3, 0.52, 0.7], 48, still=23)

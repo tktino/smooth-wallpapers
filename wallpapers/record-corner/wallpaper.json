@@ -1,0 +1,16 @@
+{
+  "id": "record-corner",
+  "name": "Record Corner",
+  "kind": "live",
+  "category": "little-rooms",
+  "order": 10,
+  "about": "A record, two loud speakers and a dog that knows the beat.",
+  "added": "2026-12-24",
+  "tags": [
+    "room",
+    "music",
+    "dog"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

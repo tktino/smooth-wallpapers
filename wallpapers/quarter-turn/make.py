@@ -31,4 +31,4 @@ for j in range(ROWS):
         spin += [(1, k + 360)]
         turns.append(path(r.choice(SHAPES)(), ink, 0.25 + 0.5 * ((i + j) % 2), (0.5, 0.5), (x + half - 2 * C, y + half), tile=4 * C, moves=[move("turn", 48, *spin, phase=(i * 0.083 + j * 0.061) % 1)]))
 layers = [path(d, c, 0.1, (0.5, 0.5), (-2 * C, 0), tile=4 * C) for c, d in back.items() if d] + turns
-write(__file__, layers, [SAND, SAND], [0, 1], still=5, clock=0.95)
+write(__file__, layers, [SAND, SAND], [0, 1], 48, still=5, clock=0.95)

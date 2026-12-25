@@ -1,0 +1,16 @@
+{
+  "id": "dino-valley",
+  "name": "Dino Valley",
+  "kind": "live",
+  "category": "nature",
+  "order": 54,
+  "about": "Big friends in a green valley. One of the eggs is not empty.",
+  "added": "2026-12-24",
+  "tags": [
+    "dinosaurs",
+    "kids",
+    "nature"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

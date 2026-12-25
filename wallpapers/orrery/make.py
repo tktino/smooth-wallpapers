@@ -37,4 +37,4 @@ layers = [
     path(poly([(-1, 0), (0, -150), (1, 0), (0, 26)]) + oval(0, 26, 5), INK, 0.35, C, alpha=0.75, moves=[move("turn", 60, 0, 360, phase=0.1, ease="line")]),
     *[path(curve([(-420, y), (-150, y + 14), (120, y - 10), (420, y + 6)]), None, 0.0, C, stroke=BRASS, width=0.8, alpha=0.35) for y in (236, 252, 330, 346)],
     path("".join(oval(x, 291, s) for x, s in ((-128, 4), (-92, 7), (-52, 8), (0, 16), (56, 13), (104, 9), (138, 5))), None, 0.0, C, stroke=INK, width=1.2, alpha=0.55), path(curve([(-24, 296), (0, 303), (24, 286)]), None, 0.0, C, stroke=INK, width=1.2, alpha=0.55)]
-write(__file__, layers, ["#EFE3C8", "#F6EDD8", "#EBDCBC"], [0, 0.45, 1], still=3)
+write(__file__, layers, ["#EFE3C8", "#F6EDD8", "#EBDCBC"], [0, 0.45, 1], 48, still=3)

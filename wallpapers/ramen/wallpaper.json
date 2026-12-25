@@ -1,0 +1,17 @@
+{
+  "id": "ramen",
+  "name": "Ramen Stand",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 38,
+  "about": "Rain on the roof, soup on the counter.",
+  "added": "2026-12-24",
+  "tags": [
+    "food",
+    "rain",
+    "night",
+    "pixels"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}
