@@ -10,11 +10,11 @@ A year of candles, bread, books and trees.
 | **Night in the Sukkah** | **Simchat Torah** | **Almond Blossom** | **Purim** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/sukkah-night/preview/motion.webp" width="200" alt="Night in the Sukkah"> | <img src="../wallpapers/torah-dance/preview/motion.webp" width="200" alt="Simchat Torah"> | <img src="../wallpapers/almond-blossom/preview/motion.webp" width="200" alt="Almond Blossom"> | <img src="../wallpapers/purim-masks/preview/motion.webp" width="200" alt="Purim"> |
-| Sukkot: a hut with a roof of branches, fruit and paper chains, and the lulav and etrog on the table. | Simchat Torah: the ark is open, the scrolls wait in velvet and silver. | Tu BiShvat: the almond trees wake up first. | A mask, noisemakers and three-cornered cookies. |
+| Sukkot: a hut with a roof of branches, fruit and paper chains, and the lulav and etrog on the table. | Simchat Torah: the ark is open, the scrolls wait in velvet and silver. | Tu BiShvat: the almond trees wake up first. | A feathered mask, a noisemaker and three-cornered cookies. |
 
 | **The Parted Sea** | **Lag BaOmer** | **Mountain in Bloom** | **Eight Lights** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/parted-sea/preview/motion.webp" width="200" alt="The Parted Sea"> | <img src="../wallpapers/lag-baomer/preview/motion.webp" width="200" alt="Lag BaOmer"> | <img src="../wallpapers/mountain-in-bloom/preview/motion.webp" width="200" alt="Mountain in Bloom"> | <img src="../wallpapers/eight-lights/preview/motion.webp" width="200" alt="Eight Lights"> |
-| Passover: the sea opens, and a road goes through. | Songs around the biggest fire of the year. | Shavuot: a desert mountain covered in flowers. | The last night of Hanukkah: eight candles and the one that lights them. |
+| Passover: the sea opens, and a dry road goes through. | Songs around the biggest fire of the year. | Shavuot: the desert mountain, all in flower. | The last night of Hanukkah: eight candles and the one that lights them. |
 
 [Back to all categories](../README.md)

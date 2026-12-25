@@ -5,12 +5,12 @@ Lamps, colors, drums and rivers.
 | **Golden Temple** | **Marble and Lotus** | **Ganesh Chaturthi** | **Durga Puja** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/golden-temple/preview/motion.webp" width="200" alt="Golden Temple"> | <img src="../wallpapers/marble-lotus/preview/motion.webp" width="200" alt="Marble and Lotus"> | <img src="../wallpapers/ganesh-chaturthi/preview/motion.webp" width="200" alt="Ganesh Chaturthi"> | <img src="../wallpapers/durga-puja/preview/motion.webp" width="200" alt="Durga Puja"> |
-| Gurpurab: the Golden Temple and its lights, twice, in still water. | A white Jain temple with carved towers mirrored in a lotus pond, for Paryushan and Mahavir Jayanti. | Ganesha under marigolds, with modak, red hibiscus and fresh grass. | The goddess comes home to the sound of drums. |
+| Gurpurab: the Golden Temple and its lights, twice, in still water. | A white Jain temple with carved towers mirrored in a lotus pond, for Paryushan and Mahavir Jayanti. | Ganesha under marigolds, with modak, red hibiscus and fresh grass. | Drums, incense and lamps in the courtyard: the goddess comes home. |
 
 | **Butter Pot** | **Night of Shiva** | **Kite Sky** | **Pongal** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/butter-pot/preview/motion.webp" width="200" alt="Butter Pot"> | <img src="../wallpapers/shiva-night/preview/motion.webp" width="200" alt="Night of Shiva"> | <img src="../wallpapers/kite-sky/preview/motion.webp" width="200" alt="Kite Sky"> | <img src="../wallpapers/pongal-pot/preview/motion.webp" width="200" alt="Pongal"> |
-| Janmashtami: a flute, a peacock feather and the butter pots. | Maha Shivaratri: a trident, a drum and a river below the great mountain. | Makar Sankranti: a whole city flies its kites. | The pot boils over, just as it should: new rice, sugar cane and a kolam at sunrise. |
+| Janmashtami: a flute, a peacock feather and the butter pots, at midnight. | Maha Shivaratri: a trident, a drum, and lamps on the river below the great mountain. | Makar Sankranti: a whole city flies its kites. | The pot boils over, just as it should: new rice, sugar cane and a kolam at sunrise. |
 
 | **Onam** | **Rakhi** | **Dussehra** | **Chhath** |
 | :---: | :---: | :---: | :---: |

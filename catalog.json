@@ -2578,37 +2578,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#86B57E",
-    "#AAD1DB",
-    "#C6E2E7",
-    "#ECE9E7"
+    "#65AADA",
+    "#656F40",
+    "#959067",
+    "#C0C7CD"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/almond-blossom/preview/thumb.webp",
-     "bytes": 7258,
-     "sha256": "9ebbced7c5ac1fb28aaaf797f3f5192d20f20704dd5c40c735dcce4a11c29218",
+     "bytes": 13536,
+     "sha256": "7bd078b6fd9037a97d753beb3c971395dcfc1fd5e56763e8dfba625f15680018",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/almond-blossom/preview/tall.webp",
-     "bytes": 24674,
-     "sha256": "4d4b5c0239b95662cb3b2966491585493ebb7e184c797599154fc7689021b423",
+     "bytes": 54922,
+     "sha256": "5d73d35f3855a12cac174fa418c7d1e5148d8da2f0429bb7f2e49092967801c9",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/almond-blossom/preview/wide.webp",
-     "bytes": 22470,
-     "sha256": "101196f866faaf64402629a6c52492fc185bd4e5eb5b1733005c3a4ad00adb05",
+     "bytes": 71086,
+     "sha256": "75d4b067d9c96254c090d2270f74a4c4098cd569fdbe934f980e33ac13848a30",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/almond-blossom/preview/motion.webp",
-     "bytes": 865238,
-     "sha256": "e69a661111a251f22afc6acb995c7a7cb366ed61988565d795c88f1f4066b657",
+     "bytes": 794520,
+     "sha256": "392ec6487b617c50e222ed28b96afffe4f26e3c6d8f0f0ceef2f6aa69858c0e5",
      "w": 216,
      "h": 468
     }
@@ -2617,20 +2617,20 @@
    "files": {
     "live": {
      "path": "wallpapers/almond-blossom/live.json",
-     "bytes": 147370,
-     "sha256": "5b65f8f9065cb7bf138e068aa6db9afcb41c439e5ebf1ea8170303c4fb20814b"
+     "bytes": 177383,
+     "sha256": "6f9514937cd12c152472886c6d2df9671048820d9f885b91125b3f4e3dac72ff"
     },
     "tall": {
      "path": "wallpapers/almond-blossom/still-tall.webp",
-     "bytes": 117196,
-     "sha256": "d342b9b4ddaa8ec4fe8095bded102c8354513a4dbdd6581895b5613efda439f6",
+     "bytes": 285118,
+     "sha256": "5a5b981e000ff5f221b295f064deeaaca456717cf69583ee46e8bfba02a4ffe5",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/almond-blossom/still-wide.webp",
-     "bytes": 116516,
-     "sha256": "b7e1d67fbcfedbe78969182deedc425dbaab2ee34746e32192c991962aea4380",
+     "bytes": 356034,
+     "sha256": "19c5ff7f9d65179895a120da431aa7e8b649988872a10c0fdd36df35c2db3f4b",
      "w": 2560,
      "h": 1600
     }
@@ -2641,7 +2641,7 @@
    "name": "Purim",
    "kind": "live",
    "category": "jewish",
-   "about": "A mask, noisemakers and three-cornered cookies.",
+   "about": "A feathered mask, a noisemaker and three-cornered cookies.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -2652,59 +2652,59 @@
    ],
    "needs": 1,
    "colors": [
-    "#A74A9B",
-    "#64378F",
-    "#EBC28C",
-    "#301446"
+    "#682D7A",
+    "#311850",
+    "#AF6A57",
+    "#A191AD"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/purim-masks/preview/thumb.webp",
-     "bytes": 10168,
-     "sha256": "822480266240938443f3ee3cf9a361877ff0009cbc1c31893d8e96e59a786d7a",
+     "bytes": 11468,
+     "sha256": "35f82c008dd3d3cf947f16235bd419a6d7e78a0f0dfb73c91a8d5354f0bec6cc",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/purim-masks/preview/tall.webp",
-     "bytes": 31500,
-     "sha256": "efe262e6b07a5343fd201f52c4754faf40cbcec5445466e4b60dd2299fd131bf",
+     "bytes": 44486,
+     "sha256": "5cfa63fdf81a3b9884ebacb0abb657a0546082f3d7c76fc9318a04ef5b5b3a44",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/purim-masks/preview/wide.webp",
-     "bytes": 26666,
-     "sha256": "63b22031ded22b89cdc86733fe1c1812d38c367569ba14269bce7ef7abbdb416",
+     "bytes": 46970,
+     "sha256": "284f975c28a1373bdf0fefdd0fb622fbe821e5e438e8bad18fe922fed4a2264e",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/purim-masks/preview/motion.webp",
-     "bytes": 578442,
-     "sha256": "884ea254851ada005270702e7de866d8e695be124b48f78c6fb6a635633a3720",
+     "bytes": 733914,
+     "sha256": "15934bf0a9708e37b24313acaa2129d835d29220aab2e8cc441e88383292e86d",
      "w": 216,
      "h": 468
     }
    },
-   "loop": 12,
+   "loop": 24,
    "files": {
     "live": {
      "path": "wallpapers/purim-masks/live.json",
-     "bytes": 27293,
-     "sha256": "6eb5895ae77586e60d041046b134d0e219ec70815fdede0c4216088420888f6c"
+     "bytes": 195937,
+     "sha256": "f94bc659ba7109adce6621a771e38624ef87680a34214a4ac94764a80a4d9b4f"
     },
     "tall": {
      "path": "wallpapers/purim-masks/still-tall.webp",
-     "bytes": 132562,
-     "sha256": "99eb0528930c131d1d3b2fd5e6288329a9815f1aa0b8836e5dc68f3bce529b70",
+     "bytes": 225334,
+     "sha256": "04eb962645fbda6f6351f633b0c70edf918417ba4ed29590aeca8f76b455c461",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/purim-masks/still-wide.webp",
-     "bytes": 119956,
-     "sha256": "0dcc0d2735033d09d002eea95a3fe2886731d35cb2c8988cad144c85b5521f2c",
+     "bytes": 277434,
+     "sha256": "493042c1feb31ba5fa9264a4c79b56c57b04af417848c55337295ed103c43a4b",
      "w": 2560,
      "h": 1600
     }
@@ -2715,7 +2715,7 @@
    "name": "The Parted Sea",
    "kind": "live",
    "category": "jewish",
-   "about": "Passover: the sea opens, and a road goes through.",
+   "about": "Passover: the sea opens, and a dry road goes through.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -2726,37 +2726,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#E0B98E",
-    "#195A88",
-    "#4B749C",
-    "#977D96"
+    "#4E5D9A",
+    "#CAAFA0",
+    "#2C486D",
+    "#96818E"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/parted-sea/preview/thumb.webp",
-     "bytes": 5850,
-     "sha256": "e3c590d799409fe47b6b63b9722ca61ae80bd67970ae43e64b782a3f792c506f",
+     "bytes": 8774,
+     "sha256": "8f2927486d00e33864885b0dfbe3e5d9cfb86258540136c5c4bcdb8dc74e6681",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/parted-sea/preview/tall.webp",
-     "bytes": 18700,
-     "sha256": "e8d0b99629b75921459a3a30e29123b17a5aafda1674c3af1fcfff2843bd4545",
+     "bytes": 39038,
+     "sha256": "133271c9c28cb9cb50227bbff820a6c4af9786ece66902b2c2989048f1b5437d",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/parted-sea/preview/wide.webp",
-     "bytes": 16628,
-     "sha256": "65ad9c6c0c6329dcd98090863434a753920155e4521f7c354cb0768d8f2e79c4",
+     "bytes": 53820,
+     "sha256": "355f6fe561aa424afa54898f6eb5125eca0a9ca6af72997c2d8558b8c670a828",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/parted-sea/preview/motion.webp",
-     "bytes": 781586,
-     "sha256": "bf0715c8510064b19b0f9e90759c42ea2dd8e7ae52d0a6c1d3a8695dd6773420",
+     "bytes": 500868,
+     "sha256": "3d961ac091521e46d242824f7aa4adbcdcd585b3c9e2f94b4c7ca58c7ea1b83c",
      "w": 216,
      "h": 468
     }
@@ -2765,20 +2765,20 @@
    "files": {
     "live": {
      "path": "wallpapers/parted-sea/live.json",
-     "bytes": 40235,
-     "sha256": "819b561703b07d97db450e5c231ba82ed17bc322e0a22cecfb0353d5efb68f64"
+     "bytes": 200922,
+     "sha256": "5f3787fe166e8e02007c14ad9cccdba7ff5a4026b1890d8bd3ca546281fed939"
     },
     "tall": {
      "path": "wallpapers/parted-sea/still-tall.webp",
-     "bytes": 86464,
-     "sha256": "cee3cfd0c5955e57bb5a6ad729343e682db5eeb7d82fdd74b0356cb0ed5de10a",
+     "bytes": 231786,
+     "sha256": "6bc024db7ed1a89973ff6aa07c56a3f37595341226feabc85c09760f2e60cfe3",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/parted-sea/still-wide.webp",
-     "bytes": 80700,
-     "sha256": "782796f1e88e592c480f89be761385d268315b3edef6f1d6acd75194256e3f6d",
+     "bytes": 342394,
+     "sha256": "2642f72954b3552c70c3fb2282504717784a018e29710cd9b64ee7f7b5eaa6ae",
      "w": 2560,
      "h": 1600
     }
@@ -2800,59 +2800,59 @@
    ],
    "needs": 1,
    "colors": [
-    "#624548",
-    "#161B43",
-    "#0E0A1B",
-    "#F39248"
+    "#171A47",
+    "#56442D",
+    "#262823",
+    "#E7AA6A"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/lag-baomer/preview/thumb.webp",
-     "bytes": 4758,
-     "sha256": "861721a9fcade86d95820bd07f34d212ed5a6d319327f449d7beffc895fa9ae2",
+     "bytes": 9554,
+     "sha256": "5c83d5717371adf6a28b9015220662240c1344e021abe7f0323718267d4ba2d9",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/lag-baomer/preview/tall.webp",
-     "bytes": 14692,
-     "sha256": "042ed40f80ad8542a71e7b1f7a3ec5715b8e7fd95a6e7e80bfbd16303248f3f3",
+     "bytes": 42574,
+     "sha256": "31336a5a5ceccd4d39c2876645e2396c20cdde718b7f06e22dda058ef074572f",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/lag-baomer/preview/wide.webp",
-     "bytes": 14292,
-     "sha256": "b2ffcd80176c4991778d3dc323948a41e4eb0b87e2e60c73a34c58a160c07c41",
+     "bytes": 45644,
+     "sha256": "8710c27771d7c4b264a5327b6fb47e0033bb7b99f2a5eba34266978b7a07ae05",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/lag-baomer/preview/motion.webp",
-     "bytes": 325956,
-     "sha256": "944cd388f234ad7719c69517127c301ad1f0172358f1dde1b613318803cc42ad",
+     "bytes": 637948,
+     "sha256": "8858fa01c6c86c7ea7cc90c55f2864f9e694d2c2e2a2005cd25f176ea9b1de78",
      "w": 216,
      "h": 468
     }
    },
-   "loop": 12,
+   "loop": 24,
    "files": {
     "live": {
      "path": "wallpapers/lag-baomer/live.json",
-     "bytes": 33759,
-     "sha256": "8252c2072cf66b161078636afd6dc8e36af0d7fcc689555808b11cc4f42dd209"
+     "bytes": 259440,
+     "sha256": "49be57f8d34d9d554540d6e0658bc30a1adcefd0b19b12c96876d28c3c859b6f"
     },
     "tall": {
      "path": "wallpapers/lag-baomer/still-tall.webp",
-     "bytes": 70582,
-     "sha256": "e43e3f2a083d00013fe3f56576efed915e0b3e5a01ee2fcb9d0315ada229bac5",
+     "bytes": 241096,
+     "sha256": "99df54059e1eb969e3624ab1e8daa1a18113629e975b78db91b0a9367aa102d4",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/lag-baomer/still-wide.webp",
-     "bytes": 76426,
-     "sha256": "7f5cc5befa69bc4609f0fde93344ba7f0babfedaeddfd04e96e6f88bedc846f0",
+     "bytes": 315140,
+     "sha256": "627e0d47ad6f050aa0853268b35927fbf0a637dd959a226474a3162f27debba0",
      "w": 2560,
      "h": 1600
     }
@@ -2863,7 +2863,7 @@
    "name": "Mountain in Bloom",
    "kind": "live",
    "category": "jewish",
-   "about": "Shavuot: a desert mountain covered in flowers.",
+   "about": "Shavuot: the desert mountain, all in flower.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -2874,37 +2874,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#F2EDE3",
-    "#7DAD6A",
-    "#BC906F",
-    "#B8CAE3"
+    "#978F51",
+    "#6CA3D5",
+    "#B5C6D5",
+    "#615F38"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/mountain-in-bloom/preview/thumb.webp",
-     "bytes": 10814,
-     "sha256": "226139c0c44bfd9e1c31e58a6761833c3b02f3953bc345418c70fefdc374372b",
+     "bytes": 13474,
+     "sha256": "a39ae5099facf571e3b73c029ffad431f6f688e6180213e6d09ab5123ab62c09",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/mountain-in-bloom/preview/tall.webp",
-     "bytes": 36032,
-     "sha256": "093e2c5b566837e2bd633b913c7b8e6e5c3f8a4d2f6bd3be9d6455299f502225",
+     "bytes": 58034,
+     "sha256": "d03689a553d0cc4a6e2e998a611a568b13e2362d309628b78f66115c87aa7cfd",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/mountain-in-bloom/preview/wide.webp",
-     "bytes": 23850,
-     "sha256": "0e3ae1c84c4d5968e96616e3e0770afa62e7b905a69719e52be4bcc484848150",
+     "bytes": 74472,
+     "sha256": "856361dd4ab9d30e10515eafba038af5eef65ad57ba8781fd9c717ca03052b58",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/mountain-in-bloom/preview/motion.webp",
-     "bytes": 1116706,
-     "sha256": "f7ce9894f11c088dbaf2e59b9de8e7d688faf4bf22b81caee68bfe7ba47a88a4",
+     "bytes": 665938,
+     "sha256": "5512b7ec68b015543ae87083f291251feaf165758e67514d9e1c0c904a0cd409",
      "w": 216,
      "h": 468
     }
@@ -2913,20 +2913,20 @@
    "files": {
     "live": {
      "path": "wallpapers/mountain-in-bloom/live.json",
-     "bytes": 121584,
-     "sha256": "668325db8c77496c70575f1d6a4e5bf85d228f1d445f7d2686f7d63c5ef88e47"
+     "bytes": 190456,
+     "sha256": "eed2882e693f0d429334e13228aaaf3cba643dfef3ed054475609122094dbd3f"
     },
     "tall": {
      "path": "wallpapers/mountain-in-bloom/still-tall.webp",
-     "bytes": 164552,
-     "sha256": "7887c83f05bad2a10afcca11de95e4f44953937711052815af914f610015749f",
+     "bytes": 323366,
+     "sha256": "4d7b21fcae5051b7ead8c86afabaed229551f50c1405b66806c07f495f2ef85a",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/mountain-in-bloom/still-wide.webp",
-     "bytes": 120474,
-     "sha256": "50026d9537ee38b148713420c7495dbf417990ca2f7a278f09ba4b3fdb4058b7",
+     "bytes": 395196,
+     "sha256": "deaeab9e7d7c60f8341b2a89e6bc874c00138471ba7c2c4d3281c4c06c6f742b",
      "w": 2560,
      "h": 1600
     }
@@ -3160,7 +3160,7 @@
    "name": "Durga Puja",
    "kind": "live",
    "category": "indian-faiths",
-   "about": "The goddess comes home to the sound of drums.",
+   "about": "Drums, incense and lamps in the courtyard: the goddess comes home.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -3172,37 +3172,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#862433",
-    "#F5C889",
-    "#CF5E41",
-    "#3D122B"
+    "#A45236",
+    "#2E2454",
+    "#C99573",
+    "#712F24"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/durga-puja/preview/thumb.webp",
-     "bytes": 15470,
-     "sha256": "6e9a5ecc3f1cd1d8f34675d72859d4ca71d9197f7169bdc0894b737d8b5efd84",
+     "bytes": 14162,
+     "sha256": "ac3213185d80a0ddedfdf6a9ebdb91945d7d8bce3aba0666fc81559c2160ce3e",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/durga-puja/preview/tall.webp",
-     "bytes": 51412,
-     "sha256": "104e90fd2fbd22f83b2248c9264643bbc8ad87a7cb1be66a07a0a22f6cf69720",
+     "bytes": 59122,
+     "sha256": "35523c2f36af03a84462b7495a1a225b1fee2bc82648924e9e352beac0510697",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/durga-puja/preview/wide.webp",
-     "bytes": 42892,
-     "sha256": "da7255ded416ff258a2df61af0377ba17e965b1bb25c50b29675b8b00a9e039f",
+     "bytes": 71798,
+     "sha256": "df4559a7833c322b25850bf84cdbd2c0bf588d94f65674a2f61366dedd9aea03",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/durga-puja/preview/motion.webp",
-     "bytes": 1321566,
-     "sha256": "0f6b25f2625086db0d78d156f1edfc21c60fabde16a750b3b05d25530a87ad5f",
+     "bytes": 833348,
+     "sha256": "ec1484c2719c9d347f3db4612f6c99767b796bc172c7631512fd99030f3c0f13",
      "w": 216,
      "h": 468
     }
@@ -3211,20 +3211,20 @@
    "files": {
     "live": {
      "path": "wallpapers/durga-puja/live.json",
-     "bytes": 48389,
-     "sha256": "b3e6771b72b2cc7a0a1c501fe9492070d7916cb38bb267b070eee5b59a24e85d"
+     "bytes": 201812,
+     "sha256": "7e5a5c2e5e3629c635565abbfdee45b561b22825502cd815a5cc898ffed2a657"
     },
     "tall": {
      "path": "wallpapers/durga-puja/still-tall.webp",
-     "bytes": 220412,
-     "sha256": "2b3cf290abfc63656c09aa8b60c0ee6dc403c1b13a9762e3753d948ea30cd920",
+     "bytes": 323508,
+     "sha256": "fe6e1c1fd7a2fdda6359e7452ace0367989dd2ff706c89fb66b17aaf3f26de25",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/durga-puja/still-wide.webp",
-     "bytes": 198892,
-     "sha256": "af85bf84d8a2ffcca22e4d7eabeb67abe7b178ca4d68317c1b0de15284cd8849",
+     "bytes": 389670,
+     "sha256": "b5cee4bff930904b54600b1f966971811f32327e90fa187e56dadbeda32d063d",
      "w": 2560,
      "h": 1600
     }
@@ -3235,7 +3235,7 @@
    "name": "Butter Pot",
    "kind": "live",
    "category": "indian-faiths",
-   "about": "Janmashtami: a flute, a peacock feather and the butter pots.",
+   "about": "Janmashtami: a flute, a peacock feather and the butter pots, at midnight.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -3246,37 +3246,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#2A5189",
-    "#3D7899",
-    "#1D3167",
-    "#CB9371"
+    "#242F6D",
+    "#573227",
+    "#9A663D",
+    "#9893A6"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/butter-pot/preview/thumb.webp",
-     "bytes": 7594,
-     "sha256": "6457d0ecbed6c79a294ad50460dc9666e68764fb4758be33139bab0c364051ac",
+     "bytes": 9230,
+     "sha256": "389d1ab1dc4201ded8ee2e3e957c8c7728cfa6fcf50c6fb99addb4c7e991d69b",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/butter-pot/preview/tall.webp",
-     "bytes": 24540,
-     "sha256": "195e1bcfd452f7ac72e74e4cd89830cf0ff26536381a4b6b7a7904320d8987d5",
+     "bytes": 36848,
+     "sha256": "ae0284adbad8e35e637f32851e03da7609b8ad39d841eb71e4630b345d1d8ff3",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/butter-pot/preview/wide.webp",
-     "bytes": 20338,
-     "sha256": "a23a65cf1248addaf3ffdf78f41088f318dcda116f11dd84553644dcef019f59",
+     "bytes": 39630,
+     "sha256": "9ae4b3f95eb4af0b2ecd882752e5bc7fadc08e5582fcbb1399cb1ae6a2a9c959",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/butter-pot/preview/motion.webp",
-     "bytes": 1107042,
-     "sha256": "e1bd3c6b0eac91e7f1eb22777901f353abb90f36c9123212326e2965533bfca3",
+     "bytes": 553910,
+     "sha256": "79fd956beb36edfcdd13eda1d71b25cde6b8d1bc18e973608039dbe318c771be",
      "w": 216,
      "h": 468
     }
@@ -3285,20 +3285,20 @@
    "files": {
     "live": {
      "path": "wallpapers/butter-pot/live.json",
-     "bytes": 33250,
-     "sha256": "3dc9f499be37f7c0a79e8c4a5ed0de7947454d2220404bde89bff4fb64106dec"
+     "bytes": 198413,
+     "sha256": "3668bfc3b621c7557eedffafcfb26e5f711592e642e5d4eac82f99d9d724db79"
     },
     "tall": {
      "path": "wallpapers/butter-pot/still-tall.webp",
-     "bytes": 109596,
-     "sha256": "4a7f8a03bfa2c476b335c11cb6a01a7e47418b0520e02f235819969ac8b1ec22",
+     "bytes": 232494,
+     "sha256": "ac97d7a9e75692794ac02e8652779175a66eaded50a5a1150471f037ecabd1e3",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/butter-pot/still-wide.webp",
-     "bytes": 104280,
-     "sha256": "071b03eb92d2d2c98a7eb348cfa74b97de257e89471116cd461744c908bcf2af",
+     "bytes": 253658,
+     "sha256": "0cf5c32aeb137cb783131552abdb229fa841ed50ede500008f096360fa57a1e4",
      "w": 2560,
      "h": 1600
     }
@@ -3309,7 +3309,7 @@
    "name": "Night of Shiva",
    "kind": "live",
    "category": "indian-faiths",
-   "about": "Maha Shivaratri: a trident, a drum and a river below the great mountain.",
+   "about": "Maha Shivaratri: a trident, a drum, and lamps on the river below the great mountain.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
@@ -3320,37 +3320,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#2C3F79",
-    "#3C6292",
-    "#132046",
-    "#CDDEEA"
+    "#161D4D",
+    "#967378",
+    "#2E3A77",
+    "#5D69A3"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/shiva-night/preview/thumb.webp",
-     "bytes": 7060,
-     "sha256": "e16d067dff98ebfef4839c93ebe100333703c7be9d12e16a646e532f5570bc56",
+     "bytes": 9066,
+     "sha256": "b3403aa3c29bc2ee8b0c3cc00e880cbe363b305d4ced5f112af0cc6edd390ee9",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/shiva-night/preview/tall.webp",
-     "bytes": 19840,
-     "sha256": "50f7cf6bae84da4f2c4c20843dc706c1f657976ad98521cd5b659231d4c8b1e9",
+     "bytes": 33130,
+     "sha256": "82ba944dd32751e0ace9e10e397b37b8e6efda7874b3a77cf7cc6ba9087459b8",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/shiva-night/preview/wide.webp",
-     "bytes": 16802,
-     "sha256": "d8b99f74d34decd993c44889d191a3564bfd50abf2c70154d68919174bcea0bc",
+     "bytes": 34964,
+     "sha256": "04a5939ce3450df9379dba9125dec2598d13b3b9a3e0d7407353f83f94e9a9b7",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/shiva-night/preview/motion.webp",
-     "bytes": 845082,
-     "sha256": "1f4d2f09bde6228b1d767300be3fc4bc9c1c559f9ffe5aad858fc9844191ddb5",
+     "bytes": 550602,
+     "sha256": "1e4eb674d391dd1606e27b6b0cf4c5f82aff0482956b51fb604f52295f742a97",
      "w": 216,
      "h": 468
     }
@@ -3359,20 +3359,20 @@
    "files": {
     "live": {
      "path": "wallpapers/shiva-night/live.json",
-     "bytes": 27793,
-     "sha256": "8958004e2202b8869f1677a5aa7dc55a4f0681d539f93a523e2a3321d7a70dbb"
+     "bytes": 176834,
+     "sha256": "205238d74bff6ab3bb833787db23d10f9158212057523ee8c29497d7b6b0a9ac"
     },
     "tall": {
      "path": "wallpapers/shiva-night/still-tall.webp",
-     "bytes": 84120,
-     "sha256": "db319a8e0063f37fdf494bb906c55b54ae3e74d91a29e67ce2d8dda6e5119ef4",
+     "bytes": 195608,
+     "sha256": "802d600ef22b5415d74d35d2f318b31d17132226665c5a18f0f33ba99a6065c8",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/shiva-night/still-wide.webp",
-     "bytes": 77992,
-     "sha256": "d97d77d9d1ebad78922311e0e1d9b222eb81df37f9203e72f67d4488b007e337",
+     "bytes": 231678,
+     "sha256": "b51bb123c28b11a77c0d3fa44b0ebbaa7c735e8ae7bba3476843461cbaed8065",
      "w": 2560,
      "h": 1600
     }
