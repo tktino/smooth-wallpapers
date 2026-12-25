@@ -1,0 +1,18 @@
+{
+  "id": "core-tree",
+  "name": "The Tree in the Core",
+  "kind": "live",
+  "category": "digital",
+  "order": 7,
+  "about": "Cables below, leaves of light above, a nap in between.",
+  "added": "2026-12-25",
+  "tags": [
+    "tree",
+    "robot",
+    "lights",
+    "calm"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

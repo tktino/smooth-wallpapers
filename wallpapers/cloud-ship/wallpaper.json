@@ -1,0 +1,18 @@
+{
+  "id": "cloud-ship",
+  "name": "The Cloud Ship",
+  "kind": "live",
+  "category": "legends",
+  "order": 9,
+  "about": "No sea for a thousand miles. The captain says that helps.",
+  "added": "2026-12-25",
+  "tags": [
+    "ship",
+    "clouds",
+    "sky",
+    "adventure"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

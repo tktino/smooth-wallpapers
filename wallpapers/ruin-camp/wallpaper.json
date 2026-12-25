@@ -1,0 +1,18 @@
+{
+  "id": "ruin-camp",
+  "name": "Camp in the Old Ruins",
+  "kind": "live",
+  "category": "legends",
+  "order": 3,
+  "about": "Somebody built all this. Tonight it is ours.",
+  "added": "2026-12-25",
+  "tags": [
+    "campfire",
+    "ruins",
+    "stars",
+    "adventure"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

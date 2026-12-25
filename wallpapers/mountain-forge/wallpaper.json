@@ -1,0 +1,18 @@
+{
+  "id": "mountain-forge",
+  "name": "Forge in the Mountain",
+  "kind": "live",
+  "category": "legends",
+  "order": 4,
+  "about": "Whoever works here is loud, short of time and very good at it.",
+  "added": "2026-12-25",
+  "tags": [
+    "forge",
+    "fire",
+    "mountain",
+    "fantasy"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "loading-moon",
+  "name": "Almost There",
+  "kind": "live",
+  "category": "digital",
+  "order": 5,
+  "about": "The moon is still loading. No hurry.",
+  "added": "2026-12-25",
+  "tags": [
+    "robot",
+    "moon",
+    "night",
+    "waiting"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

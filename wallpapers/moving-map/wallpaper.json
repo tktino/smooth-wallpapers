@@ -1,0 +1,18 @@
+{
+  "id": "moving-map",
+  "name": "The Map That Moves",
+  "kind": "live",
+  "category": "legends",
+  "order": 1,
+  "about": "The ink never quite dried. Neither did the sea.",
+  "added": "2026-12-25",
+  "tags": [
+    "map",
+    "adventure",
+    "ship",
+    "fantasy"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

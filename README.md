@@ -71,6 +71,30 @@ Candles, potions and restless books in a school that is in no book.
 
 [See all 10](gallery/magic.md)
 
+### Tales of the road
+
+Old maps, dragons and a warm inn, from stories nobody has told yet.
+
+| **The Map That Moves** | **The Sword in the Glade** | **Camp in the Old Ruins** | **Forge in the Mountain** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/moving-map/preview/motion.webp" width="200" alt="The Map That Moves"> | <img src="wallpapers/sword-glade/preview/motion.webp" width="200" alt="The Sword in the Glade"> | <img src="wallpapers/ruin-camp/preview/motion.webp" width="200" alt="Camp in the Old Ruins"> | <img src="wallpapers/mountain-forge/preview/motion.webp" width="200" alt="Forge in the Mountain"> |
+| The ink never quite dried. Neither did the sea. | It waits for nobody in particular. That is the trick. | Somebody built all this. Tonight it is ours. | Whoever works here is loud, short of time and very good at it. |
+| <img src="wallpapers/moving-map/preview/thumb-day.webp" width="100" alt="The Map That Moves, day"> | <img src="wallpapers/sword-glade/preview/thumb-day.webp" width="100" alt="The Sword in the Glade, day"> | <img src="wallpapers/ruin-camp/preview/thumb-day.webp" width="100" alt="Camp in the Old Ruins, day"> | <img src="wallpapers/mountain-forge/preview/thumb-day.webp" width="100" alt="Forge in the Mountain, day"> |
+
+[See all 10](gallery/legends.md)
+
+### Dreams of a computer
+
+A small robot, a whale of light and everything else that lives in there.
+
+| **The Gardener of Bits** | **River of Light** | **Fishing Between Windows** | **The Whale in the Wires** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/bit-garden/preview/motion.webp" width="200" alt="The Gardener of Bits"> | <img src="wallpapers/data-river/preview/motion.webp" width="200" alt="River of Light"> | <img src="wallpapers/open-windows/preview/motion.webp" width="200" alt="Fishing Between Windows"> | <img src="wallpapers/wire-whale/preview/motion.webp" width="200" alt="The Whale in the Wires"> |
+| Somebody has to water the ones and the zeros. | It carries every picture anybody ever sent. Mostly cats. | One window has the meadow. The other one has the fish. | It comes by when everybody has logged off. |
+| <img src="wallpapers/bit-garden/preview/thumb-day.webp" width="100" alt="The Gardener of Bits, day"> | <img src="wallpapers/data-river/preview/thumb-day.webp" width="100" alt="River of Light, day"> | <img src="wallpapers/open-windows/preview/thumb-day.webp" width="100" alt="Fishing Between Windows, day"> | <img src="wallpapers/wire-whale/preview/thumb-day.webp" width="100" alt="The Whale in the Wires, day"> |
+
+[See all 10](gallery/digital.md)
+
 ### Retro games
 
 Games that never existed, in pixels and neon.

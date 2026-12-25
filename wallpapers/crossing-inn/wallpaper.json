@@ -1,0 +1,18 @@
+{
+  "id": "crossing-inn",
+  "name": "The Inn at the Crossing",
+  "kind": "live",
+  "category": "legends",
+  "order": 7,
+  "about": "Soup, songs and a room. The stairs creak on purpose.",
+  "added": "2026-12-25",
+  "tags": [
+    "inn",
+    "cozy",
+    "evening",
+    "fantasy"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

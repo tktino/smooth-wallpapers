@@ -1,0 +1,18 @@
+{
+  "id": "peak-dragon",
+  "name": "Dragon of the Quiet Peak",
+  "kind": "live",
+  "category": "legends",
+  "order": 10,
+  "about": "It has not eaten anybody in years. It prefers cheese.",
+  "added": "2026-12-25",
+  "tags": [
+    "dragon",
+    "mountain",
+    "snow",
+    "adventure"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

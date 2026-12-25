@@ -1,0 +1,18 @@
+{
+  "id": "cooling-fields",
+  "name": "The Cooling Fields",
+  "kind": "live",
+  "category": "digital",
+  "order": 8,
+  "about": "A fresh breeze for a hot processor. Mind the dust bunnies.",
+  "added": "2026-12-25",
+  "tags": [
+    "wind",
+    "bunnies",
+    "hills",
+    "cute"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

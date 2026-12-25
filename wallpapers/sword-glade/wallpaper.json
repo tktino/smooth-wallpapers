@@ -1,0 +1,18 @@
+{
+  "id": "sword-glade",
+  "name": "The Sword in the Glade",
+  "kind": "live",
+  "category": "legends",
+  "order": 2,
+  "about": "It waits for nobody in particular. That is the trick.",
+  "added": "2026-12-25",
+  "tags": [
+    "sword",
+    "forest",
+    "fantasy",
+    "light"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

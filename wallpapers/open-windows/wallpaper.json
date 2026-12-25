@@ -1,0 +1,18 @@
+{
+  "id": "open-windows",
+  "name": "Fishing Between Windows",
+  "kind": "live",
+  "category": "digital",
+  "order": 3,
+  "about": "One window has the meadow. The other one has the fish.",
+  "added": "2026-12-25",
+  "tags": [
+    "robot",
+    "windows",
+    "sea",
+    "retro computer"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

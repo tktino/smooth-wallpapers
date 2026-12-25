@@ -1,0 +1,18 @@
+{
+  "id": "glitch-fox",
+  "name": "The Friendly Glitch",
+  "kind": "live",
+  "category": "digital",
+  "order": 10,
+  "about": "Not a bug. It just likes it here.",
+  "added": "2026-12-25",
+  "tags": [
+    "fox",
+    "pixels",
+    "animals",
+    "cute"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

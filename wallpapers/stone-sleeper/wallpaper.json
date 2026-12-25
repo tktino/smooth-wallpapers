@@ -1,0 +1,18 @@
+{
+  "id": "stone-sleeper",
+  "name": "The Hill That Snores",
+  "kind": "live",
+  "category": "legends",
+  "order": 8,
+  "about": "The sheep know. They like it up there, it is warm.",
+  "added": "2026-12-25",
+  "tags": [
+    "giant",
+    "moss",
+    "sheep",
+    "fantasy"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

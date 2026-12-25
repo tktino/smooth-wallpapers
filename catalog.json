@@ -24,6 +24,16 @@
    "about": "Candles, potions and restless books in a school that is in no book"
   },
   {
+   "id": "legends",
+   "name": "Tales of the road",
+   "about": "Old maps, dragons and a warm inn, from stories nobody has told yet"
+  },
+  {
+   "id": "digital",
+   "name": "Dreams of a computer",
+   "about": "A small robot, a whale of light and everything else that lives in there"
+  },
+  {
    "id": "retro-games",
    "name": "Retro games",
    "about": "Games that never existed, in pixels and neon"
@@ -343,6 +353,101 @@
   }
  ],
  "wallpapers": [
+  {
+   "id": "bit-garden",
+   "name": "The Gardener of Bits",
+   "kind": "live",
+   "category": "digital",
+   "about": "Somebody has to water the ones and the zeros.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "robot",
+    "garden",
+    "flowers",
+    "pixels"
+   ],
+   "needs": 1,
+   "colors": [
+    "#20215D",
+    "#1F495B",
+    "#474981",
+    "#A298A7"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/bit-garden/preview/thumb.webp",
+     "bytes": 13494,
+     "sha256": "6b4fc12c74a5a632e99c4c275a7304b1b41d4b773899159455b6e6fd6ca31335",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/bit-garden/preview/tall.webp",
+     "bytes": 45102,
+     "sha256": "382f6dd28d963a84c48ec84dfa6d4d20065d26befcefa89e378e0f60adb1e3df",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/bit-garden/preview/wide.webp",
+     "bytes": 65982,
+     "sha256": "1981fe0aecab167e45d0371acaa14c68763884410d2bc9360eddc1723436e958",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/bit-garden/preview/motion.webp",
+     "bytes": 858372,
+     "sha256": "58fff33bf4d16f02f89dcea4a3c7b8a8aef51a4c5b5049b76b121805ee0256b2",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/bit-garden/live-day.json",
+      "bytes": 184721,
+      "sha256": "575a007622180ce49950ca32bf404a71a38fbe606845bc1eff7503bd7985f00e"
+     },
+     "thumb": {
+      "path": "wallpapers/bit-garden/preview/thumb-day.webp",
+      "bytes": 10616,
+      "sha256": "525df51e990bb689cce6d90cdd437b8f0205dc78218e65b23dcc026b8756797e",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/bit-garden/live.json",
+     "bytes": 202500,
+     "sha256": "10396b39b2ed2ddd7a8dbcfb7e3f00d4b62a5cec7161c20cf718b752a0a2bae7"
+    },
+    "tall": {
+     "path": "wallpapers/bit-garden/still-tall.webp",
+     "bytes": 216470,
+     "sha256": "027c9d599bf3406fc6bf8e5c77744f6ec4d5387b63ae9bc54872bf121a6b0db7",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/bit-garden/still-wide.webp",
+     "bytes": 305680,
+     "sha256": "db18b0b8c7fc882c1d2599839d1dde953b3926f391e08dc3cd725a24721a92b0",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
   {
    "id": "christmas-cats",
    "name": "Christmas by the Fire",
@@ -736,6 +841,101 @@
    }
   },
   {
+   "id": "moving-map",
+   "name": "The Map That Moves",
+   "kind": "live",
+   "category": "legends",
+   "about": "The ink never quite dried. Neither did the sea.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "map",
+    "adventure",
+    "ship",
+    "fantasy"
+   ],
+   "needs": 1,
+   "colors": [
+    "#673D31",
+    "#9B856A",
+    "#855539",
+    "#502E22"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/moving-map/preview/thumb.webp",
+     "bytes": 6582,
+     "sha256": "d72fb738e1770b629edf9885d707b5c7a0d67e12f1c5432ca71ee658ceb75ace",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/moving-map/preview/tall.webp",
+     "bytes": 26854,
+     "sha256": "2c44f6b42535219d0f73527eb42f7b1219858841948f84356eae136f9bf05c6f",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/moving-map/preview/wide.webp",
+     "bytes": 32036,
+     "sha256": "dd1680c14cb90411b300c194c0b9eddc5bf386a192f2e5df83e81a22931a93fd",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/moving-map/preview/motion.webp",
+     "bytes": 303800,
+     "sha256": "d31650c5cb86763baaf8652bae56d2d4ded104d7665fcc0e2c47f1554ca72763",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/moving-map/live-day.json",
+      "bytes": 139329,
+      "sha256": "fb85d568c1e1af464c781d47e816dcfd3b9d36ff67c51b8c15ea7daf8fdf1df9"
+     },
+     "thumb": {
+      "path": "wallpapers/moving-map/preview/thumb-day.webp",
+      "bytes": 7024,
+      "sha256": "c9709d044641ce747f3fc9ee9a1a1a370e41b2adc45fc3da91868b626199ae42",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/moving-map/live.json",
+     "bytes": 139255,
+     "sha256": "53ea6ae36a68f1ac6fa9305c2427c5f7e9748da370302bc0ba9c46f6b5afbd6e"
+    },
+    "tall": {
+     "path": "wallpapers/moving-map/still-tall.webp",
+     "bytes": 171744,
+     "sha256": "5a6d851f68f4efa17e7e53868549a8d9e78e17b999d16f297f0344945160f18b",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/moving-map/still-wide.webp",
+     "bytes": 249944,
+     "sha256": "d46587150bcfae232e3c5c2821b3f72f918e055ef55fbdb7cb20c6112c14c0a1",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "prism-light",
    "name": "First Light",
    "kind": "live",
@@ -805,6 +1005,101 @@
      "path": "wallpapers/prism-light/still-wide.webp",
      "bytes": 175974,
      "sha256": "2f7eb9e60d03ea5c425f63aee184a5a48db5172ac5ab911ad74fcdb220b74dec",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "data-river",
+   "name": "River of Light",
+   "kind": "live",
+   "category": "digital",
+   "about": "It carries every picture anybody ever sent. Mostly cats.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "robot",
+    "river",
+    "boat",
+    "lights"
+   ],
+   "needs": 1,
+   "colors": [
+    "#586AC2",
+    "#1D1E63",
+    "#3A3895",
+    "#77BBE3"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/data-river/preview/thumb.webp",
+     "bytes": 11936,
+     "sha256": "7f7821d8f3b644b8abe5b211ef7e421dd8b4383d1fa818b47eb0a15b713184fd",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/data-river/preview/tall.webp",
+     "bytes": 47238,
+     "sha256": "76b5279c5228cbfad1d38872d616b734143802c995b0115beb2b53df7e3af67d",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/data-river/preview/wide.webp",
+     "bytes": 67430,
+     "sha256": "cda22d0c2efe66eca94588c73971c81ee6413529e75988e278d8dbb05bdb4075",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/data-river/preview/motion.webp",
+     "bytes": 904632,
+     "sha256": "1d91e5cb72e4fd68926c61063ab896fc62db2cc41d8c78b0d501239f48a5b7e9",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/data-river/live-day.json",
+      "bytes": 225384,
+      "sha256": "ce74ae389ef4b92cceb2ca52f4c7112d6dbb0bad0aaa44c4bc62d00066538afd"
+     },
+     "thumb": {
+      "path": "wallpapers/data-river/preview/thumb-day.webp",
+      "bytes": 8192,
+      "sha256": "d2b1458e0a75b191f76261509ce3ec0c62f0d19cd682209c852303177c0ee51f",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/data-river/live.json",
+     "bytes": 227427,
+     "sha256": "1a036462ed97f002111fd28924748603f3fd39976d4b8aba741023dbea5dcade"
+    },
+    "tall": {
+     "path": "wallpapers/data-river/still-tall.webp",
+     "bytes": 241110,
+     "sha256": "b583de085cd32a53811ecc8c41972186cc3c9aaef44cc26ccb229b22eac2aee2",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/data-river/still-wide.webp",
+     "bytes": 355764,
+     "sha256": "7c65ba83432545ff81e444f18119aa6b7cebd7f7731f61cfc2edbc90b900d837",
      "w": 2560,
      "h": 1600
     }
@@ -1214,6 +1509,101 @@
      "path": "wallpapers/prism-dunes/still-wide.webp",
      "bytes": 230630,
      "sha256": "922fda42973e64aa6b976a56f406e565c69bc6662be7a6af3a877bb50934a557",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "sword-glade",
+   "name": "The Sword in the Glade",
+   "kind": "live",
+   "category": "legends",
+   "about": "It waits for nobody in particular. That is the trick.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "sword",
+    "forest",
+    "fantasy",
+    "light"
+   ],
+   "needs": 1,
+   "colors": [
+    "#2F4C4D",
+    "#548344",
+    "#33382A",
+    "#7EAA74"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/sword-glade/preview/thumb.webp",
+     "bytes": 10784,
+     "sha256": "c8d5e37551fff0165d31ae6ec29bf2cde7e8d307e54c2449855a632cbd2a96dc",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/sword-glade/preview/tall.webp",
+     "bytes": 42596,
+     "sha256": "47d6656da55f4399c38adfc17dca3c1f04a0999a921f1c2b6df007820b61f21a",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/sword-glade/preview/wide.webp",
+     "bytes": 50872,
+     "sha256": "a78fa75b9dd5ab23ce4043683e0fb9cf4b4c36e4c8e7a4a7b62f11db89687818",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/sword-glade/preview/motion.webp",
+     "bytes": 499132,
+     "sha256": "530c6cd1d55e241c3a6415e9aeb53cb9202add1c796e826342ea68287a4da7c4",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/sword-glade/live-day.json",
+      "bytes": 199405,
+      "sha256": "2bd9eb11c6b4fe6e474368fbb901142dd18caa171997e2f426a0f47e6103da5b"
+     },
+     "thumb": {
+      "path": "wallpapers/sword-glade/preview/thumb-day.webp",
+      "bytes": 11014,
+      "sha256": "1c32015b62c18ef982a4d1510150a7606e674bd626ca3c9523e10e0a5b8f16d7",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/sword-glade/live.json",
+     "bytes": 198877,
+     "sha256": "0e81984a1f63f252e750e4281df03c0e8627b2ae549bcbf4240260e1d230d439"
+    },
+    "tall": {
+     "path": "wallpapers/sword-glade/still-tall.webp",
+     "bytes": 250008,
+     "sha256": "75ef117dbfbf9bbe0954595faca1c9097188ad1641c6ac4c5ee17db6544acae7",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/sword-glade/still-wide.webp",
+     "bytes": 307634,
+     "sha256": "69894898deddf8fe8cee436aa93d1631a71d9ddbcc7fb4093479ef14464135b5",
      "w": 2560,
      "h": 1600
     }
@@ -1631,6 +2021,101 @@
    }
   },
   {
+   "id": "open-windows",
+   "name": "Fishing Between Windows",
+   "kind": "live",
+   "category": "digital",
+   "about": "One window has the meadow. The other one has the fish.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "robot",
+    "windows",
+    "sea",
+    "retro computer"
+   ],
+   "needs": 1,
+   "colors": [
+    "#1F216D",
+    "#443F9A",
+    "#738DC0",
+    "#D3AFB2"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/open-windows/preview/thumb.webp",
+     "bytes": 11426,
+     "sha256": "1c851ca9fd431ecf7947d24fbb4338a434a1b4050165e45e29345c38a673a032",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/open-windows/preview/tall.webp",
+     "bytes": 40068,
+     "sha256": "1790cb1d177742ef7b9b11ea267313cf271e3ac6b184a34b1df1189463128e1c",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/open-windows/preview/wide.webp",
+     "bytes": 30184,
+     "sha256": "50179e865acff3d81ddfa15ecf0ff58a8ff19e92bdd82ada646fce254669bbd2",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/open-windows/preview/motion.webp",
+     "bytes": 1205840,
+     "sha256": "2c82064ab0c12d47f13f147e9fa77df5b0412a1f0b13322d547f717e5d57f747",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/open-windows/live-day.json",
+      "bytes": 95056,
+      "sha256": "a6ea44c0f51534751737f7d5776b4ad5834605a76290bbdb0329b6464f4b3caa"
+     },
+     "thumb": {
+      "path": "wallpapers/open-windows/preview/thumb-day.webp",
+      "bytes": 10738,
+      "sha256": "d8e383deb1857e818a4d5f7818f2670358f2d534ebfe887a0d23ad37e54c578a",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/open-windows/live.json",
+     "bytes": 95484,
+     "sha256": "406652b57cd089514a7997d4a440dff8139f92535a3839f50b914c971041b2c5"
+    },
+    "tall": {
+     "path": "wallpapers/open-windows/still-tall.webp",
+     "bytes": 164762,
+     "sha256": "eb4896d5011dbcbad714c59942aceb233b5cf905e2b15e251fa38bc9a2c30cdf",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/open-windows/still-wide.webp",
+     "bytes": 135746,
+     "sha256": "bec2e2ec1ddd1d74bcd0ae54b5e60617d4450da002ac4582d904cafe9f8e227b",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "prism-aurora",
    "name": "Northern Glass",
    "kind": "live",
@@ -1720,6 +2205,101 @@
      "path": "wallpapers/prism-aurora/still-wide.webp",
      "bytes": 311002,
      "sha256": "36b516aa4c61be9a7ac68266622d25d25b1deb932002ffcdeb49bedc9b648163",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "ruin-camp",
+   "name": "Camp in the Old Ruins",
+   "kind": "live",
+   "category": "legends",
+   "about": "Somebody built all this. Tonight it is ours.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "campfire",
+    "ruins",
+    "stars",
+    "adventure"
+   ],
+   "needs": 1,
+   "colors": [
+    "#0E1541",
+    "#242C63",
+    "#5B563C",
+    "#8D6754"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/ruin-camp/preview/thumb.webp",
+     "bytes": 8270,
+     "sha256": "aa7595bfa572ea5b5ba0edcaca8438d50a834284c2050e8b5754b1bd8c794e57",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/ruin-camp/preview/tall.webp",
+     "bytes": 35420,
+     "sha256": "eaba49c873566362fffca322e6f5fb4b525e8e7e69c63a6b56981e4da00a1d45",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/ruin-camp/preview/wide.webp",
+     "bytes": 42354,
+     "sha256": "2ce2520a70438a4dd7ad612c0277e814bb9c59163b31c20f0e294c7aa265687f",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/ruin-camp/preview/motion.webp",
+     "bytes": 558588,
+     "sha256": "8ec0587e342f61c65416327fdd435e2cf32c43a5d655fd9f09cbd4bb762cb382",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/ruin-camp/live-day.json",
+      "bytes": 162829,
+      "sha256": "5b699fbee9f4484f081a1d96ce983c3df1d2b465b075c31247d78d5c6f0830cd"
+     },
+     "thumb": {
+      "path": "wallpapers/ruin-camp/preview/thumb-day.webp",
+      "bytes": 7582,
+      "sha256": "db977678973153db64d5649c5547f52a275d528cc2598b29df96a1b7f98317da",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/ruin-camp/live.json",
+     "bytes": 164251,
+     "sha256": "c45ce083b3cca2eb8c9b262dde6fc7003ca5f957de7fbc7d366d496137d38ce1"
+    },
+    "tall": {
+     "path": "wallpapers/ruin-camp/still-tall.webp",
+     "bytes": 208280,
+     "sha256": "9db4fab41d4bccf2cc24ff4bc54d3aaecc5e49294c0db35ceebdf6c7bd99d8ce",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/ruin-camp/still-wide.webp",
+     "bytes": 279588,
+     "sha256": "d14ec738c86f06bf99d9a19283697adaf94e37cc16070c803f91e3abf689373e",
      "w": 2560,
      "h": 1600
     }
@@ -2233,6 +2813,101 @@
    }
   },
   {
+   "id": "mountain-forge",
+   "name": "Forge in the Mountain",
+   "kind": "live",
+   "category": "legends",
+   "about": "Whoever works here is loud, short of time and very good at it.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "forge",
+    "fire",
+    "mountain",
+    "fantasy"
+   ],
+   "needs": 1,
+   "colors": [
+    "#5D3A41",
+    "#8A5045",
+    "#5B3029",
+    "#D4905A"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/mountain-forge/preview/thumb.webp",
+     "bytes": 7388,
+     "sha256": "55a76aea68b08d1dd50289aac16d7609be4361c68f907efc7e037774b7f4bfa9",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/mountain-forge/preview/tall.webp",
+     "bytes": 33884,
+     "sha256": "e34376fe4a304da97bba6e21321263497199e3c12fa0a82d0a6c7c67b2d7b3f0",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/mountain-forge/preview/wide.webp",
+     "bytes": 39606,
+     "sha256": "855ff3911cfb4500241e1dd8e757bd9f16452a2819241f9e5b9977a6e402006c",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/mountain-forge/preview/motion.webp",
+     "bytes": 425238,
+     "sha256": "775421fefd32c1b09a1bba6cc19ee7afbeb144858acfdba5ece6c73400e85389",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/mountain-forge/live-day.json",
+      "bytes": 198506,
+      "sha256": "d595df8a68cb2cc6f776a55794eb76153a105e6064cdf9119796ad1da2b53cdd"
+     },
+     "thumb": {
+      "path": "wallpapers/mountain-forge/preview/thumb-day.webp",
+      "bytes": 7380,
+      "sha256": "939d83f27593f01b1595a36a5505aeda1c7e57311177235f5eaec1390ce9a818",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/mountain-forge/live.json",
+     "bytes": 198924,
+     "sha256": "05155ca123f918c754553b88a613564d9db628808f3d3b223f4bdd93e896971b"
+    },
+    "tall": {
+     "path": "wallpapers/mountain-forge/still-tall.webp",
+     "bytes": 232098,
+     "sha256": "06e2af6ca30e8a84b2659442e1617b591d7ca0efe90cc589c769bebf9985b940",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/mountain-forge/still-wide.webp",
+     "bytes": 316620,
+     "sha256": "b532bf586be31a022f6f2cd64074793afd1950e16ed79f9056e1747f9114479f",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "prism-sail",
    "name": "Glass Sail",
    "kind": "live",
@@ -2322,6 +2997,101 @@
      "path": "wallpapers/prism-sail/still-wide.webp",
      "bytes": 228506,
      "sha256": "de28e6f9e5c3093c157898f5756df8e912dc9cab350ead374f2b7b7e89a56d0e",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "wire-whale",
+   "name": "The Whale in the Wires",
+   "kind": "live",
+   "category": "digital",
+   "about": "It comes by when everybody has logged off.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "whale",
+    "city",
+    "low poly",
+    "calm"
+   ],
+   "needs": 1,
+   "colors": [
+    "#141B51",
+    "#272D7A",
+    "#4744A7",
+    "#88C1E7"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/wire-whale/preview/thumb.webp",
+     "bytes": 11648,
+     "sha256": "ced196bc3641f2016c8c1802e70c3a9cd5fba20c2734cf0637d9d823c78531af",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/wire-whale/preview/tall.webp",
+     "bytes": 42074,
+     "sha256": "57a0f1af6d6767228ecf633170c4167c68bca47e05ea194d8d7f42a76c50d186",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/wire-whale/preview/wide.webp",
+     "bytes": 48070,
+     "sha256": "7759d84c161749a529b9a6f34be197d7a73e2c42bff6c29df8fb223a24a20620",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/wire-whale/preview/motion.webp",
+     "bytes": 834900,
+     "sha256": "2d51ecfd7d0d02f913d86012d2fd6f2cf2ec39c35d881f7205bcbe4a1f627c62",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/wire-whale/live-day.json",
+      "bytes": 252647,
+      "sha256": "c46fb1f9bfe0d5313c21b41c7b96a4072d2e12ab39ba8f6b1d79c6b134a7b80d"
+     },
+     "thumb": {
+      "path": "wallpapers/wire-whale/preview/thumb-day.webp",
+      "bytes": 9246,
+      "sha256": "d109065802a7fcf3dbb69d128af07845ad9a662d35fbd801fbbe4977ab551922",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/wire-whale/live.json",
+     "bytes": 253095,
+     "sha256": "d1bb1bc6fc05114020da80de4e2d478ab9f75820428d638e807f1987abc54c9e"
+    },
+    "tall": {
+     "path": "wallpapers/wire-whale/still-tall.webp",
+     "bytes": 204226,
+     "sha256": "bfb57af55c76d82a2eecf77e80a265fc83e26d94b9e7c9c822f245d89c544dd3",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/wire-whale/still-wide.webp",
+     "bytes": 250280,
+     "sha256": "d0728182606390478e0de0a23f79f287ad1637eebb292a3155ee986f431b51f4",
      "w": 2560,
      "h": 1600
     }
@@ -2418,6 +3188,101 @@
      "path": "wallpapers/cats-box/still-wide.webp",
      "bytes": 285424,
      "sha256": "783b141b7c3e1c372e7f5e4eeb1f4b197fbb1233210cc2420de1051314d8364c",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "floating-isles",
+   "name": "Islands That Got Away",
+   "kind": "live",
+   "category": "legends",
+   "about": "They only wanted a better view.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "sky",
+    "islands",
+    "castle",
+    "clouds"
+   ],
+   "needs": 1,
+   "colors": [
+    "#151B47",
+    "#393A69",
+    "#6F6098",
+    "#AFA8DC"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/floating-isles/preview/thumb.webp",
+     "bytes": 9272,
+     "sha256": "243d82f2534727a0e29ddd7920f4afaf89b3b525f1e790182dfe5e422970112d",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/floating-isles/preview/tall.webp",
+     "bytes": 35474,
+     "sha256": "e43ef94cd6ed0279cb1031f2e9b9b20b2ba4cc70cf0ec1645cfa5086a3e2cdff",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/floating-isles/preview/wide.webp",
+     "bytes": 30958,
+     "sha256": "8fc6a6922fb9091ff1e2e739a9b5fa2930d1008a96d533c1a8cbcf16f20b0100",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/floating-isles/preview/motion.webp",
+     "bytes": 958408,
+     "sha256": "c1a50550ab7ba97521484ef3febc0486de319e76edb70105d4fb2d6708035978",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/floating-isles/live-day.json",
+      "bytes": 174838,
+      "sha256": "2a44d60f7cd5d89cd1ccd3ba65766933fd9cdf5a0d5ce5c3ecbf65e2f46e97c9"
+     },
+     "thumb": {
+      "path": "wallpapers/floating-isles/preview/thumb-day.webp",
+      "bytes": 9152,
+      "sha256": "d88a3f29bc112b652b85ceb12beb8e0e9f89c9b5a671bf8e0586b984a2e1d68a",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/floating-isles/live.json",
+     "bytes": 180891,
+     "sha256": "9786d30f403a85914b6eefbf3329456c9d69776bbe134661bd25885782443593"
+    },
+    "tall": {
+     "path": "wallpapers/floating-isles/still-tall.webp",
+     "bytes": 143536,
+     "sha256": "cbe8d3874bd45b4fb58fa98d5669f724f1b54ad7c05ef71bee97d197a522ef88",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/floating-isles/still-wide.webp",
+     "bytes": 152896,
+     "sha256": "6870398ac43f9d6fea40d5f1d45fa22a1aaf1aec468341c19244e3e5df1f5241",
      "w": 2560,
      "h": 1600
     }
@@ -2739,6 +3604,101 @@
    }
   },
   {
+   "id": "loading-moon",
+   "name": "Almost There",
+   "kind": "live",
+   "category": "digital",
+   "about": "The moon is still loading. No hurry.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "robot",
+    "moon",
+    "night",
+    "waiting"
+   ],
+   "needs": 1,
+   "colors": [
+    "#191C60",
+    "#333191",
+    "#6455AD",
+    "#C1D3E2"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/loading-moon/preview/thumb.webp",
+     "bytes": 8600,
+     "sha256": "f2b67f754040b5682ec20cd55f421439caa2c5e6454829d58a68446be3f4350f",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/loading-moon/preview/tall.webp",
+     "bytes": 28686,
+     "sha256": "d67c9d5f80a0fbb3acc303e9bc83e5f92e01b72d794185ea081194501c054064",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/loading-moon/preview/wide.webp",
+     "bytes": 27302,
+     "sha256": "bf7e516cff653a5abf3ff2788b587a7e9b46877ae1a37d877fac335e0454bb14",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/loading-moon/preview/motion.webp",
+     "bytes": 472970,
+     "sha256": "7f4838f55cf53bb4ae4e0a13f654903b19500c587c33fca2ac80409faa608b27",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/loading-moon/live-day.json",
+      "bytes": 106615,
+      "sha256": "0f889502f12f2f28221951557559ddfe45f7887635c6e386008b45ae6916860a"
+     },
+     "thumb": {
+      "path": "wallpapers/loading-moon/preview/thumb-day.webp",
+      "bytes": 7466,
+      "sha256": "7641530da68f28fd300459e35c207b4637722ed37f37d6c48e68d1593298df10",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/loading-moon/live.json",
+     "bytes": 119150,
+     "sha256": "120c8793112d6f79d84ca7f5173a291eaea3cca7886560e64960495868243cb7"
+    },
+    "tall": {
+     "path": "wallpapers/loading-moon/still-tall.webp",
+     "bytes": 138746,
+     "sha256": "3ad9d0da61ac61d6007fdcce314a5e377059010c44ab4fa13d44fff00b4fe1cc",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/loading-moon/still-wide.webp",
+     "bytes": 133184,
+     "sha256": "9b08c64dbca07b81f4252bfcdc580400a3519815bd04f2314cd42426e584283f",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "prism-city",
    "name": "Glass City",
    "kind": "live",
@@ -2923,6 +3883,101 @@
      "path": "wallpapers/cats-laundry/still-wide.webp",
      "bytes": 322242,
      "sha256": "ed77b6c40e11d229e525b7e49c898d3f8ca052da227aa9fbf0cff3ff5e07d016",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "gorge-bridge",
+   "name": "The Long Bridge",
+   "kind": "live",
+   "category": "legends",
+   "about": "Do not look down. Fine, look down once.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "bridge",
+    "waterfall",
+    "mountains",
+    "adventure"
+   ],
+   "needs": 1,
+   "colors": [
+    "#111944",
+    "#576293",
+    "#444A63",
+    "#93A6D5"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/gorge-bridge/preview/thumb.webp",
+     "bytes": 8256,
+     "sha256": "684582d43a999c8880dbb1c8178c749b354db5dad5100af4f618c57567414cb6",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/gorge-bridge/preview/tall.webp",
+     "bytes": 31040,
+     "sha256": "2394d0a71e2b478ad3f83a669fb62529658769a2e1a7f3c63c1654afb6cbea18",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/gorge-bridge/preview/wide.webp",
+     "bytes": 40890,
+     "sha256": "34004bc884ca9a2f27b7b69b666594f7c5f7c40648938a3bdc466319e76f17f5",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/gorge-bridge/preview/motion.webp",
+     "bytes": 647166,
+     "sha256": "54bfc7381db804392878ac4b4490dde6fb8df543f886329eb26552807790f4fd",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/gorge-bridge/live-day.json",
+      "bytes": 191235,
+      "sha256": "6208ed26e96c5b787f67d5b354a6005b4571ca9362fe24bd9ab01d787cd93598"
+     },
+     "thumb": {
+      "path": "wallpapers/gorge-bridge/preview/thumb-day.webp",
+      "bytes": 7072,
+      "sha256": "944112366fc5a3187d96c249b8dcc0be084fd202e9792b31853ff150be45d732",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/gorge-bridge/live.json",
+     "bytes": 198084,
+     "sha256": "4edcbff3506437c0170683a393590344cb246e6f036b603115d1d025cb3cb0f2"
+    },
+    "tall": {
+     "path": "wallpapers/gorge-bridge/still-tall.webp",
+     "bytes": 178094,
+     "sha256": "15885bc9139707460eb9676a349476dd9864565a41ea3208a0936220c618898c",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/gorge-bridge/still-wide.webp",
+     "bytes": 278060,
+     "sha256": "3888840c4a2e8c347449e7106861f3e5558f7e957d45a9a03983a962b170b2e4",
      "w": 2560,
      "h": 1600
     }
@@ -3143,6 +4198,101 @@
      "path": "wallpapers/living-garden/still-wide.webp",
      "bytes": 292002,
      "sha256": "05adb740ba46888496a9bfdb305e2bcd0d1b90139ed88a17b1af7419d42a7ab2",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "memory-keeper",
+   "name": "The Keeper of Memories",
+   "kind": "live",
+   "category": "digital",
+   "about": "Every cube is a day somebody did not want to forget.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "robot",
+    "library",
+    "memories",
+    "cozy"
+   ],
+   "needs": 1,
+   "colors": [
+    "#272366",
+    "#13113E",
+    "#6D4C70",
+    "#AA9EAA"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/memory-keeper/preview/thumb.webp",
+     "bytes": 9726,
+     "sha256": "d13d0a3cd068366dcfe30c0e8059217f09f3108e2b529024fb5b1fd1e617b25d",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/memory-keeper/preview/tall.webp",
+     "bytes": 37560,
+     "sha256": "0625ca258e5c161f05bb45a256d15354dc989f59c1a683bbab37432da8ccc2aa",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/memory-keeper/preview/wide.webp",
+     "bytes": 40346,
+     "sha256": "5112cb34ff0791fe1b75e6904194f20897fc2456ba1abcd1b3a64729bcd6ca84",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/memory-keeper/preview/motion.webp",
+     "bytes": 611544,
+     "sha256": "45e1f56d2655fb3709e8b06e557279e6752c8fd1506a4cb550bcb819888e5b4b",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/memory-keeper/live-day.json",
+      "bytes": 171580,
+      "sha256": "0cc7a11a1f847a0c174e21b1e297e3caa1a4420d0dfacd6eb81c25543b62c476"
+     },
+     "thumb": {
+      "path": "wallpapers/memory-keeper/preview/thumb-day.webp",
+      "bytes": 11114,
+      "sha256": "0f9b5ea2808d4241368c25b20c9966e0be29b6814226676434cf78e7f2d0330e",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/memory-keeper/live.json",
+     "bytes": 177486,
+     "sha256": "10bdc8e957678d34f060234c0ff75d599ea11f27d2c52bd8172f0814c26a2cf7"
+    },
+    "tall": {
+     "path": "wallpapers/memory-keeper/still-tall.webp",
+     "bytes": 218686,
+     "sha256": "2cb925b12802076ca9183ca09a593a4e01ff1c29c109537f3435ec80d5fc2845",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/memory-keeper/still-wide.webp",
+     "bytes": 276690,
+     "sha256": "7366c2ad389ecb2057e1f816ff9c3ea6fb73b66c2669ec3a7a87dc54299c61cd",
      "w": 2560,
      "h": 1600
     }
@@ -3408,6 +4558,196 @@
      "path": "wallpapers/cats-birds/still-wide.webp",
      "bytes": 259054,
      "sha256": "77365fca38b143f65e16f9eeabacbb5403ca936aa564f9757f4903a20cfa6dd2",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "core-tree",
+   "name": "The Tree in the Core",
+   "kind": "live",
+   "category": "digital",
+   "about": "Cables below, leaves of light above, a nap in between.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "tree",
+    "robot",
+    "lights",
+    "calm"
+   ],
+   "needs": 1,
+   "colors": [
+    "#181F56",
+    "#262977",
+    "#614A9D",
+    "#A3738F"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/core-tree/preview/thumb.webp",
+     "bytes": 11876,
+     "sha256": "798e95b53ca2a08129a4d542dc3369e921fad0fb4ba7747fac9d603c2a32f1c0",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/core-tree/preview/tall.webp",
+     "bytes": 46308,
+     "sha256": "c7f8da4dc3895bae5ebf6db1300b12738aec514b67b0a51b6a158ce202c31015",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/core-tree/preview/wide.webp",
+     "bytes": 48058,
+     "sha256": "88dfc83b240e18421e15ef41d02910670261b0c18add813ed4d37af2b8cc434a",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/core-tree/preview/motion.webp",
+     "bytes": 769812,
+     "sha256": "775b37a8523c02c77cb9ca37008f858a8f3e16e8505e3312cf9d1ef8b40c9251",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/core-tree/live-day.json",
+      "bytes": 155993,
+      "sha256": "585f4e9c87e30e4563176fcdde07e067e2587491634cb230155ca99073ee7983"
+     },
+     "thumb": {
+      "path": "wallpapers/core-tree/preview/thumb-day.webp",
+      "bytes": 10634,
+      "sha256": "3444200a72110d6346fb6e4d62ce946113cd40278bd4fa9e43d0359f7eb0e06a",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/core-tree/live.json",
+     "bytes": 180277,
+     "sha256": "f7de615e4e658cf8318657abf8ee8f8c9152e1422e05b3321cdd0c40fcbe304a"
+    },
+    "tall": {
+     "path": "wallpapers/core-tree/still-tall.webp",
+     "bytes": 218164,
+     "sha256": "b2888e43349a90bca19c79f1b2093adfc3df57ebdc2fc4fac3703579d1e0d627",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/core-tree/still-wide.webp",
+     "bytes": 250696,
+     "sha256": "4cce44cd45ef9d4defa04982c5cbf45c1f617f19037cff9998be9590a0f6e0a1",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "crossing-inn",
+   "name": "The Inn at the Crossing",
+   "kind": "live",
+   "category": "legends",
+   "about": "Soup, songs and a room. The stairs creak on purpose.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "inn",
+    "cozy",
+    "evening",
+    "fantasy"
+   ],
+   "needs": 1,
+   "colors": [
+    "#594A36",
+    "#191C50",
+    "#363370",
+    "#A37A62"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/crossing-inn/preview/thumb.webp",
+     "bytes": 9574,
+     "sha256": "78635ff74801825ea77556bcce99aaf85d7a7142187d1bdcdbc434448bc9ce2c",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/crossing-inn/preview/tall.webp",
+     "bytes": 39580,
+     "sha256": "d1fccbfcf707a48deb8a576d6b233adf58fece4ff766bfcdff6bd77d1bf6ef49",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/crossing-inn/preview/wide.webp",
+     "bytes": 49772,
+     "sha256": "118f927dfce1548687d8f50910d564c4625f371f777ff301d70625351fd3a7b3",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/crossing-inn/preview/motion.webp",
+     "bytes": 575552,
+     "sha256": "318094752838974d92d96f2fe9e20860cb4bf3ff94fab326d2a6b7e75560e4ef",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/crossing-inn/live-day.json",
+      "bytes": 145944,
+      "sha256": "3c1cc6600597616c84460fb55b272de4d8ab99ca42317973fb0d7b1ab4d9d913"
+     },
+     "thumb": {
+      "path": "wallpapers/crossing-inn/preview/thumb-day.webp",
+      "bytes": 9192,
+      "sha256": "a0e37fc3fe78e2fba9f67b5da5260248b9624a75a57cae299ad906c8ca6e66dd",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/crossing-inn/live.json",
+     "bytes": 155956,
+     "sha256": "7cfc0b29a0b54acff8e178030bae7933191e2a37824df91b7762f0cbb0e74d9b"
+    },
+    "tall": {
+     "path": "wallpapers/crossing-inn/still-tall.webp",
+     "bytes": 225756,
+     "sha256": "b656836fb8f73a0a46bb9aa9248680808c53533b1b76fd8076da452f74602d18",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/crossing-inn/still-wide.webp",
+     "bytes": 308386,
+     "sha256": "4ed1d8ee08ce7525ebcda7fa635cd7234fd34ff7153966b402b977a46f513e0f",
      "w": 2560,
      "h": 1600
     }
@@ -3700,6 +5040,101 @@
    }
   },
   {
+   "id": "cooling-fields",
+   "name": "The Cooling Fields",
+   "kind": "live",
+   "category": "digital",
+   "about": "A fresh breeze for a hot processor. Mind the dust bunnies.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "wind",
+    "bunnies",
+    "hills",
+    "cute"
+   ],
+   "needs": 1,
+   "colors": [
+    "#4851A6",
+    "#2A2D80",
+    "#13174D",
+    "#99A2DF"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/cooling-fields/preview/thumb.webp",
+     "bytes": 13526,
+     "sha256": "41657613a4c0874306f9717549ffdf3968dbf40744339c3ff76e079132999937",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/cooling-fields/preview/tall.webp",
+     "bytes": 52064,
+     "sha256": "25e719dcc1bc3de20e1c8625494c7e91b787b80e869cd8270d9e2d00fb8e5bee",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/cooling-fields/preview/wide.webp",
+     "bytes": 81250,
+     "sha256": "93c8ca2e0a7762c5fb8ab6b5ae892e5a9ad2761767a8cfe74660bde12f84fed4",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/cooling-fields/preview/motion.webp",
+     "bytes": 1375552,
+     "sha256": "c7f5896ae344f1e989db30451ce65e9bd82e56d8db3c7669fe1f3fc3084906e2",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/cooling-fields/live-day.json",
+      "bytes": 166818,
+      "sha256": "5b6f7a805000821565688bd08a8d3043373bfaf95b8e20904d764776d9e45781"
+     },
+     "thumb": {
+      "path": "wallpapers/cooling-fields/preview/thumb-day.webp",
+      "bytes": 14278,
+      "sha256": "f8188b50702afd5062eba9754e984242fe781f2ef96fe6dc5856fb46f14871eb",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/cooling-fields/live.json",
+     "bytes": 167180,
+     "sha256": "c8c87239432650fdbb2b7a775c13e2097727ac1d30e7e893688248907b82eef9"
+    },
+    "tall": {
+     "path": "wallpapers/cooling-fields/still-tall.webp",
+     "bytes": 267262,
+     "sha256": "6c313e6b56b1840b59bf8bc3fad1d0aa70d3f26b085c02774baf35f5efca0e10",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/cooling-fields/still-wide.webp",
+     "bytes": 407712,
+     "sha256": "4428be1f414f89d011be63066c510097bf76d1b5dfdea34d0b5c7d465e9809c0",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "crane-letters",
    "name": "Letters by Paper Crane",
    "kind": "live",
@@ -3889,6 +5324,101 @@
    }
   },
   {
+   "id": "stone-sleeper",
+   "name": "The Hill That Snores",
+   "kind": "live",
+   "category": "legends",
+   "about": "The sheep know. They like it up there, it is warm.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "giant",
+    "moss",
+    "sheep",
+    "fantasy"
+   ],
+   "needs": 1,
+   "colors": [
+    "#5280C1",
+    "#76894E",
+    "#404B31",
+    "#EAF0EF"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/stone-sleeper/preview/thumb.webp",
+     "bytes": 10430,
+     "sha256": "a67e35cdbe47deebd3536336450fa4ca921ab8ed3f77a3f8eaee49e7ea56c6d9",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/stone-sleeper/preview/tall.webp",
+     "bytes": 43764,
+     "sha256": "acc09bfe8be72fee90231a62f461591f4f37affc821d09b7a6e88a2ba10c5ea8",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/stone-sleeper/preview/wide.webp",
+     "bytes": 50664,
+     "sha256": "855b8a7ba145402aafdb864c5cf75378b23a6b07dc15155ed3c1fc389278d8d1",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/stone-sleeper/preview/motion.webp",
+     "bytes": 637740,
+     "sha256": "9b0187fc55ecc867dd3ce39fabdc27678f8583a4df0e35e622cdebde15cee18e",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/stone-sleeper/live-night.json",
+      "bytes": 167719,
+      "sha256": "b1f78ea58106735c54daf2785a6f49f0c1445ef34638a7e48024cf23128d5df7"
+     },
+     "thumb": {
+      "path": "wallpapers/stone-sleeper/preview/thumb-night.webp",
+      "bytes": 8272,
+      "sha256": "b8d103cbccad4d6691b807c8afcc0e520b7e095d3076e50549f7a7ef832fa133",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/stone-sleeper/live.json",
+     "bytes": 167203,
+     "sha256": "fe8565b0e5666366d82869abfddb709aa58bfefb11ff84ac551c360bc4c906ea"
+    },
+    "tall": {
+     "path": "wallpapers/stone-sleeper/still-tall.webp",
+     "bytes": 228098,
+     "sha256": "ec8920e59932b400980cbd3c2b515c70059b9cc9d30ebbca0dcdc189b15015a5",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/stone-sleeper/still-wide.webp",
+     "bytes": 304514,
+     "sha256": "b431a01bf7f20112bde59152cdf42556c911d47cc5e520cb53f75d27dfa735ac",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "cats-fish",
    "name": "Just Looking",
    "kind": "live",
@@ -3979,6 +5509,196 @@
      "path": "wallpapers/cats-fish/still-wide.webp",
      "bytes": 284032,
      "sha256": "e53b7b538e25aaa9e51266284bb7ea3a3b142c5c86e5872faa7f2e9d4fe99e7a",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "cloud-ship",
+   "name": "The Cloud Ship",
+   "kind": "live",
+   "category": "legends",
+   "about": "No sea for a thousand miles. The captain says that helps.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "ship",
+    "clouds",
+    "sky",
+    "adventure"
+   ],
+   "needs": 1,
+   "colors": [
+    "#322861",
+    "#694B84",
+    "#B6828D",
+    "#EEC3BC"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/cloud-ship/preview/thumb.webp",
+     "bytes": 7786,
+     "sha256": "bc69d636cf51b4b4423f9390416073854929402ac9282be5b0c7429cf9b936ad",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/cloud-ship/preview/tall.webp",
+     "bytes": 29412,
+     "sha256": "aa3a42a10205402e6ff15ec287f2151174e443b4b7e71a1a25b158f0fd9e864f",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/cloud-ship/preview/wide.webp",
+     "bytes": 27988,
+     "sha256": "997593eda6b53cd968a6a91632cac1e21e7a765c0419500f1120ac58a83c72d3",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/cloud-ship/preview/motion.webp",
+     "bytes": 999682,
+     "sha256": "e45d15859294dab3154c26c425a5634f71f7997b514cc9cf4aa598b983646365",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/cloud-ship/live-day.json",
+      "bytes": 199313,
+      "sha256": "797359e1ddf562a1aed72b4bee878501f81db52bada712551cc6abcac1a3a1db"
+     },
+     "thumb": {
+      "path": "wallpapers/cloud-ship/preview/thumb-day.webp",
+      "bytes": 6782,
+      "sha256": "629fa1635953e689316212b85e32dbe1bb8d622f084af4f22bc31cbbc4e9f4e0",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/cloud-ship/live.json",
+     "bytes": 203213,
+     "sha256": "4480cd42a03ba1dbadfc6bcb32c84d45ac3013cf516d3b996c88671e6826b460"
+    },
+    "tall": {
+     "path": "wallpapers/cloud-ship/still-tall.webp",
+     "bytes": 142106,
+     "sha256": "c38245205ebc3af301c19fc1b737e6e6dd5a06cf8aadf9a9a61a100f94b1a30d",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/cloud-ship/still-wide.webp",
+     "bytes": 144566,
+     "sha256": "5210fef6fed7e59ad1276f2052d677ff8941beafedccbad33101c39ab46ccd22",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "packet-express",
+   "name": "The Packet Express",
+   "kind": "live",
+   "category": "digital",
+   "about": "Leaves on time. Arrives before you let go of the button.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "train",
+    "robot",
+    "bridge",
+    "lights"
+   ],
+   "needs": 1,
+   "colors": [
+    "#333A87",
+    "#1F2064",
+    "#665FA7",
+    "#89A8C0"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/packet-express/preview/thumb.webp",
+     "bytes": 9052,
+     "sha256": "7cd6576db4829845c041afee552097a2a3c0948771ada8f66d5209c8579aeb0c",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/packet-express/preview/tall.webp",
+     "bytes": 30738,
+     "sha256": "c53e8d5170150f949f357ee3df3d0438efb5790d3a9253cf0a7d6e9210b84e6b",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/packet-express/preview/wide.webp",
+     "bytes": 32202,
+     "sha256": "07f91526937911191e6232e4fbcb7328317f043376e49f6564634ec2f49e95da",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/packet-express/preview/motion.webp",
+     "bytes": 596114,
+     "sha256": "92df49884101670c5045b73f51f7d396f2fc7d1687f8a8a9b0b6b77b8f8fc284",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/packet-express/live-day.json",
+      "bytes": 175825,
+      "sha256": "036795bb1164344b321e6a999caf2575ab9c02e16d5e109bd6112e777d5c2400"
+     },
+     "thumb": {
+      "path": "wallpapers/packet-express/preview/thumb-day.webp",
+      "bytes": 8108,
+      "sha256": "a5e307b66208bfafe9c24f921891fceeecd1e8186b80edc0480832ae3f44aaf9",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/packet-express/live.json",
+     "bytes": 182160,
+     "sha256": "78d2d6e500bab43b836b5f2f1ed9e5f7272184817b7147fec3591d86cb236abf"
+    },
+    "tall": {
+     "path": "wallpapers/packet-express/still-tall.webp",
+     "bytes": 184246,
+     "sha256": "8aa715b0e129c37b88f1780d62ad8d654f0c76f57deac9d67857981f8a186424",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/packet-express/still-wide.webp",
+     "bytes": 228470,
+     "sha256": "6360087f4766773e6f2b8aafad557aa0d6b1c65dad4b5b2c88f2a76f01a8ee3b",
      "w": 2560,
      "h": 1600
     }
@@ -4251,6 +5971,101 @@
    }
   },
   {
+   "id": "glitch-fox",
+   "name": "The Friendly Glitch",
+   "kind": "live",
+   "category": "digital",
+   "about": "Not a bug. It just likes it here.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "fox",
+    "pixels",
+    "animals",
+    "cute"
+   ],
+   "needs": 1,
+   "colors": [
+    "#272E6B",
+    "#3E419B",
+    "#191F3C",
+    "#88689F"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/glitch-fox/preview/thumb.webp",
+     "bytes": 9442,
+     "sha256": "652c8c12dfe2828030a240b21e6bf24dfd51a3e6c6218551642d92d4833a819f",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/glitch-fox/preview/tall.webp",
+     "bytes": 33302,
+     "sha256": "f9fc655b06ae06f21f156e6026e6c25602ffb9019d77488cd59ea190bd46a0de",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/glitch-fox/preview/wide.webp",
+     "bytes": 32998,
+     "sha256": "49ec9f0beb79a28d2fab1f00d37fe2f183adf15bd7390c117b51178d11172673",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/glitch-fox/preview/motion.webp",
+     "bytes": 577152,
+     "sha256": "20d5fe2e943661e2a925d846eb5e0e25e30be3ae45f5618cd88462592e6b9a64",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/glitch-fox/live-day.json",
+      "bytes": 163980,
+      "sha256": "a7cdd83cf4d0a7737e07faeea1302c5b3f85db9febef48be7075fac58b9d2147"
+     },
+     "thumb": {
+      "path": "wallpapers/glitch-fox/preview/thumb-day.webp",
+      "bytes": 9952,
+      "sha256": "9ba69c2da96cc6f44fac5f9d374cc0b5a949abcbf8a6f4f5c1b42055ed856ec8",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/glitch-fox/live.json",
+     "bytes": 164566,
+     "sha256": "78d1d99a87b0abb47be1a96dfc9203dee46ca20c8a04c4a0d92ace91d1264847"
+    },
+    "tall": {
+     "path": "wallpapers/glitch-fox/still-tall.webp",
+     "bytes": 197408,
+     "sha256": "fb2a3266b5dc97a57d05e0872cb4fd86abbeb5bfbb31fde026804c073ac84d1b",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/glitch-fox/still-wide.webp",
+     "bytes": 222382,
+     "sha256": "2c9f095ecd4e206b6e38b33d809922bb25c44727946e031f0ff8d183b96fca87",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "midnight-kitchen",
    "name": "Kitchen After Midnight",
    "kind": "live",
@@ -4340,6 +6155,101 @@
      "path": "wallpapers/midnight-kitchen/still-wide.webp",
      "bytes": 322460,
      "sha256": "f5a1c1fde1847cd505522c0017891b9ff16cb58d5c836e53d896f9792b6ad296",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "peak-dragon",
+   "name": "Dragon of the Quiet Peak",
+   "kind": "live",
+   "category": "legends",
+   "about": "It has not eaten anybody in years. It prefers cheese.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-25",
+   "tags": [
+    "dragon",
+    "mountain",
+    "snow",
+    "adventure"
+   ],
+   "needs": 1,
+   "colors": [
+    "#363B82",
+    "#8079A2",
+    "#61555E",
+    "#BAACBA"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/peak-dragon/preview/thumb.webp",
+     "bytes": 10328,
+     "sha256": "bcf81c525b811b0922389aecfef633b8a6676738d2aaad2039b3b1d4fe8dc81c",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/peak-dragon/preview/tall.webp",
+     "bytes": 40894,
+     "sha256": "12ea438ea36b6401bbf40397fa7ca452f6ac8ddf6b17500790294185f6250f1a",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/peak-dragon/preview/wide.webp",
+     "bytes": 56032,
+     "sha256": "ef28030b64b97eafde73147906d6143c7ddd46c62e49d9ca1b1010d0a80fddfb",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/peak-dragon/preview/motion.webp",
+     "bytes": 624158,
+     "sha256": "4bc42a15586df8b165abf4b70f34a5196b80075d8c47a16c8fb33983c4b1dd21",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/peak-dragon/live-day.json",
+      "bytes": 254391,
+      "sha256": "5d7fc8d4ab14f293c0610b8e7deaa0ca31f35aec7abb1f2c458a25ca108de5a7"
+     },
+     "thumb": {
+      "path": "wallpapers/peak-dragon/preview/thumb-day.webp",
+      "bytes": 10044,
+      "sha256": "f9500568027dd8a9af12bb04de819d0f87c1f31f8932d5db94b8e51f5f58aa42",
+      "w": 216,
+      "h": 468
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/peak-dragon/live.json",
+     "bytes": 254221,
+     "sha256": "489e82889687f1a1fbaac75ee62b937dd3c5fae7b77ac2469836c4cd8b20028f"
+    },
+    "tall": {
+     "path": "wallpapers/peak-dragon/still-tall.webp",
+     "bytes": 226918,
+     "sha256": "4e93c21ab4fbd81a98982473708d9e1b67a55d14efe7ae5ced246d1f66315caa",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/peak-dragon/still-wide.webp",
+     "bytes": 328906,
+     "sha256": "872c70242775afc5114f0116c6924a3a8e33a4d71dba48efb9c702999458cde3",
      "w": 2560,
      "h": 1600
     }

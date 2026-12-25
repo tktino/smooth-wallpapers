@@ -1,0 +1,18 @@
+{
+  "id": "gorge-bridge",
+  "name": "The Long Bridge",
+  "kind": "live",
+  "category": "legends",
+  "order": 6,
+  "about": "Do not look down. Fine, look down once.",
+  "added": "2026-12-25",
+  "tags": [
+    "bridge",
+    "waterfall",
+    "mountains",
+    "adventure"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

@@ -19,6 +19,8 @@
     "name": "Cozy magic",
     "about": "Candles, potions and restless books in a school that is in no book"
   },
+{"id": "legends", "name": "Tales of the road", "about": "Old maps, dragons and a warm inn, from stories nobody has told yet"},
+{"id": "digital", "name": "Dreams of a computer", "about": "A small robot, a whale of light and everything else that lives in there"},
   {
     "id": "retro-games",
     "name": "Retro games",

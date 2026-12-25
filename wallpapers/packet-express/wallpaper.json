@@ -1,0 +1,18 @@
+{
+  "id": "packet-express",
+  "name": "The Packet Express",
+  "kind": "live",
+  "category": "digital",
+  "order": 9,
+  "about": "Leaves on time. Arrives before you let go of the button.",
+  "added": "2026-12-25",
+  "tags": [
+    "train",
+    "robot",
+    "bridge",
+    "lights"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

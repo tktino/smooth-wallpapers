@@ -1,0 +1,18 @@
+{
+  "id": "bit-garden",
+  "name": "The Gardener of Bits",
+  "kind": "live",
+  "category": "digital",
+  "order": 1,
+  "about": "Somebody has to water the ones and the zeros.",
+  "added": "2026-12-25",
+  "tags": [
+    "robot",
+    "garden",
+    "flowers",
+    "pixels"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}

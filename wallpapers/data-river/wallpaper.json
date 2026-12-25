@@ -1,0 +1,18 @@
+{
+  "id": "data-river",
+  "name": "River of Light",
+  "kind": "live",
+  "category": "digital",
+  "order": 2,
+  "about": "It carries every picture anybody ever sent. Mostly cats.",
+  "added": "2026-12-25",
+  "tags": [
+    "robot",
+    "river",
+    "boat",
+    "lights"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}
