@@ -2,14 +2,16 @@
   "id": "pentecost-dove",
   "name": "Pentecost",
   "kind": "live",
-  "category": "christian",
+  "category": "religious-holidays",
   "order": 34,
   "about": "A white dove and tongues of fire in colored glass, over a quiet chapel.",
   "added": "2026-12-25",
   "tags": [
     "christian",
     "dove",
-    "glass"
+    "glass",
+    "whitsun",
+    "peace"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

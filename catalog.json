@@ -59,34 +59,9 @@
    "about": "Days that people look forward to, all over the world"
   },
   {
-   "id": "christian",
-   "name": "Christian holidays",
-   "about": "From Advent to Pentecost, in the West and in the East"
-  },
-  {
-   "id": "muslim",
-   "name": "Muslim holidays",
-   "about": "Ramadan, both Eids and other nights to remember"
-  },
-  {
-   "id": "jewish",
-   "name": "Jewish holidays",
-   "about": "A year of candles, bread, books and trees"
-  },
-  {
-   "id": "indian-faiths",
-   "name": "Hindu, Sikh and Jain",
-   "about": "Lamps, colors, drums and rivers"
-  },
-  {
-   "id": "asian-festivals",
-   "name": "Buddhist and East Asian",
-   "about": "Lanterns, wishes and the full moon"
-  },
-  {
-   "id": "more-faiths",
-   "name": "Faiths of the world",
-   "about": "Old and young traditions, each with its own day"
+   "id": "religious-holidays",
+   "name": "Religious holidays",
+   "about": "Days of light, food and quiet from many traditions"
   },
   {
    "id": "sports",
@@ -7491,7 +7466,8 @@
    "added": "2026-12-25",
    "tags": [
     "kwanzaa",
-    "candles"
+    "candles",
+    "lights"
    ],
    "needs": 1,
    "colors": [
@@ -7557,7 +7533,7 @@
    "id": "easter-morning",
    "name": "Easter Morning",
    "kind": "live",
-   "category": "christian",
+   "category": "religious-holidays",
    "about": "White lilies, painted eggs and a village church in the first sun of Easter.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -7651,7 +7627,7 @@
    "id": "advent-wreath",
    "name": "Advent Wreath",
    "kind": "live",
-   "category": "christian",
+   "category": "religious-holidays",
    "about": "Four candles, three violet and one rose, one for each Sunday.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -7659,7 +7635,10 @@
    "tags": [
     "christian",
     "advent",
-    "candles"
+    "candles",
+    "christmas",
+    "lights",
+    "winter"
    ],
    "needs": 1,
    "colors": [
@@ -7745,7 +7724,7 @@
    "id": "three-kings",
    "name": "Three Kings",
    "kind": "live",
-   "category": "christian",
+   "category": "religious-holidays",
    "about": "Epiphany: three crowned riders cross the desert on camels, after the star over Bethlehem.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -7754,7 +7733,9 @@
     "christian",
     "epiphany",
     "star",
-    "desert"
+    "desert",
+    "christmas",
+    "night"
    ],
    "needs": 1,
    "colors": [
@@ -7820,7 +7801,7 @@
    "id": "saint-lucy",
    "name": "Saint Lucy",
    "kind": "live",
-   "category": "christian",
+   "category": "religious-holidays",
    "about": "Saint Lucy: a crown of seven candles and saffron buns, on one of the darkest days.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -7829,7 +7810,9 @@
     "christian",
     "candles",
     "winter",
-    "sweden"
+    "sweden",
+    "lights",
+    "advent"
    ],
    "needs": 1,
    "colors": [
@@ -7915,14 +7898,15 @@
    "id": "palm-sunday",
    "name": "Palm Sunday",
    "kind": "live",
-   "category": "christian",
+   "category": "religious-holidays",
    "about": "Green palm branches on the road, and the city gate stands open.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
    "tags": [
     "christian",
-    "palms"
+    "palms",
+    "easter"
    ],
    "needs": 1,
    "colors": [
@@ -8008,7 +7992,7 @@
    "id": "good-friday",
    "name": "Good Friday",
    "kind": "live",
-   "category": "christian",
+   "category": "religious-holidays",
    "about": "Three crosses on a hill as the light goes.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -8016,7 +8000,8 @@
    "tags": [
     "christian",
     "cross",
-    "quiet"
+    "quiet",
+    "easter"
    ],
    "needs": 1,
    "colors": [
@@ -8102,7 +8087,7 @@
    "id": "pentecost-dove",
    "name": "Pentecost",
    "kind": "live",
-   "category": "christian",
+   "category": "religious-holidays",
    "about": "A white dove and tongues of fire in colored glass, over a quiet chapel.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -8110,7 +8095,9 @@
    "tags": [
     "christian",
     "dove",
-    "glass"
+    "glass",
+    "whitsun",
+    "peace"
    ],
    "needs": 1,
    "colors": [
@@ -8196,7 +8183,7 @@
    "id": "red-eggs",
    "name": "Red Eggs",
    "kind": "live",
-   "category": "christian",
+   "category": "religious-holidays",
    "about": "Orthodox Easter night: red eggs, kulich and candles below golden domes.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -8205,7 +8192,8 @@
     "christian",
     "orthodox",
     "easter",
-    "candles"
+    "candles",
+    "spring"
    ],
    "needs": 1,
    "colors": [
@@ -8291,7 +8279,7 @@
    "id": "timkat",
    "name": "Timkat",
    "kind": "live",
-   "category": "christian",
+   "category": "religious-holidays",
    "about": "Gold-fringed umbrellas and tall crosses by the stone bath, for the Ethiopian Epiphany.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -8299,7 +8287,8 @@
    "tags": [
     "christian",
     "ethiopia",
-    "water"
+    "water",
+    "epiphany"
    ],
    "needs": 1,
    "colors": [
@@ -8385,7 +8374,7 @@
    "id": "eid-morning",
    "name": "Eid Morning",
    "kind": "live",
-   "category": "muslim",
+   "category": "religious-holidays",
    "about": "Coffee, dates and sweets on the first morning after the fast, for Eid al-Fitr.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -8394,7 +8383,9 @@
     "muslim",
     "eid",
     "coffee",
-    "mosque"
+    "mosque",
+    "ramadan",
+    "lights"
    ],
    "needs": 1,
    "colors": [
@@ -8480,7 +8471,7 @@
    "id": "around-the-kaaba",
    "name": "Around the Kaaba",
    "kind": "live",
-   "category": "muslim",
+   "category": "religious-holidays",
    "about": "Pilgrims walk around the Kaaba, at the time of Hajj and Eid al-Adha.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -8489,7 +8480,8 @@
     "muslim",
     "hajj",
     "eid",
-    "mecca"
+    "mecca",
+    "makkah"
    ],
    "needs": 1,
    "colors": [
@@ -8575,7 +8567,7 @@
    "id": "mawlid-lights",
    "name": "Mawlid Lights",
    "kind": "live",
-   "category": "muslim",
+   "category": "religious-holidays",
    "about": "Strings of light above the Green Dome in Medina.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -8583,7 +8575,9 @@
    "tags": [
     "muslim",
     "mawlid",
-    "lights"
+    "lights",
+    "lanterns",
+    "night"
    ],
    "needs": 1,
    "colors": [
@@ -8669,7 +8663,7 @@
    "id": "night-of-power",
    "name": "Night of Power",
    "kind": "live",
-   "category": "muslim",
+   "category": "religious-holidays",
    "about": "Laylat al-Qadr: the Quran lies open, and light comes down until dawn.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -8677,7 +8671,9 @@
    "tags": [
     "muslim",
     "ramadan",
-    "stars"
+    "stars",
+    "laylat al-qadr",
+    "night"
    ],
    "needs": 1,
    "colors": [
@@ -8743,7 +8739,7 @@
    "id": "first-crescent",
    "name": "First Crescent",
    "kind": "live",
-   "category": "muslim",
+   "category": "religious-holidays",
    "about": "The first thin moon of the Islamic new year, over the road to the oasis.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -8752,7 +8748,10 @@
     "muslim",
     "new-year",
     "moon",
-    "desert"
+    "desert",
+    "ramadan",
+    "eid",
+    "night"
    ],
    "needs": 1,
    "colors": [
@@ -8838,7 +8837,7 @@
    "id": "friday-candles",
    "name": "Friday Candles",
    "kind": "live",
-   "category": "jewish",
+   "category": "religious-holidays",
    "about": "Shabbat: two candles, warm bread, and a street that goes quiet.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -8846,7 +8845,8 @@
    "tags": [
     "jewish",
     "shabbat",
-    "candles"
+    "candles",
+    "lights"
    ],
    "needs": 1,
    "colors": [
@@ -8932,7 +8932,7 @@
    "id": "honey-new-year",
    "name": "Honey New Year",
    "kind": "live",
-   "category": "jewish",
+   "category": "religious-holidays",
    "about": "Rosh Hashanah: apples, honey and a shofar for a sweet year.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -8940,7 +8940,9 @@
    "tags": [
     "jewish",
     "new-year",
-    "honey"
+    "honey",
+    "rosh hashanah",
+    "autumn"
    ],
    "needs": 1,
    "colors": [
@@ -9026,7 +9028,7 @@
    "id": "seder-night",
    "name": "Seder Night",
    "kind": "live",
-   "category": "jewish",
+   "category": "religious-holidays",
    "about": "Passover: the seder plate with its six foods, matzah, wine, and the large cup for Elijah.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -9034,7 +9036,9 @@
    "tags": [
     "jewish",
     "passover",
-    "table"
+    "table",
+    "pesach",
+    "spring"
    ],
    "needs": 1,
    "colors": [
@@ -9100,7 +9104,7 @@
    "id": "yom-kippur",
    "name": "Yom Kippur",
    "kind": "live",
-   "category": "jewish",
+   "category": "religious-holidays",
    "about": "Neilah: the ark stands open, all in white, until the last light.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -9194,7 +9198,7 @@
    "id": "sukkah-night",
    "name": "Night in the Sukkah",
    "kind": "live",
-   "category": "jewish",
+   "category": "religious-holidays",
    "about": "Sukkot: a hut with a roof of branches, fruit and paper chains, and the lulav and etrog on the table.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -9202,7 +9206,8 @@
    "tags": [
     "jewish",
     "sukkot",
-    "stars"
+    "stars",
+    "harvest"
    ],
    "needs": 1,
    "colors": [
@@ -9288,7 +9293,7 @@
    "id": "torah-dance",
    "name": "Simchat Torah",
    "kind": "live",
-   "category": "jewish",
+   "category": "religious-holidays",
    "about": "Simchat Torah: the ark is open, the scrolls wait in velvet and silver.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -9381,7 +9386,7 @@
    "id": "almond-blossom",
    "name": "Almond Blossom",
    "kind": "live",
-   "category": "jewish",
+   "category": "religious-holidays",
    "about": "Tu BiShvat: the almond trees wake up first.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -9389,7 +9394,9 @@
    "tags": [
     "jewish",
     "trees",
-    "spring"
+    "spring",
+    "tu bishvat",
+    "blossom"
    ],
    "needs": 1,
    "colors": [
@@ -9475,7 +9482,7 @@
    "id": "purim-masks",
    "name": "Purim",
    "kind": "live",
-   "category": "jewish",
+   "category": "religious-holidays",
    "about": "A feathered mask, a noisemaker and three-cornered cookies.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -9569,7 +9576,7 @@
    "id": "parted-sea",
    "name": "The Parted Sea",
    "kind": "live",
-   "category": "jewish",
+   "category": "religious-holidays",
    "about": "Passover: the sea opens, and a dry road goes through.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -9577,7 +9584,8 @@
    "tags": [
     "jewish",
     "passover",
-    "sea"
+    "sea",
+    "pesach"
    ],
    "needs": 1,
    "colors": [
@@ -9663,7 +9671,7 @@
    "id": "lag-baomer",
    "name": "Lag BaOmer",
    "kind": "live",
-   "category": "jewish",
+   "category": "religious-holidays",
    "about": "Songs around the biggest fire of the year.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -9757,7 +9765,7 @@
    "id": "mountain-in-bloom",
    "name": "Mountain in Bloom",
    "kind": "live",
-   "category": "jewish",
+   "category": "religious-holidays",
    "about": "Shavuot: the desert mountain, all in flower.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -9765,7 +9773,9 @@
    "tags": [
     "jewish",
     "shavuot",
-    "flowers"
+    "flowers",
+    "spring",
+    "mountains"
    ],
    "needs": 1,
    "colors": [
@@ -9851,7 +9861,7 @@
    "id": "golden-temple",
    "name": "Golden Temple",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "religious-holidays",
    "about": "Gurpurab: the Golden Temple and its lights, twice, in still water.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -9860,7 +9870,9 @@
     "sikh",
     "gurpurab",
     "amritsar",
-    "lights"
+    "lights",
+    "vaisakhi",
+    "night"
    ],
    "needs": 1,
    "colors": [
@@ -9926,7 +9938,7 @@
    "id": "marble-lotus",
    "name": "Marble and Lotus",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "religious-holidays",
    "about": "A white Jain temple with carved towers mirrored in a lotus pond, for Paryushan and Mahavir Jayanti.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -9934,7 +9946,8 @@
    "tags": [
     "jain",
     "temple",
-    "lotus"
+    "lotus",
+    "flowers"
    ],
    "needs": 1,
    "colors": [
@@ -10020,7 +10033,7 @@
    "id": "ganesh-chaturthi",
    "name": "Ganesh Chaturthi",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "religious-holidays",
    "about": "Ganesha under marigolds, with modak, red hibiscus and fresh grass.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -10114,7 +10127,7 @@
    "id": "durga-puja",
    "name": "Durga Puja",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "religious-holidays",
    "about": "Drums, incense and lamps in the courtyard: the goddess comes home.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -10123,7 +10136,8 @@
     "hindu",
     "durga",
     "navratri",
-    "drums"
+    "drums",
+    "dussehra"
    ],
    "needs": 1,
    "colors": [
@@ -10209,7 +10223,7 @@
    "id": "butter-pot",
    "name": "Butter Pot",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "religious-holidays",
    "about": "Janmashtami: a flute, a peacock feather and the butter pots, at midnight.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -10217,7 +10231,8 @@
    "tags": [
     "hindu",
     "krishna",
-    "flute"
+    "flute",
+    "janmashtami"
    ],
    "needs": 1,
    "colors": [
@@ -10303,7 +10318,7 @@
    "id": "shiva-night",
    "name": "Night of Shiva",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "religious-holidays",
    "about": "Maha Shivaratri: a trident, a drum, and lamps on the river below the great mountain.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -10311,7 +10326,9 @@
    "tags": [
     "hindu",
     "shiva",
-    "mountain"
+    "mountain",
+    "maha shivaratri",
+    "night"
    ],
    "needs": 1,
    "colors": [
@@ -10377,7 +10394,7 @@
    "id": "kite-sky",
    "name": "Kite Sky",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "religious-holidays",
    "about": "Makar Sankranti: a whole city flies its kites from the roofs.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -10385,7 +10402,11 @@
    "tags": [
     "hindu",
     "kites",
-    "sky"
+    "sky",
+    "makar sankranti",
+    "uttarayan",
+    "basant",
+    "spring"
    ],
    "needs": 1,
    "colors": [
@@ -10471,7 +10492,7 @@
    "id": "pongal-pot",
    "name": "Pongal",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "religious-holidays",
    "about": "The pot boils over, just as it should: new rice, sugar cane and a kolam at sunrise.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -10565,7 +10586,7 @@
    "id": "onam-boats",
    "name": "Onam",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "holidays",
    "about": "Onam: a snake boat on the backwaters, and a carpet of flowers.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -10573,7 +10594,10 @@
    "tags": [
     "kerala",
     "harvest",
-    "boats"
+    "boats",
+    "hindu",
+    "flowers",
+    "river"
    ],
    "needs": 1,
    "colors": [
@@ -10659,7 +10683,7 @@
    "id": "rakhi-thread",
    "name": "Rakhi",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "religious-holidays",
    "about": "Raksha Bandhan: a thread, a knot and a promise.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -10667,7 +10691,8 @@
    "tags": [
     "hindu",
     "family",
-    "pattern"
+    "pattern",
+    "raksha bandhan"
    ],
    "needs": 1,
    "colors": [
@@ -10753,7 +10778,7 @@
    "id": "ten-heads",
    "name": "Dussehra",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "religious-holidays",
    "about": "Dussehra: one burning arrow, and the paper giant with ten heads.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -10761,7 +10786,8 @@
    "tags": [
     "hindu",
     "ramayana",
-    "night"
+    "night",
+    "vijayadashami"
    ],
    "needs": 1,
    "colors": [
@@ -10847,7 +10873,7 @@
    "id": "chhath-dawn",
    "name": "Chhath",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "religious-holidays",
    "about": "Chhath: baskets of fruit and small lamps by the river, for the rising sun.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -10941,7 +10967,7 @@
    "id": "wheat-drums",
    "name": "Vaisakhi",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "religious-holidays",
    "about": "Vaisakhi: a drum beside the golden wheat.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -10951,7 +10977,9 @@
     "hindu",
     "harvest",
     "punjab",
-    "drums"
+    "drums",
+    "baisakhi",
+    "spring"
    ],
    "needs": 1,
    "colors": [
@@ -11037,7 +11065,7 @@
    "id": "chariot-day",
    "name": "Chariot Day",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "religious-holidays",
    "about": "Rath Yatra: three great chariots stand ready on the wide road.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -11045,7 +11073,8 @@
    "tags": [
     "hindu",
     "jagannath",
-    "puri"
+    "puri",
+    "rath yatra"
    ],
    "needs": 1,
    "colors": [
@@ -11131,7 +11160,7 @@
    "id": "vesak-lanterns",
    "name": "Vesak",
    "kind": "live",
-   "category": "asian-festivals",
+   "category": "religious-holidays",
    "about": "Paper lanterns and lotus lights by a white stupa, under the full moon of May.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -11139,7 +11168,10 @@
    "tags": [
     "buddhist",
     "lanterns",
-    "moon"
+    "moon",
+    "buddha",
+    "lights",
+    "night"
    ],
    "needs": 1,
    "colors": [
@@ -11225,7 +11257,7 @@
    "id": "bodhi-tree",
    "name": "Bodhi Tree",
    "kind": "live",
-   "category": "asian-festivals",
+   "category": "religious-holidays",
    "about": "Bodhi Day: the great fig tree at dawn, rows of lamps and the morning star.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -11319,7 +11351,7 @@
    "id": "moon-rabbit",
    "name": "Moon Rabbit",
    "kind": "live",
-   "category": "asian-festivals",
+   "category": "holidays",
    "about": "Mooncakes, lanterns and the rabbit in the moon, for Mid-Autumn.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -11327,7 +11359,10 @@
    "tags": [
     "mid-autumn",
     "moon",
-    "lanterns"
+    "lanterns",
+    "harvest",
+    "autumn",
+    "night"
    ],
    "needs": 1,
    "colors": [
@@ -11393,7 +11428,7 @@
    "id": "prayer-flags",
    "name": "Prayer Flags",
    "kind": "live",
-   "category": "asian-festivals",
+   "category": "religious-holidays",
    "about": "Losar: strings of five colors in the wind around a great stupa in Kathmandu.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -11487,7 +11522,7 @@
    "id": "river-krathong",
    "name": "Loy Krathong",
    "kind": "live",
-   "category": "asian-festivals",
+   "category": "religious-holidays",
    "about": "Lights on the river, lights in the sky.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -11495,7 +11530,10 @@
    "tags": [
     "thailand",
     "lanterns",
-    "river"
+    "river",
+    "buddhist",
+    "candles",
+    "moon"
    ],
    "needs": 1,
    "colors": [
@@ -11581,7 +11619,7 @@
    "id": "songkran-splash",
    "name": "Songkran",
    "kind": "live",
-   "category": "asian-festivals",
+   "category": "religious-holidays",
    "about": "An elephant, a lot of water and the hottest days of the year.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -11589,7 +11627,9 @@
    "tags": [
     "thailand",
     "water",
-    "elephant"
+    "elephant",
+    "buddhist",
+    "new year"
    ],
    "needs": 1,
    "colors": [
@@ -11655,7 +11695,7 @@
    "id": "star-wishes",
    "name": "Star Wishes",
    "kind": "live",
-   "category": "asian-festivals",
+   "category": "holidays",
    "about": "Tanabata: paper wishes on bamboo, while two stars meet.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -11663,7 +11703,10 @@
    "tags": [
     "japan",
     "stars",
-    "bamboo"
+    "bamboo",
+    "tanabata",
+    "summer",
+    "night"
    ],
    "needs": 1,
    "colors": [
@@ -11729,7 +11772,7 @@
    "id": "obon-dance",
    "name": "Obon",
    "kind": "live",
-   "category": "asian-festivals",
+   "category": "religious-holidays",
    "about": "A tower, a drum and red lanterns for those who came home.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -11737,7 +11780,9 @@
    "tags": [
     "japan",
     "lanterns",
-    "summer"
+    "summer",
+    "buddhist",
+    "night"
    ],
    "needs": 1,
    "colors": [
@@ -11803,7 +11848,7 @@
    "id": "first-shrine",
    "name": "First Shrine Visit",
    "kind": "live",
-   "category": "asian-festivals",
+   "category": "religious-holidays",
    "about": "Shogatsu: the first sunrise of the year behind Mount Fuji, seen through a shrine gate with a straw rope.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -11811,7 +11856,8 @@
    "tags": [
     "japan",
     "new-year",
-    "sunrise"
+    "sunrise",
+    "shinto"
    ],
    "needs": 1,
    "colors": [
@@ -11897,7 +11943,7 @@
    "id": "dragon-boat",
    "name": "Dragon Boats",
    "kind": "live",
-   "category": "asian-festivals",
+   "category": "holidays",
    "about": "A drum, a dragon and a boat full of paddles.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -11971,7 +12017,7 @@
    "id": "seven-s-table",
    "name": "Seven S Table",
    "kind": "live",
-   "category": "more-faiths",
+   "category": "holidays",
    "about": "Nowruz: seven things on the table for the first day of spring.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -12045,7 +12091,7 @@
    "id": "garden-of-roses",
    "name": "Garden of Roses",
    "kind": "live",
-   "category": "more-faiths",
+   "category": "religious-holidays",
    "about": "Ridv\u00e1n: a garden by the river, full of roses.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -12053,7 +12099,10 @@
    "tags": [
     "bahai",
     "roses",
-    "garden"
+    "garden",
+    "ridvan",
+    "spring",
+    "flowers"
    ],
    "needs": 1,
    "colors": [
@@ -12119,7 +12168,7 @@
    "id": "yazidi-new-year",
    "name": "Yazidi New Year",
    "kind": "live",
-   "category": "more-faiths",
+   "category": "religious-holidays",
    "about": "Colored eggs and red spring flowers by the old temple towers.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -12127,7 +12176,8 @@
    "tags": [
     "yazidi",
     "spring",
-    "eggs"
+    "eggs",
+    "new year"
    ],
    "needs": 1,
    "colors": [
@@ -12193,7 +12243,7 @@
    "id": "feast-of-the-sun",
    "name": "Feast of the Sun",
    "kind": "live",
-   "category": "more-faiths",
+   "category": "religious-holidays",
    "about": "Inti Raymi: the sun of the Andes on the shortest day.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -12201,7 +12251,9 @@
    "tags": [
     "inca",
     "andes",
-    "sun"
+    "sun",
+    "inti raymi",
+    "mountains"
    ],
    "needs": 1,
    "colors": [
@@ -12267,7 +12319,7 @@
    "id": "queen-of-the-sea",
    "name": "Queen of the Sea",
    "kind": "live",
-   "category": "more-faiths",
+   "category": "religious-holidays",
    "about": "White flowers and small blue boats for Iemanj\u00e1.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -12275,7 +12327,9 @@
    "tags": [
     "brazil",
     "candomble",
-    "sea"
+    "sea",
+    "yemanja",
+    "flowers"
    ],
    "needs": 1,
    "colors": [
@@ -12341,7 +12395,7 @@
    "id": "summer-stones",
    "name": "Summer Stones",
    "kind": "live",
-   "category": "more-faiths",
+   "category": "religious-holidays",
    "about": "Litha: the longest day, seen through very old stones.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -12349,7 +12403,9 @@
    "tags": [
     "pagan",
     "solstice",
-    "sunrise"
+    "sunrise",
+    "summer",
+    "midsummer"
    ],
    "needs": 1,
    "colors": [
@@ -12415,7 +12471,7 @@
    "id": "maypole",
    "name": "Maypole",
    "kind": "live",
-   "category": "more-faiths",
+   "category": "religious-holidays",
    "about": "Beltane and May Day: ribbons go in, ribbons come out.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -12423,7 +12479,9 @@
    "tags": [
     "pagan",
     "may",
-    "spring"
+    "spring",
+    "beltane",
+    "flowers"
    ],
    "needs": 1,
    "colors": [
@@ -12489,14 +12547,16 @@
    "id": "drum-circle",
    "name": "Grounation Day",
    "kind": "live",
-   "category": "more-faiths",
+   "category": "religious-holidays",
    "about": "Drums that beat like a heart, all night long.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-25",
    "tags": [
     "rastafari",
-    "drums"
+    "drums",
+    "jamaica",
+    "music"
    ],
    "needs": 1,
    "colors": [
@@ -16998,7 +17058,10 @@
    "tags": [
     "lunar-new-year",
     "dragon",
-    "lanterns"
+    "lanterns",
+    "chinese new year",
+    "spring festival",
+    "tet"
    ],
    "needs": 1,
    "colors": [
@@ -17072,7 +17135,9 @@
    "tags": [
     "halloween",
     "pumpkin",
-    "night"
+    "night",
+    "autumn",
+    "harvest"
    ],
    "needs": 1,
    "colors": [
@@ -17146,7 +17211,10 @@
    "tags": [
     "dia-de-muertos",
     "flowers",
-    "candles"
+    "candles",
+    "day of the dead",
+    "mexico",
+    "lights"
    ],
    "needs": 1,
    "colors": [
@@ -17212,7 +17280,7 @@
    "id": "under-the-tree",
    "name": "Under the Tree",
    "kind": "live",
-   "category": "christian",
+   "category": "holidays",
    "about": "Lights, presents, and a toy train that comes around again and again.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -17220,7 +17288,10 @@
    "tags": [
     "christmas",
     "winter",
-    "train"
+    "train",
+    "christian",
+    "new year",
+    "holidays"
    ],
    "needs": 1,
    "colors": [
@@ -17306,7 +17377,7 @@
    "id": "crescent-nights",
    "name": "Crescent Nights",
    "kind": "live",
-   "category": "muslim",
+   "category": "religious-holidays",
    "about": "Lanterns over an old street on a night of Ramadan.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -17315,7 +17386,9 @@
     "ramadan",
     "eid",
     "lanterns",
-    "moon"
+    "moon",
+    "muslim",
+    "stars"
    ],
    "needs": 1,
    "colors": [
@@ -17401,14 +17474,17 @@
    "id": "eight-lights",
    "name": "Eight Lights",
    "kind": "live",
-   "category": "jewish",
+   "category": "religious-holidays",
    "about": "The last night of Hanukkah: eight candles and the one that lights them.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-24",
    "tags": [
     "hanukkah",
-    "candles"
+    "candles",
+    "jewish",
+    "chanukah",
+    "lights"
    ],
    "needs": 1,
    "colors": [
@@ -17494,7 +17570,7 @@
    "id": "rangoli",
    "name": "Rangoli",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "religious-holidays",
    "about": "Diwali: petals of colored powder at the door, ringed by small lamps.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -17502,7 +17578,12 @@
    "tags": [
     "diwali",
     "lights",
-    "pattern"
+    "pattern",
+    "hindu",
+    "sikh",
+    "jain",
+    "deepavali",
+    "flowers"
    ],
    "needs": 1,
    "colors": [
@@ -17588,7 +17669,7 @@
    "id": "festival-of-colors",
    "name": "Festival of Colors",
    "kind": "live",
-   "category": "indian-faiths",
+   "category": "religious-holidays",
    "about": "Holi: powder flies up, drifts and settles.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -17596,7 +17677,8 @@
    "tags": [
     "holi",
     "color",
-    "spring"
+    "spring",
+    "hindu"
    ],
    "needs": 1,
    "colors": [

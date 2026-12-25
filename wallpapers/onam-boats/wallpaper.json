@@ -2,14 +2,17 @@
   "id": "onam-boats",
   "name": "Onam",
   "kind": "live",
-  "category": "indian-faiths",
+  "category": "holidays",
   "order": 65,
   "about": "Onam: a snake boat on the backwaters, and a carpet of flowers.",
   "added": "2026-12-25",
   "tags": [
     "kerala",
     "harvest",
-    "boats"
+    "boats",
+    "hindu",
+    "flowers",
+    "river"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

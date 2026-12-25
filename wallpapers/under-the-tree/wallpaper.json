@@ -2,14 +2,17 @@
   "id": "under-the-tree",
   "name": "Under the Tree",
   "kind": "live",
-  "category": "christian",
+  "category": "holidays",
   "order": 27,
   "about": "Lights, presents, and a toy train that comes around again and again.",
   "added": "2026-12-24",
   "tags": [
     "christmas",
     "winter",
-    "train"
+    "train",
+    "christian",
+    "new year",
+    "holidays"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

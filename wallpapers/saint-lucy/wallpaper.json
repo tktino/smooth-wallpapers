@@ -2,7 +2,7 @@
   "id": "saint-lucy",
   "name": "Saint Lucy",
   "kind": "live",
-  "category": "christian",
+  "category": "religious-holidays",
   "order": 31,
   "about": "Saint Lucy: a crown of seven candles and saffron buns, on one of the darkest days.",
   "added": "2026-12-25",
@@ -10,7 +10,9 @@
     "christian",
     "candles",
     "winter",
-    "sweden"
+    "sweden",
+    "lights",
+    "advent"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

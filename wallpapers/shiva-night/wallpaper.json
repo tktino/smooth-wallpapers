@@ -2,14 +2,16 @@
   "id": "shiva-night",
   "name": "Night of Shiva",
   "kind": "live",
-  "category": "indian-faiths",
+  "category": "religious-holidays",
   "order": 62,
   "about": "Maha Shivaratri: a trident, a drum, and lamps on the river below the great mountain.",
   "added": "2026-12-25",
   "tags": [
     "hindu",
     "shiva",
-    "mountain"
+    "mountain",
+    "maha shivaratri",
+    "night"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

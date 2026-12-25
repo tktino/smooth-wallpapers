@@ -2,13 +2,16 @@
   "id": "eight-lights",
   "name": "Eight Lights",
   "kind": "live",
-  "category": "jewish",
+  "category": "religious-holidays",
   "order": 43,
   "about": "The last night of Hanukkah: eight candles and the one that lights them.",
   "added": "2026-12-24",
   "tags": [
     "hanukkah",
-    "candles"
+    "candles",
+    "jewish",
+    "chanukah",
+    "lights"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

@@ -2,14 +2,16 @@
   "id": "mountain-in-bloom",
   "name": "Mountain in Bloom",
   "kind": "live",
-  "category": "jewish",
+  "category": "religious-holidays",
   "order": 54,
   "about": "Shavuot: the desert mountain, all in flower.",
   "added": "2026-12-25",
   "tags": [
     "jewish",
     "shavuot",
-    "flowers"
+    "flowers",
+    "spring",
+    "mountains"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

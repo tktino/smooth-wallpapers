@@ -2,14 +2,17 @@
   "id": "vesak-lanterns",
   "name": "Vesak",
   "kind": "live",
-  "category": "asian-festivals",
+  "category": "religious-holidays",
   "order": 71,
   "about": "Paper lanterns and lotus lights by a white stupa, under the full moon of May.",
   "added": "2026-12-25",
   "tags": [
     "buddhist",
     "lanterns",
-    "moon"
+    "moon",
+    "buddha",
+    "lights",
+    "night"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

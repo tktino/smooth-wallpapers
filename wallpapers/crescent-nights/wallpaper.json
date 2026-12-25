@@ -2,7 +2,7 @@
   "id": "crescent-nights",
   "name": "Crescent Nights",
   "kind": "live",
-  "category": "muslim",
+  "category": "religious-holidays",
   "order": 37,
   "about": "Lanterns over an old street on a night of Ramadan.",
   "added": "2026-12-24",
@@ -10,7 +10,9 @@
     "ramadan",
     "eid",
     "lanterns",
-    "moon"
+    "moon",
+    "muslim",
+    "stars"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

@@ -2,14 +2,16 @@
   "id": "summer-stones",
   "name": "Summer Stones",
   "kind": "live",
-  "category": "more-faiths",
+  "category": "religious-holidays",
   "order": 86,
   "about": "Litha: the longest day, seen through very old stones.",
   "added": "2026-12-25",
   "tags": [
     "pagan",
     "solstice",
-    "sunrise"
+    "sunrise",
+    "summer",
+    "midsummer"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers"

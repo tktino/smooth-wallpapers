@@ -2,14 +2,15 @@
   "id": "sukkah-night",
   "name": "Night in the Sukkah",
   "kind": "live",
-  "category": "jewish",
+  "category": "religious-holidays",
   "order": 48,
   "about": "Sukkot: a hut with a roof of branches, fruit and paper chains, and the lulav and etrog on the table.",
   "added": "2026-12-25",
   "tags": [
     "jewish",
     "sukkot",
-    "stars"
+    "stars",
+    "harvest"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

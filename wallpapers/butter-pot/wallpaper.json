@@ -2,14 +2,15 @@
   "id": "butter-pot",
   "name": "Butter Pot",
   "kind": "live",
-  "category": "indian-faiths",
+  "category": "religious-holidays",
   "order": 61,
   "about": "Janmashtami: a flute, a peacock feather and the butter pots, at midnight.",
   "added": "2026-12-25",
   "tags": [
     "hindu",
     "krishna",
-    "flute"
+    "flute",
+    "janmashtami"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

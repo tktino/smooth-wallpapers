@@ -2,14 +2,17 @@
   "id": "garden-of-roses",
   "name": "Garden of Roses",
   "kind": "live",
-  "category": "more-faiths",
+  "category": "religious-holidays",
   "order": 82,
   "about": "Ridván: a garden by the river, full of roses.",
   "added": "2026-12-25",
   "tags": [
     "bahai",
     "roses",
-    "garden"
+    "garden",
+    "ridvan",
+    "spring",
+    "flowers"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers"

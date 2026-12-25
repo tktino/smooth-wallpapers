@@ -19,8 +19,16 @@
     "name": "Cozy magic",
     "about": "Candles, potions and restless books in a school that is in no book"
   },
-{"id": "legends", "name": "Tales of the road", "about": "Old maps, dragons and a warm inn, from stories nobody has told yet"},
-{"id": "digital", "name": "Dreams of a computer", "about": "A small robot, a whale of light and everything else that lives in there"},
+  {
+    "id": "legends",
+    "name": "Tales of the road",
+    "about": "Old maps, dragons and a warm inn, from stories nobody has told yet"
+  },
+  {
+    "id": "digital",
+    "name": "Dreams of a computer",
+    "about": "A small robot, a whale of light and everything else that lives in there"
+  },
   {
     "id": "retro-games",
     "name": "Retro games",
@@ -47,34 +55,9 @@
     "about": "Days that people look forward to, all over the world"
   },
   {
-    "id": "christian",
-    "name": "Christian holidays",
-    "about": "From Advent to Pentecost, in the West and in the East"
-  },
-  {
-    "id": "muslim",
-    "name": "Muslim holidays",
-    "about": "Ramadan, both Eids and other nights to remember"
-  },
-  {
-    "id": "jewish",
-    "name": "Jewish holidays",
-    "about": "A year of candles, bread, books and trees"
-  },
-  {
-    "id": "indian-faiths",
-    "name": "Hindu, Sikh and Jain",
-    "about": "Lamps, colors, drums and rivers"
-  },
-  {
-    "id": "asian-festivals",
-    "name": "Buddhist and East Asian",
-    "about": "Lanterns, wishes and the full moon"
-  },
-  {
-    "id": "more-faiths",
-    "name": "Faiths of the world",
-    "about": "Old and young traditions, each with its own day"
+    "id": "religious-holidays",
+    "name": "Religious holidays",
+    "about": "Days of light, food and quiet from many traditions"
   },
   {
     "id": "sports",

@@ -2,14 +2,17 @@
   "id": "moon-rabbit",
   "name": "Moon Rabbit",
   "kind": "live",
-  "category": "asian-festivals",
+  "category": "holidays",
   "order": 73,
   "about": "Mooncakes, lanterns and the rabbit in the moon, for Mid-Autumn.",
   "added": "2026-12-25",
   "tags": [
     "mid-autumn",
     "moon",
-    "lanterns"
+    "lanterns",
+    "harvest",
+    "autumn",
+    "night"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers"

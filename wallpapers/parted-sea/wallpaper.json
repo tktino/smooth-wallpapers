@@ -2,14 +2,15 @@
   "id": "parted-sea",
   "name": "The Parted Sea",
   "kind": "live",
-  "category": "jewish",
+  "category": "religious-holidays",
   "order": 52,
   "about": "Passover: the sea opens, and a dry road goes through.",
   "added": "2026-12-25",
   "tags": [
     "jewish",
     "passover",
-    "sea"
+    "sea",
+    "pesach"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

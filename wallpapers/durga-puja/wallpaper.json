@@ -2,7 +2,7 @@
   "id": "durga-puja",
   "name": "Durga Puja",
   "kind": "live",
-  "category": "indian-faiths",
+  "category": "religious-holidays",
   "order": 60,
   "about": "Drums, incense and lamps in the courtyard: the goddess comes home.",
   "added": "2026-12-25",
@@ -10,7 +10,8 @@
     "hindu",
     "durga",
     "navratri",
-    "drums"
+    "drums",
+    "dussehra"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

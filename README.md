@@ -143,16 +143,17 @@ Streets, rooftops and lights from around the world.
 
 Days that people look forward to, all over the world.
 
-| **Seven Candles** | **2027** | **Dragon Parade** | **Pumpkin Hill** |
+| **Seven Candles** | **Onam** | **Moon Rabbit** | **Star Wishes** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/seven-candles/preview/motion.webp" width="200" alt="Seven Candles"> | <img src="wallpapers/2027/preview/motion.webp" width="200" alt="2027"> | <img src="wallpapers/dragon-parade/preview/motion.webp" width="200" alt="Dragon Parade"> | <img src="wallpapers/pumpkin-hill/preview/motion.webp" width="200" alt="Pumpkin Hill"> |
-| Kwanzaa: one more candle every night. | The old year drops out, the new one falls into place. Pixel numbers and fireworks over a smooth night. | A dragon dances past the moon for the Lunar New Year. | Three grins, a few bats, and a ghost who is a little shy. |
+| <img src="wallpapers/seven-candles/preview/motion.webp" width="200" alt="Seven Candles"> | <img src="wallpapers/onam-boats/preview/motion.webp" width="200" alt="Onam"> | <img src="wallpapers/moon-rabbit/preview/motion.webp" width="200" alt="Moon Rabbit"> | <img src="wallpapers/star-wishes/preview/motion.webp" width="200" alt="Star Wishes"> |
+| Kwanzaa: one more candle every night. | Onam: a snake boat on the backwaters, and a carpet of flowers. | Mooncakes, lanterns and the rabbit in the moon, for Mid-Autumn. | Tanabata: paper wishes on bamboo, while two stars meet. |
+|  | <img src="wallpapers/onam-boats/preview/thumb-night.webp" width="100" alt="Onam, night"> |  |  |
 
-[See all 5](gallery/holidays.md)
+[See all 11](gallery/holidays.md)
 
-### Christian holidays
+### Religious holidays
 
-From Advent to Pentecost, in the West and in the East.
+Days of light, food and quiet from many traditions.
 
 | **Easter Morning** | **Advent Wreath** | **Three Kings** | **Saint Lucy** |
 | :---: | :---: | :---: | :---: |
@@ -160,66 +161,7 @@ From Advent to Pentecost, in the West and in the East.
 | White lilies, painted eggs and a village church in the first sun of Easter. | Four candles, three violet and one rose, one for each Sunday. | Epiphany: three crowned riders cross the desert on camels, after the star over Bethlehem. | Saint Lucy: a crown of seven candles and saffron buns, on one of the darkest days. |
 | <img src="wallpapers/easter-morning/preview/thumb-night.webp" width="100" alt="Easter Morning, night"> | <img src="wallpapers/advent-wreath/preview/thumb-day.webp" width="100" alt="Advent Wreath, day"> |  | <img src="wallpapers/saint-lucy/preview/thumb-day.webp" width="100" alt="Saint Lucy, day"> |
 
-[See all 10](gallery/christian.md)
-
-### Muslim holidays
-
-Ramadan, both Eids and other nights to remember.
-
-| **Eid Morning** | **Around the Kaaba** | **Mawlid Lights** | **Night of Power** |
-| :---: | :---: | :---: | :---: |
-| <img src="wallpapers/eid-morning/preview/motion.webp" width="200" alt="Eid Morning"> | <img src="wallpapers/around-the-kaaba/preview/motion.webp" width="200" alt="Around the Kaaba"> | <img src="wallpapers/mawlid-lights/preview/motion.webp" width="200" alt="Mawlid Lights"> | <img src="wallpapers/night-of-power/preview/motion.webp" width="200" alt="Night of Power"> |
-| Coffee, dates and sweets on the first morning after the fast, for Eid al-Fitr. | Pilgrims walk around the Kaaba, at the time of Hajj and Eid al-Adha. | Strings of light above the Green Dome in Medina. | Laylat al-Qadr: the Quran lies open, and light comes down until dawn. |
-| <img src="wallpapers/eid-morning/preview/thumb-night.webp" width="100" alt="Eid Morning, night"> | <img src="wallpapers/around-the-kaaba/preview/thumb-day.webp" width="100" alt="Around the Kaaba, day"> | <img src="wallpapers/mawlid-lights/preview/thumb-day.webp" width="100" alt="Mawlid Lights, day"> |  |
-
-[See all 6](gallery/muslim.md)
-
-### Jewish holidays
-
-A year of candles, bread, books and trees.
-
-| **Friday Candles** | **Honey New Year** | **Seder Night** | **Yom Kippur** |
-| :---: | :---: | :---: | :---: |
-| <img src="wallpapers/friday-candles/preview/motion.webp" width="200" alt="Friday Candles"> | <img src="wallpapers/honey-new-year/preview/motion.webp" width="200" alt="Honey New Year"> | <img src="wallpapers/seder-night/preview/motion.webp" width="200" alt="Seder Night"> | <img src="wallpapers/yom-kippur/preview/motion.webp" width="200" alt="Yom Kippur"> |
-| Shabbat: two candles, warm bread, and a street that goes quiet. | Rosh Hashanah: apples, honey and a shofar for a sweet year. | Passover: the seder plate with its six foods, matzah, wine, and the large cup for Elijah. | Neilah: the ark stands open, all in white, until the last light. |
-| <img src="wallpapers/friday-candles/preview/thumb-day.webp" width="100" alt="Friday Candles, day"> | <img src="wallpapers/honey-new-year/preview/thumb-night.webp" width="100" alt="Honey New Year, night"> |  | <img src="wallpapers/yom-kippur/preview/thumb-day.webp" width="100" alt="Yom Kippur, day"> |
-
-[See all 12](gallery/jewish.md)
-
-### Hindu, Sikh and Jain
-
-Lamps, colors, drums and rivers.
-
-| **Golden Temple** | **Marble and Lotus** | **Ganesh Chaturthi** | **Durga Puja** |
-| :---: | :---: | :---: | :---: |
-| <img src="wallpapers/golden-temple/preview/motion.webp" width="200" alt="Golden Temple"> | <img src="wallpapers/marble-lotus/preview/motion.webp" width="200" alt="Marble and Lotus"> | <img src="wallpapers/ganesh-chaturthi/preview/motion.webp" width="200" alt="Ganesh Chaturthi"> | <img src="wallpapers/durga-puja/preview/motion.webp" width="200" alt="Durga Puja"> |
-| Gurpurab: the Golden Temple and its lights, twice, in still water. | A white Jain temple with carved towers mirrored in a lotus pond, for Paryushan and Mahavir Jayanti. | Ganesha under marigolds, with modak, red hibiscus and fresh grass. | Drums, incense and lamps in the courtyard: the goddess comes home. |
-|  | <img src="wallpapers/marble-lotus/preview/thumb-night.webp" width="100" alt="Marble and Lotus, night"> | <img src="wallpapers/ganesh-chaturthi/preview/thumb-day.webp" width="100" alt="Ganesh Chaturthi, day"> | <img src="wallpapers/durga-puja/preview/thumb-day.webp" width="100" alt="Durga Puja, day"> |
-
-[See all 16](gallery/indian-faiths.md)
-
-### Buddhist and East Asian
-
-Lanterns, wishes and the full moon.
-
-| **Vesak** | **Bodhi Tree** | **Moon Rabbit** | **Prayer Flags** |
-| :---: | :---: | :---: | :---: |
-| <img src="wallpapers/vesak-lanterns/preview/motion.webp" width="200" alt="Vesak"> | <img src="wallpapers/bodhi-tree/preview/motion.webp" width="200" alt="Bodhi Tree"> | <img src="wallpapers/moon-rabbit/preview/motion.webp" width="200" alt="Moon Rabbit"> | <img src="wallpapers/prayer-flags/preview/motion.webp" width="200" alt="Prayer Flags"> |
-| Paper lanterns and lotus lights by a white stupa, under the full moon of May. | Bodhi Day: the great fig tree at dawn, rows of lamps and the morning star. | Mooncakes, lanterns and the rabbit in the moon, for Mid-Autumn. | Losar: strings of five colors in the wind around a great stupa in Kathmandu. |
-| <img src="wallpapers/vesak-lanterns/preview/thumb-day.webp" width="100" alt="Vesak, day"> | <img src="wallpapers/bodhi-tree/preview/thumb-day.webp" width="100" alt="Bodhi Tree, day"> |  | <img src="wallpapers/prayer-flags/preview/thumb-night.webp" width="100" alt="Prayer Flags, night"> |
-
-[See all 10](gallery/asian-festivals.md)
-
-### Faiths of the world
-
-Old and young traditions, each with its own day.
-
-| **Seven S Table** | **Garden of Roses** | **Yazidi New Year** | **Feast of the Sun** |
-| :---: | :---: | :---: | :---: |
-| <img src="wallpapers/seven-s-table/preview/motion.webp" width="200" alt="Seven S Table"> | <img src="wallpapers/garden-of-roses/preview/motion.webp" width="200" alt="Garden of Roses"> | <img src="wallpapers/yazidi-new-year/preview/motion.webp" width="200" alt="Yazidi New Year"> | <img src="wallpapers/feast-of-the-sun/preview/motion.webp" width="200" alt="Feast of the Sun"> |
-| Nowruz: seven things on the table for the first day of spring. | Ridván: a garden by the river, full of roses. | Colored eggs and red spring flowers by the old temple towers. | Inti Raymi: the sun of the Andes on the shortest day. |
-
-[See all 8](gallery/more-faiths.md)
+[See all 56](gallery/religious-holidays.md)
 
 ### Sports
 
@@ -335,6 +277,8 @@ It comes in three kinds:
 ## Categories
 
 The gallery is sorted into categories, and the launcher shows them in the same order as this page. Each has a page of its own in [`gallery/`](gallery). They are listed in [`categories.json`](categories.json), and every wallpaper names the one it belongs to.
+
+No category is named after a religion. All of those days share one shelf, Religious holidays, and are found by their `tags`: the tradition, the name of the day in its common spellings, and what is in the picture. A picture that suits more than one occasion carries the words of each, so one lantern or one row of candles can serve many days.
 
 ## Quick grabs and hi-fi
 

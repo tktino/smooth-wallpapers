@@ -2,14 +2,15 @@
   "id": "ten-heads",
   "name": "Dussehra",
   "kind": "live",
-  "category": "indian-faiths",
+  "category": "religious-holidays",
   "order": 67,
   "about": "Dussehra: one burning arrow, and the paper giant with ten heads.",
   "added": "2026-12-25",
   "tags": [
     "hindu",
     "ramayana",
-    "night"
+    "night",
+    "vijayadashami"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

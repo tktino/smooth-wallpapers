@@ -2,14 +2,16 @@
   "id": "feast-of-the-sun",
   "name": "Feast of the Sun",
   "kind": "live",
-  "category": "more-faiths",
+  "category": "religious-holidays",
   "order": 84,
   "about": "Inti Raymi: the sun of the Andes on the shortest day.",
   "added": "2026-12-25",
   "tags": [
     "inca",
     "andes",
-    "sun"
+    "sun",
+    "inti raymi",
+    "mountains"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers"

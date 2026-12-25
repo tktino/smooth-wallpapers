@@ -2,14 +2,19 @@
   "id": "rangoli",
   "name": "Rangoli",
   "kind": "live",
-  "category": "indian-faiths",
+  "category": "religious-holidays",
   "order": 55,
   "about": "Diwali: petals of colored powder at the door, ringed by small lamps.",
   "added": "2026-12-24",
   "tags": [
     "diwali",
     "lights",
-    "pattern"
+    "pattern",
+    "hindu",
+    "sikh",
+    "jain",
+    "deepavali",
+    "flowers"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

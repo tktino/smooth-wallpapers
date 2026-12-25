@@ -2,13 +2,14 @@
   "id": "palm-sunday",
   "name": "Palm Sunday",
   "kind": "live",
-  "category": "christian",
+  "category": "religious-holidays",
   "order": 32,
   "about": "Green palm branches on the road, and the city gate stands open.",
   "added": "2026-12-25",
   "tags": [
     "christian",
-    "palms"
+    "palms",
+    "easter"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

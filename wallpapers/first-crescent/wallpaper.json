@@ -2,7 +2,7 @@
   "id": "first-crescent",
   "name": "First Crescent",
   "kind": "live",
-  "category": "muslim",
+  "category": "religious-holidays",
   "order": 42,
   "about": "The first thin moon of the Islamic new year, over the road to the oasis.",
   "added": "2026-12-25",
@@ -10,7 +10,10 @@
     "muslim",
     "new-year",
     "moon",
-    "desert"
+    "desert",
+    "ramadan",
+    "eid",
+    "night"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

@@ -2,14 +2,15 @@
   "id": "timkat",
   "name": "Timkat",
   "kind": "live",
-  "category": "christian",
+  "category": "religious-holidays",
   "order": 36,
   "about": "Gold-fringed umbrellas and tall crosses by the stone bath, for the Ethiopian Epiphany.",
   "added": "2026-12-25",
   "tags": [
     "christian",
     "ethiopia",
-    "water"
+    "water",
+    "epiphany"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

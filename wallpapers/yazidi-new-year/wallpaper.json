@@ -2,14 +2,15 @@
   "id": "yazidi-new-year",
   "name": "Yazidi New Year",
   "kind": "live",
-  "category": "more-faiths",
+  "category": "religious-holidays",
   "order": 83,
   "about": "Colored eggs and red spring flowers by the old temple towers.",
   "added": "2026-12-25",
   "tags": [
     "yazidi",
     "spring",
-    "eggs"
+    "eggs",
+    "new year"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers"

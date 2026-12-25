@@ -2,7 +2,7 @@
   "id": "eid-morning",
   "name": "Eid Morning",
   "kind": "live",
-  "category": "muslim",
+  "category": "religious-holidays",
   "order": 38,
   "about": "Coffee, dates and sweets on the first morning after the fast, for Eid al-Fitr.",
   "added": "2026-12-25",
@@ -10,7 +10,9 @@
     "muslim",
     "eid",
     "coffee",
-    "mosque"
+    "mosque",
+    "ramadan",
+    "lights"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

@@ -2,14 +2,16 @@
   "id": "songkran-splash",
   "name": "Songkran",
   "kind": "live",
-  "category": "asian-festivals",
+  "category": "religious-holidays",
   "order": 76,
   "about": "An elephant, a lot of water and the hottest days of the year.",
   "added": "2026-12-25",
   "tags": [
     "thailand",
     "water",
-    "elephant"
+    "elephant",
+    "buddhist",
+    "new year"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers"

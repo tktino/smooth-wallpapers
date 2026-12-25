@@ -2,7 +2,7 @@
   "id": "wheat-drums",
   "name": "Vaisakhi",
   "kind": "live",
-  "category": "indian-faiths",
+  "category": "religious-holidays",
   "order": 69,
   "about": "Vaisakhi: a drum beside the golden wheat.",
   "added": "2026-12-25",
@@ -11,7 +11,9 @@
     "hindu",
     "harvest",
     "punjab",
-    "drums"
+    "drums",
+    "baisakhi",
+    "spring"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

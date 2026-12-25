@@ -2,14 +2,15 @@
   "id": "friday-candles",
   "name": "Friday Candles",
   "kind": "live",
-  "category": "jewish",
+  "category": "religious-holidays",
   "order": 44,
   "about": "Shabbat: two candles, warm bread, and a street that goes quiet.",
   "added": "2026-12-25",
   "tags": [
     "jewish",
     "shabbat",
-    "candles"
+    "candles",
+    "lights"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

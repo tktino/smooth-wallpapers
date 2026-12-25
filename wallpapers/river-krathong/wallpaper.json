@@ -2,14 +2,17 @@
   "id": "river-krathong",
   "name": "Loy Krathong",
   "kind": "live",
-  "category": "asian-festivals",
+  "category": "religious-holidays",
   "order": 75,
   "about": "Lights on the river, lights in the sky.",
   "added": "2026-12-25",
   "tags": [
     "thailand",
     "lanterns",
-    "river"
+    "river",
+    "buddhist",
+    "candles",
+    "moon"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

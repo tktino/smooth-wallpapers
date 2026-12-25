@@ -2,14 +2,16 @@
   "id": "mawlid-lights",
   "name": "Mawlid Lights",
   "kind": "live",
-  "category": "muslim",
+  "category": "religious-holidays",
   "order": 40,
   "about": "Strings of light above the Green Dome in Medina.",
   "added": "2026-12-25",
   "tags": [
     "muslim",
     "mawlid",
-    "lights"
+    "lights",
+    "lanterns",
+    "night"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

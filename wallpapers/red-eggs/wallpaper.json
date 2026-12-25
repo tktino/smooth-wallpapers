@@ -2,7 +2,7 @@
   "id": "red-eggs",
   "name": "Red Eggs",
   "kind": "live",
-  "category": "christian",
+  "category": "religious-holidays",
   "order": 35,
   "about": "Orthodox Easter night: red eggs, kulich and candles below golden domes.",
   "added": "2026-12-25",
@@ -10,7 +10,8 @@
     "christian",
     "orthodox",
     "easter",
-    "candles"
+    "candles",
+    "spring"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

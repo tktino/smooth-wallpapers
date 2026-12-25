@@ -2,14 +2,18 @@
   "id": "kite-sky",
   "name": "Kite Sky",
   "kind": "live",
-  "category": "indian-faiths",
+  "category": "religious-holidays",
   "order": 63,
   "about": "Makar Sankranti: a whole city flies its kites from the roofs.",
   "added": "2026-12-25",
   "tags": [
     "hindu",
     "kites",
-    "sky"
+    "sky",
+    "makar sankranti",
+    "uttarayan",
+    "basant",
+    "spring"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

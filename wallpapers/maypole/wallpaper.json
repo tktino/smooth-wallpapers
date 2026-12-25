@@ -2,14 +2,16 @@
   "id": "maypole",
   "name": "Maypole",
   "kind": "live",
-  "category": "more-faiths",
+  "category": "religious-holidays",
   "order": 87,
   "about": "Beltane and May Day: ribbons go in, ribbons come out.",
   "added": "2026-12-25",
   "tags": [
     "pagan",
     "may",
-    "spring"
+    "spring",
+    "beltane",
+    "flowers"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers"

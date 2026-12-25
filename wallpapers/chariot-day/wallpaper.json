@@ -2,14 +2,15 @@
   "id": "chariot-day",
   "name": "Chariot Day",
   "kind": "live",
-  "category": "indian-faiths",
+  "category": "religious-holidays",
   "order": 70,
   "about": "Rath Yatra: three great chariots stand ready on the wide road.",
   "added": "2026-12-25",
   "tags": [
     "hindu",
     "jagannath",
-    "puri"
+    "puri",
+    "rath yatra"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

@@ -2,7 +2,7 @@
   "id": "golden-temple",
   "name": "Golden Temple",
   "kind": "live",
-  "category": "indian-faiths",
+  "category": "religious-holidays",
   "order": 57,
   "about": "Gurpurab: the Golden Temple and its lights, twice, in still water.",
   "added": "2026-12-25",
@@ -10,7 +10,9 @@
     "sikh",
     "gurpurab",
     "amritsar",
-    "lights"
+    "lights",
+    "vaisakhi",
+    "night"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers"

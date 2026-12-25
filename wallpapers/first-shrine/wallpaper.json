@@ -2,14 +2,15 @@
   "id": "first-shrine",
   "name": "First Shrine Visit",
   "kind": "live",
-  "category": "asian-festivals",
+  "category": "religious-holidays",
   "order": 79,
   "about": "Shogatsu: the first sunrise of the year behind Mount Fuji, seen through a shrine gate with a straw rope.",
   "added": "2026-12-25",
   "tags": [
     "japan",
     "new-year",
-    "sunrise"
+    "sunrise",
+    "shinto"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

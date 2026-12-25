@@ -2,7 +2,7 @@
   "id": "around-the-kaaba",
   "name": "Around the Kaaba",
   "kind": "live",
-  "category": "muslim",
+  "category": "religious-holidays",
   "order": 39,
   "about": "Pilgrims walk around the Kaaba, at the time of Hajj and Eid al-Adha.",
   "added": "2026-12-25",
@@ -10,7 +10,8 @@
     "muslim",
     "hajj",
     "eid",
-    "mecca"
+    "mecca",
+    "makkah"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

@@ -2,7 +2,7 @@
   "id": "three-kings",
   "name": "Three Kings",
   "kind": "live",
-  "category": "christian",
+  "category": "religious-holidays",
   "order": 30,
   "about": "Epiphany: three crowned riders cross the desert on camels, after the star over Bethlehem.",
   "added": "2026-12-25",
@@ -10,7 +10,9 @@
     "christian",
     "epiphany",
     "star",
-    "desert"
+    "desert",
+    "christmas",
+    "night"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",

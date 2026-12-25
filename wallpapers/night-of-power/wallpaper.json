@@ -2,14 +2,16 @@
   "id": "night-of-power",
   "name": "Night of Power",
   "kind": "live",
-  "category": "muslim",
+  "category": "religious-holidays",
   "order": 41,
   "about": "Laylat al-Qadr: the Quran lies open, and light comes down until dawn.",
   "added": "2026-12-25",
   "tags": [
     "muslim",
     "ramadan",
-    "stars"
+    "stars",
+    "laylat al-qadr",
+    "night"
   ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",
