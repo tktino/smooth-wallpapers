@@ -240,8 +240,111 @@ def bigger(l, k=1.5):
     return l
 
 
+def slim(layers, most=60, margin=6):
+    """The same picture in less room: dots that something solid always covers are left out, and a sprite with much empty ground becomes several tight ones."""
+    plain = lambda l: l["kind"] == "pixels" and not l.get("tile") and l.get("at") == [0, 0] and l.get("hold") == [0, 0] and not any(m["what"] in ("scale", "turn") for m in l.get("moves", []))
+    fixed = lambda l: plain(l) and not l.get("moves")
+    cells = lambda l: np.array([list(r.ljust(max(map(len, l["rows"])), ".")) for r in l["rows"]])
+    work = [[l, cells(l), 0, 0] if plain(l) else [l, None, 0, 0] for l in layers]
+    for i, (l, a, _, _) in enumerate(work):
+        if a is None:
+            continue
+        a[~np.isin(a, list(l["colors"]))] = "."
+        if not fixed(l):
+            continue
+        c, hidden = l["cell"], np.zeros(a.shape, bool)
+        for m, b, _, _ in work[i + 1:]:
+            if b is None or not fixed(m) or m["cell"] != c or m.get("alpha", 1) not in (None, 1, 1.0):
+                continue
+            u, v = (m["off"][0] - l["off"][0]) / c, (m["off"][1] - l["off"][1]) / c
+            if abs(u - round(u)) > 1e-3 or abs(v - round(v)) > 1e-3:
+                continue
+            on = np.pad(np.isin(b, [k for k, x in m["colors"].items() if len(x) == 7]), 1)
+            for _ in range(margin):                               # a tilt may shift layers a little, so never right up to the edge
+                on = on & np.roll(on, 1, 0) & np.roll(on, -1, 0) & np.roll(on, 1, 1) & np.roll(on, -1, 1)
+            on, u, v = on[1:-1, 1:-1], round(u), round(v)
+            y0, y1, x0, x1 = max(0, v), min(a.shape[0], v + b.shape[0]), max(0, u), min(a.shape[1], u + b.shape[1])
+            if y1 > y0 and x1 > x0:
+                hidden[y0:y1, x0:x1] |= on[y0 - v:y1 - v, x0 - u:x1 - u]
+        a[hidden] = "."
+
+    # Sprites that stand still, with nothing that moves between them, become one.
+    letters = [chr(c) for c in [*range(48, 58), *range(65, 91), *range(97, 123), *range(161, 383)] if c != 173]
+    solid = lambda l: fixed(l) and l.get("alpha", 1) in (None, 1, 1.0) and all(len(x) == 7 for x in l["colors"].values())
+    j = 0
+    while j < len(work):
+        l, b = work[j][:2]
+        for i in range(j - 1, -1, -1) if b is not None and solid(l) else ():
+            m, a = work[i][:2]
+            if a is None or not solid(m) or m["cell"] != l["cell"]:
+                break
+            c = m["cell"]
+            u, v = (l["off"][0] - m["off"][0]) / c, (l["off"][1] - m["off"][1]) / c
+            if abs(u - round(u)) > 1e-3 or abs(v - round(v)) > 1e-3:
+                break
+            u, v = round(u), round(v)
+            x0, y0, x1, y1 = min(0, u), min(0, v), max(a.shape[1], u + b.shape[1]), max(a.shape[0], v + b.shape[0])
+            colors = sorted({m["colors"][k] for k in np.unique(a) if k != "."} | {l["colors"][k] for k in np.unique(b) if k != "."})
+            if x1 - x0 <= 256 and y1 - y0 <= 256 and len(colors) <= len(letters):
+                of, both = dict(zip(colors, letters)), np.full((y1 - y0, x1 - x0), ".")
+                for q, pic, x, y in ((m, a, -x0, -y0), (l, b, u - x0, v - y0)):
+                    part = both[y:y + pic.shape[0], x:x + pic.shape[1]]
+                    for k in np.unique(pic):
+                        if k != ".":
+                            part[pic == k] = of[q["colors"][k]]
+                work[i] = [{**m, "colors": {k: c_ for c_, k in of.items()}, "off": [m["off"][0] + x0 * c, m["off"][1] + y0 * c]}, both, 0, 0]
+                del work[j]
+                j -= 1
+                break
+            if u < a.shape[1] and u + b.shape[1] > 0 and v < a.shape[0] and v + b.shape[0] > 0:
+                break                                             # they overlap, so the order matters
+        j += 1
+
+    def tight(a, x, y):
+        on = a != "."
+        if not on.any():
+            return None
+        r, q = np.flatnonzero(on.any(1)), np.flatnonzero(on.any(0))
+        return a[r[0]:r[-1] + 1, q[0]:q[-1] + 1], x + int(q[0]), y + int(r[0])
+
+    def best(l, a):
+        """The cut that saves the most, in bytes."""
+        extra = len(json.dumps({k: v for k, v in l.items() if k != "rows"}, separators=(",", ":"))) + 14
+        size = lambda b: 0 if b is None else b[0].shape[0] * (b[0].shape[1] + 3)
+        whole, top = size((a, 0, 0)), (0, None)
+        for axis in (0, 1):
+            for k in range(1, a.shape[axis]):
+                two = (a[:k], a[k:]) if axis == 0 else (a[:, :k], a[:, k:])
+                gain = whole - size(tight(two[0], 0, 0)) - size(tight(two[1], 0, 0)) - extra
+                if gain > top[0]:
+                    top = gain, (axis, k)
+        return top
+    out = []
+    for l, a, _, _ in work:
+        t_ = None if a is None else tight(a, 0, 0)
+        if a is None:
+            out.append([l, None, 0, 0, (0, None)])
+        elif t_:
+            out.append([l, *t_, best(l, t_[0])])
+    while len(out) < most:
+        i = max(range(len(out)), key=lambda i: out[i][4][0])
+        l, a, x, y, (gain, cut) = out[i]
+        if gain < 100:
+            break
+        axis, k = cut
+        two = (tight(a[:k], x, y), tight(a[k:], x, y + k)) if axis == 0 else (tight(a[:, :k], x, y), tight(a[:, k:], x + k, y))
+        out[i:i + 1] = [[l, *b, best(l, b[0])] for b in two if b]
+    done = []
+    for l, a, x, y, _ in out:
+        if a is not None:
+            used = set(a.ravel())
+            l = {**l, "rows": ["".join(r) for r in a], "colors": {k: v for k, v in l["colors"].items() if k in used}, "off": [round(l["off"][0] + x * l["cell"], 2), round(l["off"][1] + y * l["cell"], 2)]}
+        done.append(spell(l))
+    return done
+
+
 def save(d, state, part, layers, colors=("#808080", "#808080")):
-    o = {"format": 1, "loop": LOOP, "fps": 30, "clock": 1.0, "still": 3.55, "ground": {"colors": list(colors), "at": [0, 1]}, "layers": [spell(bigger({k: v for k, v in l.items() if k[0] != "_"})) for l in layers]}
+    o = {"format": 1, "loop": LOOP, "fps": 30, "clock": 1.0, "still": 3.55, "ground": {"colors": list(colors), "at": [0, 1]}, "layers": slim([bigger({k: v for k, v in l.items() if k[0] != "_"}) for l in layers])}
     (d / "scenes").mkdir(exist_ok=True)
     text = json.dumps(o, separators=(",", ":")) + "\n"
     (d / "scenes" / f"{state}-{part}.json").write_text(text)
@@ -300,6 +403,10 @@ if __name__ == "__main__":
     about = json.loads((root / "looks" / "about.json").read_text())
     files = [root / "looks" / a["id"] / "scenes" / f"{s}-{p}.json" for a in about for s in STATES for p in PARTS]
     wrong = [f"missing: {f.relative_to(root)}" for f in files if not f.exists()]
+    for a in about:
+        room = sum(f.stat().st_size for f in files if f.exists() and f.parent.parent.name == a["id"])
+        if room > 4_000_000:
+            wrong.append(f"{a['id']}: {room / 1e6:.2f} MB, 4 at most: the launcher fetches a look whole")
     print(*[f"WRONG {w}" for w in wrong], sep="\n", end="\n" * bool(wrong))
     with ProcessPoolExecutor(max(2, (os.cpu_count() or 4) - 2)) as pool:
         for name, w in pool.map(check, [f for f in files if f.exists()]):
@@ -309,7 +416,15 @@ if __name__ == "__main__":
     if wrong:
         sys.exit(1)
     entry = lambda f: {"path": str(f.relative_to(root)), "bytes": f.stat().st_size, "sha256": hashlib.sha256(f.read_bytes()).hexdigest()}
+    from smooth_live import Live
     for a in about:
+        look = root / "looks" / a["id"]
+        o = json.loads((look / "scenes" / "fair-day.json").read_text())
+        im = Live(o).draw(1080, 720, o["still"]).convert("RGB").resize((360, 240), Image.LANCZOS)
+        if not (look / "preview.webp").exists() or np.abs(np.asarray(Image.open(look / "preview.webp").convert("RGB"), float) - np.asarray(im, float)).mean() > 4:
+            im.save(look / "preview.webp", "WEBP", quality=88, method=6)
+        a["preview"] = entry(look / "preview.webp")
+        a["bytes"] = sum(f.stat().st_size for f in files if f.parent.parent.name == a["id"])
         a["scenes"] = [{"state": s, "part": p, "live": entry(root / "looks" / a["id"] / "scenes" / f"{s}-{p}.json")} for s in STATES for p in PARTS]
     (root / "looks" / "looks.json").write_text(json.dumps({"format": 1, "looks": about}, indent=1) + "\n")
     print(f"{len(about)} looks, {len(files)} scenes, all fine")

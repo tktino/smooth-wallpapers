@@ -5,14 +5,20 @@
    "id": "cat-window",
    "name": "Socks and Tiny",
    "about": "Two cats at the window. What they do says what it is like outside.",
+   "preview": {
+    "path": "looks/cat-window/preview.webp",
+    "bytes": 19854,
+    "sha256": "eeffbe20fd3ebd70858697df1178eff32e72cbebcc70d56f79808ec7a7d94cfa"
+   },
+   "bytes": 3876862,
    "scenes": [
     {
      "state": "clear",
      "part": "day",
      "live": {
       "path": "looks/cat-window/scenes/clear-day.json",
-      "bytes": 94057,
-      "sha256": "8bded774cacf97eaf9193873ad06dcb9edf5560144ca8ae0ef72aef79a11d375"
+      "bytes": 43924,
+      "sha256": "986e473e68d512b433e372e5f7d48d4aad2296eb16afa9b844b5c7da34085042"
      }
     },
     {
@@ -20,8 +26,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/cat-window/scenes/clear-dusk.json",
-      "bytes": 94365,
-      "sha256": "927bcaf6a4dc808938f96d2124c75771de7dfd4aa2f6118d33d16afbba20220a"
+      "bytes": 45808,
+      "sha256": "8a9651f6e9c85ad76f7468470168a2a8f60c7ccb5c182c4876fda872a830d867"
      }
     },
     {
@@ -29,8 +35,8 @@
      "part": "night",
      "live": {
       "path": "looks/cat-window/scenes/clear-night.json",
-      "bytes": 91780,
-      "sha256": "c41dd35d216f5d1e4d167a69df6f1f97e853e936e7625136ec0f3b59a1433512"
+      "bytes": 44530,
+      "sha256": "82bd3d37cab334e18506a7406f71585e18b13d20d407c73d5de41058dc8f280b"
      }
     },
     {
@@ -38,8 +44,8 @@
      "part": "day",
      "live": {
       "path": "looks/cat-window/scenes/fair-day.json",
-      "bytes": 103029,
-      "sha256": "739ece19dac62c2f1f0d0af178dc21693023ee3c1af36727234e7c8f2b8df0a9"
+      "bytes": 73019,
+      "sha256": "3eaa6066ca98ca7305900d817a6104233d4b0a02558a0e943775415b35f46a0c"
      }
     },
     {
@@ -47,8 +53,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/cat-window/scenes/fair-dusk.json",
-      "bytes": 103561,
-      "sha256": "36f7b748153f8813f6e262a72b0d2d2f752dc4fe0ad6449a71cf569145da8f79"
+      "bytes": 75643,
+      "sha256": "8b14338efd82fb891b16f0b51b1794e398f695bc0378b31b22e88ba9a1fdc45a"
      }
     },
     {
@@ -56,8 +62,8 @@
      "part": "night",
      "live": {
       "path": "looks/cat-window/scenes/fair-night.json",
-      "bytes": 97652,
-      "sha256": "103746464d2011c64e689cd4549732e156b800f1afbed7987541e4c5f5d09cf3"
+      "bytes": 76738,
+      "sha256": "d85f951322ad1c58c1eda4bbb36c744c209d89bd0b66cbb47e4f41edc676594b"
      }
     },
     {
@@ -65,8 +71,8 @@
      "part": "day",
      "live": {
       "path": "looks/cat-window/scenes/partly-day.json",
-      "bytes": 106507,
-      "sha256": "3bc5865926422879582737f1d1276b58114bd92955b0ee8ed40983aba4bbf90f"
+      "bytes": 78689,
+      "sha256": "e7b9241a90445f774f6d281496e64c957a2d67d6262ee7ee0ffff9b0dec20565"
      }
     },
     {
@@ -74,8 +80,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/cat-window/scenes/partly-dusk.json",
-      "bytes": 106927,
-      "sha256": "4b5a1ca1320e962463d5d27f5656b8c0fabbe9a329c9a1563aa25784b64a5ef5"
+      "bytes": 80551,
+      "sha256": "5f325ac8655d07fe326c2c32d114c132d5e8cc80a7d8955ffaadfeec159c57ec"
      }
     },
     {
@@ -83,8 +89,8 @@
      "part": "night",
      "live": {
       "path": "looks/cat-window/scenes/partly-night.json",
-      "bytes": 103658,
-      "sha256": "a934cc4862edd24789b6a052cf1e4316f4013e0cb76e04ee975d6415db940e10"
+      "bytes": 81350,
+      "sha256": "144c65a85571c3ff60b7aadc97740539c8f35d35ea30ff7cda8a00f2458baf0e"
      }
     },
     {
@@ -92,8 +98,8 @@
      "part": "day",
      "live": {
       "path": "looks/cat-window/scenes/cloudy-day.json",
-      "bytes": 105022,
-      "sha256": "153557d0d9d0fb0098fb547d0680e2990b7367c805c857301238cb611188254c"
+      "bytes": 77414,
+      "sha256": "f46f26203558a3cac7fb7ada3c6234f19615ab23aa707a1d7156e0b46f621ee5"
      }
     },
     {
@@ -101,8 +107,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/cat-window/scenes/cloudy-dusk.json",
-      "bytes": 105610,
-      "sha256": "633f105d4ffef16cbf0362ef48ab83e8b68f47ed6fecf7a67ef197554344a77d"
+      "bytes": 81283,
+      "sha256": "c7cdc51f7bb8d860d46176c1e8aec0949f5d5cc78c27e66879ab19338bbe0283"
      }
     },
     {
@@ -110,8 +116,8 @@
      "part": "night",
      "live": {
       "path": "looks/cat-window/scenes/cloudy-night.json",
-      "bytes": 102748,
-      "sha256": "ab5ff41fcca4cbac7040f66003017cb277036f062f75f299088f15d0b87eb0f7"
+      "bytes": 83583,
+      "sha256": "6920fbf0ac02869acf7017f574e9988e87bd8ca185264347927da791d9461d20"
      }
     },
     {
@@ -119,8 +125,8 @@
      "part": "day",
      "live": {
       "path": "looks/cat-window/scenes/fog-day.json",
-      "bytes": 229319,
-      "sha256": "f922f2d548571ea9a79f710293ae4a0a301c68ad827a326b63625613b1c1cbae"
+      "bytes": 211527,
+      "sha256": "3dd6512239968f32c30cf359bba3d894b356542273f83c89d90d38df6a886893"
      }
     },
     {
@@ -128,8 +134,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/cat-window/scenes/fog-dusk.json",
-      "bytes": 229697,
-      "sha256": "8df4d1cf3a4c2d31155aa007cd3259564114113d12b68216e4034d6963118be4"
+      "bytes": 213694,
+      "sha256": "c5c18a11ae060e1d6834353c959e700671e5d497620ec310eb69fddfc2d57f71"
      }
     },
     {
@@ -137,8 +143,8 @@
      "part": "night",
      "live": {
       "path": "looks/cat-window/scenes/fog-night.json",
-      "bytes": 229403,
-      "sha256": "4dc4699831ba6c12a3c157662a0e9f9bc54df0dccc36ac7139df965e0512de8b"
+      "bytes": 215415,
+      "sha256": "728b731abf33ca1eb47f08460097085beeca8889123a62d864fc0110600c89d0"
      }
     },
     {
@@ -146,8 +152,8 @@
      "part": "day",
      "live": {
       "path": "looks/cat-window/scenes/rain-day.json",
-      "bytes": 184873,
-      "sha256": "dc03306ad1eb6aeaba613000a13632529fc14407e850dc751a1f090e70ee4b29"
+      "bytes": 111388,
+      "sha256": "070a54d0316347c797ee821f16044bf37de9175ce3772e4275bee4b0ca7df219"
      }
     },
     {
@@ -155,8 +161,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/cat-window/scenes/rain-dusk.json",
-      "bytes": 185223,
-      "sha256": "0ffa469181d487950c1114afd71fd4adec0e85b7dd5db1d5d70a7e56847fbd07"
+      "bytes": 113864,
+      "sha256": "26931c726c4063d2f686901fb62e02d060fd65cfc0cefc1f9afc6c1eac4e7396"
      }
     },
     {
@@ -164,8 +170,8 @@
      "part": "night",
      "live": {
       "path": "looks/cat-window/scenes/rain-night.json",
-      "bytes": 184831,
-      "sha256": "0b5e100a28219a38e93a17e675bdbd74a2fab79b577a8f3cb7ab547853f8076a"
+      "bytes": 113754,
+      "sha256": "320d9808c5d22c0dce48fa65e03e3335efc1aa8e32bb8696d7a0bb996d16662a"
      }
     },
     {
@@ -173,8 +179,8 @@
      "part": "day",
      "live": {
       "path": "looks/cat-window/scenes/showers-day.json",
-      "bytes": 187163,
-      "sha256": "c41e0c2c0561e18d240bd95b88627e59e16cd77f4723c1d1ef922576a8717394"
+      "bytes": 106502,
+      "sha256": "f88dc69a17715dc275927e5037936ac3fdd4f949f34646db2c122d7fe812767a"
      }
     },
     {
@@ -182,8 +188,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/cat-window/scenes/showers-dusk.json",
-      "bytes": 187597,
-      "sha256": "3591a4478225592cbf46b2c797bba56a4b627ae52081074f234c5b9c84253471"
+      "bytes": 107305,
+      "sha256": "1b8a6558bf1b2cdab6c21820389a600d892eecdbc7d0cbbf288920d2478ca066"
      }
     },
     {
@@ -191,8 +197,8 @@
      "part": "night",
      "live": {
       "path": "looks/cat-window/scenes/showers-night.json",
-      "bytes": 187345,
-      "sha256": "852f865bb0cbaf7ee195088cbf017424774e713f29d988c2644847e7986f8f59"
+      "bytes": 107008,
+      "sha256": "bfd7b3aa9f059db8d8234d5a8208d994ada065a2793c98aca5b9fab68c4ba764"
      }
     },
     {
@@ -200,8 +206,8 @@
      "part": "day",
      "live": {
       "path": "looks/cat-window/scenes/sleet-day.json",
-      "bytes": 195256,
-      "sha256": "51a2958678ae09fa17a4fd76551c000a976f44972716c3227d5c29bfc28da3bc"
+      "bytes": 109224,
+      "sha256": "4ab594f60d186bd8118a416c760937cc6acb699ace3d199d5a0fcfdc32427f2c"
      }
     },
     {
@@ -209,8 +215,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/cat-window/scenes/sleet-dusk.json",
-      "bytes": 195956,
-      "sha256": "9388293c21905cac55f3959784b741a59fe22b650b678954dcfa46543632b1ce"
+      "bytes": 110062,
+      "sha256": "98f2919e229d30b58025b0d8e4ea484e7746341b650bb1386bf96ced3cbbaf87"
      }
     },
     {
@@ -218,8 +224,8 @@
      "part": "night",
      "live": {
       "path": "looks/cat-window/scenes/sleet-night.json",
-      "bytes": 195368,
-      "sha256": "220575e34f3bbfbb292895d9eee07c9e3a0ffe659da59b1765c10184474ba501"
+      "bytes": 110989,
+      "sha256": "35d8e773d648e60ae49c29aeef01bd3285dec5384170680e158cce4006fffa2d"
      }
     },
     {
@@ -227,8 +233,8 @@
      "part": "day",
      "live": {
       "path": "looks/cat-window/scenes/snow-day.json",
-      "bytes": 191698,
-      "sha256": "469ab6c0e67ff87c3c5dafa4f4e07b5fc0fbee7aefd776c8bfcc3306a0db3b1a"
+      "bytes": 105759,
+      "sha256": "b96a39f47cb352f41cd2c313d047a6e7279b16e19ca97e2367f067e38096e273"
      }
     },
     {
@@ -236,8 +242,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/cat-window/scenes/snow-dusk.json",
-      "bytes": 191586,
-      "sha256": "36af1c070ceb638b2844972e3f06dafc483eb1a68f4f9b0b9c763649ecc919be"
+      "bytes": 105865,
+      "sha256": "46766795104aed77cc5e1924b94f41e13598ec3d2b9e35dc1a9c40d6b7cecae2"
      }
     },
     {
@@ -245,8 +251,8 @@
      "part": "night",
      "live": {
       "path": "looks/cat-window/scenes/snow-night.json",
-      "bytes": 191740,
-      "sha256": "09ab3e4e22c384f8bb391a857babfbe461ba49b1aa03f544f89d47cb50896591"
+      "bytes": 107531,
+      "sha256": "eab6b235016ad6fff15b2ab893a41058a8ee8c7d95eace21b1dd21d7d9ad697f"
      }
     },
     {
@@ -254,8 +260,8 @@
      "part": "day",
      "live": {
       "path": "looks/cat-window/scenes/storm-day.json",
-      "bytes": 187915,
-      "sha256": "019ef41ad06e0c6774ddccc93d3efec03deabe4b20e2c8def553a83934eb6f40"
+      "bytes": 123800,
+      "sha256": "5a1c41baea959cef9ff4fe099f38205f42b0f817ef3661a3aa69496cfff3d8e3"
      }
     },
     {
@@ -263,8 +269,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/cat-window/scenes/storm-dusk.json",
-      "bytes": 187971,
-      "sha256": "5e744d5f26d3e4c68fa5aad8db4128d47d370b8ceeb6b8900827215eb48e2bf7"
+      "bytes": 125606,
+      "sha256": "d7fef537b979603b3c49ba96866ca912304ace772ddd48ea711f5591af11a17f"
      }
     },
     {
@@ -272,8 +278,8 @@
      "part": "night",
      "live": {
       "path": "looks/cat-window/scenes/storm-night.json",
-      "bytes": 187677,
-      "sha256": "356388a0e18765101c2652599531314e3369c52abf713d5ace9c5992975e7577"
+      "bytes": 123807,
+      "sha256": "93c8439534f745cb0355f816c67a32176ded4ab8e45997d5f5096abbea627cbd"
      }
     },
     {
@@ -281,8 +287,8 @@
      "part": "day",
      "live": {
       "path": "looks/cat-window/scenes/hot-day.json",
-      "bytes": 92973,
-      "sha256": "cb3281dd073e5eb8a4ac5046eadd7be0520eccf80c8d42ad632bc24ccb1673b1"
+      "bytes": 45921,
+      "sha256": "5fc91e9bbe1e21583276afeab6158490469ff221762a277cea925577f5c6070f"
      }
     },
     {
@@ -290,8 +296,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/cat-window/scenes/hot-dusk.json",
-      "bytes": 93197,
-      "sha256": "ce28241e4def0e937ffe2e76ce20f87e86bd235745fc17cf21adb3b686741660"
+      "bytes": 44965,
+      "sha256": "872440ea0f7a95356596b0d16e5dd2429139a22a8cfb164c21c71bea03c12c17"
      }
     },
     {
@@ -299,8 +305,8 @@
      "part": "night",
      "live": {
       "path": "looks/cat-window/scenes/hot-night.json",
-      "bytes": 93071,
-      "sha256": "c7abc8b68b2831fec65b3a2c4ce20bbde3cd254a85aace8e21789af63eb7d4c5"
+      "bytes": 44174,
+      "sha256": "f24d31d2a302e390d73c8e4df75a8575b2587618b86f9cbeb9f6401af529e968"
      }
     },
     {
@@ -308,8 +314,8 @@
      "part": "day",
      "live": {
       "path": "looks/cat-window/scenes/frost-day.json",
-      "bytes": 123826,
-      "sha256": "0724dfb94cbc724e7bc3ee25148a6f1b8d3290096c30d29292ae37c945eec189"
+      "bytes": 97009,
+      "sha256": "12a25d08eca75bc3e12e936db322259f985e487ed646dabfedab657b41425661"
      }
     },
     {
@@ -317,8 +323,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/cat-window/scenes/frost-dusk.json",
-      "bytes": 124148,
-      "sha256": "d9fa80f80530627e5e3e1484a9ac40a9879e53f14ebf815047bf201fced82d06"
+      "bytes": 99418,
+      "sha256": "1b0cafe8255be7d2afe67027171f9c2c2e0096f3e6d5b90034d0d79653367ea4"
      }
     },
     {
@@ -326,8 +332,8 @@
      "part": "night",
      "live": {
       "path": "looks/cat-window/scenes/frost-night.json",
-      "bytes": 124470,
-      "sha256": "ea12040645ad121ec11003ca6d8ad9a5502bf24a1ca194ce104c82d55d92cf31"
+      "bytes": 101706,
+      "sha256": "01fff0c8c95caf57bee2c8bd100d58feb603f1d3ca3d2ffbcb3bd48b337f742a"
      }
     },
     {
@@ -335,8 +341,8 @@
      "part": "day",
      "live": {
       "path": "looks/cat-window/scenes/wind-day.json",
-      "bytes": 100733,
-      "sha256": "23a1d5359d10b532c7022363e1681eeb598f5b9657c63495b81b5435fbbd9284"
+      "bytes": 91379,
+      "sha256": "c733da6f31a703ceb49bab791d5be456954c9e1e61431a6c237cdb7cc792169f"
      }
     },
     {
@@ -344,8 +350,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/cat-window/scenes/wind-dusk.json",
-      "bytes": 101223,
-      "sha256": "40805ed76a20e91e041f7472dbf8c2377ab9a55e7791a74b0be8528c86fbef87"
+      "bytes": 93386,
+      "sha256": "92585779cf5868d5c9a775ca2cf811675eeba27031601bec825ef824e3514394"
      }
     },
     {
@@ -353,8 +359,8 @@
      "part": "night",
      "live": {
       "path": "looks/cat-window/scenes/wind-night.json",
-      "bytes": 101125,
-      "sha256": "e6e4fe639450021dadb1699a2c4b24fd47ec191484e9ded49a7555518b9055f8"
+      "bytes": 93272,
+      "sha256": "12f4f089f17e376a04947e709ab1c6be6ca7f01235da11d9c4fa390d0bd5b4f3"
      }
     }
    ]
@@ -363,14 +369,20 @@
    "id": "city-corner",
    "name": "City Corner",
    "about": "A small street with a tram. People carry what the weather asks for.",
+   "preview": {
+    "path": "looks/city-corner/preview.webp",
+    "bytes": 20760,
+    "sha256": "d9ccc06ffe294984afa5621bf31648b7220cf43a8ff76538dd7cafbaefbd20c0"
+   },
+   "bytes": 3698346,
    "scenes": [
     {
      "state": "clear",
      "part": "day",
      "live": {
       "path": "looks/city-corner/scenes/clear-day.json",
-      "bytes": 73956,
-      "sha256": "fe0cc3267f2861f69424c7accb5561cd51d95d11a42e36cadba9467d4ba56807"
+      "bytes": 54114,
+      "sha256": "e1efed30927c57764f7e4bbbdf8bacde04a19fada1039c2198fc6e66a8060a67"
      }
     },
     {
@@ -378,8 +390,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/city-corner/scenes/clear-dusk.json",
-      "bytes": 73998,
-      "sha256": "6d88545e0bc55ec432a3592a6aab35ec1b7a0dbd433827fded6be17f86cf5212"
+      "bytes": 51413,
+      "sha256": "44e384fda1b010b9555088fced41b315420bf16e32e13a5f81bc2242de9d0ffe"
      }
     },
     {
@@ -387,8 +399,8 @@
      "part": "night",
      "live": {
       "path": "looks/city-corner/scenes/clear-night.json",
-      "bytes": 74726,
-      "sha256": "849c7093ac3c04ea7f3b6a475e9d1b7c267a5f12c3be1290f21ad7c309a6cece"
+      "bytes": 56245,
+      "sha256": "1cc1083fa9c0a11da0e4f89db07246970c36d20f16ae5049b4dd701bb3d30da6"
      }
     },
     {
@@ -396,8 +408,8 @@
      "part": "day",
      "live": {
       "path": "looks/city-corner/scenes/fair-day.json",
-      "bytes": 93849,
-      "sha256": "ff133469bdbf514a53e60a4fe6645486e2c89061675b5344aebcdecdba7a5868"
+      "bytes": 77014,
+      "sha256": "407c325b7ce2befa7d95e4f7aab29aaef465a86e833ec49087bf4ceaf8e9fb79"
      }
     },
     {
@@ -405,8 +417,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/city-corner/scenes/fair-dusk.json",
-      "bytes": 93905,
-      "sha256": "8b789a43299ee2c4d54e88c027dbb1f267c95ac6263d597d3262b8e18a51fde7"
+      "bytes": 77700,
+      "sha256": "7d19013815cccba3deb4abe978447679a68549e3c59d64a99141f1633ac5cd80"
      }
     },
     {
@@ -414,8 +426,8 @@
      "part": "night",
      "live": {
       "path": "looks/city-corner/scenes/fair-night.json",
-      "bytes": 94927,
-      "sha256": "a42dc5e5f0114f5a2bc6b58da04ad2f36fbd4289dcb08b46425598b8d0d95c8a"
+      "bytes": 80513,
+      "sha256": "ee0c75f1de603fca4a3a2ce24ee1ba8a818b5a9db900ba2e60a541bdf8891285"
      }
     },
     {
@@ -423,8 +435,8 @@
      "part": "day",
      "live": {
       "path": "looks/city-corner/scenes/partly-day.json",
-      "bytes": 100364,
-      "sha256": "65a43bf26686295960741bc22214c675e03a594dec2863a20fcd49dd84061352"
+      "bytes": 82137,
+      "sha256": "3af648e374d86ce71101c909b7d1f17ad8cb3f274c834d877a307a39f8c096a0"
      }
     },
     {
@@ -432,8 +444,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/city-corner/scenes/partly-dusk.json",
-      "bytes": 100574,
-      "sha256": "fe2716452f0ea106f9ea2df0df1e2e5955281c73729232000cbc290ab7eeba0f"
+      "bytes": 83554,
+      "sha256": "19ad3c0d02ea699e30d86ff71917f69ec6a6b45dcc9007293b2c1681b71e809e"
      }
     },
     {
@@ -441,8 +453,8 @@
      "part": "night",
      "live": {
       "path": "looks/city-corner/scenes/partly-night.json",
-      "bytes": 101610,
-      "sha256": "935525bf7876c91c1540f00f816588b4facedf41d67225c31a2ac7550cd90225"
+      "bytes": 85074,
+      "sha256": "6f4d18d62774b07c645e3e36245f7a57064c582aaf1310ecb217d64901067a3a"
      }
     },
     {
@@ -450,8 +462,8 @@
      "part": "day",
      "live": {
       "path": "looks/city-corner/scenes/cloudy-day.json",
-      "bytes": 99036,
-      "sha256": "d806cddd87b2ea11953ac3189c509823e4d993dd0d8162b7289f7da29e9d6927"
+      "bytes": 84562,
+      "sha256": "5ec13daf682af473d74751b328b49d52f1e09f501e9ec90e370274871d7b13a6"
      }
     },
     {
@@ -459,8 +471,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/city-corner/scenes/cloudy-dusk.json",
-      "bytes": 99190,
-      "sha256": "09136f22c9c4a2f3eadee8253b0a9d63c645b615329d04a00cd28df222dfbae2"
+      "bytes": 83854,
+      "sha256": "f09cca35daba4079f77cbce325cd9af31d8198e1070cdddd25c784a6d886b475"
      }
     },
     {
@@ -468,8 +480,8 @@
      "part": "night",
      "live": {
       "path": "looks/city-corner/scenes/cloudy-night.json",
-      "bytes": 99946,
-      "sha256": "d1bb7cf08739258931770cce9b9ab5891f0532dafffeab8a9edfcf89788f1157"
+      "bytes": 87410,
+      "sha256": "e1b1cdd66db6df7e5e03adf4b6bc436f502142a7ee3a094aecd6779cf73c77d1"
      }
     },
     {
@@ -477,8 +489,8 @@
      "part": "day",
      "live": {
       "path": "looks/city-corner/scenes/fog-day.json",
-      "bytes": 212017,
-      "sha256": "48ad8c7faa2649a189d10075e508604a5e8fd4c346e898fa2d24d0785e1d2d77"
+      "bytes": 192581,
+      "sha256": "43858953398d35023ee2c89d6e29aed108e479476893200242c118a7a7df1688"
      }
     },
     {
@@ -486,8 +498,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/city-corner/scenes/fog-dusk.json",
-      "bytes": 212073,
-      "sha256": "49e1d3faffcedb718c86ed42bcd6d197f0749120d50ea2387150a5e88432e9e1"
+      "bytes": 190212,
+      "sha256": "fe39263d456a7e8f14037efa7cec23d31e8219c917b18b0cb9059700a6e352dc"
      }
     },
     {
@@ -495,8 +507,8 @@
      "part": "night",
      "live": {
       "path": "looks/city-corner/scenes/fog-night.json",
-      "bytes": 212829,
-      "sha256": "c6e2f4c17678fbcc92387cf260264adeb348cb7f61f01a4a702824c1a6b0b3a4"
+      "bytes": 193768,
+      "sha256": "5bef1f325ef38ce4439e3616bfb8bba78bca2a3ea6fe280da3d7deeaca40669a"
      }
     },
     {
@@ -504,8 +516,8 @@
      "part": "day",
      "live": {
       "path": "looks/city-corner/scenes/rain-day.json",
-      "bytes": 182683,
-      "sha256": "c5573e69451104c4d2b208c27e536b17d4ac73812599e1dd2e0aa1ba17a9fec9"
+      "bytes": 104830,
+      "sha256": "2cebba589168d7772b88d72b4cf84d6351505bb5e09094c73ee2c14d423bfffa"
      }
     },
     {
@@ -513,8 +525,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/city-corner/scenes/rain-dusk.json",
-      "bytes": 183481,
-      "sha256": "ef7b2b37c75b5fb9d31b83b4c2d9a68a1a7422a07704e29ec62f66ff0d0a81b1"
+      "bytes": 105709,
+      "sha256": "22c543af0767dbe8b0291f5eead80546a827fe4153f478ac37e4d73a3dd341f8"
      }
     },
     {
@@ -522,8 +534,8 @@
      "part": "night",
      "live": {
       "path": "looks/city-corner/scenes/rain-night.json",
-      "bytes": 184657,
-      "sha256": "666526a253e4d46de1a48ee72d9fc13366e6fcaa6e6cb84f1f5868a2710ecba0"
+      "bytes": 108354,
+      "sha256": "19dcc043ff2a260bb3478cc132440908f26991d9de86e932221d5140a1cd9d4c"
      }
     },
     {
@@ -531,8 +543,8 @@
      "part": "day",
      "live": {
       "path": "looks/city-corner/scenes/showers-day.json",
-      "bytes": 183899,
-      "sha256": "429384de204acaf6986f831606994164af8ab2120233d07f8c6f1ccc3b20b5c9"
+      "bytes": 93940,
+      "sha256": "1212344ca0f87d78600ba4e2eb76ab3dbcf5ff820604a3c1f743dd15bf66a4c0"
      }
     },
     {
@@ -540,8 +552,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/city-corner/scenes/showers-dusk.json",
-      "bytes": 184123,
-      "sha256": "80ac8b2185bf72b221a7491443af095ac2c2b723438a96d82f622632e1a64d7f"
+      "bytes": 96201,
+      "sha256": "0cbb8887bf95595803917ec40774590f2f76a22201805b3fa3282aa3efdc553b"
      }
     },
     {
@@ -549,8 +561,8 @@
      "part": "night",
      "live": {
       "path": "looks/city-corner/scenes/showers-night.json",
-      "bytes": 186027,
-      "sha256": "8ac7cce227f8d4ef236502cc6ee7fd070e550db2670b3ecfb2bd3d246e5d2e38"
+      "bytes": 100390,
+      "sha256": "61ebe34e9a1355207b51121b3fab7bf85c9243ec3e6097a7f6ba1d552b0c715b"
      }
     },
     {
@@ -558,8 +570,8 @@
      "part": "day",
      "live": {
       "path": "looks/city-corner/scenes/sleet-day.json",
-      "bytes": 191430,
-      "sha256": "cfd1000878d2374ed3680f38a15b6c92d8389747472c66515b80297dbfdbfeff"
+      "bytes": 104680,
+      "sha256": "6930a9d8cc75c7634ccd29ed68ee9177934d59bb9bcaec7237db0d7817f41c07"
      }
     },
     {
@@ -567,8 +579,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/city-corner/scenes/sleet-dusk.json",
-      "bytes": 192368,
-      "sha256": "b0b651876cfe88b77a9d54dbee6cb9eacb6a251b5d55037a8008ab165238cc0a"
+      "bytes": 105363,
+      "sha256": "6e6b35df38f66a0095faa9b17d598ef83ec15f62066c02f705c4e728f94ce465"
      }
     },
     {
@@ -576,8 +588,8 @@
      "part": "night",
      "live": {
       "path": "looks/city-corner/scenes/sleet-night.json",
-      "bytes": 193684,
-      "sha256": "103deb3e1a00b9bf27336e0c443b3d62a5a5456f2c6f37c548ac3ae1b955bc7f"
+      "bytes": 108456,
+      "sha256": "cfd5f1bf46912bfdc1484be5371336f8c3b905d9b442dc4eb15de1ff3b674b29"
      }
     },
     {
@@ -585,8 +597,8 @@
      "part": "day",
      "live": {
       "path": "looks/city-corner/scenes/snow-day.json",
-      "bytes": 191632,
-      "sha256": "2aead3b2b4f68cdabb2c473449edbd5bb3091ad2b5bca3a9f5930884399ffba4"
+      "bytes": 103278,
+      "sha256": "488804217d81ea4b2bf37887de04c14e247501ae139206f797000779c2302388"
      }
     },
     {
@@ -594,8 +606,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/city-corner/scenes/snow-dusk.json",
-      "bytes": 192850,
-      "sha256": "cdc394c3062e1431083c36fb0da0224f457d570b23beeab75790db4ab4fa5641"
+      "bytes": 107318,
+      "sha256": "423caed643ae2c6aa0bbb9f03537216e971cf63d3247adc86a93eee590b7437d"
      }
     },
     {
@@ -603,8 +615,8 @@
      "part": "night",
      "live": {
       "path": "looks/city-corner/scenes/snow-night.json",
-      "bytes": 193522,
-      "sha256": "08baa742bfd2d5389dd62a9ecebd2b64fe90e4f19e59e0bb21f40207aaf656ff"
+      "bytes": 109115,
+      "sha256": "bae4a441071886038a1f6b67704903be3ce15781c980ab86f62574c0ce9da38b"
      }
     },
     {
@@ -612,8 +624,8 @@
      "part": "day",
      "live": {
       "path": "looks/city-corner/scenes/storm-day.json",
-      "bytes": 183406,
-      "sha256": "cd8b2241015e3c9ddb3d753857aa00e60cdec218d5b062411556557c77aacd9a"
+      "bytes": 132663,
+      "sha256": "5055d58fcceec744a714685a4a3c5dd8aa273bec14d7a067449ec7e03f21f344"
      }
     },
     {
@@ -621,8 +633,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/city-corner/scenes/storm-dusk.json",
-      "bytes": 183476,
-      "sha256": "e8c7eae8f4d0e878c9b7903030b46d7b2292abb9618af895c654077859e849c1"
+      "bytes": 127105,
+      "sha256": "5fedaf33a0b3800c93c3d40c235a1d002b96280d22a7bc1801f6bacb1f49dd38"
      }
     },
     {
@@ -630,8 +642,8 @@
      "part": "night",
      "live": {
       "path": "looks/city-corner/scenes/storm-night.json",
-      "bytes": 184554,
-      "sha256": "08090c58079e2f183200732298d642dab8e5a149040dd1e937cf2194d8a69aef"
+      "bytes": 130495,
+      "sha256": "87b33c4e99308f2c821b9d9c137e92f523ce934a908d589616238d033e4062d9"
      }
     },
     {
@@ -639,8 +651,8 @@
      "part": "day",
      "live": {
       "path": "looks/city-corner/scenes/hot-day.json",
-      "bytes": 76902,
-      "sha256": "63e5b79c2622a9159e3c2282fc765ce590e3ed463c7dd38cf0719062b9fbfd8c"
+      "bytes": 58261,
+      "sha256": "a0cd7e63f711998169a801f5657933f246ecb1f27f7388d2324fcf9c222f9075"
      }
     },
     {
@@ -648,8 +660,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/city-corner/scenes/hot-dusk.json",
-      "bytes": 76622,
-      "sha256": "4e4bd5d00d3a4814e7d1ea0722d3e08c49e32b56cd61675c73dc80a05b28f626"
+      "bytes": 53986,
+      "sha256": "b857398f12a7dd33cd0d258791b260879103130c53838dbecadf3e2ca477728d"
      }
     },
     {
@@ -657,8 +669,8 @@
      "part": "night",
      "live": {
       "path": "looks/city-corner/scenes/hot-night.json",
-      "bytes": 77238,
-      "sha256": "327e5b8b54190a0aeda251d7d4106adc44c4f4420086591ddf35c0ced34baa76"
+      "bytes": 58794,
+      "sha256": "700ccc95d5a53f04734951691fcc5497fe070d33325ccbc897de35841c5d6fb0"
      }
     },
     {
@@ -666,8 +678,8 @@
      "part": "day",
      "live": {
       "path": "looks/city-corner/scenes/frost-day.json",
-      "bytes": 75006,
-      "sha256": "8dd3ebd2628ad2943442a57bec4478d5760524156f3b1a9d4fb4f8722db83773"
+      "bytes": 53006,
+      "sha256": "e864970ed3c24c3f74b2bddc966300ae9ec4aa9fc6b2411ae54b429681461456"
      }
     },
     {
@@ -675,8 +687,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/city-corner/scenes/frost-dusk.json",
-      "bytes": 75160,
-      "sha256": "9994c114b857efa0eb10464810eb4dc489bd1911542e2338ce417570abaf4a88"
+      "bytes": 52999,
+      "sha256": "8fca18fe07ad08d8936badc4a3bee98ca7fca58786dd2e5cd3bd6005842edaa1"
      }
     },
     {
@@ -684,8 +696,8 @@
      "part": "night",
      "live": {
       "path": "looks/city-corner/scenes/frost-night.json",
-      "bytes": 75874,
-      "sha256": "e534a2f8a730dd2d760284d741f760becf1ee281e0a0dfcd4c8d54fec478d4a0"
+      "bytes": 57104,
+      "sha256": "f4f564d7fb65b45be20bc085fa541690949f3efb0508ef6487916c6bf7d3da8b"
      }
     },
     {
@@ -693,8 +705,8 @@
      "part": "day",
      "live": {
       "path": "looks/city-corner/scenes/wind-day.json",
-      "bytes": 97440,
-      "sha256": "99f3f5dfef22bc6cbc26aa982109946165de60e6f7d02d25667750d1424964ce"
+      "bytes": 80799,
+      "sha256": "6b31df6f958ef88e6d2ff863807294791fde601dfa27e8131d1111a8e017a5c8"
      }
     },
     {
@@ -702,8 +714,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/city-corner/scenes/wind-dusk.json",
-      "bytes": 97496,
-      "sha256": "846431f5e0c2946b2d320c2687321364cb5e34c2a6c07c9671c383df88beebe2"
+      "bytes": 81126,
+      "sha256": "7d97c68fc77f9d291b0f56216753c99d55143f741c44992110f15fd4fcb744bd"
      }
     },
     {
@@ -711,8 +723,8 @@
      "part": "night",
      "live": {
       "path": "looks/city-corner/scenes/wind-night.json",
-      "bytes": 98210,
-      "sha256": "30ee569aaf0e9be2e341a8d0428f05ffce8bffbdd2605035a8fbe22e26f9f087"
+      "bytes": 84223,
+      "sha256": "ab245a2c5f832639b042ccfe029cc3ac373e9a7cdec3f1792c7cfb5471a0ab85"
      }
     }
    ]
@@ -721,14 +733,20 @@
    "id": "teacup",
    "name": "Storm in a Teacup",
    "about": "All the weather there is, over one cup of tea.",
+   "preview": {
+    "path": "looks/teacup/preview.webp",
+    "bytes": 16756,
+    "sha256": "e9707c28a5a15d6f76fdfa17787145264d6556ae07351af28c08a99074fef5a9"
+   },
+   "bytes": 2666290,
    "scenes": [
     {
      "state": "clear",
      "part": "day",
      "live": {
       "path": "looks/teacup/scenes/clear-day.json",
-      "bytes": 57134,
-      "sha256": "b225285026b230fb3dbc3b552284453aa5d487a88d3f40483c78e0c2d50c7845"
+      "bytes": 42337,
+      "sha256": "5f6288799a7c5adac82d38f84f6946188d9dd5f6ba496a1d6535e40ee633516c"
      }
     },
     {
@@ -736,8 +754,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/teacup/scenes/clear-dusk.json",
-      "bytes": 57078,
-      "sha256": "57d6fd150decb569eca4b839c2c7ad391a5af28beb0839210318ff6aa6b741ab"
+      "bytes": 38085,
+      "sha256": "86e64039fd0089b0ea5451593060ad5f80ce6c217ecd4d17051d3c4e82b8ba9b"
      }
     },
     {
@@ -745,8 +763,8 @@
      "part": "night",
      "live": {
       "path": "looks/teacup/scenes/clear-night.json",
-      "bytes": 57666,
-      "sha256": "4b993073fcd412250666d61372b42e522c49b9d9ed3e690c3e9aaf34754a9abd"
+      "bytes": 48151,
+      "sha256": "db2f333adbdc26af3f7ff21685d0e147663d099b5379d809aa1a3b38e40b1a60"
      }
     },
     {
@@ -754,8 +772,8 @@
      "part": "day",
      "live": {
       "path": "looks/teacup/scenes/fair-day.json",
-      "bytes": 62908,
-      "sha256": "e17cb5c6461863f5b8e007c5a5f94e25a47d72ba1cd73e4e28f33c19b415f0c0"
+      "bytes": 56450,
+      "sha256": "522d057493d3b0b2b378526a2487dfce43a80109b33f9d11fb44754dc57778fb"
      }
     },
     {
@@ -763,8 +781,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/teacup/scenes/fair-dusk.json",
-      "bytes": 63398,
-      "sha256": "70122935ecc5367cd8738dbe8b1e9f41ea14037f123c47563e8e899fc89814de"
+      "bytes": 57476,
+      "sha256": "209db212ec487dbaf63b47bd26d28d766c4230216bb5b55dd4985fbc1f7d2358"
      }
     },
     {
@@ -772,8 +790,8 @@
      "part": "night",
      "live": {
       "path": "looks/teacup/scenes/fair-night.json",
-      "bytes": 63720,
-      "sha256": "3000a34d194d9a0a7e70d0cdb3e48f9d75187a6785e05551b3242bb9e6861cf2"
+      "bytes": 60601,
+      "sha256": "5b8c469a13991ccb8eacaef35ab3e5b736e4b4fd345834b39a4ed46be051973b"
      }
     },
     {
@@ -781,8 +799,8 @@
      "part": "day",
      "live": {
       "path": "looks/teacup/scenes/partly-day.json",
-      "bytes": 75287,
-      "sha256": "3e5e61471d1e17547189fa48fa139615cf5513a23c0b32d5b4039caa1ce7de30"
+      "bytes": 68170,
+      "sha256": "f3bff5eb54417393758d63075c787299a4a5b8b2f2b2213055dce491114c270a"
      }
     },
     {
@@ -790,8 +808,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/teacup/scenes/partly-dusk.json",
-      "bytes": 76071,
-      "sha256": "39f81e4907b65479e7adebb797b53438377b3b367839764bfae27e4d65c126b0"
+      "bytes": 68884,
+      "sha256": "fefc8ed5691b5b38d2b78d7cfcf70a71b5e47701f80ad73ebe3745270f72a1e2"
      }
     },
     {
@@ -799,8 +817,8 @@
      "part": "night",
      "live": {
       "path": "looks/teacup/scenes/partly-night.json",
-      "bytes": 75721,
-      "sha256": "28b980f314e382e9280bdd35a8309dead8d59535202905eceb34542adf389bbe"
+      "bytes": 72219,
+      "sha256": "b22a277a3446e089b7de767f317c1c8a7e2b3fbb617accda038e87eb94ff1805"
      }
     },
     {
@@ -808,8 +826,8 @@
      "part": "day",
      "live": {
       "path": "looks/teacup/scenes/cloudy-day.json",
-      "bytes": 74685,
-      "sha256": "7b3e4ab413131ce7a43c18007ca5b763db78227bb55e9de0c05caf49de9288c6"
+      "bytes": 67734,
+      "sha256": "e14ce0e48e9092c8cd71ce134ab0e94465a5fe2e1c92ab52e1461508e527e0e4"
      }
     },
     {
@@ -817,8 +835,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/teacup/scenes/cloudy-dusk.json",
-      "bytes": 75049,
-      "sha256": "e11473f26a4305f409b27682371f6494994adab0f123e6b818feb5e736421279"
+      "bytes": 67807,
+      "sha256": "e3b2d3c4c24a838ba6dfab721da89caef8af9e0491ec5c95db0916e94aa8c970"
      }
     },
     {
@@ -826,8 +844,8 @@
      "part": "night",
      "live": {
       "path": "looks/teacup/scenes/cloudy-night.json",
-      "bytes": 74083,
-      "sha256": "9fdc9ba49adc16459f64ebd2901ed7a2106b0315da15244d832ef413fe53de23"
+      "bytes": 70989,
+      "sha256": "328b845dd1e65ef4d74d7f15ff7b883837e4e75c51a5fee067499428e70272ce"
      }
     },
     {
@@ -835,8 +853,8 @@
      "part": "day",
      "live": {
       "path": "looks/teacup/scenes/fog-day.json",
-      "bytes": 158685,
-      "sha256": "3b1b9051d63a0b1d588a20a654c689add312b607dbfe5c04092cc6e05623c776"
+      "bytes": 138391,
+      "sha256": "89b9ce1c2805dd22f49d3288f3e53399fc251f3f99a5e3ace77426609904bc25"
      }
     },
     {
@@ -844,8 +862,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/teacup/scenes/fog-dusk.json",
-      "bytes": 159063,
-      "sha256": "5b9b18a8af9951b9fd080ffa216895e278126db2119a479d13fc908b9a24bf40"
+      "bytes": 138576,
+      "sha256": "c7ae5dda192eb8e91dab06d04e7d5c7614a70058f5c74158d0e5a8606bf48046"
      }
     },
     {
@@ -853,8 +871,8 @@
      "part": "night",
      "live": {
       "path": "looks/teacup/scenes/fog-night.json",
-      "bytes": 158405,
-      "sha256": "c2aa403c0e0e249bef0744026aca705d6d5de85f94aa0e261efdb75ea155db7f"
+      "bytes": 142178,
+      "sha256": "232c07c7b25971d6aaae48bbca093af212aa5dfc6e124b021ddbfbadc5ebcaaf"
      }
     },
     {
@@ -862,8 +880,8 @@
      "part": "day",
      "live": {
       "path": "looks/teacup/scenes/rain-day.json",
-      "bytes": 77851,
-      "sha256": "602dc85d6b9ddfa5e8683e5ecb9e458a7558b3de6638b5d8e5e21d8bb33b8b75"
+      "bytes": 70740,
+      "sha256": "d936553b06a122038524c4962b70ab8d0af55103a7a6c6f0e3c2a57141fc180d"
      }
     },
     {
@@ -871,8 +889,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/teacup/scenes/rain-dusk.json",
-      "bytes": 78397,
-      "sha256": "61a72c4d3aae930c29e12246b2ced7584372d46af5d837254a81ce9ebecf14b8"
+      "bytes": 70969,
+      "sha256": "03c2c8ab9014e9433e2d699648a8ee5a2cfad9f79aedcabf9c08407f0b03c4b6"
      }
     },
     {
@@ -880,8 +898,8 @@
      "part": "night",
      "live": {
       "path": "looks/teacup/scenes/rain-night.json",
-      "bytes": 77347,
-      "sha256": "ff179f3f2e3fbe68220a0d70f6262629ad5af470d24f11a907f7647ef62089b0"
+      "bytes": 73761,
+      "sha256": "6cf88468f2291be9cbf93cd7bc67dcaf638347a7214cd014948c0628a0c6c919"
      }
     },
     {
@@ -889,8 +907,8 @@
      "part": "day",
      "live": {
       "path": "looks/teacup/scenes/showers-day.json",
-      "bytes": 76189,
-      "sha256": "dcd761eea109c444e6fbf68ce928add22586b27c89a68b1d2ca9250fb1716d96"
+      "bytes": 68828,
+      "sha256": "15c7d710270bbf64515b8f5541452c8103c8f2e98b07c86cba2aa39c456ce9e4"
      }
     },
     {
@@ -898,8 +916,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/teacup/scenes/showers-dusk.json",
-      "bytes": 76539,
-      "sha256": "99f97f7d43be486f40e8a502263d78c7b5b51492bfc8ff740fa0a329cc43c400"
+      "bytes": 69304,
+      "sha256": "11457b05e5a9aa54ade336adf72137bc5f2df759917cc2748116a4aa297b3b8a"
      }
     },
     {
@@ -907,8 +925,8 @@
      "part": "night",
      "live": {
       "path": "looks/teacup/scenes/showers-night.json",
-      "bytes": 76679,
-      "sha256": "9799a45271d0da299ede319c7eb6a4ea93d32ba088166db7aef317c039edddf3"
+      "bytes": 74409,
+      "sha256": "1629784a5f0f796d507bec3d3f353c2ec4885d4265e03756e36dc73155ed4998"
      }
     },
     {
@@ -916,8 +934,8 @@
      "part": "day",
      "live": {
       "path": "looks/teacup/scenes/sleet-day.json",
-      "bytes": 77260,
-      "sha256": "86942218331b27370acb0b23f797275f5beba791c788ba3be0734a73a20a5ae2"
+      "bytes": 70149,
+      "sha256": "fd339068aa88456ab57daf7424f0c5039f0e226d49f842fe0b99a109b6b72f51"
      }
     },
     {
@@ -925,8 +943,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/teacup/scenes/sleet-dusk.json",
-      "bytes": 77806,
-      "sha256": "26eb02118a866502480c33193022e1190429d3d4fbad40f9b22473ee4daf8b0c"
+      "bytes": 70378,
+      "sha256": "0f03a56f158b60fd75b25183a97a12e690bec4672e73cfea1f3db1f007d50054"
      }
     },
     {
@@ -934,8 +952,8 @@
      "part": "night",
      "live": {
       "path": "looks/teacup/scenes/sleet-night.json",
-      "bytes": 76756,
-      "sha256": "816933c1af4629f6e80cdcbf36963b1597a6c3731fe7a2f929a96f93a8467f41"
+      "bytes": 73170,
+      "sha256": "38db00df581a575c4372d5781ec9c71829ce031ffc42340afc47591305a31fde"
      }
     },
     {
@@ -943,8 +961,8 @@
      "part": "day",
      "live": {
       "path": "looks/teacup/scenes/snow-day.json",
-      "bytes": 79519,
-      "sha256": "40fca1d60d8f121cd504c5c0da3ec8f28c61fb120f4bf869c8cf38e0a5dbf77e"
+      "bytes": 74942,
+      "sha256": "4c2e2f62252a387953686361625fafbf7cd63a3535f5ebc5b9ea060646706672"
      }
     },
     {
@@ -952,8 +970,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/teacup/scenes/snow-dusk.json",
-      "bytes": 79491,
-      "sha256": "b1acdb313440c9e385dd8e5077f00c1c3c2bfe1372ecb64334859c25592cabbc"
+      "bytes": 76699,
+      "sha256": "9a58eb3aef7e97ba71d17a82b0cd6db3c96525c74d6d0edd80fa4fcedd9d84fd"
      }
     },
     {
@@ -961,8 +979,8 @@
      "part": "night",
      "live": {
       "path": "looks/teacup/scenes/snow-night.json",
-      "bytes": 78539,
-      "sha256": "05d0d2722037f1bcf2c5e5febd395df81b24c278c02b5437eaaaa114e11ce262"
+      "bytes": 75593,
+      "sha256": "a6936f80330b88d395ea96bb199b8e48dc9bdf69456027fb1085a5bdf7f682c0"
      }
     },
     {
@@ -970,8 +988,8 @@
      "part": "day",
      "live": {
       "path": "looks/teacup/scenes/storm-day.json",
-      "bytes": 85498,
-      "sha256": "32c93e34d87374ee64ba19b45d556750206fde188ada2eaf6426f189f9ec922b"
+      "bytes": 85055,
+      "sha256": "546f3a6a52625ad9eee756fa3bb40bd6a0340cc7ad4e3ff83c8f81b0718e7d6e"
      }
     },
     {
@@ -979,8 +997,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/teacup/scenes/storm-dusk.json",
-      "bytes": 85652,
-      "sha256": "aaaf542cbc9770857d0ba29e342a3a4ae2842dedcf8059cc62876c145183f39c"
+      "bytes": 81573,
+      "sha256": "f962998edbb4e9a9f33f8265b2d1042c34cb9262393ab91344846173d6041368"
      }
     },
     {
@@ -988,8 +1006,8 @@
      "part": "night",
      "live": {
       "path": "looks/teacup/scenes/storm-night.json",
-      "bytes": 85092,
-      "sha256": "f67eba63c74b716c566183f03fd3d861249d5159afd2c2b70604d7480ea54f93"
+      "bytes": 80062,
+      "sha256": "0d5aa2037ba6ec05b4d8ff3b008bfadef2667760708d3d3c8e2eb75a0cb4929a"
      }
     },
     {
@@ -997,8 +1015,8 @@
      "part": "day",
      "live": {
       "path": "looks/teacup/scenes/hot-day.json",
-      "bytes": 55745,
-      "sha256": "822af47725d5ed4dacea46286743ae4e89dcbf96cbc9c9a6855bc3327ff617c1"
+      "bytes": 38432,
+      "sha256": "679c53c69b5e38e87a365b69869e86aecd9f03867919428fed879bcd88118808"
      }
     },
     {
@@ -1006,8 +1024,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/teacup/scenes/hot-dusk.json",
-      "bytes": 55983,
-      "sha256": "8ebabc975fa9759b279ba4f8b59570c7d2c1418bb6ccb57513508f5c6e7bef78"
+      "bytes": 35259,
+      "sha256": "4e953f26dc4658d63665bef2de1083f95ba5d5a095209dafeb6e3ee2a42d0d99"
      }
     },
     {
@@ -1015,8 +1033,8 @@
      "part": "night",
      "live": {
       "path": "looks/teacup/scenes/hot-night.json",
-      "bytes": 56291,
-      "sha256": "6722554b15605b1913dbde4cbd5396c5adc628cfec9b409209ff634b92e25172"
+      "bytes": 46660,
+      "sha256": "d0f065b3a67b2d54a68cd17e229f176868abc5a5e8501383d864b03553fde0dc"
      }
     },
     {
@@ -1024,8 +1042,8 @@
      "part": "day",
      "live": {
       "path": "looks/teacup/scenes/frost-day.json",
-      "bytes": 55308,
-      "sha256": "f63fbbf10536625bc2bf035601be593adb0f231231ebb56623c02f8cee7cb8eb"
+      "bytes": 39425,
+      "sha256": "1a4c5571a2059d90bec43c4fbbddf1aa61f833decff2a5c85d08d70abcbf58e9"
      }
     },
     {
@@ -1033,8 +1051,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/teacup/scenes/frost-dusk.json",
-      "bytes": 55420,
-      "sha256": "fc210b291b1fee1daf6c0779bd42eff2c2eda1a46fd536a653e0cf7fe51214ce"
+      "bytes": 36129,
+      "sha256": "6a2c5d0fa62a244f033cb7e4808d264934e3be0199aeceb4b7de56f63668b4eb"
      }
     },
     {
@@ -1042,8 +1060,8 @@
      "part": "night",
      "live": {
       "path": "looks/teacup/scenes/frost-night.json",
-      "bytes": 55686,
-      "sha256": "cd78960a62b950e8ced5e39e4b00556ec377eef9097b41bb5ddca701ebb20e84"
+      "bytes": 43461,
+      "sha256": "08bac00949859cfe2337bb007efae5a734de42dccc24012827f5d08ae6249950"
      }
     },
     {
@@ -1051,8 +1069,8 @@
      "part": "day",
      "live": {
       "path": "looks/teacup/scenes/wind-day.json",
-      "bytes": 63095,
-      "sha256": "828de1958f9c125cd5c16888a8f05d6a87529bd8101215b8095ebcbb100461dc"
+      "bytes": 56023,
+      "sha256": "0c9356a022c4127d004124670c4eecbe26f7f5dca7eae5d14a10cb1785e80196"
      }
     },
     {
@@ -1060,8 +1078,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/teacup/scenes/wind-dusk.json",
-      "bytes": 63529,
-      "sha256": "308af02a77f53afd6363aeafaac93b61cae5b4a88cd5498f15e00de3701c4b67"
+      "bytes": 57049,
+      "sha256": "403f1df6779d5ed162ca829756dc95161c2ca995f63fb1783ff20009fd2256bb"
      }
     },
     {
@@ -1069,8 +1087,8 @@
      "part": "night",
      "live": {
       "path": "looks/teacup/scenes/wind-night.json",
-      "bytes": 63935,
-      "sha256": "1311c7ef1e29fb9b0e8c49a4a853fdc9ce1e1294f9a0b2a377fda0e0587985b8"
+      "bytes": 60172,
+      "sha256": "38e59c13b9a3550d0220126a2220075ed592cea38519756e1e3017db7cc2ce34"
      }
     }
    ]
@@ -1079,14 +1097,20 @@
    "id": "stitches",
    "name": "Stitched",
    "about": "A cottage and a sheep, cross by cross on linen.",
+   "preview": {
+    "path": "looks/stitches/preview.webp",
+    "bytes": 37934,
+    "sha256": "0581f1fd1faaaba9b8fc62c1d0f6b2f49a95d633f9446cb43a37999b58dea7b0"
+   },
+   "bytes": 2202169,
    "scenes": [
     {
      "state": "clear",
      "part": "day",
      "live": {
       "path": "looks/stitches/scenes/clear-day.json",
-      "bytes": 57032,
-      "sha256": "3082cc1c1996a9761cdecb99070c49e57e4cf2ce58354ebf8b46785b086b8663"
+      "bytes": 39942,
+      "sha256": "49d9313c359b35e3a5cccb33dd015781d68d4834be67ba5bfd5c66075215e9b0"
      }
     },
     {
@@ -1094,8 +1118,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/stitches/scenes/clear-dusk.json",
-      "bytes": 56668,
-      "sha256": "b2d2a09e99fe21b8cc9e97fc98b3866b86700f3c438cabff440ece8a7ff26abc"
+      "bytes": 40087,
+      "sha256": "43ddf22663bd142379902baea8297dfc50d55b6884e59220b01f410d92eecff7"
      }
     },
     {
@@ -1103,8 +1127,8 @@
      "part": "night",
      "live": {
       "path": "looks/stitches/scenes/clear-night.json",
-      "bytes": 56832,
-      "sha256": "944cacf236c92edc840b29597c9d5af307c71b71a33a07a5a28e3e81ceb1451f"
+      "bytes": 39975,
+      "sha256": "23e246412a2a25de2cf4188d9751435fab69309c9b0e76fb643741b50ac6cc12"
      }
     },
     {
@@ -1112,8 +1136,8 @@
      "part": "day",
      "live": {
       "path": "looks/stitches/scenes/fair-day.json",
-      "bytes": 58190,
-      "sha256": "64021a486d7a1619c7826beb92d9578e174223ae77e4c96ebf1c068f350fec49"
+      "bytes": 53431,
+      "sha256": "7bb73ed723c2038e1b7ab48ecfdf0a77c84e10c6bb3bde8e395d545fbb0dd680"
      }
     },
     {
@@ -1121,8 +1145,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/stitches/scenes/fair-dusk.json",
-      "bytes": 57728,
-      "sha256": "e6dea48545ac191e4589de823bb1a23f5287fe7155ed06bddd49e6fcfb0726ed"
+      "bytes": 52923,
+      "sha256": "ff197b81b8c10de01fe71d00c61f5f3fa8f6c6c2c92f883c35d2eeb82110de2c"
      }
     },
     {
@@ -1130,8 +1154,8 @@
      "part": "night",
      "live": {
       "path": "looks/stitches/scenes/fair-night.json",
-      "bytes": 57990,
-      "sha256": "6d6f6e9c1faf89b2b0ecc0ca01314b1b663015f1f27a1e32f629d7b6b15fdcb7"
+      "bytes": 53129,
+      "sha256": "40192d6b258647ed8fdb0c6bac63031f73d4503823eddd23b94c3ded586fcbb6"
      }
     },
     {
@@ -1139,8 +1163,8 @@
      "part": "day",
      "live": {
       "path": "looks/stitches/scenes/partly-day.json",
-      "bytes": 60350,
-      "sha256": "dd14d56c7c04fae5212ea47da4581d4ea95862f79ebff8ceffc70fd044569c0a"
+      "bytes": 55422,
+      "sha256": "2e43cbe780bf0dbba1272dff33b5678c17625c8e322e92d55c0d624ef788db1b"
      }
     },
     {
@@ -1148,8 +1172,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/stitches/scenes/partly-dusk.json",
-      "bytes": 60028,
-      "sha256": "27325ee54bf1ff5e0078f0973f9b14238b12a5eb51960141c85c3afa557f8f10"
+      "bytes": 54497,
+      "sha256": "629f2fee1795e113e18defa245f6b25e907906a0f9e5ca31d569bd12ddd3bddf"
      }
     },
     {
@@ -1157,8 +1181,8 @@
      "part": "night",
      "live": {
       "path": "looks/stitches/scenes/partly-night.json",
-      "bytes": 60220,
-      "sha256": "c2032f20bf7c739bc795796b8dc77e4e64f399e32e637a744d7986ef5455c342"
+      "bytes": 54563,
+      "sha256": "b0e365bfe60e42066520a28231ee45f66753c6403ffd2ef1a4e84729ed83f388"
      }
     },
     {
@@ -1166,8 +1190,8 @@
      "part": "day",
      "live": {
       "path": "looks/stitches/scenes/cloudy-day.json",
-      "bytes": 63299,
-      "sha256": "bcdc1058f2a7ce2064c98ededcc31207f6f306dca86f13515408f6d370991656"
+      "bytes": 58055,
+      "sha256": "2f29b2a68b11960bac250fc89ddbcfdabff278a8acc6c21878492152b3bfa221"
      }
     },
     {
@@ -1175,8 +1199,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/stitches/scenes/cloudy-dusk.json",
-      "bytes": 62571,
-      "sha256": "5ee855c40725f70cf25a85af7b24cdc51e30ed9228d70cb515b534b90ef9e5f4"
+      "bytes": 57179,
+      "sha256": "ba40adf8c169a02ec3eaab33d4a8f85fbf1ca0a3865e02f17a6a384ed4367b9f"
      }
     },
     {
@@ -1184,8 +1208,8 @@
      "part": "night",
      "live": {
       "path": "looks/stitches/scenes/cloudy-night.json",
-      "bytes": 62931,
-      "sha256": "1926193d97f9a27c8b053ee4f5276ada480b87ea8ddddf1aaec7fb4193eb40ed"
+      "bytes": 57427,
+      "sha256": "889ec10292ffda35bd114b9530b339ad454e854cf9d08cb5cf1985a048236e56"
      }
     },
     {
@@ -1193,8 +1217,8 @@
      "part": "day",
      "live": {
       "path": "looks/stitches/scenes/fog-day.json",
-      "bytes": 72536,
-      "sha256": "b2f9bec35ed2f301f74343aef2d047c3313bbf397538a2a97b0dafdb28588202"
+      "bytes": 67292,
+      "sha256": "1d33d141dceac9083471bb68ab2f15a232fbef908a49f6039b5beca81ccfe092"
      }
     },
     {
@@ -1202,8 +1226,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/stitches/scenes/fog-dusk.json",
-      "bytes": 71808,
-      "sha256": "ceffa3d912b97808e65767ec585cfc96fe2be623f2b6e7c787579a9d9f1d8701"
+      "bytes": 66416,
+      "sha256": "7b9695b72e023aeac1ef265e0093f6f4e8ea1f0cf7acc573dce84aebc367b0c8"
      }
     },
     {
@@ -1211,8 +1235,8 @@
      "part": "night",
      "live": {
       "path": "looks/stitches/scenes/fog-night.json",
-      "bytes": 72168,
-      "sha256": "d3e48e6dc7ea5cad5a94576585cda8243b23e86e11b08f0dea907bbad490f81d"
+      "bytes": 66664,
+      "sha256": "d4d2d11bcdfbc31c0481c51373520e6d45c86504e6ddcd763fa4f76d886f41df"
      }
     },
     {
@@ -1220,8 +1244,8 @@
      "part": "day",
      "live": {
       "path": "looks/stitches/scenes/rain-day.json",
-      "bytes": 71563,
-      "sha256": "0663b41db20172901445f35a62fb66ca6dda6f5c6548fedd5aefa2d2853c6c49"
+      "bytes": 66305,
+      "sha256": "ad24386f20164243dcca49a67a5af21eddd91f1b9b498f563f478efd9578f03d"
      }
     },
     {
@@ -1229,8 +1253,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/stitches/scenes/rain-dusk.json",
-      "bytes": 70933,
-      "sha256": "d074fb181c60cb41b252177ff3c17fa3a50a365310903d5b657e57245db5c05e"
+      "bytes": 65569,
+      "sha256": "364c87c27cd6369005d8186bb328c6c3dc6ea1690744c7737668741e4faad071"
      }
     },
     {
@@ -1238,8 +1262,8 @@
      "part": "night",
      "live": {
       "path": "looks/stitches/scenes/rain-night.json",
-      "bytes": 71355,
-      "sha256": "62a395771714c555be0a72cf5396acd5c69e3324baee1dc152ddf82d8931c4c1"
+      "bytes": 65809,
+      "sha256": "4cc01d94f35fbe35657dc88eb520deb60996c80c5eab3f03c9db64dde3eeb3f5"
      }
     },
     {
@@ -1247,8 +1271,8 @@
      "part": "day",
      "live": {
       "path": "looks/stitches/scenes/showers-day.json",
-      "bytes": 65685,
-      "sha256": "86172f4a5145391ec21c326442fc16e943c07f128900d4dad666c53c7bf2cddb"
+      "bytes": 62703,
+      "sha256": "d9eacd77b8cdd73eaf5f970b63e5b8a95c921d8e4ecd21ab3f96ef5573fee3b1"
      }
     },
     {
@@ -1256,8 +1280,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/stitches/scenes/showers-dusk.json",
-      "bytes": 65167,
-      "sha256": "88caede57dfac11c0c874e4441ad68d89d7892b38c0860d48a24170d384dea4c"
+      "bytes": 60454,
+      "sha256": "510e35c27e02ed7292d7360cd28825acf19769feda62cbaf3e2db00b9adba092"
      }
     },
     {
@@ -1265,8 +1289,8 @@
      "part": "night",
      "live": {
       "path": "looks/stitches/scenes/showers-night.json",
-      "bytes": 65267,
-      "sha256": "996d5df15f134d799c79a87d0a3011fb39a9ac025ca18b45ee266767209ba9c8"
+      "bytes": 59624,
+      "sha256": "3ba79e5b9a2f13e51b50ad7e6cb3c859be9d0b20de4c34e636d1abeb9f250e4e"
      }
     },
     {
@@ -1274,8 +1298,8 @@
      "part": "day",
      "live": {
       "path": "looks/stitches/scenes/sleet-day.json",
-      "bytes": 71237,
-      "sha256": "2de09f42c1c495118c02368908f2526ae74ad2cc6010ca0b50d45ae01ce1e705"
+      "bytes": 66035,
+      "sha256": "c1ab648cebe1c76b1fea30dee85a1705806c24dce0c875d7a87a4411fb7dcbc3"
      }
     },
     {
@@ -1283,8 +1307,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/stitches/scenes/sleet-dusk.json",
-      "bytes": 70719,
-      "sha256": "c3d0cbfe6b0e94db4035d2919bca5a24618de8edb82236b0f72cad7612996f7f"
+      "bytes": 65327,
+      "sha256": "5220fb3cda5b582d7a5b9ffb92a002d44c3990ff0ab370ef81839ef4ebfc1304"
      }
     },
     {
@@ -1292,8 +1316,8 @@
      "part": "night",
      "live": {
       "path": "looks/stitches/scenes/sleet-night.json",
-      "bytes": 71127,
-      "sha256": "de14b3bf30b103e006ea3e1652945f6beb19f4b976df7ea3554aebf3cc434d42"
+      "bytes": 65581,
+      "sha256": "474f95841f560d343246fe6222df97feadebbfae3ada1e7e39ee2d09b85ccf18"
      }
     },
     {
@@ -1301,8 +1325,8 @@
      "part": "day",
      "live": {
       "path": "looks/stitches/scenes/snow-day.json",
-      "bytes": 71322,
-      "sha256": "7c5677bf8cccdec434c6a110737927f5d13b981dc7d9d2ca6935102743c225c9"
+      "bytes": 71592,
+      "sha256": "50391627e524f226cfe087c14cde85071b98baa4b247dde96ba3a9f0951f72cb"
      }
     },
     {
@@ -1310,8 +1334,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/stitches/scenes/snow-dusk.json",
-      "bytes": 69866,
-      "sha256": "6487a34c343ea289d61b646294ab1ae81d472b3233aa3bbca5eadd3c7c5f01ef"
+      "bytes": 64972,
+      "sha256": "3a5901bacb2dceb79d6481bb1c05c1303b39be4059bedd4c1f439bbf748fd194"
      }
     },
     {
@@ -1319,8 +1343,8 @@
      "part": "night",
      "live": {
       "path": "looks/stitches/scenes/snow-night.json",
-      "bytes": 70254,
-      "sha256": "1798145e87bbef85fb9ebf8500c356c6eb4c8c0f05536485001cd243c2b330df"
+      "bytes": 65304,
+      "sha256": "1d7c053e4df46123e61f20fb7eea39e7c51485907810aa3934e4ec7a3176be80"
      }
     },
     {
@@ -1328,8 +1352,8 @@
      "part": "day",
      "live": {
       "path": "looks/stitches/scenes/storm-day.json",
-      "bytes": 73189,
-      "sha256": "2c07b5b91807d1730a3719f9244f052e98d112a2242369657295a83bb26264a5"
+      "bytes": 68026,
+      "sha256": "159a4b7a94c48f161ddd292ff33735662067f78ce0427ff0aef3632224b29281"
      }
     },
     {
@@ -1337,8 +1361,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/stitches/scenes/storm-dusk.json",
-      "bytes": 72867,
-      "sha256": "9e93b0bc2fecc17d54218654efef7646020fc17524bd5452accb6803059f03c5"
+      "bytes": 67588,
+      "sha256": "95c8acf58d4cd9c909e420eab7d6432163fbf64485dafb64253fa4e368dfe8a3"
      }
     },
     {
@@ -1346,8 +1370,8 @@
      "part": "night",
      "live": {
       "path": "looks/stitches/scenes/storm-night.json",
-      "bytes": 72951,
-      "sha256": "dcd55afb5b14192a2192dcfd4243bc44d8d237c319796bfc0367a1bcdfde9e9a"
+      "bytes": 67658,
+      "sha256": "eb6db79c7f4f9f0be260e44d0307056141343d1305e25845aac118df43073771"
      }
     },
     {
@@ -1355,8 +1379,8 @@
      "part": "day",
      "live": {
       "path": "looks/stitches/scenes/hot-day.json",
-      "bytes": 56164,
-      "sha256": "fd98b174a1982ff53a24b4b707030ab37db2eb434e51437e08a0d19b29366931"
+      "bytes": 42269,
+      "sha256": "a0788a1fd31349e8edb04a30628a5517be602e301abbb103ab06cd0013e0f508"
      }
     },
     {
@@ -1364,8 +1388,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/stitches/scenes/hot-dusk.json",
-      "bytes": 55316,
-      "sha256": "e12def0fc76c7836cf0d39758999026469c01eafe7cee478e3cb0e63e525a93e"
+      "bytes": 38320,
+      "sha256": "b6a258567ecefbd6742acaabe0d14ae1b4b16667a7c6069d2707602ba1df46c8"
      }
     },
     {
@@ -1373,8 +1397,8 @@
      "part": "night",
      "live": {
       "path": "looks/stitches/scenes/hot-night.json",
-      "bytes": 55424,
-      "sha256": "87a23ef26bec31dcbb1a0dccbe193c41f063daf745bec7bdf85aba95d854df01"
+      "bytes": 38060,
+      "sha256": "1a5c1b414911b8f17b9dc84186f4b00724f420ea83ade32bf171007388e64637"
      }
     },
     {
@@ -1382,8 +1406,8 @@
      "part": "day",
      "live": {
       "path": "looks/stitches/scenes/frost-day.json",
-      "bytes": 57742,
-      "sha256": "da5a9e5ec51bdc052ef33c079fd36130ae1a3fa063b826f5da8c2fb9340c4224"
+      "bytes": 41833,
+      "sha256": "89c6c590bf321a55c33a6a8e35bff04bda466aece74b87bdc4938cc971e070f4"
      }
     },
     {
@@ -1391,8 +1415,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/stitches/scenes/frost-dusk.json",
-      "bytes": 57042,
-      "sha256": "a979355fd55df2ed0b9996850075ca4620d3dfef9f9ea89446db92bd5e425d1f"
+      "bytes": 40901,
+      "sha256": "a31cc9f62a24b0b9637a6a37ca0c1cb0141efa4ea8b859b063541dbda7b3a051"
      }
     },
     {
@@ -1400,8 +1424,8 @@
      "part": "night",
      "live": {
       "path": "looks/stitches/scenes/frost-night.json",
-      "bytes": 56958,
-      "sha256": "7e60c0608722a49184e171a3d7382e4c88d0b9d013d2a6260e8d9c72eb39b8de"
+      "bytes": 40256,
+      "sha256": "eab5c59161cda1a5e636c258ff05d08067e253501cb08a81868d944cfdbaa833"
      }
     },
     {
@@ -1409,8 +1433,8 @@
      "part": "day",
      "live": {
       "path": "looks/stitches/scenes/wind-day.json",
-      "bytes": 58246,
-      "sha256": "e313d7f8ebfc9593fa1323f1136633ed5ead35faf24e0711823ad4ff6b2ad1b9"
+      "bytes": 56195,
+      "sha256": "3f6809e9f8da97a55920c9a8d7a1fdfce3f61eca9f6cc0644df5c01e89b8491e"
      }
     },
     {
@@ -1418,8 +1442,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/stitches/scenes/wind-dusk.json",
-      "bytes": 57784,
-      "sha256": "95feced16b194f497940c0296dbdc812e4c53a78b681a446841a990f32d7afe2"
+      "bytes": 52484,
+      "sha256": "68214606a26adb100ddbf4af72b002accbbf1d2ea2d2b0c40c4dc0fb118fd09f"
      }
     },
     {
@@ -1427,8 +1451,8 @@
      "part": "night",
      "live": {
       "path": "looks/stitches/scenes/wind-night.json",
-      "bytes": 57700,
-      "sha256": "319d2ac304d1e1d2e0fdd253cdd6a1f49a7161af31844828b3fe8447200f60af"
+      "bytes": 52302,
+      "sha256": "5239bf9581bd46d6850c54967f7886ea4a020ea4277f8c4e7f2a0f249f948ab3"
      }
     }
    ]
@@ -1437,14 +1461,20 @@
    "id": "pocket-whale",
    "name": "Pocket Whale",
    "about": "A whale that flies with a lighthouse on its back, in four tones.",
+   "preview": {
+    "path": "looks/pocket-whale/preview.webp",
+    "bytes": 26956,
+    "sha256": "8dbf5b2d7896b192bea2b4dbc80d4e19d5b82455df91fbb858082798c154ce6a"
+   },
+   "bytes": 925719,
    "scenes": [
     {
      "state": "clear",
      "part": "day",
      "live": {
       "path": "looks/pocket-whale/scenes/clear-day.json",
-      "bytes": 23288,
-      "sha256": "23c9eb221ae982905d5ffbd43883e694668a0d5f39a6398055963957be443ee6"
+      "bytes": 18821,
+      "sha256": "3ebd90da77338639532ffa73f7dd832513fec60be06129b97d30d3e31064b3cd"
      }
     },
     {
@@ -1452,8 +1482,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/pocket-whale/scenes/clear-dusk.json",
-      "bytes": 23274,
-      "sha256": "194e95f3c601a31eebe79c04c7d4419e0ee191e814157fd60dcc8a9ff619baed"
+      "bytes": 18807,
+      "sha256": "23e5cd7959c26dcdc166f14b3ff67a834698a83daa4d991255aeaf3bb30afea5"
      }
     },
     {
@@ -1461,8 +1491,8 @@
      "part": "night",
      "live": {
       "path": "looks/pocket-whale/scenes/clear-night.json",
-      "bytes": 23130,
-      "sha256": "3d6f36e314e350373e39e34d9c50edf6c105c909b568e0cb47eebfdbf0baea72"
+      "bytes": 18721,
+      "sha256": "8cf76801a3e6b3ca847de7b0ca8fda570714a1e17b163dc413295be9218d4c76"
      }
     },
     {
@@ -1470,8 +1500,8 @@
      "part": "day",
      "live": {
       "path": "looks/pocket-whale/scenes/fair-day.json",
-      "bytes": 24374,
-      "sha256": "4248288644183d91d2e137df0e4c0a2f9a282607c1a3d836f09e0d245f806f0c"
+      "bytes": 19278,
+      "sha256": "d884335ccd951d3277a63dace310eeaf4651a34a0a5b5e311efe7e84a2c20b21"
      }
     },
     {
@@ -1479,8 +1509,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/pocket-whale/scenes/fair-dusk.json",
-      "bytes": 24360,
-      "sha256": "044dc8ec5e3be90a5264496209c88bb5ed02f0d8eb00a2bc143cfb3bf7b56903"
+      "bytes": 19264,
+      "sha256": "39dbf37052b9941a3aecb5454bd8791f0d5eea2e105725351b4d3b5d7033e594"
      }
     },
     {
@@ -1488,8 +1518,8 @@
      "part": "night",
      "live": {
       "path": "looks/pocket-whale/scenes/fair-night.json",
-      "bytes": 24216,
-      "sha256": "8428a8879150e869de3ab9277b34e9196518d836bea2f0e6f1c70953a6c2f7bc"
+      "bytes": 19178,
+      "sha256": "ec574d3467992d86ba8648ab58cf3f7d3fc6a92871039fb983c7aafc4f20cf0d"
      }
     },
     {
@@ -1497,8 +1527,8 @@
      "part": "day",
      "live": {
       "path": "looks/pocket-whale/scenes/partly-day.json",
-      "bytes": 25682,
-      "sha256": "0c62fe0d67f8acc6f71d0d4865f82020246eacfa2b35560b5c85e87b986ea0d9"
+      "bytes": 19800,
+      "sha256": "05cd944240535bb4a33062651677902d347ce19ecc4645b46f5d09fade6f02ce"
      }
     },
     {
@@ -1506,8 +1536,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/pocket-whale/scenes/partly-dusk.json",
-      "bytes": 25668,
-      "sha256": "074eca33d199418d82ff3e3f3ce4c203608e1dba7f0c9579842d4ccb765af41f"
+      "bytes": 19786,
+      "sha256": "f08b349d4b45f86c305b2d11c070cfeee05f7a2848070722dce452bf7f6ee0b8"
      }
     },
     {
@@ -1515,8 +1545,8 @@
      "part": "night",
      "live": {
       "path": "looks/pocket-whale/scenes/partly-night.json",
-      "bytes": 25524,
-      "sha256": "785be5491fabdb05b4ba3c7679ad5b78426b7a469e433d83a42da832d1f1522a"
+      "bytes": 19700,
+      "sha256": "b0fd39bf4166e22507aa7e3652e61e2b038ebc1d20e9c5e1e1a7f367b03fe2a3"
      }
     },
     {
@@ -1524,8 +1554,8 @@
      "part": "day",
      "live": {
       "path": "looks/pocket-whale/scenes/cloudy-day.json",
-      "bytes": 26193,
-      "sha256": "e737d8728d412d752e85061d8d06144243177ec9c0a5add4e6c0944f9513eedf"
+      "bytes": 20200,
+      "sha256": "3f4b9327d70877f0ac33dbd512926db94cec317ffeb15c8ddd9017d75597123c"
      }
     },
     {
@@ -1533,8 +1563,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/pocket-whale/scenes/cloudy-dusk.json",
-      "bytes": 26193,
-      "sha256": "c6dcc0df59c9110c3f0b010c1c1848ea4610b6e850e31bcd39e98be821ead3be"
+      "bytes": 20200,
+      "sha256": "5243e2727d0d24d64683cc97930984400e45242a56320ee8f96b9964891bff07"
      }
     },
     {
@@ -1542,8 +1572,8 @@
      "part": "night",
      "live": {
       "path": "looks/pocket-whale/scenes/cloudy-night.json",
-      "bytes": 29775,
-      "sha256": "d7381dbad01d6de8c26fe779b932d1c2e663c758d81f67927e008fbd6a7cf559"
+      "bytes": 21562,
+      "sha256": "ed191b2e4b6209d8cc6db3199e32c23cb2d9af4212cc4795856d0eec4473519a"
      }
     },
     {
@@ -1551,8 +1581,8 @@
      "part": "day",
      "live": {
       "path": "looks/pocket-whale/scenes/fog-day.json",
-      "bytes": 37212,
-      "sha256": "6da083888d1f6a6511160b68f48c41b1e13400b81fa59330c5a86d17bc4fcdfa"
+      "bytes": 29987,
+      "sha256": "d8ba15cd7d4450666e35d72d2551419e3a3de99021357d41d39ae6bf91407e4b"
      }
     },
     {
@@ -1560,8 +1590,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/pocket-whale/scenes/fog-dusk.json",
-      "bytes": 37212,
-      "sha256": "19870a7428cbfe76306d30328d20301c66c435f550db3c62c20dd31093557034"
+      "bytes": 29987,
+      "sha256": "47f2a37d79e806b3fedcedd4cee5bf2a206b77d08ba8a8f43525cf48509e6410"
      }
     },
     {
@@ -1569,8 +1599,8 @@
      "part": "night",
      "live": {
       "path": "looks/pocket-whale/scenes/fog-night.json",
-      "bytes": 38702,
-      "sha256": "412bc92d4d838a86908e72af4b68e4a79c4d2ff1595768c41eb28b44ec92a432"
+      "bytes": 30429,
+      "sha256": "3bb7da0827e90bfd2075c9a011739c177222e40a51599f86cce9dbfe0e26c0db"
      }
     },
     {
@@ -1578,8 +1608,8 @@
      "part": "day",
      "live": {
       "path": "looks/pocket-whale/scenes/rain-day.json",
-      "bytes": 34281,
-      "sha256": "6b09dcce06b5f2bcc9930206479bc925cc1a934310206fe51c98c8b2cc6fdc81"
+      "bytes": 28288,
+      "sha256": "010271fa9447a2045f5e69bf7e9ffa430ae6bd8f3dafd12be68245424b6752a6"
      }
     },
     {
@@ -1587,8 +1617,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/pocket-whale/scenes/rain-dusk.json",
-      "bytes": 34281,
-      "sha256": "7e3212d11b32603c7f8483676a5becc1fa73b92a943b29e8cf7643bcb394dcb0"
+      "bytes": 28288,
+      "sha256": "bad3e75a014b92ebd506441ada5efed2c840b08da791093d0f736a3d085b3266"
      }
     },
     {
@@ -1596,8 +1626,8 @@
      "part": "night",
      "live": {
       "path": "looks/pocket-whale/scenes/rain-night.json",
-      "bytes": 36317,
-      "sha256": "f4215c4b7d3a92461afd6b652571f6826121d9e13546a4893974393dde40cc90"
+      "bytes": 29152,
+      "sha256": "8b7b24fe47f22fba6963fd1452ad05931c66df44278f911ef0835b3f7167ac7f"
      }
     },
     {
@@ -1605,8 +1635,8 @@
      "part": "day",
      "live": {
       "path": "looks/pocket-whale/scenes/showers-day.json",
-      "bytes": 26602,
-      "sha256": "0d26bf1bdcc3d8f1c8f3aa00d35b41902f4f9265a008180488b6b3130b88d2e5"
+      "bytes": 22998,
+      "sha256": "a408229e7d291a9a9445f5338131a94699aa39b76d7a1066e59d4cca65b55fae"
      }
     },
     {
@@ -1614,8 +1644,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/pocket-whale/scenes/showers-dusk.json",
-      "bytes": 26588,
-      "sha256": "1046c8e75df460f35809df185c59f3be28f4b17647d4b9f431ca6ac266f66ada"
+      "bytes": 22984,
+      "sha256": "c57a15a4054ffba83b814c5b304e845279b91dc34cedb3f8bfcd671939887f01"
      }
     },
     {
@@ -1623,8 +1653,8 @@
      "part": "night",
      "live": {
       "path": "looks/pocket-whale/scenes/showers-night.json",
-      "bytes": 28694,
-      "sha256": "96ac162d2d1d1b3a686f11b4d49810901340ca47dcb7fd80e976bbf00e42995a"
+      "bytes": 23918,
+      "sha256": "76b4c0ddc2d51ce1bc04ad5aa49f675fad0935207e0cfdf46824dc17b70ef6fe"
      }
     },
     {
@@ -1632,8 +1662,8 @@
      "part": "day",
      "live": {
       "path": "looks/pocket-whale/scenes/sleet-day.json",
-      "bytes": 34712,
-      "sha256": "9d3f2aea596c53b8bff483cd9f5daf1df9fc87af222405a09e96076d2512c222"
+      "bytes": 28644,
+      "sha256": "6d8da1bea64d9cedad1569b8b62c84e75423f748f64183ce6d51708eb323ccc5"
      }
     },
     {
@@ -1641,8 +1671,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/pocket-whale/scenes/sleet-dusk.json",
-      "bytes": 34712,
-      "sha256": "6afa50677fe72662c4da2072a7e3c0cfbaca26d98abc684cbe51a2df7b191be4"
+      "bytes": 28644,
+      "sha256": "1d75937b9a96765d7d13018cacfbc331cf1b7912e8272301a31b3c1d4d7fce1c"
      }
     },
     {
@@ -1650,8 +1680,8 @@
      "part": "night",
      "live": {
       "path": "looks/pocket-whale/scenes/sleet-night.json",
-      "bytes": 36748,
-      "sha256": "5d48adca4e1e043041d165b8400b7388784eaffc1e8a1a7967a0560c035bede4"
+      "bytes": 29508,
+      "sha256": "395c568106675b6659742807209ef0fef709952f19291fcc320996c7711fbaa4"
      }
     },
     {
@@ -1659,8 +1689,8 @@
      "part": "day",
      "live": {
       "path": "looks/pocket-whale/scenes/snow-day.json",
-      "bytes": 34437,
-      "sha256": "12d56dbd7118c493bc01d0eb7ff51e8de414d694ff8184cdddba4261a063d141"
+      "bytes": 28369,
+      "sha256": "b1e37f75a1f411bf741956a251f0b8caea34059d0969d6766aafec2bb861254a"
      }
     },
     {
@@ -1668,8 +1698,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/pocket-whale/scenes/snow-dusk.json",
-      "bytes": 34437,
-      "sha256": "b014b70beef4565cb7df0d6fffdeeb99c1041c52d5900918f957a7b93ee16062"
+      "bytes": 28369,
+      "sha256": "505309707694e4097324cc0e9c0865b87652fff0f7f4a909d5a0c44859a96b2f"
      }
     },
     {
@@ -1677,8 +1707,8 @@
      "part": "night",
      "live": {
       "path": "looks/pocket-whale/scenes/snow-night.json",
-      "bytes": 36473,
-      "sha256": "fc53f745a48e027e76518e2ade5ae91845472880836c82e08b3e14e86b38c7c7"
+      "bytes": 29233,
+      "sha256": "ee4ec5e9081a07df998b9da6c726760548f61ea62a9561aa8e95dc773cb6f150"
      }
     },
     {
@@ -1686,8 +1716,8 @@
      "part": "day",
      "live": {
       "path": "looks/pocket-whale/scenes/storm-day.json",
-      "bytes": 44421,
-      "sha256": "74ad908f7cf0699f16052070c041f195068749c7c367179398ecd6a0fb76e779"
+      "bytes": 34125,
+      "sha256": "c2676fc150b50e063d8e5bd5d132aa240fd7d2bb4567ee92b47c112d9efd7629"
      }
     },
     {
@@ -1695,8 +1725,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/pocket-whale/scenes/storm-dusk.json",
-      "bytes": 44435,
-      "sha256": "1b66b5f650a1f5443006b9699f0c153fe17b2d011ff7d658e94f5f2fd8e3e844"
+      "bytes": 34139,
+      "sha256": "17d39da6432616c8e90315f5b7f529dc4af49f4f5c974903c02a84485c7e5451"
      }
     },
     {
@@ -1704,8 +1734,8 @@
      "part": "night",
      "live": {
       "path": "looks/pocket-whale/scenes/storm-night.json",
-      "bytes": 44421,
-      "sha256": "b8cf0ea7ce4c277c46d72fac692a5bba86d090bbcc54be747ded721633522528"
+      "bytes": 34125,
+      "sha256": "c895971fa9842a83cd9a502866155465e313756cb65679630f77a2e31fb0980d"
      }
     },
     {
@@ -1713,8 +1743,8 @@
      "part": "day",
      "live": {
       "path": "looks/pocket-whale/scenes/hot-day.json",
-      "bytes": 23302,
-      "sha256": "a7b96bc2c48e6fc2998f10a979b9f3ea0db91abfee6a5cec93f89b56009b0498"
+      "bytes": 18835,
+      "sha256": "c92b7f437bbff723f2a47ac8f2407e68b7399fa9973608f42b65b9534d1050c6"
      }
     },
     {
@@ -1722,8 +1752,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/pocket-whale/scenes/hot-dusk.json",
-      "bytes": 23274,
-      "sha256": "a64f7c861587c7ffb7e1d2213c3352405991098121fba084cbb813bf0f4eb1f1"
+      "bytes": 18807,
+      "sha256": "8a585233a7f359f8c6ea38bb6886f60304b3f367f7f36fab0127f0b532a321af"
      }
     },
     {
@@ -1731,8 +1761,8 @@
      "part": "night",
      "live": {
       "path": "looks/pocket-whale/scenes/hot-night.json",
-      "bytes": 21584,
-      "sha256": "fa0745b41eb01c4ac14b6aa7b6ae74e961016245efe16f52d0cc53f965899b13"
+      "bytes": 18223,
+      "sha256": "72c4fdf7f636adc6d6a3db6d90b014b59cba2ff005525684110262151d20f9d2"
      }
     },
     {
@@ -1740,8 +1770,8 @@
      "part": "day",
      "live": {
       "path": "looks/pocket-whale/scenes/frost-day.json",
-      "bytes": 19811,
-      "sha256": "9662901fb7687cabb9a3612445f3f8f779f3a309125a60e031ac73d544312374"
+      "bytes": 17547,
+      "sha256": "669d889eba41d32234df31861fde8036ac658f666fe2ff138adef266f5b3bc36"
      }
     },
     {
@@ -1749,8 +1779,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/pocket-whale/scenes/frost-dusk.json",
-      "bytes": 19797,
-      "sha256": "8e4bd2da022aefcdadade9fe4b39a40141da6bbc983003a2993377edc2b843cd"
+      "bytes": 17533,
+      "sha256": "0a0e8e50ea96b1174a4f52c2b3977598908e4d9fa6290da65efe89337befbcca"
      }
     },
     {
@@ -1758,8 +1788,8 @@
      "part": "night",
      "live": {
       "path": "looks/pocket-whale/scenes/frost-night.json",
-      "bytes": 23463,
-      "sha256": "e20b66c7f67db58d208b62447b967dc571a48fd70d266d9938fa92cd6d78799c"
+      "bytes": 18979,
+      "sha256": "28265b56fee453d228c414171560e53a169aac1ae73ab637d0bb1657805e5554"
      }
     },
     {
@@ -1767,8 +1797,8 @@
      "part": "day",
      "live": {
       "path": "looks/pocket-whale/scenes/wind-day.json",
-      "bytes": 22215,
-      "sha256": "154e1e22fd77208b7f5c50d5df63e8eae8c29dad9d193c6077101aa30eb199c4"
+      "bytes": 19457,
+      "sha256": "45231099b7e4b8ce687e37f8079462f89d1645a9116eff38ad17893b00a4a450"
      }
     },
     {
@@ -1776,8 +1806,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/pocket-whale/scenes/wind-dusk.json",
-      "bytes": 22201,
-      "sha256": "3246b39ff080c0276c8fd3d4381b0c8ffe61a94ca9f8618b60dbac06d9b87584"
+      "bytes": 19443,
+      "sha256": "28a8d36375af94db6e7be84195c2f13cb5a8e1243376557781702617f0f83ba0"
      }
     },
     {
@@ -1785,8 +1815,8 @@
      "part": "night",
      "live": {
       "path": "looks/pocket-whale/scenes/wind-night.json",
-      "bytes": 24321,
-      "sha256": "5a2828302afac841c2f80296f065fe85b2bd853a2cddf55b043ad44918aa4816"
+      "bytes": 20391,
+      "sha256": "dcee8d1e25268d9e41426ea21a23c05b74f3331691d4ec51008b03d00d0af9fc"
      }
     }
    ]

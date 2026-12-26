@@ -2,7 +2,7 @@
 
 A look is a small world for a weather app. It has one live picture for each kind of weather, by day, at dusk and at night: 13 states in 3 parts of the day.
 
-`looks/looks.json` lists them. Each has `id`, `name`, `about` and `scenes`, a list of `state`, `part` and `live` (path, bytes, sha256). The files are ordinary live files, see [FORMAT.md](FORMAT.md), drawn for a window of 3 by 2. In a square place, show the middle.
+`looks/looks.json` lists them. Each has `id`, `name`, `about`, `preview` (a small WebP of a fair day, 360 by 240), `bytes` (all its scenes together, 4 MB at most) and `scenes`, a list of `state`, `part` and `live` (path, bytes, sha256). The files are ordinary live files, see [FORMAT.md](FORMAT.md), drawn for a window of 3 by 2. In a square place, show the middle.
 
 | State | When |
 | --- | --- |
@@ -23,4 +23,6 @@ With Reduce motion, draw one picture, at the second that `still` names.
 
 ## Making one
 
-`looks/<id>/make.py` draws it, with `tools/looks.py` for the sky, the light and what falls. `python3 looks/<id>/make.py` draws all 39, `python3 looks/<id>/make.py storm night` only one. Then add it to `looks/about.json` and run `python3 tools/looks.py`: it checks that nothing is missing, sizes, layers and loops.
+`looks/<id>/make.py` draws it, with `tools/looks.py` for the sky, the light and what falls. `python3 looks/<id>/make.py` draws all 39, `python3 looks/<id>/make.py storm night` only one. Then add it to `looks/about.json` and run `python3 tools/looks.py`: it checks that nothing is missing, sizes, layers and loops, and makes the preview.
+
+Fetch a look whole when somebody chooses it. One scene at a time would tell the server what the weather is where that person lives.
