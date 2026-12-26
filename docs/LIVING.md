@@ -44,7 +44,7 @@ The result is a live wallpaper like any other: at most 64 layers, a loop of 60 s
 
 Each of the two files keeps to the limit of 256 KB for a live file. Together they can have up to 370 KB, so check the size of each before you put them together, not after.
 
-A device needs one scene and one weather file at a time, 300 KB on average, 370 KB at most. When the hour or the weather changes, fade slowly at the same second of the loop.
+A device needs one scene and one weather file at a time, about 265 KB on average, 370 KB at most. When the hour or the weather changes, fade slowly at the same second of the loop.
 
 ## What a launcher has to know
 
