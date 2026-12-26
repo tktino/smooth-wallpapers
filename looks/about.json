@@ -1,0 +1,27 @@
+[
+ {
+  "id": "cat-window",
+  "name": "Socks and Tiny",
+  "about": "Two cats at the window. What they do says what it is like outside."
+ },
+ {
+  "id": "city-corner",
+  "name": "City Corner",
+  "about": "A small street with a tram. People carry what the weather asks for."
+ },
+ {
+  "id": "teacup",
+  "name": "Storm in a Teacup",
+  "about": "All the weather there is, over one cup of tea."
+ },
+ {
+  "id": "stitches",
+  "name": "Stitched",
+  "about": "A cottage and a sheep, cross by cross on linen."
+ },
+ {
+  "id": "pocket-whale",
+  "name": "Pocket Whale",
+  "about": "A whale that flies with a lighthouse on its back, in four tones."
+ }
+]

@@ -58,6 +58,12 @@ def moved(layer, t):
 
 
 def sprite(rows, colors):
+    return decoded(tuple(rows), tuple(colors.items())).copy()
+
+
+@functools.lru_cache(512)
+def decoded(rows, colors):
+    colors = dict(colors)
     im = Image.new("RGBA", (max(map(len, rows)), len(rows)))
     for y, row in enumerate(rows):
         for x, c in enumerate(row):

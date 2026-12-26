@@ -325,6 +325,10 @@ The gallery is in the edition of Smooth Launcher that you install yourself. The 
 
 The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
+## Weather looks and icons
+
+New, and not in the launcher yet: five small worlds for the weather app, each with 13 kinds of weather by day, at dusk and at night ([docs/LOOKS.md](docs/LOOKS.md)), and the first 20 icons of a drawn set ([docs/ICONS.md](docs/ICONS.md)).
+
 ## Add a wallpaper
 
 1. Make a folder in `wallpapers/`, named with small letters, digits and dashes.

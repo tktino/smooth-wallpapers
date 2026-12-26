@@ -1,0 +1,1795 @@
+{
+ "format": 1,
+ "looks": [
+  {
+   "id": "cat-window",
+   "name": "Socks and Tiny",
+   "about": "Two cats at the window. What they do says what it is like outside.",
+   "scenes": [
+    {
+     "state": "clear",
+     "part": "day",
+     "live": {
+      "path": "looks/cat-window/scenes/clear-day.json",
+      "bytes": 94057,
+      "sha256": "8bded774cacf97eaf9193873ad06dcb9edf5560144ca8ae0ef72aef79a11d375"
+     }
+    },
+    {
+     "state": "clear",
+     "part": "dusk",
+     "live": {
+      "path": "looks/cat-window/scenes/clear-dusk.json",
+      "bytes": 94365,
+      "sha256": "927bcaf6a4dc808938f96d2124c75771de7dfd4aa2f6118d33d16afbba20220a"
+     }
+    },
+    {
+     "state": "clear",
+     "part": "night",
+     "live": {
+      "path": "looks/cat-window/scenes/clear-night.json",
+      "bytes": 91780,
+      "sha256": "c41dd35d216f5d1e4d167a69df6f1f97e853e936e7625136ec0f3b59a1433512"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "day",
+     "live": {
+      "path": "looks/cat-window/scenes/fair-day.json",
+      "bytes": 103029,
+      "sha256": "739ece19dac62c2f1f0d0af178dc21693023ee3c1af36727234e7c8f2b8df0a9"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "dusk",
+     "live": {
+      "path": "looks/cat-window/scenes/fair-dusk.json",
+      "bytes": 103561,
+      "sha256": "36f7b748153f8813f6e262a72b0d2d2f752dc4fe0ad6449a71cf569145da8f79"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "night",
+     "live": {
+      "path": "looks/cat-window/scenes/fair-night.json",
+      "bytes": 97652,
+      "sha256": "103746464d2011c64e689cd4549732e156b800f1afbed7987541e4c5f5d09cf3"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "day",
+     "live": {
+      "path": "looks/cat-window/scenes/partly-day.json",
+      "bytes": 106507,
+      "sha256": "3bc5865926422879582737f1d1276b58114bd92955b0ee8ed40983aba4bbf90f"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "dusk",
+     "live": {
+      "path": "looks/cat-window/scenes/partly-dusk.json",
+      "bytes": 106927,
+      "sha256": "4b5a1ca1320e962463d5d27f5656b8c0fabbe9a329c9a1563aa25784b64a5ef5"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "night",
+     "live": {
+      "path": "looks/cat-window/scenes/partly-night.json",
+      "bytes": 103658,
+      "sha256": "a934cc4862edd24789b6a052cf1e4316f4013e0cb76e04ee975d6415db940e10"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "day",
+     "live": {
+      "path": "looks/cat-window/scenes/cloudy-day.json",
+      "bytes": 105022,
+      "sha256": "153557d0d9d0fb0098fb547d0680e2990b7367c805c857301238cb611188254c"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "dusk",
+     "live": {
+      "path": "looks/cat-window/scenes/cloudy-dusk.json",
+      "bytes": 105610,
+      "sha256": "633f105d4ffef16cbf0362ef48ab83e8b68f47ed6fecf7a67ef197554344a77d"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "night",
+     "live": {
+      "path": "looks/cat-window/scenes/cloudy-night.json",
+      "bytes": 102748,
+      "sha256": "ab5ff41fcca4cbac7040f66003017cb277036f062f75f299088f15d0b87eb0f7"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "day",
+     "live": {
+      "path": "looks/cat-window/scenes/fog-day.json",
+      "bytes": 229319,
+      "sha256": "f922f2d548571ea9a79f710293ae4a0a301c68ad827a326b63625613b1c1cbae"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "dusk",
+     "live": {
+      "path": "looks/cat-window/scenes/fog-dusk.json",
+      "bytes": 229697,
+      "sha256": "8df4d1cf3a4c2d31155aa007cd3259564114113d12b68216e4034d6963118be4"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "night",
+     "live": {
+      "path": "looks/cat-window/scenes/fog-night.json",
+      "bytes": 229403,
+      "sha256": "4dc4699831ba6c12a3c157662a0e9f9bc54df0dccc36ac7139df965e0512de8b"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "day",
+     "live": {
+      "path": "looks/cat-window/scenes/rain-day.json",
+      "bytes": 184873,
+      "sha256": "dc03306ad1eb6aeaba613000a13632529fc14407e850dc751a1f090e70ee4b29"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "dusk",
+     "live": {
+      "path": "looks/cat-window/scenes/rain-dusk.json",
+      "bytes": 185223,
+      "sha256": "0ffa469181d487950c1114afd71fd4adec0e85b7dd5db1d5d70a7e56847fbd07"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "night",
+     "live": {
+      "path": "looks/cat-window/scenes/rain-night.json",
+      "bytes": 184831,
+      "sha256": "0b5e100a28219a38e93a17e675bdbd74a2fab79b577a8f3cb7ab547853f8076a"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "day",
+     "live": {
+      "path": "looks/cat-window/scenes/showers-day.json",
+      "bytes": 187163,
+      "sha256": "c41e0c2c0561e18d240bd95b88627e59e16cd77f4723c1d1ef922576a8717394"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "dusk",
+     "live": {
+      "path": "looks/cat-window/scenes/showers-dusk.json",
+      "bytes": 187597,
+      "sha256": "3591a4478225592cbf46b2c797bba56a4b627ae52081074f234c5b9c84253471"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "night",
+     "live": {
+      "path": "looks/cat-window/scenes/showers-night.json",
+      "bytes": 187345,
+      "sha256": "852f865bb0cbaf7ee195088cbf017424774e713f29d988c2644847e7986f8f59"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "day",
+     "live": {
+      "path": "looks/cat-window/scenes/sleet-day.json",
+      "bytes": 195256,
+      "sha256": "51a2958678ae09fa17a4fd76551c000a976f44972716c3227d5c29bfc28da3bc"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "dusk",
+     "live": {
+      "path": "looks/cat-window/scenes/sleet-dusk.json",
+      "bytes": 195956,
+      "sha256": "9388293c21905cac55f3959784b741a59fe22b650b678954dcfa46543632b1ce"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "night",
+     "live": {
+      "path": "looks/cat-window/scenes/sleet-night.json",
+      "bytes": 195368,
+      "sha256": "220575e34f3bbfbb292895d9eee07c9e3a0ffe659da59b1765c10184474ba501"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "day",
+     "live": {
+      "path": "looks/cat-window/scenes/snow-day.json",
+      "bytes": 191698,
+      "sha256": "469ab6c0e67ff87c3c5dafa4f4e07b5fc0fbee7aefd776c8bfcc3306a0db3b1a"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "dusk",
+     "live": {
+      "path": "looks/cat-window/scenes/snow-dusk.json",
+      "bytes": 191586,
+      "sha256": "36af1c070ceb638b2844972e3f06dafc483eb1a68f4f9b0b9c763649ecc919be"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "night",
+     "live": {
+      "path": "looks/cat-window/scenes/snow-night.json",
+      "bytes": 191740,
+      "sha256": "09ab3e4e22c384f8bb391a857babfbe461ba49b1aa03f544f89d47cb50896591"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "day",
+     "live": {
+      "path": "looks/cat-window/scenes/storm-day.json",
+      "bytes": 187915,
+      "sha256": "019ef41ad06e0c6774ddccc93d3efec03deabe4b20e2c8def553a83934eb6f40"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "dusk",
+     "live": {
+      "path": "looks/cat-window/scenes/storm-dusk.json",
+      "bytes": 187971,
+      "sha256": "5e744d5f26d3e4c68fa5aad8db4128d47d370b8ceeb6b8900827215eb48e2bf7"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "night",
+     "live": {
+      "path": "looks/cat-window/scenes/storm-night.json",
+      "bytes": 187677,
+      "sha256": "356388a0e18765101c2652599531314e3369c52abf713d5ace9c5992975e7577"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "day",
+     "live": {
+      "path": "looks/cat-window/scenes/hot-day.json",
+      "bytes": 92973,
+      "sha256": "cb3281dd073e5eb8a4ac5046eadd7be0520eccf80c8d42ad632bc24ccb1673b1"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "dusk",
+     "live": {
+      "path": "looks/cat-window/scenes/hot-dusk.json",
+      "bytes": 93197,
+      "sha256": "ce28241e4def0e937ffe2e76ce20f87e86bd235745fc17cf21adb3b686741660"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "night",
+     "live": {
+      "path": "looks/cat-window/scenes/hot-night.json",
+      "bytes": 93071,
+      "sha256": "c7abc8b68b2831fec65b3a2c4ce20bbde3cd254a85aace8e21789af63eb7d4c5"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "day",
+     "live": {
+      "path": "looks/cat-window/scenes/frost-day.json",
+      "bytes": 123826,
+      "sha256": "0724dfb94cbc724e7bc3ee25148a6f1b8d3290096c30d29292ae37c945eec189"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "dusk",
+     "live": {
+      "path": "looks/cat-window/scenes/frost-dusk.json",
+      "bytes": 124148,
+      "sha256": "d9fa80f80530627e5e3e1484a9ac40a9879e53f14ebf815047bf201fced82d06"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "night",
+     "live": {
+      "path": "looks/cat-window/scenes/frost-night.json",
+      "bytes": 124470,
+      "sha256": "ea12040645ad121ec11003ca6d8ad9a5502bf24a1ca194ce104c82d55d92cf31"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "day",
+     "live": {
+      "path": "looks/cat-window/scenes/wind-day.json",
+      "bytes": 100733,
+      "sha256": "23a1d5359d10b532c7022363e1681eeb598f5b9657c63495b81b5435fbbd9284"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "dusk",
+     "live": {
+      "path": "looks/cat-window/scenes/wind-dusk.json",
+      "bytes": 101223,
+      "sha256": "40805ed76a20e91e041f7472dbf8c2377ab9a55e7791a74b0be8528c86fbef87"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "night",
+     "live": {
+      "path": "looks/cat-window/scenes/wind-night.json",
+      "bytes": 101125,
+      "sha256": "e6e4fe639450021dadb1699a2c4b24fd47ec191484e9ded49a7555518b9055f8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "city-corner",
+   "name": "City Corner",
+   "about": "A small street with a tram. People carry what the weather asks for.",
+   "scenes": [
+    {
+     "state": "clear",
+     "part": "day",
+     "live": {
+      "path": "looks/city-corner/scenes/clear-day.json",
+      "bytes": 73956,
+      "sha256": "fe0cc3267f2861f69424c7accb5561cd51d95d11a42e36cadba9467d4ba56807"
+     }
+    },
+    {
+     "state": "clear",
+     "part": "dusk",
+     "live": {
+      "path": "looks/city-corner/scenes/clear-dusk.json",
+      "bytes": 73998,
+      "sha256": "6d88545e0bc55ec432a3592a6aab35ec1b7a0dbd433827fded6be17f86cf5212"
+     }
+    },
+    {
+     "state": "clear",
+     "part": "night",
+     "live": {
+      "path": "looks/city-corner/scenes/clear-night.json",
+      "bytes": 74726,
+      "sha256": "849c7093ac3c04ea7f3b6a475e9d1b7c267a5f12c3be1290f21ad7c309a6cece"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "day",
+     "live": {
+      "path": "looks/city-corner/scenes/fair-day.json",
+      "bytes": 93849,
+      "sha256": "ff133469bdbf514a53e60a4fe6645486e2c89061675b5344aebcdecdba7a5868"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "dusk",
+     "live": {
+      "path": "looks/city-corner/scenes/fair-dusk.json",
+      "bytes": 93905,
+      "sha256": "8b789a43299ee2c4d54e88c027dbb1f267c95ac6263d597d3262b8e18a51fde7"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "night",
+     "live": {
+      "path": "looks/city-corner/scenes/fair-night.json",
+      "bytes": 94927,
+      "sha256": "a42dc5e5f0114f5a2bc6b58da04ad2f36fbd4289dcb08b46425598b8d0d95c8a"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "day",
+     "live": {
+      "path": "looks/city-corner/scenes/partly-day.json",
+      "bytes": 100364,
+      "sha256": "65a43bf26686295960741bc22214c675e03a594dec2863a20fcd49dd84061352"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "dusk",
+     "live": {
+      "path": "looks/city-corner/scenes/partly-dusk.json",
+      "bytes": 100574,
+      "sha256": "fe2716452f0ea106f9ea2df0df1e2e5955281c73729232000cbc290ab7eeba0f"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "night",
+     "live": {
+      "path": "looks/city-corner/scenes/partly-night.json",
+      "bytes": 101610,
+      "sha256": "935525bf7876c91c1540f00f816588b4facedf41d67225c31a2ac7550cd90225"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "day",
+     "live": {
+      "path": "looks/city-corner/scenes/cloudy-day.json",
+      "bytes": 99036,
+      "sha256": "d806cddd87b2ea11953ac3189c509823e4d993dd0d8162b7289f7da29e9d6927"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "dusk",
+     "live": {
+      "path": "looks/city-corner/scenes/cloudy-dusk.json",
+      "bytes": 99190,
+      "sha256": "09136f22c9c4a2f3eadee8253b0a9d63c645b615329d04a00cd28df222dfbae2"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "night",
+     "live": {
+      "path": "looks/city-corner/scenes/cloudy-night.json",
+      "bytes": 99946,
+      "sha256": "d1bb7cf08739258931770cce9b9ab5891f0532dafffeab8a9edfcf89788f1157"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "day",
+     "live": {
+      "path": "looks/city-corner/scenes/fog-day.json",
+      "bytes": 212017,
+      "sha256": "48ad8c7faa2649a189d10075e508604a5e8fd4c346e898fa2d24d0785e1d2d77"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "dusk",
+     "live": {
+      "path": "looks/city-corner/scenes/fog-dusk.json",
+      "bytes": 212073,
+      "sha256": "49e1d3faffcedb718c86ed42bcd6d197f0749120d50ea2387150a5e88432e9e1"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "night",
+     "live": {
+      "path": "looks/city-corner/scenes/fog-night.json",
+      "bytes": 212829,
+      "sha256": "c6e2f4c17678fbcc92387cf260264adeb348cb7f61f01a4a702824c1a6b0b3a4"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "day",
+     "live": {
+      "path": "looks/city-corner/scenes/rain-day.json",
+      "bytes": 182683,
+      "sha256": "c5573e69451104c4d2b208c27e536b17d4ac73812599e1dd2e0aa1ba17a9fec9"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "dusk",
+     "live": {
+      "path": "looks/city-corner/scenes/rain-dusk.json",
+      "bytes": 183481,
+      "sha256": "ef7b2b37c75b5fb9d31b83b4c2d9a68a1a7422a07704e29ec62f66ff0d0a81b1"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "night",
+     "live": {
+      "path": "looks/city-corner/scenes/rain-night.json",
+      "bytes": 184657,
+      "sha256": "666526a253e4d46de1a48ee72d9fc13366e6fcaa6e6cb84f1f5868a2710ecba0"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "day",
+     "live": {
+      "path": "looks/city-corner/scenes/showers-day.json",
+      "bytes": 183899,
+      "sha256": "429384de204acaf6986f831606994164af8ab2120233d07f8c6f1ccc3b20b5c9"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "dusk",
+     "live": {
+      "path": "looks/city-corner/scenes/showers-dusk.json",
+      "bytes": 184123,
+      "sha256": "80ac8b2185bf72b221a7491443af095ac2c2b723438a96d82f622632e1a64d7f"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "night",
+     "live": {
+      "path": "looks/city-corner/scenes/showers-night.json",
+      "bytes": 186027,
+      "sha256": "8ac7cce227f8d4ef236502cc6ee7fd070e550db2670b3ecfb2bd3d246e5d2e38"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "day",
+     "live": {
+      "path": "looks/city-corner/scenes/sleet-day.json",
+      "bytes": 191430,
+      "sha256": "cfd1000878d2374ed3680f38a15b6c92d8389747472c66515b80297dbfdbfeff"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "dusk",
+     "live": {
+      "path": "looks/city-corner/scenes/sleet-dusk.json",
+      "bytes": 192368,
+      "sha256": "b0b651876cfe88b77a9d54dbee6cb9eacb6a251b5d55037a8008ab165238cc0a"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "night",
+     "live": {
+      "path": "looks/city-corner/scenes/sleet-night.json",
+      "bytes": 193684,
+      "sha256": "103deb3e1a00b9bf27336e0c443b3d62a5a5456f2c6f37c548ac3ae1b955bc7f"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "day",
+     "live": {
+      "path": "looks/city-corner/scenes/snow-day.json",
+      "bytes": 191632,
+      "sha256": "2aead3b2b4f68cdabb2c473449edbd5bb3091ad2b5bca3a9f5930884399ffba4"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "dusk",
+     "live": {
+      "path": "looks/city-corner/scenes/snow-dusk.json",
+      "bytes": 192850,
+      "sha256": "cdc394c3062e1431083c36fb0da0224f457d570b23beeab75790db4ab4fa5641"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "night",
+     "live": {
+      "path": "looks/city-corner/scenes/snow-night.json",
+      "bytes": 193522,
+      "sha256": "08baa742bfd2d5389dd62a9ecebd2b64fe90e4f19e59e0bb21f40207aaf656ff"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "day",
+     "live": {
+      "path": "looks/city-corner/scenes/storm-day.json",
+      "bytes": 183406,
+      "sha256": "cd8b2241015e3c9ddb3d753857aa00e60cdec218d5b062411556557c77aacd9a"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "dusk",
+     "live": {
+      "path": "looks/city-corner/scenes/storm-dusk.json",
+      "bytes": 183476,
+      "sha256": "e8c7eae8f4d0e878c9b7903030b46d7b2292abb9618af895c654077859e849c1"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "night",
+     "live": {
+      "path": "looks/city-corner/scenes/storm-night.json",
+      "bytes": 184554,
+      "sha256": "08090c58079e2f183200732298d642dab8e5a149040dd1e937cf2194d8a69aef"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "day",
+     "live": {
+      "path": "looks/city-corner/scenes/hot-day.json",
+      "bytes": 76902,
+      "sha256": "63e5b79c2622a9159e3c2282fc765ce590e3ed463c7dd38cf0719062b9fbfd8c"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "dusk",
+     "live": {
+      "path": "looks/city-corner/scenes/hot-dusk.json",
+      "bytes": 76622,
+      "sha256": "4e4bd5d00d3a4814e7d1ea0722d3e08c49e32b56cd61675c73dc80a05b28f626"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "night",
+     "live": {
+      "path": "looks/city-corner/scenes/hot-night.json",
+      "bytes": 77238,
+      "sha256": "327e5b8b54190a0aeda251d7d4106adc44c4f4420086591ddf35c0ced34baa76"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "day",
+     "live": {
+      "path": "looks/city-corner/scenes/frost-day.json",
+      "bytes": 75006,
+      "sha256": "8dd3ebd2628ad2943442a57bec4478d5760524156f3b1a9d4fb4f8722db83773"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "dusk",
+     "live": {
+      "path": "looks/city-corner/scenes/frost-dusk.json",
+      "bytes": 75160,
+      "sha256": "9994c114b857efa0eb10464810eb4dc489bd1911542e2338ce417570abaf4a88"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "night",
+     "live": {
+      "path": "looks/city-corner/scenes/frost-night.json",
+      "bytes": 75874,
+      "sha256": "e534a2f8a730dd2d760284d741f760becf1ee281e0a0dfcd4c8d54fec478d4a0"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "day",
+     "live": {
+      "path": "looks/city-corner/scenes/wind-day.json",
+      "bytes": 97440,
+      "sha256": "99f3f5dfef22bc6cbc26aa982109946165de60e6f7d02d25667750d1424964ce"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "dusk",
+     "live": {
+      "path": "looks/city-corner/scenes/wind-dusk.json",
+      "bytes": 97496,
+      "sha256": "846431f5e0c2946b2d320c2687321364cb5e34c2a6c07c9671c383df88beebe2"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "night",
+     "live": {
+      "path": "looks/city-corner/scenes/wind-night.json",
+      "bytes": 98210,
+      "sha256": "30ee569aaf0e9be2e341a8d0428f05ffce8bffbdd2605035a8fbe22e26f9f087"
+     }
+    }
+   ]
+  },
+  {
+   "id": "teacup",
+   "name": "Storm in a Teacup",
+   "about": "All the weather there is, over one cup of tea.",
+   "scenes": [
+    {
+     "state": "clear",
+     "part": "day",
+     "live": {
+      "path": "looks/teacup/scenes/clear-day.json",
+      "bytes": 57134,
+      "sha256": "b225285026b230fb3dbc3b552284453aa5d487a88d3f40483c78e0c2d50c7845"
+     }
+    },
+    {
+     "state": "clear",
+     "part": "dusk",
+     "live": {
+      "path": "looks/teacup/scenes/clear-dusk.json",
+      "bytes": 57078,
+      "sha256": "57d6fd150decb569eca4b839c2c7ad391a5af28beb0839210318ff6aa6b741ab"
+     }
+    },
+    {
+     "state": "clear",
+     "part": "night",
+     "live": {
+      "path": "looks/teacup/scenes/clear-night.json",
+      "bytes": 57666,
+      "sha256": "4b993073fcd412250666d61372b42e522c49b9d9ed3e690c3e9aaf34754a9abd"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "day",
+     "live": {
+      "path": "looks/teacup/scenes/fair-day.json",
+      "bytes": 62908,
+      "sha256": "e17cb5c6461863f5b8e007c5a5f94e25a47d72ba1cd73e4e28f33c19b415f0c0"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "dusk",
+     "live": {
+      "path": "looks/teacup/scenes/fair-dusk.json",
+      "bytes": 63398,
+      "sha256": "70122935ecc5367cd8738dbe8b1e9f41ea14037f123c47563e8e899fc89814de"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "night",
+     "live": {
+      "path": "looks/teacup/scenes/fair-night.json",
+      "bytes": 63720,
+      "sha256": "3000a34d194d9a0a7e70d0cdb3e48f9d75187a6785e05551b3242bb9e6861cf2"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "day",
+     "live": {
+      "path": "looks/teacup/scenes/partly-day.json",
+      "bytes": 75287,
+      "sha256": "3e5e61471d1e17547189fa48fa139615cf5513a23c0b32d5b4039caa1ce7de30"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "dusk",
+     "live": {
+      "path": "looks/teacup/scenes/partly-dusk.json",
+      "bytes": 76071,
+      "sha256": "39f81e4907b65479e7adebb797b53438377b3b367839764bfae27e4d65c126b0"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "night",
+     "live": {
+      "path": "looks/teacup/scenes/partly-night.json",
+      "bytes": 75721,
+      "sha256": "28b980f314e382e9280bdd35a8309dead8d59535202905eceb34542adf389bbe"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "day",
+     "live": {
+      "path": "looks/teacup/scenes/cloudy-day.json",
+      "bytes": 74685,
+      "sha256": "7b3e4ab413131ce7a43c18007ca5b763db78227bb55e9de0c05caf49de9288c6"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "dusk",
+     "live": {
+      "path": "looks/teacup/scenes/cloudy-dusk.json",
+      "bytes": 75049,
+      "sha256": "e11473f26a4305f409b27682371f6494994adab0f123e6b818feb5e736421279"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "night",
+     "live": {
+      "path": "looks/teacup/scenes/cloudy-night.json",
+      "bytes": 74083,
+      "sha256": "9fdc9ba49adc16459f64ebd2901ed7a2106b0315da15244d832ef413fe53de23"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "day",
+     "live": {
+      "path": "looks/teacup/scenes/fog-day.json",
+      "bytes": 158685,
+      "sha256": "3b1b9051d63a0b1d588a20a654c689add312b607dbfe5c04092cc6e05623c776"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "dusk",
+     "live": {
+      "path": "looks/teacup/scenes/fog-dusk.json",
+      "bytes": 159063,
+      "sha256": "5b9b18a8af9951b9fd080ffa216895e278126db2119a479d13fc908b9a24bf40"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "night",
+     "live": {
+      "path": "looks/teacup/scenes/fog-night.json",
+      "bytes": 158405,
+      "sha256": "c2aa403c0e0e249bef0744026aca705d6d5de85f94aa0e261efdb75ea155db7f"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "day",
+     "live": {
+      "path": "looks/teacup/scenes/rain-day.json",
+      "bytes": 77851,
+      "sha256": "602dc85d6b9ddfa5e8683e5ecb9e458a7558b3de6638b5d8e5e21d8bb33b8b75"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "dusk",
+     "live": {
+      "path": "looks/teacup/scenes/rain-dusk.json",
+      "bytes": 78397,
+      "sha256": "61a72c4d3aae930c29e12246b2ced7584372d46af5d837254a81ce9ebecf14b8"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "night",
+     "live": {
+      "path": "looks/teacup/scenes/rain-night.json",
+      "bytes": 77347,
+      "sha256": "ff179f3f2e3fbe68220a0d70f6262629ad5af470d24f11a907f7647ef62089b0"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "day",
+     "live": {
+      "path": "looks/teacup/scenes/showers-day.json",
+      "bytes": 76189,
+      "sha256": "dcd761eea109c444e6fbf68ce928add22586b27c89a68b1d2ca9250fb1716d96"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "dusk",
+     "live": {
+      "path": "looks/teacup/scenes/showers-dusk.json",
+      "bytes": 76539,
+      "sha256": "99f97f7d43be486f40e8a502263d78c7b5b51492bfc8ff740fa0a329cc43c400"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "night",
+     "live": {
+      "path": "looks/teacup/scenes/showers-night.json",
+      "bytes": 76679,
+      "sha256": "9799a45271d0da299ede319c7eb6a4ea93d32ba088166db7aef317c039edddf3"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "day",
+     "live": {
+      "path": "looks/teacup/scenes/sleet-day.json",
+      "bytes": 77260,
+      "sha256": "86942218331b27370acb0b23f797275f5beba791c788ba3be0734a73a20a5ae2"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "dusk",
+     "live": {
+      "path": "looks/teacup/scenes/sleet-dusk.json",
+      "bytes": 77806,
+      "sha256": "26eb02118a866502480c33193022e1190429d3d4fbad40f9b22473ee4daf8b0c"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "night",
+     "live": {
+      "path": "looks/teacup/scenes/sleet-night.json",
+      "bytes": 76756,
+      "sha256": "816933c1af4629f6e80cdcbf36963b1597a6c3731fe7a2f929a96f93a8467f41"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "day",
+     "live": {
+      "path": "looks/teacup/scenes/snow-day.json",
+      "bytes": 79519,
+      "sha256": "40fca1d60d8f121cd504c5c0da3ec8f28c61fb120f4bf869c8cf38e0a5dbf77e"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "dusk",
+     "live": {
+      "path": "looks/teacup/scenes/snow-dusk.json",
+      "bytes": 79491,
+      "sha256": "b1acdb313440c9e385dd8e5077f00c1c3c2bfe1372ecb64334859c25592cabbc"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "night",
+     "live": {
+      "path": "looks/teacup/scenes/snow-night.json",
+      "bytes": 78539,
+      "sha256": "05d0d2722037f1bcf2c5e5febd395df81b24c278c02b5437eaaaa114e11ce262"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "day",
+     "live": {
+      "path": "looks/teacup/scenes/storm-day.json",
+      "bytes": 85498,
+      "sha256": "32c93e34d87374ee64ba19b45d556750206fde188ada2eaf6426f189f9ec922b"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "dusk",
+     "live": {
+      "path": "looks/teacup/scenes/storm-dusk.json",
+      "bytes": 85652,
+      "sha256": "aaaf542cbc9770857d0ba29e342a3a4ae2842dedcf8059cc62876c145183f39c"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "night",
+     "live": {
+      "path": "looks/teacup/scenes/storm-night.json",
+      "bytes": 85092,
+      "sha256": "f67eba63c74b716c566183f03fd3d861249d5159afd2c2b70604d7480ea54f93"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "day",
+     "live": {
+      "path": "looks/teacup/scenes/hot-day.json",
+      "bytes": 55745,
+      "sha256": "822af47725d5ed4dacea46286743ae4e89dcbf96cbc9c9a6855bc3327ff617c1"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "dusk",
+     "live": {
+      "path": "looks/teacup/scenes/hot-dusk.json",
+      "bytes": 55983,
+      "sha256": "8ebabc975fa9759b279ba4f8b59570c7d2c1418bb6ccb57513508f5c6e7bef78"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "night",
+     "live": {
+      "path": "looks/teacup/scenes/hot-night.json",
+      "bytes": 56291,
+      "sha256": "6722554b15605b1913dbde4cbd5396c5adc628cfec9b409209ff634b92e25172"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "day",
+     "live": {
+      "path": "looks/teacup/scenes/frost-day.json",
+      "bytes": 55308,
+      "sha256": "f63fbbf10536625bc2bf035601be593adb0f231231ebb56623c02f8cee7cb8eb"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "dusk",
+     "live": {
+      "path": "looks/teacup/scenes/frost-dusk.json",
+      "bytes": 55420,
+      "sha256": "fc210b291b1fee1daf6c0779bd42eff2c2eda1a46fd536a653e0cf7fe51214ce"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "night",
+     "live": {
+      "path": "looks/teacup/scenes/frost-night.json",
+      "bytes": 55686,
+      "sha256": "cd78960a62b950e8ced5e39e4b00556ec377eef9097b41bb5ddca701ebb20e84"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "day",
+     "live": {
+      "path": "looks/teacup/scenes/wind-day.json",
+      "bytes": 63095,
+      "sha256": "828de1958f9c125cd5c16888a8f05d6a87529bd8101215b8095ebcbb100461dc"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "dusk",
+     "live": {
+      "path": "looks/teacup/scenes/wind-dusk.json",
+      "bytes": 63529,
+      "sha256": "308af02a77f53afd6363aeafaac93b61cae5b4a88cd5498f15e00de3701c4b67"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "night",
+     "live": {
+      "path": "looks/teacup/scenes/wind-night.json",
+      "bytes": 63935,
+      "sha256": "1311c7ef1e29fb9b0e8c49a4a853fdc9ce1e1294f9a0b2a377fda0e0587985b8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stitches",
+   "name": "Stitched",
+   "about": "A cottage and a sheep, cross by cross on linen.",
+   "scenes": [
+    {
+     "state": "clear",
+     "part": "day",
+     "live": {
+      "path": "looks/stitches/scenes/clear-day.json",
+      "bytes": 57032,
+      "sha256": "3082cc1c1996a9761cdecb99070c49e57e4cf2ce58354ebf8b46785b086b8663"
+     }
+    },
+    {
+     "state": "clear",
+     "part": "dusk",
+     "live": {
+      "path": "looks/stitches/scenes/clear-dusk.json",
+      "bytes": 56668,
+      "sha256": "b2d2a09e99fe21b8cc9e97fc98b3866b86700f3c438cabff440ece8a7ff26abc"
+     }
+    },
+    {
+     "state": "clear",
+     "part": "night",
+     "live": {
+      "path": "looks/stitches/scenes/clear-night.json",
+      "bytes": 56832,
+      "sha256": "944cacf236c92edc840b29597c9d5af307c71b71a33a07a5a28e3e81ceb1451f"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "day",
+     "live": {
+      "path": "looks/stitches/scenes/fair-day.json",
+      "bytes": 58190,
+      "sha256": "64021a486d7a1619c7826beb92d9578e174223ae77e4c96ebf1c068f350fec49"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "dusk",
+     "live": {
+      "path": "looks/stitches/scenes/fair-dusk.json",
+      "bytes": 57728,
+      "sha256": "e6dea48545ac191e4589de823bb1a23f5287fe7155ed06bddd49e6fcfb0726ed"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "night",
+     "live": {
+      "path": "looks/stitches/scenes/fair-night.json",
+      "bytes": 57990,
+      "sha256": "6d6f6e9c1faf89b2b0ecc0ca01314b1b663015f1f27a1e32f629d7b6b15fdcb7"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "day",
+     "live": {
+      "path": "looks/stitches/scenes/partly-day.json",
+      "bytes": 60350,
+      "sha256": "dd14d56c7c04fae5212ea47da4581d4ea95862f79ebff8ceffc70fd044569c0a"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "dusk",
+     "live": {
+      "path": "looks/stitches/scenes/partly-dusk.json",
+      "bytes": 60028,
+      "sha256": "27325ee54bf1ff5e0078f0973f9b14238b12a5eb51960141c85c3afa557f8f10"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "night",
+     "live": {
+      "path": "looks/stitches/scenes/partly-night.json",
+      "bytes": 60220,
+      "sha256": "c2032f20bf7c739bc795796b8dc77e4e64f399e32e637a744d7986ef5455c342"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "day",
+     "live": {
+      "path": "looks/stitches/scenes/cloudy-day.json",
+      "bytes": 63299,
+      "sha256": "bcdc1058f2a7ce2064c98ededcc31207f6f306dca86f13515408f6d370991656"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "dusk",
+     "live": {
+      "path": "looks/stitches/scenes/cloudy-dusk.json",
+      "bytes": 62571,
+      "sha256": "5ee855c40725f70cf25a85af7b24cdc51e30ed9228d70cb515b534b90ef9e5f4"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "night",
+     "live": {
+      "path": "looks/stitches/scenes/cloudy-night.json",
+      "bytes": 62931,
+      "sha256": "1926193d97f9a27c8b053ee4f5276ada480b87ea8ddddf1aaec7fb4193eb40ed"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "day",
+     "live": {
+      "path": "looks/stitches/scenes/fog-day.json",
+      "bytes": 72536,
+      "sha256": "b2f9bec35ed2f301f74343aef2d047c3313bbf397538a2a97b0dafdb28588202"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "dusk",
+     "live": {
+      "path": "looks/stitches/scenes/fog-dusk.json",
+      "bytes": 71808,
+      "sha256": "ceffa3d912b97808e65767ec585cfc96fe2be623f2b6e7c787579a9d9f1d8701"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "night",
+     "live": {
+      "path": "looks/stitches/scenes/fog-night.json",
+      "bytes": 72168,
+      "sha256": "d3e48e6dc7ea5cad5a94576585cda8243b23e86e11b08f0dea907bbad490f81d"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "day",
+     "live": {
+      "path": "looks/stitches/scenes/rain-day.json",
+      "bytes": 71563,
+      "sha256": "0663b41db20172901445f35a62fb66ca6dda6f5c6548fedd5aefa2d2853c6c49"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "dusk",
+     "live": {
+      "path": "looks/stitches/scenes/rain-dusk.json",
+      "bytes": 70933,
+      "sha256": "d074fb181c60cb41b252177ff3c17fa3a50a365310903d5b657e57245db5c05e"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "night",
+     "live": {
+      "path": "looks/stitches/scenes/rain-night.json",
+      "bytes": 71355,
+      "sha256": "62a395771714c555be0a72cf5396acd5c69e3324baee1dc152ddf82d8931c4c1"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "day",
+     "live": {
+      "path": "looks/stitches/scenes/showers-day.json",
+      "bytes": 65685,
+      "sha256": "86172f4a5145391ec21c326442fc16e943c07f128900d4dad666c53c7bf2cddb"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "dusk",
+     "live": {
+      "path": "looks/stitches/scenes/showers-dusk.json",
+      "bytes": 65167,
+      "sha256": "88caede57dfac11c0c874e4441ad68d89d7892b38c0860d48a24170d384dea4c"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "night",
+     "live": {
+      "path": "looks/stitches/scenes/showers-night.json",
+      "bytes": 65267,
+      "sha256": "996d5df15f134d799c79a87d0a3011fb39a9ac025ca18b45ee266767209ba9c8"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "day",
+     "live": {
+      "path": "looks/stitches/scenes/sleet-day.json",
+      "bytes": 71237,
+      "sha256": "2de09f42c1c495118c02368908f2526ae74ad2cc6010ca0b50d45ae01ce1e705"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "dusk",
+     "live": {
+      "path": "looks/stitches/scenes/sleet-dusk.json",
+      "bytes": 70719,
+      "sha256": "c3d0cbfe6b0e94db4035d2919bca5a24618de8edb82236b0f72cad7612996f7f"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "night",
+     "live": {
+      "path": "looks/stitches/scenes/sleet-night.json",
+      "bytes": 71127,
+      "sha256": "de14b3bf30b103e006ea3e1652945f6beb19f4b976df7ea3554aebf3cc434d42"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "day",
+     "live": {
+      "path": "looks/stitches/scenes/snow-day.json",
+      "bytes": 71322,
+      "sha256": "7c5677bf8cccdec434c6a110737927f5d13b981dc7d9d2ca6935102743c225c9"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "dusk",
+     "live": {
+      "path": "looks/stitches/scenes/snow-dusk.json",
+      "bytes": 69866,
+      "sha256": "6487a34c343ea289d61b646294ab1ae81d472b3233aa3bbca5eadd3c7c5f01ef"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "night",
+     "live": {
+      "path": "looks/stitches/scenes/snow-night.json",
+      "bytes": 70254,
+      "sha256": "1798145e87bbef85fb9ebf8500c356c6eb4c8c0f05536485001cd243c2b330df"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "day",
+     "live": {
+      "path": "looks/stitches/scenes/storm-day.json",
+      "bytes": 73189,
+      "sha256": "2c07b5b91807d1730a3719f9244f052e98d112a2242369657295a83bb26264a5"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "dusk",
+     "live": {
+      "path": "looks/stitches/scenes/storm-dusk.json",
+      "bytes": 72867,
+      "sha256": "9e93b0bc2fecc17d54218654efef7646020fc17524bd5452accb6803059f03c5"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "night",
+     "live": {
+      "path": "looks/stitches/scenes/storm-night.json",
+      "bytes": 72951,
+      "sha256": "dcd55afb5b14192a2192dcfd4243bc44d8d237c319796bfc0367a1bcdfde9e9a"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "day",
+     "live": {
+      "path": "looks/stitches/scenes/hot-day.json",
+      "bytes": 56164,
+      "sha256": "fd98b174a1982ff53a24b4b707030ab37db2eb434e51437e08a0d19b29366931"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "dusk",
+     "live": {
+      "path": "looks/stitches/scenes/hot-dusk.json",
+      "bytes": 55316,
+      "sha256": "e12def0fc76c7836cf0d39758999026469c01eafe7cee478e3cb0e63e525a93e"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "night",
+     "live": {
+      "path": "looks/stitches/scenes/hot-night.json",
+      "bytes": 55424,
+      "sha256": "87a23ef26bec31dcbb1a0dccbe193c41f063daf745bec7bdf85aba95d854df01"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "day",
+     "live": {
+      "path": "looks/stitches/scenes/frost-day.json",
+      "bytes": 57742,
+      "sha256": "da5a9e5ec51bdc052ef33c079fd36130ae1a3fa063b826f5da8c2fb9340c4224"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "dusk",
+     "live": {
+      "path": "looks/stitches/scenes/frost-dusk.json",
+      "bytes": 57042,
+      "sha256": "a979355fd55df2ed0b9996850075ca4620d3dfef9f9ea89446db92bd5e425d1f"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "night",
+     "live": {
+      "path": "looks/stitches/scenes/frost-night.json",
+      "bytes": 56958,
+      "sha256": "7e60c0608722a49184e171a3d7382e4c88d0b9d013d2a6260e8d9c72eb39b8de"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "day",
+     "live": {
+      "path": "looks/stitches/scenes/wind-day.json",
+      "bytes": 58246,
+      "sha256": "e313d7f8ebfc9593fa1323f1136633ed5ead35faf24e0711823ad4ff6b2ad1b9"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "dusk",
+     "live": {
+      "path": "looks/stitches/scenes/wind-dusk.json",
+      "bytes": 57784,
+      "sha256": "95feced16b194f497940c0296dbdc812e4c53a78b681a446841a990f32d7afe2"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "night",
+     "live": {
+      "path": "looks/stitches/scenes/wind-night.json",
+      "bytes": 57700,
+      "sha256": "319d2ac304d1e1d2e0fdd253cdd6a1f49a7161af31844828b3fe8447200f60af"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pocket-whale",
+   "name": "Pocket Whale",
+   "about": "A whale that flies with a lighthouse on its back, in four tones.",
+   "scenes": [
+    {
+     "state": "clear",
+     "part": "day",
+     "live": {
+      "path": "looks/pocket-whale/scenes/clear-day.json",
+      "bytes": 23288,
+      "sha256": "23c9eb221ae982905d5ffbd43883e694668a0d5f39a6398055963957be443ee6"
+     }
+    },
+    {
+     "state": "clear",
+     "part": "dusk",
+     "live": {
+      "path": "looks/pocket-whale/scenes/clear-dusk.json",
+      "bytes": 23274,
+      "sha256": "194e95f3c601a31eebe79c04c7d4419e0ee191e814157fd60dcc8a9ff619baed"
+     }
+    },
+    {
+     "state": "clear",
+     "part": "night",
+     "live": {
+      "path": "looks/pocket-whale/scenes/clear-night.json",
+      "bytes": 23130,
+      "sha256": "3d6f36e314e350373e39e34d9c50edf6c105c909b568e0cb47eebfdbf0baea72"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "day",
+     "live": {
+      "path": "looks/pocket-whale/scenes/fair-day.json",
+      "bytes": 24374,
+      "sha256": "4248288644183d91d2e137df0e4c0a2f9a282607c1a3d836f09e0d245f806f0c"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "dusk",
+     "live": {
+      "path": "looks/pocket-whale/scenes/fair-dusk.json",
+      "bytes": 24360,
+      "sha256": "044dc8ec5e3be90a5264496209c88bb5ed02f0d8eb00a2bc143cfb3bf7b56903"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "night",
+     "live": {
+      "path": "looks/pocket-whale/scenes/fair-night.json",
+      "bytes": 24216,
+      "sha256": "8428a8879150e869de3ab9277b34e9196518d836bea2f0e6f1c70953a6c2f7bc"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "day",
+     "live": {
+      "path": "looks/pocket-whale/scenes/partly-day.json",
+      "bytes": 25682,
+      "sha256": "0c62fe0d67f8acc6f71d0d4865f82020246eacfa2b35560b5c85e87b986ea0d9"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "dusk",
+     "live": {
+      "path": "looks/pocket-whale/scenes/partly-dusk.json",
+      "bytes": 25668,
+      "sha256": "074eca33d199418d82ff3e3f3ce4c203608e1dba7f0c9579842d4ccb765af41f"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "night",
+     "live": {
+      "path": "looks/pocket-whale/scenes/partly-night.json",
+      "bytes": 25524,
+      "sha256": "785be5491fabdb05b4ba3c7679ad5b78426b7a469e433d83a42da832d1f1522a"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "day",
+     "live": {
+      "path": "looks/pocket-whale/scenes/cloudy-day.json",
+      "bytes": 26193,
+      "sha256": "e737d8728d412d752e85061d8d06144243177ec9c0a5add4e6c0944f9513eedf"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "dusk",
+     "live": {
+      "path": "looks/pocket-whale/scenes/cloudy-dusk.json",
+      "bytes": 26193,
+      "sha256": "c6dcc0df59c9110c3f0b010c1c1848ea4610b6e850e31bcd39e98be821ead3be"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "night",
+     "live": {
+      "path": "looks/pocket-whale/scenes/cloudy-night.json",
+      "bytes": 29775,
+      "sha256": "d7381dbad01d6de8c26fe779b932d1c2e663c758d81f67927e008fbd6a7cf559"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "day",
+     "live": {
+      "path": "looks/pocket-whale/scenes/fog-day.json",
+      "bytes": 37212,
+      "sha256": "6da083888d1f6a6511160b68f48c41b1e13400b81fa59330c5a86d17bc4fcdfa"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "dusk",
+     "live": {
+      "path": "looks/pocket-whale/scenes/fog-dusk.json",
+      "bytes": 37212,
+      "sha256": "19870a7428cbfe76306d30328d20301c66c435f550db3c62c20dd31093557034"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "night",
+     "live": {
+      "path": "looks/pocket-whale/scenes/fog-night.json",
+      "bytes": 38702,
+      "sha256": "412bc92d4d838a86908e72af4b68e4a79c4d2ff1595768c41eb28b44ec92a432"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "day",
+     "live": {
+      "path": "looks/pocket-whale/scenes/rain-day.json",
+      "bytes": 34281,
+      "sha256": "6b09dcce06b5f2bcc9930206479bc925cc1a934310206fe51c98c8b2cc6fdc81"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "dusk",
+     "live": {
+      "path": "looks/pocket-whale/scenes/rain-dusk.json",
+      "bytes": 34281,
+      "sha256": "7e3212d11b32603c7f8483676a5becc1fa73b92a943b29e8cf7643bcb394dcb0"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "night",
+     "live": {
+      "path": "looks/pocket-whale/scenes/rain-night.json",
+      "bytes": 36317,
+      "sha256": "f4215c4b7d3a92461afd6b652571f6826121d9e13546a4893974393dde40cc90"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "day",
+     "live": {
+      "path": "looks/pocket-whale/scenes/showers-day.json",
+      "bytes": 26602,
+      "sha256": "0d26bf1bdcc3d8f1c8f3aa00d35b41902f4f9265a008180488b6b3130b88d2e5"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "dusk",
+     "live": {
+      "path": "looks/pocket-whale/scenes/showers-dusk.json",
+      "bytes": 26588,
+      "sha256": "1046c8e75df460f35809df185c59f3be28f4b17647d4b9f431ca6ac266f66ada"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "night",
+     "live": {
+      "path": "looks/pocket-whale/scenes/showers-night.json",
+      "bytes": 28694,
+      "sha256": "96ac162d2d1d1b3a686f11b4d49810901340ca47dcb7fd80e976bbf00e42995a"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "day",
+     "live": {
+      "path": "looks/pocket-whale/scenes/sleet-day.json",
+      "bytes": 34712,
+      "sha256": "9d3f2aea596c53b8bff483cd9f5daf1df9fc87af222405a09e96076d2512c222"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "dusk",
+     "live": {
+      "path": "looks/pocket-whale/scenes/sleet-dusk.json",
+      "bytes": 34712,
+      "sha256": "6afa50677fe72662c4da2072a7e3c0cfbaca26d98abc684cbe51a2df7b191be4"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "night",
+     "live": {
+      "path": "looks/pocket-whale/scenes/sleet-night.json",
+      "bytes": 36748,
+      "sha256": "5d48adca4e1e043041d165b8400b7388784eaffc1e8a1a7967a0560c035bede4"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "day",
+     "live": {
+      "path": "looks/pocket-whale/scenes/snow-day.json",
+      "bytes": 34437,
+      "sha256": "12d56dbd7118c493bc01d0eb7ff51e8de414d694ff8184cdddba4261a063d141"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "dusk",
+     "live": {
+      "path": "looks/pocket-whale/scenes/snow-dusk.json",
+      "bytes": 34437,
+      "sha256": "b014b70beef4565cb7df0d6fffdeeb99c1041c52d5900918f957a7b93ee16062"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "night",
+     "live": {
+      "path": "looks/pocket-whale/scenes/snow-night.json",
+      "bytes": 36473,
+      "sha256": "fc53f745a48e027e76518e2ade5ae91845472880836c82e08b3e14e86b38c7c7"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "day",
+     "live": {
+      "path": "looks/pocket-whale/scenes/storm-day.json",
+      "bytes": 44421,
+      "sha256": "74ad908f7cf0699f16052070c041f195068749c7c367179398ecd6a0fb76e779"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "dusk",
+     "live": {
+      "path": "looks/pocket-whale/scenes/storm-dusk.json",
+      "bytes": 44435,
+      "sha256": "1b66b5f650a1f5443006b9699f0c153fe17b2d011ff7d658e94f5f2fd8e3e844"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "night",
+     "live": {
+      "path": "looks/pocket-whale/scenes/storm-night.json",
+      "bytes": 44421,
+      "sha256": "b8cf0ea7ce4c277c46d72fac692a5bba86d090bbcc54be747ded721633522528"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "day",
+     "live": {
+      "path": "looks/pocket-whale/scenes/hot-day.json",
+      "bytes": 23302,
+      "sha256": "a7b96bc2c48e6fc2998f10a979b9f3ea0db91abfee6a5cec93f89b56009b0498"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "dusk",
+     "live": {
+      "path": "looks/pocket-whale/scenes/hot-dusk.json",
+      "bytes": 23274,
+      "sha256": "a64f7c861587c7ffb7e1d2213c3352405991098121fba084cbb813bf0f4eb1f1"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "night",
+     "live": {
+      "path": "looks/pocket-whale/scenes/hot-night.json",
+      "bytes": 21584,
+      "sha256": "fa0745b41eb01c4ac14b6aa7b6ae74e961016245efe16f52d0cc53f965899b13"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "day",
+     "live": {
+      "path": "looks/pocket-whale/scenes/frost-day.json",
+      "bytes": 19811,
+      "sha256": "9662901fb7687cabb9a3612445f3f8f779f3a309125a60e031ac73d544312374"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "dusk",
+     "live": {
+      "path": "looks/pocket-whale/scenes/frost-dusk.json",
+      "bytes": 19797,
+      "sha256": "8e4bd2da022aefcdadade9fe4b39a40141da6bbc983003a2993377edc2b843cd"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "night",
+     "live": {
+      "path": "looks/pocket-whale/scenes/frost-night.json",
+      "bytes": 23463,
+      "sha256": "e20b66c7f67db58d208b62447b967dc571a48fd70d266d9938fa92cd6d78799c"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "day",
+     "live": {
+      "path": "looks/pocket-whale/scenes/wind-day.json",
+      "bytes": 22215,
+      "sha256": "154e1e22fd77208b7f5c50d5df63e8eae8c29dad9d193c6077101aa30eb199c4"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "dusk",
+     "live": {
+      "path": "looks/pocket-whale/scenes/wind-dusk.json",
+      "bytes": 22201,
+      "sha256": "3246b39ff080c0276c8fd3d4381b0c8ffe61a94ca9f8618b60dbac06d9b87584"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "night",
+     "live": {
+      "path": "looks/pocket-whale/scenes/wind-night.json",
+      "bytes": 24321,
+      "sha256": "5a2828302afac841c2f80296f065fe85b2bd853a2cddf55b043ad44918aa4816"
+     }
+    }
+   ]
+  }
+ ]
+}

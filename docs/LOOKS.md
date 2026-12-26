@@ -1,0 +1,26 @@
+# Weather looks
+
+A look is a small world for a weather app. It has one live picture for each kind of weather, by day, at dusk and at night: 13 states in 3 parts of the day.
+
+`looks/looks.json` lists them. Each has `id`, `name`, `about` and `scenes`, a list of `state`, `part` and `live` (path, bytes, sha256). The files are ordinary live files, see [FORMAT.md](FORMAT.md), drawn for a window of 3 by 2. In a square place, show the middle.
+
+| State | When |
+| --- | --- |
+| `clear`, `fair`, `partly`, `cloudy` | by how much cloud there is |
+| `fog` | fog |
+| `rain`, `sleet`, `snow` | what falls |
+| `showers` | rain while the sun comes through |
+| `storm` | thunder, whatever falls |
+| `hot`, `frost`, `wind` | 32 °C and more, below 0 °C, 11 m/s and more. Only when nothing falls and there is no fog |
+
+For the symbols of MET Norway, the first that fits: `thunder` in the name is `storm`; `snow` is `snow`; `sleet` is `sleet`; `rainshowers` is `showers`; `rain` is `rain`; `fog`, `cloudy` and `fair` are themselves; `partlycloudy` is `partly`; `clearsky` is `clear`. `_polartwilight` is `dusk`. This covers all of its names.
+
+Light and heavy rain share a picture for now, so say the amount in words.
+
+One dot of the finest looks is 2.5 units. A window with a shorter side of 144 pixels, or a multiple of that, gives every dot the same size. Draw at such a size and scale the picture.
+
+With Reduce motion, draw one picture, at the second that `still` names.
+
+## Making one
+
+`looks/<id>/make.py` draws it, with `tools/looks.py` for the sky, the light and what falls. `python3 looks/<id>/make.py` draws all 39, `python3 looks/<id>/make.py storm night` only one. Then add it to `looks/about.json` and run `python3 tools/looks.py`: it checks that nothing is missing, sizes, layers and loops.
