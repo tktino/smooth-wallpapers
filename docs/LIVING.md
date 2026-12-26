@@ -8,8 +8,10 @@ An entry in `catalog.json` may have `light`, the light of its `live` file (`day`
 
 ```json
 "light": "day",
-"versions": [{"when": {"light": "night"}, "live": {"path": "…"}, "thumb": {"path": "…"}}]
+"versions": [{"when": {"light": "night"}, "live": {"path": "…"}, "thumb": {"path": "…"}, "tall": {"path": "…"}}]
 ```
+
+`thumb` and `tall` are its previews, in the sizes of those in `preview`.
 
 Both have the same `loop`, so a launcher can fade from one to the other at the same second. Leave out a version whose `when` has something you do not know.
 

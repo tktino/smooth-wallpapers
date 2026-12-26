@@ -59,6 +59,7 @@ def check_live(name, o):
         need(not extra, f"{w}: does not know {sorted(extra)}")
         need(0 <= n.get("depth", 0) <= 1, f"{w}: depth has to be 0 to 1")
         need(n.get("cell", 1) >= 1, f"{w}: cell has to be 1 or more")
+        need(n["kind"] != "pixels" or n.get("tile", True) is True, f"{w}: tile is true for pixels, the launcher repeats them at their own width")
         for s in [n] if n["kind"] == "pixels" else n.get("sprites", []):
             need(1 <= len(s["rows"]) <= 256 and all(len(r) <= 256 for r in s["rows"]), f"{w}: a sprite is at most 256 by 256")
             need(all(HEX.match(c) for c in s["colors"].values()), f"{w}: colors are #RRGGBB")
@@ -197,10 +198,11 @@ def make(d, o, again):
                     sheet.paste(Live(o_).draw(180, 390, 7.32).convert("RGB"), (i % 4 * 186, i // 4 * 396))
                 save(sheet, p, 80)
         for f in versions(d)[1:]:
-            p = pre / f"thumb{f.stem[4:]}.webp"
-            if again or not p.exists() or p.stat().st_mtime < f.stat().st_mtime:
-                other = Live(f)
-                save(other.draw(*THUMB, other.still), p, 78)
+            for name, size, q in (("thumb", THUMB, 78), ("tall", TALL, 82)):
+                p = pre / f"{name}{f.stem[4:]}.webp"
+                if again or not p.exists() or p.stat().st_mtime < f.stat().st_mtime:
+                    other = Live(f)
+                    save(other.draw(*size, other.still), p, q)
     else:
         if o["kind"] == "scene":
             day = next((x for x in o["lights"] if x["at"] == 1), o["lights"][0])
@@ -313,7 +315,7 @@ def describe(d, o):
                 other = json.loads(f.read_text())
                 check_live(title(f), other)
                 need(other["loop"] == live["loop"], f"{title(f)}: both lights have the same loop")
-                x["versions"].append({"when": {"light": f.stem[5:]}, "live": entry(f, "live"), "thumb": entry(d / f"preview/thumb{f.stem[4:]}.webp", "thumb")})
+                x["versions"].append({"when": {"light": f.stem[5:]}, "live": entry(f, "live"), "thumb": entry(d / f"preview/thumb{f.stem[4:]}.webp", "thumb"), "tall": entry(d / f"preview/tall{f.stem[4:]}.webp", "preview")})
         x["preview"]["motion"] = entry(d / "preview/motion.webp", "image")
         x["files"] = {"live": entry(d / "live.json", "live"), "tall": entry(d / "still-tall.webp", "image"), "wide": entry(d / "still-wide.webp", "image")}
     elif o["kind"] == "picture":

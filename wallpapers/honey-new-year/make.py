@@ -3,6 +3,7 @@ import math, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
 from kit import *
 from paint import *
+from world import clouds as puffs
 
 L, A, C, W, UP, DOWN = 12, (0.5, 0.62), 1.5, 540, 150, 212
 APPLES = ((-1.62, 0.35, "#C81E2A", 0.9), (-0.82, 1.15, "#D8303A", 0.8), (2.05, 0.75, "#9CB83A", 0.82))
@@ -142,4 +143,8 @@ for k, (cx, cy, rx, ry) in enumerate(((70, -190, 46, 20), (-96, -150, 34, 26))):
     round_ = along(12, lambda t, rx=rx, ry=ry, k=k: (rx * math.sin(6.28319 * t), ry * math.sin(12.5664 * t + k)), 48, 0.3 * k, turn=False)
     layers += frames(BEE, {"w": "#F4F8FF", "k": "#2A1E18", "y": "#FFC42E"}, C, 0.2, 0.5, A, (cx, cy), moves=round_)
 layers += [path(rect(-2000, DOWN * C - 2, 4000, 900), "#C9B08E", 0.3, A)]
-write(__file__, layers, ["#3A5486", "#5A74A4", "#B8A0A8", "#F0C090", "#FBE0B0"], [0, 0.25, 0.36, 0.46, 0.52], L, still=1)
+# clouds that drift once round in 24 s
+white, there = puffs(200, 40, 15, *(("#4A5A86", "#3E4C76", "#2E3A62") if MOOD == "night" else ("#FFFFFF", "#F2F4F6", "#C8D4E2")), many=2)
+sky_ = Sheet([(white, there)], 10)
+drift = sky_.cut(sky_.rows(white, there), 2.2, 0.05, A, (0, round((0.325 - A[1]) * 780)), most=250, lap=0, tile=True, moves=[move("x", 24, 0, 440, ease="line")])
+write(__file__, [*drift, *layers], ["#3A5486", "#5A74A4", "#B8A0A8", "#F0C090", "#FBE0B0"], [0, 0.25, 0.36, 0.46, 0.52], L, still=1)

@@ -3,6 +3,7 @@ import math, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
 from kit import *
 from paint import *
+from world import clouds as puffs
 
 def frond(x, y, z, at, turn, long, up, wide=0.42):
     """One palm leaf from `at`: it rises by `up` and bends down under its own weight; cut into narrow leaflets."""
@@ -166,4 +167,8 @@ for i, (a, b) in enumerate(LAMPS):
         fire += burning(shot.at, (round(x, 1), round(y, 1)), shot.cell * 0.6, 0.55, (i * 0.29 + j * 0.4) % 1, 0.6, 1.0)
 heron = [["..x.....x..", "...x...x...", "....xxx....", ".....x....."], ["...........", ".xx.....xx.", "...xxxxx...", ".....x....."], ["...........", "....xxx....", "..xxxxxxx..", ".x...x...x."], ["...........", ".xx.....xx.", "...xxxxx...", ".....x....."]]
 birds = [l for p, y in ((0, -300), (0.03, -314), (0.06, -290)) for l in frames(heron, {"x": "#FFFFFF"}, shot.cell, 1.2, 0.3, shot.at, (0, y), moves=[move("x", 24, -240, 240, phase=p, ease="line"), move("y", 12, 0, -10, 0, phase=p)])]
-write(__file__, [*birds, *layers, *glitter, *fire, shot.under("#A87C50")], ["#3288C4", "#74BCDC", "#C4E6E8", "#FFF2D4"], [0, 0.36, 0.58, 0.70], L, still=3)
+# clouds that drift once round in 24 s
+white, there = puffs(200, 40, 5, *(("#4A5A86", "#3E4C76", "#2E3A62") if MOOD == "night" else ("#FFFFFF", "#F2F4F6", "#C8D4E2")), many=2)
+sky_ = Sheet([(white, there)], 10)
+drift = sky_.cut(sky_.rows(white, there), 2.2, 0.05, shot.at, (0, -318), most=250, lap=0, tile=True, moves=[move("x", 24, 0, 440, ease="line")])
+write(__file__, [*drift, *birds, *layers, *glitter, *fire, shot.under("#A87C50")], ["#3288C4", "#74BCDC", "#C4E6E8", "#FFF2D4"], [0, 0.36, 0.58, 0.70], L, still=3)

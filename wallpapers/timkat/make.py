@@ -3,6 +3,7 @@ import math, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
 from kit import *
 from paint import *
+from world import clouds as puffs
 
 L = 24
 shot = Shot((0.5, 0.745), (0, 3.9, 17), 0, 32, 196, 150)
@@ -140,4 +141,8 @@ shine = []
 for i, (a, b_, h) in enumerate(CROSSES):
     x, y = shot.spot(a, h, b_)
     shine.append(pixels(["..x..", "..x..", "xxxxx", "..x..", "..x.."], {"x": "#FFFFFF"}, shot.cell, 0.7, shot.at, (round(x, 1), round(y, 1)), moves=[move("alpha", 8, (0, 0), (0.08, 0.95), (0.2, 0), (1, 0), phase=i * 0.27)]))
-write(__file__, [*birds, *layers, *glitter, *shine, shot.under("#A89478")], ["#3078C0", "#64A8DC", "#B4DAEA", "#FFF0D0"], [0, 0.30, 0.54, 0.68], L, still=3)
+# clouds that drift once round in 24 s
+white, there = puffs(200, 40, 3, *(("#4A5A86", "#3E4C76", "#2E3A62") if MOOD == "night" else ("#FFFFFF", "#F2F4F6", "#C8D4E2")), many=2)
+sky_ = Sheet([(white, there)], 10)
+drift = sky_.cut(sky_.rows(white, there), 2.2, 0.05, shot.at, (0, -302), most=250, lap=0, tile=True, moves=[move("x", 24, 0, 440, ease="line")])
+write(__file__, [*drift, *birds, *layers, *glitter, *shine, shot.under("#A89478")], ["#3078C0", "#64A8DC", "#B4DAEA", "#FFF0D0"], [0, 0.30, 0.54, 0.68], L, still=3)
