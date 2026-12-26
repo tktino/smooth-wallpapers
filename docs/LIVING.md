@@ -42,9 +42,9 @@ An entry with `living` is one place in 16 pictures: four seasons in four parts o
 
 The result is a live wallpaper like any other: at most 64 layers, a loop of 60 seconds, nothing in front of the clock. `together()` in [`tools/world.py`](../tools/world.py) is the reference.
 
-Each of the two files keeps to the limit of 256 KB for a live file. Together they can have up to 330 KB, so check the size of each before you put them together, not after.
+Each of the two files keeps to the limit of 256 KB for a live file. Together they can have up to 370 KB, so check the size of each before you put them together, not after.
 
-A device needs one scene and one weather file at a time, about 300 KB. When the hour or the weather changes, fade slowly at the same second of the loop.
+A device needs one scene and one weather file at a time, 300 KB on average, 370 KB at most. When the hour or the weather changes, fade slowly at the same second of the loop.
 
 ## What a launcher has to know
 
@@ -55,3 +55,10 @@ A device needs one scene and one weather file at a time, about 300 KB. When the 
 Nothing of this comes to this repository. Which files a device gets says something about its season and weather, so a launcher that wants to say even less can get all of them at once.
 
 Without a place, a forecast, or when it is too old: `clear`, by the clock and the month.
+
+## When something does not fit
+
+- **Between the tropics** (latitude 23.4 north to 23.4 south) four seasons are wrong: use `summer` all year.
+- **A weather file is missing**, or its size or sum is not the one in the catalog: show the scene alone. A scene is a whole live file, so the screen is never empty.
+- **A version or a scene is missing**: stay with the `live` file of the entry.
+- **Reduce motion, or a battery saver**: draw one picture, at the second that `still` names in the file, and draw again only when the version changes. For a place that is the `still` of the scene.
