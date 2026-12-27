@@ -155,6 +155,58 @@
    "night": {
     "drawn": "all"
    }
+  },
+  {
+   "id": "white-thread",
+   "name": "White Thread",
+   "about": "Patches of indigo and linen, stitched in white cotton, with a cord around each.",
+   "tags": [
+    "embroidery",
+    "indigo",
+    "linen",
+    "stitched"
+   ],
+   "colors": [
+    "#26448A",
+    "#DDCBA4",
+    "#F8F4E8",
+    "#17254F"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
+  },
+  {
+   "id": "tile-street",
+   "name": "Tile Street",
+   "about": "Painted in cobalt and yellow on white glaze, each cut out like a tile.",
+   "tags": [
+    "tiles",
+    "glaze",
+    "cobalt",
+    "painted"
+   ],
+   "colors": [
+    "#1D3F94",
+    "#EDB52E",
+    "#F3F2EA",
+    "#3F8463"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
   }
  ]
 }
