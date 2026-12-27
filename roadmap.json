@@ -4,23 +4,45 @@
   {
    "name": "1.52",
    "title": "Search that takes commands",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Commands in search, in every language of Prism",
-     "s": "now",
+     "s": "done",
      "who": "amd"
     },
     {
      "t": "Weather pictures that match the sky and answer a tap",
-     "s": "now",
+     "s": "done",
      "who": "amd"
     },
     {
      "t": "App limits set by saying one sentence",
-     "s": "next",
+     "s": "done",
      "who": "app"
     },
+    {
+     "t": "Settings stay where your finger was",
+     "s": "done",
+     "who": "app"
+    },
+    {
+     "t": "Yesterday's home, one tap away",
+     "s": "done",
+     "who": "app"
+    },
+    {
+     "t": "Strokes over the keys scroll",
+     "s": "done",
+     "who": "app"
+    }
+   ]
+  },
+  {
+   "name": "1.53",
+   "title": "Backup of everything",
+   "state": "now",
+   "items": [
     {
      "t": "Wallpaper names in every language",
      "s": "next",
@@ -30,14 +52,7 @@
      "t": "A test for every switch, first half",
      "s": "next",
      "who": "app"
-    }
-   ]
-  },
-  {
-   "name": "1.53",
-   "title": "Backup of everything",
-   "state": "next",
-   "items": [
+    },
     {
      "t": "Everything moves along to a new phone",
      "s": "next",
@@ -61,8 +76,8 @@
    "state": "now",
    "items": [
     {
-     "t": "Set a whole theme, and keep single icons different",
-     "s": "done",
+     "t": "Set a whole theme: wallpaper, icons, dock and widgets",
+     "s": "now",
      "who": "amd"
     },
     {
@@ -82,7 +97,7 @@
     },
     {
      "t": "Six modern rooms",
-     "s": "now",
+     "s": "done",
      "who": "nvidia"
     },
     {
