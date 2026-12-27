@@ -1,0 +1,21 @@
+{
+  "id": "bath-day",
+  "name": "Bath Day",
+  "kind": "live",
+  "category": "after-the-credits",
+  "order": 4,
+  "about": "The terror of the seas is busy. Please come back after the bubbles.",
+  "added": "2026-12-27",
+  "tags": [
+    "sea monster",
+    "octopus",
+    "pirate ship",
+    "bath",
+    "bubbles",
+    "sea",
+    "funny"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

@@ -654,6 +654,216 @@
    }
   },
   {
+   "id": "bath-day",
+   "name": "Bath Day",
+   "kind": "live",
+   "category": "after-the-credits",
+   "about": "The terror of the seas is busy. Please come back after the bubbles.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "sea monster",
+    "octopus",
+    "pirate ship",
+    "bath",
+    "bubbles",
+    "sea",
+    "funny"
+   ],
+   "needs": 1,
+   "colors": [
+    "#5EA1C9",
+    "#84C7ED",
+    "#B1BCB9",
+    "#7C6B6C"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/bath-day/preview/thumb.webp",
+     "bytes": 7868,
+     "sha256": "16a7ff9f22ae39a19fe69a2dc0cbae9cfb9056b339850d9ee04a3233cfd8f55e",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/bath-day/preview/tall.webp",
+     "bytes": 42880,
+     "sha256": "ea37f2315934e269d44125d3c2708f566418d3cf75cac43fcc0d466316db9b39",
+     "w": 648,
+     "h": 1404
+    },
+    "wide": {
+     "path": "wallpapers/bath-day/preview/wide.webp",
+     "bytes": 49334,
+     "sha256": "3702a386818d120d2def65bd81f964dabc082f38682abbbd52f4d963aecdb12d",
+     "w": 1018,
+     "h": 648
+    },
+    "motion": {
+     "path": "wallpapers/bath-day/preview/motion.webp",
+     "bytes": 479914,
+     "sha256": "25f72de2a6c661d823ca986af2bae6a7c193fe3f2279dcfd662af652f27e3278",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/bath-day/live-night.json",
+      "bytes": 261516,
+      "sha256": "da45e588c5780224d0c9ec3e1c414e6de1d4493f00034f02d6951820a1f2f065"
+     },
+     "thumb": {
+      "path": "wallpapers/bath-day/preview/thumb-night.webp",
+      "bytes": 4792,
+      "sha256": "4070aa989321a665c7cfc5b5c73e23e601ab3cfc526920e1db04dbb845d7b97e",
+      "w": 216,
+      "h": 468
+     },
+     "tall": {
+      "path": "wallpapers/bath-day/preview/tall-night.webp",
+      "bytes": 25910,
+      "sha256": "5ce6bc0e300431d2a6b57801d71d42340f74beb97f336c2253aea14c6a5e4481",
+      "w": 648,
+      "h": 1404
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/bath-day/live.json",
+     "bytes": 259857,
+     "sha256": "fa67926ee28b65f8ab852d88a177f4f445e822cb58784df5504c1f88aaa2dbae"
+    },
+    "tall": {
+     "path": "wallpapers/bath-day/still-tall.webp",
+     "bytes": 202738,
+     "sha256": "1a7e448fd80971a3eb87450f17f48fa1cb6e9aca696aa498414e0aaeb2b3fb2b",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/bath-day/still-wide.webp",
+     "bytes": 73992,
+     "sha256": "410834bc8c4080c9443337802f372587a1690d7f59baa30a32cd8560c0c9fc81",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "ghost-porch",
+   "name": "A Quiet Haunting",
+   "kind": "live",
+   "category": "after-the-credits",
+   "about": "Nobody was scared tonight, but the scarf is coming along nicely.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "ghost",
+    "haunted house",
+    "knitting",
+    "autumn",
+    "pumpkin",
+    "cozy",
+    "night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#69585C",
+    "#312E68",
+    "#181A4E",
+    "#CAA998"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/ghost-porch/preview/thumb.webp",
+     "bytes": 8804,
+     "sha256": "5cf935a62fb8cc9ec458d9ca644c96c78de826b2f2096329ec73a1fbfb8d5246",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/ghost-porch/preview/tall.webp",
+     "bytes": 44664,
+     "sha256": "5227fd8eb0a7de69ea59bfc1040f2b43d5d599392fd1d0a9ed2563d05eca07ce",
+     "w": 648,
+     "h": 1404
+    },
+    "wide": {
+     "path": "wallpapers/ghost-porch/preview/wide.webp",
+     "bytes": 49960,
+     "sha256": "8f2786c9a3c8da70a8a08184228ff3f84bb84c35d81d690e47a6696d5ba8bc67",
+     "w": 1018,
+     "h": 648
+    },
+    "motion": {
+     "path": "wallpapers/ghost-porch/preview/motion.webp",
+     "bytes": 528844,
+     "sha256": "d70b3514cde22e62f192ae9bcc57f5c0d11d097c939cc78ecaec516ec5733b9b",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/ghost-porch/live-day.json",
+      "bytes": 167891,
+      "sha256": "52df7f37a0c486542f191498c4841297b77f5e686a233e4376b1a2a48c250924"
+     },
+     "thumb": {
+      "path": "wallpapers/ghost-porch/preview/thumb-day.webp",
+      "bytes": 9566,
+      "sha256": "1aa6fa3076f6e9b606e854a2fadb6676cb98a3c74ad9ac4ed2abd694c36b15eb",
+      "w": 216,
+      "h": 468
+     },
+     "tall": {
+      "path": "wallpapers/ghost-porch/preview/tall-day.webp",
+      "bytes": 49506,
+      "sha256": "004e3563d7a64a385a94d09d1d93ed750b376389a2c0a36b93f10a49f663ac6f",
+      "w": 648,
+      "h": 1404
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/ghost-porch/live.json",
+     "bytes": 177799,
+     "sha256": "ccbf1356b2ddb6d9f48ccec46217f25e32071cf1cdee9ef34f25bb399309a9b4"
+    },
+    "tall": {
+     "path": "wallpapers/ghost-porch/still-tall.webp",
+     "bytes": 190408,
+     "sha256": "420fcb886df2e89189c7dca2b1cf9164a0be8de3caa22f99242a6eeb2321e607",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/ghost-porch/still-wide.webp",
+     "bytes": 76270,
+     "sha256": "4d8b823d5d34962d43f9a6528dba07994e1694c53494360ba14ae91002e4d677",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "pocket-post",
    "name": "Pocket Post",
    "kind": "live",
