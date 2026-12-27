@@ -110,6 +110,11 @@
     "about": "One place that follows the light, from morning to night"
   },
   {
+    "id": "modern-rooms",
+    "name": "Modern rooms",
+    "about": "One color, one large shape, and light that moves through the day"
+  },
+  {
     "id": "made-by-hand",
     "name": "Made by hand",
     "about": "One place, one craft, and the light it was made for"
