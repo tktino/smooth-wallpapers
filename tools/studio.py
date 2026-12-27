@@ -111,7 +111,7 @@ def develop(a, i, gain=1.0):
 CLOCK = {"tall": (.05, .27), "wide": (.05, .27)}
 
 
-def calm_top(a, front, name):
+def calm_top(a, front, name, turns=3):
     """White has to be read on the upper third, 3 to 1. Where a wall is too light for it, it gets darker toward the ceiling, as if the light fell lower.
     a is what develop gives; what stands before the clock keeps its light."""
     h, w = a.shape[:2]
@@ -133,7 +133,12 @@ def calm_top(a, front, name):
     wall = a[y0:y1, int(w * .15):int(w * .85)][free][shade].mean(0)
     wall = wall / (wall @ [.2126, .7152, .0722])
     q = np.clip(d * 1.7, 0, 1)
-    return (a * (1 - q) + lum[..., None] * wall * q).astype(F) * (1 - d)
+    out = (a * (1 - q) + lum[..., None] * wall * q) * (1 - d)
+    # A strong blue can pass the most a screen shows. Then it gets paler, not another color.
+    over, l = out.max(-1, keepdims=True), (out @ [.2126, .7152, .0722])[..., None]
+    fit = np.where((over > 1) & (l < 1), (1 - l) / np.maximum(over - l, 1e-6), 1)
+    out = np.where(q > 0, np.clip(l + (out - l) * fit, 0, 1), a).astype(F)
+    return calm_top(out, front, name, turns - 1) if turns > 1 and s < .99 else out   # the light parts can be others now
 
 
 # ---- What icons and widgets are made of
