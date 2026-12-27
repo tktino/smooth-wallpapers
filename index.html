@@ -4,53 +4,100 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>Prism workshop</title>
 <style>
-:root{--ground:#e9ecf5;--card:#fff;--ink:#101629;--soft:#525b77;--line:#d3d9ea;--on:#1a7a4c;--wait:#8a5a00;--off:#6a7189}
-@media(prefers-color-scheme:dark){:root{--ground:#070c1e;--card:#121933;--ink:#f1f4ff;--soft:#a9b3d2;--line:#26304f;--on:#6fe0a4;--wait:#ffc765;--off:#8b95b5}}
+:root{--ground:#e9ecf5;--card:#fff;--ink:#101629;--soft:#525b77;--line:#d3d9ea;--on:#1a7a4c;--wait:#8a5a00;--off:#6a7189;--now:#3347c4}
+@media(prefers-color-scheme:dark){:root{--ground:#070c1e;--card:#121933;--ink:#f1f4ff;--soft:#a9b3d2;--line:#26304f;--on:#6fe0a4;--wait:#ffc765;--off:#8b95b5;--now:#a3b1ff}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--ground);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
-main{max-width:1120px;margin:0 auto;padding:40px 20px 64px}
+main{max-width:1240px;margin:0 auto;padding:40px 20px 64px}
 h1{font-size:34px;line-height:1.15;margin:0;letter-spacing:-.02em}
-h2{font-size:20px;line-height:1.3;margin:0}
-.lead{color:var(--soft);margin:8px 0 32px}
-.all{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;align-items:start}
-.one{background:var(--card);border-radius:24px;padding:20px}
+h2{font-size:24px;line-height:1.25;margin:48px 0 16px;letter-spacing:-.01em}
+h3{font-size:18px;line-height:1.3;margin:0}
+.lead{color:var(--soft);margin:8px 0 28px;font-variant-numeric:tabular-nums}
+.all{columns:340px 3;column-gap:16px}
+.one{background:var(--card);border-radius:24px;padding:20px;margin:0 0 16px;break-inside:avoid}
 .head{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
-.is{font-size:14px;font-weight:600;white-space:nowrap}.is.on{color:var(--on)}.is.wait{color:var(--wait)}.is.off{color:var(--off)}
-.job{margin:4px 0 0}
+.is{font-size:14px;font-weight:600;white-space:nowrap;color:var(--off)}.is.on{color:var(--on)}.is.wait{color:var(--wait)}.is.now{color:var(--now)}
+.is.on::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:currentColor;margin-right:7px;animation:p 2s ease-in-out infinite}
+@keyframes p{50%{opacity:.3}}@media(prefers-reduced-motion:reduce){.is.on::before{animation:none}}
+.job{margin:2px 0 0;color:var(--soft)}
+.step{margin:14px 0 0}
 .bar{height:8px;border-radius:4px;background:var(--line);margin:14px 0 6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--on);border-radius:4px}
-.small{font-size:14px;color:var(--soft);margin:0}
-.one img{display:block;width:100%;height:auto;border-radius:16px;margin-top:14px;background:var(--line)}
-ol{list-style:none;margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--line);font-size:14px}
-li{display:grid;grid-template-columns:1fr auto;gap:12px;padding:3px 0}li time{color:var(--soft);white-space:nowrap}
+.small{font-size:14px;color:var(--soft);margin:2px 0 0;font-variant-numeric:tabular-nums}
+.one img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover;object-position:top;border-radius:16px;margin-top:14px;background:var(--line)}
+ul,ol{list-style:none;margin:14px 0 0;padding:0}
+.todo li{display:grid;grid-template-columns:20px 1fr;gap:10px;padding:5px 0}
+.todo i{width:14px;height:14px;border-radius:50%;border:2px solid var(--off);margin-top:5px}
+.todo .now i{border-color:var(--now);background:linear-gradient(90deg,var(--now) 50%,transparent 50%)}
+.todo .done i{border-color:var(--on);background:var(--on)}.todo .done span{color:var(--soft)}
+.todo b{font-weight:400;font-size:14px;color:var(--soft);display:block}
+.news{background:var(--card);border-radius:24px;padding:12px 20px;margin:0}
+.news li{display:grid;grid-template-columns:92px 190px 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--line)}.news li:first-child{border:0}
+.news time,.news b{color:var(--soft);font-weight:400;font-size:14px;line-height:24px}
+@media(max-width:700px){.news li{grid-template-columns:auto 1fr;gap:0 12px}.news span{grid-column:1/-1}main{padding-top:28px}h1{font-size:28px}}
 </style>
 </head>
 <body>
 <main>
 <h1>Prism workshop</h1>
-<p class="lead" id="lead" role="status">Asking the machines what they are doing.</p>
+<p class="lead" id="lead">Asking the machines what they are doing.</p>
 <div class="all" id="all"></div>
+<h2>Roadmap</h2>
+<div class="all" id="map"></div>
+<h2>Latest news</h2>
+<ol class="news" id="news"></ol>
 </main>
 <script>
-const here=/^(localhost|127\.)/.test(location.hostname)||location.protocol==='file:'?'':'https://raw.githubusercontent.com/tktino/smooth-wallpapers/status/';
-const get=async p=>{const r=await fetch(here+p+'?'+Math.floor(Date.now()/6e4));if(!r.ok)throw Error(r.status);return r.json()};
-const ago=t=>{const m=Math.round((Date.now()-new Date(t))/6e4);return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'};
-const el=(n,c,t)=>{const e=document.createElement(n);if(c)e.className=c;if(t!=null)e.textContent=t;return e};
+const repo='tktino/smooth-wallpapers',order=['lead','app','amd','nvidia','signs','themes','chrome'],min=6e4;
+const el=(n,c,...k)=>{const e=document.createElement(n);if(c)e.className=c;e.append(...k.filter(x=>x!=null&&x!==''));return e};
+const since=t=>Date.now()-new Date(t);
+const span=t=>{const m=Math.floor(since(t)/min);return m<1?'under a minute':m<60?m+' min':m<1440?Math.floor(m/60)+' h':Math.floor(m/1440)+' d'};
+const ago=t=>since(t)<min?'just now':span(t)+' ago';
+let heads={},who={},names={app:'App worker',amd:'AMD worker',nvidia:'Nvidia worker',signs:'Icon artist',themes:'Themes worker',chrome:'Website and store worker'},road=null,read=0,slow=false;
+function mood(o){
+  const seen=Math.max(...[o.beat,o.active,o.at].filter(Boolean).map(t=>+new Date(t))),busy=o.active&&since(o.active)<5*min;
+  if(o.beat&&since(o.beat)>10*min)return['','No contact for '+span(seen)];
+  if(o.state==='waiting'&&!busy)return['wait','Waiting'];
+  if(o.state==='done'&&!busy)return['','Finished'];
+  if(busy)return['on','Working now'];
+  return['','Quiet for '+span(o.active||o.at)]}
 function card(o){
-  const old=Date.now()-new Date(o.at)>45*6e4,a=el('section','one'),h=el('div','head');
-  const [cls,say]=o.state==='waiting'?['wait','Waiting']:o.state==='done'?['off','Finished']:old?['off','Quiet since '+ago(o.at).replace(' ago','')]:['on','Working'];
-  h.append(el('h2','',o.name),el('span','is '+cls,say));a.append(h,el('p','job',o.job));
-  if(o.of){const b=el('div','bar'),i=el('i');i.style.width=Math.min(100,100*o.count/o.of)+'%';b.append(i);a.append(b,el('p','small',o.count+' of '+o.of+' done'))}
-  if(o.picture){const i=el('img');i.src=here+o.picture;i.alt=o.pictureSays||'Newest picture';i.loading='lazy';a.append(i);if(o.pictureSays)a.append(el('p','small',o.pictureSays))}
-  if(o.log&&o.log.length){const l=el('ol');for(const s of o.log.slice(0,6)){const q=el('li'),t=el('time','',ago(s.at));t.dateTime=s.at;q.append(el('span','',s.what),t);l.append(q)}a.append(l)}
+  const [c,s]=mood(o),a=el('section','one',el('div','head',el('h3','',o.name),el('span','is '+c,s)),o.job&&el('p','job',o.job));
+  if(o.log[0])a.append(el('p','step',o.log[0].what),el('p','small',ago(o.log[0].at)));
+  if(o.changes!=null)a.append(el('p','small',o.changes+(o.changes===1?' change':' changes')+' to the app in the last hour'));
+  if(o.of){const i=el('i');i.style.width=Math.min(100,100*(o.count||0)/o.of)+'%';a.append(el('div','bar',i),el('p','small',(o.count||0)+' of '+o.of+' done'))}
+  if(o.picture){const i=el('img');i.src=o.base+o.picture;i.alt=o.pictureSays||'Newest picture';i.loading='lazy';a.append(i,el('p','small',o.pictureSays))}
   return a}
-async function show(){
+function plan(r){
+  const say={now:['now','In work'],next:['','Next'],later:['','Later'],done:['on','Out']}[r.state],l=el('ul','todo');
+  for(const i of r.items)l.append(el('li',i.s,el('i'),el('span','',i.t,i.who&&i.s==='now'?el('b','',names[i.who]||''):null)));
+  const d=r.items.filter(i=>i.s==='done').length;
+  return el('section','one',el('div','head',el('h3','',r.name),el('span','is '+say[0],say[1])),el('p','job',r.title),l,d?el('p','small',d+' of '+r.items.length+' done'):null)}
+let drawn='';
+function draw(){
+  const l=order.map(w=>who[w]).filter(Boolean),key=JSON.stringify([l.map(o=>[o,mood(o)]),Math.floor(Date.now()/min)]);
+  if(key!==drawn){drawn=key;
+    all.replaceChildren(...l.map(card));
+    const n=l.flatMap(o=>o.log.map(e=>({...e,by:o.name}))).sort((a,b)=>b.at.localeCompare(a.at)).slice(0,25);
+    news.replaceChildren(...n.map(e=>{const t=el('time','',ago(e.at));t.dateTime=e.at;return el('li','',t,el('b','',e.by),el('span','',e.what))}));
+    if(road)map.replaceChildren(...road.releases.map(plan),el('section','one',el('div','head',el('h3','','Already out')),el('ul','todo',...road.out.map(o=>el('li','done',el('i'),el('span','',o.name+': '+o.t))))))}
+  const n=l.filter(o=>mood(o)[0]==='on').length,s=Math.round((Date.now()-read)/1e3);
+  lead.textContent=!read?'The news cannot be read right now. This page tries again by itself.':
+    (n===0?'Nobody is working right now.':n===1?'One is working right now.':n+' are working right now.')+' Checked '+(s<5?'just now':s<90?s+' seconds ago':Math.round(s/60)+' minutes ago')+'.'+(slow?' News is up to five minutes late at the moment.':'')}
+const all=document.getElementById('all'),map=document.getElementById('map'),news=document.getElementById('news'),lead=document.getElementById('lead');
+async function one(w,at){const b=`https://raw.githubusercontent.com/${repo}/${at}/`,r=await fetch(b+'now.json');if(!r.ok)throw 0;const o=await r.json();o.base=b;who[w]=o;names[w]=o.name}
+async function look(){
+  if(document.hidden)return;
+  try{const r=await fetch('roadmap.json?'+Math.floor(Date.now()/min));if(r.ok){road=await r.json();drawn=''}}catch{}
   try{
-    const who=await get('state/index.json'),l=(await Promise.all(who.map(w=>get('state/'+w+'.json').catch(()=>null)))).filter(Boolean);
-    document.getElementById('all').replaceChildren(...l.map(card));
-    const n=l.filter(o=>o.state==='working'&&Date.now()-new Date(o.at)<45*6e4).length;
-    document.getElementById('lead').textContent=(n===0?'Nobody is working right now.':n===1?'One is working right now.':n+' are working right now.')+' This page looks again every minute. News can take up to five minutes to arrive.';
-  }catch(e){document.getElementById('lead').textContent='The news cannot be read right now. This page tries again in a minute.'}}
-show();setInterval(show,6e4);
+    const r=await fetch(`https://api.github.com/repos/${repo}/git/matching-refs/heads/live-`,{cache:'no-cache'});
+    if(!r.ok)throw 0;
+    for(const x of await r.json()){const w=x.ref.split('live-')[1],s=x.object.sha;if(heads[w]!==s){await one(w,s);heads[w]=s}}
+    slow=false;read=Date.now();
+  }catch{ // GitHub answers 60 questions an hour for each home. Then the slower way.
+    const ok=await Promise.allSettled(order.map(w=>one(w,'live-'+w)));if(ok.some(x=>x.status==='fulfilled')){slow=true;heads={};read=Date.now()}}
+  draw()}
+look();setInterval(look,65e3);setInterval(draw,1e3);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-read>4e4)look()});
 </script>
 </body>
 </html>

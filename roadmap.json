@@ -1,0 +1,45 @@
+{
+ "at": "2026-12-27T16:15:00Z",
+ "releases": [
+  {"name": "1.51.1", "title": "Small corrections", "state": "now", "items": [
+    {"t": "Built, last tests for Google Play", "s": "now", "who": "app"}]},
+  {"name": "1.52", "title": "Search that takes commands", "state": "now", "items": [
+    {"t": "Commands in search, in every language of Prism", "s": "now", "who": "amd"},
+    {"t": "Weather pictures that match the sky and answer a tap", "s": "now", "who": "amd"},
+    {"t": "App limits set by saying one sentence", "s": "next", "who": "app"},
+    {"t": "Wallpaper names in every language", "s": "next", "who": "app"},
+    {"t": "A test for every switch, first half", "s": "next", "who": "app"}]},
+  {"name": "1.53", "title": "Backup of everything", "state": "next", "items": [
+    {"t": "Everything moves along to a new phone", "s": "next", "who": "app"},
+    {"t": "Corners that fit into each other everywhere", "s": "next", "who": "app"},
+    {"t": "A test for every switch, second half", "s": "next", "who": "app"}]},
+  {"name": "1.54", "title": "Themes", "state": "now", "items": [
+    {"t": "20 ways to draw an icon", "s": "done", "who": "amd"},
+    {"t": "Themes, wallpapers and icons in one place", "s": "now", "who": "amd"},
+    {"t": "The first 24 icon sets", "s": "now", "who": "nvidia"},
+    {"t": "60 icon signs, also as pixels", "s": "next", "who": "signs"},
+    {"t": "Six modern rooms", "s": "next", "who": "nvidia"},
+    {"t": "Make your own icon set", "s": "next", "who": "amd"},
+    {"t": "Your own theme from one prompt and one file", "s": "next", "who": "app"},
+    {"t": "Make a wallpaper your own with Gemini", "s": "next", "who": "app"},
+    {"t": "Wallpapers that answer a tap", "s": "next", "who": "app"}]},
+  {"name": "Google Play", "title": "Open to everybody", "state": "now", "items": [
+    {"t": "Store page and forms made ready", "s": "now", "who": "chrome"},
+    {"t": "Public release", "s": "next", "who": "chrome"}]},
+  {"name": "Later", "title": "On the list, no date", "state": "later", "items": [
+    {"t": "Icon sets, 25 at a time, up to 200", "s": "next"},
+    {"t": "19 more modern rooms", "s": "next"},
+    {"t": "More cozy and adventurous worlds", "s": "next"},
+    {"t": "Seven more weather looks", "s": "next"},
+    {"t": "Move in from more launchers", "s": "next"},
+    {"t": "Phones in step without the internet", "s": "next"},
+    {"t": "A small file app", "s": "next"}]}
+ ],
+ "out": [
+  {"name": "1.51", "t": "Letters that bend around your finger"},
+  {"name": "1.50", "t": "See a wallpaper before you keep it"},
+  {"name": "1.49", "t": "Shortcuts of the old home come along"},
+  {"name": "1.48", "t": "Five weather looks"},
+  {"name": "1.47", "t": "German, French, Spanish, Japanese and Korean"}
+ ]
+}
