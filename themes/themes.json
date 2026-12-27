@@ -1,0 +1,477 @@
+{
+ "format": 1,
+ "updated": "2026-12-27",
+ "themes": [
+  {
+   "id": "scrap-light",
+   "name": "Scrap Light",
+   "place": "Korea",
+   "craft": "Jogakbo, wrapping cloths of leftover ramie",
+   "about": "Nothing was thrown away, and look what the sun does with it.",
+   "story": [
+    "In the homes of the Joseon time, women kept every scrap that was left when clothes were cut, and sewed them into cloths called jogakbo.",
+    "The cloths covered food, wrapped gifts and carried things home. The pieces kept the shapes in which they were left over.",
+    "The seams are folded in and sewn three times, so when light comes through, they draw the picture."
+   ],
+   "sources": [
+    {
+     "name": "Victoria and Albert Museum, Jogakbo",
+     "url": "https://www.vam.ac.uk/articles/jogakbo-traditional-korean-patchwork"
+    },
+    {
+     "name": "The Metropolitan Museum of Art, wrapping cloth",
+     "url": "https://www.metmuseum.org/art/collection/search/853905"
+    },
+    {
+     "name": "George Washington University Textile Museum",
+     "url": "https://collectionstories.museum.gwu.edu/?p=266"
+    }
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "scrap-light",
+   "shape": "Soft",
+   "font": "Nunito",
+   "corner": 28,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/scrap-light/preview/day.webp",
+     "bytes": 66322,
+     "sha256": "099e7c52e584dd63b8f21ef6ad81a014deaec6226c781a30932c33e32692c0ec",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/scrap-light/preview/night.webp",
+     "bytes": 54886,
+     "sha256": "e2902ebc3124b8f38e8da63f0da6bcde318922ebab6463636b0f5345f6b91418",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/scrap-light/day/border.webp",
+     "bytes": 18512,
+     "sha256": "b88d551865452a4a5c0502b3bb4d505d43a5cf92d9a236f7c3272dcfdee5054c",
+     "w": 396,
+     "h": 396
+    },
+    "day/plate-0.webp": {
+     "path": "themes/scrap-light/day/plate-0.webp",
+     "bytes": 39342,
+     "sha256": "f514fdad7e10dfd708f1be77267cbace557f2d03b80941260c78e3b1be40bef1",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/scrap-light/day/plate-1.webp",
+     "bytes": 38422,
+     "sha256": "0a4a4db26c26d7fc2187b5b6378c20566c250418f1441c3d849990defc504d0e",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/scrap-light/day/plate-2.webp",
+     "bytes": 38328,
+     "sha256": "5ff4f29e7b4c4bb18fbf4e63f79aa09a1f77a7f8de193a926674925cb911b6c5",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/scrap-light/day/plate-3.webp",
+     "bytes": 39324,
+     "sha256": "28747d8f0a44eff704fa793303e84d14cf1ceaa65784c868a106caf77cac011c",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/scrap-light/day/plate-4.webp",
+     "bytes": 37612,
+     "sha256": "891e6e3598fe250aa75081dc3441fa4c415b466b89a60bdcb1fb010d2f6c578a",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/scrap-light/day/plate-5.webp",
+     "bytes": 38426,
+     "sha256": "c16e8eea6eee42b5320ac7b53e6c22cfeb69840daa95397dfd45881266254e0e",
+     "w": 432,
+     "h": 432
+    },
+    "day/sign.webp": {
+     "path": "themes/scrap-light/day/sign.webp",
+     "bytes": 2360,
+     "sha256": "b77670c47dd6095c06b248c27701a415148368f9e4047e5c44a41497a87c0f29",
+     "w": 288,
+     "h": 288
+    },
+    "day/tile.webp": {
+     "path": "themes/scrap-light/day/tile.webp",
+     "bytes": 43658,
+     "sha256": "d7c4897ebd2d4fc73d7d0d5276133e903997c71c34aa0f4aa5b6acca0febf96f",
+     "w": 512,
+     "h": 512
+    },
+    "night/border.webp": {
+     "path": "themes/scrap-light/night/border.webp",
+     "bytes": 14852,
+     "sha256": "424a4b5154459005ff066c7be553fc0eac2aa5c09ac7bef86d6813291cda373d",
+     "w": 396,
+     "h": 396
+    },
+    "night/plate-0.webp": {
+     "path": "themes/scrap-light/night/plate-0.webp",
+     "bytes": 18654,
+     "sha256": "fec85c44b9d9a3c6091ab0360bf296007d001d3892e0b6fd287dc5cbc7cd2ec8",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/scrap-light/night/plate-1.webp",
+     "bytes": 21752,
+     "sha256": "2bf26fbc44be5369b145ef76ec20cb45e0e41e80d0ed366321f58b0e2bfe959c",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/scrap-light/night/plate-2.webp",
+     "bytes": 20090,
+     "sha256": "e0fa0f53e77133dd57d73a51efddac064c4c5789702657130b9a53fdbd23ad74",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/scrap-light/night/plate-3.webp",
+     "bytes": 18638,
+     "sha256": "84efbec309f37767de5fcbfb79f355ce041b278d5e57bc91383b8ece9cb19684",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/scrap-light/night/plate-4.webp",
+     "bytes": 13972,
+     "sha256": "398ae2a1bf4f5750c6422e7d5ed4be8a56ef1a25c827d9365e5a7393d0de4021",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/scrap-light/night/plate-5.webp",
+     "bytes": 18362,
+     "sha256": "c3fd1682c191fbccecc01d1f63397a3b8e2785f823698d8aac82f02825a71c5a",
+     "w": 432,
+     "h": 432
+    },
+    "night/sign.webp": {
+     "path": "themes/scrap-light/night/sign.webp",
+     "bytes": 16952,
+     "sha256": "6c6a3c69214c562c8e325838e70120284fadcd608d999be94463dfa3206c07fc",
+     "w": 288,
+     "h": 288
+    },
+    "night/tile.webp": {
+     "path": "themes/scrap-light/night/tile.webp",
+     "bytes": 1990,
+     "sha256": "6593be0eb15fe8d4ddad48bc70ad90d087efad583226ff1f2a7a8d5bfd250d58",
+     "w": 512,
+     "h": 512
+    }
+   },
+   "bytes": 441246,
+   "day": {
+    "ink": "#1E2B4C",
+    "panel": "#F5EDD8",
+    "accent": "#B23A36",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#22345F",
+     "image": "day/sign.webp",
+     "edge": 0.5,
+     "shadow": 0.45,
+     "dark": "#2A2010"
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 20
+    }
+   },
+   "night": {
+    "ink": "#F6ECD4",
+    "panel": "#1C2238",
+    "accent": "#F2B95C",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#F3E6C8",
+     "image": "night/sign.webp",
+     "edge": 0.4,
+     "shadow": 0.6
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 20
+    }
+   }
+  },
+  {
+   "id": "white-thread",
+   "name": "White Thread",
+   "place": "Tsugaru, Japan",
+   "craft": "Kogin, white cotton on indigo",
+   "about": "Long winters, thin cloth, and one good idea about thread.",
+   "story": [
+    "In Tsugaru, in the snowy north of Japan, farmers of the Edo time were not allowed to wear cotton cloth.",
+    "So women filled the gaps of their indigo clothes with white cotton thread. It made them warmer, stronger and beautiful.",
+    "A needle goes under one, three, five or seven threads. From these odd counts come all the diamonds you see here."
+   ],
+   "sources": [
+    {
+     "name": "Tohoku Standard, Kogin-zashi",
+     "url": "https://tohoku-standard.jp/en/standard/aomori/koginzashi/"
+    },
+    {
+     "name": "Kogin.net, the history of kogin",
+     "url": "https://kogin.net/rekishi2.html"
+    },
+    {
+     "name": "Wikipedia, Kogin-zashi",
+     "url": "https://en.wikipedia.org/wiki/Kogin-zashi"
+    }
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "white-thread",
+   "shape": "Square",
+   "font": "Space Grotesk",
+   "corner": 28,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/white-thread/preview/day.webp",
+     "bytes": 149788,
+     "sha256": "ba0ac0645e761b42c6c698df1dac60492957010bed23c27a0fa3d3e0e48f9fe4",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/white-thread/preview/night.webp",
+     "bytes": 98754,
+     "sha256": "1a155aa390542f154f643dd106fb40141a056a34145a2abd2cf79ed3b390b7ae",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/white-thread/day/border.webp",
+     "bytes": 24310,
+     "sha256": "3412e4980638e8a28842b17d270b4ebedd70a3807140da66f1085ca50f383ca4",
+     "w": 444,
+     "h": 444
+    },
+    "day/plate-0.webp": {
+     "path": "themes/white-thread/day/plate-0.webp",
+     "bytes": 43182,
+     "sha256": "c3165d4cffa7bba80d6c527b256c8c06e65f71b9a345e5bdc7f0320f606b23f4",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/white-thread/day/plate-1.webp",
+     "bytes": 67700,
+     "sha256": "c0239bc87f06107b3b2c262392cf1e52cdc94dea57161e0bec69ba0d38472e2b",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/white-thread/day/plate-2.webp",
+     "bytes": 44106,
+     "sha256": "06d42bdadc817adcc20f5a01dfec7b357bced871d3bc612c0a2d80bcae0df8e6",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/white-thread/day/plate-3.webp",
+     "bytes": 40866,
+     "sha256": "6cf65553ffe4bc6241d33796e98238e0afe61588c64615e328a767a08ecb628e",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/white-thread/day/plate-4.webp",
+     "bytes": 50644,
+     "sha256": "10ba64730f32719553b0cffb03383a61d560dee02a0d6c29a6b65bad5f17bfa6",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/white-thread/day/plate-5.webp",
+     "bytes": 38206,
+     "sha256": "cb32d6ec37ec0a46bedd1121e5560934c303f8fe70636517ed197bbca7ddd91c",
+     "w": 432,
+     "h": 432
+    },
+    "day/sign.webp": {
+     "path": "themes/white-thread/day/sign.webp",
+     "bytes": 38758,
+     "sha256": "531b422efa3f9b5d50375d1932a4d6a5cfe66e6cc5e24bba818a38a805dd8fdb",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/white-thread/day/tile.webp",
+     "bytes": 55366,
+     "sha256": "ec35f5929814ad0d7968b0f9385d4bb171c3b95d6b28a5589af914f72962e4f9",
+     "w": 512,
+     "h": 512
+    },
+    "night/border.webp": {
+     "path": "themes/white-thread/night/border.webp",
+     "bytes": 22258,
+     "sha256": "1eb7a672ded9bbe9df205547109ec25efc2df6a7d44217391ead3a1db439f689",
+     "w": 444,
+     "h": 444
+    },
+    "night/plate-0.webp": {
+     "path": "themes/white-thread/night/plate-0.webp",
+     "bytes": 30332,
+     "sha256": "4fb5e92490edbaf3a273cb95e7396d6ce44d3033bd033c4c51db89198359a0d3",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/white-thread/night/plate-1.webp",
+     "bytes": 63160,
+     "sha256": "21fdfbbd2ea41785e74d908d5e0b37bbdcebd51701a0ec3a5b21134354b91cb5",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/white-thread/night/plate-2.webp",
+     "bytes": 30102,
+     "sha256": "8ff852744dd05cd6291f4cd999ca0695742baa7d9aa77100474752403a39b6ea",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/white-thread/night/plate-3.webp",
+     "bytes": 27658,
+     "sha256": "97f06961ee56b564929242a5e1b2ab140358cb862042012c00b32fc980e1e36f",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/white-thread/night/plate-4.webp",
+     "bytes": 41050,
+     "sha256": "b10b13fe874abdedada7c961cec6c13e6b545d74ffe7070e68adaad0eee232a5",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/white-thread/night/plate-5.webp",
+     "bytes": 28362,
+     "sha256": "28d430b6817f41cb7c23d6a58e36e9ada6d2939f1319084fb3901cc65eb72b35",
+     "w": 432,
+     "h": 432
+    },
+    "night/sign.webp": {
+     "path": "themes/white-thread/night/sign.webp",
+     "bytes": 38036,
+     "sha256": "e8d3bd8e2ae71ad79daaec418c2e7df5af1c65a2cfa6ba8f082959c1a9a5dd2a",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/white-thread/night/tile.webp",
+     "bytes": 1658,
+     "sha256": "1f081ab8fcc0ce03e9c644162cc868250c660060510c0083f1b8fdcc54944959",
+     "w": 512,
+     "h": 512
+    }
+   },
+   "bytes": 685754,
+   "day": {
+    "ink": "#1B2A52",
+    "panel": "#F3EDDF",
+    "accent": "#A8352E",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#F7F3E8",
+     "image": "day/sign.webp",
+     "grid": [
+      84,
+      90
+     ],
+     "shadow": 0.6,
+     "dark": "#060C20"
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 126,
+     "corner": 84,
+     "inset": 21
+    }
+   },
+   "night": {
+    "ink": "#F5EBD6",
+    "panel": "#16213F",
+    "accent": "#F0B878",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#F3E6C8",
+     "image": "night/sign.webp",
+     "grid": [
+      84,
+      90
+     ],
+     "shadow": 0.6,
+     "dark": "#02040C"
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 126,
+     "corner": 84,
+     "inset": 21
+    }
+   }
+  }
+ ]
+}

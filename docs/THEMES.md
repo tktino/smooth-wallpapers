@@ -1,0 +1,64 @@
+# Themes, version 1
+
+A theme dresses a whole home at once: the wallpaper, the icons, the widgets and the dock. It comes from one place and one craft, and it says which. A theme is data: pictures, colors and a few numbers. There is no code in it.
+
+`tools/themes.py` checks every theme, makes its previews and writes `themes/themes.json`. `tools/dress.py` puts one on and draws a home with it, by day and by night. A launcher does the same.
+
+```
+python3 themes/<id>/make.py           paints the parts
+python3 tools/dress.py <id> <folder>  a whole home, to look at
+python3 tools/themes.py               check, previews, list
+python3 tools/themes.py --check       change nothing, fail when something is wrong
+```
+
+## themes.json
+
+`format` is 1. A launcher that does not know the number leaves the list alone. `updated` is the day of the newest theme. `themes` holds what is in every `theme.json`, and `preview` (`day`, `night`), `files` (`path`, `bytes`, `sha256`, `w`, `h` for every picture) and `bytes`, all of them together. `needs` is the version of this format that a theme needs.
+
+## theme.json
+
+| Field | What it says |
+| --- | --- |
+| `id` | Its folder. Never changes. |
+| `name`, `place`, `craft`, `about` | For people |
+| `story` | Three short pieces: where this comes from. Everything in it stands in a source. |
+| `sources` | Two or more, `name` and `url`, opened and read |
+| `by`, `license`, `added` | As for wallpapers |
+| `wallpaper` | The `id` of a wallpaper of kind `scene`. It has a light for day and for night. |
+| `shape` | Of icons: Smooth, Circle, Soft, Square, Pebble, Leaf, Drop, Arch, Flower, Clover, Hexagon, Pentagon, Shield, Egg or Gem |
+| `font` | Inter, Nunito, Lora, Archivo or Space Grotesk |
+| `corner` | How round a widget is, in dp |
+| `day`, `night` | How it looks in each light |
+
+One light:
+
+| Field | What it says |
+| --- | --- |
+| `ink` | Words on a widget |
+| `accent` | The one thing on a widget that stands out |
+| `panel` | One plain color for places too small for cloth or clay. It is the color of the card. |
+| `plates` | One to six grounds for icons, 432 × 432, nothing clear. The middle 288 × 288 is seen, the rest is for movement. An app always gets the same one: the first eight digits of the SHA-256 of its id, as a number, modulo how many there are. |
+| `sign` | What the one-colored picture of an app is made of |
+| `card` | What widgets are made of |
+| `dock` | The same for the dock. Left out, the dock is made like a card. |
+
+**`sign`** has a `color`, and may have `image` (a material, stretched over the whole icon and seen only where the sign is), `grid` (`[across, down]`: the sign is set on a grid first, as in embroidery), `edge` (light on its upper edge, below 0 for one that is pressed in), `shadow` (how dark, 0 to 1) and `dark` (its color), and `rim` (`color` and `width`: a line around it).
+
+**`card`** has a `tile`, a picture that repeats without a seam, 3 pixels for one dp. It may have a `border` in nine parts: a square picture whose corners are `slice` pixels large. The parts between the corners repeat a whole number of times and are stretched a little to fit. `corner` is how round the picture is, in pixels, and the border is made larger or smaller until that is as round as the widget. `inset` is how far words stay from the edge, in dp.
+
+## Icons of apps stay theirs
+
+- An app that brings a one-colored picture (Android 13 and newer) gets it made of the material of the theme.
+- An app without one stands on the plate whole, in its own colors and at 62 % of the size, with nothing laid over it.
+- Nobody else's sign is drawn again, traced or kept in this repository.
+
+## What is checked
+
+- Signs on every plate: 4.5 to 1 against what is beside them, and 3 to 1 in the worst places
+- `ink` on the card: 4.5 to 1, and 7 to 1 on `panel`. `accent`: 3 to 1.
+- Sizes, names and fields, no field that nobody knows, and 3 MB at most without the wallpaper
+- Two sources or more, with addresses
+
+## Where a theme may come from
+
+One place, one craft, by name. Nothing that is sacred or kept for certain people, no texts, no costumes, no people as types. No design that belongs to somebody living, and no registered pattern. If one cannot be sure, another craft is chosen. A new color for something that is there already is not a theme.

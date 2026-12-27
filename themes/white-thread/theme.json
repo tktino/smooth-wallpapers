@@ -1,0 +1,93 @@
+{
+  "id": "white-thread",
+  "name": "White Thread",
+  "place": "Tsugaru, Japan",
+  "craft": "Kogin, white cotton on indigo",
+  "about": "Long winters, thin cloth, and one good idea about thread.",
+  "story": [
+    "In Tsugaru, in the snowy north of Japan, farmers of the Edo time were not allowed to wear cotton cloth.",
+    "So women filled the gaps of their indigo clothes with white cotton thread. It made them warmer, stronger and beautiful.",
+    "A needle goes under one, three, five or seven threads. From these odd counts come all the diamonds you see here."
+  ],
+  "sources": [
+    {
+      "name": "Tohoku Standard, Kogin-zashi",
+      "url": "https://tohoku-standard.jp/en/standard/aomori/koginzashi/"
+    },
+    {
+      "name": "Kogin.net, the history of kogin",
+      "url": "https://kogin.net/rekishi2.html"
+    },
+    {
+      "name": "Wikipedia, Kogin-zashi",
+      "url": "https://en.wikipedia.org/wiki/Kogin-zashi"
+    }
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "wallpaper": "white-thread",
+  "shape": "Square",
+  "font": "Space Grotesk",
+  "corner": 28,
+  "day": {
+    "ink": "#1B2A52",
+    "panel": "#F3EDDF",
+    "accent": "#A8352E",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp",
+      "day/plate-4.webp",
+      "day/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#F7F3E8",
+      "image": "day/sign.webp",
+      "grid": [
+        84,
+        90
+      ],
+      "shadow": 0.6,
+      "dark": "#060C20"
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 126,
+      "corner": 84,
+      "inset": 21
+    }
+  },
+  "night": {
+    "ink": "#F5EBD6",
+    "panel": "#16213F",
+    "accent": "#F0B878",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp",
+      "night/plate-4.webp",
+      "night/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#F3E6C8",
+      "image": "night/sign.webp",
+      "grid": [
+        84,
+        90
+      ],
+      "shadow": 0.6,
+      "dark": "#02040C"
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 126,
+      "corner": 84,
+      "inset": 21
+    }
+  }
+}

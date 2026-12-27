@@ -114,6 +114,11 @@
    "about": "One place that follows the light, from morning to night"
   },
   {
+   "id": "made-by-hand",
+   "name": "Made by hand",
+   "about": "One place, one craft, and the light it was made for"
+  },
+  {
    "id": "depth",
    "name": "Pictures with depth",
    "about": "Still pictures the clock can stand in"
@@ -339,6 +344,211 @@
  ],
  "wallpapers": [
   {
+   "id": "scrap-light",
+   "name": "Scrap Light",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A Korean wrapping cloth, sewn from what was left over, with the sun behind it.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "korea",
+    "jogakbo",
+    "patchwork",
+    "ramie",
+    "cloth",
+    "sewing",
+    "window",
+    "craft",
+    "colorful",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#584A3E",
+    "#F3E7C1",
+    "#85715C",
+    "#C7B997"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/scrap-light/preview/thumb.webp",
+     "bytes": 6980,
+     "sha256": "9721a3503fb7964cfb6a2809d01c30ebc7ee53d00936768c9405561e722de9a4",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/scrap-light/preview/tall.webp",
+     "bytes": 31472,
+     "sha256": "d905c2e5bcef28b8c0e6f2ebe95b16390286e95235cb6ce40559162cb2ff4fd8",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/scrap-light/preview/wide.webp",
+     "bytes": 19628,
+     "sha256": "0183fbf3e038925c7e248cb005148968f2bdf8f4e965b84b4be1560f2dc4060f",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/scrap-light/tall-0.webp",
+      "bytes": 208818,
+      "sha256": "aa9c431718db5fe413a5f3bd4b149b54c969aec25eaae51871bbc3709dbd16aa",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/scrap-light/wide-0.webp",
+      "bytes": 175494,
+      "sha256": "f970359765a779cc2b56f8c61a02b0b78946f5f3843a120f202418240a8ab5d4",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/scrap-light/front-tall-0.webp",
+      "bytes": 100538,
+      "sha256": "67924ca7b4b353292fd80e372a7d50f1007bfe9be6e53cabf763ba9fc8dd5958",
+      "w": 1082,
+      "h": 1211
+     },
+     "frontWide": {
+      "path": "wallpapers/scrap-light/front-wide-0.webp",
+      "bytes": 74982,
+      "sha256": "6095456156a12c9f6beeff33ba65edc017c2222325c772ec3ed4b69c5168132e",
+      "w": 2200,
+      "h": 749
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/scrap-light/tall-1.webp",
+      "bytes": 205168,
+      "sha256": "18ed4e8616cf42edc4337ab3e157d0a9d4ab61e3679a44d6983d04fcefe6768d",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/scrap-light/wide-1.webp",
+      "bytes": 182480,
+      "sha256": "56542c02d1aee512714ac8b66ae6c6cd78254f7f6f94c0fcf8b7695fc9fba1ba",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/scrap-light/front-tall-1.webp",
+      "bytes": 96240,
+      "sha256": "90fe9618578d16032811f5f31475fb467203b33412b7f6afcc658b38381b4178",
+      "w": 1082,
+      "h": 1211
+     },
+     "frontWide": {
+      "path": "wallpapers/scrap-light/front-wide-1.webp",
+      "bytes": 74592,
+      "sha256": "1020683caeee50abe29abefb2760824410f09310b50557a9c81a69dd5e5fa019",
+      "w": 2200,
+      "h": 749
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/scrap-light/tall-2.webp",
+      "bytes": 203052,
+      "sha256": "93e93c201c7a8acad2c2b8ab6f27a72c2f0ae1d6d38a3541d4e74f2c7ec6a79c",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/scrap-light/wide-2.webp",
+      "bytes": 167116,
+      "sha256": "85adf9921d9248ba20155a1d1f120403373ebad03a36201c9e0a296f0bdf0c81",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/scrap-light/front-tall-2.webp",
+      "bytes": 100168,
+      "sha256": "c837173b421f2b19a2c60d81717961948501392982b88da0296fbda24793542d",
+      "w": 1082,
+      "h": 1211
+     },
+     "frontWide": {
+      "path": "wallpapers/scrap-light/front-wide-2.webp",
+      "bytes": 77290,
+      "sha256": "cb2e68c506d741fd5f3ad2148a3082b5dbdd6bb0ac0142af2f2b85f5237477b3",
+      "w": 2200,
+      "h": 749
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/scrap-light/tall-3.webp",
+      "bytes": 182414,
+      "sha256": "56f7d05a6ec00185735906740bdb91a66829babcc18636170727627462e2119c",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/scrap-light/wide-3.webp",
+      "bytes": 142246,
+      "sha256": "f551dde43e8510f401907d6f860c5d114164752dcbdcb58194a7e015de2c0cc7",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/scrap-light/front-tall-3.webp",
+      "bytes": 83116,
+      "sha256": "0cbd4905704f9c6976439367d931da9a43cfc2f1e5c8f39c13dccdc17d7d42c1",
+      "w": 1082,
+      "h": 1211
+     },
+     "frontWide": {
+      "path": "wallpapers/scrap-light/front-wide-3.webp",
+      "bytes": 60026,
+      "sha256": "325016c0bf48baf896c90c605e09c8466cc956710d379815550cbba552f277fc",
+      "w": 2200,
+      "h": 749
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/scrap-light/depth-tall.webp",
+     "bytes": 1272,
+     "sha256": "51fdf30d80d4c053f852b4569010c5e48a446121f8b9561ad7cf5e3fa52d8fd1",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/scrap-light/depth-wide.webp",
+     "bytes": 1492,
+     "sha256": "141ac59c2ee87f562a53b8b4414ab4667b96d1e19fd404e5826cd479ae7c35d9",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2671
+    ],
+    "wide": [
+     0.5,
+     0.2847
+    ]
+   }
+  },
+  {
    "id": "teapot-row",
    "name": "Teapot Row",
    "kind": "live",
@@ -546,6 +756,212 @@
      "w": 2560,
      "h": 1600
     }
+   }
+  },
+  {
+   "id": "white-thread",
+   "name": "White Thread",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Farmers of Tsugaru sewed their summer clothes warm for the snow, one odd count at a time.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "japan",
+    "tsugaru",
+    "kogin",
+    "sashiko",
+    "indigo",
+    "embroidery",
+    "stitches",
+    "winter",
+    "craft",
+    "blue",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#273B67",
+    "#334977",
+    "#D6E2ED",
+    "#8894A8"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/white-thread/preview/thumb.webp",
+     "bytes": 18112,
+     "sha256": "4fc2b458fda2996d2403ba8d5e5b384a3a27dc95d7a3f8d6f78ea17dec0d7a24",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/white-thread/preview/tall.webp",
+     "bytes": 140076,
+     "sha256": "1b8b4582ce64f55eb14d98499269803d82f553cda44a418269f445dd1b0e430d",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/white-thread/preview/wide.webp",
+     "bytes": 136894,
+     "sha256": "9a371f5a11927bea210942131022a5e1671ea911559f6742530cffbbee267c4e",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/white-thread/tall-0.webp",
+      "bytes": 300728,
+      "sha256": "f0d76de0b5e81e610847e52c4cc62fcfced243bbaa90cce3199c6932c2ada7a4",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/white-thread/wide-0.webp",
+      "bytes": 508026,
+      "sha256": "f80a654c16eb993ec8a2d07bf503c2bc79bef723f154a603604643fd9d29344c",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/white-thread/front-tall-0.webp",
+      "bytes": 463324,
+      "sha256": "50fce95b6f6563d0cf33fecdf4b1dac55a65a4a33e67c0510d5a298392c8c982",
+      "w": 1082,
+      "h": 1264
+     },
+     "frontWide": {
+      "path": "wallpapers/white-thread/front-wide-0.webp",
+      "bytes": 393876,
+      "sha256": "b7edef9a81780de6131110d717abfeecef349fdaca4abe8920013fe904fcd43e",
+      "w": 2200,
+      "h": 793
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/white-thread/tall-1.webp",
+      "bytes": 359036,
+      "sha256": "0716765dcb4e5bc30549194f066c50bd0d6fd7b252aa215fead03d4d6be8603a",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/white-thread/wide-1.webp",
+      "bytes": 540420,
+      "sha256": "b672c6d1d4bf17964f22ace71af3d909b2224cacbb41f4390b05d5a903ab5068",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/white-thread/front-tall-1.webp",
+      "bytes": 464616,
+      "sha256": "97163d881559b40d036656ad6d7644773d382778c86b3439767d0e3a14cb48a4",
+      "w": 1082,
+      "h": 1264
+     },
+     "frontWide": {
+      "path": "wallpapers/white-thread/front-wide-1.webp",
+      "bytes": 390746,
+      "sha256": "c75c5d9e238d92b47bec32a2b16fa1f6b9b435ec065be9167c5d0c83cfcd6a3e",
+      "w": 2200,
+      "h": 793
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/white-thread/tall-2.webp",
+      "bytes": 285710,
+      "sha256": "1d46dbd246c56e4eab0ab94ca00ed94057f8fe61ee87ed1d692eebab80b9a8bc",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/white-thread/wide-2.webp",
+      "bytes": 488598,
+      "sha256": "a05ebfb860d41e608c177b54a1a7875ab8427a5f7a5a1cc253b549b9968d35df",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/white-thread/front-tall-2.webp",
+      "bytes": 461590,
+      "sha256": "c8e062ca9dfe7eb66924333c6740fbbeefcc6c9dd57b4338efbc13e21d29c137",
+      "w": 1082,
+      "h": 1264
+     },
+     "frontWide": {
+      "path": "wallpapers/white-thread/front-wide-2.webp",
+      "bytes": 391484,
+      "sha256": "9e861a48d0d0fe8540b65d9d8b1de0cce3814c547e11cd882e310b59ec618812",
+      "w": 2200,
+      "h": 793
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/white-thread/tall-3.webp",
+      "bytes": 195762,
+      "sha256": "67d555a1de6aebcbc650082fba86b0818f3ede2f8f9e6f82838f087ee2789569",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/white-thread/wide-3.webp",
+      "bytes": 346136,
+      "sha256": "86b884f901c492d57ea35da45ceec6e58caa2e199bbcc6371f694914468dda2a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/white-thread/front-tall-3.webp",
+      "bytes": 404170,
+      "sha256": "c7a79854fe6d4f5a4a434bbf9b1afaf656227d6b6671b6a19217461e01e2194f",
+      "w": 1082,
+      "h": 1264
+     },
+     "frontWide": {
+      "path": "wallpapers/white-thread/front-wide-3.webp",
+      "bytes": 337650,
+      "sha256": "3a890c8ac421294ba14439d4f9d8dda3d7ee2e27565306961a693c46c4e0a018",
+      "w": 2200,
+      "h": 793
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/white-thread/depth-tall.webp",
+     "bytes": 1628,
+     "sha256": "60ea5e8704cd511f3b164a7393fb72463e6e257f1847ed34d1d3d21aa5a959ed",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/white-thread/depth-wide.webp",
+     "bytes": 3654,
+     "sha256": "e20280dc90682e0bcbc54fc5495cf9a455756c30a14939b64758c80e8c2e113e",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2895
+    ],
+    "wide": [
+     0.5,
+     0.3167
+    ]
    }
   },
   {

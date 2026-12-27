@@ -1,0 +1,36 @@
+{
+  "id": "scrap-light",
+  "name": "Scrap Light",
+  "place": "Korea",
+  "craft": "Jogakbo, wrapping cloths of leftover ramie",
+  "about": "Nothing was thrown away, and look what the sun does with it.",
+  "story": [
+    "In the homes of the Joseon time, women kept every scrap that was left when clothes were cut, and sewed them into cloths called jogakbo.",
+    "The cloths covered food, wrapped gifts and carried things home. The pieces kept the shapes in which they were left over.",
+    "The seams are folded in and sewn three times, so when light comes through, they draw the picture."
+  ],
+  "sources": [
+    {"name": "Victoria and Albert Museum, Jogakbo", "url": "https://www.vam.ac.uk/articles/jogakbo-traditional-korean-patchwork"},
+    {"name": "The Metropolitan Museum of Art, wrapping cloth", "url": "https://www.metmuseum.org/art/collection/search/853905"},
+    {"name": "George Washington University Textile Museum", "url": "https://collectionstories.museum.gwu.edu/?p=266"}
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "wallpaper": "scrap-light",
+  "shape": "Soft",
+  "font": "Nunito",
+  "corner": 28,
+  "day": {
+    "ink": "#1E2B4C", "panel": "#F5EDD8", "accent": "#B23A36",
+    "plates": ["day/plate-0.webp", "day/plate-1.webp", "day/plate-2.webp", "day/plate-3.webp", "day/plate-4.webp", "day/plate-5.webp"],
+    "sign": {"color": "#22345F", "image": "day/sign.webp", "edge": 0.5, "shadow": 0.45, "dark": "#2A2010"},
+    "card": {"tile": "day/tile.webp", "border": "day/border.webp", "slice": 120, "corner": 84, "inset": 20}
+  },
+  "night": {
+    "ink": "#F6ECD4", "panel": "#1C2238", "accent": "#F2B95C",
+    "plates": ["night/plate-0.webp", "night/plate-1.webp", "night/plate-2.webp", "night/plate-3.webp", "night/plate-4.webp", "night/plate-5.webp"],
+    "sign": {"color": "#F3E6C8", "image": "night/sign.webp", "edge": 0.4, "shadow": 0.6},
+    "card": {"tile": "night/tile.webp", "border": "night/border.webp", "slice": 120, "corner": 84, "inset": 20}
+  }
+}

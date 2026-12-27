@@ -110,6 +110,11 @@
     "about": "One place that follows the light, from morning to night"
   },
   {
+    "id": "made-by-hand",
+    "name": "Made by hand",
+    "about": "One place, one craft, and the light it was made for"
+  },
+  {
     "id": "depth",
     "name": "Pictures with depth",
     "about": "Still pictures the clock can stand in"
