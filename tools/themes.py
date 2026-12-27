@@ -29,6 +29,37 @@ def lum(h):
     return float((np.where(c <= 0.04045, c / 12.92, ((c + 0.055) / 1.055) ** 2.4) * [0.2126, 0.7152, 0.0722]).sum())
 
 
+def readable(folder, part, o, need):
+    """Signs on every plate and words on the card, in one light."""
+    p = o[part]
+    t = Dress(folder, part)
+    # The sign against what is next to it, on every plate: 4.5 to 1 for the middle of it, 3 to 1 for nearly all of it.
+    for f in p["plates"]:
+        n = 216
+        base = t.pic(f).resize((n, n), Image.LANCZOS)
+        for name in ("camera", "calendar", "browser"):
+            m = mark(name, n)
+            over = Image.alpha_composite(base, t.sign(m))
+            near = np.asarray(m.filter(ImageFilter.MaxFilter(9))) > 60
+            on = np.asarray(m) > 200
+            if "grid" in p["sign"]:
+                on = np.asarray(dress.stitched(m, *p["sign"]["grid"])) > 200
+                near = np.asarray(Image.fromarray((on * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(9))) > 60
+            off = near & ~on & (np.asarray(m) < 20)
+            a, b = light(over), light(base)
+            k = contrast(np.median(a[on]), b[near & ~on] if (near & ~on).any() else b[near])
+            need(np.median(k) >= 4.5 and np.percentile(k, 5) >= 3, f"{f}: {name} is hard to see, {np.median(k):.1f} to 1, at worst {np.percentile(k, 5):.1f}")
+    # Words on the card, on its worst spot.
+    im = t.card(480, 480, round(o["corner"] * 3), 3)
+    i = round(p["card"].get("inset", 16) * 3)
+    a = light(im.convert("RGB").filter(ImageFilter.BoxBlur(1)))[i:-i, i:-i]
+    for k, least in (("ink", 4.5), ("accent", 3)):
+        low = float(np.percentile(contrast(lum(p[k]), a), 0.5))
+        need(low >= least, f"{part}: {k} on the card is only {low:.1f} to 1")
+    need(contrast(lum(p["ink"]), lum(p["panel"])) >= 7, f"{part}: ink on the plain panel has to be 7 to 1")
+    need(abs(np.sqrt(np.median(a)) - np.sqrt(lum(p["panel"]))) < 0.12, f"{part}: panel is not the color of the card")
+
+
 def check(folder):
     """All that is wrong with one theme. Runs beside others."""
     wrong = []
@@ -68,32 +99,7 @@ def check(folder):
                 c = p[k]
                 with Image.open(folder / c["border"]) as im:
                     need({"slice", "corner"} <= c.keys() and im.width == im.height and im.width - 2 * c["slice"] >= 16 and c["corner"] <= c["slice"], f"{part} {k}: a border is a square, with a slice, a corner no larger than that, and a middle")
-        t = Dress(folder, part)
-        # The sign against what is next to it, on every plate: 4.5 to 1 for the middle of it, 3 to 1 for nearly all of it.
-        for f in p["plates"]:
-            n = 216
-            base = t.pic(f).resize((n, n), Image.LANCZOS)
-            for name in ("camera", "calendar", "browser"):
-                m = mark(name, n)
-                over = Image.alpha_composite(base, t.sign(m))
-                near = np.asarray(m.filter(ImageFilter.MaxFilter(9))) > 60
-                on = np.asarray(m) > 200
-                if "grid" in p["sign"]:
-                    on = np.asarray(dress.stitched(m, *p["sign"]["grid"])) > 200
-                    near = np.asarray(Image.fromarray((on * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(9))) > 60
-                off = near & ~on & (np.asarray(m) < 20)
-                a, b = light(over), light(base)
-                k = contrast(np.median(a[on]), b[near & ~on] if (near & ~on).any() else b[near])
-                need(np.median(k) >= 4.5 and np.percentile(k, 5) >= 3, f"{f}: {name} is hard to see, {np.median(k):.1f} to 1, at worst {np.percentile(k, 5):.1f}")
-        # Words on the card, on its worst spot.
-        im = t.card(480, 480, round(o["corner"] * 3), 3)
-        i = round(p["card"].get("inset", 16) * 3)
-        a = light(im.convert("RGB").filter(ImageFilter.BoxBlur(1)))[i:-i, i:-i]
-        for k, least in (("ink", 4.5), ("accent", 3)):
-            low = float(np.percentile(contrast(lum(p[k]), a), 0.5))
-            need(low >= least, f"{part}: {k} on the card is only {low:.1f} to 1")
-        need(contrast(lum(p["ink"]), lum(p["panel"])) >= 7, f"{part}: ink on the plain panel has to be 7 to 1")
-        need(abs(np.sqrt(np.median(a)) - np.sqrt(lum(p["panel"]))) < 0.12, f"{part}: panel is not the color of the card")
+        readable(folder, part, o, need)
     size = sum((folder / f).stat().st_size for f in set(files(o, "day") + files(o, "night")) if (folder / f).is_file())
     need(size <= MOST, f"{size} bytes, {MOST} at most")
     return wrong

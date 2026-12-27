@@ -2,6 +2,8 @@
 
 A theme dresses a whole home at once: the wallpaper, the icons, the widgets and the dock. It comes from one place and one craft, and it says which. A theme is data: pictures, colors and a few numbers. There is no code in it.
 
+Three pictures are enough to make one for yourself: [MAKE-YOUR-OWN.md](MAKE-YOUR-OWN.md).
+
 `tools/themes.py` checks every theme, makes its previews and writes `themes/themes.json`. `tools/dress.py` puts one on and draws a home with it, by day and by night. A launcher does the same.
 
 ```
