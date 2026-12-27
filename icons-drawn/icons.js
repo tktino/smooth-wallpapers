@@ -47,9 +47,10 @@ const ICONS = {
   Contacts: [['#38C6F4', '#1C7FE0'], ['#134E9E', '#0D3676'], ['#FFC79A', '#F7A26B'],
     R('e', 86, 22, 16, 18, 5) + R('c', 86, 45, 16, 18, 5) + R('g', 86, 68, 16, 18, 5) + U(R('a', 8, 6, 86, 96, 16)) + P('b', 'M24 6h4v96h-4C15 102 8 95 8 86V22C8 13 15 6 24 6z') + U(C('w', 61, 42, 15)) + U(P('w', 'M35 84c0-15 11-23 26-23s26 8 26 23c0 3-2 5-5 5H40c-3 0-5-2-5-5z'))]
 };
-const PLATE = { Notes: ['#FFB52B', '#EE7F0B'], Files: ['#FFA928', '#EC7410'], Calculator: ['#55628A', '#252C48'], Flights: ['#3E8BFF', '#1E54DE'], Drawing: ['#FF8A4C', '#E2502A'], Coffee: ['#2EBF91', '#128A6B'], Passwords: ['#FFA928', '#E8730C'], Flashlight: ['#FFA928', '#E8730C'], Radio: ['#D98A45', '#A9571F'], Sleep: ['#5B6BE0', '#2B2F92'] };   // tiles that need more depth than the drawing
+const PLATE = { Travel: ['#FF7F5C', '#E2433A'], Notes: ['#FFB52B', '#EE7F0B'], Files: ['#FFA928', '#EC7410'], Calculator: ['#55628A', '#252C48'], Flights: ['#3E8BFF', '#1E54DE'], Drawing: ['#FF8A4C', '#E2502A'], Coffee: ['#2EBF91', '#128A6B'], Passwords: ['#FFA928', '#E8730C'], Flashlight: ['#FFA928', '#E8730C'], Radio: ['#D98A45', '#A9571F'], Sleep: ['#5B6BE0', '#2B2F92'] };   // tiles that need more depth than the drawing
 // Where white is the main thing and not a detail, the glossy look needs other parts: p the tile, W white, h half of it
 const LIGHTBLUE = ['#D4EBFF', '#9CCBFF'], GLOSS = {
+  Travel: (p, W, h) => ({ b: p, d: W, w: W, f: p }),
   Weather: (p, W, h) => ({ w: W, a: LIGHTBLUE, b: h }), Photos: (p, W, h) => ({ w: W, a: LIGHTBLUE, b: h, d: p, g: p }),
 Mail: (p, W, h) => ({ w: h, s: p }), Calendar: (p, W, h) => ({ w: W, a: h, s: p, d: W, e: p, c: p }), Fitness: (p, W, h) => ({ s: h, w: p, d: h }), Shopping: (p, W, h) => ({ d: W }), Car: (p, W, h) => ({ d: h }), Security: (p, W, h) => ({ b: W, a: p, w: W }), Plants: (p, W, h) => ({ a: W, b: h }), Coffee: (p, W, h) => ({ c: p, b: h, s: h }), Recipes: (p, W, h) => ({ w: h, b: W, a: W }), Drawing: (p, W, h) => ({ e: p, g: p, b2: p, c: p, b: ['#FFE9A8', '#FFD25A'] }), Scanner: (p, W, h) => ({ w: h, s: p }), Calm: (p, W, h) => ({ c: W, b: h, a: W, w: p }),
   Sleep: (p, W, h) => ({ b: ['#FFFFFF24', '#FFFFFF14'], a: ['#FFE48A', '#FFC94A'], w: W }), Sports: (p, W, h) => ({ b: p, w: p }), Tasks: (p, W, h) => ({ a: W, w: W, s: p, c: p, b: W }), Compass: (p, W, h) => ({ b: W, w: h, a: p, d: p }),

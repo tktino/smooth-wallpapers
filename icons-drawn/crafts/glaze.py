@@ -136,14 +136,14 @@ def calendar():
             if (j, i) != (1, 2): s.dot(x, y, 3.5, COB if (i + j) % 2 else SKY)
     z = Form(circle=(63, 69.8, 9.6)); s.free(z); s.wash(z, YEL, 1, 30, dark=OCH); s.up(z, 1.4); s.line(z, 1.6, OCH); s.flower(63, 69.8, 7.6, MAN, YEL, 8); return s
 def weather():
-    c = Form("M26 83A18.5 18.5 0 0 1 24 46A23 23 0 0 1 66 42A20 20 0 0 1 80 83Z"); o = Form(circle=(68, 36, 19)); ray = []
+    c = Form("M26 79A18.5 18.5 0 0 1 24 42A23 23 0 0 1 66 38A20 20 0 0 1 80 79Z"); o = Form(circle=(68, 36, 19)); ray = []
     for k in range(8):
         t = k * math.pi / 4; a = 21.5; b = 31.5; p = math.pi / 9.5; ray.append(Form("M%.2f %.2fL%.2f %.2fL%.2f %.2fZ" % (68 + a * math.cos(t - p), 36 + a * math.sin(t - p), 68 + b * math.cos(t), 36 + b * math.sin(t), 68 + a * math.cos(t + p), 36 + a * math.sin(t + p))))
-    drops = [Form(f"M{x} {y-8}C{x+7} {y+1} {x+5} {y+7.5} {x} {y+7.5}S{x-7} {y+1} {x} {y-8}Z") for x, y in ((31, 93.5), (53, 95), (75, 93.5))]; s = Faience(join(c, o, *ray, *drops, grow=3.3), 8)
-    for q in ray: s.wash(q, YEL, 1, 0, dark=OCH); s.line(q, 1.1, OCH)
-    s.wash(o, YEL, 1, 40, dark=OCH); s.shade(o, 62, 30, 12, OCH, .7); s.up(o, 1.4, 6); s.line(o, 1.7, OCH)
-    s.base = mix(s.base, lin(TIN), cover(c.d - 1.2, SOFT * 1.6)); s.up(c, 3, 8); s.wash(c, SKY, .45, 6); s.shade(c, 42, 44, 22, COB, .8); s.line(c, 2.1); s.draw("M16 68C15 58 26 53 32 60C35 65 29 70 26 66M34 47C40 36 56 36 59 47C60 55 50 58 48 51M59 47C66 46 71 52 69 58M76 74C86 72 88 60 80 56M34 76H50M55 76H60", 1.6)
-    for q in drops: s.wash(q, COB, .75, 90); s.up(q, 1.8); s.line(q, 1.4)
+    drops = [Form(f"M{x} {y-10.5}C{x+5} {y-4} {x+8} {y-1} {x+8} {y+3}A8 7.5 0 0 1 {x-8} {y+3}C{x-8} {y-1} {x-5} {y-4} {x} {y-10.5}Z") for x, y in ((28, 91.5), (52, 93), (76, 91.5))]; s = Faience(join(c, o, *ray, *drops, grow=3.5), 8)
+    for q in ray: s.wash(q, YEL, 1, 0, dark=OCH); s.line(q, 2.2, COB, .15)
+    s.wash(o, YEL, 1, 40, dark=OCH); s.shade(o, 62, 30, 12, OCH, .7); s.up(o, 1.4, 6); s.line(o, 2.2, COB, .15)
+    s.base = mix(s.base, lin(TIN), cover(c.d - 1.2, SOFT * 1.6)); s.up(c, 1.9, 9); s.wash(c, SKY, .5, 6, dark=COB); s.shade(c, 42, 40, 24, COB, .95); s.line(c, 4, COB, .1); s.draw("M17 63C16 54 26 49 32 56C35 61 29 66 26 62M34 43C40 32 56 32 59 43C60 51 50 54 48 47M59 43C66 42 71 48 69 54M77 69C85 67 87 57 80 52M34 71H50M55 71H60", 1.8)
+    for q in drops: s.wash(q, COB, .95, 90, dark=COB); s.up(q, 2.2); s.line(q, 2.2)
     return s
 import draw as _d
 from objects import O as _o

@@ -74,7 +74,8 @@ const A={
  Work:['wide','brown',S('M42 38v-7c0-4 2-6 6-6h12c4 0 6 2 6 6v7',cream,5.5)+Q(r(16,36,76,50,8),tan)+Q('M16 46c0-6 3-10 9-10h58c6 0 9 4 9 10v10c-10 6-22 9-38 9s-28-3-38-9z','#E0913A')+Q(r(46,57,16,14,3),cream)],
  Gifts:['burst','teal',Q('M54 38C40 42 26 36 28 26c2-11 18-10 26 12zM54 38c14 4 28-2 26-12-2-11-18-10-26 12z',red)+Q(r(24,48,60,40,4),cream)+Q('M47 48h14v40H47z',red)+Q(r(19,36,70,16,4),white)+Q('M47 36h14v16H47z',red)],
  Tasks:['oct','blue',Q(r(26,22,56,68,6),tan)+Q(r(32,30,44,54,3),cream)+Q(r(42,16,24,14,5),amber)+N('M38 44l4 4 6-8M38 62l4 4 6-8',grn,5)+N('M55 45h14M55 63h14',gray,4.5)],
- Meetings:['pond','teal',Q('M66 50l20-13c4-2 6-1 6 3v32c0 4-2 5-6 3L66 62z',amber)+Q(r(16,32,56,48,11),cream)+Q('M28 74c0-10 6-15 16-15s16 5 16 15z',blue)+Q(o(44,50,9),'#E0A070')+Q(o(62,42,3.5),red)]
+ Meetings:['pond','teal',Q('M66 50l20-13c4-2 6-1 6 3v32c0 4-2 5-6 3L66 62z',amber)+Q(r(16,32,56,48,11),cream)+Q('M28 74c0-10 6-15 16-15s16 5 16 15z',blue)+Q(o(44,50,9),'#E0A070')+Q(o(62,42,3.5),red)],
+ Travel:['pond','sky',S('M43 36V25c0-3 2-5 5-5h12c3 0 5 2 5 5v11',cream,5)+Q(o(39,85,5.5),amber)+Q(o(69,85,5.5),amber)+Q(r(27,35,54,48,8),red)+Q(r(34,35,5,48,0),'#B4283A')+Q(r(69,35,5,48,0),'#B4283A')+Q(o(54,59,12.5),cream)+Q(o(54,59,7),sun)]
 };
 // grounds for one app only
 const special={contour:c=>Q(SQ,'#1C6FA8')+['#3E9BD0','#F2DDA4','#A9D27A','#5FAE62'].map((k,i)=>Q(SQ+blob(20+i*7,4-(i>2)*.5,3,.5+i*.3,58-i,50+i),k)).join(''),
