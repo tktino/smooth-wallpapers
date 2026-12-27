@@ -22,6 +22,14 @@ Then:
 python3 tools/from_pictures.py mine day.png night.png sheet.png "Morning harbor"
 ```
 
+Some apps hand over one ZIP with `day.png`, `night.png`, `materials.png` and `theme.json`:
+
+```
+python3 tools/from_pictures.py mine prism-theme.zip
+```
+
+Only one wallpaper is needed. What is missing is made from what is there, a field that is wrong is left out, and a color that cannot be read is moved until it can.
+
 `mine/home.jpg` shows a whole home by day and by night. `mine/theme.json` and its parts are a theme like the others, only without a story and sources.
 
 ## Good to know
@@ -30,4 +38,4 @@ python3 tools/from_pictures.py mine day.png night.png sheet.png "Morning harbor"
 - The calmest of the six becomes the widgets and the dock.
 - If a material is too lively for a sign to be read on it, it is made calmer in steps, until it can be.
 - Signs of apps are never painted, and nobody should ask for them. The apps bring their own.
-- A theme you made is yours and stays with you. For the gallery there are more rules, in [THEMES.md](THEMES.md): a real place, a real craft, sources that were read, and nothing that belongs to somebody else.
+- A theme you made is yours and stays with you. For the gallery there are more rules, in [THEMES.md](THEMES.md): an invented room with nothing copied in it, or a real craft with sources that were read, and never anything that belongs to somebody else.
