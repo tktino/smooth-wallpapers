@@ -37,10 +37,17 @@ One picture serves every ground: enamel has a dark edge around its gold, paper a
 
 ## Widgets for enamel and paper
 
-`widgets.js`, `widgets.webp`, `weather.webp`: clock, date, battery (160 by 160), weather, music, notes (336 by 160). Each is a thing that shows its value: a pocket watch, a jar that fills, a plant with a leaf for every eighth of the battery, a landscape with seven kinds of weather. `widget(family, name, values)`.
+`widgets.js`, `widgets.webp`, `widgets-weather.webp`: clock, date, battery (160 by 160), weather, music, notes (336 by 160). Each is a thing that shows its value: a pocket watch, a jar that fills, a plant with a leaf for every eighth of the battery, a landscape with seven kinds of weather. `widget(family, name, values)`.
 
-**Checked** (`check3.html`): 136 texts, with long and low values and every weather: each at least 4.5 to 1 against what lies under it, none touches another or leaves the widget. The song, the artist and the notes were tried in one length only; the app must shorten longer ones.
+**Checked** (`check3.html`): 144 texts, with long and low values and every weather: each at least 4.5 to 1 against what lies under it, none touches another or leaves the widget. The song, the artist and the notes were tried in one length only; the app must shorten longer ones.
 
-## Two new families to choose from, eight apps each
+## Two new families, all 60 apps each
 
-`two.webp`, `two.html`. **A little town** (`town.js`): every app is a shop of its own, seen from above. **Watercolor and ink** (`wash.js`): washes and an ink line on cotton paper, cut out around the thing. The outline of all 16 passes on light, middle and dark (`check4.html`).
+- **A little town** (`town.js`, `town.webp`, `town-48.webp`): every app is a building of its own, seen from above. What stands on the roof says which app it is; some are the thing itself (calendar, files, radio, books, coffee, lighthouse). One thin dark edge.
+- **Watercolor and ink** (`wash.js`, `watercolor.webp`, `watercolor-48.webp`): washes that run lighter and darker, and an ink line, on paper cut out closely around the thing.
+
+`all.html?f=town` (or `wash`, with `&s=1` for 48 pixels) shows them. They are drawings only, not yet pictures for the app, and not on `main`.
+
+**Checked:** the outline of all 120 stands out 3 to 1 on 60 percent or more, on plain light, middle and dark (`check4.html`); none is cut off at the edge of its picture (`check5.html`). Not checked: busy wallpapers, a phone.
+
+`two.webp` shows the first eight of each, before they were changed.

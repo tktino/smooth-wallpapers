@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><body><script src="icons.js"></script><script src="icons2.js"></script><script src="town.js"></script><script src="wash.js"></script><pre id="o"></pre><script>
+(async()=>{const O=[];for(const[n,F,D]of[['town',town,TOWN],['wash',wash,WASH]])for(const k of Object.keys(ICONS)){if(!D[k]){O.push(n+'\t'+k+'\tMISSING');continue}
+const im=new Image;im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(F(k).replace('<svg ','<svg width="232" height="236" '));await im.decode();
+const c=document.createElement('canvas');c.width=232;c.height=236;const x=c.getContext('2d');x.drawImage(im,0,0);const d=x.getImageData(0,0,232,236).data;let m=[0,0,0,0],seen=0;
+for(let y=0;y<236;y++)for(let q=0;q<232;q++){const a=d[(y*232+q)*4+3];if(a>40){seen++;if(!q)m[0]++;if(!y)m[1]++;if(q==231)m[2]++;if(y==235)m[3]++}}
+O.push([n,k,seen<2000?'EMPTY':m.some(v=>v)?'CUT':'fine',m.join(' ')].join('\t'))}
+o.textContent='START\n'+O.join('\n')+'\nEND'})()</script>
