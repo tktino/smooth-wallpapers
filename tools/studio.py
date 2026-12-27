@@ -258,7 +258,7 @@ def look(ident, out):
     print(ident, "fine" if not said else said, flush=True)
 
 
-def make(ident, spp=1024):
+def make(ident, spp=1024, theme=True):
     """Everything there is of one room: its wallpaper in four lights, tall and wide, and its theme."""
     from render import save, save_depth, save_front
     d, to = DRESSES[ident], ROOT / "wallpapers" / ident
@@ -280,7 +280,8 @@ def make(ident, spp=1024):
          "lights": [{"at": i, "tall": f"tall-{i}.webp", "wide": f"wide-{i}.webp", "frontTall": f"front-tall-{i}.webp", "frontWide": f"front-wide-{i}.webp"} for i in range(4)],
          "peak": {k: [0.5, round(v, 4)] for k, v in peak.items()}, "depthTall": "depth-tall.webp", "depthWide": "depth-wide.webp", "by": "Smooth Launcher", "license": "LicenseRef-Smooth-Wallpapers"}
     (to / "wallpaper.json").write_text(json.dumps(o, indent=2) + "\n")
-    parts(ident, ROOT / "themes" / ident)
+    if theme:
+        parts(ident, ROOT / "themes" / ident)
     print(ident, "made", o["peak"], flush=True)
 
 
@@ -321,6 +322,9 @@ if __name__ == "__main__":
     elif l and l[0] == "--again":                                 # --again 3 cobalt-room emerald-lounge
         for ident in l[2:]:
             again(ident, [int(c) for c in l[1]])
+    elif l and l[0] == "--rooms":                                # only the wallpapers, the themes later
+        for ident in l[1:]:
+            make(ident, theme=False)
     elif l and l[0] == "--redo":
         for ident in l[1:]:
             redo(ident)
