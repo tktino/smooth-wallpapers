@@ -6,7 +6,7 @@
   python3 post.py nvidia --beat --files "../smooth-wallpapers/icons/*/preview-day.webp" --of 24      keep this running in the background
 
 --beat reports every minute that the machine is on, when Claude last did something on it (only the time, never what)
-and how many files are finished. Every worker has a branch of its own, live-<who>, with one commit that is replaced.
+and how many files are finished. Narrow it to this project with --folder "<project folder>/*". Every worker has a branch of its own, live-<who>, with one commit that is replaced.
 Run it in a clone of the branch `status`. What is left out stays as it was."""
 import argparse, datetime, glob, json, os, pathlib, re, subprocess, sys, time
 
