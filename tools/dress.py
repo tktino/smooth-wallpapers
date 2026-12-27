@@ -90,6 +90,24 @@ def outline(shape, n):
     elif shape == "Gem":
         d.polygon([(s * a, s * b) for a, b in ((0.27, 0), (0.73, 0), (1, 0.27), (1, 0.73), (0.73, 1), (0.27, 1), (0, 0.73), (0, 0.27))], 255)
         im = im.filter(ImageFilter.GaussianBlur(s * 0.03)).point(lambda v: 255 if v > 127 else 0)
+    elif shape == "Leaf":
+        d.rounded_rectangle((0, 0, s - 1, s - 1), s * 0.46, 255, corners=(True, False, True, False))
+        d.rounded_rectangle((s * 0.5, 0, s - 1, s * 0.5), s * 0.1, 255)
+        d.rounded_rectangle((0, s * 0.5, s * 0.5, s - 1), s * 0.1, 255)
+    elif shape == "Drop":
+        d.rounded_rectangle((0, 0, s - 1, s - 1), s * 0.5, 255, corners=(True, True, False, True))
+        d.rounded_rectangle((s * 0.4, s * 0.4, s - 1, s - 1), s * 0.1, 255)
+    elif shape == "Hexagon":
+        q = [(s / 2 + s * .54 * math.cos(math.pi / 3 * i - math.pi / 2), s / 2 + s * .54 * math.sin(math.pi / 3 * i - math.pi / 2)) for i in range(6)]
+        l = []
+        for i in range(6):
+            a, b, e = q[i - 1], q[i], q[(i + 1) % 6]
+            f = lambda o: (b[0] + (o[0] - b[0]) * .3, b[1] + (o[1] - b[1]) * .3)
+            l += [f(a)] + bend(f(a), b, f(e))
+        d.polygon(l, 255)
+    elif shape == "Shield":
+        l = [(s * .03, s * .1)] + bend((s * .03, s * .1), (s * .5, -s * .04), (s * .97, s * .1)) + bend((s * .97, s * .1), (s * 1.02, s * .72), (s * .5, s)) + bend((s * .5, s), (-s * .02, s * .72), (s * .03, s * .1))
+        d.polygon(l, 255)
     else:                                                         # Smooth
         e = 5.0 if shape == "Smooth" else 2.8
         d.polygon([(s / 2 + s / 2 * math.copysign(abs(math.cos(t)) ** (2 / e), math.cos(t)), s / 2 + s / 2 * math.copysign(abs(math.sin(t)) ** (2 / e), math.sin(t))) for t in (math.tau * i / 240 for i in range(240))], 255)

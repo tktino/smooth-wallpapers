@@ -7,3 +7,5 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 **Cozy Magic** has the first 20: phone, messages, mail, camera, photos, browser, calendar, clock, calculator, maps, music, settings, files, notes, contacts, store, weather, video, health, games.
 
 The set rests at 20 until Prism is public: it takes about 60 to be of use on a home screen. Which app gets which picture is up to the launcher, and not part of this repository yet.
+
+Sets of the other kind say how any sign is drawn and what it stands on, so they dress every app: see [HANDS.md](HANDS.md).

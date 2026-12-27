@@ -494,6 +494,21 @@ def dots(x, y, k, g, a):
     return col * c3(np.where(e < .22, .94, 1)), 0 * x, 0, 9
 
 
+@material()
+def sheet(x, y, k, g, a):
+    """Plain paper, with a tooth that shows only from near."""
+    f = fbm(x * .5, y * .5, 3, k)
+    return g * c3(1 + .035 * f + .03 * grain(x, y, k, 2.4)), .10 * f + .05 * grain(x, y, k + 1, 2.0), 0, 9
+
+
+@material(4.5)
+def ruled(x, y, k, g, a):
+    """Paper for drawing with a ruler."""
+    e = np.minimum(np.abs(np.mod(x, 4.5) - 2.25), np.abs(np.mod(y, 4.5) - 2.25))
+    l = cover(e - .10, .22) * .22
+    return mix(np.broadcast_to(g, x.shape + (3,)), a[0], l), 0 * x, 0, 9
+
+
 # ---- Sweet things
 @material(24)
 def sprinkles(x, y, k, g, a):

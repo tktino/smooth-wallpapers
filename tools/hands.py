@@ -1,6 +1,6 @@
 """The hands: how the sign of an app is drawn. A hand never knows which app it draws. It gets the sign as a mask, asks for
 every point how far the edge is, and makes everything from that: strokes, thread, glass, neon. The launcher does the same
-with the same numbers (Hands.kt), so a hand works on apps that do not exist yet. docs/SETS.md has the list.
+with the same numbers (Hands.kt), so a hand works on apps that do not exist yet. docs/HANDS.md has the list.
 
 Lengths are in parts of a sign, 24 across. A sign stands in a field of 40, with room for light and shadow around it.
 Colors inside are linear light. python3 tools/hands.py <file> draws a sheet of every hand on easy and hard signs."""
@@ -120,6 +120,8 @@ def _reach(m, far):
 def away(m, out=5.0, into=9.0):
     """How far the edge of m is, in parts: below 0 inside."""
     d = (_reach(m, int(out * PER)) - _reach(~m, int(into * PER))) / PER
+    if not m.any():
+        d[:] = 9
     return blur(d.astype(F), .07 * PER)
 
 
@@ -162,7 +164,6 @@ class Sign:
                 deep = -away(full)
                 inner = a & (deep > thick * 1.15)
                 s.i = _grow(inner, .25) & a if inner.sum() > PER * PER else None
-                s.kept.pop("solid")
             s.thin = not closed
         else:
             s.i = holes if holes.any() else None
@@ -336,10 +337,10 @@ def satin(s, P, c):
 
 def brush(s, P, c):
     """One loaded brush: rough edges, streaks, a little dry at the end."""
-    d = s.d("solid") if s.thin else np.minimum(np.abs(s.d("body") + .35) - 1.12 - .35 * noise(X * .16, Y * .16, 3), s.fine(1.9))
+    d = s.d("solid") if s.thin else np.minimum(np.abs(s.d("body") + .30) - 1.05 - .42 * noise(X * .13, Y * .13, 3), s.fine(1.8))
     u, v = turned(-24)
     hairs = noise(u * .22, v * 3.2, 8)
-    d = d + .24 * noise(X * 1.1, Y * 1.1, 4) + .16 * noise(X * 3.1, Y * 3.1, 6)
+    d = blur(d + .22 * noise(X * .42, Y * .42, 4) + .10 * noise(u * .5, v * 2.4, 6), .10 * PER)
     dry = np.clip((hairs - .28) * 3.2, 0, 1) * np.clip((u - 10) / 12, 0, 1)
     k = cov(d, .14) * (1 - .75 * dry)
     h = blur(np.clip(-d, 0, .5), .1 * PER) + .10 * hairs
@@ -401,11 +402,11 @@ def glass(s, P, c):
     x = np.clip(np.arange(N)[None, :] - gx * 1.1 * PER, 0, N - 1).astype(int)
     y = np.clip(np.arange(N)[:, None] - gy * 1.1 * PER, 0, N - 1).astype(int)
     back = blur(P, .5 * PER)[y, x]
-    body = mix(back, c[0], np.full((N, N), .66, F) + .10 * np.clip((12 - Y) / 12, -1, 1))
+    body = mix(back, c[0], np.full((N, N), .50, F) + .12 * np.clip((12 - Y) / 12, -1, 1))
     n = 1 / np.sqrt(gx * gx + gy * gy + 1)
     edge = 1 - n
     up = np.clip((gx * .5 + gy * .72) * n, -1, 1)                 # light falls in above and gathers below
-    q = body * (1 - .30 * edge * (up < 0))[..., None] + (np.clip(up, 0, 1) ** 1.6 * .75 + np.clip(-up, 0, 1) ** 3 * .28)[..., None]
+    q = body * (1 - .30 * edge * (up < 0))[..., None] + (np.clip(up, 0, 1) ** 1.3 * 1.05 + np.clip(-up, 0, 1) ** 3 * .28)[..., None]
     q = q + (gloss(blur(h, .2 * PER), PER, SUN, 90, 1) * .8)[..., None]
     P = shade(P, d, .35, .85, 1.1, .36)
     return mix(P, np.clip(q, 0, 1), cov(d)), d
@@ -446,7 +447,7 @@ def puffy(s, P, c):
 def enamel(s, P, c):
     """Colors between wires of metal."""
     b, d = s.d("solid") if s.thin else s.d("body"), s.contour(1.25)
-    floor = c[1 % len(c)] * (.86 + .16 * noise(X * .5, Y * .5, 3))[..., None]
+    floor = c[1 % len(c)] * (1.06 - .012 * Y)[..., None]
     floor = floor + (np.clip(1 - np.abs((X + Y * .6) - 13) / 3.2, 0, 1) ** 2 * .16)[..., None]
     Q = mix(P, floor * (1 - .35 * blur(cov(d), .3 * PER))[..., None], cov(b)) if not s.thin else P
     h = np.sqrt(np.clip(1 - (np.maximum(d + .625, 0) / .625) ** 2, 0, 1)) * .62
@@ -465,15 +466,31 @@ def linocut(s, P, c):
     q = np.abs((a / math.tau * n) % 1 - .5) * 2
     r = np.hypot(X - 12, Y - 12)
     ray = (q - .30 - .25 * noise(np.floor(a / math.tau * n) * 3.1, r * .22, 6)) * r * math.pi / n
-    ring = np.maximum(ray, np.maximum(1.5 - b, b - 4.4 - 1.3 * noise(np.floor(a / math.tau * n) * 5.3, 1, 7)))
-    press = np.clip(.93 + .5 * noise(X * 6, Y * 6, 8), .55, 1)
+    ring = np.maximum(ray, np.maximum(1.4 - b, b - 3.3 - .8 * noise(np.floor(a / math.tau * n) * 5.3, 1, 7)))
+    press = np.clip(1.04 + .34 * noise(X * 2.6, Y * 2.6, 8), .72, 1)
     Q = mix(P, c[1] if len(c) > 1 else c[0], cov(ring, .14) * .8 * press)
     return mix(Q, c[0], cov(d, .12) * press), d
 
 
+def knitted(s, P, c, stitch=(3.75, 3.125), size=.46):
+    """Knitted in: every stitch has one color. stitch: how large one is on the plate, in units of 108."""
+    k = size * 108 / 24                                           # units for one part
+    x, y = (X - 12) * k, (Y - 12) * k
+    w, h = stitch
+    i = np.floor(x / w)
+    row = np.floor(y / h + np.abs(np.mod(x / w, 1) - .5) * 1.7)
+    cx, cy = (i + .5) * w / k + 12, (row + .5 - .42) * h / k + 12  # the middle of this stitch, in parts
+    at = lambda v: np.clip(((v - 12 + FIELD / 2) * PER).astype(int), 0, N - 1)
+    a = np.asarray(Image.fromarray(cov(s.d("solid"))).filter(ImageFilter.BoxBlur(min(w, h) / k * PER * .36)))
+    on = a[at(cy), at(cx)] > .46
+    wool = P.mean(-1) / np.maximum(blur(P.mean(-1), 2.2 * PER), .004)
+    q = c[0] * np.clip(wool, .25, 1.35)[..., None]
+    return np.where(on[..., None], np.clip(q, 0, 1), P).astype(F), np.where(on, -1.0, 1.0).astype(F)
+
+
 HANDS = {"line": line, "hair": hair, "solid": solid, "two": two, "cut": cut, "raised": raised, "pressed": pressed, "pixel": pixel,
          "satin": satin, "brush": brush, "chalk": chalk, "neon": neon, "paper": paper, "halftone": halftone, "glass": glass,
-         "plan": plan, "puffy": puffy, "enamel": enamel, "linocut": linocut}
+         "plan": plan, "puffy": puffy, "enamel": enamel, "linocut": linocut, "knitted": knitted}
 
 
 def signs():
@@ -485,14 +502,17 @@ def signs():
     return {k: Sign.drawn(v, np.array([[q == "#" for q in r] for r in p[k]]) if k in p else None) for k, v in o.items()}
 
 
-def draw(hand, s, plate, colors, size=.40):
+SIZE = .46
+
+
+def draw(hand, s, plate, colors, size=SIZE, **more):
     """plate: the picture of a plate, linear, 108 units across. Gives back the same with the sign on it, n by n, and the mask of the sign."""
     n = plate.shape[0]
     z = round(n * size / 24 * FIELD)
     o = (n - z) // 2
     a = plate[max(o, 0):o + z, max(o, 0):o + z] if o >= 0 else np.pad(plate, ((-o, -o), (-o, -o), (0, 0)), "edge")[:z, :z]
     big = np.asarray(resize(a, N))
-    q, d = HANDS[hand](s, big, [lin(c) if isinstance(c, str) else c for c in colors])
+    q, d = HANDS[hand](s, big, [lin(c) if isinstance(c, str) else c for c in colors], **more)
     q, k = resize(np.asarray(q, F), z), resize(cov(d)[..., None], z)[..., 0]
     x, y = np.minimum(np.arange(z), np.arange(z)[::-1]), None
     t = np.clip(np.minimum(x[None], x[:, None]) / (z * .06), 0, 1)[..., None]     # what a hand throws far ends softly

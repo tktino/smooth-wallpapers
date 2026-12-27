@@ -14,4 +14,6 @@ jobs:
           python-version: "3.12"
       - run: pip install pillow numpy
       - run: python3 tools/build.py --check
+      - run: python3 tools/themes.py --check
+      - run: python3 tools/sets.py --check
       - run: python3 tools/looks.py
