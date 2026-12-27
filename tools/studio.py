@@ -1,5 +1,5 @@
 """Rooms with real light. tools/studio3d/studio.metal follows light through a room, tools/studio3d/interiors.py says what stands in it.
-Needs numpy and a Mac: the light is worked out on its graphics chip.
+Needs numpy, and a Mac (its graphics chip works out the light) or g++ (the processor does, slowly).
 
   python3 tools/studio.py --look <folder> <id>...   a fast look at the whole home, by day and by night
   python3 tools/studio.py <id>...                   everything, in full"""
@@ -25,12 +25,15 @@ LIGHTS = [
 
 
 def program():
+    """What follows the light: Metal on a Mac, C++ anywhere else."""
+    if sys.platform != "darwin":
+        return [sys.executable, str(ROOT / "tools/studio3d/studio_cpp.py")]
     b = KEEP / "studio"
     s = ROOT / "tools/studio3d/studio.swift"
     if not b.exists() or b.stat().st_mtime < s.stat().st_mtime:
         KEEP.mkdir(exist_ok=True)
         subprocess.run(["swiftc", "-O", str(s), "-o", str(b)], check=True, stderr=subprocess.DEVNULL)
-    return b
+    return [str(b)]
 
 
 def numbers(o, name, i):
@@ -78,7 +81,7 @@ def shoot(ident, wants):
         w, h = (round(v * scale) for v in SCENE[name])
         jobs.append(dict(w=w, h=h, spp=spp, u=numbers(o, name, i), out=str(to / f"{name}-{i}.raw"), depth=str(to / f"{name}-{i}.far")))
     (to / "jobs.json").write_text(json.dumps(jobs))
-    r = subprocess.run([str(program()), str(to / "room.metal"), str(to / "jobs.json")], capture_output=True, text=True)
+    r = subprocess.run([*program(), str(to / "room.metal"), str(to / "jobs.json")], capture_output=True, text=True)
     if r.returncode:
         raise SystemExit(f"{ident}: {r.stdout}{r.stderr}"[:3000])
     print(r.stdout.replace(str(KEEP), ""), end="", flush=True)
@@ -133,7 +136,7 @@ def plates(ident, to):
     t.mkdir(parents=True, exist_ok=True)
     (t / "plates.metal").write_text((ROOT / "tools/studio3d/studio.metal").read_text().replace("//ROOM", "\n".join(src + mats) + TAIL))
     (t / "plates.json").write_text(json.dumps(jobs))
-    r = subprocess.run([str(program()), str(t / "plates.metal"), str(t / "plates.json")], capture_output=True, text=True)
+    r = subprocess.run([*program(), str(t / "plates.metal"), str(t / "plates.json")], capture_output=True, text=True)
     if r.returncode:
         raise SystemExit(f"{ident}: {r.stdout}{r.stderr}"[:2500])
     for j in jobs:
