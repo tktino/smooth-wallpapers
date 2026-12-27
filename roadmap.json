@@ -66,7 +66,17 @@
      "who": "amd"
     },
     {
-     "t": "Themes, wallpapers and icons in one place",
+     "t": "Set a whole theme, and keep single icons different",
+     "s": "done",
+     "who": "amd"
+    },
+    {
+     "t": "A page for icon sets",
+     "s": "done",
+     "who": "amd"
+    },
+    {
+     "t": "A page for wallpapers",
      "s": "now",
      "who": "amd"
     },
@@ -77,7 +87,7 @@
     },
     {
      "t": "60 icon signs, also as pixels",
-     "s": "next",
+     "s": "now",
      "who": "nvidia"
     },
     {
@@ -118,7 +128,7 @@
      "who": "chrome"
     },
     {
-     "t": "Forms made ready",
+     "t": "The last three forms",
      "s": "now",
      "who": "chrome"
     },
