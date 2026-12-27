@@ -84,7 +84,7 @@ dress("cloud-chair", "Cloud Chair", "The softest seat in the house is already yo
 dress("burl-and-black", "Burl and Black", "Wood with a wild grain, and black that keeps it in line.", "A dome of brass on a black table, with burl behind it.", ["burl", "wood", "black", "brass", "office", "dark"], "Soft", "Inter", 20,
       ("#2E170A", "#F7EBDB", "#A2400F", "#FFF0DA", [bur("4A2410", "7E4620"), INK, bur("3E1C0C", "6E3A18")], None, ("#C8923E", 1.0)),
       ("#FAEBD8", "#1A1210", "#F2A95A", "#FFE6C4", [INK, bur("2A1208", "5A2E12"), lac("7E2410", .03)], None, ("#C8923E", 1.0)))
-dress("plum-theater", "Plum Theater", "Heavy curtains, low light, first row.", "Plum velvet, and three glass moons on a brass stem.", ["plum", "purple", "velvet", "pink", "curtain", "brass"], "Circle", "Lora", 30,
+dress("plum-theater", "Plum Theater", "Heavy curtains, low light, first row.", "A curved velvet sofa before a plum curtain, and three glass moons on a brass stem.", ["plum", "purple", "velvet", "pink", "curtain", "brass"], "Circle", "Lora", 30,
       ("#4A1038", "#FAEBF3", "#A81C56", "#FFF0F4", [vel("9A1E58"), vel("6E1A52"), lac("84164A")], None, ("#C8923E", 1.2)),
       ("#FFEAF3", "#3A1030", "#FFB46E", "#FFE9DC", [vel("6E1244"), vel("4A1240"), lac("5A1036")], None, ("#C8923E", 1.2)))
 dress("stripe-pop", "Stripe Pop", "A ball, a cone, a drum. Grown-ups may play too.", "Building blocks for grown-ups before a striped wall.", ["stripes", "blue", "red", "yellow", "shapes", "playful"], "Circle", "Space Grotesk", 26,

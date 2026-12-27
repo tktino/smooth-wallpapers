@@ -27,9 +27,14 @@ One color, one large shape, and light that moves through the day.
 | <img src="../wallpapers/pool-house/preview/tall.webp" width="200" alt="Pool House"> | <img src="../wallpapers/moss-and-concrete/preview/tall.webp" width="200" alt="Moss and Concrete"> | <img src="../wallpapers/paper-moon/preview/tall.webp" width="200" alt="Paper Moon"> | <img src="../wallpapers/cloud-chair/preview/tall.webp" width="200" alt="Cloud Chair"> |
 | A pink wall, an open sky and still water. | A ring of concrete with moss in its lap. | Three paper lanterns, one on the other, before slats of oak. | A large soft chair, with a round orange cushion. |
 
-| **Burl and Black** | **Stripe Pop** | **Glass Block** | **Mint Terrazzo** |
+| **Burl and Black** | **Plum Theater** | **Stripe Pop** | **Glass Block** |
 | :---: | :---: | :---: | :---: |
-| <img src="../wallpapers/burl-and-black/preview/tall.webp" width="200" alt="Burl and Black"> | <img src="../wallpapers/stripe-pop/preview/tall.webp" width="200" alt="Stripe Pop"> | <img src="../wallpapers/glass-block/preview/tall.webp" width="200" alt="Glass Block"> | <img src="../wallpapers/mint-terrazzo/preview/tall.webp" width="200" alt="Mint Terrazzo"> |
-| A dome of brass on a black table, with burl behind it. | Building blocks for grown-ups before a striped wall. | Glass blocks with a sunset behind them. | Terrazzo steps and a round apricot moon, in mint. |
+| <img src="../wallpapers/burl-and-black/preview/tall.webp" width="200" alt="Burl and Black"> | <img src="../wallpapers/plum-theater/preview/tall.webp" width="200" alt="Plum Theater"> | <img src="../wallpapers/stripe-pop/preview/tall.webp" width="200" alt="Stripe Pop"> | <img src="../wallpapers/glass-block/preview/tall.webp" width="200" alt="Glass Block"> |
+| A dome of brass on a black table, with burl behind it. | A curved velvet sofa before a plum curtain, and three glass moons on a brass stem. | Building blocks for grown-ups before a striped wall. | Glass blocks with a sunset behind them. |
+
+| **Mint Terrazzo** |   |   |   |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/mint-terrazzo/preview/tall.webp" width="200" alt="Mint Terrazzo"> |  |  |  |
+| Terrazzo steps and a round apricot moon, in mint. |   |   |   |
 
 [Back to all categories](../README.md)

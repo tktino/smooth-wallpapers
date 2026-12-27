@@ -5750,6 +5750,209 @@
    }
   },
   {
+   "id": "plum-theater",
+   "name": "Plum Theater",
+   "kind": "scene",
+   "category": "modern-rooms",
+   "about": "A curved velvet sofa before a plum curtain, and three glass moons on a brass stem.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "plum",
+    "purple",
+    "velvet",
+    "pink",
+    "curtain",
+    "brass",
+    "modern",
+    "interior",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#310C1F",
+    "#6A1F41",
+    "#D43D7B",
+    "#F6B7D7"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/plum-theater/preview/thumb.webp",
+     "bytes": 5016,
+     "sha256": "a368d4b4dbd25d35f09efc1ab258b7a1729aeb7eed84e7fc13000307b7cd073e",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/plum-theater/preview/tall.webp",
+     "bytes": 16904,
+     "sha256": "aab6e871b5b8839c74dd54fbc3fdd05380236afde5d107fd27a649b6223b076b",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/plum-theater/preview/wide.webp",
+     "bytes": 17458,
+     "sha256": "6c00cc84dff3032c5a63ecda798f57f58608adea979b2f325f03b7510bcbf920",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/plum-theater/tall-0.webp",
+      "bytes": 60286,
+      "sha256": "86a9c36673972ce9a3737e9ad3023062f01bb94cf4b4c81a2292fd4caaa53e9e",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/plum-theater/wide-0.webp",
+      "bytes": 79322,
+      "sha256": "2251231de4f6310f21716a620648e654e74ab8f7ea22fd44060bd76efe9b46a5",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/plum-theater/front-tall-0.webp",
+      "bytes": 24212,
+      "sha256": "9c4945934a7adc031e7f029be9c7ce6f4e216ffb91a7a4515f72c4068e760a49",
+      "w": 1082,
+      "h": 1265
+     },
+     "frontWide": {
+      "path": "wallpapers/plum-theater/front-wide-0.webp",
+      "bytes": 13146,
+      "sha256": "1e694f6f71cb0cf6cc08986d164ca98da8330efb2288d6435183841d5ca37e6e",
+      "w": 2200,
+      "h": 751
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/plum-theater/tall-1.webp",
+      "bytes": 60358,
+      "sha256": "2a8756519c087711136ed6f90460a485795c75696152e6e8b5c0db5aa32c043c",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/plum-theater/wide-1.webp",
+      "bytes": 79840,
+      "sha256": "6413d95fabd18f281a515cdd79d10ecde3e8eed899269f201281d6ce17f29308",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/plum-theater/front-tall-1.webp",
+      "bytes": 23970,
+      "sha256": "4398d4c5513ada52fb21b009493a635a8be9a8e58e1d8738ea2f90b24e307f98",
+      "w": 1082,
+      "h": 1265
+     },
+     "frontWide": {
+      "path": "wallpapers/plum-theater/front-wide-1.webp",
+      "bytes": 12928,
+      "sha256": "2f86ab4d59d25f0efb664145a0a3621bb63d2b90047041b38ec3c997100e7d2d",
+      "w": 2200,
+      "h": 751
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/plum-theater/tall-2.webp",
+      "bytes": 61722,
+      "sha256": "0a2c73fb5198b59eedb04b32aafa0e612c3a6a76f0a056ef1ba95006c2f7f6db",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/plum-theater/wide-2.webp",
+      "bytes": 81716,
+      "sha256": "609bda4168e7cbb3d92bba2fa85dc4d5ff6301fa578cfa0c0d647a63c7ab9e6d",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/plum-theater/front-tall-2.webp",
+      "bytes": 24008,
+      "sha256": "3495fd0ad8a72c1d4a3e737b02a9ecd8682e38c4baffd3c409542a5508b6df6e",
+      "w": 1082,
+      "h": 1265
+     },
+     "frontWide": {
+      "path": "wallpapers/plum-theater/front-wide-2.webp",
+      "bytes": 12914,
+      "sha256": "6273113036c889bb0e44ac3b522350b857f5fa3cdce97c1c9f926cc7c00de04e",
+      "w": 2200,
+      "h": 751
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/plum-theater/tall-3.webp",
+      "bytes": 50758,
+      "sha256": "349c3babd9e3bd201ad657dd2a3590ad7f92d51bef3262a6bbbea55c39e1fcfb",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/plum-theater/wide-3.webp",
+      "bytes": 66726,
+      "sha256": "bafa569b21c9e7a02e524045a935939006f1d953cd50d15edcd85685cedd8edc",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/plum-theater/front-tall-3.webp",
+      "bytes": 24110,
+      "sha256": "72311c8a40bf2786f5e908fdbf8dfd009951a71c9b2578dfc4cafbe85bbb9ea7",
+      "w": 1082,
+      "h": 1265
+     },
+     "frontWide": {
+      "path": "wallpapers/plum-theater/front-wide-3.webp",
+      "bytes": 13146,
+      "sha256": "ba963e03733f72854d9b580e855b3df401b20939d6f8d58888c2b1fa866e2ae5",
+      "w": 2200,
+      "h": 751
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/plum-theater/depth-tall.webp",
+     "bytes": 1948,
+     "sha256": "897b234211ca612ee7591a15f8d1122c5cf1174802a400a0d9ac24c724ddad77",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/plum-theater/depth-wide.webp",
+     "bytes": 3540,
+     "sha256": "2594d005e43ff9f39430bad7658309a4df8ef5ee8b3728d24ebc61317b3730cf",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2899
+    ],
+    "wide": [
+     0.5,
+     0.2864
+    ]
+   }
+  },
+  {
    "id": "stripe-pop",
    "name": "Stripe Pop",
    "kind": "scene",

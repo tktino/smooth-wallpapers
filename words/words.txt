@@ -111,6 +111,8 @@ Burl and Black	Wurzelholz und Schwarz
 A dome of brass on a black table, with burl behind it.	Eine Kuppel aus Messing auf einem schwarzen Tisch, dahinter Wurzelholz.
 Oxblood	Ochsenblut
 A red arch before a fluted red wall, and one pale ball.	Ein roter Bogen vor einer geriffelten roten Wand und eine helle Kugel.
+Plum Theater	Pflaumentheater
+A curved velvet sofa before a plum curtain, and three glass moons on a brass stem.	Ein geschwungenes Samtsofa vor einem pflaumenfarbenen Vorhang und drei gläserne Monde auf einem Stiel aus Messing.
 Pocket Post	Die Taschenpost
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	Socks trägt die Post aus, Tiny kommt mit. Zwei Städtchen, ein Wald, und wieder nach Hause.
 The Gardener of Bits	Der Bit-Gärtner
@@ -744,6 +746,8 @@ Burl and Black	Loupe et noir
 A dome of brass on a black table, with burl behind it.	Un dôme de laiton sur une table noire, devant un mur en loupe de bois.
 Oxblood	Sang-de-bœuf
 A red arch before a fluted red wall, and one pale ball.	Une arche rouge devant un mur rouge cannelé, et une boule claire.
+Plum Theater	Théâtre prune
+A curved velvet sofa before a plum curtain, and three glass moons on a brass stem.	Un canapé de velours arrondi devant un rideau prune, et trois lunes de verre sur une tige de laiton.
 Pocket Post	La poste de poche
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	Socks porte le courrier, Tiny l’accompagne. Deux bourgs, une forêt, et retour à la maison.
 The Gardener of Bits	Le jardinier des bits
@@ -1384,6 +1388,8 @@ Burl and Black	Raíz y negro
 A dome of brass on a black table, with burl behind it.	Una cúpula de latón sobre una mesa negra, con madera de raíz detrás.
 Oxblood	Sangre de toro
 A red arch before a fluted red wall, and one pale ball.	Un arco rojo ante una pared roja acanalada, y una bola clara.
+Plum Theater	Teatro ciruela
+A curved velvet sofa before a plum curtain, and three glass moons on a brass stem.	Un sofá curvo de terciopelo ante un telón color ciruela, y tres lunas de vidrio en un tallo de latón.
 Pocket Post	Correo de bolsillo
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	Socks lleva el correo y Tiny lo acompaña. Dos pueblos, un bosque y de vuelta a casa.
 The Gardener of Bits	El jardinero de bits
@@ -2028,6 +2034,8 @@ Burl and Black	バールウッドと黒
 A dome of brass on a black table, with burl behind it.	黒いテーブルの上の真鍮のドーム。後ろはバールウッドの壁。
 Oxblood	オックスブラッド
 A red arch before a fluted red wall, and one pale ball.	縦溝のある赤い壁の前の赤いアーチと、淡い色の玉がひとつ。
+Plum Theater	プラム色の劇場
+A curved velvet sofa before a plum curtain, and three glass moons on a brass stem.	プラム色のカーテンの前の曲線を描くベルベットのソファと、真鍮の柄についた三つのガラスの月。
 Pocket Post	ポケット郵便
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	ソックスが配達、タイニーはお供。ふたつの町とひとつの森をめぐって、おうちへ。
 The Gardener of Bits	ビットの庭師
@@ -2689,6 +2697,8 @@ Burl and Black	벌우드와 검정
 A dome of brass on a black table, with burl behind it.	검은 탁자 위의 황동 돔, 그 뒤의 벌우드 벽.
 Oxblood	옥스블러드
 A red arch before a fluted red wall, and one pale ball.	세로 홈이 있는 붉은 벽 앞의 붉은 아치와 옅은 색 공 하나.
+Plum Theater	자두색 극장
+A curved velvet sofa before a plum curtain, and three glass moons on a brass stem.	자두색 커튼 앞의 둥근 벨벳 소파와 황동 대에 달린 유리 달 세 개.
 Pocket Post	주머니 우체국
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	삭스는 배달하고, 타이니는 따라가요. 마을 둘, 숲 하나를 지나 다시 집으로.
 The Gardener of Bits	비트 정원사
