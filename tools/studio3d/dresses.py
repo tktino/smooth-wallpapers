@@ -22,8 +22,8 @@ def dress(ident, name, about, wall, tags, shape, font, corner, day, night):
 
 
 dress("cobalt-room", "Cobalt Room", "One blue on every wall, and an orange that does not care.", "A room in one blue, with a large orange lamp in its doorway.", ["blue", "orange", "velvet", "color", "bold"], "Smooth", "Space Grotesk", 30,
-      ("#0E1A6E", "#EDEFFB", "#D9430A", "#FFFFFF", [lac("1B2FD0"), vel("1B34C8"), lac("1426A8")], None, None),
-      ("#F2F3FF", "#0D1763", "#FF8A4A", "#FFE6D6", [lac("0C1878"), vel("0F1E92"), lac("0A1260")], None, None))
+      ("#0E1A6E", "#EDEFFB", "#D9430A", "#FFFFFF", [lac("1B2FD0"), vel("1B34C8"), lac("A63C09", .02)], None, None),
+      ("#F2F3FF", "#0D1763", "#FF8A4A", "#FFE6D6", [lac("1A33C3"), vel("2D53FF"), lac("99340A", .02)], None, None))
 dress("sorbet-cutouts", "Sorbet Cutouts", "Three painted shapes that wandered into a peach room.", "Mint, raspberry and blue, cut out large and left standing in the sun.", ["pastel", "peach", "mint", "pink", "shapes", "fun"], "Circle", "Nunito", 36,
       ("#5A2430", "#FBE9DA", "#C03350", "#4A1C28", [pla("A9DDB4"), pla("F6A9B4"), pla("9CCDEE"), pla("FBD08A")], None, None),
       ("#FFEDE0", "#4A2A30", "#FFA9A0", "#FFF3E8", [pla("2E6B4C"), pla("9A2C46"), pla("245C8A"), pla("8A5418")], None, None))
@@ -37,7 +37,7 @@ dress("oxblood", "Oxblood", "Red over red, polished until it answers.", "Three s
       ("#4A070D", "#F9ECE8", "#A5121C", "#FFF1EC", [lac("8E101A", .02), lac("6E0F16", .02), lac("A5121C", .02)], None, None),
       ("#FFECE6", "#3E080D", "#FF9A8A", "#FFE3DA", [lac("6A0C14", .02), lac("4A0A10", .02), lac("7E0E18", .02)], None, None))
 dress("quiet-arches", "Quiet Arches", "Cut stone, one after the other, down to the light.", "Arches of travertine that lead to a small warm light.", ["travertine", "stone", "arch", "beige", "calm", "warm"], "Arch", "Lora", 28,
-      ("#43301F", "#F5EBDD", "#9A5522", "#42301F", [tra("EBDCC6"), tra("E3CFB2"), pla("F1E6D6")], None, None),
+      ("#43301F", "#F5EBDD", "#9A5522", "#42301F", [tra("DCC099"), tra("C5A377"), pla("E7D1B1")], None, None),
       ("#F8EBD8", "#3A2B1E", "#F2B676", "#FBEBD2", [tra("6A4E34"), tra("5A402A"), pla("54402E")], None, None))
 dress("butter-check", "Butter Check", "Butter walls, a checkered floor, and a very good tower.", "A tower of glossy rings on a checkered floor.", ["yellow", "checkerboard", "black and white", "fun", "retro"], "Circle", "Inter", 28,
       ("#241A0E", "#FFF3D2", "#B8280F", "#1C1510", [lac("F6EEDF"), lac("F6CB5C"), lac("F9DF98")], None, ("#1C1510", 1.6)),
@@ -59,12 +59,12 @@ dress("sunset-steps", "Sunset Steps", "Walls the color of late afternoon, and a 
       ("#FFEBDD", "#3E1440", "#FFAE5A", "#FFF0E0", [pla("8E1E48"), pla("4A2280"), pla("8E3A0C")], None, None))
 dress("olive-linen", "Olive and Linen", "Pleats, reeded oak, and a green that stays calm.", "A pleated lamp on reeded wood, in a room of olive.", ["olive", "green", "lamp", "wood", "linen", "midcentury"], "Soft", "Lora", 24,
       ("#33340F", "#F5EFDD", "#96481A", "#FFF6E0", [lac("5E6128", .2), woo("7A4420", "9A5E30"), lac("A5531E", .1)], None, None),
-      ("#F7EFD8", "#2E3014", "#EDB25E", "#FBEBCB", [lac("3E401A", .2), woo("3E2010", "6A3C1C"), lac("6E3412", .1)], None, None))
+      ("#F7EFD8", "#2E3014", "#EDB25E", "#FBEBCB", [lac("5B6122", .2), woo("3E2010", "6A3C1C"), lac("6E3412", .1)], None, None))
 dress("amber-glass", "Amber Glass", "Blown glass with a small fire inside.", "Glass balls stacked on a brass foot. At night they burn.", ["amber", "glass", "brown", "brass", "glow", "warm"], "Circle", "Lora", 32,
       ("#4A2209", "#FAEBD6", "#9C4A0C", "#FFF1D8", [lac("9A4E10", .01), lac("7E3A0A", .01), lac("8A4A1A", .01)], BRASS, ("#C8923E", 1.2)),
       ("#FDEBD0", "#38190A", "#FFB04E", "#FFE8C2", [lac("5E2A08", .01), lac("4A1E08", .01), lac("6E380C", .01)], BRASS, ("#C8923E", 1.2)))
 dress("lilac-squiggle", "Lilac Squiggle", "A straight line had enough.", "A glossy red squiggle in a lilac room.", ["lilac", "purple", "red", "squiggle", "gloss", "fun"], "Smooth", "Space Grotesk", 34,
-      ("#371C66", "#F3ECFC", "#B80F22", "#3A1A6E", [lac("CDB8F0"), lac("F6CFE0"), lac("E6DCFA")], None, None),
+      ("#371C66", "#F3ECFC", "#B80F22", "#3A1A6E", [lac("B192E4"), lac("F3ABCB"), lac("D0BFF8")], None, None),
       ("#F5EDFF", "#2E1A54", "#FF8A98", "#FFF0F2", [lac("4A2C86"), lac("960E1C", .02), lac("3A2070")], None, None))
 dress("onyx-glow", "Onyx Glow", "Honey stone with a light behind it.", "A disc of honey onyx, lit from behind.", ["onyx", "stone", "gold", "black", "glow", "dark"], "Circle", "Lora", 28,
       ("#3A1C08", "#FBEACB", "#9A4A0E", "#3A1A06", [mar("F6D294", "B8641C", .8), mar("F9DDAA", "C87828", .7), mar("F2C684", "A8581C", .7)], BRASS, ("#C8923E", 1.3)),
