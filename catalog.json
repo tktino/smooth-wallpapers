@@ -861,6 +861,209 @@
    }
   },
   {
+   "id": "sorbet-cutouts",
+   "name": "Sorbet Cutouts",
+   "kind": "scene",
+   "category": "modern-rooms",
+   "about": "Mint, raspberry and blue, cut out large and left standing in the sun.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "pastel",
+    "peach",
+    "mint",
+    "pink",
+    "shapes",
+    "fun",
+    "modern",
+    "interior",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#AE856F",
+    "#E1AD96",
+    "#CCE6E0",
+    "#4A2217"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/sorbet-cutouts/preview/thumb.webp",
+     "bytes": 4610,
+     "sha256": "164884b1729331470eb5646a2751fa99fb77404346259a657076f25fdc7796aa",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/sorbet-cutouts/preview/tall.webp",
+     "bytes": 14982,
+     "sha256": "a203e668477551ecd9ce1b0a90d069b17b266959d727009071c9959ee820a78d",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/sorbet-cutouts/preview/wide.webp",
+     "bytes": 12926,
+     "sha256": "b99a8e49b1c438726fc4116436c46dec6ef792530290d3ae1daefbe34be80908",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/sorbet-cutouts/tall-0.webp",
+      "bytes": 52120,
+      "sha256": "f0cc786f48eca44586375d3da0fd926271784be9e8a9d5d28239749477d44df4",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/sorbet-cutouts/wide-0.webp",
+      "bytes": 61390,
+      "sha256": "6077bd2bd41d73c51005daf2c529e43d8b11b0305a0fc592e284f3e02a72ccce",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/sorbet-cutouts/front-tall-0.webp",
+      "bytes": 36778,
+      "sha256": "f1f8e311e69682d9851e58545ffe52530d1987479069b693f743c7a4713ae127",
+      "w": 1082,
+      "h": 1266
+     },
+     "frontWide": {
+      "path": "wallpapers/sorbet-cutouts/front-wide-0.webp",
+      "bytes": 29418,
+      "sha256": "c0545a44d9093d329a0eca8da4a53d61e6da75136eab837b5f782d728908bb13",
+      "w": 2200,
+      "h": 754
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/sorbet-cutouts/tall-1.webp",
+      "bytes": 52420,
+      "sha256": "77f0a46df1e27d3062c5d3bf54b57b332ca5fb7fd1235050fd0e53d499f86d4f",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/sorbet-cutouts/wide-1.webp",
+      "bytes": 59938,
+      "sha256": "1181b26bcb85257777630531ea8dca1fcbdf48454e13f033deeed5d8f134d530",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/sorbet-cutouts/front-tall-1.webp",
+      "bytes": 36932,
+      "sha256": "c1c4790c82ad7a48f0b32dc7df7642626719cc766c917a28b175569957b9a853",
+      "w": 1082,
+      "h": 1266
+     },
+     "frontWide": {
+      "path": "wallpapers/sorbet-cutouts/front-wide-1.webp",
+      "bytes": 28644,
+      "sha256": "737320da965769e2e9f6fa59767b4a5fa06e9a4001e4c1b4e7bc2a7c78c531fa",
+      "w": 2200,
+      "h": 754
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/sorbet-cutouts/tall-2.webp",
+      "bytes": 51904,
+      "sha256": "a4814a15f7e77dca2cb36ee2657e14d1470dddd4fa7cf71ece171265ae53c862",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/sorbet-cutouts/wide-2.webp",
+      "bytes": 58242,
+      "sha256": "ce07fab6a0361ad1cfb2f4a5bc21dff0b5737754e6e6a53251c477e2486858a7",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/sorbet-cutouts/front-tall-2.webp",
+      "bytes": 36054,
+      "sha256": "99109e0803c770f9a3de6699d5721fceda5281d1ea5ce41ef3344a6d7c1e5e7c",
+      "w": 1082,
+      "h": 1266
+     },
+     "frontWide": {
+      "path": "wallpapers/sorbet-cutouts/front-wide-2.webp",
+      "bytes": 28848,
+      "sha256": "6e5aba213ac13aeac90cc6512b61be17233cf6cc5b6c63c5684bb390820f8dc2",
+      "w": 2200,
+      "h": 754
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/sorbet-cutouts/tall-3.webp",
+      "bytes": 55460,
+      "sha256": "e7c3f1f6ac52ac2f23e002f4ffa1dcfc627d6800710155788f9c1eb90ba3f2d4",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/sorbet-cutouts/wide-3.webp",
+      "bytes": 62538,
+      "sha256": "f67470621c834d8ef73d240c10f48d63edb517ab62c447b15f3a0ce44d456e18",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/sorbet-cutouts/front-tall-3.webp",
+      "bytes": 36520,
+      "sha256": "4edf2f8987e23812321e5dcc3f67f43087d7d8857f0b175b43066ce7e4e08624",
+      "w": 1082,
+      "h": 1266
+     },
+     "frontWide": {
+      "path": "wallpapers/sorbet-cutouts/front-wide-3.webp",
+      "bytes": 28988,
+      "sha256": "cd30f6ac5596810cde58ebd3c17dba939a3ad364ab8fb4347a617b48422afcbe",
+      "w": 2200,
+      "h": 754
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/sorbet-cutouts/depth-tall.webp",
+     "bytes": 3298,
+     "sha256": "b1c75a11dd982851370dbfe9f2dbbd2e662da2eaf3ec751b979143484b0fc10f",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/sorbet-cutouts/depth-wide.webp",
+     "bytes": 5062,
+     "sha256": "e86b4f5ce787d25ce2cb56776d802b50c2e87eef8620b01be3a5ee8e4d8479a0",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2908
+    ],
+    "wide": [
+     0.5,
+     0.2886
+    ]
+   }
+  },
+  {
    "id": "walnut-ferry",
    "name": "The Walnut Ferry",
    "kind": "live",
@@ -2298,6 +2501,1020 @@
     "wide": [
      0.5,
      0.2814
+    ]
+   }
+  },
+  {
+   "id": "butter-check",
+   "name": "Butter Check",
+   "kind": "scene",
+   "category": "modern-rooms",
+   "about": "A tower of glossy rings on a checkered floor.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "yellow",
+    "checkerboard",
+    "black and white",
+    "fun",
+    "retro",
+    "modern",
+    "interior",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#A78435",
+    "#E8D4A3",
+    "#DDA742",
+    "#3C2C1F"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/butter-check/preview/thumb.webp",
+     "bytes": 5960,
+     "sha256": "49193eff13d840ea769f5953213d7523944ee11f724f8edbdf1ff211153e5f2c",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/butter-check/preview/tall.webp",
+     "bytes": 20332,
+     "sha256": "48ab9ad51b8dcf8b68aa3f9f0d20fc9bcbdeedb859969b3822a924774ee02523",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/butter-check/preview/wide.webp",
+     "bytes": 13734,
+     "sha256": "5a28eee231fcd6b3e274b9fdb6d1b26fbfccbad214d064654e98519ed456e0c1",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/butter-check/tall-0.webp",
+      "bytes": 73480,
+      "sha256": "8def19d2ec24cee97c7f6d51bdf8a1dfaf7038f9c2df9a676b4200b832eda460",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/butter-check/wide-0.webp",
+      "bytes": 66096,
+      "sha256": "9904c4190e616f06b01be13590d3a2c7d6d0b8b566c6886a785bedc6a03a74d3",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/butter-check/front-tall-0.webp",
+      "bytes": 24946,
+      "sha256": "aa1c07044f42577978cb2189e2275c8d52a70c784cd381e02d569f095f9951a8",
+      "w": 1082,
+      "h": 1265
+     },
+     "frontWide": {
+      "path": "wallpapers/butter-check/front-wide-0.webp",
+      "bytes": 16872,
+      "sha256": "5362cbe7552f9db9547a11458b4094d029b1c3b3a6fdb23f1bcf246ec0c5c1b3",
+      "w": 2200,
+      "h": 751
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/butter-check/tall-1.webp",
+      "bytes": 71950,
+      "sha256": "ef522aca21a92c3051835b2f5aa6860ffb67473d563f2f79047f5c9b7d9aa31c",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/butter-check/wide-1.webp",
+      "bytes": 65404,
+      "sha256": "546ef9e30024d4c71526d75c7338e8092b983e963bdd32d7cad917091cdb7454",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/butter-check/front-tall-1.webp",
+      "bytes": 25088,
+      "sha256": "f5ea29f4d9bc64dbe9a938d28a37eb1f34132e502b204e626fe41d61256c62f7",
+      "w": 1082,
+      "h": 1265
+     },
+     "frontWide": {
+      "path": "wallpapers/butter-check/front-wide-1.webp",
+      "bytes": 17256,
+      "sha256": "de3d6603bf7620f1ba346540239e98f72305af2982da49b7dfa829315ceb28cb",
+      "w": 2200,
+      "h": 751
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/butter-check/tall-2.webp",
+      "bytes": 71494,
+      "sha256": "b62b250dad1a20062848e1a21fc4e5f84ccada8af42cf93e4d1270bd32741ba8",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/butter-check/wide-2.webp",
+      "bytes": 65338,
+      "sha256": "bccf711290c6131c8d16ed1089088380b02dacc6a60dd2b521ef7cf019a0a4ee",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/butter-check/front-tall-2.webp",
+      "bytes": 24334,
+      "sha256": "8391afe5516775715f6ab5fab151be67936da9e5fd7d99bf9600ff3161303bb5",
+      "w": 1082,
+      "h": 1265
+     },
+     "frontWide": {
+      "path": "wallpapers/butter-check/front-wide-2.webp",
+      "bytes": 16336,
+      "sha256": "5a1ccee0a2b3ffec1169ff27c1522e0b30779881d7f456ded284fc9cd087e8f2",
+      "w": 2200,
+      "h": 751
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/butter-check/tall-3.webp",
+      "bytes": 58056,
+      "sha256": "6b8f0c155013fdd7e50af73086d8c4da3527c4f6c27fc865202b5569a8a9aa66",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/butter-check/wide-3.webp",
+      "bytes": 51792,
+      "sha256": "8d0ee8de2c072606acac16e1cbb01bc501d29d99cd86039bdc3c484e991ffd0a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/butter-check/front-tall-3.webp",
+      "bytes": 20112,
+      "sha256": "7a19b7d81975adda233f4034698eb6e2649ee07d4399b48d4b080d7362391c33",
+      "w": 1082,
+      "h": 1265
+     },
+     "frontWide": {
+      "path": "wallpapers/butter-check/front-wide-3.webp",
+      "bytes": 14202,
+      "sha256": "3e257e56b10d03a31bf8cc5bd9a77a068bcf8856d87ba8ba24808b6b861de392",
+      "w": 2200,
+      "h": 751
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/butter-check/depth-tall.webp",
+     "bytes": 1882,
+     "sha256": "a9ec58c131e9fafb432cecf907e0a4fefcd06201ab4def748616b1e836b72ce7",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/butter-check/depth-wide.webp",
+     "bytes": 4416,
+     "sha256": "b4170abc39dc5352df2ebcc1d42c96a3a1c9732cdbe7b1573c283410ae3fa290",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2899
+    ],
+    "wide": [
+     0.5,
+     0.2864
+    ]
+   }
+  },
+  {
+   "id": "ombre-drape",
+   "name": "Ombre Drape",
+   "kind": "scene",
+   "category": "modern-rooms",
+   "about": "Blue that deepens down a curtain, and a lamp the color of tomatoes.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "blue",
+    "lilac",
+    "curtain",
+    "gradient",
+    "lamp",
+    "red",
+    "modern",
+    "interior",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#323268",
+    "#B09BDD",
+    "#595AA0",
+    "#0A1037"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/ombre-drape/preview/thumb.webp",
+     "bytes": 6438,
+     "sha256": "46703b1f53a5059d24df922c014ee31db202a404328583f28993acdf780a12ba",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/ombre-drape/preview/tall.webp",
+     "bytes": 25000,
+     "sha256": "f707b104ba1f16cf81f56a97a23ccb659d9495c1fb6ca4d2f3b093b38f847939",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/ombre-drape/preview/wide.webp",
+     "bytes": 19704,
+     "sha256": "94daec9865ace40a722a7c7ee1093e72028c23909eaa9128bebad540ddac079a",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/ombre-drape/tall-0.webp",
+      "bytes": 107022,
+      "sha256": "b9e46bc8b407fc34d6282fbfd15a56a7216a1391ac005ef4eb4e6c791bb3b6f9",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/ombre-drape/wide-0.webp",
+      "bytes": 106034,
+      "sha256": "07f7c9eb051254f3ad65736de4b1e8006948cdc31e1ce1e7f479d0b70fdc1e9f",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/ombre-drape/front-tall-0.webp",
+      "bytes": 18292,
+      "sha256": "ccf6ebc974bfdaf2dd10c599304029351f05d0cf64ebc85cd5aa65ff5fbd40f4",
+      "w": 1082,
+      "h": 1256
+     },
+     "frontWide": {
+      "path": "wallpapers/ombre-drape/front-wide-0.webp",
+      "bytes": 12988,
+      "sha256": "77942b6cdb7518d3a6af6a52d98b011add04cc1d4b9cd0d10cc2f12963c1b391",
+      "w": 2200,
+      "h": 741
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/ombre-drape/tall-1.webp",
+      "bytes": 111472,
+      "sha256": "4d8e320026ce2281ce5151c4366ec997ad1203dab85eb6ed2c871025186c4d36",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/ombre-drape/wide-1.webp",
+      "bytes": 112078,
+      "sha256": "86070e110030844b17d770056ef6714c5cb123eeab8499b452211f5a8f6e533b",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/ombre-drape/front-tall-1.webp",
+      "bytes": 18742,
+      "sha256": "a748c399b712ac095545797eaf090360a6ec088755c59bac822b1b698dbf4556",
+      "w": 1082,
+      "h": 1256
+     },
+     "frontWide": {
+      "path": "wallpapers/ombre-drape/front-wide-1.webp",
+      "bytes": 13588,
+      "sha256": "f8cc6f28d29bd1d8da1b3a1b5767ce1c3636242bec3e67d06c870415e22651f7",
+      "w": 2200,
+      "h": 741
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/ombre-drape/tall-2.webp",
+      "bytes": 98718,
+      "sha256": "6e371037e31e4863e743e3952622aa24c9db2c329d22951f6db2b6c2fc9b8073",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/ombre-drape/wide-2.webp",
+      "bytes": 96488,
+      "sha256": "072a077ce5abaa150c22ac8e12c3d114f136468fba6b71dcf1dc2bcb2be8983d",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/ombre-drape/front-tall-2.webp",
+      "bytes": 17694,
+      "sha256": "e4abcea187a39e2100b0319aeb843d36018687c9238bdc40c76d09eb332978d8",
+      "w": 1082,
+      "h": 1256
+     },
+     "frontWide": {
+      "path": "wallpapers/ombre-drape/front-wide-2.webp",
+      "bytes": 12166,
+      "sha256": "6bb68407ea21563ebd92af992fca525480dbfe7bfb9479c3bf5a79401d57b59b",
+      "w": 2200,
+      "h": 741
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/ombre-drape/tall-3.webp",
+      "bytes": 75190,
+      "sha256": "26d68c6a75d399fa208ec42a01e7c5a3e5a1fbc8c86cbe9d96a0400be5645725",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/ombre-drape/wide-3.webp",
+      "bytes": 71468,
+      "sha256": "a36fd2019d0e92f5c40502e1b5fd67fc988ab943dacd2c8d1578af36259b279d",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/ombre-drape/front-tall-3.webp",
+      "bytes": 17236,
+      "sha256": "5a8c8f8b76b9a640ab6c63477a3f9d33e03c4e4c02a7138b7c2a418b280e5a7a",
+      "w": 1082,
+      "h": 1256
+     },
+     "frontWide": {
+      "path": "wallpapers/ombre-drape/front-wide-3.webp",
+      "bytes": 11626,
+      "sha256": "7d2c9b361501a3ec6d4b96439d4d523b598d914f2b52b9ba99976b41592bd272",
+      "w": 2200,
+      "h": 741
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/ombre-drape/depth-tall.webp",
+     "bytes": 1942,
+     "sha256": "034e551a3c53df65d1d13ef8a6abe0dc227ceb8b440a5e84bb1e51fa88640a7d",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/ombre-drape/depth-wide.webp",
+     "bytes": 4292,
+     "sha256": "0ee6adc7f37a9fe09f210843af5e431ec36bfc469e980b4d407ec4a9b881bd89",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2861
+    ],
+    "wide": [
+     0.5,
+     0.2793
+    ]
+   }
+  },
+  {
+   "id": "seventies-swirl",
+   "name": "Seventies Swirl",
+   "kind": "scene",
+   "category": "modern-rooms",
+   "about": "A tufted arch in caramel and rust, with a globe lamp before it.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "70s",
+    "retro",
+    "orange",
+    "brown",
+    "burl",
+    "swirl",
+    "modern",
+    "interior",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#723F22",
+    "#3D1A0C",
+    "#D69B50",
+    "#F3E4CB"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/seventies-swirl/preview/thumb.webp",
+     "bytes": 8270,
+     "sha256": "ca75f6fc2f6ec354c33fabde3f21fe5ed674ba2b07387d63131fdecff9b47015",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/seventies-swirl/preview/tall.webp",
+     "bytes": 34008,
+     "sha256": "6107130428034a3943d78648979fe7ff24eb71aa2607e96f88d2e78a4e4e00c2",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/seventies-swirl/preview/wide.webp",
+     "bytes": 22688,
+     "sha256": "97358d6e4229a5932a193b7ac76dde2ca923df1c2016e339b63f6165e96b7cf6",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/seventies-swirl/tall-0.webp",
+      "bytes": 141730,
+      "sha256": "7891a66db22bf52a70e76277bfd7ca0877d4891f653bf15ca6ebc56b5a83e9ad",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/seventies-swirl/wide-0.webp",
+      "bytes": 118014,
+      "sha256": "d6c000bfaa099d8a7e28d3664dd5b05608e8451c80914cb6b13960aaa695565a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/seventies-swirl/front-tall-0.webp",
+      "bytes": 53190,
+      "sha256": "00bb2ef723fc523f002c431f0e52b0c66d4351319736ad83c06aad61bbe0c9a8",
+      "w": 1082,
+      "h": 1268
+     },
+     "frontWide": {
+      "path": "wallpapers/seventies-swirl/front-wide-0.webp",
+      "bytes": 32364,
+      "sha256": "23b25f4ab6d55ac71ca6f1a56b7414eb41f899adb361de48a83f87f527dbae41",
+      "w": 2200,
+      "h": 752
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/seventies-swirl/tall-1.webp",
+      "bytes": 144838,
+      "sha256": "234c89a4c451de9ceff9251913b8fcda95311a4f89eaccbf05ff2a08aa561f3b",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/seventies-swirl/wide-1.webp",
+      "bytes": 119028,
+      "sha256": "27e58cbf284d56c0fb34804cd37bb7cc4e47f119e5abf3dcd0ec98fda0c82a4a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/seventies-swirl/front-tall-1.webp",
+      "bytes": 54700,
+      "sha256": "90f6ec06a28834b0555992af2a58de34e9e3e7502d85d1d51113e07d97047afb",
+      "w": 1082,
+      "h": 1268
+     },
+     "frontWide": {
+      "path": "wallpapers/seventies-swirl/front-wide-1.webp",
+      "bytes": 33324,
+      "sha256": "93290fe9190f89f807428a2a3c0ed4deaac7e459a3dd8db5b9590f11f9d032b9",
+      "w": 2200,
+      "h": 752
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/seventies-swirl/tall-2.webp",
+      "bytes": 146294,
+      "sha256": "ac8e2b66f7ee6026678273875617ef17d967705002384032a8c292f34b322702",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/seventies-swirl/wide-2.webp",
+      "bytes": 119204,
+      "sha256": "152de1f2f2198173f176c46c735ca3214674308d7b1d7f2d1c482b91ac2be979",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/seventies-swirl/front-tall-2.webp",
+      "bytes": 53568,
+      "sha256": "0c7c149b0c448146f95f852a88ddeaf8dc4c6fbbc04b0aead40022bac59cccb0",
+      "w": 1082,
+      "h": 1268
+     },
+     "frontWide": {
+      "path": "wallpapers/seventies-swirl/front-wide-2.webp",
+      "bytes": 33316,
+      "sha256": "a1e3c13c316bd3c795e5e73a0476832ad44d7411f7e73c966758895569561d13",
+      "w": 2200,
+      "h": 752
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/seventies-swirl/tall-3.webp",
+      "bytes": 109228,
+      "sha256": "91891313de3c588ae4bcf20507adc42bf5fa9bff42227471a54fb54f8679358c",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/seventies-swirl/wide-3.webp",
+      "bytes": 98908,
+      "sha256": "e0cbbb08b7a6e2930b7359c3658a264636cbc54e3592bef54b0186509a8a0e18",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/seventies-swirl/front-tall-3.webp",
+      "bytes": 46326,
+      "sha256": "3172734bd959cab12d5f5516589b13845555716a29bafdb0def3507dc3f05709",
+      "w": 1082,
+      "h": 1268
+     },
+     "frontWide": {
+      "path": "wallpapers/seventies-swirl/front-wide-3.webp",
+      "bytes": 28654,
+      "sha256": "493156f77ad9b106c0680a467c75fc47f83cfa42c8a00201c2a4c8c53182cdf8",
+      "w": 2200,
+      "h": 752
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/seventies-swirl/depth-tall.webp",
+     "bytes": 1738,
+     "sha256": "565db88a748e895d0a39a64346f951912a50459fc9a6dea0f19aeb37ac57e911",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/seventies-swirl/depth-wide.webp",
+     "bytes": 3214,
+     "sha256": "cdb3c234f88d75590c5cf63276fcc50daf7f91d80dc23b4dbbc4a82e92d6e24c",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2912
+    ],
+    "wide": [
+     0.5,
+     0.2871
+    ]
+   }
+  },
+  {
+   "id": "liquid-chrome",
+   "name": "Liquid Chrome",
+   "kind": "scene",
+   "category": "modern-rooms",
+   "about": "Liquid metal in a lilac room, with one bright green ball.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "chrome",
+    "silver",
+    "lilac",
+    "y2k",
+    "liquid",
+    "glossy",
+    "modern",
+    "interior",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#9A8EA3",
+    "#AFA6C1",
+    "#DDD5E6",
+    "#747379"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/liquid-chrome/preview/thumb.webp",
+     "bytes": 4820,
+     "sha256": "bc732aac85c3bc7dd42d4af5ffcfa8dd9f8cc4c542b61f2e5a883b84c3c215a8",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/liquid-chrome/preview/tall.webp",
+     "bytes": 16756,
+     "sha256": "b7204b26b47237d92c31aec81414e1236cd2bb1994870a848ba892d6eb9074b1",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/liquid-chrome/preview/wide.webp",
+     "bytes": 16540,
+     "sha256": "9dbe834eea2833131d70bbc57580c3e1dc34a9a697a83e015d0804c8ed5665e4",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/liquid-chrome/tall-0.webp",
+      "bytes": 58950,
+      "sha256": "d4193b816083bce185ba8ef41b3a426635017e5a609fbe5a1009b88b0b1ad216",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/liquid-chrome/wide-0.webp",
+      "bytes": 75984,
+      "sha256": "0937df81e9028e216c05ce1e38f166b9912be12ac269bc2c81437e9efca01a23",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/liquid-chrome/front-tall-0.webp",
+      "bytes": 26334,
+      "sha256": "fca73b159c0528955db2c867ca696033d40d25e03de31d32a0728e5f397edf37",
+      "w": 1082,
+      "h": 1272
+     },
+     "frontWide": {
+      "path": "wallpapers/liquid-chrome/front-wide-0.webp",
+      "bytes": 21976,
+      "sha256": "2fded4d2e02659931d3b40a459523e2259dca8a47840fe48f34cd21174a0346b",
+      "w": 2200,
+      "h": 757
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/liquid-chrome/tall-1.webp",
+      "bytes": 59296,
+      "sha256": "9934f5f953f7825bbe0237ddf5419f793f69a50f2e58d4dcc6c165d003013509",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/liquid-chrome/wide-1.webp",
+      "bytes": 78422,
+      "sha256": "b36e4fd832379743de938b1f8cfcefc11b2a0b4385bc39021c41d89f6c484a4f",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/liquid-chrome/front-tall-1.webp",
+      "bytes": 26272,
+      "sha256": "bf61feefed23966eed7d70eab4948454fdb12e70e5cd3d439817bff01b085a50",
+      "w": 1082,
+      "h": 1272
+     },
+     "frontWide": {
+      "path": "wallpapers/liquid-chrome/front-wide-1.webp",
+      "bytes": 21352,
+      "sha256": "717277415075e58dade942dd4acfe74cf31ad0bb680d658a78cb56417c21eb58",
+      "w": 2200,
+      "h": 757
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/liquid-chrome/tall-2.webp",
+      "bytes": 63694,
+      "sha256": "c4628a6b481c595294c889ea2f9954b59d2f4929e21e0c9ecb78c9be2d823fe4",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/liquid-chrome/wide-2.webp",
+      "bytes": 85594,
+      "sha256": "b7ce3d153ac818e3b9554bb51b66f693f080d824bd4ec9c4c4a55c09a834f80a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/liquid-chrome/front-tall-2.webp",
+      "bytes": 29100,
+      "sha256": "253dbb51b64cbd3d0d44969b510123ce1e57a4f421e0e9be9b3c69ff7ffaaf02",
+      "w": 1082,
+      "h": 1272
+     },
+     "frontWide": {
+      "path": "wallpapers/liquid-chrome/front-wide-2.webp",
+      "bytes": 25940,
+      "sha256": "3c6fa4c88bc4a5003b3cd4b00442b28d6d6b65d1f81e64a9cf3e210cb78fbbdd",
+      "w": 2200,
+      "h": 757
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/liquid-chrome/tall-3.webp",
+      "bytes": 39302,
+      "sha256": "4226ea0f9aa927bd3d366829a2fea40e35e134b3054bda5787463a58a60568eb",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/liquid-chrome/wide-3.webp",
+      "bytes": 49234,
+      "sha256": "1b34f83d5fcd7b5cacc361c1cd140dbe3c7c7e57afcb391df6a96b68baba60c5",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/liquid-chrome/front-tall-3.webp",
+      "bytes": 19264,
+      "sha256": "4f69d58184290fc845a42b209b639670ee815db00d3b5267d1ef12b4d192c10a",
+      "w": 1082,
+      "h": 1272
+     },
+     "frontWide": {
+      "path": "wallpapers/liquid-chrome/front-wide-3.webp",
+      "bytes": 17632,
+      "sha256": "a677f0cc28b304571673a70a99fb8e2cec04e7395dcb74abfc1b81e9ec02d8c8",
+      "w": 2200,
+      "h": 757
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/liquid-chrome/depth-tall.webp",
+     "bytes": 2052,
+     "sha256": "64fbe014cd59330ca53dce054c2ff017f9311701a7cc6ea5cc3fec88049287e0",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/liquid-chrome/depth-wide.webp",
+     "bytes": 4990,
+     "sha256": "342ebd2af3f8adfe7e79d7a3c44a8fb6025531f03d9e05c31fb1b7d24e0104d4",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2933
+    ],
+    "wide": [
+     0.5,
+     0.2907
+    ]
+   }
+  },
+  {
+   "id": "shell-room",
+   "name": "Shell Room",
+   "kind": "scene",
+   "category": "modern-rooms",
+   "about": "A shell of blush velvet, wide enough for two.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "pink",
+    "blush",
+    "shell",
+    "velvet",
+    "brass",
+    "soft",
+    "modern",
+    "interior",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#D0786C",
+    "#98423B",
+    "#F9C0AA",
+    "#6F2923"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/shell-room/preview/thumb.webp",
+     "bytes": 4118,
+     "sha256": "f90b11a4ee1da352c9e52c3748380d4452a7c31ceda3c6cd0e121f3e8f7a6a1e",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/shell-room/preview/tall.webp",
+     "bytes": 16334,
+     "sha256": "683949f5a01247a50ee9fbc4ae6afe9c27da8c5d5ed2db00560fb12954a92f42",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/shell-room/preview/wide.webp",
+     "bytes": 16198,
+     "sha256": "b8a096010a5c343474db907ed41a0c87077d451ffdc4177b58604458f0a8ec10",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/shell-room/tall-0.webp",
+      "bytes": 75742,
+      "sha256": "9f8b2d70ac64e259ed4ac590f3302f2b39acaf498231725faa9ebf7d3a39f716",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/shell-room/wide-0.webp",
+      "bytes": 77684,
+      "sha256": "a382b611bca63f41a28a823cb0f73a41b69db4066cb3e1bb7d43b37be48e19df",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/shell-room/front-tall-0.webp",
+      "bytes": 36060,
+      "sha256": "387acecdf03650e6f7040319fe1557709be69fc33f6950f5c3dd73a571cb4d8b",
+      "w": 1082,
+      "h": 1269
+     },
+     "frontWide": {
+      "path": "wallpapers/shell-room/front-wide-0.webp",
+      "bytes": 28576,
+      "sha256": "a5a83399242d357a49884a39c512733a5b974d1eb1bbbae2482508b5e0202166",
+      "w": 2200,
+      "h": 756
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/shell-room/tall-1.webp",
+      "bytes": 79114,
+      "sha256": "f5ac6db3a2496f28ba239248fcf073cf897cf59b48db55723ffba33d646f44e6",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/shell-room/wide-1.webp",
+      "bytes": 78874,
+      "sha256": "71985c63e4a65d35cae0fd858db53307e3aedbd2e6b72474560414b9c79ad44b",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/shell-room/front-tall-1.webp",
+      "bytes": 36650,
+      "sha256": "f70d1d3a0ddd3f8610c8da568cff02e7fc9a4bb1040fa786dd8646c5556c850c",
+      "w": 1082,
+      "h": 1269
+     },
+     "frontWide": {
+      "path": "wallpapers/shell-room/front-wide-1.webp",
+      "bytes": 28320,
+      "sha256": "016cfc8487229e3078e92c8b14a7aa5e7a1db2050bcf60d23d0673fb26327f20",
+      "w": 2200,
+      "h": 756
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/shell-room/tall-2.webp",
+      "bytes": 68394,
+      "sha256": "e44eac44455e62d251b61afdafb6ec34760d827d76393105ebaf76f73e7f8fb0",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/shell-room/wide-2.webp",
+      "bytes": 75614,
+      "sha256": "35357580f8f035722a264971891e704a794531d9e045af41ac64d659763f7f80",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/shell-room/front-tall-2.webp",
+      "bytes": 32702,
+      "sha256": "e2cd80c352d4702b5f25de071e0e0f539a98d5ae63fc7ce6ff9050885332c84a",
+      "w": 1082,
+      "h": 1269
+     },
+     "frontWide": {
+      "path": "wallpapers/shell-room/front-wide-2.webp",
+      "bytes": 26998,
+      "sha256": "043950dde7aa5fed37463de231ede40a99bcede31e58eca2cc77dc39e37e9bad",
+      "w": 2200,
+      "h": 756
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/shell-room/tall-3.webp",
+      "bytes": 58288,
+      "sha256": "e051c37ace1cf17b6d47172c7fef19770c02948819192c9c972f44b273221d2e",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/shell-room/wide-3.webp",
+      "bytes": 70120,
+      "sha256": "cd82726f1cf9c3a2e7ceda7063d16e791b8110cb11b9acec4406ccfd4c176b06",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/shell-room/front-tall-3.webp",
+      "bytes": 26580,
+      "sha256": "d0127b79d0ff53f93ac691d7ddf367891273d4914d67d929edb261b8fdb3f07c",
+      "w": 1082,
+      "h": 1269
+     },
+     "frontWide": {
+      "path": "wallpapers/shell-room/front-wide-3.webp",
+      "bytes": 23398,
+      "sha256": "d615825371dc771990dc9cf800ad08425ab9cc68cd3be02362edb3c827e1fafa",
+      "w": 2200,
+      "h": 756
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/shell-room/depth-tall.webp",
+     "bytes": 2098,
+     "sha256": "9805e1643c9f3c2af7cffb1d177c3c233b4576c5e2549f2b90e70b96fe581442",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/shell-room/depth-wide.webp",
+     "bytes": 5448,
+     "sha256": "96776c4bf9afffa6acce314ad3db16eacdc764f135055500e05011b4d14a8d69",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2916
+    ],
+    "wide": [
+     0.5,
+     0.29
     ]
    }
   },

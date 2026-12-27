@@ -1,0 +1,63 @@
+{
+  "id": "butter-check",
+  "name": "Butter Check",
+  "kind": "scene",
+  "category": "modern-rooms",
+  "order": 7,
+  "about": "A tower of glossy rings on a checkered floor.",
+  "added": "2026-12-27",
+  "tags": [
+    "yellow",
+    "checkerboard",
+    "black and white",
+    "fun",
+    "retro",
+    "modern",
+    "interior",
+    "day and night"
+  ],
+  "lights": [
+    {
+      "at": 0,
+      "tall": "tall-0.webp",
+      "wide": "wide-0.webp",
+      "frontTall": "front-tall-0.webp",
+      "frontWide": "front-wide-0.webp"
+    },
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp",
+      "frontTall": "front-tall-1.webp",
+      "frontWide": "front-wide-1.webp"
+    },
+    {
+      "at": 2,
+      "tall": "tall-2.webp",
+      "wide": "wide-2.webp",
+      "frontTall": "front-tall-2.webp",
+      "frontWide": "front-wide-2.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp",
+      "frontTall": "front-tall-3.webp",
+      "frontWide": "front-wide-3.webp"
+    }
+  ],
+  "peak": {
+    "tall": [
+      0.5,
+      0.2899
+    ],
+    "wide": [
+      0.5,
+      0.2864
+    ]
+  },
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

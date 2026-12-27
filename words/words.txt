@@ -75,6 +75,18 @@ Olive and Linen	Olive und Leinen
 A pleated lamp on reeded wood, in a room of olive.	Eine Lampe mit Faltenschirm auf geriffeltem Holz, in einem Raum aus Oliv.
 Lilac Squiggle	Lila Schnörkel
 A glossy red squiggle in a lilac room.	Ein glänzend roter Schnörkel in einem lila Raum.
+Sorbet Cutouts	Scherenschnitt in Sorbet
+Mint, raspberry and blue, cut out large and left standing in the sun.	Minze, Himbeere und Blau, groß ausgeschnitten und in der Sonne stehen gelassen.
+Butter Check	Butterkaro
+A tower of glossy rings on a checkered floor.	Ein Turm aus glänzenden Ringen auf kariertem Boden.
+Ombre Drape	Vorhang im Farbverlauf
+Blue that deepens down a curtain, and a lamp the color of tomatoes.	Ein Blau, das den Vorhang hinab immer tiefer wird, und eine Lampe, rot wie Tomaten.
+Seventies Swirl	Siebziger-Wirbel
+A tufted arch in caramel and rust, with a globe lamp before it.	Ein getufteter Bogen in Karamell und Rost, davor eine Kugellampe.
+Liquid Chrome	Flüssiges Chrom
+Liquid metal in a lilac room, with one bright green ball.	Flüssiges Metall in einem lila Raum, mit einer einzigen leuchtend grünen Kugel.
+Shell Room	Muschelzimmer
+A shell of blush velvet, wide enough for two.	Eine Muschel aus zartrosa Samt, breit genug für zwei.
 Pocket Post	Die Taschenpost
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	Socks trägt die Post aus, Tiny kommt mit. Zwei Städtchen, ein Wald, und wieder nach Hause.
 The Gardener of Bits	Der Bit-Gärtner
@@ -626,6 +638,18 @@ Olive and Linen	Olive et lin
 A pleated lamp on reeded wood, in a room of olive.	Une lampe plissée sur du bois cannelé, dans une pièce olive.
 Lilac Squiggle	Gribouillis lilas
 A glossy red squiggle in a lilac room.	Un gribouillis rouge et brillant dans une pièce lilas.
+Sorbet Cutouts	Découpages sorbet
+Mint, raspberry and blue, cut out large and left standing in the sun.	Menthe, framboise et bleu, découpés en grand et laissés debout au soleil.
+Butter Check	Damier au beurre
+A tower of glossy rings on a checkered floor.	Une tour d’anneaux brillants sur un sol en damier.
+Ombre Drape	Rideau en dégradé
+Blue that deepens down a curtain, and a lamp the color of tomatoes.	Un bleu qui fonce au fil du rideau, et une lampe rouge tomate.
+Seventies Swirl	Volutes des années 70
+A tufted arch in caramel and rust, with a globe lamp before it.	Une arche tuftée, caramel et rouille, avec une lampe globe devant.
+Liquid Chrome	Chrome liquide
+Liquid metal in a lilac room, with one bright green ball.	Du métal liquide dans une pièce lilas, avec une seule boule d’un vert vif.
+Shell Room	Pièce coquillage
+A shell of blush velvet, wide enough for two.	Un coquillage de velours rose poudré, assez large pour deux.
 Pocket Post	La poste de poche
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	Socks porte le courrier, Tiny l’accompagne. Deux bourgs, une forêt, et retour à la maison.
 The Gardener of Bits	Le jardinier des bits
@@ -1182,6 +1206,18 @@ Olive and Linen	Oliva y lino
 A pleated lamp on reeded wood, in a room of olive.	Una lámpara plisada sobre madera acanalada, en una sala verde oliva.
 Lilac Squiggle	Garabato lila
 A glossy red squiggle in a lilac room.	Un garabato rojo y brillante en una sala lila.
+Sorbet Cutouts	Recortes de sorbete
+Mint, raspberry and blue, cut out large and left standing in the sun.	Menta, frambuesa y azul, recortados en grande y puestos de pie al sol.
+Butter Check	Damero de mantequilla
+A tower of glossy rings on a checkered floor.	Una torre de anillos brillantes sobre un suelo a cuadros.
+Ombre Drape	Cortina en degradado
+Blue that deepens down a curtain, and a lamp the color of tomatoes.	Un azul que se oscurece cortina abajo y una lámpara de color tomate.
+Seventies Swirl	Remolino de los setenta
+A tufted arch in caramel and rust, with a globe lamp before it.	Un arco de lana en caramelo y óxido, con una lámpara de globo delante.
+Liquid Chrome	Cromo líquido
+Liquid metal in a lilac room, with one bright green ball.	Metal líquido en una sala lila, con una sola bola de un verde vivo.
+Shell Room	Sala de la concha
+A shell of blush velvet, wide enough for two.	Una concha de terciopelo rosa pálido, lo bastante ancha para dos.
 Pocket Post	Correo de bolsillo
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	Socks lleva el correo y Tiny lo acompaña. Dos pueblos, un bosque y de vuelta a casa.
 The Gardener of Bits	El jardinero de bits
@@ -1742,6 +1778,18 @@ Olive and Linen	オリーブとリネン
 A pleated lamp on reeded wood, in a room of olive.	縦溝の木の上に、プリーツのランプ。オリーブ色の部屋です。
 Lilac Squiggle	ライラックのくねくね
 A glossy red squiggle in a lilac room.	ライラック色の部屋に、つややかな赤いくねくね。
+Sorbet Cutouts	シャーベット色の切り抜き
+Mint, raspberry and blue, cut out large and left standing in the sun.	ミントとラズベリーと青。大きく切り抜いて、日なたに立てかけました。
+Butter Check	バター色と市松模様
+A tower of glossy rings on a checkered floor.	市松模様の床に、つややかな輪を積んだ塔。
+Ombre Drape	グラデーションのカーテン
+Blue that deepens down a curtain, and a lamp the color of tomatoes.	下へいくほど深くなる青いカーテンと、トマト色のランプ。
+Seventies Swirl	70年代のうずまき
+A tufted arch in caramel and rust, with a globe lamp before it.	キャラメル色とさび色のタフテッドのアーチ。その前に丸いランプがあります。
+Liquid Chrome	とろけるクロム
+Liquid metal in a lilac room, with one bright green ball.	ライラック色の部屋に、とろりとした金属。鮮やかな緑の玉がひとつ。
+Shell Room	貝殻の部屋
+A shell of blush velvet, wide enough for two.	淡いピンクのベルベットの貝殻。ふたりで座れる広さです。
 Pocket Post	ポケット郵便
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	ソックスが配達、タイニーはお供。ふたつの町とひとつの森をめぐって、おうちへ。
 The Gardener of Bits	ビットの庭師
@@ -2319,6 +2367,18 @@ Olive and Linen	올리브와 리넨
 A pleated lamp on reeded wood, in a room of olive.	골이 진 나무 위의 주름 램프, 올리브색 방 안에.
 Lilac Squiggle	라일락 곡선
 A glossy red squiggle in a lilac room.	라일락색 방 안의 반들거리는 빨간 구불구불한 선.
+Sorbet Cutouts	셔벗빛 오려내기
+Mint, raspberry and blue, cut out large and left standing in the sun.	민트와 산딸기와 파랑. 큼직하게 오려 햇볕 속에 세워 두었습니다.
+Butter Check	버터색과 바둑판무늬
+A tower of glossy rings on a checkered floor.	바둑판무늬 바닥 위, 반들거리는 고리로 쌓은 탑.
+Ombre Drape	그러데이션 커튼
+Blue that deepens down a curtain, and a lamp the color of tomatoes.	아래로 갈수록 깊어지는 파란 커튼, 그리고 토마토색 램프.
+Seventies Swirl	70년대 소용돌이
+A tufted arch in caramel and rust, with a globe lamp before it.	캐러멜색과 녹슨 빛의 터프팅 아치. 그 앞에 둥근 램프가 있습니다.
+Liquid Chrome	흐르는 크롬
+Liquid metal in a lilac room, with one bright green ball.	라일락색 방 안의 흐르는 금속, 그리고 선명한 초록 공 하나.
+Shell Room	조개껍데기 방
+A shell of blush velvet, wide enough for two.	연분홍 벨벳으로 만든 조개껍데기. 둘이 앉아도 넉넉합니다.
 Pocket Post	주머니 우체국
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	삭스는 배달하고, 타이니는 따라가요. 마을 둘, 숲 하나를 지나 다시 집으로.
 The Gardener of Bits	비트 정원사
