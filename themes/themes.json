@@ -71,15 +71,15 @@
    "preview": {
     "day": {
      "path": "themes/cobalt-room/preview/day.webp",
-     "bytes": 48648,
-     "sha256": "967b6d9121a6dfa37fdfe55165958e3978e854fd93573273869e5aef04463c8f",
+     "bytes": 50064,
+     "sha256": "0ea85e1e4bab451e7d873e82807e17b5b995b8342acf995ddd7a07ccff385cca",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/cobalt-room/preview/night.webp",
-     "bytes": 43618,
-     "sha256": "da17608780951c2b8be8d55c982bc2ccc3c9cbe45f9c190c39f3ed1d56e8cb1b",
+     "bytes": 44866,
+     "sha256": "155222888d12d54962186b2306991d75732a2a62b016d4741e4e887e753dba89",
      "w": 540,
      "h": 1170
     }
@@ -267,15 +267,15 @@
    "preview": {
     "day": {
      "path": "themes/quiet-arches/preview/day.webp",
-     "bytes": 43172,
-     "sha256": "18bfd2564a7396495210d831b63764055005d091a0a0f89a9c47e8151110abce",
+     "bytes": 43918,
+     "sha256": "693b4e39a74a09075f0c5d9987389eea8736b2dbfb0026a708d8bd13e603f95c",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/quiet-arches/preview/night.webp",
-     "bytes": 44412,
-     "sha256": "f4f6f771f4f0139d97895e7aee8d9de60fc65be92e75e0bf5cf16625a4ea603d",
+     "bytes": 47058,
+     "sha256": "ce55bd78527f5ee039b1ede1acdc852ae3813b81416c574b6081fced9a4088bc",
      "w": 540,
      "h": 1170
     }
@@ -462,15 +462,15 @@
    "preview": {
     "day": {
      "path": "themes/olive-linen/preview/day.webp",
-     "bytes": 57928,
-     "sha256": "ac349b3b32e276de6ae7515aafd762ed9b4d968e35dfff2f1a901d23f9f5e68c",
+     "bytes": 59252,
+     "sha256": "6d89ae299df0bf71d72821fce219f05a5a2d33be3de3d45c3f50a090f7a47e8f",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/olive-linen/preview/night.webp",
-     "bytes": 48756,
-     "sha256": "7bfd7ff168882a22f41749a9ea160ea042308189a69660fbbddd35bbfc6beb9d",
+     "bytes": 49860,
+     "sha256": "5a76c77fe71400084e2c10643ff144a7985a049aeceea9853ef8dec7e2d1762a",
      "w": 540,
      "h": 1170
     }
@@ -658,15 +658,15 @@
    "preview": {
     "day": {
      "path": "themes/lilac-squiggle/preview/day.webp",
-     "bytes": 44472,
-     "sha256": "54f8d12e54ddccbb74678a149beec0267c01e82271900f272195b43c061392a3",
+     "bytes": 46640,
+     "sha256": "e164f90c9fdc1f144e3b3a43ea4de3f2f7a911997b21ac4d7ee58b14a846273c",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/lilac-squiggle/preview/night.webp",
-     "bytes": 40564,
-     "sha256": "fb5fd64f80cb279acdf961198f35a464415ecd4711fc2cbfcaf14c6e2d47c4a0",
+     "bytes": 42116,
+     "sha256": "e679c6e4851f15a415f3b8206509785a151a3424f6b96852e09cafbe68130301",
      "w": 540,
      "h": 1170
     }
@@ -874,15 +874,15 @@
    "preview": {
     "day": {
      "path": "themes/scrap-light/preview/day.webp",
-     "bytes": 76400,
-     "sha256": "2ec3f0ce8c352732d743f835d62099b03194bb9e1f26b820d70132bc2182f6a1",
+     "bytes": 71872,
+     "sha256": "d3c909b617af06cd7c446ba9ab6fcae15e22510cbd7b5f478420a2a388de9ae7",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/scrap-light/preview/night.webp",
-     "bytes": 64168,
-     "sha256": "72015b6852f25fe8dd2cdfdcd31c89b809047e695862d3362d2947a4ce265166",
+     "bytes": 65786,
+     "sha256": "743ca1fc407bc22be844753feaf46dd0e8b388cb717c311487415ae92ca000fa",
      "w": 540,
      "h": 1170
     }
@@ -1108,15 +1108,15 @@
    "preview": {
     "day": {
      "path": "themes/white-thread/preview/day.webp",
-     "bytes": 164602,
-     "sha256": "546f02f536280c384ca074d1199b39ab209547d4a2ace2bb88c511ae9031e72c",
+     "bytes": 158504,
+     "sha256": "8790bba1da669af0ebec0e48a1bf5b24f294347b4c331e69c82ad8d079cce6c3",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/white-thread/preview/night.webp",
-     "bytes": 106334,
-     "sha256": "29b04988f5cda579997facebee1dba6417262f331a1a1d9656ad9aa924adf5ee",
+     "bytes": 113156,
+     "sha256": "b26dd43a8a45a7ae6a49a12d55e4c80c70646da4822e6c51540c2717f62fac55",
      "w": 540,
      "h": 1170
     }
@@ -1349,15 +1349,15 @@
    "preview": {
     "day": {
      "path": "themes/tile-street/preview/day.webp",
-     "bytes": 140160,
-     "sha256": "6f34bfa6c217ae6927a920e4895c62c2112e9dee75a04501791246973e8ea9b4",
+     "bytes": 135604,
+     "sha256": "3a39c11919ee1aa231a67e0cc30f1a09254dbf4fba35c1f1dcbc37336ff04aa7",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/tile-street/preview/night.webp",
-     "bytes": 112808,
-     "sha256": "89f92728687bb7b89250fe52803d4ce16ccb6f7ef51db00747c06c0019f4443a",
+     "bytes": 114220,
+     "sha256": "8ec3ab7ec3b4230b88eca29eccf40bf106712afadf10439117bd4a9978369723",
      "w": 540,
      "h": 1170
     }
