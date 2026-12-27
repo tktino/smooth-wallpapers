@@ -250,7 +250,7 @@ kGrGYGrGk
 """)
 
 
-def cottage(light, dark, chimney=36, wide=48, sign=False, attic=True):
+def cottage(light, dark, chimney=34, wide=44, sign=False, attic=True):
     """A small house from the front: a roof with rows of tiles, a gable over the door, a plastered wall on a stone foot."""
     h = 46
     c, x, y = canvas(wide, h)
@@ -289,7 +289,7 @@ kwwwkRkwwwk
 kwwwwwwwwwk
 kkkkkkkkkkk
 """)
-HOUSES = {"post": cottage("R", "r", 46, 56, sign=True, attic=False), "teal": cottage("A", "a"), "plum": cottage("M", "m", 11), "gold": cottage("Y", "y"), "leaf": cottage("G", "g", 11, attic=False), "clay": cottage("B", "b", attic=False)}
+HOUSES = {"post": cottage("R", "r", 45, 56, sign=True, attic=False), "teal": cottage("A", "a"), "plum": cottage("M", "m", 11), "gold": cottage("Y", "y"), "leaf": cottage("G", "g", 11, attic=False), "clay": cottage("B", "b", attic=False)}
 
 # ---- What grows
 TREE = both("""
@@ -433,15 +433,15 @@ LAMP = both("""
 ....dddd
 """)
 PUMPKIN = both("""
-......kg
-...kkkkg
-.kkYYkyy
-kYYYkYYy
-kYlkYYYY
-kYYkYYYY
-kyYkyYYY
-.kyykyyy
-..kkkkkk
+.....kg
+...kkkg
+.kkYkyy
+kYYkYYy
+kYlkYYY
+kyYkYYY
+kyykyYy
+.kkkkkk
+..ddddd
 """)
 WAVE = rows("""
 ................

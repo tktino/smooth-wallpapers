@@ -37,8 +37,8 @@ MAP = """
 ~sTTT.f.=.UUUUFF=.FFs~
 ~sTFTT,.=.UUUUFF=FFFs~
 ~sTT..f.=.,.f====F.Fs~
-~s,.L====..,B=,.F.FFs~
-~ss..=.B~~~~~=..,..Bs~
+~s,.L====.B,.=,.F.FFs~
+~ss..=.B~~~..=..,..Bs~
 ~~ss.=.~~~~~~H~~~~~~~~
 ~~~s.=.~~~~~~H~~~~~~~~
 ~~ss.=..,...L=,......s
@@ -61,10 +61,10 @@ assert all(len(r) == 22 for r in grid), [(i, len(r)) for i, r in enumerate(grid)
 NX, NY = 22, len(grid)
 W, H = NX * Q, NY * Q
 # Houses: which one, the column of its left side, the row it stands on
-TOWN = [("teal", 5, 4), ("post", 8.75, 4), ("plum", 13, 4), ("gold", 17, 4), ("gold", 7, 17), ("clay", 10, 17), ("plum", 14, 17), ("teal", 17, 17), ("leaf", 5, 22), ("plum", 9, 22), ("clay", 13, 22), ("gold", 16, 22)]
+TOWN = [("teal", 5, 4), ("post", 8.75, 4), ("plum", 13.25, 4), ("gold", 17, 4), ("gold", 7, 17), ("clay", 10, 17), ("plum", 14, 17), ("teal", 17, 17), ("leaf", 5, 22), ("plum", 9, 22), ("clay", 13, 22), ("gold", 16, 22)]
 STOPS = [(10, 5, "up", None), (12, 5, "up", "chick"), (16, 8, "right", "bear"), (13, 13, "left", "frog"), (6, 18, "up", "mouse"), (5, 14, "left", "bunny")]
 TURNS = [[], [(16, 5)], [(16, 10), (13, 10)], [(13, 18)], [(5, 18)], [(5, 11), (8, 11), (8, 5)]]
-HOME = {"chick": (12, 4), "bear": (17, 8), "frog": (12, 13), "mouse": (6, 17), "bunny": (4, 14)}
+HOME = {"chick": (12.35, 4), "bear": (17, 8), "frog": (11, 13.5), "mouse": (6, 17), "bunny": (4, 14)}
 
 is_ = lambda s: np.kron(np.array([[c in s for c in r] for r in grid]), np.ones((Q, Q), int)).astype(bool)
 yy, xx = np.mgrid[-6:7, -6:7]
@@ -107,12 +107,22 @@ def drop(sprite, x, y):
     T.drop(canvas_, sprite, round(x), round(y) - len(sprite) + 1)
 
 
-deck = is_("H")
-canvas_[deck] = "B"
 Y, X = np.mgrid[0:H, 0:W]
-canvas_[deck & (Y % 4 == 3)] = "b"
-side = is_("H") & ((X % Q < 2) | (X % Q > 13))
-canvas_[side] = "b"; canvas_[is_("H") & ((X % Q == 0) | (X % Q == 15))] = "k"
+# The bridge: as wide as the path, from bank to bank, with a rail on both sides and its shadow on the water
+BX, B0, B1 = 13 * Q + 8, 13 * Q - 5, 15 * Q + 4
+canvas_[(X >= BX + 13) & (X < BX + 17) & (Y >= B0 + 8) & (Y < B1) & sea] = "a"
+deck = (X >= BX - 11) & (X < BX + 11) & (Y >= B0) & (Y < B1)
+canvas_[deck] = "s"
+canvas_[deck & ((Y - B0) % 6 == 5)] = "o"
+canvas_[deck & ((Y - B0) % 6 == 0)] = "S"
+seam = np.where((Y - B0) // 6 % 2 == 0, BX - 4, BX + 4)
+canvas_[deck & (X == seam) & ((Y - B0) % 6 < 5)] = "o"
+RAIL = ["kkkk", "kBBk", "kBbk", "kBbk", "kBbk"]
+for x0 in (BX - 14, BX + 10):
+    for y0 in range(B0 - 4, B1 + 1):
+        canvas_[y0, x0:x0 + 4] = list("kBbk")
+    for y0 in (B0 - 5, B0 + 7, B0 + 19, B1 - 9, B1 - 1):
+        T.drop(canvas_, [".kkkk.", "kSBBBk", "kBBBbk", "kbbbbk", ".kkkk."], x0 - 1, y0)
 taken = {(c + i, r - j) for _, c, r in TOWN for i in range(-1 if c % 1 else 0, 4 if c % 1 else 3) for j in range(3) for c in [math.floor(c) + (1 if c % 1 else 0)]}
 BLOOMS = [T.BLOOM, T.swap(T.BLOOM, "r", "m"), T.swap(T.BLOOM, "r", "a")]
 objects = []
@@ -132,9 +142,10 @@ for r, line in enumerate(grid):
             if t:
                 objects.append((y, x + (Q - len(t[0])) / 2, t))
 for name, c, r in TOWN:
-    objects.append((r * Q + 15, c * Q, T.HOUSES[name]))
+    objects.append((r * Q + 14, c * Q + max(0, 48 - len(T.HOUSES[name][0])) / 2, T.HOUSES[name]))
 PAD = ["....kkkkkkkk....", "..kkGGGGGGGGkk..", ".kGGGhhGGGGGGGk.", ".kgGGGGGGGGGGgk.", "..kkggggggggkk..", "....kkkkkkkk...."]
-drop(PAD, 12 * Q - 1, 13 * Q + 17); drop(PAD, 8 * Q + 4, 13 * Q + 6); drop(PAD, 10 * Q, 14 * Q + 8)
+WIDE = [".......kkkkkkkkkk.......", "....kkkGGGGGGGGGGkkk....", "..kkGGGGGGGGGGGGGGGGkk..", ".kGGGhhGGGGGGGGGGGGGGGk.", "kGGGGGGGGGGGGGGGGGGGGGGk", "kgGGGGGGGGGGGGGGGGGGGGgk", ".kggGGGGGGGGGGGGGGGGggk.", "..kkggggggggggggggggkk..", "....kkkkkkkkkkkkkkkk...."]
+drop(WIDE, 11 * Q - 4, 13.5 * Q + 17); drop(PAD, 8 * Q + 2, 13 * Q + 4); drop(PAD, 9 * Q - 2, 14 * Q + 8)
 for y, x, t in sorted(objects, key=lambda o: o[:2]):
     drop(t, x, y)
 
@@ -147,7 +158,9 @@ if NIGHT:                                                        # one flat ring
         if t is T.LAMP:
             glow_ |= np.hypot(X - x - 8, Y - y + 7) < 22
         elif len(t) >= 40:
-            glow_ |= np.hypot((X - x - len(t[0]) / 2) / 1.5, Y - y + 3) < 15
+            m = x + len(t[0]) / 2                                # the wall as a whole, and the ground before the door
+            glow_ |= (np.abs(X - m + 0.5) < len(t[0]) / 2 - 3) & (Y > y - 19) & (Y <= y)
+            glow_ |= (np.hypot((X - m) / 1.5, Y - y + 3) < 15) & (Y > y)
     for k in sorted(set(canvas_[glow_]) - LIT - {"k"}):
         q = next(spare)
         colors[q] = tone(T.INK[k], (0.76, 0.68, 0.58), (0.07, 0.05, 0.05))
@@ -156,7 +169,7 @@ if NIGHT:                                                        # one flat ring
 
 # ---- The round
 REST, LAG = 1.6, 18                                              # seconds at a stop; how many dots Tiny is behind
-foot = lambda c, r: (c * Q + 8, r * Q + 13)
+foot = lambda c, r: (c * Q + 8, r * Q + 15)
 stops = [(*foot(c, r), look, who) for c, r, look, who in STOPS]
 legs = [[s[:2], *[foot(*q) for q in t], stops[(i + 1) % len(stops)][:2]] for i, (s, t) in enumerate(zip(stops, TURNS))]
 far = lambda a, b: abs(a[0] - b[0]) + abs(a[1] - b[1])
@@ -227,7 +240,7 @@ for y0 in (0, H // 2):                                           # the land, in 
         layers.append(pixels(rows, some(rows, colors), C, 0.1, AT, at(x0, y0), (0, 0), moves=way))
 layers.append(there(T.SAIL, 9 * Q, 27 * Q, 0.2, moves=[move("x", 24, -50, 90, -50), move("y", 2, (0, 0), (0.5, -C), (1, 0), ease="step")]))
 layers.append(there(T.swap(T.SAIL, "R", "Y"), 1.1 * Q, 9 * Q, 0.2, moves=[move("y", 2, (0, 0), (0.5, -C), (1, 0), ease="step")]))
-for i, (c, r) in enumerate(((10, 13.4), (18, 14), (15.5, 13.6))):  # light on the water
+for i, (c, r) in enumerate(((9.6, 13.2), (18, 14), (15.8, 13.8))):  # light on the water
     layers.append(there(["..w..", "..w..", "wwwww", "..w..", "..w.."], c * Q, r * Q, 0.2, moves=[move("alpha", 3, (0, 0), (0.4, 1), (0.6, 0), (1, 0), phase=i / 3, ease="step")]))
 
 for (x, y, look, who), t in zip(stops, arrive):                  # neighbors tap their feet, and jump when the mail is there
@@ -262,7 +275,7 @@ layers += cat(T.TINY, trail, LAG, 0.4) + cat(T.SOCKS, [], 0, 0.5)
 for (x, y, look, who), t in zip(stops, arrive):                  # a letter flies over, a heart comes back
     if who:
         hx, hy = HOME[who][0] * Q + 8, HOME[who][1] * Q + 14
-        a, b = (x, y - 17), (hx, hy - 17)
+        a, b = (x + {"left": -13, "right": 13}.get(look, 0), y - (17 if look == "up" else 9)), (hx, hy - 17)
     else:
         a, b = (x, y - 32), (x, y - 17)
     p, q, r = (t + 0.1) / L, (t + 0.65) / L, (t + 0.8) / L
