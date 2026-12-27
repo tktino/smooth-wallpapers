@@ -114,7 +114,7 @@ def check(folder):
 
 def files(o, part):
     p = o[part]
-    out = list(p["plates"]) + [p["sign"]["image"]] * ("image" in p["sign"])
+    out = list(p["plates"]) + ([p["sign"]["image"]] if "image" in p["sign"] else [])
     for k in ("card", "dock"):
         out += [p[k][f] for f in ("tile", "border") if f in p.get(k, {})]
     return out
