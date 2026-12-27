@@ -12,6 +12,11 @@ static float3 to_light() { return normalize(float3(-.52, .72, .66)); }
 static Look white(uint c) { Look m = clay(0xFFFCF7); m.sheen = float3(.10); m.glow = float3(.235, .225, .285); return m; }
 static Look satin(uint c) { Look m; m.col = lin(c); m.coat = .7; m.coatrough = .28; return m; }
 static float3 sided(float3 c, float3 n) { float k = dot(n, to_light()); return c * mix(.50, 1.0, smoothstep(-.45, .45, k)) + .10 * smoothstep(.78, 1.0, k); }
+// pastel: its shade keeps the color instead of going gray. ice: the white of the night, pale blue and lit from inside
+static Look powder(uint c) { Look m = clay(c); m.glow = lin(c) * .20; return m; }
+// deep inside, its own light gathers at the edges, as in thick colored glass
+static Look edged(Look m, float3 n, uint c) { float e = pow(1 - clamp(n.z, 0.0, 1.0), 1.8); m.glow += lin(c) * (.06 + 1.5 * e); return m; }
+static Look ice(uint c) { Look m = clay(c); m.sheen = float3(.12); m.glow = float3(.16, .21, .36); return m; }
 static Look gloss(uint c) { Look m; m.col = lin(c); m.coat = 1; m.coatrough = .05; return m; }
 // night glass: dark, clear and smooth, lighter where it is thin; lit: the one part that shines by itself
 static Look glass(uint c) { Look m; m.col = lin(c); m.coat = 1; m.coatrough = .03; m.sheen = m.col * 1.6 + .02; m.glow = m.col * .10; return m; }
@@ -54,13 +59,17 @@ def thing(name, shape, parts):
 def tint(c, world):
     """The same color in another world."""
     h, l, s = colorsys.rgb_to_hls(*[(c >> k & 255) / 255 for k in (16, 8, 0)])
-    if world == "pastel":                                          # powder and cream: light, soft, a little toward the sun
-        l, s = .60 + .32 * l, s * (.78 if l < .9 else .5)
-        q = colorsys.hls_to_rgb(h, l, s)
-        q = [v * .90 + k * .10 for v, k in zip(q, (1.0, .86, .70))]
-    else:                                                          # night glass: deep, clear colors
-        q = colorsys.hls_to_rgb(h, .10 + .30 * l, min(1, s * .95 + .05))
+    if world == "pastel":                                          # powder: light and soft, but still clean colors
+        q = colorsys.hls_to_rgb(h, .64 + .24 * l, min(1, s * .95))
+        q = [v * .95 + k * .05 for v, k in zip(q, (1.0, .90, .82))]
+    else:                                                          # night glass: jewels. orange and yellow stay amber, dark they would be brown
+        warm = max(0.0, 1 - abs(h - .105) / .075)
+        q = colorsys.hls_to_rgb(h, .09 + .27 * l + .12 * warm, min(1, s * .95 + .10))
     return sum(round(v * 255) << k for v, k in zip(q, (16, 8, 0)))
+
+
+def pale(k, q):
+    return k in ("clay", "gloss") and min(q[0] >> s & 255 for s in (16, 8, 0)) >= 0xD0 and q[0] not in SKY
 
 
 SKY = (0xD3E4FF,)                                                  # light, but not white: the cloud
@@ -68,12 +77,18 @@ SKY = (0xD3E4FF,)                                                  # light, but 
 
 def look_of(parts, world=""):
     c = []
+    bright = {i: q[0] for i, (k, *q) in parts.items()}
+    whites = {i: ("ice", 0xBFD0FF) if world == "night" else ("white", 0xFFFCF7) for i, (k, *q) in parts.items() if pale(k, q)}
     if world:
         night = world == "night"
-        parts = {i: (("glass" if night and k == "clay" else "lit" if night else k), *[tint(v, world) if isinstance(v, int) and v > 255 and not (night and k == "gloss") else v for v in q]) for i, (k, *q) in parts.items()}
-    else:
-        parts = {i: ("white", 0xFFFCF7) if k == "clay" and min(q[0] >> s & 255 for s in (16, 8, 0)) >= 0xD0 and q[0] not in SKY else (k, *q) for i, (k, *q) in parts.items()}
+        parts = {i: (("glass*" if k.startswith("clay") else "lit") if night else k if k.startswith("clay") else "powder", *[tint(v, world) if isinstance(v, int) and v > 255 and not (night and not k.startswith("clay")) else v for v in q]) for i, (k, *q) in parts.items()}
+        if not night:
+            parts = {i: ("powder" if k.startswith("clay") else k, *q) for i, (k, *q) in parts.items()}
+    parts = {**parts, **whites}
     for i, (kind, *q) in sorted(parts.items()):
+        if kind.endswith("*"):
+            c.append(f"if (id < {i}.5) m = edged({kind[:-1]}(0x{q[0]:06X}), n, 0x{bright[i]:06X});")
+            continue
         if kind.endswith("+"):                                     # stands off by brightness too
             c.append(f"if (id < {i}.5) {{ m = {kind[:-1]}(0x{q[0]:06X}); m.col = sided(m.col, n); }}")
             continue
