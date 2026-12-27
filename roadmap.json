@@ -39,6 +39,18 @@
    ]
   },
   {
+   "name": "1.52.2",
+   "title": "Search that takes commands",
+   "state": "now",
+   "items": [
+    {
+     "t": "Moving wallpapers use less battery",
+     "s": "now",
+     "who": "app"
+    }
+   ]
+  },
+  {
    "name": "1.53",
    "title": "Backup of everything",
    "state": "now",
