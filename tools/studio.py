@@ -1,5 +1,5 @@
 """Rooms with real light. tools/studio3d/studio.metal follows light through a room, tools/studio3d/interiors.py says what stands in it.
-Needs numpy, and a Mac (its graphics chip works out the light) or g++ (the processor does, slowly).
+Needs numpy, and a Mac (its graphics chip works out the light) or an NVIDIA card with the package nvidia-cuda-nvrtc, or g++ (the processor does it, slowly).
 
   python3 tools/studio.py --look <folder> <id>...   a fast look at the whole home, by day and by night
   python3 tools/studio.py <id>...                   everything, in full"""
