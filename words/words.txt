@@ -573,6 +573,52 @@ Pocket Whale	Westentaschenwal
 A whale that flies with a lighthouse on its back, in four tones.	Ein fliegender Wal mit einem Leuchtturm auf dem Rücken, in vier Farbtönen.
 The Corner Café	Café an der Ecke
 A small café with a bear as its waiter. What stands outside says what the weather is.	Ein kleines Café mit einem Bären als Kellner. Was draußen steht, verrät dir, wie das Wetter ist.
+Start here	Hier anfangen
+Homes to fall for	Startbildschirme zum Verlieben
+Loud and happy	Laut und fröhlich
+One strong color	Eine kräftige Farbe
+Quiet	Ruhig
+Stone, linen and soft light	Stein, Leinen und weiches Licht
+All of them	Alle zusammen
+One place, one craft, and its true story	Ein Ort, ein Handwerk und seine wahre Geschichte
+One blue on every wall, and an orange that does not care.	Ein Blau an jeder Wand, und ein Orange, dem das egal ist.
+Cut stone, one after the other, down to the light.	Behauener Stein, einer hinter dem anderen, bis hin zum Licht.
+Pleats, reeded oak, and a green that stays calm.	Falten, geriffelte Eiche und ein Grün, das ruhig bleibt.
+A straight line had enough.	Eine gerade Linie hatte genug.
+Nothing was thrown away, and look what the sun does with it.	Nichts wurde weggeworfen, und schau, was die Sonne daraus macht.
+Long winters, thin cloth, and one good idea about thread.	Lange Winter, dünner Stoff und eine gute Idee mit Faden.
+A whole city that decided to wear its best plates outside.	Eine ganze Stadt, die beschlossen hat, ihr bestes Geschirr draußen zu tragen.
+Lisbon, Portugal	Lissabon, Portugal
+Jogakbo, wrapping cloths of leftover ramie	Jogakbo, Wickeltücher aus Resten von Ramie
+Kogin, white cotton on indigo	Kogin, weiße Baumwolle auf Indigo
+Azulejo, glazed tiles for house fronts	Azulejo, glasierte Fliesen für Hausfassaden
+In the homes of the Joseon time, women kept every scrap that was left when clothes were cut, and sewed them into cloths called jogakbo.	In den Häusern der Joseon-Zeit hoben Frauen jeden Rest auf, der beim Zuschneiden der Kleider übrig blieb, und nähten daraus Tücher, die Jogakbo heißen.
+The cloths covered food, wrapped gifts and carried things home. The pieces kept the shapes in which they were left over.	Die Tücher deckten Speisen ab, umhüllten Geschenke und trugen Dinge nach Hause. Die Stücke behielten die Form, in der sie übrig geblieben waren.
+The seams are folded in and sewn three times, so when light comes through, they draw the picture.	Die Nähte sind eingeschlagen und dreimal genäht. Fällt Licht hindurch, zeichnen sie das Bild.
+In Tsugaru, in the snowy north of Japan, farmers of the Edo time were not allowed to wear cotton cloth.	In Tsugaru, im verschneiten Norden Japans, durften Bauern der Edo-Zeit keine Kleider aus Baumwollstoff tragen.
+So women filled the gaps of their indigo clothes with white cotton thread. It made them warmer, stronger and beautiful.	Also füllten Frauen die Lücken ihrer indigoblauen Kleider mit weißem Baumwollfaden. Das machte sie wärmer, fester und schön.
+A needle goes under one, three, five or seven threads. From these odd counts come all the diamonds you see here.	Die Nadel geht unter einem, drei, fünf oder sieben Fäden durch. Aus diesen ungeraden Zahlen entstehen alle Rauten, die du hier siehst.
+Portugal has lived with tiles for more than five centuries, first inside churches, then in palaces and homes.	Portugal lebt seit mehr als fünf Jahrhunderten mit Fliesen, zuerst in Kirchen, dann in Palästen und Häusern.
+In the middle of the 19th century they stepped outside. Pattern tiles cost less by then, and soon they covered thousands of house fronts.	Mitte des 19. Jahrhunderts traten sie nach draußen. Musterfliesen kosteten nun weniger, und bald bedeckten sie Tausende Hausfassaden.
+The color was brushed on through a cut sheet of metal. Four tiles or more make one picture, and it goes on from there.	Die Farbe wurde durch ein ausgeschnittenes Blech aufgepinselt. Vier Fliesen oder mehr ergeben ein Bild, und von dort geht es immer weiter.
+Drawn	Gezeichnet
+Every app is a thing of its own, in its own colors, with no plate behind it.	Jede App ist ein eigenes Ding in eigenen Farben, ohne Platte dahinter.
+Drawn, on Dark	Gezeichnet, auf Dunkel
+The drawings on dark tiles, with the light on.	Die Zeichnungen auf dunklen Kacheln, und das Licht ist an.
+Drawn, on Color	Gezeichnet, auf Farbe
+White drawings with a little gold, each on a tile in its own color.	Weiße Zeichnungen mit ein wenig Gold, jede auf einer Kachel in eigener Farbe.
+Drawn, in Gold	Gezeichnet, in Gold
+The drawings in cream and gold. Deeper by day, brighter at night.	Die Zeichnungen in Creme und Gold. Am Tag tiefer, in der Nacht heller.
+Enamel	Emaille
+Bright color in cells of gold, like a pin on a jacket.	Leuchtende Farbe in Zellen aus Gold, wie ein Anstecker an der Jacke.
+Cut Paper	Papierschnitt
+A little scene for each app, cut from layers of colored paper.	Für jede App eine kleine Szene, aus Schichten von buntem Papier geschnitten.
+A Little Town	Eine kleine Stadt
+Every app has a building of its own, with its sign on the roof.	Jede App hat ihr eigenes Haus, mit ihrem Zeichen auf dem Dach.
+Watercolor	Aquarell
+Painted with water and color, with an ink line, and cut out of paper.	Mit Wasser und Farbe gemalt, mit einer Linie aus Tusche, und aus Papier ausgeschnitten.
+Patches of indigo and linen, stitched in white cotton, with a cord around each.	Flicken aus Indigo und Leinen, mit weißer Baumwolle bestickt, jeder mit einer Kordel eingefasst.
+Painted in cobalt and yellow on white glaze, each cut out like a tile.	In Kobalt und Gelb auf weiße Glasur gemalt, jedes ausgeschnitten wie eine Kachel.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1149,6 +1195,54 @@ Pocket Whale	Baleine de poche
 A whale that flies with a lighthouse on its back, in four tones.	Une baleine qui vole avec un phare sur le dos, en quatre tons.
 The Corner Café	Le petit café
 A small café with a bear as its waiter. What stands outside says what the weather is.	Un petit café où un ours fait le service. Ce qu’on sort en terrasse vous dit le temps qu’il fait.
+Start here	Pour commencer
+Homes to fall for	Des écrans d’accueil qui font craquer
+Loud and happy	Vif et joyeux
+One strong color	Une couleur forte
+Quiet	Au calme
+Stone, linen and soft light	Pierre, lin et lumière douce
+All of them	Toutes, sans exception
+One place, one craft, and its true story	Un lieu, un savoir-faire et son histoire vraie
+One blue on every wall, and an orange that does not care.	Un seul bleu sur tous les murs, et un orange qui s’en moque.
+Cut stone, one after the other, down to the light.	De la pierre taillée, une arche après l’autre, jusqu’à la lumière.
+Pleats, reeded oak, and a green that stays calm.	Des plis, du chêne cannelé et un vert qui garde son calme.
+A straight line had enough.	Une ligne droite en a eu assez.
+Nothing was thrown away, and look what the sun does with it.	Rien n’a été jeté, et voyez ce que le soleil en fait.
+Long winters, thin cloth, and one good idea about thread.	De longs hivers, une étoffe mince et une bonne idée avec du fil.
+A whole city that decided to wear its best plates outside.	Toute une ville qui a décidé de porter sa plus belle vaisselle dehors.
+Korea	Corée
+Tsugaru, Japan	Tsugaru, Japon
+Lisbon, Portugal	Lisbonne, Portugal
+Jogakbo, wrapping cloths of leftover ramie	Jogakbo, étoffes à emballer en chutes de ramie
+Kogin, white cotton on indigo	Kogin, coton blanc sur indigo
+Azulejo, glazed tiles for house fronts	Azulejo, carreaux émaillés pour les façades
+In the homes of the Joseon time, women kept every scrap that was left when clothes were cut, and sewed them into cloths called jogakbo.	Dans les maisons de l’époque Joseon, les femmes gardaient chaque chute laissée par la coupe des vêtements et les cousaient en étoffes appelées jogakbo.
+The cloths covered food, wrapped gifts and carried things home. The pieces kept the shapes in which they were left over.	Ces étoffes couvraient les plats, enveloppaient les cadeaux et servaient à porter les choses jusqu’à la maison. Les morceaux gardaient la forme dans laquelle ils étaient restés.
+The seams are folded in and sewn three times, so when light comes through, they draw the picture.	Les coutures sont repliées et cousues trois fois : quand la lumière passe, ce sont elles qui dessinent l’image.
+In Tsugaru, in the snowy north of Japan, farmers of the Edo time were not allowed to wear cotton cloth.	À Tsugaru, dans le nord enneigé du Japon, les paysans de l’époque d’Edo n’avaient pas le droit de porter des étoffes de coton.
+So women filled the gaps of their indigo clothes with white cotton thread. It made them warmer, stronger and beautiful.	Alors les femmes ont comblé les vides de leurs vêtements indigo avec du fil de coton blanc. Ils en devenaient plus chauds, plus solides et beaux.
+A needle goes under one, three, five or seven threads. From these odd counts come all the diamonds you see here.	L’aiguille passe sous un, trois, cinq ou sept fils. De ces nombres impairs naissent tous les losanges que vous voyez ici.
+Portugal has lived with tiles for more than five centuries, first inside churches, then in palaces and homes.	Le Portugal vit avec les azulejos depuis plus de cinq siècles, d’abord dans les églises, puis dans les palais et les maisons.
+In the middle of the 19th century they stepped outside. Pattern tiles cost less by then, and soon they covered thousands of house fronts.	Au milieu du XIXe siècle, ils sont sortis dans la rue. Les carreaux à motifs coûtaient alors moins cher, et ils ont bientôt couvert des milliers de façades.
+The color was brushed on through a cut sheet of metal. Four tiles or more make one picture, and it goes on from there.	La couleur était passée au pinceau à travers une feuille de métal découpée. Quatre carreaux ou plus forment un motif, et il se poursuit de là.
+Drawn	Dessiné
+Every app is a thing of its own, in its own colors, with no plate behind it.	Chaque appli est un objet à elle, dans ses propres couleurs, sans plaque derrière.
+Drawn, on Dark	Dessiné, sur fond sombre
+The drawings on dark tiles, with the light on.	Les dessins sur des carreaux sombres, lumière allumée.
+Drawn, on Color	Dessiné, sur couleur
+White drawings with a little gold, each on a tile in its own color.	Des dessins blancs avec un peu d’or, chacun sur un carreau de sa couleur.
+Drawn, in Gold	Dessiné, en or
+The drawings in cream and gold. Deeper by day, brighter at night.	Les dessins en crème et or. Plus profonds le jour, plus clairs la nuit.
+Enamel	Émail
+Bright color in cells of gold, like a pin on a jacket.	Des couleurs vives dans des cellules d’or, comme un pin’s sur une veste.
+Cut Paper	Papier découpé
+A little scene for each app, cut from layers of colored paper.	Une petite scène pour chaque appli, découpée dans des couches de papier coloré.
+A Little Town	Une petite ville
+Every app has a building of its own, with its sign on the roof.	Chaque appli a son bâtiment à elle, avec son enseigne sur le toit.
+Watercolor	Aquarelle
+Painted with water and color, with an ink line, and cut out of paper.	Peint à l’eau et à la couleur, avec un trait d’encre, puis découpé dans le papier.
+Patches of indigo and linen, stitched in white cotton, with a cord around each.	Des pièces d’indigo et de lin, brodées de coton blanc, chacune bordée d’un cordon.
+Painted in cobalt and yellow on white glaze, each cut out like a tile.	Peints en cobalt et jaune sur émail blanc, chacun découpé comme un carreau.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -1731,6 +1825,54 @@ Pocket Whale	Ballena de bolsillo
 A whale that flies with a lighthouse on its back, in four tones.	Una ballena que vuela con un faro a cuestas, en cuatro tonos.
 The Corner Café	El café del oso
 A small café with a bear as its waiter. What stands outside says what the weather is.	Un café pequeño donde atiende un oso. Lo que hay fuera te dice qué tiempo hace.
+Start here	Empieza aquí
+Homes to fall for	Pantallas de inicio que enamoran
+Loud and happy	Alegre y a todo color
+One strong color	Un solo color, bien fuerte
+Quiet	En calma
+Stone, linen and soft light	Piedra, lino y luz suave
+All of them	Todas, sin excepción
+One place, one craft, and its true story	Un lugar, un oficio y su historia verdadera
+One blue on every wall, and an orange that does not care.	Un solo azul en todas las paredes y un naranja al que le da igual.
+Cut stone, one after the other, down to the light.	Piedra tallada, un arco tras otro, hasta llegar a la luz.
+Pleats, reeded oak, and a green that stays calm.	Pliegues, roble acanalado y un verde que no pierde la calma.
+A straight line had enough.	Una línea recta se hartó.
+Nothing was thrown away, and look what the sun does with it.	No se tiró nada, y mira lo que hace el sol con ello.
+Long winters, thin cloth, and one good idea about thread.	Inviernos largos, tela fina y una buena idea con hilo.
+A whole city that decided to wear its best plates outside.	Una ciudad entera que decidió lucir por fuera su mejor vajilla.
+Korea	Corea
+Tsugaru, Japan	Tsugaru, Japón
+Lisbon, Portugal	Lisboa, Portugal
+Jogakbo, wrapping cloths of leftover ramie	Jogakbo, telas de envolver hechas con retazos de ramio
+Kogin, white cotton on indigo	Kogin, algodón blanco sobre índigo
+Azulejo, glazed tiles for house fronts	Azulejo portugués, cerámica vidriada para fachadas
+In the homes of the Joseon time, women kept every scrap that was left when clothes were cut, and sewed them into cloths called jogakbo.	En las casas de la época Joseon, las mujeres guardaban cada retazo que sobraba al cortar la ropa y los cosían en telas llamadas jogakbo.
+The cloths covered food, wrapped gifts and carried things home. The pieces kept the shapes in which they were left over.	Las telas cubrían la comida, envolvían regalos y servían para llevar cosas a casa. Los retazos conservaban la forma con la que habían sobrado.
+The seams are folded in and sewn three times, so when light comes through, they draw the picture.	Las costuras van dobladas hacia dentro y cosidas tres veces, así que, cuando pasa la luz, son ellas las que dibujan.
+In Tsugaru, in the snowy north of Japan, farmers of the Edo time were not allowed to wear cotton cloth.	En Tsugaru, en el norte nevado de Japón, los campesinos de la época Edo no podían vestir telas de algodón.
+So women filled the gaps of their indigo clothes with white cotton thread. It made them warmer, stronger and beautiful.	Así que las mujeres llenaron los huecos de su ropa índigo con hilo blanco de algodón. Quedaba más abrigada, más fuerte y hermosa.
+A needle goes under one, three, five or seven threads. From these odd counts come all the diamonds you see here.	La aguja pasa por debajo de uno, tres, cinco o siete hilos. De esos números impares salen todos los rombos que ves aquí.
+Portugal has lived with tiles for more than five centuries, first inside churches, then in palaces and homes.	Portugal vive con los azulejos desde hace más de cinco siglos, primero dentro de las iglesias y después en palacios y casas.
+In the middle of the 19th century they stepped outside. Pattern tiles cost less by then, and soon they covered thousands of house fronts.	A mediados del siglo XIX salieron a la calle. Los azulejos de patrón ya costaban menos y pronto cubrieron miles de fachadas.
+The color was brushed on through a cut sheet of metal. Four tiles or more make one picture, and it goes on from there.	El color se aplicaba con brocha a través de una chapa recortada. Cuatro azulejos o más forman un dibujo, y desde ahí continúa.
+Drawn	Dibujado
+Every app is a thing of its own, in its own colors, with no plate behind it.	Cada app es un objeto propio, con sus propios colores y sin placa detrás.
+Drawn, on Dark	Dibujado, sobre oscuro
+The drawings on dark tiles, with the light on.	Los dibujos sobre placas oscuras, con la luz encendida.
+Drawn, on Color	Dibujado, sobre color
+White drawings with a little gold, each on a tile in its own color.	Dibujos blancos con un poco de oro, cada uno sobre una placa de su color.
+Drawn, in Gold	Dibujado, en oro
+The drawings in cream and gold. Deeper by day, brighter at night.	Los dibujos en crema y oro. Más intensos de día, más claros de noche.
+Enamel	Esmalte
+Bright color in cells of gold, like a pin on a jacket.	Colores vivos en celdas de oro, como un pin en la chaqueta.
+Cut Paper	Papel recortado
+A little scene for each app, cut from layers of colored paper.	Una pequeña escena para cada app, recortada en capas de papel de colores.
+A Little Town	Un pueblecito
+Every app has a building of its own, with its sign on the roof.	Cada app tiene su propio edificio, con su letrero en el tejado.
+Watercolor	Acuarela
+Painted with water and color, with an ink line, and cut out of paper.	Pintado con agua y color, con una línea de tinta, y recortado en papel.
+Patches of indigo and linen, stitched in white cotton, with a cord around each.	Retales de índigo y lino, bordados con algodón blanco, cada uno rodeado por un cordón.
+Painted in cobalt and yellow on white glaze, each cut out like a tile.	Pintados en cobalto y amarillo sobre esmalte blanco, cada uno recortado como un azulejo.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2330,6 +2472,54 @@ Pocket Whale	ポケットクジラ
 A whale that flies with a lighthouse on its back, in four tones.	灯台を背に乗せて飛ぶクジラを、四つの色調で。
 The Corner Café	角のカフェ
 A small café with a bear as its waiter. What stands outside says what the weather is.	クマの給仕さんがいる小さなカフェ。外に出ているもので、お天気がわかります。
+Start here	まずはここから
+Homes to fall for	ひと目ぼれするホーム画面
+Loud and happy	にぎやかで楽しい
+One strong color	力強い色をひとつ
+Quiet	静かに
+Stone, linen and soft light	石とリネンとやわらかな光
+All of them	ぜんぶ
+One place, one craft, and its true story	ひとつの土地、ひとつの手わざ、その本当の物語
+One blue on every wall, and an orange that does not care.	どの壁も同じ青。オレンジ色はおかまいなし。
+Cut stone, one after the other, down to the light.	切り出した石が、ひとつまたひとつ、灯りのところまで。
+Pleats, reeded oak, and a green that stays calm.	プリーツと、縦溝のオークと、落ち着いた緑。
+A straight line had enough.	まっすぐな線が、まっすぐに飽きました。
+Nothing was thrown away, and look what the sun does with it.	何ひとつ捨てなかった布に、お日さまがこんな絵を描きます。
+Long winters, thin cloth, and one good idea about thread.	長い冬と、薄い布と、糸のすてきな思いつき。
+A whole city that decided to wear its best plates outside.	いちばん上等なお皿を、外に着ることにした街。
+Korea	韓国
+Tsugaru, Japan	青森県津軽地方
+Lisbon, Portugal	ポルトガル、リスボン
+Jogakbo, wrapping cloths of leftover ramie	チョガッポ、苧麻のはぎれで作る包み布
+Kogin, white cotton on indigo	こぎん刺し、藍に白い木綿糸
+Azulejo, glazed tiles for house fronts	アズレージョ、家の正面を飾る釉薬タイル
+In the homes of the Joseon time, women kept every scrap that was left when clothes were cut, and sewed them into cloths called jogakbo.	朝鮮時代の家々では、女性たちが服を裁ったあとのはぎれを残らず取っておき、チョガッポと呼ばれる布に縫い合わせました。
+The cloths covered food, wrapped gifts and carried things home. The pieces kept the shapes in which they were left over.	この布で食べ物をおおい、贈り物を包み、荷物を家まで運びました。はぎれは、残ったときの形のままです。
+The seams are folded in and sewn three times, so when light comes through, they draw the picture.	縫い代は折り込んで三度縫います。だから光が差すと、縫い目が絵を描きます。
+In Tsugaru, in the snowy north of Japan, farmers of the Edo time were not allowed to wear cotton cloth.	雪深い津軽では、江戸時代、農民が木綿の着物を着ることは許されていませんでした。
+So women filled the gaps of their indigo clothes with white cotton thread. It made them warmer, stronger and beautiful.	そこで女性たちは、藍染めの麻着の布目を白い木綿糸で埋めました。着物はあたたかく、丈夫に、そして美しくなりました。
+A needle goes under one, three, five or seven threads. From these odd counts come all the diamonds you see here.	針がすくうのは、一目、三目、五目、七目。この奇数の目から、ここに見える菱形がすべて生まれます。
+Portugal has lived with tiles for more than five centuries, first inside churches, then in palaces and homes.	ポルトガルは五百年以上もタイルとともに暮らしてきました。はじめは教会の中、やがて宮殿や家の中でも。
+In the middle of the 19th century they stepped outside. Pattern tiles cost less by then, and soon they covered thousands of house fronts.	十九世紀のなかば、タイルは外へ出ました。模様タイルが手ごろになり、まもなく何千もの家の正面をおおいました。
+The color was brushed on through a cut sheet of metal. Four tiles or more make one picture, and it goes on from there.	色は、切り抜いた金属の板を当てて刷毛で塗りました。四枚かそれ以上でひとつの絵になり、そこからどこまでも続きます。
+Drawn	ドローイング
+Every app is a thing of its own, in its own colors, with no plate behind it.	アプリごとに別の物、別の色。うしろに台はありません。
+Drawn, on Dark	ドローイング、ダーク
+The drawings on dark tiles, with the light on.	暗いタイルの上のドローイング。明かりがついています。
+Drawn, on Color	ドローイング、カラー
+White drawings with a little gold, each on a tile in its own color.	金を少し添えた白いドローイング。タイルの色はひとつずつ違います。
+Drawn, in Gold	ドローイング、ゴールド
+The drawings in cream and gold. Deeper by day, brighter at night.	クリーム色と金のドローイング。昼は深く、夜は明るく。
+Enamel	七宝
+Bright color in cells of gold, like a pin on a jacket.	金の枠に鮮やかな色。上着につけたピンバッジのようです。
+Cut Paper	切り紙
+A little scene for each app, cut from layers of colored paper.	アプリごとに小さな情景。色紙を切って重ねました。
+A Little Town	小さな町
+Every app has a building of its own, with its sign on the roof.	アプリごとに建物がひとつ。屋根の上に看板があります。
+Watercolor	水彩
+Painted with water and color, with an ink line, and cut out of paper.	水と絵の具で描き、インクの線を添えて、紙から切り抜きました。
+Patches of indigo and linen, stitched in white cotton, with a cord around each.	藍とリネンの布に、白い木綿糸の刺繍。ひとつずつ紐で縁取りました。
+Painted in cobalt and yellow on white glaze, each cut out like a tile.	白い釉薬にコバルトと黄色で描き、タイルのように切り抜きました。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -2929,3 +3119,51 @@ Pocket Whale	주머니 고래
 A whale that flies with a lighthouse on its back, in four tones.	등대를 등에 지고 나는 고래, 네 가지 색조로.
 The Corner Café	모퉁이 카페
 A small café with a bear as its waiter. What stands outside says what the weather is.	곰이 서빙하는 작은 카페. 밖에 뭐가 나와 있는지 보면 날씨를 알 수 있어요.
+Start here	여기서 시작해요
+Homes to fall for	첫눈에 반할 홈 화면
+Loud and happy	화려하고 즐겁게
+One strong color	강렬한 색 하나
+Quiet	고요하게
+Stone, linen and soft light	돌과 리넨과 부드러운 빛
+All of them	모두 다
+One place, one craft, and its true story	한 고장, 한 가지 솜씨, 그리고 그 진짜 이야기
+One blue on every wall, and an orange that does not care.	벽은 온통 파랑 하나, 그러거나 말거나 주황.
+Cut stone, one after the other, down to the light.	다듬은 돌이 하나 또 하나, 빛이 있는 곳까지.
+Pleats, reeded oak, and a green that stays calm.	주름과 골이 진 참나무, 그리고 차분함을 잃지 않는 초록.
+A straight line had enough.	곧은 선이 곧은 게 지겨워졌어요.
+Nothing was thrown away, and look what the sun does with it.	버린 것은 하나도 없어요. 햇살이 그걸로 무엇을 하는지 보세요.
+Long winters, thin cloth, and one good idea about thread.	긴 겨울, 얇은 천, 그리고 실로 떠올린 좋은 생각 하나.
+A whole city that decided to wear its best plates outside.	가장 좋은 접시를 바깥에 차려입기로 한 도시.
+Korea	한국
+Tsugaru, Japan	일본 쓰가루
+Lisbon, Portugal	포르투갈 리스본
+Jogakbo, wrapping cloths of leftover ramie	조각보, 모시 자투리로 지은 보자기
+Kogin, white cotton on indigo	고긴자시, 쪽빛 천에 흰 무명실
+Azulejo, glazed tiles for house fronts	아줄레주, 집 앞면을 꾸미는 유약 타일
+In the homes of the Joseon time, women kept every scrap that was left when clothes were cut, and sewed them into cloths called jogakbo.	조선 시대 여인들은 옷을 마름질하고 남은 자투리를 하나하나 모아 두었다가, 이어 붙여 조각보를 지었어요.
+The cloths covered food, wrapped gifts and carried things home. The pieces kept the shapes in which they were left over.	조각보로 음식을 덮고, 선물을 싸고, 물건을 집까지 날랐어요. 조각들은 남았을 때의 모양 그대로였고요.
+The seams are folded in and sewn three times, so when light comes through, they draw the picture.	솔기는 안으로 접어 세 번 꿰매요. 그래서 빛이 비치면 솔기가 그림을 그려요.
+In Tsugaru, in the snowy north of Japan, farmers of the Edo time were not allowed to wear cotton cloth.	일본 북쪽, 눈 많은 쓰가루에서 에도 시대 농민들은 무명옷을 입을 수 없었어요.
+So women filled the gaps of their indigo clothes with white cotton thread. It made them warmer, stronger and beautiful.	그래서 여인들은 쪽빛 옷의 성긴 올 사이를 흰 무명실로 메웠어요. 옷은 더 따뜻하고, 더 튼튼하고, 아름다워졌어요.
+A needle goes under one, three, five or seven threads. From these odd counts come all the diamonds you see here.	바늘은 한 올, 세 올, 다섯 올, 일곱 올 밑을 지나가요. 여기 보이는 마름모는 모두 이 홀수에서 나왔어요.
+Portugal has lived with tiles for more than five centuries, first inside churches, then in palaces and homes.	포르투갈은 오백 년 넘게 타일과 함께 살아왔어요. 처음에는 성당 안에서, 그다음에는 궁전과 집 안에서요.
+In the middle of the 19th century they stepped outside. Pattern tiles cost less by then, and soon they covered thousands of house fronts.	19세기 중반, 타일은 바깥으로 나왔어요. 무늬 타일 값이 내려가면서 곧 수천 채의 집 앞면을 덮었어요.
+The color was brushed on through a cut sheet of metal. Four tiles or more make one picture, and it goes on from there.	색은 무늬를 오려 낸 금속판을 대고 붓으로 칠했어요. 타일 네 장이나 그 이상이 모여 그림 하나가 되고, 거기서부터 계속 이어져요.
+Drawn	그린 아이콘
+Every app is a thing of its own, in its own colors, with no plate behind it.	앱마다 저만의 물건, 저만의 색. 뒤에 판은 없어요.
+Drawn, on Dark	그린 아이콘, 어두운 판
+The drawings on dark tiles, with the light on.	어두운 타일 위의 그림, 불이 켜져 있어요.
+Drawn, on Color	그린 아이콘, 색깔 판
+White drawings with a little gold, each on a tile in its own color.	금빛을 살짝 더한 하얀 그림, 저마다 다른 색 타일 위에.
+Drawn, in Gold	그린 아이콘, 금빛
+The drawings in cream and gold. Deeper by day, brighter at night.	크림색과 금빛 그림. 낮에는 더 깊게, 밤에는 더 밝게.
+Enamel	칠보
+Bright color in cells of gold, like a pin on a jacket.	금빛 칸에 담긴 선명한 색, 재킷에 단 배지처럼.
+Cut Paper	오린 종이
+A little scene for each app, cut from layers of colored paper.	앱마다 작은 장면 하나, 색종이를 겹겹이 오려서.
+A Little Town	작은 마을
+Every app has a building of its own, with its sign on the roof.	앱마다 건물이 한 채씩, 지붕 위에는 간판이 있어요.
+Watercolor	수채화
+Painted with water and color, with an ink line, and cut out of paper.	물과 물감으로 그리고 잉크 선을 더해 종이에서 오려 냈어요.
+Patches of indigo and linen, stitched in white cotton, with a cord around each.	쪽빛 천과 리넨 조각에 흰 무명실로 수를 놓고, 하나하나 끈을 둘렀어요.
+Painted in cobalt and yellow on white glaze, each cut out like a tile.	흰 유약 위에 코발트색과 노란색으로 그리고, 타일처럼 하나씩 오려 냈어요.
