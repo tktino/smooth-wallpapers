@@ -62,7 +62,7 @@ Light is divided by samples, then by (color + 0.03), so that patterns stay sharp
 `LIGHTS` in `studio.py`: sun, room, window and lamps for the four lights. In the evening the sun comes from the other side; in first light and evening it stands lower (`low`). A room can change this with `lights`, and glowing things have a list `s[L]` in their `look`. `develop()` then sets the exposure, 0.95, 0.80, 1.0, 1.55, and the film curve. That is Python and stays.
 
 ## How to know that it is right
-Four rooms from the Mac are in `wallpapers/`: cobalt-room, emerald-lounge, quiet-arches and rose-marble. Make cobalt-room into **another folder** (`make()` writes over `wallpapers/<id>`) and compare all 8 pictures.
+Four rooms from the Mac are in `wallpapers/`: cobalt-room, emerald-lounge, quiet-arches and rose-marble. **To compare, take `interiors.py` from commit `48c7768`**: it is the one those pictures were made with. After it I changed cobalt-room. Make cobalt-room into **another folder** (`make()` writes over `wallpapers/<id>`) and compare all 8 pictures.
 1. Shapes: lay both over each other. Edges have to be in the same place to the pixel, also in `front-*` and `depth-*`.
 2. Light: make both 32 times smaller and compare. I expect a mean difference of 1 to 2 out of 255 and no place far beyond. I have not measured this, so tell me what you find.
 3. Pattern: the veins in rose-marble and the pits in quiet-arches have to be the same ones. If not, `h1` is wrong.
@@ -96,7 +96,7 @@ Then `python3 tools/studio.py --look <folder> <id>`, look, and only then `--make
 | cloud-chair, burl-and-black, plum-theater, stripe-pop, glass-block, mint-terrazzo | not looked at again | preview first |
 | moss-and-concrete | not looked at again | last, it is slow |
 
-I change the ones marked "change first" in `interiors.py` myself and say so on the page where we talk. Take the others meanwhile.
+"Change first" in this table is how things stood in `48c7768`. **I have made those changes since, and those for cobalt-room and liquid-chrome, but nobody has seen them:** the Mac does not render any more. Make a preview of these seven first and show me.
 
 ## Mistakes to look for
 At full size, all four lights, tall **and** wide:
