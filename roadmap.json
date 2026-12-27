@@ -44,6 +44,11 @@
    "state": "now",
    "items": [
     {
+     "t": "Battery measured before every release",
+     "s": "now",
+     "who": "amd"
+    },
+    {
      "t": "Wallpaper names in every language",
      "s": "next",
      "who": "app"
