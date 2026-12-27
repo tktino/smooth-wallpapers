@@ -6,6 +6,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 import studio
 from dress import font, FONTS
+import glass
 from objects import HEAD, MID, OBJECTS, TAIL, look_of
 F, ROOT = np.float32, studio.ROOT
 OUT = ROOT / "icons-3d"
@@ -39,9 +40,20 @@ def shoot(name, jobs):
     to = studio.KEEP / "things"
     to.mkdir(parents=True, exist_ok=True)
     shape, look = OBJECTS[name]
+    bare = name
     name += "-" + WORLD if WORLD else ""
-    (to / f"{name}.metal").write_text((ROOT / "tools/studio3d/studio.metal").read_text().replace("//ROOM", HEAD + shape + MID + look_of(look, WORLD) + TAIL))
-    js = [dict(w=n, h=n, spp=spp, calm=0, u=numbers(size, at, sh), out=str(to / f"{name}-{k}.raw")) for k, (n, spp, size, at, sh) in enumerate(jobs)]
+    jobs_ = [numbers(size, at, sh) for n, spp, size, at, sh in jobs]
+    text = (ROOT / "tools/studio3d/studio.metal").read_text()
+    if WORLD == "night" and bare in glass.GLASS:
+        shape, *g = glass.GLASS[bare]
+        a, b = HEAD.split("static float2 map(", 1)
+        text = glass.program(text).replace("//ROOM", a + glass.HEAD + "static float2 map(" + b + shape + MID + glass.look_of(*g) + TAIL)
+        for j in jobs_:                                            # no window to mirror: the long light on the glass is enough
+            j[36:39] = [0, 0, 0]
+    else:
+        text = text.replace("//ROOM", HEAD + shape + MID + look_of(look, WORLD) + TAIL)
+    (to / f"{name}.metal").write_text(text)
+    js = [dict(w=n, h=n, spp=spp, calm=0, u=jobs_[k], out=str(to / f"{name}-{k}.raw")) for k, (n, spp, size, at, sh) in enumerate(jobs)]
     (to / f"{name}.json").write_text(json.dumps(js))
     r = subprocess.run([*studio.program(), str(to / f"{name}.metal"), str(to / f"{name}.json")], capture_output=True, text=True)
     if r.returncode:
@@ -54,7 +66,7 @@ def app(name):
     a = Image.open(BIG / f"{name.lower()}-shadow.webp").convert("RGBA")
     a.putalpha(a.getchannel("A").point(lambda v: round(v * .7)))
     a.alpha_composite(Image.open(BIG / f"{name.lower()}.webp").convert("RGBA"))
-    a.resize((432, 432), Image.LANCZOS).save(OUT / f"{name.lower()}.webp", "WEBP", quality=88, method=6)
+    a.resize((432, 432), Image.LANCZOS).save(OUT / f"{name.lower()}.webp", "WEBP", quality=76 if WORLD == "night" else 88, method=6)
 
 
 def film(a):

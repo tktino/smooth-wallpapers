@@ -13,7 +13,8 @@ static Look white(uint c) { Look m = clay(0xFFFCF7); m.sheen = float3(.10); m.gl
 static Look satin(uint c) { Look m; m.col = lin(c); m.coat = .7; m.coatrough = .28; return m; }
 static float3 sided(float3 c, float3 n) { float k = dot(n, to_light()); return c * mix(.50, 1.0, smoothstep(-.45, .45, k)) + .10 * smoothstep(.78, 1.0, k); }
 // pastel: its shade keeps the color instead of going gray. ice: the white of the night, pale blue and lit from inside
-static Look powder(uint c) { Look m = clay(c); m.glow = lin(c) * .20; return m; }
+static Look chalk(uint c) { Look m = white(c); m.glow = float3(.50, .495, .54); return m; }
+static Look powder(uint c) { Look m = clay(c); float3 k = lin(c); m.glow = k * (.20 + .16 * smoothstep(.10, .40, min(k.x, k.y) - k.z)); return m; }
 // deep inside, its own light gathers at the edges, as in thick colored glass
 static Look edged(Look m, float3 n, uint c) { float e = pow(1 - clamp(n.z, 0.0, 1.0), 1.8); m.glow += lin(c) * (.06 + 1.5 * e); return m; }
 static Look ice(uint c) { Look m = clay(c); m.sheen = float3(.12); m.glow = float3(.16, .21, .36); return m; }
@@ -60,8 +61,9 @@ def tint(c, world):
     """The same color in another world."""
     h, l, s = colorsys.rgb_to_hls(*[(c >> k & 255) / 255 for k in (16, 8, 0)])
     if world == "pastel":                                          # powder: light and soft, but still clean colors
-        q = colorsys.hls_to_rgb(h, .64 + .24 * l, min(1, s * .95))
-        q = [v * .95 + k * .05 for v, k in zip(q, (1.0, .90, .82))]
+        gold = max(0.0, 1 - abs(h - .122) / .03) * (s > .6)       # yellow: toward lemon, away from mustard
+        q = colorsys.hls_to_rgb(h + .016 * gold, .64 + .24 * l + .015 * gold, min(1, s * .95 + .05 * gold))
+        q = [v * k + w * (1 - k) for v, w, k in zip(q, (1.0, .90, .82), [.95 + .05 * gold] * 3)]
     else:                                                          # night glass: jewels. orange and yellow stay amber, dark they would be brown
         warm = max(0.0, 1 - abs(h - .105) / .075)
         q = colorsys.hls_to_rgb(h, .09 + .27 * l + .12 * warm, min(1, s * .95 + .10))
@@ -75,16 +77,22 @@ def pale(k, q):
 SKY = (0xD3E4FF,)                                                  # light, but not white: the cloud
 
 
+# In powder two colors can come too close to each other. These parts have one of their own there.
+OWN = {("clay", 0x92CEFF): 0xE3DAFF, ("gloss", 0xFFC9A0): 0xFFB6C6}
+
+
 def look_of(parts, world=""):
     c = []
+    first = parts
     bright = {i: q[0] for i, (k, *q) in parts.items()}
-    whites = {i: ("ice", 0xBFD0FF) if world == "night" else ("white", 0xFFFCF7) for i, (k, *q) in parts.items() if pale(k, q)}
+    whites = {i: ("ice", 0xBFD0FF) if world == "night" else ("chalk" if world else "white", 0xFFFCF7) for i, (k, *q) in parts.items() if pale(k, q)}
     if world:
         night = world == "night"
         parts = {i: (("glass*" if k.startswith("clay") else "lit") if night else k if k.startswith("clay") else "powder", *[tint(v, world) if isinstance(v, int) and v > 255 and not (night and not k.startswith("clay")) else v for v in q]) for i, (k, *q) in parts.items()}
         if not night:
             parts = {i: ("powder" if k.startswith("clay") else k, *q) for i, (k, *q) in parts.items()}
-    parts = {**parts, **whites}
+    own = {i: ('powder', OWN[k, q[0]]) for i, (k, *q) in first.items() if world == 'pastel' and (k, q[0]) in OWN}
+    parts = {**parts, **whites, **own}
     for i, (kind, *q) in sorted(parts.items()):
         if kind.endswith("*"):
             c.append(f"if (id < {i}.5) m = edged({kind[:-1]}(0x{q[0]:06X}), n, 0x{bright[i]:06X});")
