@@ -1,0 +1,64 @@
+{
+ "id": "rose-marble",
+ "name": "Rose Marble",
+ "kind": "room",
+ "about": "Veined stone, soft pink, and one red lamp.",
+ "by": "Smooth Launcher",
+ "license": "LicenseRef-Smooth-Wallpapers",
+ "added": "2026-12-27",
+ "wallpaper": "rose-marble",
+ "icons": "enamel",
+ "shape": "Soft",
+ "font": "Lora",
+ "corner": 26,
+ "ready": false,
+ "day": {
+  "ink": "#4A1E28",
+  "panel": "#F8ECE9",
+  "accent": "#B0141C",
+  "plates": [
+   "day/plate-0.webp",
+   "day/plate-1.webp",
+   "day/plate-2.webp",
+   "day/plate-3.webp",
+   "day/plate-4.webp",
+   "day/plate-5.webp"
+  ],
+  "sign": {
+   "color": "#5A0E18",
+   "edge": 0.12
+  },
+  "card": {
+   "tile": "day/tile.webp",
+   "border": "day/border.webp",
+   "slice": 120,
+   "corner": 78,
+   "inset": 17
+  }
+ },
+ "night": {
+  "ink": "#FBEAE6",
+  "panel": "#4C2029",
+  "accent": "#FF9A8E",
+  "plates": [
+   "night/plate-0.webp",
+   "night/plate-1.webp",
+   "night/plate-2.webp",
+   "night/plate-3.webp",
+   "night/plate-4.webp",
+   "night/plate-5.webp"
+  ],
+  "sign": {
+   "color": "#FFEFEA",
+   "edge": 0.12,
+   "shadow": 0.3
+  },
+  "card": {
+   "tile": "night/tile.webp",
+   "border": "night/border.webp",
+   "slice": 120,
+   "corner": 78,
+   "inset": 17
+  }
+ }
+}
