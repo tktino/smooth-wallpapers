@@ -9,3 +9,7 @@ Every app is a thing of its own: its own outline, several colors, layers with li
 **Apps without a drawing** keep their own icon in their own colors, cut to our outline (`brand()`). The seven in the homes are made up.
 
 **Contrast** (`check.html`): along the outline of each drawing, how much stands out at least 3 to 1 from what lies beside it. Every app reaches 60 percent or more in every look. `loose` and `tone` get a thin rim for that: dark, or light when the wallpaper is dark. So the app must say whether the wallpaper is dark (last argument of `icon()`). For `loose` this is measured on plain light, middle and dark, not on a real busy picture.
+
+## More families, eight apps each, to choose from
+
+`families.html`: **Cut paper** (sheets with holes on top of each other, grain, a shadow under each sheet) and **Enamel** (flat colors in cells with a gold line between them, no tile). Each has drawings of its own; they are not the 60 in other colors. Looked at large and at 48 pixels on white, near black and a busy wallpaper; their contrast is not measured.
