@@ -346,7 +346,8 @@ def slim(layers, most=60, margin=6):
 def save(d, state, part, layers, colors=("#808080", "#808080")):
     o = {"format": 1, "loop": LOOP, "fps": 30, "clock": 1.0, "still": 3.55, "ground": {"colors": list(colors), "at": [0, 1]}, "layers": slim([bigger({k: v for k, v in l.items() if k[0] != "_"}) for l in layers])}
     (d / "scenes").mkdir(exist_ok=True)
-    text = json.dumps(o, separators=(",", ":")) + "\n"
+    from grid import ready
+    text = json.dumps(ready(o), separators=(",", ":")) + "\n"
     (d / "scenes" / f"{state}-{part}.json").write_text(text)
     print(f"{d.name} {state} {part}: {len(layers)} layers, {len(text) // 1024} KB", flush=True)
 

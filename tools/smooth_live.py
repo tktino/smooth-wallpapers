@@ -122,14 +122,38 @@ class Live:
     def still(self):
         return self.o.get("still", 0)
 
-    def draw(self, w, h, t, front=None):
-        """front: None for everything, False for what lies behind the clock, True for what stands before it."""
+    @functools.cached_property
+    def dot(self):
+        """The dot of this picture, in units: the smallest `cell` that carries a twentieth or more of all its pixels. None: it has no pixels."""
+        much = {}
+        for n in self.o["layers"]:
+            if n["kind"] == "pixels":
+                much[n["cell"]] = much.get(n["cell"], 0) + sum(c in n["colors"] for r in n["rows"] for c in r)
+        return min((c for c, k in much.items() if k * 20 >= sum(much.values()) and k), default=None)
+
+    def size(self, side):
+        """Screen pixels for one dot where the shorter side has `side` of them: rather a little nearer than wider than the picture was painted. 0: too small to be seen as dots."""
+        k = (self.dot or 0) * side / BASE_W
+        return 0 if k < 1.5 else math.ceil(k - 0.25)
+
+    def dots(self, w, h, t, front=None):
+        """The picture the way pixel art has to look: drawn with one pixel for a dot, then enlarged by a whole number."""
+        k = self.size(min(w, h))
+        if not k:
+            return self.draw(w, h, t, front)
+        im = self.draw(math.ceil(w / k), math.ceil(h / k), t, front, 1 / self.dot)
+        return im.resize((im.width * k, im.height * k), Image.NEAREST).crop((0, 0, w, h))
+
+    def draw(self, w, h, t, front=None, u=None):
+        """u: pixels for one unit, when it is not the window that decides. Shapes have hard edges then.
+        front: None for everything, False for what lies behind the clock, True for what stands before it."""
         im = Image.new("RGBA", (w, h))
+        self.hard = u is not None
         if front is not True:
             self._ground(im)
         for n in self.o["layers"]:
             if front is None or front == (n.get("depth", 0) > self.o.get("clock", 0.5)):
-                getattr(self, "_" + n["kind"])(im, n, t, min(w, h) / BASE_W)
+                getattr(self, "_" + n["kind"])(im, n, t, u or min(w, h) / BASE_W)
         return im
 
     def _ground(self, im):
@@ -226,7 +250,7 @@ class Live:
             if a and n.get(k):
                 col = rgba(n[k], m["alpha"])
                 q = Image.new("RGBA", size, col[:3] + (0,))
-                q.putalpha(a.resize(size, Image.BOX).point(lambda v, f=col[3] / 255: round(v * f)))
+                q.putalpha(a.resize(size, Image.BOX).point(lambda v, f=col[3] / 255: round((255 * (v > 127) if self.hard else v) * f)))
                 im.alpha_composite(q, (X0, Y0))
 
     def _fall(self, im, n, t, u):

@@ -298,7 +298,7 @@ Every wallpaper comes in more than one size, so looking around is fast and the o
 | File | Size | For |
 | --- | --- | --- |
 | `preview/thumb.webp` | 216 × 468, up to 24 KB | The tiles in the gallery |
-| `preview/tall.webp`, `preview/wide.webp` | 540 × 1170 and 880 × 560 | A closer look |
+| `preview/tall.webp`, `preview/wide.webp` | 540 × 1170 and 880 × 560, live ones 648 × 1404 and 1018 × 648 | A closer look |
 | `preview/motion.webp` | 216 × 468, one whole loop | Seeing a live one move, on these pages |
 | `live.json` | 3 to 200 KB | The live wallpaper itself |
 | `still-tall.webp`, `still-wide.webp` | 1440 × 3120 and 2560 × 1600 | A live one standing still, in hi-fi |
@@ -350,6 +350,10 @@ Only add pictures you made yourself or may share, and say who made them in `by`.
 ### Perfect loops
 
 A live wallpaper says in `loop` after how many seconds it starts over. The build draws the moment before and after every point where something jumps back, and refuses a wallpaper if one can see it. The rules are in [docs/FORMAT.md](docs/FORMAT.md#loops).
+
+### One size of dot
+
+Pixel art has to look like pixel art on every screen: dots of one size, a whole number of pixels large, and everything moves from dot to dot. The build refuses sprites that are finer than the rest of their picture. How it is drawn is in [docs/FORMAT.md](docs/FORMAT.md#pixel-art-stays-pixel-art).
 
 ### The clock comes first
 

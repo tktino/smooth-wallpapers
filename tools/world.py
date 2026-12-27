@@ -144,7 +144,8 @@ def place(file, view):
             s = [{k: v for k, v in l.items() if k[0] != "_"} for l in looped(stars(130, 8, 0.6), LOOP)]
             layers, sky = s + layers, len(s)
         colors, at = ground(part)
-        text = json.dumps({"format": 1, "loop": LOOP, "fps": 30, "clock": 1.0, "still": 7, "sky": sky, "ground": {"colors": colors, "at": at}, "layers": [spell(l) for l in layers]}, separators=(",", ":")) + "\n"
+        from grid import ready
+        text = json.dumps(ready({"format": 1, "loop": LOOP, "fps": 30, "clock": 1.0, "still": 7, "sky": sky, "ground": {"colors": colors, "at": at}, "layers": [spell(l) for l in layers]}), separators=(",", ":")) + "\n"
         print(f"{d.name} {season} {part}: {len(layers)} layers, {len(text) // 1024} KB" + (" - TOO MUCH, 40 layers and 200 KB at most" if len(layers) > 40 or len(text) > 200 * 1024 else ""))
         (d / "scenes").mkdir(exist_ok=True)
         (d / "scenes" / f"{season}-{part}.json").write_text(text)

@@ -374,7 +374,7 @@
     "bytes": 20760,
     "sha256": "d9ccc06ffe294984afa5621bf31648b7220cf43a8ff76538dd7cafbaefbd20c0"
    },
-   "bytes": 3698346,
+   "bytes": 3765494,
    "scenes": [
     {
      "state": "clear",
@@ -624,8 +624,8 @@
      "part": "day",
      "live": {
       "path": "looks/city-corner/scenes/storm-day.json",
-      "bytes": 132663,
-      "sha256": "5055d58fcceec744a714685a4a3c5dd8aa273bec14d7a067449ec7e03f21f344"
+      "bytes": 167475,
+      "sha256": "c686e06c0330736efd2b439dd142391c0604577b633600fb6d97d6267cbd7377"
      }
     },
     {
@@ -633,8 +633,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/city-corner/scenes/storm-dusk.json",
-      "bytes": 127105,
-      "sha256": "5fedaf33a0b3800c93c3d40c235a1d002b96280d22a7bc1801f6bacb1f49dd38"
+      "bytes": 138789,
+      "sha256": "2993995603c62a58fc9dd98cdb4ca9875d071629c9432b97a627f76574d7e3cb"
      }
     },
     {
@@ -642,8 +642,8 @@
      "part": "night",
      "live": {
       "path": "looks/city-corner/scenes/storm-night.json",
-      "bytes": 130495,
-      "sha256": "87b33c4e99308f2c821b9d9c137e92f523ce934a908d589616238d033e4062d9"
+      "bytes": 151147,
+      "sha256": "3cbd11adac6bbfdabfd869874b567d580ee2c0db341e2e7c5cad81cf5e30c323"
      }
     },
     {
@@ -738,7 +738,7 @@
     "bytes": 16756,
     "sha256": "e9707c28a5a15d6f76fdfa17787145264d6556ae07351af28c08a99074fef5a9"
    },
-   "bytes": 2666290,
+   "bytes": 2721605,
    "scenes": [
     {
      "state": "clear",
@@ -988,8 +988,8 @@
      "part": "day",
      "live": {
       "path": "looks/teacup/scenes/storm-day.json",
-      "bytes": 85055,
-      "sha256": "546f3a6a52625ad9eee756fa3bb40bd6a0340cc7ad4e3ff83c8f81b0718e7d6e"
+      "bytes": 113692,
+      "sha256": "6475257846a9a28b7e84175cc434bce1e9dbba9234cf3e91a90926c5a6daf0fc"
      }
     },
     {
@@ -997,8 +997,8 @@
      "part": "dusk",
      "live": {
       "path": "looks/teacup/scenes/storm-dusk.json",
-      "bytes": 81573,
-      "sha256": "f962998edbb4e9a9f33f8265b2d1042c34cb9262393ab91344846173d6041368"
+      "bytes": 96562,
+      "sha256": "e807f9d598e7b3db9181a2ee6e9a9bf4faa57a1a834327029f2fa8170503a18f"
      }
     },
     {
@@ -1006,8 +1006,8 @@
      "part": "night",
      "live": {
       "path": "looks/teacup/scenes/storm-night.json",
-      "bytes": 80062,
-      "sha256": "0d5aa2037ba6ec05b4d8ff3b008bfadef2667760708d3d3c8e2eb75a0cb4929a"
+      "bytes": 91751,
+      "sha256": "971ddf964b7fe60a092e7c6baee2f227d82f5126b3e347414fa0c7e15aecb482"
      }
     },
     {

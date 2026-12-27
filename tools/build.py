@@ -9,6 +9,7 @@ import hashlib, os, json, math, pathlib, re, sys
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image, ImageChops
 import clock
+import grid
 from smooth_live import Live, outline
 from world import LOOP, PARTS, SEASONS, WEATHERS, together
 
@@ -16,6 +17,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 HOME = "https://raw.githubusercontent.com/tktino/smooth-wallpapers/main/"
 FORMAT = 1
 THUMB, TALL, WIDE, MOTION = (216, 468), (540, 1170), (880, 560), (216, 468)
+LIVE_TALL, LIVE_WIDE = (648, 1404), (1018, 648)                  # here the usual dot is just 3 pixels, so the preview shows as much as a phone does
 HIFI_TALL, HIFI_WIDE = (1440, 3120), (2560, 1600)
 KINDS = {"scene", "picture", "live"}
 MOST = {"live": 256 * 1024, "image": 8 * 1024 * 1024, "thumb": 24 * 1024, "preview": 160 * 1024}
@@ -42,6 +44,7 @@ FIELDS = {  # what each kind has to have, and what it may have
 
 def check_live(name, o):
     need(o.get("format") == FORMAT, f"{name}: format has to be {FORMAT}")
+    need(grid.even(o) is o, f"{name}: sprites finer than the dot of the picture, run python3 tools/grid.py {name.split()[0]}")
     need(5 <= o.get("fps", 0) <= 60, f"{name}: fps has to be 5 to 60")
     need(0 <= o.get("clock", .5) <= 1, f"{name}: clock has to be 0 to 1")
     g = o["ground"]
@@ -174,7 +177,7 @@ def motion(live, path):
     loop = live.o["loop"]
     fps = 10 if loop <= 24 else 8
     m = round(loop * fps)
-    frames = [live.draw(*MOTION, live.still + loop * i / m).convert("RGB") for i in range(m)]
+    frames = [live.dots(*MOTION, live.still + loop * i / m).convert("RGB") for i in range(m)]
     frames[0].save(path, "WEBP", save_all=True, append_images=frames[1:], duration=round(1000 / fps), loop=0, quality=45, method=4)
     if path.stat().st_size > 3.5 * 1024 * 1024:                  # the whole picture moves: half as many frames, still one whole loop
         frames = frames[::2]
@@ -187,12 +190,12 @@ def make(d, o, again):
     pre.mkdir(exist_ok=True)
     if o["kind"] == "live":
         src = d / "live.json"
-        jobs = {pre / "thumb.webp": (THUMB, 78), pre / "tall.webp": (TALL, 82), pre / "wide.webp": (WIDE, 82), d / "still-tall.webp": (HIFI_TALL, 92), d / "still-wide.webp": (HIFI_WIDE, 92)}
+        jobs = {pre / "thumb.webp": (THUMB, 78), pre / "tall.webp": (LIVE_TALL, 82), pre / "wide.webp": (LIVE_WIDE, 82), d / "still-tall.webp": (HIFI_TALL, 92), d / "still-wide.webp": (HIFI_WIDE, 92)}
         old = lambda p: again or not p.exists() or p.stat().st_mtime < src.stat().st_mtime
         live = Live(src)
         for p, (size, q) in jobs.items():
             if old(p):
-                save(live.draw(*size, live.still), p, q)
+                save(live.dots(*size, live.still), p, q)
         if old(pre / "motion.webp"):
             motion(live, pre / "motion.webp")
         if (d / "scenes").exists():
@@ -205,11 +208,11 @@ def make(d, o, again):
                     sheet.paste(Live(o_).draw(180, 390, 7.32).convert("RGB"), (i % 4 * 186, i // 4 * 396))
                 save(sheet, p, 80)
         for f in versions(d)[1:]:
-            for name, size, q in (("thumb", THUMB, 78), ("tall", TALL, 82)):
+            for name, size, q in (("thumb", THUMB, 78), ("tall", LIVE_TALL, 82)):
                 p = pre / f"{name}{f.stem[4:]}.webp"
                 if again or not p.exists() or p.stat().st_mtime < f.stat().st_mtime:
                     other = Live(f)
-                    save(other.draw(*size, other.still), p, q)
+                    save(other.dots(*size, other.still), p, q)
     else:
         if o["kind"] == "scene":
             day = next((x for x in o["lights"] if x["at"] == 1), o["lights"][0])

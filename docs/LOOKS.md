@@ -17,7 +17,7 @@ For the symbols of MET Norway, the first that fits: `thunder` in the name is `st
 
 Light and heavy rain share a picture for now, so say the amount in words.
 
-One dot of the finest looks is 2.5 units. A window with a shorter side of 144 pixels, or a multiple of that, gives every dot the same size. Draw at such a size and scale the picture.
+Draw them as [FORMAT.md](FORMAT.md#pixel-art-stays-pixel-art) says, with the real size of the place in pixels: small, then enlarged by a whole number, without a filter and never stretched.
 
 With Reduce motion, draw one picture, at the second that `still` names.
 

@@ -88,6 +88,19 @@ chance = (h & 0xFFFFFF) / 16777216
 
 **Limits.** 256 KB, 64 layers, sprites up to 256 × 256, and 800 moving dots in all.
 
+## Pixel art stays pixel art
+
+Every dot has the same size, a whole number of screen pixels, and everything moves from dot to dot. A file cannot promise that alone, because screens differ. So a launcher draws every live file, wallpaper or weather look, like this:
+
+1. **The dot** of a picture is the smallest `cell` among its `pixels` layers that carries a twentieth or more of all their colored pixels. A file without `pixels` layers has none and is drawn as it is.
+2. **Its size** on the screen is `k = ceil(dot × shorter side / 360 − 0.25)` pixels. Where `dot × shorter side / 360` is below 1.5, dots would be too small to see, and the picture is drawn as it is. At 1080 wide the usual dot of 5/3 is 5, at 1440 it is 7, at 720 it is 4. This shows rather a little less of the picture than more, because nothing is painted beyond it.
+3. **Draw small**: on a bitmap of `ceil(width / k)` by `ceil(height / k)`, with `1 / dot` pixels for a unit, places rounded to whole pixels, sprites without a filter and paths without soft edges. Chance (`count`) takes the size of this small window.
+4. **Enlarge** by exactly `k`, without a filter, from the upper left corner, and cut off what stands over. Never stretch it to fit.
+
+`Live.dots()` in [tools/smooth_live.py](../tools/smooth_live.py) does this, and the previews here are made with it.
+
+What the files do for it: nothing in a picture is finer than its dot. `tools/kit.py` sees to that whenever it saves, `tools/grid.py` for files that are there already, and `tools/build.py` refuses the rest. For new pixel art take a `cell` of 3 (large dots, as in Pocket Post) or 5/3 (fine ones), use one `cell` for everything, and move with `step` by whole dots.
+
 ## Loops
 
 Every live wallpaper in this repository is a perfect loop. `loop` is 4 to 60 seconds, and after that the picture is the same again, with nothing to see at the seam.
