@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><title>Icons: a new direction</title><style>
+*{box-sizing:border-box}body{margin:0;font:500 17px/1.4 Inter,system-ui,sans-serif;background:#EEF1F7;color:#12162A}
+section{padding:44px 60px}h1{font-size:34px;margin:0 0 4px}p{margin:0 0 26px;opacity:.7}
+.big{display:grid;grid-template-columns:repeat(5,1fr);gap:30px 46px;max-width:1080px;margin:auto}.big div{text-align:center;font-size:15px}.big svg{width:128px;display:block;margin:0 auto 6px;overflow:visible}
+svg{overflow:visible}.up{filter:drop-shadow(0 2.5px 2.5px rgba(16,18,48,.30))}.loose{filter:drop-shadow(0 7px 9px color-mix(in srgb,var(--glow) 38%,transparent))}.night,.gloss{filter:drop-shadow(0 4px 6px rgba(0,0,0,.28))}
+.homes{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;padding:30px}.home{position:relative;aspect-ratio:9/19;border-radius:34px;background-size:cover;background-position:center;overflow:hidden;color:#fff;text-align:center;box-shadow:0 12px 30px #0003}
+.home b{position:absolute;top:8%;width:100%;left:0;font-size:78px;font-weight:600;letter-spacing:-2px;text-shadow:0 2px 12px #0004}.grid{position:absolute;left:5%;right:5%;bottom:3%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 6px;font-size:12px}.grid svg{width:100%;max-width:60px;display:block;margin:0 auto}.grid span{text-shadow:0 1px 3px #000A}</style>
+<section id="sheet"><div class="big" id="big"></div></section><div class="homes" id="homes"></div>
+<script src="icons.js"></script><script>
+const N=Object.keys(ICONS);big.innerHTML=N.map(n=>`<div>${icon(n,'loose')}${n}</div>`).join('');
+const H=[['../wallpapers/quiet-arches/tall-1','loose'],['../wallpapers/cobalt-room/tall-3','night'],['../wallpapers/rose-marble/tall-1','gloss'],['../wallpapers/emerald-lounge/tall-3','tone',['#FFF3D6','#F3CC7A','#C98F35','#7A4F1C','#0B2A20']]];
+homes.innerHTML=H.map(([w,l,t])=>`<div class="home" style="background-image:url(${w}.webp)"><b>10:24</b><div class="grid">${N.map(n=>`<div>${icon(n,l,t)}<span>${n}</span></div>`).join('')}</div></div>`).join('')</script>
