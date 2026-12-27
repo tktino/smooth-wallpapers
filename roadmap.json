@@ -77,8 +77,13 @@
     },
     {
      "t": "A page for wallpapers",
-     "s": "now",
+     "s": "done",
      "who": "amd"
+    },
+    {
+     "t": "60 icon signs, also as pixels",
+     "s": "done",
+     "who": "nvidia"
     },
     {
      "t": "The first 24 icon sets",
@@ -86,13 +91,8 @@
      "who": "nvidia"
     },
     {
-     "t": "60 icon signs, also as pixels",
-     "s": "now",
-     "who": "nvidia"
-    },
-    {
      "t": "Six modern rooms",
-     "s": "next",
+     "s": "now",
      "who": "nvidia"
     },
     {
@@ -128,7 +128,7 @@
      "who": "chrome"
     },
     {
-     "t": "The last three forms",
+     "t": "The last form",
      "s": "now",
      "who": "chrome"
     },
