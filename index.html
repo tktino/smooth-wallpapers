@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Prism workshop</title>
+<style>
+:root{--ground:#e9ecf5;--card:#fff;--ink:#101629;--soft:#525b77;--line:#d3d9ea;--on:#1a7a4c;--wait:#8a5a00;--off:#6a7189}
+@media(prefers-color-scheme:dark){:root{--ground:#070c1e;--card:#121933;--ink:#f1f4ff;--soft:#a9b3d2;--line:#26304f;--on:#6fe0a4;--wait:#ffc765;--off:#8b95b5}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1120px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:34px;line-height:1.15;margin:0;letter-spacing:-.02em}
+h2{font-size:20px;line-height:1.3;margin:0}
+.lead{color:var(--soft);margin:8px 0 32px}
+.all{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;align-items:start}
+.one{background:var(--card);border-radius:24px;padding:20px}
+.head{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.is{font-size:14px;font-weight:600;white-space:nowrap}.is.on{color:var(--on)}.is.wait{color:var(--wait)}.is.off{color:var(--off)}
+.job{margin:4px 0 0}
+.bar{height:8px;border-radius:4px;background:var(--line);margin:14px 0 6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--on);border-radius:4px}
+.small{font-size:14px;color:var(--soft);margin:0}
+.one img{display:block;width:100%;height:auto;border-radius:16px;margin-top:14px;background:var(--line)}
+ol{list-style:none;margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--line);font-size:14px}
+li{display:grid;grid-template-columns:1fr auto;gap:12px;padding:3px 0}li time{color:var(--soft);white-space:nowrap}
+</style>
+</head>
+<body>
+<main>
+<h1>Prism workshop</h1>
+<p class="lead" id="lead" role="status">Asking the machines what they are doing.</p>
+<div class="all" id="all"></div>
+</main>
+<script>
+const here=/^(localhost|127\.)/.test(location.hostname)||location.protocol==='file:'?'':'https://raw.githubusercontent.com/tktino/smooth-wallpapers/status/';
+const get=async p=>{const r=await fetch(here+p+'?'+Math.floor(Date.now()/6e4));if(!r.ok)throw Error(r.status);return r.json()};
+const ago=t=>{const m=Math.round((Date.now()-new Date(t))/6e4);return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'};
+const el=(n,c,t)=>{const e=document.createElement(n);if(c)e.className=c;if(t!=null)e.textContent=t;return e};
+function card(o){
+  const old=Date.now()-new Date(o.at)>45*6e4,a=el('section','one'),h=el('div','head');
+  const [cls,say]=o.state==='waiting'?['wait','Waiting']:o.state==='done'?['off','Finished']:old?['off','Quiet since '+ago(o.at).replace(' ago','')]:['on','Working'];
+  h.append(el('h2','',o.name),el('span','is '+cls,say));a.append(h,el('p','job',o.job));
+  if(o.of){const b=el('div','bar'),i=el('i');i.style.width=Math.min(100,100*o.count/o.of)+'%';b.append(i);a.append(b,el('p','small',o.count+' of '+o.of+' done'))}
+  if(o.picture){const i=el('img');i.src=here+o.picture;i.alt=o.pictureSays||'Newest picture';i.loading='lazy';a.append(i);if(o.pictureSays)a.append(el('p','small',o.pictureSays))}
+  if(o.log&&o.log.length){const l=el('ol');for(const s of o.log.slice(0,6)){const q=el('li'),t=el('time','',ago(s.at));t.dateTime=s.at;q.append(el('span','',s.what),t);l.append(q)}a.append(l)}
+  return a}
+async function show(){
+  try{
+    const who=await get('state/index.json'),l=(await Promise.all(who.map(w=>get('state/'+w+'.json').catch(()=>null)))).filter(Boolean);
+    document.getElementById('all').replaceChildren(...l.map(card));
+    const n=l.filter(o=>o.state==='working'&&Date.now()-new Date(o.at)<45*6e4).length;
+    document.getElementById('lead').textContent=(n===0?'Nobody is working right now.':n===1?'One is working right now.':n+' are working right now.')+' This page looks again every minute. News can take up to five minutes to arrive.';
+  }catch(e){document.getElementById('lead').textContent='The news cannot be read right now. This page tries again in a minute.'}}
+show();setInterval(show,6e4);
+</script>
+</body>
+</html>
