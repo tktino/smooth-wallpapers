@@ -63,7 +63,7 @@ def numbers(o, name, i):
         u[19:29] = [win["kind"], win["at"] * (np.sign(s[0]) if ax == 0 else 1), *c, *win["size"], *win.get("bars", (1, 1)), win.get("arch", 0), win.get("leaves", 0)]
     u[30:33] = [c * k for c, k in zip(l["room"], o.get("air", (1, 1, 1)))]
     u[33:36], u[36:39], u[39] = [-.75 * (-1 if i == 2 else 1), .45, .75], [c * l["much"] for c in l["box"]], .55
-    lamps = o.get("lamp", ((-1.25, 2.0, 2.7), .2, (1.0, .70, .42)))
+    lamps = l["lamps"] if "lamps" in l else o.get("lamp", ((-1.25, 2.0, 2.7), .2, (1.0, .70, .42)))
     for k, (at, r, col) in enumerate([lamps] if lamps and not isinstance(lamps[0][0], tuple) else lamps or []):
         u[40 + 7 * k:47 + 7 * k] = [*at, r, *[c * l["lamp"] * o.get("bright", 1) for c in col]]
     return [float(v) for v in u]
@@ -106,6 +106,34 @@ def develop(a, i, gain=1.0):
     d = curve(a * b)                                              # lets it go toward white
     k = np.clip(l / 2.4, 0, 1)
     return np.clip(c * (1 - .35 - .5 * k) + d * (.35 + .5 * k), 0, 1)
+
+
+CLOCK = {"tall": (.05, .27), "wide": (.05, .27)}
+
+
+def calm_top(a, front, name):
+    """White has to be read on the upper third, 3 to 1. Where a wall is too light for it, it gets darker toward the ceiling, as if the light fell lower.
+    a is what develop gives; what stands before the clock keeps its light."""
+    h, w = a.shape[:2]
+    y0, y1 = (round(h * v) for v in CLOCK[name])
+    lum = (a * [.2126, .7152, .0722]).sum(-1)
+    part = lum[y0:y1, int(w * .15):int(w * .85)]
+    free = front[y0:y1, int(w * .15):int(w * .85)] < .05
+    if free.mean() < .05:
+        return a
+    top = np.percentile(part[free], 95)                           # develop's light, before the 1 / 2.2 of the screen
+    s = min(1.0, (1.05 / 3.1 - .05) / max(top, 1e-4))
+    if s >= 1:
+        return a
+    y = np.clip((np.arange(h) / h - CLOCK[name][1]) / .22, 0, 1)
+    k = s + (1 - s) * y * y * (3 - 2 * y)
+    d = ((1 - k[:, None]) * (1 - front))[..., None].astype(F)
+    # Sunlight that went white would turn gray when it gets darker. In the shade a wall has the color of the wall.
+    shade = part[free] <= np.percentile(part[free], 50)
+    wall = a[y0:y1, int(w * .15):int(w * .85)][free][shade].mean(0)
+    wall = wall / (wall @ [.2126, .7152, .0722])
+    q = np.clip(d * 1.7, 0, 1)
+    return (a * (1 - q) + lum[..., None] * wall * q).astype(F) * (1 - d)
 
 
 # ---- What icons and widgets are made of
@@ -209,7 +237,7 @@ def look(ident, out):
     sheet, said = Image.new("RGB", (2220, 2340), "#808488"), []
     want = [("tall", 1, .7, 48), ("tall", 3, .7, 48)]
     for q, ((n, i, *_), (a, k, z)) in enumerate(zip(want, shoot(ident, want))):
-        im = Image.fromarray((develop(a, i, ROOMS[ident].get("gain", 1)) ** (1 / 2.2) * 255).astype(np.uint8)).resize(SCENE["tall"], Image.LANCZOS)
+        im = Image.fromarray((calm_top(develop(a, i, ROOMS[ident].get("gain", 1)), k, n) ** (1 / 2.2) * 255).astype(np.uint8)).resize(SCENE["tall"], Image.LANCZOS)
         im.save(to / f"tall-{i}.png")
         fr = im.convert("RGBA")
         k = k.copy()
@@ -225,18 +253,18 @@ def look(ident, out):
     print(ident, "fine" if not said else said, flush=True)
 
 
-def make(ident, spp=64):
+def make(ident, spp=1024):
     """Everything there is of one room: its wallpaper in four lights, tall and wide, and its theme."""
     from render import save, save_depth, save_front
     d, to = DRESSES[ident], ROOT / "wallpapers" / ident
     to.mkdir(parents=True, exist_ok=True)
     peak = {}
     for name in ("tall", "wide"):
-        size, want = SCENE[name], [(name, i, 1.0, spp * (2 if ident in ("oxblood", "butter-check", "plum-theater", "burl-and-black") else 1)) for i in range(4)]
+        size, want = SCENE[name], [(name, i, 1.0, spp * (2 if spp < 1024 and ident in ("oxblood", "butter-check", "plum-theater", "burl-and-black") else 1)) for i in range(4)]
         shots = shoot(ident, want)
         peak[name] = peak_of(shots[1][1])
         for (_, i, *_), (a, front, far) in zip(want, shots):
-            a = develop(a, i, ROOMS[ident].get("gain", 1)) ** (1 / 2.2)
+            a = calm_top(develop(a, i, ROOMS[ident].get("gain", 1)), front, name) ** (1 / 2.2)
             save(a, to / f"{name}-{i}.webp", size, 90)
             save_front(a, front, to / f"front-{name}-{i}.webp", size, peak[name])
             if i == 1:                                            # near is light, far is dark
@@ -251,6 +279,33 @@ def make(ident, spp=64):
     print(ident, "made", o["peak"], flush=True)
 
 
+def redo(ident):
+    """The pictures once more from light that is worked out already."""
+    from render import save, save_front
+    to = ROOT / "wallpapers" / ident
+    peak = {k: v[1] for k, v in json.loads((to / "wallpaper.json").read_text())["peak"].items()}
+    for name in ("tall", "wide"):
+        w, h = SCENE[name]
+        for i in range(4):
+            a = np.fromfile(KEEP / ident / f"{name}-{i}.raw", F).reshape(h, w, 4)
+            front = np.clip(a[..., 3], 0, 1)
+            a = calm_top(develop(a[..., :3], i, ROOMS[ident].get("gain", 1)), front, name) ** (1 / 2.2)
+            save(a, to / f"{name}-{i}.webp", SCENE[name], 90)
+            save_front(a, front, to / f"front-{name}-{i}.webp", SCENE[name], peak[name])
+
+
+def again(ident, lights, spp=1024):
+    """Only some lights of a room that is there already."""
+    from render import save, save_front
+    to = ROOT / "wallpapers" / ident
+    peak = {k: v[1] for k, v in json.loads((to / "wallpaper.json").read_text())["peak"].items()}
+    for name in ("tall", "wide"):
+        for i, (a, front, _) in zip(lights, shoot(ident, [(name, i, 1.0, spp) for i in lights])):
+            a = calm_top(develop(a, i, ROOMS[ident].get("gain", 1)), front, name) ** (1 / 2.2)
+            save(a, to / f"{name}-{i}.webp", SCENE[name], 90)
+            save_front(a, front, to / f"front-{name}-{i}.webp", SCENE[name], peak[name])
+
+
 if __name__ == "__main__":
     l = sys.argv[1:]
     if l and l[0] == "--look":
@@ -258,6 +313,12 @@ if __name__ == "__main__":
         out.mkdir(parents=True, exist_ok=True)
         for ident in l[2:] or list(ROOMS):
             look(ident, out)
+    elif l and l[0] == "--again":                                 # --again 3 cobalt-room emerald-lounge
+        for ident in l[2:]:
+            again(ident, [int(c) for c in l[1]])
+    elif l and l[0] == "--redo":
+        for ident in l[1:]:
+            redo(ident)
     elif l and l[0] == "--make":
         for ident in l[1:] or list(ROOMS):
             make(ident)

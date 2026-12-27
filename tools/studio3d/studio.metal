@@ -54,6 +54,12 @@ static Look travertine(float3 p, float3 base) { Look m; float l = fbm(float3(p.x
 static Look burl(float3 p, float3 a, float3 b) { Look m; float3 q = p * 2.2 + .9 * float3(fbm(p * 2.4), fbm(p * 2.4 + 5), fbm(p * 2.4 + 11)); float r = length(fract(q * .9) - .5) * 7 + 5 * fbm(q * 2.0); float g = .5 + .5 * sin(r * 6.0); g = g * .55 + .45 * (.5 + .5 * fbm(q * 9, 3) * 2);
     float eye = smoothstep(.23, .1, cells(q * 3).x); m.col = mix(a, b, clamp(g, 0.0, 1.0)) * (1 - .55 * eye) * (1 + .4 * fbm(p * 1.3)); m.coat = 1; m.coatrough = .05; return m; }
 static Look wood(float3 p, float3 a, float3 b) { Look m; float g = fbm(float3(p.x * 1.2, p.y * 14 + 1.5 * noise(p * .9), p.z * 14)); float f = noise(float3(p.x * 6, p.y * 160, p.z * 160)); m.col = mix(a, b, clamp(.5 + .9 * g, 0.0, 1.0)) * (1 + .10 * f); m.rough = .5; m.coat = .5; m.coatrough = .25; return m; }
+// A floor of boards that run toward the eye: each its own piece of wood, with short fine grain and an end
+static Look boards(float3 p, float3 a, float3 b, float w = .15) { Look m; float i = floor(p.x / w), k = fract(sin(i * 12.9898 + 4.1) * 43758.5453); float z = p.z / 1.25 + k * 7, j = floor(z), v = fract(sin((i * 7.13 + j * 3.71) * 12.9898) * 43758.5453);
+    float x = p.x - (i + .5) * w; float3 q = float3(x + v * 9, p.z + v * 31, v * 17); float wave = noise(float3(q.x * 9, q.y * 1.9, q.z));
+    float g = fbm(float3(q.x * 26 + 1.7 * wave, q.y * 2.6, q.z)), f = noise(float3(q.x * 210, q.y * 17, q.z)), pore = smoothstep(.35, .75, noise(float3(q.x * 330, q.y * 30, q.z + 5)));
+    m.col = mix(a, b, clamp(.36 + .34 * v + .62 * g, 0.0, 1.0)) * (1 + .07 * f) * (1 - .16 * pore);
+    float s = min(.5 * w - abs(x), 1.25 * min(z - j, 1 - z + j)); m.col *= 1 - .55 * smoothstep(.0022, .0006, s); m.rough = .5; m.coat = .5; m.coatrough = .22; return m; }
 static Look velvet(float3 p, float3 c, float s = 1.0) { Look m; float n = fbm(p * 3.0) * .5 + .5; m.col = c * (.55 + .5 * n); m.sheen = (c * 1.7 + .05) * s; m.rough = 1; m.bs = 9; m.bh = .010; return m; }
 static Look paint(float3 p, float3 c) { Look m; m.col = c * (1 + .05 * fbm(p * 1.7)); m.rough = .9; m.coat = .30; m.coatrough = .45; m.bs = 30; m.bh = .0007; return m; }
 static Look plaster(float3 p, float3 c, float s = 1) { Look m; m.col = c * (1 + .13 * s * fbm(p * 1.4) + .05 * s * fbm(p * 9)); m.rough = 1; m.bs = 3.2; m.bh = .010 * s; return m; }

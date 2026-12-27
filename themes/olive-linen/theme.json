@@ -1,0 +1,63 @@
+{
+  "id": "olive-linen",
+  "name": "Olive and Linen",
+  "kind": "room",
+  "about": "Pleats, reeded oak, and a green that stays calm.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "wallpaper": "olive-linen",
+  "shape": "Soft",
+  "font": "Lora",
+  "corner": 24,
+  "day": {
+    "ink": "#33340F",
+    "panel": "#F5EFDD",
+    "accent": "#96481A",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp",
+      "day/plate-4.webp",
+      "day/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFF6E0",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 17
+    }
+  },
+  "night": {
+    "ink": "#F7EFD8",
+    "panel": "#2E3014",
+    "accent": "#EDB25E",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp",
+      "night/plate-4.webp",
+      "night/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FBEBCB",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 17
+    }
+  }
+}
