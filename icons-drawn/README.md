@@ -46,8 +46,8 @@ One picture serves every ground: enamel has a dark edge around its gold, paper a
 - **A little town** (`town.js`, `town.webp`, `town-48.webp`): every app is a building of its own, seen from above. What stands on the roof says which app it is; some are the thing itself (calendar, files, radio, books, coffee, lighthouse). One thin dark edge.
 - **Watercolor and ink** (`wash.js`, `watercolor.webp`, `watercolor-48.webp`): washes that run lighter and darker, and an ink line, on paper cut out closely around the thing.
 
-`all.html?f=town` (or `wash`, with `&s=1` for 48 pixels) shows them. They are drawings only, not yet pictures for the app, and not on `main`.
+`all.html?f=town` (or `wash`, with `&s=1` for 48 pixels) shows them. `pictures.sh town wash` makes the pictures for the app; they are on the branch `icons-town-watercolor`, not on `main`.
 
-**Checked:** the outline of all 120 stands out 3 to 1 on 60 percent or more, on plain light, middle and dark (`check4.html`); none is cut off at the edge of its picture (`check5.html`). Not checked: busy wallpapers, a phone.
+**Checked:** the outline of all 120 stands out 3 to 1 on 60 percent or more, on plain light, middle and dark (`check4.html`); none is cut off at the edge of its picture (`check5.html`). On five busy wallpapers, day and night: `busy.py`, `busy-town.webp`, `busy-wash.webp`. Not checked: a phone.
 
 `two.webp` shows the first eight of each, before they were changed.
