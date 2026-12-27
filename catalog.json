@@ -1070,6 +1070,212 @@
    }
   },
   {
+   "id": "tile-street",
+   "name": "Tile Street",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A house front in Lisbon, glazed against rain and sun, and washed by both.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "portugal",
+    "lisbon",
+    "azulejo",
+    "tiles",
+    "house",
+    "street",
+    "windows",
+    "balcony",
+    "blue",
+    "craft",
+    "city",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#E7E6DC",
+    "#6A9CD4",
+    "#A9A6A3",
+    "#4F5B64"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/tile-street/preview/thumb.webp",
+     "bytes": 22100,
+     "sha256": "797b65f2c548b96a90fb7d5e32e680f14a1a3ce2de68824a6fab482f944a0b8f",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/tile-street/preview/tall.webp",
+     "bytes": 122892,
+     "sha256": "3f54b661bfb9c7e02eb6d253a6bd3ee42d1509b6577d0f2dbe75c8de92c5feb0",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/tile-street/preview/wide.webp",
+     "bytes": 79868,
+     "sha256": "98efba5f55a32e647f83cb15207cae8e33438f3293a3fe9c09ecdf4a065af592",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/tile-street/tall-0.webp",
+      "bytes": 330828,
+      "sha256": "ece0a583eff3df9d6e47e4d7d0530c54c214c1ee63c9ba64e361c08ac8705286",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/tile-street/wide-0.webp",
+      "bytes": 274930,
+      "sha256": "fda9bdcc116bc563c82eb78187e75b7b46b1f679ed4d347136d7e465c9d423ae",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/tile-street/front-tall-0.webp",
+      "bytes": 171052,
+      "sha256": "6311c03722b1192f050d2a7f5976205603a6006f5b38eaff6854dedfabafa430",
+      "w": 1082,
+      "h": 1270
+     },
+     "frontWide": {
+      "path": "wallpapers/tile-street/front-wide-0.webp",
+      "bytes": 169692,
+      "sha256": "dc3c389fb1a6a8a643b7a07f8539188ce6e9eafb7fad0e979d68c3eb34b93dfd",
+      "w": 2200,
+      "h": 755
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/tile-street/tall-1.webp",
+      "bytes": 344484,
+      "sha256": "bfedeb1c55522b0ebedc6b47f52dd32a3a02d4aae6a22ec023fea427171b71cb",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/tile-street/wide-1.webp",
+      "bytes": 282198,
+      "sha256": "41eb515fad0c34331dea9556a41f3f1c33271aa78badc29933297780d975db5d",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/tile-street/front-tall-1.webp",
+      "bytes": 174890,
+      "sha256": "01fd84922a6095a8a794c7cbffcb253e33e567e4063a784231125345ea6e93b9",
+      "w": 1082,
+      "h": 1270
+     },
+     "frontWide": {
+      "path": "wallpapers/tile-street/front-wide-1.webp",
+      "bytes": 172490,
+      "sha256": "e43e44102a5e458901898fb97bfd4b4a3f033803778a59f4ba29a092b5db254f",
+      "w": 2200,
+      "h": 755
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/tile-street/tall-2.webp",
+      "bytes": 328588,
+      "sha256": "748ec6a184a6df8ffae13ff63e0984153a5b03a16c25e92902c3eb11089b87bd",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/tile-street/wide-2.webp",
+      "bytes": 267950,
+      "sha256": "c8f137c757c6ca2d3931b6e8844700a9fcc50bb9b6243eff53c0248927714f70",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/tile-street/front-tall-2.webp",
+      "bytes": 171088,
+      "sha256": "18dbb7529f6d86a299689400a154da6a7dce1342ddfc4f7ca81682daaeed4f19",
+      "w": 1082,
+      "h": 1270
+     },
+     "frontWide": {
+      "path": "wallpapers/tile-street/front-wide-2.webp",
+      "bytes": 168886,
+      "sha256": "0d587981e96715a1d3c2f49bc112ef4c748fc08cc8e46c006a0127df232aae43",
+      "w": 2200,
+      "h": 755
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/tile-street/tall-3.webp",
+      "bytes": 212008,
+      "sha256": "8378857f7d09c79bf15d254f8f2021b93af8c3e4212fe409880df69ac814e03e",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/tile-street/wide-3.webp",
+      "bytes": 183532,
+      "sha256": "fb922c038e6ed1a01a798b383674e457dd1389d2dbeec65c7574e0761851248a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/tile-street/front-tall-3.webp",
+      "bytes": 99078,
+      "sha256": "e2809fd49e2fba7761003220ab2857d04596f97ecb56b7538b283b2df58eccf6",
+      "w": 1082,
+      "h": 1270
+     },
+     "frontWide": {
+      "path": "wallpapers/tile-street/front-wide-3.webp",
+      "bytes": 107250,
+      "sha256": "0f929f18580387433961364f451cdde1bb3569d108a1869c48c40193dbe70d80",
+      "w": 2200,
+      "h": 755
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/tile-street/depth-tall.webp",
+     "bytes": 2678,
+     "sha256": "2ae7f6626810d85e772448a4aa24302523533c4d13f3c1b5585efb21c000aa78",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/tile-street/depth-wide.webp",
+     "bytes": 5752,
+     "sha256": "7d7452b30d9c828a62700db24c143923a40fe56c7aee4994baa255b29a85e51d",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2924
+    ],
+    "wide": [
+     0.5,
+     0.2894
+    ]
+   }
+  },
+  {
    "id": "bath-day",
    "name": "Bath Day",
    "kind": "live",

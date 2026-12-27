@@ -235,6 +235,237 @@
    }
   },
   {
+   "id": "tile-street",
+   "name": "Tile Street",
+   "place": "Lisbon, Portugal",
+   "craft": "Azulejo, glazed tiles for house fronts",
+   "about": "A whole city that decided to wear its best plates outside.",
+   "story": [
+    "Portugal has lived with tiles for more than five centuries, first inside churches, then in palaces and homes.",
+    "In the middle of the 19th century they stepped outside. Pattern tiles cost less by then, and soon they covered thousands of house fronts.",
+    "The color was brushed on through a cut sheet of metal. Four tiles or more make one picture, and it goes on from there."
+   ],
+   "sources": [
+    {
+     "name": "Cristina Carvalho, Publicity tile panels in Portugal, ARTis ON 8, University of Lisbon",
+     "url": "https://artis-on.letras.ulisboa.pt/index.php/aio/article/download/179/167/171"
+    },
+    {
+     "name": "Visit Lisboa, the azulejo route",
+     "url": "https://www.visitlisboa.com/en/lisbon-stories/18-rota-do-azulejo"
+    },
+    {
+     "name": "Wikipedia, Azulejo (Portuguese)",
+     "url": "https://pt.wikipedia.org/wiki/Azulejo"
+    }
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "tile-street",
+   "shape": "Square",
+   "font": "Lora",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/tile-street/preview/day.webp",
+     "bytes": 127506,
+     "sha256": "24ea6585573386dd11757b0fca208ce0483c784ee2d0f80c2cba852be397d540",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/tile-street/preview/night.webp",
+     "bytes": 101912,
+     "sha256": "fc7f6e36e0fdc5d05876ba8cfdfa8122e4e5e55909f60891c0e5bf20cc1652d6",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/tile-street/day/border.webp",
+     "bytes": 24478,
+     "sha256": "c3e1111733b0a498619eb76ebce6fc048d4e882c2bf9d349d6d23a7724bd522b",
+     "w": 402,
+     "h": 402
+    },
+    "day/plate-0.webp": {
+     "path": "themes/tile-street/day/plate-0.webp",
+     "bytes": 22840,
+     "sha256": "533b94fab518e2fc1cc7f8e52a4200e760d840a073986951712376f7234effcc",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/tile-street/day/plate-1.webp",
+     "bytes": 16638,
+     "sha256": "cbfcbbf5664c539c65bcaa43ee0b1c8a0157f04d0ce3aa782ec81f7a218134fe",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/tile-street/day/plate-2.webp",
+     "bytes": 10912,
+     "sha256": "0fdf08cbe0c110cd786c1bf00fefb54d093c43147e7d5eb73ef295d07ab15ab3",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/tile-street/day/plate-3.webp",
+     "bytes": 16578,
+     "sha256": "418d23d287e9edb6778f6310e21cfe3e0eb15e87684276a6d58e32e39476b94d",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/tile-street/day/plate-4.webp",
+     "bytes": 20120,
+     "sha256": "a23fa90b1626cd4d2fee5ade2841f0d7de23e3967d1d928844908e52aad641ee",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/tile-street/day/plate-5.webp",
+     "bytes": 22704,
+     "sha256": "5757ad092a68ba88118aa8d1b3e5d23f2ba3f599bed2e69670cb4d55ae559e74",
+     "w": 432,
+     "h": 432
+    },
+    "day/sign.webp": {
+     "path": "themes/tile-street/day/sign.webp",
+     "bytes": 2882,
+     "sha256": "84c99d6dd6cf5a4d538023cb12145e6d7cca68bfc2c29173bdd47f415d3328a9",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/tile-street/day/tile.webp",
+     "bytes": 3794,
+     "sha256": "e4a87ce1bb7d95e10ac59991567c93929f18233e1a0a7aa67c40a50a125e0f45",
+     "w": 512,
+     "h": 512
+    },
+    "night/border.webp": {
+     "path": "themes/tile-street/night/border.webp",
+     "bytes": 25050,
+     "sha256": "824acb65578c6578108d82a5dbf8510d8ae36f5dca802c4eeb70d101024e1f2a",
+     "w": 402,
+     "h": 402
+    },
+    "night/plate-0.webp": {
+     "path": "themes/tile-street/night/plate-0.webp",
+     "bytes": 24434,
+     "sha256": "a4498511d8245b1adec27ef3d3667927d48cb7569ea2a39bec6e65f195cac793",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/tile-street/night/plate-1.webp",
+     "bytes": 13390,
+     "sha256": "dfcf8d880d981b090c830172a78f0e2b9f865c8ce35996eb9a448c8a8f0c4985",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/tile-street/night/plate-2.webp",
+     "bytes": 11842,
+     "sha256": "a0adc6839bac987f83440fa4ca23fab8703545760323b72ec79b5605d6d76556",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/tile-street/night/plate-3.webp",
+     "bytes": 17686,
+     "sha256": "402dec794cbec3e436edf9d4bd27c144c0fcf2838cbd9ce86a5e75998981204b",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/tile-street/night/plate-4.webp",
+     "bytes": 20630,
+     "sha256": "850590292fdb96f620504e0732e62a49381f48aefd58b0b57a0d2d5a36c5e99a",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/tile-street/night/plate-5.webp",
+     "bytes": 24610,
+     "sha256": "6ac147e1bdccdea6a63a33a4986f2bfa7a8951b646a2ce83ccc9ca6ad56099af",
+     "w": 432,
+     "h": 432
+    },
+    "night/sign.webp": {
+     "path": "themes/tile-street/night/sign.webp",
+     "bytes": 5868,
+     "sha256": "78ef1ca4d6ba0e493fc5183abe323862abd722b8d71e875db8e79868722a23f2",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/tile-street/night/tile.webp",
+     "bytes": 1346,
+     "sha256": "ea7af8ead9f742004d061634386bc5261255b56aa9615cc1a9243666580446d6",
+     "w": 512,
+     "h": 512
+    }
+   },
+   "bytes": 285802,
+   "day": {
+    "ink": "#15284F",
+    "panel": "#F3F3EC",
+    "accent": "#A65A12",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#1E3F92",
+     "image": "day/sign.webp",
+     "edge": 0.25
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 21
+    }
+   },
+   "night": {
+    "ink": "#F4F2E6",
+    "panel": "#152F6B",
+    "accent": "#F0BC58",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#F4F2E6",
+     "image": "night/sign.webp",
+     "edge": 0.25,
+     "shadow": 0.4,
+     "dark": "#040A1C"
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 21
+    }
+   }
+  },
+  {
    "id": "white-thread",
    "name": "White Thread",
    "place": "Tsugaru, Japan",

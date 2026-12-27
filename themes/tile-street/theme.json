@@ -1,0 +1,85 @@
+{
+  "id": "tile-street",
+  "name": "Tile Street",
+  "place": "Lisbon, Portugal",
+  "craft": "Azulejo, glazed tiles for house fronts",
+  "about": "A whole city that decided to wear its best plates outside.",
+  "story": [
+    "Portugal has lived with tiles for more than five centuries, first inside churches, then in palaces and homes.",
+    "In the middle of the 19th century they stepped outside. Pattern tiles cost less by then, and soon they covered thousands of house fronts.",
+    "The color was brushed on through a cut sheet of metal. Four tiles or more make one picture, and it goes on from there."
+  ],
+  "sources": [
+    {
+      "name": "Cristina Carvalho, Publicity tile panels in Portugal, ARTis ON 8, University of Lisbon",
+      "url": "https://artis-on.letras.ulisboa.pt/index.php/aio/article/download/179/167/171"
+    },
+    {
+      "name": "Visit Lisboa, the azulejo route",
+      "url": "https://www.visitlisboa.com/en/lisbon-stories/18-rota-do-azulejo"
+    },
+    {
+      "name": "Wikipedia, Azulejo (Portuguese)",
+      "url": "https://pt.wikipedia.org/wiki/Azulejo"
+    }
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "wallpaper": "tile-street",
+  "shape": "Square",
+  "font": "Lora",
+  "corner": 24,
+  "day": {
+    "ink": "#15284F",
+    "panel": "#F3F3EC",
+    "accent": "#A65A12",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp",
+      "day/plate-4.webp",
+      "day/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#1E3F92",
+      "image": "day/sign.webp",
+      "edge": 0.25
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 21
+    }
+  },
+  "night": {
+    "ink": "#F4F2E6",
+    "panel": "#152F6B",
+    "accent": "#F0BC58",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp",
+      "night/plate-4.webp",
+      "night/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#F4F2E6",
+      "image": "night/sign.webp",
+      "edge": 0.25,
+      "shadow": 0.4,
+      "dark": "#040A1C"
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 21
+    }
+  }
+}
