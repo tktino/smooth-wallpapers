@@ -61,11 +61,6 @@
    "state": "now",
    "items": [
     {
-     "t": "20 ways to draw an icon",
-     "s": "done",
-     "who": "amd"
-    },
-    {
      "t": "Set a whole theme, and keep single icons different",
      "s": "done",
      "who": "amd"
@@ -81,14 +76,9 @@
      "who": "amd"
     },
     {
-     "t": "60 icon signs, also as pixels",
-     "s": "done",
-     "who": "nvidia"
-    },
-    {
-     "t": "The first 24 icon sets",
+     "t": "New icons: every app a colorful object of its own",
      "s": "now",
-     "who": "nvidia"
+     "who": "themes"
     },
     {
      "t": "Six modern rooms",
@@ -148,7 +138,7 @@
    "state": "later",
    "items": [
     {
-     "t": "Icon sets, 25 at a time, up to 200",
+     "t": "More icon families, each drawn in its own way",
      "s": "next"
     },
     {
