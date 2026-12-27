@@ -21,6 +21,8 @@ flashlight compass scanner passwords security assistant search downloads cloud h
 MUST = {"id", "name", "about", "tags", "colors", "by", "license", "added", "day", "night"}
 GROUNDS = {"light": (247, 247, 245), "middle": (122, 122, 122), "dark": (10, 13, 22)}
 LEAST, CLEAR = 3.0, 60          # at least 3 to 1, along at least 60 percent of the outline
+SOFT_MIDDLE = 2.0               # a soft edge cannot reach 3 to 1 on middle gray, where even black has only 4.5: 2 to 1 there
+NIGHT, WHITE = (7, 12, 30), (255, 255, 255)
 HEX = re.compile(r"#[0-9A-F]{6}$")
 
 
@@ -51,6 +53,38 @@ def lay(im, rgb):
     return np.asarray(w)[..., 3], np.asarray(Image.alpha_composite(g, w).convert("RGB"))
 
 
+def blur(a, r):
+    """The blur of the launcher: the mean of a square, twice."""
+    n = max(1, int(r * 1.2 + .5))
+    for _ in range(2):
+        for ax in (0, 1):
+            c = np.cumsum(np.pad(a, [(n + 1, n) if q == ax else (0, 0) for q in (0, 1)]), ax); w = 2 * n + 1
+            a = (np.take(c, range(w, c.shape[ax]), ax) - np.take(c, range(c.shape[ax] - w), ax)) / w
+    return a
+
+
+def edged(im, halo, dark):
+    """A picture with the soft edge that the launcher lays under it: light on a dark ground, dark on any other. The shadow in the picture gets none."""
+    z = blur(np.clip((np.asarray(im)[..., 3] / 255 - .6) / .3, 0, 1), halo["width"] * im.width / 108)
+    q = np.zeros((im.height, im.width, 4), np.uint8); q[..., :3] = WHITE if dark else NIGHT; q[..., 3] = np.clip(z * 2, 0, 1) * halo["solid"] * 255 + .5
+    return Image.alpha_composite(Image.fromarray(q), im)
+
+
+def seen_soft(thing, full, rgb, least):
+    """The same for a picture with a soft edge, which has no line to measure at: percent of the outline of the thing where
+    something between four rows inside and five rows outside is at least `least` to 1 from the ground."""
+    m = 12; on = np.pad(np.asarray(thing)[..., 3], m) > 153; g = Image.new("RGBA", (on.shape[1], on.shape[0]), rgb + (255,)); g.alpha_composite(full, (m, m))
+    l, b = light(np.asarray(g)[..., :3]), float(light(rgb)); far = (np.maximum(l, b) + .05) / (np.minimum(l, b) + .05) >= least
+    at = lambda q, dx, dy: np.roll(q, (-dy, -dx), (0, 1))
+    done, good, all_ = np.zeros_like(on), 0, 0
+    for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+        edge = on & ~done & ~at(on, dx, dy) & ~at(on, 3 * dx, 3 * dy); hit = np.zeros_like(on)
+        for z in range(-4, 6):
+            hit |= at(far, z * dx, z * dy)
+        all_ += edge.sum(); good += (edge & hit).sum(); done |= edge
+    return 100 * good / all_ if all_ else 0
+
+
 def look_at(job):
     """What is wrong with one drawing in one look, and its numbers."""
     d, look, name = job; d = Drawings(d); wrong, out = [], {}
@@ -71,7 +105,7 @@ def look_at(job):
 
 
 def picture_at(job):
-    path, name = job; wrong, out = [], {}
+    path, name, halo = job; wrong, out = [], {}
     try:
         with Image.open(path) as im:
             im.load(); kind, size, mode = im.format, im.size, im.mode; im = im.convert("RGBA")
@@ -85,6 +119,8 @@ def picture_at(job):
     if not .15 < (a > 128).mean() < .98 or a[[0, 0, -1, -1], [0, -1, 0, -1]].max() > 20:
         wrong.append(f"{path.name} is empty, or has no clear corners")
     small = im.resize((192, 192), Image.LANCZOS)
+    if halo:
+        return path.parent.name, name, {g: seen_soft(small, edged(small, halo, g == "dark"), rgb, SOFT_MIDDLE if g == "middle" else LEAST) for g, rgb in GROUNDS.items()}, wrong
     return path.parent.name, name, {g: seen(*lay(small, rgb)) for g, rgb in GROUNDS.items()}, wrong
 
 
@@ -102,7 +138,10 @@ def check(sets, d):
         need(1 <= len(o["colors"]) <= 7 and all(HEX.match(c) for c in o["colors"]), f"{w}: 1 to 7 colors, #RRGGBB in capitals")
         for part in ("day", "night"):
             s = o[part]
-            if not need(s.keys() in ({"look"}, {"drawn"}), f"{w}: {part} has either a look or pictures"):
+            if not need(s.keys() in ({"look"}, {"drawn"}, {"drawn", "halo"}), f"{w}: {part} has either a look or pictures, and only pictures may have a halo"):
+                continue
+            h = s.get("halo")
+            if h is not None and not need(h.keys() == {"width", "solid"} and .3 <= h["width"] <= 6 and 0 < h["solid"] <= 1 and h == o["day"].get("halo") == o["night"].get("halo"), f"{w}: a halo has a width of .3 to 6 and is solid up to 1, the same by day and at night"):
                 continue
             if "look" in s:
                 if need(s["look"] in d.looks, f"{w}: there is no look {s['look']}"):
@@ -113,10 +152,10 @@ def check(sets, d):
                 need(sum(p.stat().st_size for p in folder.glob("*.webp")) <= MOST_SET, f"{w}: more than {MOST_SET} bytes")
                 jobs += [("picture", w, j) for j in JOBS if j in files]
     need(len({o.get("id") for o in sets}) == len(sets), "two sets with one id")
-    jobs = list(dict.fromkeys(jobs))
+    jobs = list(dict.fromkeys(jobs)); soft = {o.get("id"): o.get("day", {}).get("halo") for o in sets}
     with ProcessPoolExecutor() as pool:
         a = pool.map(look_at, [(d.o, w, j) for k, w, j in jobs if k == "look"], chunksize=8)
-        b = pool.map(picture_at, [(ICONS / w / f"{j}.webp", j) for k, w, j in jobs if k == "picture"], chunksize=8)
+        b = pool.map(picture_at, [(ICONS / w / f"{j}.webp", j, soft.get(w)) for k, w, j in jobs if k == "picture"], chunksize=8)
         for w, name, out, bad in [*a, *b]:
             wrong += [f"{w}: {x}" for x in bad]
             for g, v in out.items():
@@ -130,7 +169,8 @@ def icon(o, part, job, px, d):
     s = o[part]
     if "look" in s:
         return d.icon(job, s["look"], px, part == "night")
-    return Image.open(ICONS / o["id"] / f"{job}.webp").convert("RGBA").resize((px, px), Image.LANCZOS)
+    im = Image.open(ICONS / o["id"] / f"{job}.webp").convert("RGBA").resize((px, px), Image.LANCZOS)
+    return edged(im, s["halo"], part == "night") if "halo" in s else im
 
 
 def grid(o, part, jobs, wide, px, gap, d):
@@ -147,7 +187,8 @@ FIRST = "phone messages mail camera photos maps calendar clock music weather fil
 SHEETS = {"drawn": ["drawn", "drawn-night", "drawn-color", "drawn-gold"], "enamel": ["enamel"], "cut-paper": ["cut-paper"],
           "little-town": ["little-town"], "watercolor": ["watercolor"],
           "white-thread": ["white-thread"],
-          "tile-street": ["tile-street"]}
+          "tile-street": ["tile-street"],
+          "toy-shelf": ["toy-shelf"]}
 
 
 def pictures(sets, d, again):
@@ -181,7 +222,7 @@ def listed(sets):
         drawn = "drawn" in o["day"]
         x["files"] = {f"{j}.webp": entry(folder / f"{j}.webp") for j in sorted(JOBS)} if drawn else {}
         x["bytes"] = sum(f["bytes"] for f in x["files"].values())
-        x["day"], x["night"] = ({"drawn": {j: f"{j}.webp" for j in sorted(JOBS)}} if "drawn" in o[p] else o[p] for p in ("day", "night"))
+        x["day"], x["night"] = ({**o[p], "drawn": {j: f"{j}.webp" for j in sorted(JOBS)}} if "drawn" in o[p] else o[p] for p in ("day", "night"))
         out.append(x)
     return json.dumps({"format": FORMAT, "updated": max(o["added"] for o in sets), "icons": out}, indent=1, ensure_ascii=False) + "\n"
 

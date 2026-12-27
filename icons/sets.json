@@ -259,6 +259,42 @@
    "night": {
     "drawn": "all"
    }
+  },
+  {
+   "id": "toy-shelf",
+   "name": "Toy Shelf",
+   "about": "Round things in bright colors, each with real light and a soft shadow of its own.",
+   "tags": [
+    "round",
+    "colorful",
+    "playful",
+    "light and shadow"
+   ],
+   "colors": [
+    "#2F6BE8",
+    "#FF9A2E",
+    "#FF4A66",
+    "#23B57E",
+    "#7E45D6",
+    "#FFC928"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.7
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.7
+    }
+   }
   }
  ]
 }
