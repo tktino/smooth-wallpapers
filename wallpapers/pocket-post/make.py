@@ -1,816 +1,300 @@
-"""Writes live.json: an island from a pocket game that never existed, seen from above. A badger in a raincoat stays in the middle of the screen, between the clock and the icons, and the map moves under it: once around, from the town in the north through the forest, over the bridge, to the town by the harbor, along the beach and back, with mail for everybody. Every dot is set by hand or by rule here. Run it after changing anything, then tools/moods.py and tools/build.py."""
+"""Writes live.json: a small world from a pocket game that never existed, seen from above. Socks brings the mail, Tiny comes along. Both stay in the middle of the screen, between the clock and the icons, and the map moves under them: from the town in the north through the woods, over the bridge to the town by the sea, and back. The art is in tiles.py. Run it after changing anything, then tools/moods.py and tools/build.py."""
 import math, pathlib, sys
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
+HERE = pathlib.Path(__file__).resolve().parent
+sys.path[:0] = [str(HERE.parents[1] / "tools"), str(HERE)]
+sys.dont_write_bytecode = True
 import numpy as np
 import kit
 from kit import *
-from people import lone
+import tiles as T
 
 NIGHT = kit.MOOD == "night"
-C, L, W, H = 2.25, 48, 360, 440                                  # size of a dot, seconds, dots of the world
-AT = (0.5, 0.475)                                                # where the badger stands: under the time, over the icons
-
-INK = {
- "k": "#2C2542", "K": "#4A3F63", "w": "#FFF8E8", "W": "#D9D2DC",
- "y": "#C98518", "Y": "#FFCB3D", "j": "#FFE88A",                 # raincoat
- "t": "#1F7F86", "T": "#39B3AE", "b": "#7A4A34", "B": "#A86C44", "o": "#5A3430",
- "r": "#B83A4C", "R": "#EC6A62", "p": "#F6A5A8", "P": "#FFD0C4",
- "g": "#5FB07C", "G": "#7CC98A", "h": "#93D898", "d": "#3C8A6C", "D": "#2A6A5C",
- "s": "#E8C68C", "S": "#F6DFAC", "z": "#C99C68", "c": "#A9764E", "C": "#875640", "x": "#653E38",
- "a": "#3FA7C4", "A": "#69C8D6", "e": "#A6E6E2", "E": "#E2FBF2", "q": "#2E87AE",
- "m": "#8A5AA8", "M": "#B884CC", "n": "#DDB0E4", "u": "#63407F",
- "i": "#8D93A8", "I": "#B9BFCC", "l": "#FFE07A", "v": "#3E5AA0", "V": "#6C8FD6",
-}
-GLOWS = {"l"}                                                    # windows and lamps
+C, L, Q = 2.5, 48, 16                                            # size of a dot, seconds, dots of a tile
+AT = (0.5, 0.505)                                                # where Socks stands: under the time, over the icons
 
 
-def dark(h):
-    """The same dot by moonlight."""
-    r, g, b = (int(h[i:i + 2], 16) / 255 for i in (1, 3, 5))
-    m = r * 0.3 + g * 0.55 + b * 0.15
-    return "#%02X%02X%02X" % tuple(round(255 * min(1, (v * 0.62 + m * 0.38) * k + a)) for v, k, a in zip((r, g, b), (0.43, 0.50, 0.70), (0.03, 0.04, 0.12)))
+def tone(h, k, add):
+    v = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    m = v[0] * 0.3 + v[1] * 0.55 + v[2] * 0.15
+    return "#%02X%02X%02X" % tuple(round(255 * min(1, (a * 0.75 + m * 0.25) * b + c)) for a, b, c in zip(v, k, add))
 
 
-ink = {k: (h if k in GLOWS or not NIGHT else dark(h)) for k, h in INK.items()}
-kit.OWN.update(ink.values())
-near_ink = {k: ("#%02X%02X%02X" % tuple(min(255, round(int(ink[k][i:i + 2], 16) * 0.62 + int(h[i:i + 2], 16) * 0.38)) for i in (1, 3, 5)) if NIGHT and k not in GLOWS else ink[k]) for k, h in INK.items()}
-kit.OWN.update(near_ink.values())
+LIT = set("zZ")                                                  # windows and lamps
+ink = {k: h if not NIGHT or k in LIT else tone(h, (0.36, 0.46, 0.70), (0.04, 0.05, 0.14)) for k, h in T.INK.items()}
+toy = {k: h if not NIGHT or k in LIT else tone(h, (0.68, 0.74, 0.92), (0.03, 0.04, 0.08)) for k, h in T.INK.items()}      # who moves is easier to see
+kit.OWN.update((*ink.values(), *toy.values()))
 
-
-def pic(text):
-    r = [q.strip() for q in text.strip().splitlines()]
-    w = max(map(len, r))
-    return [q.ljust(w, ".") for q in r]
-
-
-flip = lambda rows: [r[::-1] for r in rows]
-
-# ---- The badger: down, up, right; left is the mirror. Two steps each.
-FRONT = """
-....kkkkkkkk....
-..kkYYjjjjYYkk..
-.kYYjjjjjjYYYyk.
-.kYkkkkkkkkkkyk.
-kYkwwkkwwkkwwkyk
-kYkwkkkwwkkkwkyk
-kYkwkwkwwkwkwkyk
-kYkwkkkwwkkkwkyk
-.kkwwkwwwwkwwkk.
-..kkwwwkkwwwkk..
-..kYkkwwwwkkbk..
-.kYYYRRRRRRbYyk.
-.kYYYYYYYbbYYyk.
-.kwYYYYbbTTTTwk.
-.kkYYYYttTTTTkk.
-..kYYYYttttttk..
-..kyyyyyyyyyyk..
+# ---- The map. ~ water, s sand, . and , grass, f flowers, T tree, F fir, P palm, B bush, = path, # fence, U pumpkin, L lamp, H bridge
+MAP = """
+~~sTTTTTTTTTTTTTTTTs~~
+~~sTTT.........TTTTTs~
+~ssTT..........TTTTTs~
+~sTT................s~
+~sT.................s~
+~sT..=============..s~
+~sT.f...=.BLfB..=FFFs~
+~sTT,.T.=.####,F=.FFs~
+~sTTT.f.=.UUUUFF=.FFs~
+~sTFTT,.=.UUUUFF=FFFs~
+~sTT..f.=.,.f====F.Fs~
+~s,.L====..,B=,.F.FFs~
+~ss..=.B~~~~~=..,..Bs~
+~~ss.=.~~~~~~H~~~~~~~~
+~~~s.=.~~~~~~H~~~~~~~~
+~~ss.=..,...L=,......s
+~ss.B=.......=.......s
+~s.f.=.......=.......s
+~s,..===============.s
+~sf.B...,.f..L.B..,..s
+~s..,...............ss
+~ss.................s~
+~~s................ss~
+~~sssP.sPs..Pss..ssP~~
+~~~ssssssssssssssss~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
 """
-BACK = """
-....kkkkkkkk....
-..kkYYjjjjYYkk..
-.kYYjjjjjjYYYyk.
-.kYjjjjYYYYYYyk.
-kYYjjYYYYYYYYyyk
-kYYjYYYYYYYYYyyk
-kYYYYYYYYYYYYyyk
-kYYYYYYYYYYYyyyk
-.kYYYYYYYYYyyyk.
-..kyyyyyyyyyyk..
-..kbkkkkkkkkYk..
-.kYYbYYYYYYYYyk.
-.kYYYbbYYYYYYyk.
-.kwTTTTbYYYYYwk.
-.kkTTTTTYYYYykk.
-..ktttttYYYYyk..
-..kyyyyyyyyyyk..
-"""
-SIDE = """
-...kkkkkkkk.....
-..kYYjjjjYYkk...
-.kYYjjjjYYYYyk..
-.kYYjjYYYkkkkk..
-kYYYYYYYkwwwwwk.
-kYYYYYYYkwkkkwwk
-kYYYYYYkwkkwkkwk
-kYYYYYYkwwkkkwwkk
-.kYYYYYkwwwwwwwkk
-..kyyyyykwwwwkk.
-..kbYYYRRkkkk...
-.kYYbYYYYYyk....
-.kYYYbbYYYyk....
-.kYYTTTTYwwk....
-.kYYTTTTYkk.....
-..ktttttYYk.....
-..kyyyyyyyk.....
-"""
-FEET = {"wide": (["...kook..kook...", "...kkkk..kkkk..."], ["...kook..kkkk...", "...kkkk........."], ["...kkkk..kook...", ".........kkkk..."]),
-        "side": (["...kookook......", "...kkkkkkk......"], ["..kook..kook....", "..kkk....kkk...."], ["....kook........", "....kkkk........"])}
-WALK = {}
-for way, body in (("down", FRONT), ("up", BACK), ("right", SIDE)):
-    f = FEET["side" if way == "right" else "wide"]
-    WALK[way] = [pic(body) + f[i] for i in range(3)]
-WALK["left"] = [flip([r.ljust(17, ".") for r in q]) for q in WALK["right"]]
+grid = MAP.strip().splitlines()
+assert all(len(r) == 22 for r in grid), [(i, len(r)) for i, r in enumerate(grid) if len(r) != 22]
+NX, NY = 22, len(grid)
+W, H = NX * Q, NY * Q
+# Houses: which one, the column of its left side, the row it stands on
+TOWN = [("teal", 5, 4), ("post", 8.75, 4), ("plum", 13, 4), ("gold", 17, 4), ("gold", 7, 17), ("clay", 10, 17), ("plum", 14, 17), ("teal", 17, 17), ("leaf", 5, 22), ("plum", 9, 22), ("clay", 13, 22), ("gold", 16, 22)]
+STOPS = [(10, 5, "up", None), (12, 5, "up", "chick"), (16, 8, "right", "bear"), (13, 13, "left", "frog"), (6, 18, "up", "mouse"), (5, 14, "left", "bunny")]
+TURNS = [[], [(16, 5)], [(16, 10), (13, 10)], [(13, 18)], [(5, 18)], [(5, 11), (8, 11), (8, 5)]]
+HOME = {"chick": (12, 4), "bear": (17, 8), "frog": (12, 13), "mouse": (6, 17), "bunny": (4, 14)}
 
-# ---- The neighbors, each with a second picture for the moment the mail comes
-CRAB = ["""
-.........kk...........
-........kIIk..........
-......kkkiikkk........
-....kkVVVVVVVVkk......
-...kVwVVVVVVVVVvkk.kkk
-...kVwVVwwVVwwVvvkkVVk
-..kVVVVwRRwwRRwVvvkVk.
-..kVVVVVwwVVwwVVvvVvk.
-..kVVVVVVVVVVVVVvvvk..
-..kvVVVVVVVVVVVvvvk...
-.kkkvvvvvvvvvvvvvkk...
-kRRkkkkkkkkkkkkkkkRRk.
-kRkRkRRkwkRRkwkRRkRkRk
-kRRRkRRkkkRRkkkRRkRRRk
-.kkkRRRRRRRRRRRRRRkkk.
-...krkrkrrrrrrkrkrk...
-...k.k.k......k.k.k...
-""", """
-.........kk...........
-........kIIk..........
-......kkkiikkk........
-....kkVVVVVVVVkk......
-...kVwVVVVVVVVVvkk.kkk
-kk.kVwVVwwVVwwVvvkkVVk
-RkRkVVVwRRwwRRwVvvkRkR
-RRRkVVVVwwVVwwVVvvkRRR
-kRkVVVVVVVVVVVVVvvvkRk
-.kRkVVVVVVVVVVVvvvkRk.
-.kRkvvvvvvvvvvvvvkkRk.
-..kRkkkkkkkkkkkkkkRk..
-...kRRRkkRRRRkkRRRk...
-...kRRkRRkRRkRRkRRk...
-...kRRRRRRkkRRRRRRk...
-...krkrkrrrrrrkrkrk...
-...k.k.k......k.k.k...
-"""]
-WORM = ["""
-......kkkkkk......
-.....kGhhhGGk.....
-....kGkkkGkkkk....
-....kkwwkkwwkk....
-....kkwkkkwkkk....
-....kGkkkGkkkk....
-....kGGGkkGGdk....
-.....kGGGGGdk.....
-......kGGGdk......
-.....kwRRRwk......
-.kkkkkkGGdkkkkkk..
-kmMMMMMMMMMMMMmk..
-kmwwwwwwwwwwwwWk..
-kkkkkkkkkkkkkkkkk.
-.kRRRRRRRRRRRRRrk.
-.krwwwwwwwwwwwwWk.
-kkkkkkkkkkkkkkkkkk
-kTTTllTTTTTTllTTtk
-ktwwwwwwwwwwwwwwWk
-kkkkkkkkkkkkkkkkkk
-""", """
-......kkkkkk......
-.....kGhhhGGk.....
-....kGkkkGkkkk....
-....kkkwkkkwkk....
-....kkwwkkwwkk....
-....kGkkkGkkkk....
-....kpGkwwkGpk....
-.....kGGkkGdk.....
-......kGGGdk......
-.....kwRRRwk......
-.kkkkkkGGdkkkkkk..
-kmMMMMMMMMMMMMmk..
-kmwwwwwwwwwwwwWk..
-kkkkkkkkkkkkkkkkk.
-.kRRRRRRRRRRRRRrk.
-.krwwwwwwwwwwwwWk.
-kkkkkkkkkkkkkkkkkk
-kTTTllTTTTTTllTTtk
-ktwwwwwwwwwwwwwwWk
-kkkkkkkkkkkkkkkkkk
-"""]
-HOG = ["""
-........kkk.........
-.......kwwWk........
-......kkkkkkk.......
-.....kTTwTTwTk......
-....kTwTTwTTwtk.....
-....kwwwwwwwwWk.....
-..kkbkkkkkkkkkkk....
-.kbBkSSSSSSSkbBbk...
-kbBbkSkkSkkSkBbBbk..
-kBbBkSkwSkwSkbBbBk..
-kbBbkSSSSSSSkBbBbk..
-kBbBkpSSkkSpkbBbBk..
-kbBbBkSSSSSkbBbBbk..
-.kBbkSSSSSSSkbBbk...
-.kbBkSkSSSkSkBbk....
-..kkkkkkkkkkkkk.....
-""", """
-........kkk.........
-.......kwwWk........
-......kkkkkkk.......
-.....kTTwTTwTk......
-....kTwTTwTTwtk.....
-....kwwwwwwwwWk.....
-..kkbkkkkkkkkkkk....
-.kbBkSSSSSSSkbBbk...
-kbBbkSSSSSSSkBbBbk..
-kBbBkkSkSkSkkbBbBk..
-kbBkSSkSSSkSSkBbBk..
-kBkSkpSkkkSpkSkbBk..
-kbBkkSSkRkSSkkBbBk..
-.kBbkSSSSSSSkbBbk...
-.kbBkSkSSSkSkBbk....
-..kkkkkkkkkkkkk.....
-"""]
-OTTER = ["""
-.......kk....kk.......
-......kBBkkkkBBk......
-......kBBBBBBBBk......
-.....kBBBBBBBBBBk.....
-.....kBkkBBBBkkBk.....
-.....kBkwBSSBkwBk.....
-.....kBBSSkkSSBBk.....
-......kBSSkkSSBk......
-..E....kSSSSSSk....E..
-.EwE.kkBBBBBBBBkk.EwE.
-kkkkkkEwEkkkkEwEkkkkkk
-kwwwwwwwwwwwwwwwwwwwWk
-.kPwwwwwwwwwwwwwwwwWk.
-.kPPwwwwwwwwwwwwwwWWk.
-..kpPPwwwwwwwwwwPWWk..
-...kkppPPPPPPPPppkk...
-...klkkkkkkkkkkkklk...
-...kkk..........kkk...
-""", """
-.......kk....kk.......
-......kBBkkkkBBk......
-......kBBBBBBBBk......
-.....kBBBBBBBBBBk.....
-.kk..kBBkBBBBkBBk..kk.
-kBBk.kBkBkSSkBkBk.kBBk
-kBBk.kpBSSkkSSBpk.kBBk
-.kBBk.kBSkRRkSBk.kBBk.
-..kBBk.kSSkkSSk.kBBk..
-.EwkBBkBBBBBBBBkBBkwE.
-kkkkkkEwEkkkkEwEkkkkkk
-kwwwwwwwwwwwwwwwwwwwWk
-.kPwwwwwwwwwwwwwwwwWk.
-.kPPwwwwwwwwwwwwwwWWk.
-..kpPPwwwwwwwwwwPWWk..
-...kkppPPPPPPPPppkk...
-...klkkkkkkkkkkkklk...
-...kkk..........kkk...
-"""]
-OWL = ["""
-..kk........kk..
-..kMkkkkkkkkMk..
-..kMMMMMMMMMMk..
-.kMnnnnMMnnnnMk.
-.kMnwwwnnwwwnMk.
-.kMnwkwllwkwnMk.
-.kMnwwwllwwwnMk.
-.kmMnnnMMnnnMmk.
-kmmMnwnwnwnnMmmk
-kmmMwnwnwnwnMmmk
-kmmMnwnwnwnnMmmk
-.kmmMnnnnnnMmmk.
-..kkmllmmllmkk..
-....kkkkkkkk....
-""", """
-..kk........kk..
-..kMkkkkkkkkMk..
-..kMMMMMMMMMMk..
-.kMnnnnMMnnnnMk.
-kkMnkkknnkkknMkk
-mkMnkwkllkwknMkm
-mmkpwwwllwwwpkmm
-kmmMnnnMMnnnMmmk
-.kmMnwnwnwnnMmk.
-..kMwnwnwnwnMk..
-..kMnwnwnwnnMk..
-...kMnnnnnnMk...
-..kkmllmmllmkk..
-....kkkkkkkk....
-"""]
-NEAR = {k: [pic(t) for t in v] for k, v in dict(crab=CRAB, worm=WORM, hog=HOG, otter=OTTER, owl=OWL).items()}
-
-# ---- The world
-def chance(x, y, s=0):
-    v = np.sin(np.asarray(x) * 127.1 + np.asarray(y) * 311.7 + s * 74.7) * 43758.5453
-    return v - np.floor(v)
+is_ = lambda s: np.kron(np.array([[c in s for c in r] for r in grid]), np.ones((Q, Q), int)).astype(bool)
+yy, xx = np.mgrid[-6:7, -6:7]
+ROUND = [(a, b) for a, b in zip(yy[yy ** 2 + xx ** 2 <= 36], xx[yy ** 2 + xx ** 2 <= 36])]
 
 
+def smooth(m, share=0.5):
+    """The corners of tiles, rounded."""
+    p = np.pad(m, 6, mode="edge").astype(int)
+    return sum(p[6 + a:6 + a + H, 6 + b:6 + b + W] for a, b in ROUND) / len(ROUND) > share
+
+
+def grow(m, k):
+    for _ in range(abs(k)):
+        p = np.pad(m, 1, mode="edge")
+        n_ = np.stack([p[1:-1, 1:-1], p[:-2, 1:-1], p[2:, 1:-1], p[1:-1, :-2], p[1:-1, 2:]])
+        m = n_.any(0) if k > 0 else n_.all(0)
+    return m
+
+
+sea = smooth(is_("~H"))
+sand = smooth(is_("~sHP"))
+road = smooth(is_("=H"), 0.42)
+land = np.full((H, W), "h", "<U1")
+land[sand] = "S"
+land[sand & ~grow(sand, -1) & ~sea] = "s"
+lane = road & ~sea
+land[lane] = "S"
+land[lane & ~grow(road, -1) & ~sand] = "s"
+land[grow(sea, 3) & ~sand] = "G"
+land[grow(sea, 1) & ~sand] = "g"
+land[sea] = "A"
+land[sea & ~grow(sea, -2)] = "w"
+land[sea & grow(~sea, 4) & (land != "w")] = "E"
+canvas_ = land
+
+
+def drop(sprite, x, y):
+    """Left and lower edge."""
+    T.drop(canvas_, sprite, round(x), round(y) - len(sprite) + 1)
+
+
+deck = is_("H")
+canvas_[deck] = "B"
 Y, X = np.mgrid[0:H, 0:W]
-isle = np.full((H, W), ".", "<U1")
-BAY = np.tile(np.array([[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]) / 16, (H // 4 + 1, W // 4 + 1))[:H, :W]
+canvas_[deck & (Y % 4 == 3)] = "b"
+side = is_("H") & ((X % Q < 2) | (X % Q > 13))
+canvas_[side] = "b"; canvas_[is_("H") & ((X % Q == 0) | (X % Q == 15))] = "k"
+taken = {(c + i, r - j) for _, c, r in TOWN for i in range(-1 if c % 1 else 0, 4 if c % 1 else 3) for j in range(3) for c in [math.floor(c) + (1 if c % 1 else 0)]}
+BLOOMS = [T.BLOOM, T.swap(T.BLOOM, "r", "m"), T.swap(T.BLOOM, "r", "a")]
+objects = []
+for r, line in enumerate(grid):
+    for c, v in enumerate(line):
+        x, y = c * Q, r * Q + 15
+        if (c, r) in taken:
+            continue
+        if v == "~" and (c * 5 + r * 3) % 7 == 0 and all(0 <= r + j < NY and 0 <= c + i < NX and grid[r + j][c + i] == "~" for i in (-1, 0, 1) for j in (-1, 0, 1)):
+            drop(T.WAVE, x, y)
+        elif v == ",":
+            drop(T.GRASS, x, y)
+        elif v == "f":
+            drop(BLOOMS[(c + r) % 3], x, y)
+        elif v in "TFPB#ULH":
+            t = {"T": T.TREE, "F": T.FIR, "P": T.PALM, "B": T.BUSH, "#": T.FENCE, "U": T.PUMPKIN, "L": T.LAMP}.get(v)
+            if t:
+                objects.append((y, x + (Q - len(t[0])) / 2, t))
+for name, c, r in TOWN:
+    objects.append((r * Q + 15, c * Q, T.HOUSES[name]))
+PAD = ["....kkkkkkkk....", "..kkGGGGGGGGkk..", ".kGGGhhGGGGGGGk.", ".kgGGGGGGGGGGgk.", "..kkggggggggkk..", "....kkkkkkkk...."]
+drop(PAD, 12 * Q - 1, 13 * Q + 17); drop(PAD, 8 * Q + 4, 13 * Q + 6); drop(PAD, 10 * Q, 14 * Q + 8)
+for y, x, t in sorted(objects, key=lambda o: o[:2]):
+    drop(t, x, y)
 
-# The round. Every stop: where the feet are, which way it looks, who gets the mail; then the corners to the next one
-STOPS = [(176, 130, "up", None), (232, 130, "up", "worm"), (262, 188, "right", "hog"), (206, 272, "left", "otter"), (160, 350, "up", "door"), (90, 252, "left", "crab"), (130, 162, "right", "owl")]
-TURNS = [[], [(262, 130)], [(262, 232), (206, 232)], [(206, 350)], [(90, 350)], [(90, 190), (130, 190)], [(130, 130)]]
-HOME = {"worm": (234, 120), "hog": (283, 191), "otter": (180, 277), "crab": (66, 256), "owl": (152, 163), "door": (160, 342)}
-LEGS = [[s[:2], *t, STOPS[(i + 1) % len(STOPS)][:2]] for i, (s, t) in enumerate(zip(STOPS, TURNS))]
-WAYS = [(a, b) for l in LEGS for a, b in zip(l, l[1:])]
-
-
-def land(grow):
-    a = np.arctan2(Y - 212, X - 180)
-    wave = 7 * np.sin(3 * a + 0.7) + 5 * np.sin(5 * a + 2.0) + 2.5 * np.sin(11 * a) + 1.5 * np.sin(23 * a + 1)
-    far = (np.abs((X - 180) / (150 + grow + wave)) ** 3.4 + np.abs((Y - 212) / (190 + grow + wave)) ** 3.4) ** (1 / 3.4)
-    return (far < 1) & (np.hypot((X - 22) / (30 - grow), (Y - 262) / (24 - grow)) > 1)        # the bay of the crab
-
-
-def paint(where, letter):
-    isle[where] = letter
-
-
-down = lambda m, k: np.vstack([np.zeros((k, W), bool), m[:-k]]) if k else m
-grass = land(-5) & (np.hypot((X - 44) / 38, (Y - 258) / 30) > 1)
-sand = land(1.5)
-body = np.any([down(sand, k) for k in range(8)], 0)
-paint((down(land(9), 6) | land(9)) & (BAY < 0.45), "A")
-paint((land(6) | down(land(5), 8)) & (BAY < 0.93), "A")
-paint(down(sand, 10) | land(3.5), "e")
-for k, l in ((7, "x"), (6, "C"), (5, "C"), (4, "c"), (3, "c"), (2, "z"), (1, "z")):
-    paint(down(sand, k) & ~down(sand, k - 1), l)
-rock = body & ~sand
-paint(rock & (chance(X // 3, Y // 2) < 0.25), "x")
-paint(rock & (chance(X // 4, Y // 3, 2) > 0.83), "z")
-paint(sand, "S")
-paint(sand & (chance(X, Y, 3) < 0.10), "s")
-paint(grass, "G")
-paint(grass & ~down(grass, 1), "h")
-paint(grass & ~np.roll(grass, -1, 0), "d")
-soft_ = np.sin(X / 17 + 1.3 * np.sin(Y / 23)) + np.sin(Y / 14 + 1.1 * np.sin(X / 19))
-paint(grass & (soft_ > 0.75) & ((X + Y) % 4 == 0), "h")
-paint(grass & (soft_ > 1.25) & ((X + Y) % 4 == 2), "h")
-paint(grass & (soft_ < -0.9) & ((X * 3 + Y) % 5 == 0), "g")
-
-
-def stamp(rows, x, y):
-    """x is the middle, y the lowest line."""
-    rows = pic(rows) if isinstance(rows, str) else rows
-    x0, y0 = round(x - len(rows[0]) / 2), y - len(rows) + 1
-    for j, r in enumerate(rows):
-        for i, c in enumerate(r):
-            if c != "." and 0 <= y0 + j < H and 0 <= x0 + i < W:
-                isle[y0 + j, x0 + i] = c
-
-
-def line(a, b):
-    """How far every dot is from a line."""
-    dx, dy = b[0] - a[0], b[1] - a[1]
-    t = np.clip(((X - a[0]) * dx + (Y - a[1]) * dy) / (dx * dx + dy * dy), 0, 1)
-    return np.hypot(X - a[0] - t * dx, Y - a[1] - t * dy)
-
-
-def water(d, edge):
-    """d: under 0 is wet."""
-    paint((d < 3) & grass, "d"); paint((d < 2) & grass, "z"); paint((d < 0) & sand, "q")
-    wet = (d < 0) & sand
-    paint(wet & down(wet, 2), "a")
-    paint((d < -4) & wet & (BAY < 0.5), "A")
-    return wet
-
-
-pond = (np.hypot((X - 150) / 38, (Y - 270) / 20) - 1 + 0.06 * np.sin(np.arctan2(Y - 270, X - 150) * 5)) * 20
-river = np.abs(Y - 268 - 7 * np.sin(X / 21)) - 7.5 + 40 * (X < 170)
-sea_mouth = water(np.minimum(pond, river), 0)
-
-# The path
-road = np.min([line(a, b) for a, b in WAYS] + [line((232, 128), (232, 122)), line((176, 130), (176, 118)), line((262, 188), (280, 189)), line((90, 252), (72, 254)), line((130, 162), (146, 162)), line((206, 350), (308, 350)), line((160, 350), (160, 340))], 0)
-rag = road + (chance(X // 2, Y // 2, 9) - 0.5) * 1.6
-dry = grass & ~sea_mouth
-paint(dry & (rag < 8.2), "d"); paint(dry & (rag < 7.4), "s"); paint(dry & (rag < 6.2), "S")
-paint(dry & (rag < 6.2) & (chance(X, Y, 11) < 0.07), "z")
-paint(dry & (rag < 6.0) & (chance(X // 2, Y, 12) < 0.05), "s")
-# A bridge of planks over the river
-by = 268 + 7 * math.sin(206 / 21)
-deck = (np.abs(X - 206) < 9) & (np.abs(Y - by) < 14)
-paint(deck, "B"); paint(deck & (Y % 4 == 0), "b"); paint(deck & (Y % 4 == 1), "s")
-rail = (np.abs(np.abs(X - 206) - 9) < 1.1) & (np.abs(Y - by) < 15)
-paint(rail, "k"); paint(rail & (Y % 7 < 4) & (np.abs(X - 206) < 9.5), "z")
-
-BIG = """
-.......kkkkkk.......
-.....kkpPPPpRkk.....
-....kpPPPPppRRRk....
-...kpPPpppRppRRRk...
-..kkpPppRRpPpRRrkk..
-.kpPppRRRpPPppRRrrk.
-.kPPppRppPPpppRRRrk.
-kpPppRpPPpppRRpRRrrk
-kpppRRpPpppRRppRRrrk
-kRppRRRpppRRRpRRRrrk
-kRRRRpRRRRRRRRRRrrrk
-.kRRRRRRRpRRRRRrrrk.
-.krRRRRRRRRRRRrrrrk.
-..krrRRRrrRRRrrrrk..
-...kkrrrrrrrrrrkk...
-.....kkkbBBokkk.....
-.......kbBok........
-.......kbBok........
-......kkbBokk.......
-......dkkkkkd.......
-"""
-ROUND = """
-.....kkkkk.....
-...kkTTTTTkk...
-..kTGhGTTTTtk..
-.kTGhGTTTTTttk.
-.kTGGTTGTTTttk.
-kTTTTTGhGTTtttk
-kTTGTTTGTTTtTtk
-kTGhGTTTTTtTttk
-kTTGTTTTTTttttk
-.ktTTTtTTttttk.
-..kttttttttDk..
-...kkkbBokkk...
-.....kbBok.....
-....dkkkkkd....
-"""
-BUSH = """
-...kkkk....
-.kkGhGTkk..
-kTGhGTTTtk.
-kTGTTRTTttk
-kTTTTTTRttk
-.kttRttttk.
-..kkkkkkk..
-"""
-HOUSE = """
-...................kk.................
-...................kIk................
-...................kIk................
-..............kkkkkkkkkkkk............
-...........kkkVVVVVVVVVVVvkkk.........
-.........kkVVVwVVVVVVVVVVVvvvkk.......
-.......kkVVVVVVwwVVVVVVwwVVVvvvkk.....
-.....kkVVVVVVVVVVwwVVwwVVVVVVVvvvkk...
-....kVVVVVVVVVVVVVVwwVVVVVVVVVVVvvvk..
-...kVVVVVVVVVVVVVVRRRRVVVVVVVVVVVvvvk.
-..kvVVVVVVVVVVVVVRRpRRRVVVVVVVVVVvvvvk
-..kvvvvvvvvvvvvvvvRRRRvvvvvvvvvvvvvvvk
-..kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
-....kSSSSSSSSSkkkkkkkkkkkkSSSSSSSSsk..
-....kSSkkkkkSSkbBBBBBBBBbkSSkkkkkSsk..
-....kSSkllkkSSkbBBllllBBbkSSkllkkSsk..
-....kSSkllkkSSkbBBllllBBbkSSkllkkSsk..
-....kSSkkkkkSSkbBBBBBBBBbkSSkkkkkSsk..
-....kSSkllkkSSkbBBBBBBBBbkSSkllkkSsk..
-....kSSkkkkkSSkbBBBBBBlBbkSSkkkkkSsk..
-....kSSwwwwwSSkbBBBBBBBBbkSSwwwwwSsk..
-....kSSRGRGRSSkbBBBBBBBBbkSSGRGRGSsk..
-....kssbbbbbsskbBBBBBBBBbkssbbbbbssk..
-....kiiiiiiiiikbbbbbbbbbbkiiiiiiiiik..
-....kkkkkkkkkkIIIIIIIIIIIIkkkkkkkkkk..
-.............IIIIIIIIIIIIII...........
-"""
-LAMP = """
-..kkk..
-.kiiik.
-.kllIk.
-.kllIk.
-..kkk..
-...k...
-...k...
-...k...
-..kkk..
-"""
-SIGN = """
-kkkkkkkkk
-kBBBBBBBk
-kBwwwwwBk
-kBBBBBBBk
-kkkkkkkkk
-...kbk...
-...kbk...
-"""
-STUMP = """
-..kkkkkkkkkk..
-.kSssSSSSssSk.
-.kbsSSssSSsbk.
-.kBbbbbbbbbok.
-.kBBbBBBbBbok.
-.kBBbBBBbBook.
-dkkkkkkkkkkkkd
-"""
-
-
-
-full = np.zeros((H, W), bool)                                    # where nothing may be planted
-for a, b in WAYS:                                                # the badger and everything over its head
-    full[min(a[1], b[1]) - 24:max(a[1], b[1]) + 9, min(a[0], b[0]) - 12:max(a[0], b[0]) + 13] = True
-full |= (road < 9) | sea_mouth | (np.minimum(pond, river) < 3) | ~grass
-for who, (x, y) in HOME.items():
-    if who != "door":
-        full[y - 34:y + 5, x - 16:x + 17] = True
-
-
-def shadow(x, y, a, b):
-    s = np.hypot((X - x) / a, (Y - y) / b) < 1
-    paint(s & np.isin(isle, list("Gh")), "g")
-    paint(s & np.isin(isle, list("Ss")), "z")
-
-
-things = []
-
-
-def put(rows, x, y, wide=0, must=False, tight=False):
-    """Plants something if there is room."""
-    rows = pic(rows) if isinstance(rows, str) else rows
-    w, h = len(rows[0]), len(rows)
-    a, b, c, d = round(x - w / 2), y - h + 1, round(x + w / 2), y + 1
-    if not must and (a < 0 or b < 0 or c > W or d > H or (full[b:d, a:c].any() if not tight else keep[b:d, a:c].any() or full[d - 7:d, a + 1:c - 1].any())):
-        return False
-    full[max(0, d - 7 if tight else b + h // 3):d, max(0, a):c] = True
-    things.append((y, x, rows, wide or w / 2))
-    return True
-
-
-swap = lambda rows, a, b: [r.translate(str.maketrans(a, b)) for r in pic(rows)]
-RED, PLUM = swap(HOUSE, "VvRrp", "RrVvV"), swap(HOUSE, "VvRrp", "MmYyj")
-CORAL, GOLD, LILAC = pic(BIG), swap(BIG, "PpRr", "jYyb"), swap(BIG, "PpRr", "nMmu")
-put(HOUSE, 176, 122, must=True)
-for t, x, y in ((PLUM, 135, 121), (RED, 96, 122), (RED, 278, 121), (PLUM, 96, 88), (RED, 200, 88),                      # the town in the north
-                (RED, 160, 342), (HOUSE, 119, 342), (PLUM, 240, 342), (RED, 284, 342), (PLUM, 112, 387), (HOUSE, 154, 390), (RED, 196, 389), (PLUM, 238, 388)):   # and the one by the harbor
-    put(t, x, y, must=True)
-FIR = """
-......kk......
-.....kTTk.....
-.....kTtk.....
-....kGTTtk....
-....kTTttk....
-...kGTTTtDk...
-..kkTTTttDkk..
-...kGTTTttk...
-..kGTTTTttDk..
-.kGTTTTTtttDk.
-.kkTTtTTttDkk.
-..kGTTTTTttk..
-.kGTTTTTTttDk.
-kGTTTTtTTtttDk
-kTTtTTTTttttDk
-.kkttTttttDkk.
-...kkkBokkk...
-.....kBok.....
-....dkkkkd....
-"""
-SHROOM = [".kkk.", "kRwRk", "kwRRk", ".kSk.", ".kkk."]
-FENCE = ["zk.zk.zk.zk.zk.zk.zk.zk.", "zkkzkkzkkzkkzkkzkkzkkzkk", "zk.zk.zk.zk.zk.zk.zk.zk.", "zkkzkkzkkzkkzkkzkkzkkzkk", "zk.zk.zk.zk.zk.zk.zk.zk."]
-WELL = """
-...kkkkkkkk...
-..kRRRRRRRrk..
-.kRRRRRRRRRrk.
-.kkkkkkkkkkkk.
-..kb......kb..
-..kb..kk..kb..
-..kb..kk..kb..
-.kkkkkBBkkkkk.
-kIIiIIbbIIiIIk
-kkkkkkkkkkkkkk
-kIIIiIIIiIIIik
-kiIIIiIIIiIIik
-.kiiiiiiiiiik.
-..kkkkkkkkkk..
-"""
-HIVE = """
-..kkkkkk..
-.kYYjjYYk.
-.kyyyyyyk.
-kYYjjYYYYk
-kyyykkyyyk
-kYYjkkYYYk
-kyyyyyyyyk
-kkkkkkkkkk
-.kb....bk.
-"""
-CLOTH = """
-kk........................kk
-kbkkkkkkkkkkkkkkkkkkkkkkkkbk
-kb.wwwww.RRkkRR..VVVVV.jj.bk
-kb.wwwww.RRRRRR..VVVVV.jj.bk
-kb.wwwww..RRRR...VV.VV.jj.bk
-kb.wwwww..RRRR...VV.VV.jj.bk
-kb.WWWWW..rrrr...vv.vv.yy.bk
-kb........................bk
-kb........................bk
-kk........................kk
-"""
-PICNIC = """
-RRRwwwRRRwwwRRRwwwRRR
-RRRwwwRkkkkwRRRwwwRRR
-RRRwwwkBBBBkRRRkkwRRR
-wwwRRRkbBbBkwwkTTkwww
-wwwRRRkBbBbkwwkTTkwww
-wwwRRRwkkkkRwwwkkRwww
-RRRwwwRRRwwwRRRwwwRRR
-RRRwwwRRjjwwRRRwwwRRR
-RRRwwwRjyyjwRRRwwwRRR
-WWWrrrWWjjrrWWWrrrWWW
-"""
-CROP = [".hGh.", "hGdGh", ".YYy.", "kYYyk", "xCCCx"]
-BEET = [".TGT.", "TGdGT", ".MMm.", "kMMmk", "xCCCx"]
-put(WELL, 196, 158); put(CLOTH, 166, 309); put(PICNIC, 176, 226); put(HIVE, 126, 214); put(HIVE, 142, 218)
-put(LAMP, 199, 122, must=True); put(LAMP, 255, 121, must=True)
-for x, y in ((74, 122), (279, 170), (246, 226), (222, 300), (218, 342), (262, 342), (72, 342), (176, 372), (104, 178)):
-    put(LAMP, x, y)
-put(SIGN, 224, 246); put(SIGN, 74, 200); put(SIGN, 244, 120)
-for j in range(4):
-    for i in range(7):
-        put(CROP if j % 2 else BEET, 176 + i * 7, 186 + j * 8)
-        put(BEET if j % 2 else CROP, 268 + i * 7, 366 + j * 8)
-for x, y in ((186, 178), (206, 178)):
-    put(FENCE, x, y)
-rng = np.random.default_rng(11)
-
-
-keep = full.copy()                                               # trees may stand close together, but not before a house or a face
-
-
-def wood(x, y):
-    """How deep in the forest a place is: the large one in the east, and the one of the owl."""
-    return max(1.3 - math.hypot((x - 272) / 74, (y - 188) / 48), 1.1 - math.hypot((x - 78) / 42, (y - 158) / 30), 0.9 - math.hypot((x - 158) / 24, (y - 172) / 24), 0.8 - math.hypot((x - 180) / 150, (y - 52) / 26))
-
-
-for kinds, tries, least in (("fir", 2600, 0.12), ("big", 260, -0.2), ("fir", 400, 0.0), ("round", 500, -0.5), ("bush", 420, -9), ("shroom", 700, 0.2)):
-    for _ in range(tries):
-        x, y = int(rng.integers(12, W - 12)), int(rng.integers(20, H - 12))
-        if wood(x, y) > least and (kinds != "bush" or rng.random() < 0.35):
-            put({"fir": FIR, "big": (CORAL, GOLD, LILAC)[int(x / 70 + y / 90) % 3], "round": ROUND, "bush": BUSH, "shroom": SHROOM}[kinds], x, y, tight=kinds in ("fir", "big", "round"))
-FLOWERS = [("R", "l"), ("w", "l"), ("n", "m"), ("j", "R")]
-for i in range(900):
-    x, y = int(rng.integers(8, W - 8)), int(rng.integers(8, H - 8))
-    if isle[y, x] in "Gh" and road[y, x] > 10 and not full[y - 3:y + 1, x - 1:x + 2].any() and math.sin(x / 13) + math.sin(y / 11 + x / 40) > 0.3:
-        a, b = FLOWERS[int(x / 40 + y / 34) % 4]
-        put([f".{a}.", f"{a}{b}{a}", f".{a}.", ".d."], x, y)
-    elif i % 3 == 0 and isle[y, x] in "Gh" and not full[y, x]:
-        stamp(["d..d", ".dd."], x, y)
-for y, x, rows, wide in sorted(things, key=lambda t: t[:2]):
-    if len(rows) > 4 and len(rows[0]) > 5:
-        shadow(x + 2, y, wide, 3)
-    stamp(rows, x, y)
-stamp(STUMP, 152, 168)
-for x, y in ((122, 268), (160, 258), (130, 282)):
-    stamp([".DDDD.", "DGhGGD", "DGG.GD", ".DDDD."], x, y)
-stamp(["P.P", "pRp", ".p."], 160, 255); stamp(["P.P", "pRp", ".p."], 130, 279)
-for x, y in ((58, 236), (54, 274), (80, 272), (180, 398), (120, 396), (316, 300)):
-    if isle[y, x] in "Ss":
-        stamp([".p.", "PpP"], x, y)
-
-used = sorted(set("".join("".join(r) for r in isle)) - {"."})
+used = sorted(set("".join("".join(r) for r in canvas_)))
 colors = {k: ink[k] for k in used}
-if NIGHT:                                                        # around every lamp and lit window the colors of the day come back, dot by dot
+if NIGHT:                                                        # one flat ring of warm light at every lamp and door
     spare = iter("0123456789!#$%&()*+,-/:;<=>?@[]^_{|}~")
-    lamps = [(t[1], t[0] - 6, 27) for t in things if t[2] == pic(LAMP)] + [(t[1], t[0] + 1, 30) for t in things if len(t[2]) == len(pic(HOUSE))]
-    glow_ = np.max([np.clip(1 - np.hypot(X - x, (Y - y) * 1.25) / r, 0, 1) for x, y, r in lamps], 0)
-    lit = (glow_ * 1.5 > BAY + 0.02) & (isle != ".")
-    for k in sorted(set(isle[lit]) - GLOWS):
+    glow_ = np.zeros((H, W), bool)
+    for y, x, t in objects:
+        if t is T.LAMP:
+            glow_ |= np.hypot(X - x - 8, Y - y + 7) < 22
+        elif len(t) >= 40:
+            glow_ |= np.hypot((X - x - len(t[0]) / 2) / 1.5, Y - y + 3) < 15
+    for k in sorted(set(canvas_[glow_]) - LIT - {"k"}):
         q = next(spare)
-        colors[q] = "#%02X%02X%02X" % tuple(min(255, round(int(ink[k][i:i + 2], 16) * 0.55 + int(INK[k][i:i + 2], 16) * 0.45 * g)) for i, g in ((1, 1.12), (3, 0.95), (5, 0.62)))
-        isle[lit & (isle == k)] = q
+        colors[q] = tone(T.INK[k], (0.76, 0.68, 0.58), (0.07, 0.05, 0.05))
+        canvas_[glow_ & (canvas_ == k)] = q
     kit.OWN.update(colors.values())
 
-# ---- The camera: the badger stays, everything else goes the other way
-REST = 1.6
-total = sum(abs(a[0] - b[0]) + abs(a[1] - b[1]) for a, b in WAYS)
-speed, now, keys, facing, arrive = total / (L - len(STOPS) * REST), 0.0, [], [], []
-for (x, y, look, who), pts in zip(STOPS, LEGS):
-    arrive.append(now)
-    keys.append((now, x, y)); facing.append((now, look, True))
+# ---- The round
+REST, LAG = 1.6, 18                                              # seconds at a stop; how many dots Tiny is behind
+foot = lambda c, r: (c * Q + 8, r * Q + 13)
+stops = [(*foot(c, r), look, who) for c, r, look, who in STOPS]
+legs = [[s[:2], *[foot(*q) for q in t], stops[(i + 1) % len(stops)][:2]] for i, (s, t) in enumerate(zip(stops, TURNS))]
+far = lambda a, b: abs(a[0] - b[0]) + abs(a[1] - b[1])
+heading = lambda a, b: "right" if b[0] > a[0] else "left" if b[0] < a[0] else "down" if b[1] > a[1] else "up"
+track, d = [], 0.0                                               # every straight piece: from which dot of the way, from, to
+for l in legs:
+    for a, b in zip(l, l[1:]):
+        track.append((d, a, b)); d += far(a, b)
+TOTAL = d
+SPEED = TOTAL / (L - len(stops) * REST)
+
+
+def spot(d):
+    d %= TOTAL
+    for s, a, b in reversed(track):
+        if d >= s - 1e-9:
+            f = (d - s) / far(a, b)
+            return a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, heading(a, b)
+
+
+marks, arrive, now, d = [], [], 0.0, 0.0                         # (second, dot of the way)
+rests = []
+for l in legs:
+    arrive.append(now); rests.append((now, now + REST))
+    marks.append((now, d))
     now += REST
-    for a, b in zip(pts, pts[1:]):
-        keys.append((now, *a))
-        facing.append((now, "right" if b[0] > a[0] else "left" if b[0] < a[0] else "down" if b[1] > a[1] else "up", False))
-        now += (abs(a[0] - b[0]) + abs(a[1] - b[1])) / speed
-keys.append((L, *STOPS[0][:2]))
-HX, HY = STOPS[0][:2]
-way = [move("x", L, *[(t / L, (HX - x) * C) for t, x, y in keys], ease="line"), move("y", L, *[(t / L, (HY - y) * C) for t, x, y in keys], ease="line")]
-for m, i in zip(way, (1, 2)):                                    # finer than move() rounds: over a map this large it would show
-    m["keys"] = [[round(k[0] / L, 6), round((HX if i == 1 else HY) * C - k[i] * C, 3)] for k in keys]
+    n_ = sum(far(a, b) for a, b in zip(l, l[1:]))
+    cuts = sorted({d, *[s + e for s, _, _ in track for e in (0, LAG) if d < s + e < d + n_]})
+    marks += [(now + (c - d) / SPEED, c) for c in cuts]
+    d += n_
+    now += n_ / SPEED
+marks.append((L, TOTAL))
+HX, HY = stops[0][:2]
+
+
+def keyed(what, f):
+    return {"what": what, "every": L, "phase": 0.0, "ease": "line", "keys": [[round(t / L, 6), round(f(d), 3)] for t, d in marks]}
+
+
+way = [keyed("x", lambda d: (HX - spot(d)[0]) * C), keyed("y", lambda d: (HY - spot(d)[1]) * C)]
+trail = [keyed("x", lambda d: (spot(d - LAG)[0] - spot(d)[0]) * C), keyed("y", lambda d: (spot(d - LAG)[1] - spot(d)[1]) * C)]
 at = lambda x, y: (round((x - HX) * C, 2), round((y - HY) * C, 2))
-some = lambda rows, by=near_ink: {k: v for k, v in by.items() if k in set("".join(rows))}
+some = lambda rows, by: {k: v for k, v in by.items() if k in set("".join(rows))}
 
 
-def there(rows, x, y, depth=0.3, by=near_ink, hold=(0.5, 1), moves=(), **more):
-    """Something that stands on the map."""
-    return pixels(rows, some(rows, by), C, depth, AT, at(x, y + 1), hold, moves=[*way, *moves], **more)
+def there(rows, x, y, depth=0.3, hold=(0.5, 1), moves=(), by=toy, **more):
+    return pixels(rows, some(rows, by), C, depth, AT, at(x, y), hold, moves=[*way, *moves], **more)
+
+
+def shown(spans):
+    keys = {0.0: 0}
+    for a, b in spans:
+        a, b = round(a / L, 5), round(b / L, 5)
+        keys[a] = 1
+        keys.setdefault(b, 0)
+    keys = sorted(keys.items())
+    if keys[-1][0] < 1:
+        keys.append((1.0, keys[-1][1]))
+    else:
+        keys[-1] = (1.0, keys[-2][1])
+    return {"what": "alpha", "every": L, "phase": 0.0, "ease": "step", "keys": [list(k) for k in keys]}
 
 
 layers = []
-# ---- Out at sea
-WAVE = [".EE...EE.", "E..E.E..E"]
-for i, (x, y) in enumerate(((6, 150), (352, 214), (10, 330), (345, 350), (150, 428), (240, 432))):
-    layers.append(there(WAVE, x, y, 0.05, {"E": ink["a" if NIGHT else "e"]}, moves=[move("x", 8, 0, 9, 0, phase=i * 0.31 % 1), move("alpha", 8, 0.1, 1, 0.1, phase=i * 0.31 % 1)]))
-BOAT = pic("""
-.......k........
-.......kk.......
-......kwRk......
-.....kwwRRk.....
-....kwwwRRRk....
-...kwwwwRRRRk...
-..kwwwwwRRRRRk..
-..kkkkkkkkkkkk..
-.......k........
-kkkkkkkkkkkkkkkk
-kBBBBBBBBBBBBbbk
-.kwwwwwwwwwwwWk.
-..kkkkkkkkkkkk..
-EE.EEEEEEEEEE.EE
-""")
-layers.append(there(BOAT, 18, 262, 0.1, moves=[move("x", 24, -10, 14, -10), move("y", 4, 0, -2.25, 0)]))
-
-# ---- The land, in four pieces that share a line, so that no gap can show
-for y0 in (0, H // 2):
+for y0 in (0, H // 2):                                           # the land, in four pieces that share a line, so that no gap can show
     for x0 in (0, W // 2):
-        part = isle[y0:y0 + H // 2 + 1, x0:x0 + W // 2 + 1]
-        rows = ["".join(r) for r in part]
-        layers.append(pixels(rows, some(rows, colors), C, 0.2, AT, at(x0, y0), (0, 0), moves=way))
-for i, (x, y, r) in enumerate(((128, 274, 6), (150, 268, 7), (300, 275, 5))):
-    j, k = np.mgrid[-4:5, -8:9]
-    m = np.abs(np.hypot(k / r, j / (r * 0.45)) - 1) < 0.17
-    layers.append(there(["".join("E" if v else "." for v in q) for q in m], x, y, 0.22, moves=[move("alpha", 6, (0, 0), (0.25, 0.9), (0.6, 0), (1, 0), phase=i * 0.37)]))
-DUCK = ["..kkk..", ".kwwwk.", ".kwkwkk", ".kwwYYY", "kkwwwkk", "kWwwwwk", ".kWWWk.", "E.EEE.E"]
-layers.append(there(DUCK, 118, 276, 0.3, moves=[move("x", 12, 0, 27, 27, 0), move("y", 2, 0, -2.25, 0)]))
+        rows = ["".join(r) for r in canvas_[y0:y0 + H // 2 + 1, x0:x0 + W // 2 + 1]]
+        layers.append(pixels(rows, some(rows, colors), C, 0.1, AT, at(x0, y0), (0, 0), moves=way))
+layers.append(there(T.SAIL, 9 * Q, 27 * Q, 0.2, moves=[move("x", 24, -50, 90, -50), move("y", 2, (0, 0), (0.5, -C), (1, 0), ease="step")]))
+layers.append(there(T.swap(T.SAIL, "R", "Y"), 1.1 * Q, 9 * Q, 0.2, moves=[move("y", 2, (0, 0), (0.5, -C), (1, 0), ease="step")]))
+for i, (c, r) in enumerate(((10, 13.4), (18, 14), (15.5, 13.6))):  # light on the water
+    layers.append(there(["..w..", "..w..", "wwwww", "..w..", "..w.."], c * Q, r * Q, 0.2, moves=[move("alpha", 3, (0, 0), (0.4, 1), (0.6, 0), (1, 0), phase=i / 3, ease="step")]))
 
-
-def shown(test):
-    """An on and off that follows the round."""
-    out = []
-    for t, look, rest in facing:
-        v = 1 if test(look, rest) else 0
-        if not out or out[-1][1] != v:
-            out.append((round(t / L, 4), v))
-    return move("alpha", L, *out, (1, out[-1][1]), ease="step")
-
-
-# ---- Neighbors: they wait, and jump for joy when the mail is there
-def folk(who, t):
-    idle, glad = NEAR[who]
-    x, y = HOME[who]
-    a, b = (t + 0.65) / L, (t + 2.6) / L
-    on = move("alpha", L, (0, 0), (a, 1), (b, 0), (1, 0), ease="step")
-    off = move("alpha", L, (0, 1), (a, 0), (b, 1), (1, 1), ease="step")
-    j = 0.2 / L
-    hop = [] if who in ("worm", "otter") else [move("y", L, (0, 0), (a, 0), (a + j, -9), (a + 2 * j, 0), (a + 3 * j, -9), (a + 4 * j, 0), (1, 0))]
-    drift = [move("y", 4, 0, 2.25, 0)] if who == "otter" else []
-    return [there(idle, x, y, 0.4, moves=[off, *drift]), there(glad, x, y, 0.4, moves=[on, *hop, *drift])]
-
-
-for (x, y, look, who), t in zip(STOPS, arrive):
-    if who in NEAR:
-        layers += folk(who, t)
-
-# ---- The badger, always in the same place
-SHADE = ["..kkkkkkkk..", ".kkkkkkkkkk.", "..kkkkkkkk.."]
-layers.append(pixels(SHADE, {"k": near_ink["k"]}, C, 0.45, AT, (0, 2.25), alpha=0.28))
-for d, (still_, one, two) in WALK.items():
-    if any(r and k == d for _, k, r in facing):
-        layers.append(pixels(still_, some(still_), C, 0.5, AT, (0, 4.5), (0.5, 1), moves=[shown(lambda k, r, d=d: r and k == d)]))
-    if any(not r and k == d for _, k, r in facing):
-        for i, rows in enumerate((one, two)):
-            layers.append(pixels(rows, some(rows), C, 0.5, AT, (0, 4.5), (0.5, 1), moves=[shown(lambda k, r, d=d: not r and k == d), move("alpha", 0.5, (0, 1 - i), (0.5, i), (1, i), ease="step")]))
-
-# ---- The mail itself, and what it does to people
-MAIL = pic("""
-kkkkkkkkkk
-kwkwwwwkwk
-kwwkwwkwwk
-kwwwRRwwwk
-kwwwwwwwwk
-kkkkkkkkkk
-""")
-HEART = pic("""
-.kk.kk.
-kRRkRRk
-kRPRRRk
-kRRRRRk
-.kRRRk.
-..kRk..
-...k...
-""")
-for (x, y, look, who), t in zip(STOPS, arrive):
-    hx, hy = HOME.get(who, (x, y))
-    tall = len(NEAR[who][0]) if who in NEAR else 8 if who else 21
-    a, b = ((x, y - 21), (hx, hy - tall - 1)) if who else ((x, y - 42), (x, y - 21))
-    p, q, r = (t + 0.15) / L, (t + 0.75) / L, (t + 1.0) / L
-    dx, dy = (b[0] - a[0]) * C, (b[1] - a[1]) * C
-    layers.append(there(MAIL, *a, 0.6, moves=[move("alpha", L, (0, 0), (p, 0), (p + 0.002, 1), (q, 1), (r, 0), (1, 0)), move("x", L, (0, 0), (p, 0), (q, dx), (r + 0.01, dx), (r + 0.02, 0), (1, 0)), move("y", L, (0, 0), (p, 0), ((p + q) / 2, min(0, dy) - 14), (q, dy), (r + 0.01, dy), (r + 0.02, 0), (1, 0))]))
+for (x, y, look, who), t in zip(stops, arrive):                  # neighbors tap their feet, and jump when the mail is there
     if who:
-        u, v = (t + 1.0) / L, (t + 2.6) / L
-        layers.append(there(HEART, hx, hy - tall - 2, 0.6, moves=[move("alpha", L, (0, 0), (u, 0), (u + 0.005, 1), (v - 0.01, 1), (v, 0), (1, 0)), move("y", L, (0, 0), (u, 0), (v, -20), (v + 0.01, 0), (1, 0))]))
+        c, r = HOME[who]
+        a, j = (t + 0.7) / L, 0.18 / L
+        layers.append(there(T.NEIGHBORS[who], c * Q + 8, r * Q + 14, 0.3, moves=[move("y", 1, (0, 0), (0.5, C), (1, 0), ease="step"), move("y", L, (0, 0), (a, 0), *[(a + k * j, -7.5 if k % 2 else 0) for k in range(1, 7)], (1, 0))]))
 
-# ---- Butterflies by day, fireflies by night
-for i, (x, y) in enumerate(((205, 160), (244, 206), (180, 312), (110, 222))):
-    rows, by = ([".l.", "lwl", ".l."], {"l": "#E8FF9A", "w": "#FFFFE0"}) if NIGHT else (["P.P", "RkR", "p.p"] if i % 2 else ["w.w", "YkY", "j.j"], near_ink)
+
+def cat(pics, moves, lag, depth):
+    out = []
+    spans, still = {}, {}
+    cuts = [m for m in marks]
+    for (t0, d0), (t1, d1) in zip(cuts, cuts[1:]):
+        rest = next((i for i, (a, b) in enumerate(rests) if abs(a - t0) < 1e-6 and abs(d1 - d0) < 1e-6), None)
+        if rest is not None:
+            way_ = stops[rest][2] if not lag else spot((d0 - lag - 0.01))[2]
+            still.setdefault(way_, []).append((t0, t1))
+        else:
+            spans.setdefault(spot((d0 + d1) / 2 - lag)[2], []).append((t0, t1))
+    for k, s in still.items():
+        out.append(pixels(pics[k][0], some(pics[k][0], toy), C, depth, AT, (0, 5), (0.5, 1), moves=[*moves, shown(s)]))
+    for k, s in spans.items():
+        for i in (0, 1):
+            r = pics[k][1 + i]
+            out.append(pixels(r, some(r, toy), C, depth, AT, (0, 5), (0.5, 1), moves=[*moves, shown(s), move("alpha", 0.5, (0, 1 - i), (0.5, i), (1, i), ease="step")]))
+    return out
+
+
+layers += cat(T.TINY, trail, LAG, 0.4) + cat(T.SOCKS, [], 0, 0.5)
+
+for (x, y, look, who), t in zip(stops, arrive):                  # a letter flies over, a heart comes back
+    if who:
+        hx, hy = HOME[who][0] * Q + 8, HOME[who][1] * Q + 14
+        a, b = (x, y - 17), (hx, hy - 17)
+    else:
+        a, b = (x, y - 32), (x, y - 17)
+    p, q, r = (t + 0.1) / L, (t + 0.65) / L, (t + 0.8) / L
+    dx, dy = (b[0] - a[0]) * C, (b[1] - a[1]) * C
+    layers.append(there(T.MAIL, *a, 0.6, moves=[move("alpha", L, (0, 0), (p, 1), (r, 0), (1, 0), ease="step"), move("x", L, (0, 0), (p, 0), (q, dx), (r + 0.01, dx), (r + 0.02, 0), (1, 0)), move("y", L, (0, 0), (p, 0), ((p + q) / 2, min(0, dy) - 15), (q, dy), (r + 0.01, dy), (r + 0.02, 0), (1, 0))]))
+    if who:
+        u, v = (t + 0.8) / L, (t + 2.3) / L
+        layers.append(there(T.HEART, hx, hy - 20, 0.6, moves=[move("alpha", L, (0, 0), (u, 1), (v, 0), (1, 0), ease="step"), move("y", L, (0, 0), (u, 0), (u + 0.012, -12.5), (v + 0.01, -12.5), (v + 0.02, 0), (1, 0))]))
+for i, (c, r) in enumerate(((11, 7), (6.6, 10), (3.5, 17.5), (17, 19))):   # butterflies, or fireflies
+    rows, by = ([".l.", "lwl", ".l."], {"l": "#D8FF80", "w": "#FFFFFF"}) if NIGHT else (["MM.MM", "MMkMM", ".mkm."] if i % 2 else ["ww.ww", "wwkww", ".YkY."], toy)
     kit.OWN.update(by.values())
-    layers.append(there(rows, x, y, 0.6, by, moves=[move("x", 12, 0, 25, 7, -18, 0, phase=i * 0.17), move("y", 8, 0, -16, 5, -9, 0, phase=i * 0.29), *([move("alpha", 6, 0, 1, 0.2, 0, phase=i * 0.37 % 1)] if NIGHT else [move("scale", 0.5, 1, 0.8, 1)])]))
+    layers.append(there(rows, c * Q, r * Q, 0.6, by=by, moves=[move("x", 12, 0, 25, 7, -18, 0, phase=i * 0.17), move("y", 8, 0, -16, 5, -9, 0, phase=i * 0.29)]))
 
-GROUND = ["#101B40", "#16305C"] if NIGHT else ["#2F8CB0", "#3796B6"]
-MIST = "#0E1836" if NIGHT else "#1F6C8C"                         # the top of the map is lost in it, so that the time stands on something calm
-kit.OWN.update((*GROUND, MIST))
-write(__file__, layers, GROUND, [0, 1], L, still=round(arrive[2] + 1.3, 2), calm=(MIST, 0.28, 0.09, 0.985))
+# ---- A bank of clouds with a scalloped edge: the time stands on something calm
+SKY, RIM, PUFF = ("#1C2050", "#5058A0", "#242A60") if NIGHT else ("#4C98DC", "#FFFFFF", "#58A2E2")
+kit.OWN.update((SKY, RIM, PUFF))
+n, bank = 48, []
+ARCS = ((8, 12, 9), (24, 13, 12), (40, 12, 8))
+for y in range(16):
+    row = ""
+    for x in range(n):
+        f = min(((x + 0.5 - a + n * w) / q) ** 2 + ((y + 0.5) / s) ** 2 for a, q, s in ARCS for w in (-1, 0, 1))
+        g = min(((x + 0.5 - a + n * w) / (q - 2)) ** 2 + ((y + 0.5) / (s - 2.5)) ** 2 for a, q, s in ARCS for w in (-1, 0, 1))
+        row += "s" if g < 1 or y < 1 else "r" if f < 1 else "."
+    bank.append(row)
+while not set(bank[-1]) - {"."}:
+    bank.pop()
+layers.append(path(rect(-2000, -1500, 4000, 1501), SKY, 0.8, (0.5, 0.262)))
+layers.append(pixels(bank, {"s": SKY, "r": RIM}, C, 0.8, (0.5, 0.262), (0, 0), (0.5, 0), tile=True, moves=[move("x", 24, 0, n * C, ease="line")]))
+cloud = ["......xxxxx.............", "....xxxxxxxxx..xxx......", "..xxxxxxxxxxxxxxxxxx....", ".xxxxxxxxxxxxxxxxxxxxxx.", "xxxxxxxxxxxxxxxxxxxxxxxx", ".xxxxxxxxxxxxxxxxxxxxxx."]
+for x, y in ((0.2, 0.06), (0.78, 0.12), (0.36, 0.21)):
+    layers.append(pixels(cloud, {"x": PUFF}, C * 1.5, 0.8, (x, y)))
+
+GROUND = [ink["A"], ink["A"]]
+write(__file__, layers, GROUND, [0, 1], L, still=round(arrive[2] + 1.35, 2))

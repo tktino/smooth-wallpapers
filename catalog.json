@@ -333,51 +333,50 @@
    "name": "Pocket Post",
    "kind": "live",
    "category": "retro-games",
-   "about": "Two towns, one forest, and a small badger with mail for everybody.",
+   "about": "Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-26",
    "tags": [
     "adventure",
-    "island",
+    "cats",
     "map",
-    "badger",
     "mail",
     "pixels"
    ],
    "needs": 1,
    "colors": [
-    "#83BF8B",
-    "#286678",
-    "#ECDAAC",
-    "#49A4B3"
+    "#5AA4DE",
+    "#BEDF99",
+    "#F7EECE",
+    "#2C3128"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/pocket-post/preview/thumb.webp",
-     "bytes": 21848,
-     "sha256": "f78b50623a892f00be6b7a2a5b8f938b174a3643d3d7ea571457059142abfa6f",
+     "bytes": 16624,
+     "sha256": "47ee01022dc864b3a8d4e1749f3a1ae23a8fa669c3591a4de8d0ab728ba20e0d",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/pocket-post/preview/tall.webp",
-     "bytes": 90932,
-     "sha256": "ecd4810bf321d6302af8d5e01f3f9736e7122e913300a4bcc0e2ca98ca066bf6",
+     "bytes": 48858,
+     "sha256": "6e55477edbfd0db321e69f12be68df5843e05fc5060f0d34ad9d9580fa9d6deb",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/pocket-post/preview/wide.webp",
-     "bytes": 63956,
-     "sha256": "5085760b1c614cb150e683399fd3a4e39a9939a40f73371db82b8faaac75df47",
+     "bytes": 38426,
+     "sha256": "ed65f2963e88a203ffaefd96b3e674fe6c8e8275a61f9fd64f0ff071a2c3dc79",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/pocket-post/preview/motion.webp",
-     "bytes": 1981004,
-     "sha256": "cc2391c2b7bb87cc58957e0cfb720ac5a526c5de041d7154f33c0546114b5c46",
+     "bytes": 3517318,
+     "sha256": "246dbe29ad480d2a33f1eca5bbea7900bd0223ddd8dde4f8267ab2f9fe81a336",
      "w": 216,
      "h": 468
     }
@@ -391,20 +390,20 @@
      },
      "live": {
       "path": "wallpapers/pocket-post/live-night.json",
-      "bytes": 234885,
-      "sha256": "b3487dd9e53c1dfcabc68502e2292515eb510047500dc1b8bd454aa71d70cfea"
+      "bytes": 251920,
+      "sha256": "a362b0184fbb0cb976e94ed31ae5e46e5f4fa558a47580aa0cf13f5631590c44"
      },
      "thumb": {
       "path": "wallpapers/pocket-post/preview/thumb-night.webp",
-      "bytes": 17552,
-      "sha256": "2726666cffab24a1e1dcb69b98632f46d64e98f6e0bed1eb5f178edc3bf2f9eb",
+      "bytes": 12520,
+      "sha256": "2ccbfd2216341cd412e1c157444faaff34303ebebff554329d870f30abd49739",
       "w": 216,
       "h": 468
      },
      "tall": {
       "path": "wallpapers/pocket-post/preview/tall-night.webp",
-      "bytes": 75326,
-      "sha256": "66f3368e73723fe747daa315b3509991fdfecdae68f62520a5e5801ef0b5b5cf",
+      "bytes": 37564,
+      "sha256": "db4cfe1913e9a3f22fca67684febe9ccee4395e8b210d961e7256f199f2324b7",
       "w": 540,
       "h": 1170
      }
@@ -413,20 +412,20 @@
    "files": {
     "live": {
      "path": "wallpapers/pocket-post/live.json",
-     "bytes": 233580,
-     "sha256": "d69755a6b17bf83b68d34d5e4e27ee16e94e55c9ed0c526f8d1d001ee7b420b7"
+     "bytes": 251356,
+     "sha256": "ed85e045c26e9b51590c5f12869917411ddeb243a16b436d4c2bf99d043a2187"
     },
     "tall": {
      "path": "wallpapers/pocket-post/still-tall.webp",
-     "bytes": 276238,
-     "sha256": "c59389e5ce3493ddff19232b8af1ec3be9079410c1875a3d5dea514ae2db9a1e",
+     "bytes": 117850,
+     "sha256": "1325710bf8dc77a1d122b608694ce12030f747fa0de35f9aacb4251401255f7f",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/pocket-post/still-wide.webp",
-     "bytes": 178696,
-     "sha256": "8ad894816d65055b1479a7f59c304e4d1a51fedc030a2430398a1b1ad3eb97c4",
+     "bytes": 106088,
+     "sha256": "dfb6b53b89b78215b923bfb65eac435ef8fb247c53b586a4d106a97da5ce1669",
      "w": 2560,
      "h": 1600
     }

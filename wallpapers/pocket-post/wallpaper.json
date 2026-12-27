@@ -4,9 +4,15 @@
   "kind": "live",
   "category": "retro-games",
   "order": 1,
-  "about": "Two towns, one forest, and a small badger with mail for everybody.",
+  "about": "Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.",
   "added": "2026-12-26",
-  "tags": ["adventure", "island", "map", "badger", "mail", "pixels"],
+  "tags": [
+    "adventure",
+    "cats",
+    "map",
+    "mail",
+    "pixels"
+  ],
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",
   "light": "day"
