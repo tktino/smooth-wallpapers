@@ -16,7 +16,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 ICONS = ROOT / "icons"
 FORMAT, SIDE, MOST_ONE, MOST_SET = 1, 432, 128 * 1024, 4 * 1024 * 1024
 JOBS = """phone messages mail camera photos maps calendar clock music video browser files weather settings store notes calculator games health contacts
-wallet bank shopping food flights car train fitness news books recorder podcasts radio tv translate school drawing recipes coffee tickets
+wallet bank shopping food flights travel car train fitness news books recorder podcasts radio tv translate school drawing recipes coffee tickets
 flashlight compass scanner passwords security assistant search downloads cloud home people pets plants sleep calm sports work gifts tasks meetings""".split()
 MUST = {"id", "name", "about", "tags", "colors", "by", "license", "added", "day", "night"}
 GROUNDS = {"light": (247, 247, 245), "middle": (122, 122, 122), "dark": (10, 13, 22)}
@@ -91,7 +91,7 @@ def picture_at(job):
 def check(sets, d):
     wrong, numbers, jobs = [], {}, []
     need = lambda ok, why: ok or wrong.append(why) or False
-    need(len(JOBS) == 60 == len(set(JOBS)), "JOBS has to name 60 different jobs")
+    need(len(JOBS) == 61 == len(set(JOBS)), "JOBS has to name 61 different jobs")
     need(set(d.jobs) == set(JOBS), f"drawings.json: missing {sorted(set(JOBS) - set(d.jobs))}, not known {sorted(set(d.jobs) - set(JOBS))}")
     need(all(0 < len(j["name"]) <= 24 for j in d.jobs.values()), "drawings.json: a name is 1 to 24 letters")
     for o in sets:
@@ -161,7 +161,7 @@ def pictures(sets, d, again):
         p = ROOT / "docs" / "icons" / f"{name}.webp"
         if again or not p.exists():
             p.parent.mkdir(parents=True, exist_ok=True)
-            all_ = [grid(by[i], "night" if i in ("drawn-night", "drawn-gold") else "day", JOBS, 15, 84, 16, d) for i in ids]
+            all_ = [grid(by[i], "night" if i in ("drawn-night", "drawn-gold") else "day", JOBS, 16, 84, 16, d) for i in ids]
             im = Image.new("RGB", (all_[0].width, sum(q.height for q in all_))); y = 0
             for q in all_:
                 im.paste(q, (0, y)); y += q.height

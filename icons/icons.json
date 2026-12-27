@@ -474,6 +474,11 @@
      "bytes": 14530,
      "sha256": "b40127bc8531058742b13c5357dda8aabdbce0d8e633999a44302f8b869d1fa7"
     },
+    "travel.webp": {
+     "path": "icons/enamel/travel.webp",
+     "bytes": 15858,
+     "sha256": "4ac52cd7d1987d1a18485be7bdd680b833639e5acc5bfca1beb218d7f7f7f6f5"
+    },
     "tv.webp": {
      "path": "icons/enamel/tv.webp",
      "bytes": 17340,
@@ -500,7 +505,7 @@
      "sha256": "1218c650c79009589031c75a07ba34dbf44eee146c25c25694ad41730b7e8b87"
     }
    },
-   "bytes": 986596,
+   "bytes": 1002454,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -558,6 +563,7 @@
      "tickets": "tickets.webp",
      "train": "train.webp",
      "translate": "translate.webp",
+     "travel": "travel.webp",
      "tv": "tv.webp",
      "video": "video.webp",
      "wallet": "wallet.webp",
@@ -622,6 +628,7 @@
      "tickets": "tickets.webp",
      "train": "train.webp",
      "translate": "translate.webp",
+     "travel": "travel.webp",
      "tv": "tv.webp",
      "video": "video.webp",
      "wallet": "wallet.webp",
@@ -938,6 +945,11 @@
      "bytes": 53106,
      "sha256": "03c0b9a82234429f250ba33ed56a7abba8b4808e7ce601fe0d8ced478d02563b"
     },
+    "travel.webp": {
+     "path": "icons/cut-paper/travel.webp",
+     "bytes": 63036,
+     "sha256": "e226f2cbcaa5089cf26ed8b302cb4f712d13e3c79e213340bd532be0fc971a78"
+    },
     "tv.webp": {
      "path": "icons/cut-paper/tv.webp",
      "bytes": 57664,
@@ -964,7 +976,7 @@
      "sha256": "06fef9e98052d336764a0371d7b14a81f6f1e25862050721a126acb76b86fde7"
     }
    },
-   "bytes": 3540810,
+   "bytes": 3603846,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -1022,6 +1034,7 @@
      "tickets": "tickets.webp",
      "train": "train.webp",
      "translate": "translate.webp",
+     "travel": "travel.webp",
      "tv": "tv.webp",
      "video": "video.webp",
      "wallet": "wallet.webp",
@@ -1086,6 +1099,7 @@
      "tickets": "tickets.webp",
      "train": "train.webp",
      "translate": "translate.webp",
+     "travel": "travel.webp",
      "tv": "tv.webp",
      "video": "video.webp",
      "wallet": "wallet.webp",
@@ -1402,6 +1416,11 @@
      "bytes": 17696,
      "sha256": "d03a0c9992982363766838ae93a62232cfebab3615846545b964b67d72e109ae"
     },
+    "travel.webp": {
+     "path": "icons/little-town/travel.webp",
+     "bytes": 16270,
+     "sha256": "a17db797eb255a1f8e638da0a36d1aef4cabe4666f761e2a8e0f8f515716ce09"
+    },
     "tv.webp": {
      "path": "icons/little-town/tv.webp",
      "bytes": 17506,
@@ -1428,7 +1447,7 @@
      "sha256": "4051fbd4ee92076d4f338fa3a84a6cfc6ead1026d17ba738481ad69d4dfd0188"
     }
    },
-   "bytes": 1006828,
+   "bytes": 1023098,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -1486,6 +1505,7 @@
      "tickets": "tickets.webp",
      "train": "train.webp",
      "translate": "translate.webp",
+     "travel": "travel.webp",
      "tv": "tv.webp",
      "video": "video.webp",
      "wallet": "wallet.webp",
@@ -1550,6 +1570,7 @@
      "tickets": "tickets.webp",
      "train": "train.webp",
      "translate": "translate.webp",
+     "travel": "travel.webp",
      "tv": "tv.webp",
      "video": "video.webp",
      "wallet": "wallet.webp",
@@ -1866,6 +1887,11 @@
      "bytes": 23304,
      "sha256": "8466062a81d4750a8acad2c416b49b04fa32f6fe2488bb77c3d996ce9c33cce3"
     },
+    "travel.webp": {
+     "path": "icons/watercolor/travel.webp",
+     "bytes": 23460,
+     "sha256": "2efd2ea39dc343961e6dcdb9d7112e17b186004f7687a86ac5cb50f9a1f0c599"
+    },
     "tv.webp": {
      "path": "icons/watercolor/tv.webp",
      "bytes": 27774,
@@ -1892,7 +1918,7 @@
      "sha256": "17c70b6247f27d9de72b03158f1f2570e97af11983454acacea7c3bb31f78fe2"
     }
    },
-   "bytes": 1460460,
+   "bytes": 1483920,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -1950,6 +1976,7 @@
      "tickets": "tickets.webp",
      "train": "train.webp",
      "translate": "translate.webp",
+     "travel": "travel.webp",
      "tv": "tv.webp",
      "video": "video.webp",
      "wallet": "wallet.webp",
@@ -2014,6 +2041,7 @@
      "tickets": "tickets.webp",
      "train": "train.webp",
      "translate": "translate.webp",
+     "travel": "travel.webp",
      "tv": "tv.webp",
      "video": "video.webp",
      "wallet": "wallet.webp",
@@ -2330,6 +2358,11 @@
      "bytes": 42688,
      "sha256": "3aefbc015f603808351c8bdb64cb032e633ac1b5b223a5d07cc4f7f6a11e82de"
     },
+    "travel.webp": {
+     "path": "icons/white-thread/travel.webp",
+     "bytes": 48290,
+     "sha256": "5e9bb073b3874d6ba1c133fd821c76f43249d52c09b4146135e7764aaf0906a5"
+    },
     "tv.webp": {
      "path": "icons/white-thread/tv.webp",
      "bytes": 46532,
@@ -2356,7 +2389,7 @@
      "sha256": "a94649b647f3062654bc0bf819d8972af38ab5a4f8b0d151fc8d844554c051d2"
     }
    },
-   "bytes": 2847518,
+   "bytes": 2895808,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -2414,6 +2447,7 @@
      "tickets": "tickets.webp",
      "train": "train.webp",
      "translate": "translate.webp",
+     "travel": "travel.webp",
      "tv": "tv.webp",
      "video": "video.webp",
      "wallet": "wallet.webp",
@@ -2478,6 +2512,7 @@
      "tickets": "tickets.webp",
      "train": "train.webp",
      "translate": "translate.webp",
+     "travel": "travel.webp",
      "tv": "tv.webp",
      "video": "video.webp",
      "wallet": "wallet.webp",
@@ -2509,13 +2544,13 @@
    "preview": {
     "day": {
      "path": "icons/tile-street/preview/day.webp",
-     "bytes": 45610,
-     "sha256": "5dafd1abeb683a361743484ffd23f8cb8f82c014a1d1a89b7ac968dabf7d878e"
+     "bytes": 46006,
+     "sha256": "aef78da7b9d63009e678fce9b73091c22cb9b006e490f3cd3199350989d8654d"
     },
     "night": {
      "path": "icons/tile-street/preview/night.webp",
-     "bytes": 43500,
-     "sha256": "3d61713f03ae958bd2652d8fb43656fecc117c0db22784f8bdb205e26f34e72a"
+     "bytes": 43900,
+     "sha256": "7215d039fefd040e02a40abebb600c74b7dde403d1137a89b22391a923eda123"
     }
    },
    "files": {
@@ -2794,6 +2829,11 @@
      "bytes": 25562,
      "sha256": "8975dcd167c5cda5e591d0a205ea6c1c5fc83f965a1f42d0ddc9c2074f1769b7"
     },
+    "travel.webp": {
+     "path": "icons/tile-street/travel.webp",
+     "bytes": 24344,
+     "sha256": "10ba64cba2954540b805cabc307cdac35225bf2cc49e21bcdc439d3c1c630278"
+    },
     "tv.webp": {
      "path": "icons/tile-street/tv.webp",
      "bytes": 27358,
@@ -2811,8 +2851,8 @@
     },
     "weather.webp": {
      "path": "icons/tile-street/weather.webp",
-     "bytes": 31444,
-     "sha256": "dec5c65e08a44678ce297be630cd094ae09953ac87726b2e70ebe416530b1130"
+     "bytes": 35720,
+     "sha256": "ed0bd35b98bd0948b0209852a2cc0693474e233f234fe957a941c3f4dcc4e3eb"
     },
     "work.webp": {
      "path": "icons/tile-street/work.webp",
@@ -2820,7 +2860,7 @@
      "sha256": "c349137e0f40207027045f05c48ec8550b00b370f529d351e1420bee8596a84e"
     }
    },
-   "bytes": 1604226,
+   "bytes": 1632846,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -2878,6 +2918,7 @@
      "tickets": "tickets.webp",
      "train": "train.webp",
      "translate": "translate.webp",
+     "travel": "travel.webp",
      "tv": "tv.webp",
      "video": "video.webp",
      "wallet": "wallet.webp",
@@ -2942,6 +2983,7 @@
      "tickets": "tickets.webp",
      "train": "train.webp",
      "translate": "translate.webp",
+     "travel": "travel.webp",
      "tv": "tv.webp",
      "video": "video.webp",
      "wallet": "wallet.webp",

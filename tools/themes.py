@@ -134,8 +134,12 @@ def entry(path):
     return e
 
 
+# The icons on the home of every preview. The others may change without a new picture.
+SHOWN = "calendar photos maps clock mail music shopping games phone messages camera browser".split()
+
+
 def looks(folder):
-    """A number for all that can be seen of a theme: its colors and files, its wallpaper and its icons. Not its words."""
+    """A number for all that can be seen in the preview of a theme: its colors and files, its wallpaper and the icons on the home. Not its words."""
     o = json.loads((folder / "theme.json").read_text())
     w = ROOT / "wallpapers" / o["wallpaper"]
     about = json.loads((w / "wallpaper.json").read_text())
@@ -144,7 +148,13 @@ def looks(folder):
     if "icons" in o:
         side = next(x for x in json.loads((ROOT / "icons/sets.json").read_text())["sets"] if x["id"] == o["icons"])
         h.update(json.dumps([side["day"], side["night"]], sort_keys=True).encode())
-        seen += [ROOT / "icons/drawings.json"] if "look" in side["day"] else (ROOT / "icons" / o["icons"]).glob("*.webp")
+        if "look" in side["day"]:
+            d = json.loads((ROOT / "icons/drawings.json").read_text())
+            some = lambda jobs: {j: jobs.get(j) for j in SHOWN}
+            used = {side[p]["look"]: d["looks"][side[p]["look"]] for p in ("day", "night")}
+            h.update(json.dumps([d["colors"], some(d["jobs"]), {k: {**v, "jobs": some(v.get("jobs", {}))} for k, v in used.items()}], sort_keys=True).encode())
+        else:
+            seen += [ROOT / "icons" / o["icons"] / f"{j}.webp" for j in SHOWN]
     for f in sorted(set(seen)):
         h.update(hashlib.sha256(f.read_bytes()).digest())
     return h.hexdigest()[:16]
