@@ -22,6 +22,13 @@ Written by `export.html` out of the drawings; do not change it by hand. The page
 - **`rim`:** around the whole drawing together, behind it, `width` in units.
 - **`tone`** has places and no colors: `t0` very light, `t1` light, `t2` middle, `t3` deep, `t4` the dark ground, `t5` deepest color that still shows. The app fills them from the wallpaper.
 
-## More families, eight apps each, to choose from
+## Two more families, all 60 apps each
 
-`families.html`: **Cut paper** (sheets with holes on top of each other, grain, a shadow under each sheet) and **Enamel** (flat colors in cells with a gold line between them, no tile). Each has drawings of its own; they are not the 60 in other colors. Looked at large and at 48 pixels on white, near black and a busy wallpaper; their contrast is not measured.
+- **Enamel** (`enamel.js`, `enamel.webp`): flat colors in cells with a gold line between them, no tile.
+- **Cut paper** (`paper.js`, `paper.webp`): a tile of colored sheets with a hole that fits the app, the thing in it, grain, a shadow under each sheet.
+
+Both have drawings of their own; they are not the first 60 in other colors. `family.html?f=enamel` (or `paper`, with `&rows=1` for 48 pixels) shows them, `homes2.html` four homes. `small.webp` has the 48 pixel rows.
+
+`enamel(name, bare, ground)` and `paper(name, bare, ground)`: the ground is `light`, `middle` or `dark` as above. It changes only the edge: a darker edge around the gold on a middle wallpaper, and for paper a thin deep or light sheet under the tile.
+
+**Contrast** (`check2.html`, takes minutes): the outline of every app in both families stands out 3 to 1 on 60 percent or more, on plain light, middle and dark. For paper the thing in the hole is measured against the sheets too: 47 of 60 reach 60 percent, 13 are under it (lowest Calm and Maps with 22, Notes 31, Calendar 38). The shadow helps there and they were clear by eye at 48 pixels.
