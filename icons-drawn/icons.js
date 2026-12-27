@@ -68,17 +68,24 @@ const DEEP = ['Flashlight', 'Plants', 'Phone', 'Notes', 'Passwords', 'Files'];  
 const tile = n => (PLATE[n] || ICONS[n]?.[0]).map(h => forWhite(h, DEEP.includes(n) ? 4.5 : 3.5));
 // In one color, an accent on white has to be the deep one
 const DEEPER = ['Calendar', 'Tasks', 'Podcasts', 'Compass', 'Meetings', 'Coffee'];
-// The rim of a drawing without a tile: dark, or light on a dark wallpaper. So it is seen everywhere.
-const rim = (k, dark) => `<filter id="${k}r" x="-20%" y="-20%" width="140%" height="140%"><feMorphology in="SourceAlpha" operator="dilate" radius="1.1" result="o"/><feGaussianBlur in="o" stdDeviation=".35" result="s"/><feFlood flood-color="${dark ? '#DDE4F5' : '#14182E'}" flood-opacity="${dark ? .8 : .85}"/><feComposite in2="s" operator="in"/><feComposite in="SourceGraphic"/></filter>`;
-function icon(name, look, tone, bare, dark) {
-  const [a, b, c, art] = ICONS[name], k = 'i' + nr++;
-  let col = { a, b, c, w: ['#FFFFFF', '#E6ECF7'], d: ['#2A2F4A', '#151930'], s: ['#C9D2E4', '#B4BFD6'], e: ['#FF6B7A', '#EA3557'], g: ['#5FE39A', '#1FB573'], f: ['#BDE6FF', '#6FAEE8'], b2: ['#FFD15C', '#FFA52B'], c2: ['#FFE1A8', '#FFC76B'] }, plate = '', scale = '';
-  if (look == 'night') { plate = `<path d="${SQ}" fill="url(#${k}p)"/><path d="${SQ}" fill="none" stroke="#fff" stroke-opacity=".10" stroke-width="1.5"/>`; scale = 'translate(54 54) scale(.66) translate(-54 -54)' }
-  if (look == 'gloss') {  col = { a: ['#FFFFFF', '#F2F5FF'], c: ['#FFFFFF', '#FFFFFF'], w: tile(name), d: [b[1], b[1]], s: tile(name), e: ['#fff', '#fff'], g: ['#fff', '#fff'], f: tile(name), b2: ['#FFE9A8', '#FFD25A'], c2: tile(name) }; col.b = ['#FFFFFFDC', '#FFFFFFC4']; col.c = ['#FFE9A8', '#FFD25A']; Object.assign(col, (GLOSS[name] || (() => ({})))(tile(name), ['#FFFFFF', '#F2F5FF'], ['#FFFFFFE4', '#FFFFFFD0'])); plate = `<path d="${SQ}" fill="url(#${k}p)"/><path d="${SQ}" fill="url(#shine)"/>`; scale = 'translate(54 54) scale(.66) translate(-54 -54)' }
+const RIM = { light: { width: .9, color: '#14182E', opacity: .7 }, middle: { width: 1.1, color: '#0B0E1E', opacity: 1 }, dark: { width: .75, color: '#DDE4F5', opacity: .85 } }, RIM_TONE = { ...RIM, light: { ...RIM.light, opacity: .85 } }, ground = d => d === true || d === 1 ? 'dark' : d || 'light';
+// The rim of a drawing without a tile: thin and dark on a light wallpaper, stronger on a middle one, light on a dark one. So it is seen everywhere.
+const rim = (k, dark, RIM) => `<filter id="${k}r" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur in="SourceAlpha" stdDeviation="${RIM[ground(dark)].width * 1.2}"/><feComponentTransfer result="s"><feFuncA type="linear" slope="4" intercept="-.31"/></feComponentTransfer><feFlood flood-color="${RIM[ground(dark)].color}" flood-opacity="${RIM[ground(dark)].opacity}"/><feComposite in2="s" operator="in"/><feComposite in="SourceGraphic"/></filter>`;
+function colors(name, look, tone) {
+  const [a, b, c] = ICONS[name];
+  let col = { a, b, c, w: ['#FFFFFF', '#E6ECF7'], d: ['#2A2F4A', '#151930'], s: ['#C9D2E4', '#B4BFD6'], e: ['#FF6B7A', '#EA3557'], g: ['#5FE39A', '#1FB573'], f: ['#BDE6FF', '#6FAEE8'], b2: ['#FFD15C', '#FFA52B'], c2: ['#FFE1A8', '#FFC76B'] };
+  if (look == 'night') { }
+  if (look == 'gloss') {  col = { a: ['#FFFFFF', '#F2F5FF'], c: ['#FFFFFF', '#FFFFFF'], w: tile(name), d: [b[1], b[1]], s: tile(name), e: ['#fff', '#fff'], g: ['#fff', '#fff'], f: tile(name), b2: ['#FFE9A8', '#FFD25A'], c2: tile(name) }; col.b = ['#FFFFFFDC', '#FFFFFFC4']; col.c = ['#FFE9A8', '#FFD25A']; Object.assign(col, (GLOSS[name] || (() => ({})))(tile(name), ['#FFFFFF', '#F2F5FF'], ['#FFFFFFE4', '#FFFFFFD0'])); }
   if (look == 'tone') { const t = tone; col = { a: [t[1], t[2]], b: [t[3], t[3]], c: [t[0], t[0]], w: [t[0], t[0]], d: [t[4], t[4]], s: [t[2], t[2]], e: [t[1], t[1]], g: [t[2], t[2]], f: [t[0], t[0]], b2: [t[3], t[3]], c2: [t[1], t[1]] }; col.d = [t[5] || t[4], t[5] || t[4]]; if (DEEPER.includes(name)) col.c = [t[5] || t[3], t[5] || t[3]] }
   if (look == 'night') { col.d = ['#8E9ABF', '#66729A']; for (const r in col) col[r] = col[r].map(onNight) }
+  return col
+}
+function icon(name, look, tone, bare, dark) {
+  const [a, b, c, art] = ICONS[name], k = 'i' + nr++;
+  const col = colors(name, look, tone), tiled = look == 'night' || look == 'gloss', scale = tiled ? 'translate(54 54) scale(.66) translate(-54 -54)' : '';
+  const plate = !tiled ? '' : `<path d="${SQ}" fill="url(#${k}p)"/>` + (look == 'night' ? `<path d="${SQ}" fill="none" stroke="#fff" stroke-opacity=".10" stroke-width="1.5"/>` : `<path d="${SQ}" fill="url(#shine)"/>`);
   const p = look == 'night' ? NIGHT : tile(name);
   const g = (id, [x, y]) => `<linearGradient id="${k}${id}" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="${x}"/><stop offset="1" stop-color="${y}"/></linearGradient>`;
   const body = art.replace(/@(\w\d?)/g, (_, r) => `url(#${k}${r})`).replace(/pl(?=["')])/g, k + 'pl');
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 116 118" class="${look}" style="--glow:${a[1]}"><defs>${Object.entries(col).map(([r, v]) => g(r, v)).join('')}${g('p', p)}${rim(k, dark)}<clipPath id="${k}q"><path d="${SQ}"/></clipPath><linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".07"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".10"/></linearGradient></defs>${bare ? '' : plate}<g transform="${scale}"><g ${look == 'loose' || look == 'tone' ? `filter="url(#${k}r)"` : ''}>${body}</g></g></svg>`
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 116 118" class="${look}" style="--glow:${a[1]}"><defs>${Object.entries(col).map(([r, v]) => g(r, v)).join('')}${g('p', p)}${rim(k, dark, look == 'tone' ? RIM_TONE : RIM)}<clipPath id="${k}q"><path d="${SQ}"/></clipPath><linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".07"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".10"/></linearGradient></defs>${bare ? '' : plate}<g transform="${scale}"><g ${look == 'loose' || look == 'tone' ? `filter="url(#${k}r)"` : ''}>${body}</g></g></svg>`
 }

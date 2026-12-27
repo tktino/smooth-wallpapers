@@ -1,0 +1,32 @@
+<!doctype html><meta charset="utf-8"><body><pre id="out">wait</pre><script src="icons.js"></script><script src="icons2.js"></script><script>
+// Writes drawings.json out of the drawings, reads it again as an app would, and compares both, dot by dot.
+const num=v=>+(+v).toFixed(3),TT=['t0','t1','t2','t3','t4','t5'];
+function layers(art){let clip=null;const doc=new DOMParser().parseFromString('<svg xmlns="http://www.w3.org/2000/svg">'+art+'</svg>','image/svg+xml');if(doc.querySelector('parsererror'))throw Error(art);
+ const cp=doc.querySelector('clipPath');if(cp)clip=shape(cp.firstElementChild);
+ function shape(e){const a=n=>e.getAttribute(n),t=e.tagName;return t=='path'?{path:a('d')}:t=='rect'?{rect:['x','y','width','height','rx'].map(n=>num(a(n)||0))}:t=='circle'?{circle:['cx','cy','r'].map(n=>num(a(n)))}:t=='ellipse'?{ellipse:['cx','cy','rx','ry'].map(n=>num(a(n)))}:(()=>{throw Error(t)})()}
+ const own=(e,up)=>{const o={...up};for(const n of ['fill','stroke','stroke-width','opacity','stroke-linecap'])if(e.hasAttribute(n))o[n]=n=='opacity'?(up.opacity??1)*e.getAttribute(n):e.getAttribute(n);return o};
+ const walk=(e,up)=>[...e.children].filter(c=>c.tagName!='defs').flatMap(c=>{const s=own(c,up),tr=c.getAttribute('transform'),turn=tr&&tr.match(/rotate\(([^)]+)\)/)[1].split(/[ ,]+/).map(num);
+  if(c.tagName=='g'){const g={group:walk(c,s)};if(turn)g.turn=turn;if(c.getAttribute('class')=='up')g.shadow=true;if(c.hasAttribute('clip-path'))g.clip=true;return Object.keys(g).length==1?g.group:g.group.length==1&&!g.turn&&!g.clip&&!g.group[0].turn&&!g.group[0].group?[{...g.group[0],shadow:true}]:[g]}
+  const o=shape(c),role=v=>v[0]=='@'?v.slice(1):v;if(s.fill&&s.fill!='none')o.fill=role(s.fill);if(s.stroke)o.line={color:role(s.stroke),width:num(s['stroke-width'])};if(s.stroke&&s['stroke-linecap']!='round'&&!o.fill)o.line.flat=true;if(s.opacity!=null&&s.opacity!=1)o.opacity=num(s.opacity);if(turn)o.turn=turn;return[o]});
+ return{...(clip?{clip}:{}),layers:walk(doc.documentElement,{})}}
+const used=l=>new Set(JSON.stringify(l).match(/"(?:fill|color)":"[a-z]\d?"/g).map(s=>s.match(/:"(.*)"/)[1])),same=(x,y)=>JSON.stringify(x)==JSON.stringify(y);
+const names=Object.keys(ICONS),J={version:1,size:108,outline:SQ,shadow:{down:2.5,blur:2.5,color:'#101230',opacity:.3},gradient:[.2,0,.7,1],colors:{},jobs:{},looks:{}};
+{const c=colors('Phone','loose');for(const r in c)if(!'abc'.includes(r))J.colors[r]=c[r]}
+for(const n of names){const[a,b,c,art]=ICONS[n];J.jobs[n.toLowerCase()]={colors:{a,b,c},...layers(art)}}
+for(const [l,x] of Object.entries({loose:{rim:RIM},night:{tile:NIGHT,edge:{color:'#FFFFFF',opacity:.1,width:1.5},scale:.66},gloss:{shine:[['#FFFFFF',.07,0],['#FFFFFF',0,.5],['#000000',.1,1]],scale:.66},tone:{rim:RIM_TONE,wallpaper:true}})){
+ const L=J.looks[l]={...x,colors:{},jobs:{}},all=Object.fromEntries(names.map(n=>[n,colors(n,l,TT)]));
+ if(l!='loose')for(const r in all.Phone){const m={};for(const n of names){const k=JSON.stringify(all[n][r]);m[k]=(m[k]||0)+1}const[k,q]=Object.entries(m).sort((x,y)=>y[1]-x[1])[0];if(q>8)L.colors[r]=JSON.parse(k)}
+ for(const n of names){const id=n.toLowerCase(),o={},u=used(J.jobs[id].layers);for(const r of u){const v=all[n][r];if(!same(v,L.colors[r]||J.jobs[id].colors[r]||J.colors[r]))o[r]=v}if(l=='gloss')o.tile=tile(n);if(Object.keys(o).length)L.jobs[id]=o}}
+const text=JSON.stringify(J),D=JSON.parse(text);
+// ---- the reader: knows the file and nothing else
+function read(id,l,T,dark){const k='r'+nr++,j=D.jobs[id],K=D.looks[l],own=K.jobs[id]||{},defs={};let cl='';
+ const col=c=>{if(c[0]=='#')return c;const v=(own[c]||K.colors[c]||j.colors[c]||D.colors[c]).map(q=>q[0]=='t'?T[q[1]]:q);defs[c]=v;return`url(#${k}${c})`};
+ const geo=o=>o.path?`<path d="${o.path}"`:o.rect?`<rect x="${o.rect[0]}" y="${o.rect[1]}" width="${o.rect[2]}" height="${o.rect[3]}" rx="${o.rect[4]}"`:o.circle?`<circle cx="${o.circle[0]}" cy="${o.circle[1]}" r="${o.circle[2]}"`:`<ellipse cx="${o.ellipse[0]}" cy="${o.ellipse[1]}" rx="${o.ellipse[2]}" ry="${o.ellipse[3]}"`;
+ const one=o=>{const x=(o.turn?` transform="rotate(${o.turn})"`:'')+(o.clip?` clip-path="url(#${k}cl)"`:'');return o.group?`<g${x}>${o.group.map(one).join('')}</g>`:geo(o)+` fill="${o.fill?col(o.fill):'none'}"`+(o.line?` stroke="${col(o.line.color)}" stroke-width="${o.line.width}" stroke-linejoin="round" ${o.line.flat?'':'stroke-linecap="round"'}`:'')+(o.opacity?` opacity="${o.opacity}"`:'')+x+'/>'};
+ const body=j.layers.map(one).join('');if(j.clip)cl=`<clipPath id="${k}cl">${geo(j.clip)}/></clipPath>`;const[a,b,c,d]=D.gradient,g=(i,v)=>`<linearGradient id="${k}${i}" x1="${a}" y1="${b}" x2="${c}" y2="${d}"><stop stop-color="${v[0]}"/><stop offset="1" stop-color="${v[1]}"/></linearGradient>`;
+ let plate='',tl=own.tile||K.tile;if(tl)plate=`<path d="${D.outline}" fill="url(#${k}tile)"/>`+(K.edge?`<path d="${D.outline}" fill="none" stroke="${K.edge.color}" stroke-opacity="${K.edge.opacity}" stroke-width="${K.edge.width}"/>`:'')+(K.shine?`<path d="${D.outline}" fill="url(#${k}sh)"/>`:'');
+ return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 116 118"><defs>${cl}${Object.entries(defs).map(e=>g(...e)).join('')}${tl?g('tile',tl):''}${K.shine?`<linearGradient id="${k}sh" x2="0" y2="1">${K.shine.map(s=>`<stop offset="${s[2]}" stop-color="${s[0]}" stop-opacity="${s[1]}"/>`).join('')}</linearGradient>`:''}${K.rim?rim(k,dark,K.rim):''}</defs>${plate}<g transform="${K.scale?`translate(54 54) scale(${K.scale}) translate(-54 -54)`:''}"><g ${K.rim?`filter="url(#${k}r)"`:''}>${body}</g></g></svg>`}
+const S=192,cv=document.createElement('canvas');cv.width=cv.height=S;const x=cv.getContext('2d',{willReadFrequently:true});
+const px=async s=>{const i=new Image();i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s.replace('<svg ','<svg width="192" height="192" '));await i.decode();x.clearRect(0,0,S,S);x.drawImage(i,0,0,S,S);return x.getImageData(0,0,S,S).data};
+(async()=>{const T=['#FFF7E4','#F6D48A','#D9A048','#BC8238','#0B2A20','#A06A2A'],bad=[];let n=0;for(const q of names)for(const[l,d]of[['loose',0],['loose',1],['loose','middle'],['night',1],['gloss',0],['tone',1]]){const a=await px(icon(q,l,T,false,d)),b=await px(read(q.toLowerCase(),l,T,d));let m=0,cnt=0;for(let i=0;i<a.length;i++){const e=Math.abs(a[i]-b[i]);if(e>m)m=e;if(e>8)cnt++}n++;if(m>8)bad.push(q+' '+l+' '+m+' '+cnt)}
+out.textContent='START\n'+text+'\nMID\ncompared '+n+', different: '+(bad.join('; ')||'none')+'\nEND'})().catch(e=>out.textContent='START\nMID\n'+e.stack+'\nEND')</script>
