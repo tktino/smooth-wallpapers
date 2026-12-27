@@ -1,0 +1,12 @@
+{
+ "name": "Nvidia worker",
+ "log": [
+  {
+   "at": "2026-12-27T16:00:32Z",
+   "what": "The machine's first session went offline; a second one takes over"
+  }
+ ],
+ "job": "Paints the 24 icon sets",
+ "state": "waiting",
+ "at": "2026-12-27T16:00:32Z"
+}
