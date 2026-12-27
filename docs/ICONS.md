@@ -12,6 +12,8 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | Drawn, in Gold | Cream and gold, deeper by day | looks `gold-day` and `gold` |
 | Enamel | Color in cells of gold | `icons/enamel/` |
 | Cut Paper | A scene from layers of paper | `icons/cut-paper/` |
+| A Little Town | A building for each app, seen from above | `icons/little-town/` |
+| Watercolor | Washes and an ink line on paper | `icons/watercolor/` |
 
 ## The 60 jobs
 
@@ -40,6 +42,8 @@ Every set has all of them: phone, messages, mail, camera, photos, maps, calendar
 - **Every icon can be seen:** at least 60 percent of its outline stands out 3 to 1 or more, on plain light, middle and dark. On a tile, the drawing is measured against its tile. `python3 tools/icons.py --numbers` says how each set does.
 
 **Written down, not checked:** in Cut Paper the thing in the middle is also meant to stand out from the paper around it. On 15 of 60 less than 60 percent of its outline reaches 3 to 1: calm and maps 22, notes 31, calendar 38, car 44, photos 46, music 47, gifts and weather 49, flights 54, contacts, sleep and wallet 55, flashlight 56, people 59. The shadow under each sheet helps them. All of this is measured on plain grounds, not on a busy wallpaper.
+
+**A Little Town and Watercolor on busy wallpapers:** all 60 were tried at 48 dp on White Thread, Tile Street, Cooling Fields, Hover Race and Pocket Post, by day and at night, each in more than 50 places. In the middle place Watercolor has 75 percent of its outline or more at 3 to 1, on all ten pictures. A Little Town has less: half to seven eighths for the middle icon, and the least is Maps with 43 on Pocket Post at night. It has one thin dark edge, and what is inside has to carry the rest. By eye all could be told apart.
 
 ## Cozy Magic, the pixel set
 

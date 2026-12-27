@@ -155,6 +155,58 @@
    "night": {
     "drawn": "all"
    }
+  },
+  {
+   "id": "little-town",
+   "name": "A Little Town",
+   "about": "Every app has a building of its own, with its sign on the roof.",
+   "tags": [
+    "town",
+    "buildings",
+    "tiny",
+    "colorful"
+   ],
+   "colors": [
+    "#2FA866",
+    "#FFB733",
+    "#F2574B",
+    "#35B8F5"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
+  },
+  {
+   "id": "watercolor",
+   "name": "Watercolor",
+   "about": "Painted with water and color, with an ink line, and cut out of paper.",
+   "tags": [
+    "watercolor",
+    "ink",
+    "painted",
+    "colorful"
+   ],
+   "colors": [
+    "#DE4A48",
+    "#3C86D8",
+    "#22A58C",
+    "#F6BE3E"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
   }
  ]
 }

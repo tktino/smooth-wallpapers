@@ -356,7 +356,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Six sets, 60 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Eight sets, 60 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -369,6 +369,14 @@ Six sets, 60 icons in each. Every app is a thing of its own, not a sign on a pla
 **Cut Paper**, a little scene for each app.
 
 <img src="docs/icons/cut-paper.webp" width="760" alt="60 icons cut from layers of colored paper">
+
+**A Little Town**: a building for each app, with its sign on the roof.
+
+<img src="docs/icons/little-town.webp" width="760" alt="60 small buildings seen from above, one for each app">
+
+**Watercolor**: washes of color and an ink line, cut out of paper.
+
+<img src="docs/icons/watercolor.webp" width="760" alt="60 icons painted in watercolor with an ink line">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 
