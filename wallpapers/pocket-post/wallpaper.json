@@ -1,0 +1,13 @@
+{
+  "id": "pocket-post",
+  "name": "Pocket Post",
+  "kind": "live",
+  "category": "retro-games",
+  "order": 1,
+  "about": "Two towns, one forest, and a small badger with mail for everybody.",
+  "added": "2026-12-26",
+  "tags": ["adventure", "island", "map", "badger", "mail", "pixels"],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

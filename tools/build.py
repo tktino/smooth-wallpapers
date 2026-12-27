@@ -172,6 +172,9 @@ def motion(live, path):
     m = round(loop * fps)
     frames = [live.draw(*MOTION, live.still + loop * i / m).convert("RGB") for i in range(m)]
     frames[0].save(path, "WEBP", save_all=True, append_images=frames[1:], duration=round(1000 / fps), loop=0, quality=45, method=4)
+    if path.stat().st_size > 4 * 1024 * 1024:                    # the whole picture moves: half as many frames, still one whole loop
+        frames = frames[::2]
+        frames[0].save(path, "WEBP", save_all=True, append_images=frames[1:], duration=round(2000 / fps), loop=0, quality=35, method=6)
     print("made", path.relative_to(ROOT))
 
 

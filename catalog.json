@@ -1,7 +1,7 @@
 {
  "format": 1,
  "home": "https://raw.githubusercontent.com/tktino/smooth-wallpapers/main/",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "categories": [
   {
    "id": "living",
@@ -328,6 +328,110 @@
   }
  ],
  "wallpapers": [
+  {
+   "id": "pocket-post",
+   "name": "Pocket Post",
+   "kind": "live",
+   "category": "retro-games",
+   "about": "Two towns, one forest, and a small badger with mail for everybody.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-26",
+   "tags": [
+    "adventure",
+    "island",
+    "map",
+    "badger",
+    "mail",
+    "pixels"
+   ],
+   "needs": 1,
+   "colors": [
+    "#83BF8B",
+    "#286678",
+    "#ECDAAC",
+    "#49A4B3"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/pocket-post/preview/thumb.webp",
+     "bytes": 21848,
+     "sha256": "f78b50623a892f00be6b7a2a5b8f938b174a3643d3d7ea571457059142abfa6f",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/pocket-post/preview/tall.webp",
+     "bytes": 90932,
+     "sha256": "ecd4810bf321d6302af8d5e01f3f9736e7122e913300a4bcc0e2ca98ca066bf6",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/pocket-post/preview/wide.webp",
+     "bytes": 63956,
+     "sha256": "5085760b1c614cb150e683399fd3a4e39a9939a40f73371db82b8faaac75df47",
+     "w": 880,
+     "h": 560
+    },
+    "motion": {
+     "path": "wallpapers/pocket-post/preview/motion.webp",
+     "bytes": 1981004,
+     "sha256": "cc2391c2b7bb87cc58957e0cfb720ac5a526c5de041d7154f33c0546114b5c46",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 48,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/pocket-post/live-night.json",
+      "bytes": 234885,
+      "sha256": "b3487dd9e53c1dfcabc68502e2292515eb510047500dc1b8bd454aa71d70cfea"
+     },
+     "thumb": {
+      "path": "wallpapers/pocket-post/preview/thumb-night.webp",
+      "bytes": 17552,
+      "sha256": "2726666cffab24a1e1dcb69b98632f46d64e98f6e0bed1eb5f178edc3bf2f9eb",
+      "w": 216,
+      "h": 468
+     },
+     "tall": {
+      "path": "wallpapers/pocket-post/preview/tall-night.webp",
+      "bytes": 75326,
+      "sha256": "66f3368e73723fe747daa315b3509991fdfecdae68f62520a5e5801ef0b5b5cf",
+      "w": 540,
+      "h": 1170
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/pocket-post/live.json",
+     "bytes": 233580,
+     "sha256": "d69755a6b17bf83b68d34d5e4e27ee16e94e55c9ed0c526f8d1d001ee7b420b7"
+    },
+    "tall": {
+     "path": "wallpapers/pocket-post/still-tall.webp",
+     "bytes": 276238,
+     "sha256": "c59389e5ce3493ddff19232b8af1ec3be9079410c1875a3d5dea514ae2db9a1e",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/pocket-post/still-wide.webp",
+     "bytes": 178696,
+     "sha256": "8ad894816d65055b1479a7f59c304e4d1a51fedc030a2430398a1b1ad3eb97c4",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
   {
    "id": "bit-garden",
    "name": "The Gardener of Bits",
