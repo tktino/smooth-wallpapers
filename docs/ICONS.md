@@ -14,6 +14,7 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | Cut Paper | A scene from layers of paper | `icons/cut-paper/` |
 | A Little Town | A building for each app, seen from above | `icons/little-town/` |
 | Watercolor | Washes and an ink line on paper | `icons/watercolor/` |
+| White Thread | Patches of indigo and linen with stitches of cotton | `icons/white-thread/` |
 
 ## The 60 jobs
 

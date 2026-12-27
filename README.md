@@ -367,7 +367,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Eight sets, 60 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Nine sets, 60 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -388,6 +388,10 @@ Eight sets, 60 icons in each. Every app is a thing of its own, not a sign on a p
 **Watercolor**: washes of color and an ink line, cut out of paper.
 
 <img src="docs/icons/watercolor.webp" width="760" alt="60 icons painted in watercolor with an ink line">
+
+**White Thread**: indigo and linen patches with diamonds stitched in white cotton.
+
+<img src="docs/icons/white-thread.webp" width="760" alt="60 icons sewn from indigo and linen">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 
