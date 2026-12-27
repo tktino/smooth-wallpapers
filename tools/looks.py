@@ -349,6 +349,28 @@ def middle(layers):
     return [{**l, "at": [0.5, 0.5], "off": [round(l["off"][0] - 269.4, 2), round(l["off"][1] - 179.4, 2)]} if l.get("at") == [0, 0] else l for l in layers]
 
 
+def edged(o):
+    """The first dots stand 0.6 inside the window (see middle), and some launchers round that to a bare line. So what stands
+    still there gets one more row above and one more column on the left, and the ground has the colors of the picture."""
+    top, left, low = -179.4, -269.4, None
+    for i, l in enumerate(o["layers"]):
+        if l["kind"] != "pixels" or l.get("moves") or l.get("at") != [0.5, 0.5]:
+            continue
+        rows, (x, y), c = list(l["rows"]), l["off"], l["cell"]
+        wide = max(map(len, rows))
+        if abs(y - top) < 0.05:
+            if abs(x - left) < 0.05 and low is None:
+                inks = [l["colors"][k] for k in rows[0] if k in l["colors"]]
+                low = max(sorted(set(inks)), key=inks.count) if inks else None
+            rows, y = [rows[0]] + rows, round(y - c, 2)
+        if abs(x - left) < 0.05:
+            rows, x = [r[:1] + r for r in (q.ljust(wide, ".") for q in rows)], round(x - c, 2)
+        o["layers"][i] = {**l, "rows": rows, "off": [x, y]}
+    if low:
+        o["ground"] = {**o["ground"], "colors": [low, low]}
+    return o
+
+
 def save(d, state, part, layers, colors=("#808080", "#808080")):
     """layers: what draw() gives, or (layers, things) where something answers a finger. Things then have `off`: the layers that rest meanwhile,
     which come on top, or a list of `_tag`s of layers. with_: the `_tag` of a layer that moves and takes the thing along."""
@@ -367,6 +389,7 @@ def save(d, state, part, layers, colors=("#808080", "#808080")):
     o["layers"], tags = [l for l, _ in all_], [g for _, g in all_]
     n = len(all_) - len(own)
     o["layers"] = middle(o["layers"])
+    o = edged(o)
     (d / "scenes").mkdir(exist_ok=True)
     text = json.dumps(ready(o), separators=(",", ":"), ensure_ascii=False) + "\n"
     (d / "scenes" / f"{state}-{part}.json").write_text(text)
