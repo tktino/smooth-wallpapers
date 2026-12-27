@@ -242,7 +242,7 @@ def bigger(l, k=1.5):
 
 def slim(layers, most=60, margin=6):
     """The same picture in less room: dots that something solid always covers are left out, and a sprite with much empty ground becomes several tight ones."""
-    plain = lambda l: l["kind"] == "pixels" and not l.get("tile") and l.get("at") == [0, 0] and l.get("hold") == [0, 0] and not any(m["what"] in ("scale", "turn") for m in l.get("moves", []))
+    plain = lambda l: "_tag" not in l and l["kind"] == "pixels" and not l.get("tile") and l.get("at") == [0, 0] and l.get("hold") == [0, 0] and not any(m["what"] in ("scale", "turn") for m in l.get("moves", []))
     fixed = lambda l: plain(l) and not l.get("moves")
     cells = lambda l: np.array([list(r.ljust(max(map(len, l["rows"])), ".")) for r in l["rows"]])
     work = [[l, cells(l), 0, 0] if plain(l) else [l, None, 0, 0] for l in layers]
@@ -350,27 +350,41 @@ def middle(layers):
 
 
 def save(d, state, part, layers, colors=("#808080", "#808080")):
-    """layers: what draw() gives, or (layers, things) where something answers a finger. Things then have `off`: the layers that rest meanwhile."""
+    """layers: what draw() gives, or (layers, things) where something answers a finger. Things then have `off`: the layers that rest meanwhile,
+    which come on top, or a list of `_tag`s of layers. with_: the `_tag` of a layer that moves and takes the thing along."""
     from grid import ready
     layers, things = layers if isinstance(layers, tuple) else (layers, {})
-    big = lambda ls: [bigger({k: v for k, v in l.items() if k[0] != "_"}) for l in ls]
-    own = [l for t in things.values() for l in t["off"]]
+    big = lambda ls: [bigger({k: v for k, v in l.items() if k[0] != "_" or k == "_tag"}) for l in ls]
+    own = [l for t in things.values() for l in t["off"] if isinstance(l, dict)]
     o = {"format": 1, "loop": LOOP, "fps": 30, "clock": 1.0, "still": 3.55, "ground": {"colors": list(colors), "at": [0, 1]}, "layers": slim(big(layers), 60 - len(own)) + [spell(l) for l in big(own)]}
+    tags = [l.pop("_tag", None) for l in o["layers"]]
+    at, all_ = {}, []
+    for l, g in zip(o["layers"], tags):                          # where the marks stood
+        if l["kind"] == "mark":
+            at[g] = len(all_) - 1
+        else:
+            all_.append((l, g))
+    o["layers"], tags = [l for l, _ in all_], [g for _, g in all_]
+    n = len(all_) - len(own)
     o["layers"] = middle(o["layers"])
-    n = len(o["layers"]) - len(own)
     (d / "scenes").mkdir(exist_ok=True)
     text = json.dumps(ready(o), separators=(",", ":"), ensure_ascii=False) + "\n"
     (d / "scenes" / f"{state}-{part}.json").write_text(text)
     say = ""
     if things:
         for t in things.values():
-            t["off"], n = list(range(n, n + len(t["off"]))), n + len(t["off"])
+            mine = sum(isinstance(l, dict) for l in t["off"])
+            t["off"], n = [i for i, g in enumerate(tags) if g and g in [l for l in t["off"] if isinstance(l, str)]] + list(range(n, n + mine)), n + mine
+            if t.get("with"):
+                t["with"] = tags.index(t["with"])
+            if t.get("over"):
+                t["over"] = at[t["over"]]
             x, y, w, h = (v * CELL * 1.5 for v in t["box"])
             t["at"], t["box"] = [0.5, 0.5], [round(v, 1) for v in (x - 270, y - 180, w, h)]
             for a in t["answers"]:
                 a["layers"] = middle([spell(l) for l in big(a["layers"])])
         (d / "touch").mkdir(exist_ok=True)
-        touch = json.dumps({"format": 1, "things": {k: {a: t[a] for a in ("say", "at", "box", "off", "answers")} for k, t in things.items()}}, separators=(",", ":"), ensure_ascii=False) + "\n"
+        touch = json.dumps({"format": 1, "things": {k: {a: t[a] for a in ("say", "at", "box", "with", "over", "off", "answers") if t.get(a) is not None} for k, t in things.items()}}, separators=(",", ":"), ensure_ascii=False) + "\n"
         (d / "touch" / f"{state}-{part}.json").write_text(touch)
         say = f", touch {len(touch.encode()) // 1024} KB"
     print(f"{d.name} {state} {part}: {len(o['layers'])} layers, {len(text) // 1024} KB{say}", flush=True)

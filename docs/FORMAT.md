@@ -120,12 +120,14 @@ A touch file belongs to one live file and says what in it can be tapped and what
 | --- | --- |
 | `say` | Its name, for screen readers |
 | `at`, `box` | Where a tap counts: a place as for layers, then left, top, width and height in units, counted from there. At least 48 by 48. Where two overlap, the later one wins. |
+| `with` | The number of a layer of the live file that takes the thing along, or left out. Then its `box` and all layers of its answers are shifted by the `x` and `y` moves of that layer, at the second of the loop: a tram rings its bell while it drives. |
+| `over` | Its answers are drawn right after the layer of the live file with this number, also when that one rests. Left out: on top of everything. |
 | `off` | The numbers of the layers of the live file that rest while one of its answers plays, counted from 0. No two things share one. |
-| `answers` | Choose one at random, but never the last one again. One with `rare` should come about one time in ten. |
+| `answers` | Choose one at random, but never the last one again, unless it is the only one. One with `rare` should come about one time in ten. |
 | `seconds` | How long it takes |
 | `best` | With Reduce motion, show only this second of it, for about two seconds, with a soft fade |
 | `then` | Who joins in: the thing, its answer, and how many seconds after the tap. One that is busy already is left alone. |
-| `layers` | Layers as in a live file, placed the same way. Draw them **on top of everything**, in this order. Their time starts at 0 with the tap and ends at `seconds`. `every` of each move is `seconds`, so each runs once. |
+| `layers` | Layers as in a live file, placed the same way. Draw them where `over` says, in this order. Their time starts at 0 with the tap and ends at `seconds`. `every` of each move is `seconds`, so each runs once. |
 
 At the start and at the end an answer shows the resting picture, dot for dot, at any second of the loop, so nobody sees a cut. The rest of the live file goes on as before. While something answers, a tap on it does nothing.
 
