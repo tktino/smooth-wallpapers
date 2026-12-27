@@ -14,12 +14,12 @@ Every app is a thing of its own: its own outline, several colors, layers with li
 
 Written by `export.html` out of the drawings; do not change it by hand. The page also reads the file again, knowing nothing else, and compares the result with the drawings in all looks: the same, but for a few dots at the edge of the ball of Sports. The shadows of the layers are left out of that comparison.
 
-- **Space:** 108 by 108 units, `outline` is our tile.
-- **`jobs`**: one entry for each app, with its own colors `a`, `b`, `c` and its `layers`, from back to front. A layer is a `path`, `rect` [x, y, width, height, corner], `circle` [x, y, radius], `ellipse` [x, y, radius x, radius y] or a `group` of layers.
-- **On a layer:** `fill` and `line.color` name a role, or are a color when they begin with `#`. Lines have round ends and corners, unless `line.flat` (then flat ends). `opacity`. `turn` [degrees, x, y], clockwise around that point. `clip`: cut to the job's `clip` shape. `shadow`: the layer, or the group as a whole, throws the `shadow` of the file; it always falls down the screen, also inside a turned group.
-- **The color of a role** is the first found of: `looks[look].jobs[app]`, `looks[look].colors`, `jobs[app].colors`, `colors`. Always two: a gradient over the box of that one shape without its line, from and to as in `gradient`. Eight digits are red, green, blue, opacity.
-- **A look** may have a `tile` (its own, or one for each app), `edge`, `shine` [color, opacity, place from top to bottom], `scale` around the middle and `rim`.
-- **`rim`:** around the whole drawing together, behind it, `width` in units.
+- **Shape:** format 1, as agreed with the worker who builds the reader. 108 by 108 units.
+- **`jobs`:** for each app `name`, its `colors` and its `layers` from back to front. A layer is a `path`, `rect` [x, y, width, height, corner], `circle` [x, y, radius] or a `group` of layers.
+- **On a layer:** `fill` or `line` (with `width`, round ends and corners) name a role, or are a color when they begin with `#`. `solid` is how much covers. `turn` [degrees, x, y], clockwise. `clip` is a path. `shadow`: the layer, or the group as a whole, throws a shadow down the screen.
+- **The color of a role** is the first found of: `looks[look].jobs[app].colors`, `jobs[app].colors`, `looks[look].colors`, `colors`. Always two, from upper left to lower right. Eight digits are red, green, blue, opacity.
+- **A look** may have `plate` (its own colors, or true and one for each app), `shine`, a `line` along the plate and `rim`. On a plate the drawing has .66 of its size.
+- **`rim`:** around the whole drawing together, behind it: `width`, `color`, `solid` for a `light`, `middle` and `dark` ground.
 - **`tone`** has places and no colors: `t0` very light, `t1` light, `t2` middle, `t3` deep, `t4` the dark ground, `t5` deepest color that still shows. The app fills them from the wallpaper.
 
 ## Two more families, all 60 apps each
@@ -29,6 +29,18 @@ Written by `export.html` out of the drawings; do not change it by hand. The page
 
 Both have drawings of their own; they are not the first 60 in other colors. `family.html?f=enamel` (or `paper`, with `&rows=1` for 48 pixels) shows them, `homes2.html` four homes. `small.webp` has the 48 pixel rows.
 
-`enamel(name, bare, ground)` and `paper(name, bare, ground)`: the ground is `light`, `middle` or `dark` as above. It changes only the edge: a darker edge around the gold on a middle wallpaper, and for paper a thin deep or light sheet under the tile.
+One picture serves every ground: enamel has a dark edge around its gold, paper a deep and a light sheet under its tile.
 
-**Contrast** (`check2.html`, takes minutes): the outline of every app in both families stands out 3 to 1 on 60 percent or more, on plain light, middle and dark. For paper the thing in the hole is measured against the sheets too: 47 of 60 reach 60 percent, 13 are under it (lowest Calm and Maps with 22, Notes 31, Calendar 38). The shadow helps there and they were clear by eye at 48 pixels.
+**As pictures for the app:** `enamel/` and `paper/`, 60 WebP each, 432 by 432 on a clear ground, without the shadow on the wallpaper. `set.json` in each lists them with size and checksum and names the picture for each job, by day and at night. Written by `pictures.sh` and `sets.py`.
+
+**Contrast** (`check2.html`, takes minutes): the outline of every app in both families stands out 3 to 1 on 60 percent or more, on plain light, middle and dark. For paper the thing in the hole is measured against the sheets too: 45 of 60 reach 60 percent, 15 are under it (lowest Calm and Maps with 22, Notes 31, Calendar 38). The shadow helps there and they were clear by eye at 48 pixels.
+
+## Widgets for enamel and paper
+
+`widgets.js`, `widgets.webp`, `weather.webp`: clock, date, battery (160 by 160), weather, music, notes (336 by 160). Each is a thing that shows its value: a pocket watch, a jar that fills, a plant with a leaf for every eighth of the battery, a landscape with seven kinds of weather. `widget(family, name, values)`.
+
+**Checked** (`check3.html`): 136 texts, with long and low values and every weather: each at least 4.5 to 1 against what lies under it, none touches another or leaves the widget. The song, the artist and the notes were tried in one length only; the app must shorten longer ones.
+
+## Two new families to choose from, eight apps each
+
+`two.webp`, `two.html`. **A little town** (`town.js`): every app is a shop of its own, seen from above. **Watercolor and ink** (`wash.js`): washes and an ink line on cotton paper, cut out around the thing. The outline of all 16 passes on light, middle and dark (`check4.html`).
