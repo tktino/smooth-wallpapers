@@ -15,6 +15,16 @@
     "about": "Two cats, one home: Socks is up to something, and Tiny sees everything"
   },
   {
+    "id": "teapot-row",
+    "name": "Teapot Row",
+    "about": "A village in the tall grass, where every house is something that somebody lost"
+  },
+  {
+    "id": "after-the-credits",
+    "name": "After the credits",
+    "about": "What heroes, pirates and ghosts do when nobody is filming"
+  },
+  {
     "id": "magic",
     "name": "Cozy magic",
     "about": "Candles, potions and restless books in a school that is in no book"

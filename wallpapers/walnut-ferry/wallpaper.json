@@ -1,0 +1,21 @@
+{
+  "id": "walnut-ferry",
+  "name": "The Walnut Ferry",
+  "kind": "live",
+  "category": "teapot-row",
+  "order": 2,
+  "about": "One mouse, half a walnut, and all the time in the world.",
+  "added": "2026-12-27",
+  "tags": [
+    "village",
+    "cozy",
+    "mouse",
+    "pond",
+    "boat",
+    "mushroom",
+    "cute"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

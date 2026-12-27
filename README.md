@@ -59,6 +59,26 @@ Two cats, one home: Socks is up to something, and Tiny sees everything.
 
 [See all 10](gallery/socks-and-tiny.md)
 
+### Teapot Row
+
+A village in the tall grass, where every house is something that somebody lost.
+
+| **Teapot Row** | **The Walnut Ferry** |
+| :---: | :---: |
+| <img src="wallpapers/teapot-row/preview/motion.webp" width="200" alt="Teapot Row"> | <img src="wallpapers/walnut-ferry/preview/motion.webp" width="200" alt="The Walnut Ferry"> |
+| A teapot with a red door, a bakery in a boot, and the post comes by snail. | One mouse, half a walnut, and all the time in the world. |
+| <img src="wallpapers/teapot-row/preview/thumb-night.webp" width="100" alt="Teapot Row, night"> | <img src="wallpapers/walnut-ferry/preview/thumb-night.webp" width="100" alt="The Walnut Ferry, night"> |
+
+### After the credits
+
+What heroes, pirates and ghosts do when nobody is filming.
+
+| **Night Off** |
+| :---: |
+| <img src="wallpapers/night-off/preview/motion.webp" width="200" alt="Night Off"> |
+| The city is safe, the cape is wet, and the noodles are hot. |
+| <img src="wallpapers/night-off/preview/thumb-day.webp" width="100" alt="Night Off, day"> |
+
 ### Cozy magic
 
 Candles, potions and restless books in a school that is in no book.

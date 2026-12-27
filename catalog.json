@@ -1,7 +1,7 @@
 {
  "format": 1,
  "home": "https://raw.githubusercontent.com/tktino/smooth-wallpapers/main/",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "categories": [
   {
    "id": "living",
@@ -17,6 +17,16 @@
    "id": "socks-and-tiny",
    "name": "Socks and Tiny",
    "about": "Two cats, one home: Socks is up to something, and Tiny sees everything"
+  },
+  {
+   "id": "teapot-row",
+   "name": "Teapot Row",
+   "about": "A village in the tall grass, where every house is something that somebody lost"
+  },
+  {
+   "id": "after-the-credits",
+   "name": "After the credits",
+   "about": "What heroes, pirates and ghosts do when nobody is filming"
   },
   {
    "id": "magic",
@@ -328,6 +338,321 @@
   }
  ],
  "wallpapers": [
+  {
+   "id": "teapot-row",
+   "name": "Teapot Row",
+   "kind": "live",
+   "category": "teapot-row",
+   "about": "A teapot with a red door, a bakery in a boot, and the post comes by snail.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "village",
+    "cozy",
+    "snail",
+    "teapot",
+    "garden",
+    "tiny",
+    "cute"
+   ],
+   "needs": 1,
+   "colors": [
+    "#709F5D",
+    "#61A9E4",
+    "#A8C9CA",
+    "#594934"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/teapot-row/preview/thumb.webp",
+     "bytes": 10308,
+     "sha256": "13e6f0ac54c5321c44555a6171414153db9bcff13dd47c77dcb3784c68d3cc5f",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/teapot-row/preview/tall.webp",
+     "bytes": 51950,
+     "sha256": "dd662d5744567b0988ebbb2256ed815bb09228e5ad3f28ad56e3353339e72cb9",
+     "w": 648,
+     "h": 1404
+    },
+    "wide": {
+     "path": "wallpapers/teapot-row/preview/wide.webp",
+     "bytes": 65230,
+     "sha256": "61730853e02d9c23cd8776cb04b3018333d6153f4e8948a1618676abb427122d",
+     "w": 1018,
+     "h": 648
+    },
+    "motion": {
+     "path": "wallpapers/teapot-row/preview/motion.webp",
+     "bytes": 535766,
+     "sha256": "44d1436914d65222db15f9065cf45cc7970b96b6432691477bf8464e8768fbe9",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/teapot-row/live-night.json",
+      "bytes": 184439,
+      "sha256": "aab0bd16d0d417472ac739a16586c122ee3e52aec5f277a71510d0f6926c19e6"
+     },
+     "thumb": {
+      "path": "wallpapers/teapot-row/preview/thumb-night.webp",
+      "bytes": 8266,
+      "sha256": "0e63edf72fd4c56f1d1c116d64832fd70b6f73fb830c321ae2d02f7d8d0d4602",
+      "w": 216,
+      "h": 468
+     },
+     "tall": {
+      "path": "wallpapers/teapot-row/preview/tall-night.webp",
+      "bytes": 43044,
+      "sha256": "be710c97656c13f276c0c94ad3928e4196ec5837832f0f2940b45e45b7870fd4",
+      "w": 648,
+      "h": 1404
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/teapot-row/live.json",
+     "bytes": 167308,
+     "sha256": "ea83b5791dd04737fbbb8c83dc4b69db1b04964478b8320840d1fc08f36ab419"
+    },
+    "tall": {
+     "path": "wallpapers/teapot-row/still-tall.webp",
+     "bytes": 225890,
+     "sha256": "bd060255267eb27c5401430f821675ab0173ce5ef5690e961d336e86bc558fee",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/teapot-row/still-wide.webp",
+     "bytes": 85590,
+     "sha256": "9ba7c3d779f808e04e44ed1d84aef9b90cee882ce163aee7256dcebc4dd2222d",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "walnut-ferry",
+   "name": "The Walnut Ferry",
+   "kind": "live",
+   "category": "teapot-row",
+   "about": "One mouse, half a walnut, and all the time in the world.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "village",
+    "cozy",
+    "mouse",
+    "pond",
+    "boat",
+    "mushroom",
+    "cute"
+   ],
+   "needs": 1,
+   "colors": [
+    "#678D60",
+    "#56A0DF",
+    "#83BED9",
+    "#4A8FA9"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/walnut-ferry/preview/thumb.webp",
+     "bytes": 8134,
+     "sha256": "53ed2100e73abcc63f42652463438771cd39eff36d85920228b5a74b7a2464ac",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/walnut-ferry/preview/tall.webp",
+     "bytes": 40368,
+     "sha256": "e8abc015d01ce4041a047e921ac9ed0fb251ec3106d7ec49384ca423cd63e90c",
+     "w": 648,
+     "h": 1404
+    },
+    "wide": {
+     "path": "wallpapers/walnut-ferry/preview/wide.webp",
+     "bytes": 51038,
+     "sha256": "80b66e3dbb9de85006a7542d4ba1a649602e6d58803283902840446c8f4905e5",
+     "w": 1018,
+     "h": 648
+    },
+    "motion": {
+     "path": "wallpapers/walnut-ferry/preview/motion.webp",
+     "bytes": 453956,
+     "sha256": "6d07602759f142134eeb349f0c310a7abf70b37f6a000869e287dc5103311dc1",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/walnut-ferry/live-night.json",
+      "bytes": 205479,
+      "sha256": "910fe3e0a9b7a2eec1188720123d1613c45e7b9d996ece4497b787938112f242"
+     },
+     "thumb": {
+      "path": "wallpapers/walnut-ferry/preview/thumb-night.webp",
+      "bytes": 6008,
+      "sha256": "a3694bad2fccc300b65505bc9316e86bb9df1dd2c56c3016bb195e9dbe181b8b",
+      "w": 216,
+      "h": 468
+     },
+     "tall": {
+      "path": "wallpapers/walnut-ferry/preview/tall-night.webp",
+      "bytes": 32076,
+      "sha256": "968fbc44f3cb4e23e175f6971bc053a19d8d1dad4cc0174ecd572ab1acd0c935",
+      "w": 648,
+      "h": 1404
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/walnut-ferry/live.json",
+     "bytes": 198429,
+     "sha256": "db4c8463a127153ff59cf10ce5e1365a0a66078306a39c538dc7125660cea415"
+    },
+    "tall": {
+     "path": "wallpapers/walnut-ferry/still-tall.webp",
+     "bytes": 198544,
+     "sha256": "31491edaa6e0001d7ed6beed8f1c7d104aef882fcad3b87b200c89dc7c4fac4c",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/walnut-ferry/still-wide.webp",
+     "bytes": 79070,
+     "sha256": "16cbd4f2fa4e39d5ad8c8141fa38358190590187f9b2459a2f9fd6b1deb3d8d4",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "night-off",
+   "name": "Night Off",
+   "kind": "live",
+   "category": "after-the-credits",
+   "about": "The city is safe, the cape is wet, and the noodles are hot.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "hero",
+    "cape",
+    "rooftop",
+    "city",
+    "night",
+    "laundry",
+    "cozy"
+   ],
+   "needs": 1,
+   "colors": [
+    "#584468",
+    "#2E2862",
+    "#1B1A48",
+    "#AF867A"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/night-off/preview/thumb.webp",
+     "bytes": 9340,
+     "sha256": "197342d8438e8d0dcaa35468c5bbc4b0051faa0b9d9aecd77646576dee665eed",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/night-off/preview/tall.webp",
+     "bytes": 42494,
+     "sha256": "9a2f3d79cb655c005a267cc4bf808dab2adde9f431229c61641514ebb1531340",
+     "w": 648,
+     "h": 1404
+    },
+    "wide": {
+     "path": "wallpapers/night-off/preview/wide.webp",
+     "bytes": 58460,
+     "sha256": "0180b8834785187635919b4bf4f0714d04f625c3d1633211aa7e545ced8772b5",
+     "w": 1018,
+     "h": 648
+    },
+    "motion": {
+     "path": "wallpapers/night-off/preview/motion.webp",
+     "bytes": 563368,
+     "sha256": "a5ba06de934343a9398f1bcc921001f6f6968130fa5c9feacad0c9d8b3c6bcbf",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/night-off/live-day.json",
+      "bytes": 199980,
+      "sha256": "daa99e34b1bef440ac0815127a470cad9454cd1e5b9e45682e0cf05adbf47f1e"
+     },
+     "thumb": {
+      "path": "wallpapers/night-off/preview/thumb-day.webp",
+      "bytes": 9194,
+      "sha256": "32b08fd900bcaf67a600c4a48da89badfb1222c1ea158928ad60b5888345b187",
+      "w": 216,
+      "h": 468
+     },
+     "tall": {
+      "path": "wallpapers/night-off/preview/tall-day.webp",
+      "bytes": 41148,
+      "sha256": "4825b2a698ef8ff57b68816ab6402ff86ef9c32b9b6b9e3bdeda9607715397e8",
+      "w": 648,
+      "h": 1404
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/night-off/live.json",
+     "bytes": 209029,
+     "sha256": "bc8b3c5ed7d65f2dd0903f56c30bfce2e2e70ddef44fc15866ffc0599e381d6e"
+    },
+    "tall": {
+     "path": "wallpapers/night-off/still-tall.webp",
+     "bytes": 191182,
+     "sha256": "cd1c918a634ec3caeec40727b859b19696cf5fea2183dd82725cd1e96f8dfd27",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/night-off/still-wide.webp",
+     "bytes": 81656,
+     "sha256": "ab8c5e72ff3a60d58e0354641090339adbc7fd0357f4a9b18dcabc215baa269d",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
   {
    "id": "pocket-post",
    "name": "Pocket Post",

@@ -1,0 +1,21 @@
+{
+  "id": "teapot-row",
+  "name": "Teapot Row",
+  "kind": "live",
+  "category": "teapot-row",
+  "order": 1,
+  "about": "A teapot with a red door, a bakery in a boot, and the post comes by snail.",
+  "added": "2026-12-27",
+  "tags": [
+    "village",
+    "cozy",
+    "snail",
+    "teapot",
+    "garden",
+    "tiny",
+    "cute"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

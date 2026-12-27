@@ -1,0 +1,21 @@
+{
+  "id": "night-off",
+  "name": "Night Off",
+  "kind": "live",
+  "category": "after-the-credits",
+  "order": 3,
+  "about": "The city is safe, the cape is wet, and the noodles are hot.",
+  "added": "2026-12-27",
+  "tags": [
+    "hero",
+    "cape",
+    "rooftop",
+    "city",
+    "night",
+    "laundry",
+    "cozy"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}
