@@ -395,19 +395,21 @@ def halftone(s, P, c):
 
 
 def glass(s, P, c):
-    """A thick clear piece. The plate behind it is bent at the edge."""
+    """A thick clear piece, like ice. What is behind it is bent at the edge and shows through, and its rim is white with frost."""
     d = s.d("solid")
     h = dome(d, 1.9, .5)
     gy, gx = np.gradient(blur(h, .14 * PER) * PER)
     x = np.clip(np.arange(N)[None, :] - gx * 1.1 * PER, 0, N - 1).astype(int)
     y = np.clip(np.arange(N)[:, None] - gy * 1.1 * PER, 0, N - 1).astype(int)
-    back = blur(P, .5 * PER)[y, x]
-    body = mix(back, c[0], np.full((N, N), .50, F) + .12 * np.clip((12 - Y) / 12, -1, 1))
+    back = blur(P, .10 * PER)[y, x]
+    body = mix(np.clip(back * 1.5, 0, 1), c[0], np.full((N, N), .36, F) + .14 * np.clip((12 - Y) / 12, -1, 1))
+    rime = np.exp(-(np.maximum(-d - .12, 0) / (.42 + .22 * noise(X * 2.2, Y * 2.2, 4))) ** 2)
     n = 1 / np.sqrt(gx * gx + gy * gy + 1)
     edge = 1 - n
     up = np.clip((gx * .5 + gy * .72) * n, -1, 1)                 # light falls in above and gathers below
     q = body * (1 - .30 * edge * (up < 0))[..., None] + (np.clip(up, 0, 1) ** 1.3 * 1.05 + np.clip(-up, 0, 1) ** 3 * .28)[..., None]
     q = q + (gloss(blur(h, .2 * PER), PER, SUN, 90, 1) * .8)[..., None]
+    q = mix(q, np.clip(c[0] * 1.02, 0, 1), rime * (.80 + .2 * noise(X * 5, Y * 5, 9)))
     P = shade(P, d, .35, .85, 1.1, .36)
     return mix(P, np.clip(q, 0, 1), cov(d)), d
 

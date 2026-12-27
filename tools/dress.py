@@ -87,6 +87,8 @@ def outline(shape, n):
         d.rounded_rectangle((0, s * 0.45, s - 1, s - 1), s * 0.16, 255)
     elif shape == "Flower":
         d.polygon([(s / 2 + s * (0.475 + 0.025 * math.cos(8 * t)) * math.cos(t), s / 2 + s * (0.475 + 0.025 * math.cos(8 * t)) * math.sin(t)) for t in (math.tau * i / 200 for i in range(200))], 255)
+    elif shape == "Clover":
+        d.polygon([(s / 2 + s * (0.5 - 0.055 * math.cos(4 * t)) * math.cos(t), s / 2 + s * (0.5 - 0.055 * math.cos(4 * t)) * math.sin(t)) for t in (math.tau * i / 200 for i in range(200))], 255)
     elif shape == "Gem":
         d.polygon([(s * a, s * b) for a, b in ((0.27, 0), (0.73, 0), (1, 0.27), (1, 0.73), (0.73, 1), (0.27, 1), (0, 0.73), (0, 0.27))], 255)
         im = im.filter(ImageFilter.GaussianBlur(s * 0.03)).point(lambda v: 255 if v > 127 else 0)

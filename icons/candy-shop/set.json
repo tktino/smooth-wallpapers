@@ -27,7 +27,7 @@
     "sign": {
       "hand": "puffy",
       "colors": [
-        "#A80A44"
+        "#B4005A"
       ]
     },
     "ink": "#4A1026",
@@ -66,10 +66,10 @@
     }
   },
   "colors": [
-    "#FFD3E0",
-    "#FFE3B8",
-    "#CDEBFF",
-    "#A80A44"
+    "#FFE2EC",
+    "#FFEFD2",
+    "#DDF2FF",
+    "#B4005A"
   ],
-  "mould": "0f67ed34a30d"
+  "mould": "50953f785d8c"
 }

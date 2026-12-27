@@ -148,11 +148,15 @@ def hair(x, y, k, lean):
 
 @material()
 def tabby(x, y, k, g, a):
+    """Short fur. Two or three wide stripes on an icon, that fray where the hairs of one lie over the other."""
     h = hair(x, y, k, .25)
-    s = np.sin(TAU * (y * .058 + .55 * noise(x * .035, y * .03, k) + .10 * h + k * .3) + .6 * np.sin(x * .07))
-    dark = step(.05, .75, s + .30 * h)
-    tick = step(.35, .8, hair(x, y, k + 9, .25))
-    return mix(mix(np.broadcast_to(g, x.shape + (3,)), a[0], dark * .9), a[1], tick * .35) * c3(1 + .45 * h), h * .7, .05, 12
+    way = y + 5 * noise(x * .022, y * .02, k) + .10 * x + k * 9
+    s = np.sin(TAU * way / 27) + .55 * noise(x * .045, y * .05, k + 5)
+    dark = step(.10, .62, s + .75 * h)
+    pale = step(.35, 1.0, -s + .5 * h)
+    tick = step(.4, .9, hair(x, y, k + 9, .25))
+    col = mix(np.broadcast_to(g, x.shape + (3,)), a[1], np.clip(pale * .40 + tick * .16, 0, 1))
+    return mix(col, a[0], dark * .88) * c3(1 + .30 * h), h * .5, .04, 12
 
 
 @material()
@@ -223,6 +227,30 @@ def sand(x, y, k, g, a):
     h = np.where(t < .68, t / .68, (1 - t) / .32)
     h = h * h * (3 - 2 * h) * 1.9
     return g * c3(.84 + .12 * h + .10 * grain(x, y, k, 3.2)), h + .08 * grain(x, y, k + 3, 2.6), 0, 9
+
+
+def _clay(x, y, k, g):
+    d1, _, dx, dy, own = cells(x, y, 44, k + 2)
+    touch = np.exp(-(np.hypot(dx * 1.25, dy) / 12) ** 2) * (own[..., 0] < .7)
+    ridge = np.sin(TAU * np.hypot(dx * 1.2, dy + 5) / 1.5) * touch  # a finger was here
+    soft = fbm(x * .03, y * .03, 3, k)
+    return g * c3(1 + .09 * soft - .07 * touch + .025 * ridge + .03 * grain(x, y, k, 2)), 1.5 * soft - .9 * touch + .035 * ridge
+
+
+@material()
+def clay(x, y, k, g, a):
+    """Thrown on a wheel, still a little wet."""
+    col, h = _clay(x, y, k, g)
+    r = np.hypot(x, y) + .8 * noise(x * .05, y * .05, k + 4)
+    turns = np.sin(TAU * r / 8) * step(20, 30, r)
+    return col * c3(1 + .02 * turns), h + .20 * turns, .24, 14
+
+
+@material()
+def slab(x, y, k, g, a):
+    """The same clay, rolled out."""
+    col, h = _clay(x, y, k, g)
+    return col, h, .12, 12
 
 
 @material(48)
@@ -411,10 +439,11 @@ def halftone(x, y, k, g, a):
 
 @material()
 def slate(x, y, k, g, a):
-    s = fbm(x * .03, y * .012, 4, k)
-    p, q = turn(x, y, .5)
-    dust = np.clip(noise(p * .05, q * 1.2, k) * .5 + noise(p * .1, q * 3, k + 2) * .5, 0, 1) * np.clip(s + .25, 0, 1)
-    return mix(g * c3(1 + .12 * grain(x, y, k)), a[0], dust * .42), .1 * grain(x, y, k), 0, 9
+    """A board after the sponge: broad soft smears and nothing that looks drawn."""
+    p, q = turn(x, y, .35)
+    wipe = .5 + .5 * noise(p * .018, q * .075 + .4 * noise(p * .02, q * .02, k + 3), k)
+    cloud = .5 + .5 * fbm(x * .022, y * .022, 3, k + 6)
+    return mix(g * c3(1 + .07 * grain(x, y, k)), a[0], np.clip(wipe * cloud, 0, 1) * .15), .06 * grain(x, y, k), 0, 9
 
 
 @material(24)
@@ -429,14 +458,17 @@ def folded(x, y, k, g, a):
     return g * c3(.62 + .52 * t + ramp + .02 * grain(x, y, k)), 0 * x, 0, 9
 
 
-@material(12)
+@material(18)
 def carbon(x, y, k, g, a):
-    i, j = np.floor(x / 3), np.floor(y / 3)
+    """Two over, two under. Every square lies a little differently in the light."""
+    z = 4.5
+    i, j = np.floor(x / z), np.floor(y / z)
     over = np.mod(i + j, 4) < 2
-    u = np.where(over, np.mod(x, 3), np.mod(y, 3)) / 3
-    f = np.where(over, np.sin(TAU * x / .5), np.sin(TAU * y / .5))
-    s = np.where(over, .95, .42) * (.55 + .7 * np.sin(np.pi * u))
-    return g * c3(s + .06 * f + .15), np.sin(np.pi * u) * .5, .35, 26
+    u, v = np.where(over, np.mod(x, z), np.mod(y, z)) / z, np.where(over, y, x)
+    f = np.where(over, np.sin(TAU * x / .75), np.sin(TAU * y / .75))
+    own = _r[np.mod(j, 4).astype(int) + 3, np.mod(i, 4).astype(int) + 8, 0]
+    s = np.where(over, 1.18, .52) * (.80 + .34 * np.sin(np.pi * u)) * (.80 + .42 * own)
+    return g * c3(s + .05 * f), np.sin(np.pi * u) ** .7 * .32, .30, 26
 
 
 # ---- Light and night
@@ -467,17 +499,30 @@ def aurora(x, y, k, g, a):
     return col, 0 * x, .14, 40
 
 
-@material(24)
+_TRACES = (((4, 6), (16, 6), (24, 14), (24, 26)), ((10, 15), (14, 19), (14, 34), (20, 40), (31, 40)), ((32, 4), (32, 16), (40, 24), (40, 35)),
+           ((4, 22), (4, 38), (9, 43)), ((40, 6), (46, 12), (46, 16)), ((31, 25), (31, 32)))
+
+
+@material(48)
 def circuit(x, y, k, g, a):
-    i, j = np.floor(x / 6), np.floor(y / 6)
-    u, v = np.mod(x, 6), np.mod(y, 6)
-    r = _r[(np.mod(j, 4) + 5 * k).astype(int), np.mod(i, 4).astype(int)]
-    d = np.where(r[..., 0] < .5, np.minimum(np.abs(np.hypot(u, v) - 3), np.abs(np.hypot(6 - u, 6 - v) - 3)), np.minimum(np.abs(np.hypot(6 - u, v) - 3), np.abs(np.hypot(u, 6 - v) - 3)))
-    line = cover(d - .42, .4)
-    pad = np.hypot(u - 3, v - 3)
-    ring = cover(np.abs(pad - 1.15) - .42, .4) * (r[..., 1] < .3)
-    on = np.maximum(line * (1 - cover(pad - 1.6, .4) * (r[..., 1] < .3)), ring)
-    return mix(g * c3(1 + .05 * grain(x, y, k)), a[0], on * .9), on * .35, .22, 26
+    """Straight traces that turn by 45 degrees, with a solder point at each end."""
+    if k % 2:
+        x, y = y, x
+    x, y = x + 19 * k, y + 11 * k
+    line, pad = np.full(x.shape, 9, F), np.full(x.shape, 9, F)
+    near = lambda v, m: np.mod(v - m + 24, 48) - 24               # the board goes on after 48
+    for t in _TRACES:
+        for (x0, y0), (x1, y1) in zip(t, t[1:]):
+            mx, my, ux, uy = (x0 + x1) / 2, (y0 + y1) / 2, (x1 - x0) / 2, (y1 - y0) / 2
+            p, q = near(x, mx), near(y, my)
+            w = np.clip((p * ux + q * uy) / (ux * ux + uy * uy), -1, 1)
+            line = np.minimum(line, np.hypot(p - w * ux, q - w * uy))
+        for ex, ey in (t[0], t[-1]):
+            pad = np.minimum(pad, np.hypot(near(x, ex), near(y, ey)))
+    hole = cover(pad - .85, .4)
+    on = np.maximum(cover(line - .62, .4), cover(pad - 2.1, .4)) * (1 - hole)
+    lip = np.exp(-((line - 1.5) / .5) ** 2) * (1 - on) * .10      # where the green lies beside the metal
+    return mix(g * c3(1 + .04 * grain(x, y, k) + lip - .5 * hole), a[0], on * .92), on * .5 - hole * .4, .25, 26
 
 
 @material(3)
@@ -513,7 +558,7 @@ def ruled(x, y, k, g, a):
 @material(24)
 def sprinkles(x, y, k, g, a):
     col, h = np.broadcast_to(g * c3(1 + .05 * fbm(x * .05, y * .05, 3, k)), x.shape + (3,)), .5 * fbm(x * .05, y * .05, 3, k)
-    _, _, dx, dy, own = cells(x, y, 6, k, 24, .75)
+    _, _, dx, dy, own = cells(x, y, 6, k, 72, .75)
     t = own[..., 2] * np.pi
     p, q = dx * np.cos(t) + dy * np.sin(t), dy * np.cos(t) - dx * np.sin(t)
     d = np.hypot(np.maximum(np.abs(p) - 1.25, 0), q) - .72

@@ -56,7 +56,7 @@
     },
     "ink": "#FFF2F5",
     "accent": "#FFB0CC",
-    "panel": "#58313D",
+    "panel": "#57313E",
     "card": {
       "tile": "night/tile.webp",
       "border": "night/border.webp",
@@ -71,5 +71,5 @@
     "#BDE6DC",
     "#4A1E12"
   ],
-  "mould": "1df0a3de648e"
+  "mould": "6ee50ede6a1f"
 }

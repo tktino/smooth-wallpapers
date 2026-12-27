@@ -25,7 +25,7 @@ icons("save-point", "Save Point", "Sixteen dots across, and a hard shadow.", "Wh
       ("#10163E #2C1238 #06303A #3A1220", "#241A5E #4A1A4E", "#FFD95E #04040C", "#0B0D1A", "#141A46", "#1A2050", "#F2F0FF", "#FFD95E"), thick=0, bevel=0)
 icons("candy-shop", "Candy Shop", "Blown up, glossy, and slightly too sweet.", "Whoever picks the pink one.",
       "candy, balloon, glossy, pink, bright, fun, cute", "puffy", "lacquer", "Circle", 34, "Nunito", ("plain", W),
-      ("#FFD3E0 #FFE3B8 #CDEBFF #D8F3D0", W, "#A80A44", "#FFF3F6", "#FFE3EB", W, "#4A1026", "#B8104A"),
+      ("#FFE2EC #FFEFD2 #DDF2FF #E4F7DF", W, "#B4005A", "#FFF3F6", "#FFE3EB", W, "#4A1026", "#B8104A"),
       ("#5A1636 #5E3A10 #123E62 #1C4A26", W, "#FF9CC0", "#1A0D14", "#4A152E", W, "#FFF0F5", "#FF9CC0"), bevel=1.3)
 icons("closing-time", "Closing Time", "Glass tubes, a dark wall, one light left on.", "Whoever walks home the long way.",
       "neon, night, light, dark, bar, city", "neon", "concrete", "Smooth", 28, "Space Grotesk", ("rim", "#FF5D8F #FF3F7F", 1.0),
@@ -38,7 +38,7 @@ icons("cut-paper", "Cut Paper", "Three sheets, three pairs of scissors.", "Whoev
 icons("grandmas-sweater", "Grandma's Sweater", "The signs are knitted in, stitch by stitch.", "Whoever is cold in July.",
       "knit, wool, sweater, cozy, winter, red, green", "knitted", "knit", "Soft", 30, "Nunito", ("plain", W),
       ("#B23A32 #2F6B4F #2F5488 #8A3A6A", "", "#FFF4DE", "#EADFCB", "#EFE3CC", "", "#3A2618", "#A8321E"),
-      ("#6E1F1C #1D4634 #1C3560 #542040", "", "#FFE6BC", "#1B1512", "#4A1D1C", "", "#FFEEDC", "#FFB48A"), rough=.055, zoom=1.6)
+      ("#6E1F1C #1D4634 #1C3560 #542040", "", "#FFE6BC", "#1B1512", "#4A1D1C", "", "#FFEEDC", "#FFB48A"), rough=.055, zoom=3.0)
 icons("drawing-office", "Drawing Office", "Center lines, measured twice.", "Whoever owns three rulers.",
       "blueprint, plan, blue, lines, architect, technical", "plan", "ruled", "Square", 14, "Space Grotesk", ("rim", "#CFE4FF #7CA8E0", .8),
       ("#1756B8 #1A5CC2", W, "#FFFFFF #CFE4FF", "#DCE6F4", "#1654B2", W, W, "#D6E8FF"),
@@ -60,9 +60,9 @@ icons("sunday-paper", "Funny Pages", "Printed in dots, a little off the line.", 
       ("#FFF3C8 #FFE0DC #D9F0F8", "", "#17130F #E8402E", "#FFF9EA", "#FFF6D8", "", "#17130F", "#B8241A"),
       ("#1E2A7A #6A1444 #0A4456", "", "#FFE85A #F2487A", "#0C0D16", "#1A2468", "", W, "#FFE85A"), thick=0)
 icons("wet-clay", "Wet Clay", "Pressed in with a stamp, dried in the sun.", "Whoever has a bowl that is not round.",
-      "clay, pottery, terracotta, beige, earth, calm", "pressed", "sand", "Pebble", 30, "Lora", ("plain", W),
+      "clay, pottery, terracotta, beige, earth, calm", "pressed", "clay", "Pebble", 30, "Lora", ("plain", W),
       ("#E2B08A #D9A07A #E8C09C", "", "#4A1E0E", "#F4E8DA", "#E8C09C", "", "#35200A", "#8A2A0A"),
-      ("#C08A64 #B47E5A #CA9670", "", "#2E1006", "#15100C", "#4E2E1C", "", "#FFF0E0", "#FFB684"), rough=.045)
+      ("#6E4230 #5E3828 #7A4C36", "", "#FFDDB8", "#15100C", "#4E2E1C", "", "#FFF0E0", "#FFB684"), rough=.045, card_stuff="slab")
 icons("street-number", "Street Number", "White on enamel, one chip in the corner.", "Whoever likes a sign that means it.",
       "enamel, red, simple, classic, bold, clear", "solid", "lacquer", "Smooth", 20, "Inter", ("rim", W, 1.6),
       ("#C8261C #1F4E9E #1E6A44", W, W, "#ECEAE4", "#FBF9F3", W, "#1C1614", "#B81F16"),
@@ -73,7 +73,7 @@ icons("ink-and-rain", "Ink and Rain", "One brush, no second try.", "Whoever writ
       ("#24405E #5A2A3C #26442E #5E421C", "#10131E #1E2A4A", "#FFF7E8", "#0E1018", "#1E3450", "#141C2C #3A2440", "#F6F4EC", "#FFB0BE"), bevel=.5, rough=.05)
 icons("frozen-lake", "Frozen Lake", "Clear pieces on black ice.", "Whoever skates before the others are up.",
       "ice, glass, winter, blue, cold, clear", "glass", "ice", "Hexagon", 28, "Inter", ("rim", "#FFFFFF #8CCBE6", 1.2),
-      ("#1E5A80 #245E84 #2C5A92", "#CFEBF8", W, "#E4F0F6", "#C2E0EE", "#F6FCFF", "#12283A", "#9A1E48"),
+      ("#123F60 #16456A #1C4076", "#CFEBF8", W, "#E4F0F6", "#C2E0EE", "#F6FCFF", "#12283A", "#9A1E48"),
       ("#0E2C40 #0A2636 #143050", "#8CC8E0", "#F2FCFF", "#071016", "#12344A", "#4E8CAA", "#F0FAFF", "#9BE4FF"), rough=.05)
 icons("front-desk", "Front Desk", "A thin gold line on white stone.", "Whoever checks out late.",
       "marble, gold, thin, elegant, hotel, minimal", "hair", "marble", "Circle", 20, "Lora", ("rim", "#C8A468 #B8945A", 1.1),
@@ -89,8 +89,8 @@ icons("two-of-a-kind", "Two of a Kind", "A line, and one quiet color behind it."
       ("#1A2142 #161D3A", "", "#E6ECFF #3D55B4", "#0A0D1A", "#1A2142", "", "#F2F4FF", "#A9C0FF"))
 icons("warm-tabby", "Warm Tabby", "Fur you can almost hear.", "Whoever cannot get up because of the cat.",
       "cat, tabby, fur, animal, pet, cute, brown", "puffy", "tabby", "Smooth", 36, "Nunito", ("plain", W),
-      ("#8E7252 #9A7C5A #846A4C", "#3A2C20 #C8B08C", "#FFE9D6", "#F1E7D6", "#CDB28C", "#A88C66 #E2CCA8", "#2C1C0E", "#7A260A"),
-      ("#4E3C2A #564230 #463626", "#1A130D #8A7454", "#FFC8B4", "#17120E", "#4A3824", "#2E2114 #6A5438", "#FFF2DE", "#FFBE7E"), rough=.05)
+      ("#A06C3C #AA7644 #966236", "#4A2A14 #DDB27C", "#FFE9D6", "#F1E7D6", "#DDB484", "#B4844E #EED2A8", "#2C1C0E", "#7A260A"),
+      ("#5E3E22 #664628 #56381E", "#1E120A #96703E", "#FFC8B4", "#17120E", "#4A3824", "#2E2114 #6A5438", "#FFF2DE", "#FFBE7E"), rough=.05)
 icons("donut-morning", "Donut Morning", "Chocolate on icing. Sprinkles included.", "Whoever has breakfast twice.",
       "donut, sprinkles, chocolate, sweet, pink, food, cute", "raised", "sprinkles", "Circle", 34, "Nunito", ("plain", W),
       ("#F9B4CB #FBE8CE #BDE6DC #D8C8F2", "#FFFFFF #F2C230 #3E8FD6 #E5484D #4FB06A", "#4A1E12", "#FFF1E6", "#FFE0EA", "#FFFFFF #F6D77A #9CC4EA #F0A0A4", "#3E1A26", "#A01E50"),

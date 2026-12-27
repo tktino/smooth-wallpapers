@@ -30,7 +30,7 @@
     },
     "ink": "#F8FAF2",
     "accent": "#FFE07A",
-    "panel": "#2F3E39",
+    "panel": "#394742",
     "card": {
       "tile": "day/tile.webp",
       "border": "day/border.webp",
@@ -53,7 +53,7 @@
     },
     "ink": "#F2F6EC",
     "accent": "#FFD95E",
-    "panel": "#17201D",
+    "panel": "#1F2724",
     "card": {
       "tile": "night/tile.webp",
       "border": "night/border.webp",
@@ -68,5 +68,5 @@
     "#2A3A4A",
     "#FFFFFF"
   ],
-  "mould": "1030554b3804"
+  "mould": "e94a5932c9cf"
 }

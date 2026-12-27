@@ -30,7 +30,7 @@
     },
     "ink": "#35200A",
     "accent": "#8A2A0A",
-    "panel": "#E3BB98",
+    "panel": "#ECC5A3",
     "card": {
       "tile": "day/tile.webp",
       "border": "day/border.webp",
@@ -48,12 +48,12 @@
     "sign": {
       "hand": "pressed",
       "colors": [
-        "#2E1006"
+        "#FFDDB8"
       ]
     },
     "ink": "#FFF0E0",
     "accent": "#FFB684",
-    "panel": "#4F2E1C",
+    "panel": "#593F35",
     "card": {
       "tile": "night/tile.webp",
       "border": "night/border.webp",
@@ -68,5 +68,5 @@
     "#E8C09C",
     "#4A1E0E"
   ],
-  "mould": "6672f60eb9bc"
+  "mould": "25e14fb5b853"
 }

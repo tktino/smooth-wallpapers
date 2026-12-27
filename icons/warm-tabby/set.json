@@ -31,7 +31,7 @@
     },
     "ink": "#2C1C0E",
     "accent": "#7A260A",
-    "panel": "#C4A985",
+    "panel": "#D4AC7E",
     "card": {
       "tile": "day/tile.webp",
       "border": "day/border.webp",
@@ -54,7 +54,7 @@
     },
     "ink": "#FFF2DE",
     "accent": "#FFBE7E",
-    "panel": "#493A2B",
+    "panel": "#4A3B2B",
     "card": {
       "tile": "night/tile.webp",
       "border": "night/border.webp",
@@ -64,10 +64,10 @@
     }
   },
   "colors": [
-    "#8E7252",
-    "#9A7C5A",
-    "#846A4C",
+    "#A06C3C",
+    "#AA7644",
+    "#966236",
     "#FFE9D6"
   ],
-  "mould": "b431574c099c"
+  "mould": "6b7780924aff"
 }
