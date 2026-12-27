@@ -17,4 +17,14 @@ One color, one large shape, and light that moves through the day.
 | <img src="../wallpapers/liquid-chrome/preview/tall.webp" width="200" alt="Liquid Chrome"> | <img src="../wallpapers/shell-room/preview/tall.webp" width="200" alt="Shell Room"> | <img src="../wallpapers/olive-linen/preview/tall.webp" width="200" alt="Olive and Linen"> | <img src="../wallpapers/lilac-squiggle/preview/tall.webp" width="200" alt="Lilac Squiggle"> |
 | Liquid metal in a lilac room, with one bright green ball. | A shell of blush velvet, wide enough for two. | A pleated lamp on reeded wood, in a room of olive. | A glossy red squiggle in a lilac room. |
 
+| **Pool House** | **Moss and Concrete** | **Stripe Pop** | **Glass Block** |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/pool-house/preview/tall.webp" width="200" alt="Pool House"> | <img src="../wallpapers/moss-and-concrete/preview/tall.webp" width="200" alt="Moss and Concrete"> | <img src="../wallpapers/stripe-pop/preview/tall.webp" width="200" alt="Stripe Pop"> | <img src="../wallpapers/glass-block/preview/tall.webp" width="200" alt="Glass Block"> |
+| A pink wall, an open sky and still water. | A ring of concrete with moss in its lap. | Building blocks for grown-ups before a striped wall. | Glass blocks with a sunset behind them. |
+
+| **Mint Terrazzo** |   |   |   |
+| :---: | :---: | :---: | :---: |
+| <img src="../wallpapers/mint-terrazzo/preview/tall.webp" width="200" alt="Mint Terrazzo"> |  |  |  |
+| Terrazzo steps and a round apricot moon, in mint. |   |   |   |
+
 [Back to all categories](../README.md)

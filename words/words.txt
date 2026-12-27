@@ -87,6 +87,16 @@ Liquid Chrome	Flüssiges Chrom
 Liquid metal in a lilac room, with one bright green ball.	Flüssiges Metall in einem lila Raum, mit einer einzigen leuchtend grünen Kugel.
 Shell Room	Muschelzimmer
 A shell of blush velvet, wide enough for two.	Eine Muschel aus zartrosa Samt, breit genug für zwei.
+Pool House	Haus am Pool
+A pink wall, an open sky and still water.	Eine rosa Wand, ein offener Himmel und stilles Wasser.
+Stripe Pop	Bunt vor Streifen
+Building blocks for grown-ups before a striped wall.	Bauklötze für Erwachsene, vor einer gestreiften Wand.
+Glass Block	Glasbausteine
+Glass blocks with a sunset behind them.	Glasbausteine, und dahinter ein Sonnenuntergang.
+Mint Terrazzo	Terrazzo in Minze
+Terrazzo steps and a round apricot moon, in mint.	Stufen aus Terrazzo und ein runder Mond in Aprikose, ganz in Minze.
+Moss and Concrete	Moos und Beton
+A ring of concrete with moss in its lap.	Ein Ring aus Beton, mit Moos im Schoß.
 Pocket Post	Die Taschenpost
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	Socks trägt die Post aus, Tiny kommt mit. Zwei Städtchen, ein Wald, und wieder nach Hause.
 The Gardener of Bits	Der Bit-Gärtner
@@ -650,6 +660,16 @@ Liquid Chrome	Chrome liquide
 Liquid metal in a lilac room, with one bright green ball.	Du métal liquide dans une pièce lilas, avec une seule boule d’un vert vif.
 Shell Room	Pièce coquillage
 A shell of blush velvet, wide enough for two.	Un coquillage de velours rose poudré, assez large pour deux.
+Pool House	Maison de la piscine
+A pink wall, an open sky and still water.	Un mur rose, un ciel ouvert et une eau immobile.
+Stripe Pop	Rayures pop
+Building blocks for grown-ups before a striped wall.	Des cubes pour grandes personnes, devant un mur à rayures.
+Glass Block	Pavés de verre
+Glass blocks with a sunset behind them.	Des pavés de verre, avec un coucher de soleil derrière.
+Mint Terrazzo	Terrazzo menthe
+Terrazzo steps and a round apricot moon, in mint.	Des marches en terrazzo et une lune ronde couleur abricot, dans un décor menthe.
+Moss and Concrete	Mousse et béton
+A ring of concrete with moss in its lap.	Un anneau de béton, avec de la mousse au creux des bras.
 Pocket Post	La poste de poche
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	Socks porte le courrier, Tiny l’accompagne. Deux bourgs, une forêt, et retour à la maison.
 The Gardener of Bits	Le jardinier des bits
@@ -1218,6 +1238,16 @@ Liquid Chrome	Cromo líquido
 Liquid metal in a lilac room, with one bright green ball.	Metal líquido en una sala lila, con una sola bola de un verde vivo.
 Shell Room	Sala de la concha
 A shell of blush velvet, wide enough for two.	Una concha de terciopelo rosa pálido, lo bastante ancha para dos.
+Pool House	Casa de la piscina
+A pink wall, an open sky and still water.	Una pared rosa, un cielo abierto y agua en calma.
+Stripe Pop	Rayas pop
+Building blocks for grown-ups before a striped wall.	Bloques de construcción para mayores, ante una pared de rayas.
+Glass Block	Bloques de vidrio
+Glass blocks with a sunset behind them.	Bloques de vidrio con una puesta de sol detrás.
+Mint Terrazzo	Terrazo menta
+Terrazzo steps and a round apricot moon, in mint.	Escalones de terrazo y una luna redonda de color albaricoque, todo en menta.
+Moss and Concrete	Musgo y hormigón
+A ring of concrete with moss in its lap.	Un anillo de hormigón con musgo en el regazo.
 Pocket Post	Correo de bolsillo
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	Socks lleva el correo y Tiny lo acompaña. Dos pueblos, un bosque y de vuelta a casa.
 The Gardener of Bits	El jardinero de bits
@@ -1790,6 +1820,16 @@ Liquid Chrome	とろけるクロム
 Liquid metal in a lilac room, with one bright green ball.	ライラック色の部屋に、とろりとした金属。鮮やかな緑の玉がひとつ。
 Shell Room	貝殻の部屋
 A shell of blush velvet, wide enough for two.	淡いピンクのベルベットの貝殻。ふたりで座れる広さです。
+Pool House	プールのある家
+A pink wall, an open sky and still water.	ピンクの壁と、ひらけた空と、静かな水。
+Stripe Pop	ポップなストライプ
+Building blocks for grown-ups before a striped wall.	ストライプの壁の前に、大人のための積み木。
+Glass Block	ガラスブロック
+Glass blocks with a sunset behind them.	ガラスブロックの向こうに、夕焼け。
+Mint Terrazzo	ミント色のテラゾー
+Terrazzo steps and a round apricot moon, in mint.	テラゾーの段と、あんず色の丸い月。ミント色の部屋です。
+Moss and Concrete	苔とコンクリート
+A ring of concrete with moss in its lap.	コンクリートの輪が、ひざに苔をのせています。
 Pocket Post	ポケット郵便
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	ソックスが配達、タイニーはお供。ふたつの町とひとつの森をめぐって、おうちへ。
 The Gardener of Bits	ビットの庭師
@@ -2379,6 +2419,16 @@ Liquid Chrome	흐르는 크롬
 Liquid metal in a lilac room, with one bright green ball.	라일락색 방 안의 흐르는 금속, 그리고 선명한 초록 공 하나.
 Shell Room	조개껍데기 방
 A shell of blush velvet, wide enough for two.	연분홍 벨벳으로 만든 조개껍데기. 둘이 앉아도 넉넉합니다.
+Pool House	수영장이 있는 집
+A pink wall, an open sky and still water.	분홍 벽과 탁 트인 하늘, 그리고 잔잔한 물.
+Stripe Pop	톡톡 튀는 줄무늬
+Building blocks for grown-ups before a striped wall.	줄무늬 벽 앞에 놓인, 어른들을 위한 쌓기 블록.
+Glass Block	유리 블록
+Glass blocks with a sunset behind them.	유리 블록, 그 뒤로 번지는 노을.
+Mint Terrazzo	민트빛 테라초
+Terrazzo steps and a round apricot moon, in mint.	테라초 계단과 살구색 둥근 달. 온통 민트빛입니다.
+Moss and Concrete	이끼와 콘크리트
+A ring of concrete with moss in its lap.	무릎에 이끼를 앉힌 콘크리트 고리.
 Pocket Post	주머니 우체국
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	삭스는 배달하고, 타이니는 따라가요. 마을 둘, 숲 하나를 지나 다시 집으로.
 The Gardener of Bits	비트 정원사

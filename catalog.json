@@ -3925,6 +3925,1021 @@
    }
   },
   {
+   "id": "pool-house",
+   "name": "Pool House",
+   "kind": "scene",
+   "category": "modern-rooms",
+   "about": "A pink wall, an open sky and still water.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "pool",
+    "pink",
+    "turquoise",
+    "summer",
+    "sky",
+    "tiles",
+    "modern",
+    "interior",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#5E8BB2",
+    "#FCDCD1",
+    "#E4B47A",
+    "#92AEC9"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/pool-house/preview/thumb.webp",
+     "bytes": 4032,
+     "sha256": "2e96308e2254ae6305bf48c9155f229f80cdf7f2ad8d2e31b13e55fd3d2a3737",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/pool-house/preview/tall.webp",
+     "bytes": 13432,
+     "sha256": "a703a0f8e7660b892644b3e9b1ba4d16fb6f73788a6a68aed8ac4f17ea0daea1",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/pool-house/preview/wide.webp",
+     "bytes": 5044,
+     "sha256": "393e7d5bd551d55f043ffbd095da1a3239b5ecb5a99ba8ad971bc4981da09ae8",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/pool-house/tall-0.webp",
+      "bytes": 45712,
+      "sha256": "a7316fa0158732f56c0ff1e227a3d3b890923bdc779eb685646d0820f52fbf90",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/pool-house/wide-0.webp",
+      "bytes": 28530,
+      "sha256": "9cef835b89f9414c1bfabe9c9ff3b2b9173bf6d3d0fbbc3ea7983e5c69372870",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/pool-house/front-tall-0.webp",
+      "bytes": 15132,
+      "sha256": "31420ab0563224886b087e56740103610304f085320f7b89c93da6be8d7aaca1",
+      "w": 1082,
+      "h": 1265
+     },
+     "frontWide": {
+      "path": "wallpapers/pool-house/front-wide-0.webp",
+      "bytes": 15184,
+      "sha256": "a55b54123667abb95e0ba0760709a83c2bd745cafe0914f0efe89a6144e3ab04",
+      "w": 2200,
+      "h": 752
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/pool-house/tall-1.webp",
+      "bytes": 46482,
+      "sha256": "146ac52c1bd4e98726c940260aaa936b3965f63090d5b505bd15fa0147b04ab2",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/pool-house/wide-1.webp",
+      "bytes": 28518,
+      "sha256": "95829ea2c12b111750844502bf36d4d3858e8a737825705b7d35ace2e04b94fc",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/pool-house/front-tall-1.webp",
+      "bytes": 16050,
+      "sha256": "1ee5b8518ebb69920afa531ace762d687c0206d9e98fbe135fd034ad232a0728",
+      "w": 1082,
+      "h": 1265
+     },
+     "frontWide": {
+      "path": "wallpapers/pool-house/front-wide-1.webp",
+      "bytes": 17606,
+      "sha256": "87c94fb5baedcff680a0e9465c7ca2c45f168719fd13ce109ed0d6dbc6e2b4c4",
+      "w": 2200,
+      "h": 752
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/pool-house/tall-2.webp",
+      "bytes": 48468,
+      "sha256": "343d398eb68262e9b623b64b53bc28fecd39d36e0c5393e0c12e0b058a6cf4bc",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/pool-house/wide-2.webp",
+      "bytes": 30184,
+      "sha256": "b8573846d20ca03f3a296b98e90a1eed49be864cedd512ca02e4136e082832b5",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/pool-house/front-tall-2.webp",
+      "bytes": 15258,
+      "sha256": "087d4823335b288df870aff2c946a6a3515bbabd70fba9fde30bddc28ace0365",
+      "w": 1082,
+      "h": 1265
+     },
+     "frontWide": {
+      "path": "wallpapers/pool-house/front-wide-2.webp",
+      "bytes": 15340,
+      "sha256": "bf7a15e1a7ba6deeec8ce94e459ff63fd0426f23ac212db1ad5485beb9baf9a2",
+      "w": 2200,
+      "h": 752
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/pool-house/tall-3.webp",
+      "bytes": 43562,
+      "sha256": "af6f7f51ccc34aad88879fafaccd9af5c0d82a9c64aacc4c3d98f2b176aff0ac",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/pool-house/wide-3.webp",
+      "bytes": 33290,
+      "sha256": "c62483c2e504c834cafa14a24e6d1cbba7797a22e7549ddea53ac00d3dc6ec91",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/pool-house/front-tall-3.webp",
+      "bytes": 17478,
+      "sha256": "13427abdc57ae7aa9212ff6702b5d1e1fe050bedce766d3ea6a2525345036a82",
+      "w": 1082,
+      "h": 1264
+     },
+     "frontWide": {
+      "path": "wallpapers/pool-house/front-wide-3.webp",
+      "bytes": 18516,
+      "sha256": "bb34d235f3db619c27bea7cde31aceede2c749330de80259c0e2b33803e48350",
+      "w": 2200,
+      "h": 752
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/pool-house/depth-tall.webp",
+     "bytes": 1790,
+     "sha256": "a7c3be63a3a49714203a0cebd1a3bd79c5c661273d296afbe47f7e360e79d55a",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/pool-house/depth-wide.webp",
+     "bytes": 1996,
+     "sha256": "1f2adaff0813ea66a4c3d5bf7bad1eeba0bface6752692c7ea7c42cb07358770",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2899
+    ],
+    "wide": [
+     0.5,
+     0.2871
+    ]
+   }
+  },
+  {
+   "id": "moss-and-concrete",
+   "name": "Moss and Concrete",
+   "kind": "scene",
+   "category": "modern-rooms",
+   "about": "A ring of concrete with moss in its lap.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "concrete",
+    "moss",
+    "gray",
+    "green",
+    "raw",
+    "nature",
+    "modern",
+    "interior",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#848880",
+    "#E6E6DB",
+    "#48523B",
+    "#A6AB94"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/moss-and-concrete/preview/thumb.webp",
+     "bytes": 6308,
+     "sha256": "f7b6467a7c8a0bf32b6058597184149223a696735c9056aee981678296127238",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/moss-and-concrete/preview/tall.webp",
+     "bytes": 23848,
+     "sha256": "07536b5f6059829ace3db13187f15b6cdc243b08135198ebf56221571a5f8fc6",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/moss-and-concrete/preview/wide.webp",
+     "bytes": 19094,
+     "sha256": "f1072888dcf4ab7526a9e4e04ed574eebd8a4726f6d34ec8edc43b5cdf383630",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/moss-and-concrete/tall-0.webp",
+      "bytes": 95206,
+      "sha256": "2520afe7cebb627dc6db0a4e9ee3ffeb44ef32318af855fb8f7f04c688e75f64",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/moss-and-concrete/wide-0.webp",
+      "bytes": 102462,
+      "sha256": "49b803ae022aaf0c06ec903e98dec0b830c7e58d7090dc34d421edb0b71599d8",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/moss-and-concrete/front-tall-0.webp",
+      "bytes": 26110,
+      "sha256": "85f3107aa27353421bb50f5a21562078ac3e0e9cbe7a3b709021f73c804c2308",
+      "w": 1082,
+      "h": 1256
+     },
+     "frontWide": {
+      "path": "wallpapers/moss-and-concrete/front-wide-0.webp",
+      "bytes": 22016,
+      "sha256": "33bb41f660e1971fd9ba6ab0c202c7e2e1bc23ca1108affed7cda32aea8c020d",
+      "w": 2200,
+      "h": 742
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/moss-and-concrete/tall-1.webp",
+      "bytes": 89178,
+      "sha256": "69bc0dea66ae2a0454401969a25c79095907211c622977c8ca6661cc4c5f28fe",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/moss-and-concrete/wide-1.webp",
+      "bytes": 99424,
+      "sha256": "0dcddb7b0136201d44548564c36feaf5cef0d8ac2102666003f384ecf1892da0",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/moss-and-concrete/front-tall-1.webp",
+      "bytes": 24264,
+      "sha256": "9c1745940f7c8c7d781f9c6f8a22f74e5f7dc855214663ae38b9ee438f8bbcaf",
+      "w": 1082,
+      "h": 1256
+     },
+     "frontWide": {
+      "path": "wallpapers/moss-and-concrete/front-wide-1.webp",
+      "bytes": 21132,
+      "sha256": "32d21f411c9cfef10173faa18bf26e3da19af89f948c0e0c4d880e353a39139a",
+      "w": 2200,
+      "h": 742
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/moss-and-concrete/tall-2.webp",
+      "bytes": 92676,
+      "sha256": "9b66905837d03cacd2ec2cd950f36139ada344d4ecd0644f621469e19f61ac85",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/moss-and-concrete/wide-2.webp",
+      "bytes": 99336,
+      "sha256": "eb3b62d3f9a30197629536643650a2168968c12a81ad9f1774e348e7c91f3f02",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/moss-and-concrete/front-tall-2.webp",
+      "bytes": 28648,
+      "sha256": "6681c43710de86f3b9e7356ae70c2fa5322dd861d8ccf42216a1e64fb5f1b608",
+      "w": 1082,
+      "h": 1256
+     },
+     "frontWide": {
+      "path": "wallpapers/moss-and-concrete/front-wide-2.webp",
+      "bytes": 23868,
+      "sha256": "12e647473fd1bafc4cdb79c644fd5a63df3b984b76d5f8f3021b2e4473c320c5",
+      "w": 2200,
+      "h": 742
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/moss-and-concrete/tall-3.webp",
+      "bytes": 71282,
+      "sha256": "0ebb9d7afc0f620c2503411e1161c9a5e7242194a352b8a54a90770005db6640",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/moss-and-concrete/wide-3.webp",
+      "bytes": 84038,
+      "sha256": "c2ec3d08f8674b69b55817c919c95b80e619a0e4b90a188575a622dd22092034",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/moss-and-concrete/front-tall-3.webp",
+      "bytes": 26230,
+      "sha256": "638a04bd60092e47ce5c00e8fd5c6ee9d6a123c40a3869a2b09f67e08c3cf074",
+      "w": 1082,
+      "h": 1256
+     },
+     "frontWide": {
+      "path": "wallpapers/moss-and-concrete/front-wide-3.webp",
+      "bytes": 21332,
+      "sha256": "77c0c081c23109903acd3449819ea6fd5090a26f965bfc873acae0c8be9e5109",
+      "w": 2200,
+      "h": 742
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/moss-and-concrete/depth-tall.webp",
+     "bytes": 2494,
+     "sha256": "55114fa24d356f0b4dfe3e85bc9d68028a3dd708aa63e7d4293ae37df4ca3e6c",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/moss-and-concrete/depth-wide.webp",
+     "bytes": 4246,
+     "sha256": "aa36adc2ea949e6b255a5a636cc167ad352740d25aff1ba137bdf71110ba162d",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2865
+    ],
+    "wide": [
+     0.5,
+     0.28
+    ]
+   }
+  },
+  {
+   "id": "stripe-pop",
+   "name": "Stripe Pop",
+   "kind": "scene",
+   "category": "modern-rooms",
+   "about": "Building blocks for grown-ups before a striped wall.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "stripes",
+    "blue",
+    "red",
+    "yellow",
+    "shapes",
+    "playful",
+    "modern",
+    "interior",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#3B66B2",
+    "#B095AD",
+    "#E8DAD0",
+    "#F78E3E"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/stripe-pop/preview/thumb.webp",
+     "bytes": 4062,
+     "sha256": "137c46a7816a87d2d2e32fa0cb8d00809b6fc773602b8e71dac836ab7523f877",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/stripe-pop/preview/tall.webp",
+     "bytes": 12938,
+     "sha256": "8f60b95a01adc40a8e36e6250688c5d43cebeef055554be01dbcae369eb41b7b",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/stripe-pop/preview/wide.webp",
+     "bytes": 12854,
+     "sha256": "3bffdbc054b8459264c0edbcb63def10374dab8ac6d84bf4320e2ff1ad519ebd",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/stripe-pop/tall-0.webp",
+      "bytes": 46454,
+      "sha256": "acb51881cc1e1dc0c5cc9b7fdbe0ac0eaaf821e0ac6248020c97612c66c2282f",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/stripe-pop/wide-0.webp",
+      "bytes": 55382,
+      "sha256": "09f96778eaab408c60df55b25a268a5abe97c5b6879bb724a565953f17965b01",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/stripe-pop/front-tall-0.webp",
+      "bytes": 22962,
+      "sha256": "e7c88631599e438b771098c2b879ef11885ff49a0a61f9cf4399a54ad9cefeb4",
+      "w": 1082,
+      "h": 1265
+     },
+     "frontWide": {
+      "path": "wallpapers/stripe-pop/front-wide-0.webp",
+      "bytes": 25750,
+      "sha256": "b4957dbf0098de68d50e32a17eb448a6823126b9f6dedea3cea89e5cbade5566",
+      "w": 2200,
+      "h": 749
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/stripe-pop/tall-1.webp",
+      "bytes": 47058,
+      "sha256": "1d776392973bcb467ee47c52b2568694be71fe18f371a31fbd65bc90a523c408",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/stripe-pop/wide-1.webp",
+      "bytes": 56884,
+      "sha256": "8f6435e11bf19a722449a6fbe8d183b51160ee37e54a8d9904a0b0dfe7755b5c",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/stripe-pop/front-tall-1.webp",
+      "bytes": 24064,
+      "sha256": "0954c9561de3a0cb05e2ef74d794124990d48e5b74e08f151a48e537c7b8be23",
+      "w": 1082,
+      "h": 1265
+     },
+     "frontWide": {
+      "path": "wallpapers/stripe-pop/front-wide-1.webp",
+      "bytes": 26606,
+      "sha256": "c79a33b829d9ea888cbfe302ce920cdc42abaa46c3430a9586a1ed56ec1c2262",
+      "w": 2200,
+      "h": 749
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/stripe-pop/tall-2.webp",
+      "bytes": 44152,
+      "sha256": "8c784b3d58938a0778ffa1471437c4e49fdf4f6ba168d3b67550b482bd351b86",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/stripe-pop/wide-2.webp",
+      "bytes": 52704,
+      "sha256": "db8622bba13e33c6fb0050b47a995fb1167cfb4662b03cb81d4e0232910cd29c",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/stripe-pop/front-tall-2.webp",
+      "bytes": 20966,
+      "sha256": "f6c0eb7e0de0c72a339b96aeae9afbfc4a4dcfff941fefdb221b1003543cff9d",
+      "w": 1082,
+      "h": 1265
+     },
+     "frontWide": {
+      "path": "wallpapers/stripe-pop/front-wide-2.webp",
+      "bytes": 23332,
+      "sha256": "97676e535339a5c472e50b165a5f9b19e8186099bf758ec35d697b8ffd0a030a",
+      "w": 2200,
+      "h": 749
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/stripe-pop/tall-3.webp",
+      "bytes": 39204,
+      "sha256": "1a4b5eb54837f5db790da222344663ba3f603eb732165ec7cf4349ef991ec2a8",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/stripe-pop/wide-3.webp",
+      "bytes": 43922,
+      "sha256": "d164bc109d0f374530653242927c19e27f41633ff25e3514ca454830f4869181",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/stripe-pop/front-tall-3.webp",
+      "bytes": 18942,
+      "sha256": "5309af6687a3fea7d594c86514c52c87b23c5271c6a638e987711cdb17808e08",
+      "w": 1082,
+      "h": 1265
+     },
+     "frontWide": {
+      "path": "wallpapers/stripe-pop/front-wide-3.webp",
+      "bytes": 22070,
+      "sha256": "90fd9de02af4892088975ba352dbed745404ab6c52b80c45ed1ecec34dcd4eb7",
+      "w": 2200,
+      "h": 749
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/stripe-pop/depth-tall.webp",
+     "bytes": 1726,
+     "sha256": "59d28e638b71c9a0b35b6d85c9bf57efd556b7e99a262cd59d0aff992fa0b5de",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/stripe-pop/depth-wide.webp",
+     "bytes": 3926,
+     "sha256": "2b46105009955700260a78a706beedcd689dffa2071a4476d97e2815b1d06153",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2899
+    ],
+    "wide": [
+     0.5,
+     0.285
+    ]
+   }
+  },
+  {
+   "id": "glass-block",
+   "name": "Glass Block",
+   "kind": "scene",
+   "category": "modern-rooms",
+   "about": "Glass blocks with a sunset behind them.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "glass",
+    "80s",
+    "coral",
+    "blue",
+    "gradient",
+    "glow",
+    "modern",
+    "interior",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#324A5E",
+    "#BD817B",
+    "#BBBCCC",
+    "#86544D"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/glass-block/preview/thumb.webp",
+     "bytes": 6950,
+     "sha256": "85e3a9dba13c3a397d89909398cc436c037ee0dc1aac1082ab058d150a0b17bf",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/glass-block/preview/tall.webp",
+     "bytes": 24774,
+     "sha256": "ac3ae2a97a56040cdfdc78c61b24a605bbc88d50fa591c283a7b588a23ef8799",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/glass-block/preview/wide.webp",
+     "bytes": 16140,
+     "sha256": "9ad1fbb4b9f23a576f4f9101a77201f9134b806985df445b09beaeea8ea686e9",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/glass-block/tall-0.webp",
+      "bytes": 76032,
+      "sha256": "d6c02d88fea7bc9e58cd3e75b7059b6656189e59940f7c496e20122c8ce43659",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/glass-block/wide-0.webp",
+      "bytes": 68518,
+      "sha256": "3ec530778c0af10779aa59ffe689ab3431de089e64706edbc56220a486ac7f67",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/glass-block/front-tall-0.webp",
+      "bytes": 46732,
+      "sha256": "b17207e3cb2673cd7944c3e18d8128e432d82db75628ea78cc92a5665a54dd95",
+      "w": 1082,
+      "h": 1250
+     },
+     "frontWide": {
+      "path": "wallpapers/glass-block/front-wide-0.webp",
+      "bytes": 32112,
+      "sha256": "290b55acc8f7a4f4b02514861fb45c9684f3a77eeda82d96824fcdf223253e1b",
+      "w": 2200,
+      "h": 735
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/glass-block/tall-1.webp",
+      "bytes": 85564,
+      "sha256": "82b97e21be6478b5cafa3644868a7eccb3d46928ab6385ba7cd30bc8bfab9eba",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/glass-block/wide-1.webp",
+      "bytes": 77946,
+      "sha256": "540523e738b97f18dbf8440f3f7fe103dca38398dc4b6ba1031816a1e06a672f",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/glass-block/front-tall-1.webp",
+      "bytes": 51314,
+      "sha256": "1f61b1d232c8c95b35c2ec27efff11cd0c58c2b678cdfc53854d6311b4c0e332",
+      "w": 1082,
+      "h": 1250
+     },
+     "frontWide": {
+      "path": "wallpapers/glass-block/front-wide-1.webp",
+      "bytes": 34494,
+      "sha256": "44a74170336a43713edb790e071083665ab461e575bf370f898cbc7a07c1b81e",
+      "w": 2200,
+      "h": 735
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/glass-block/tall-2.webp",
+      "bytes": 64498,
+      "sha256": "cc63cd5dff0f0d18f3dc7028ce94354e46d4021f2f8543306330cdf1590118da",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/glass-block/wide-2.webp",
+      "bytes": 59130,
+      "sha256": "7743558a78564430f522f68be4d7e2a4de8ef98aafd1daffca8799f49bcbc07e",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/glass-block/front-tall-2.webp",
+      "bytes": 40040,
+      "sha256": "de0a5e24094a3f938d5d90a7f6cfa845c601a5899c6f2a2401a5c3d106dbfd1b",
+      "w": 1082,
+      "h": 1250
+     },
+     "frontWide": {
+      "path": "wallpapers/glass-block/front-wide-2.webp",
+      "bytes": 28602,
+      "sha256": "f3ac456bcaf37b15492dd59ed77c8681023c4734ed91a11d890658930c45f66e",
+      "w": 2200,
+      "h": 735
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/glass-block/tall-3.webp",
+      "bytes": 79106,
+      "sha256": "386f731c7320d70b3e3f79965a7cf41d6005199dc8e251b483c8d7b51c4a0275",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/glass-block/wide-3.webp",
+      "bytes": 71856,
+      "sha256": "682a9a63cf44a78d0015753439ab1f2bd9f010a24bac82ad93e30abe2e5e7301",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/glass-block/front-tall-3.webp",
+      "bytes": 47970,
+      "sha256": "8359a73135aa839816bf5fe7d39644e1c95e9998a9da00325b2051d3c62dde6c",
+      "w": 1082,
+      "h": 1250
+     },
+     "frontWide": {
+      "path": "wallpapers/glass-block/front-wide-3.webp",
+      "bytes": 32808,
+      "sha256": "7fda9916ff5dcd44b8581899cd9ce406f68adcfc6ff45013b4a410a0c297e7f5",
+      "w": 2200,
+      "h": 735
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/glass-block/depth-tall.webp",
+     "bytes": 1488,
+     "sha256": "80a8b6d90a4065921b39c30b4a33d50246ebaa7ab6e38e930bf628e3ed7e4a24",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/glass-block/depth-wide.webp",
+     "bytes": 2460,
+     "sha256": "ab697bcbdd471188a4db6547b7aaa5961686bd79a9e170c5193706916a3dbdd0",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2839
+    ],
+    "wide": [
+     0.5,
+     0.275
+    ]
+   }
+  },
+  {
+   "id": "mint-terrazzo",
+   "name": "Mint Terrazzo",
+   "kind": "scene",
+   "category": "modern-rooms",
+   "about": "Terrazzo steps and a round apricot moon, in mint.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "mint",
+    "green",
+    "terrazzo",
+    "apricot",
+    "fresh",
+    "stone",
+    "modern",
+    "interior",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#64977F",
+    "#EFEEE2",
+    "#D0D1B2",
+    "#81B99C"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/mint-terrazzo/preview/thumb.webp",
+     "bytes": 7586,
+     "sha256": "8a7f4467557c4d664ec9c12358ca74d34720a6e4e33c26f4c9d10a9161ee99e9",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/mint-terrazzo/preview/tall.webp",
+     "bytes": 27572,
+     "sha256": "f3801abac6c7acce790d7f16230a3b608e154c828020db1c37a010adaf6ec484",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/mint-terrazzo/preview/wide.webp",
+     "bytes": 20816,
+     "sha256": "92597b0df682a5989c1d67df4a3558af2450be8c3ebc486697d9e84f7b5f689c",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/mint-terrazzo/tall-0.webp",
+      "bytes": 103874,
+      "sha256": "702ff94496fd718b17ae66b866369c0bdbf2383b940d629a068cd4ca30bf091c",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/mint-terrazzo/wide-0.webp",
+      "bytes": 96300,
+      "sha256": "fb8cf65e4d1c91831fd5bcdac3a2bd1bec2763fca176db221bef627d199016e0",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/mint-terrazzo/front-tall-0.webp",
+      "bytes": 25566,
+      "sha256": "0645fdb96e5398b5528d4d2cfa34f382d417cfc632eb35d1a702fe242de84e22",
+      "w": 1082,
+      "h": 1262
+     },
+     "frontWide": {
+      "path": "wallpapers/mint-terrazzo/front-wide-0.webp",
+      "bytes": 20630,
+      "sha256": "f9b2e82ee8b30b4bff995fda8451f0d709dbadf32bf739e668793efa0dd401a7",
+      "w": 2200,
+      "h": 747
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/mint-terrazzo/tall-1.webp",
+      "bytes": 94808,
+      "sha256": "3c4347661dcc41958dfeff79bca07f7fc3562cf7970c45c6507f8cfe2b881884",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/mint-terrazzo/wide-1.webp",
+      "bytes": 89478,
+      "sha256": "3811d1056e613de34e48df62e1ccc989dbbb64b815fe994e70407baf3d6d947a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/mint-terrazzo/front-tall-1.webp",
+      "bytes": 24492,
+      "sha256": "7fe1b75d09be71ed45e576cc7b6a7cfeac4fb4439fcf37a28ef21f871c1e352d",
+      "w": 1082,
+      "h": 1262
+     },
+     "frontWide": {
+      "path": "wallpapers/mint-terrazzo/front-wide-1.webp",
+      "bytes": 20536,
+      "sha256": "bf4ee3fe98c7f49cc233db8ae904d4e09e3c0f5e063668ef8bf23d2c237f385c",
+      "w": 2200,
+      "h": 747
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/mint-terrazzo/tall-2.webp",
+      "bytes": 110732,
+      "sha256": "ee8aa3e81f962d246cb338bdc541f6ad12752f4620acd417349fdbeb9f6c4e66",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/mint-terrazzo/wide-2.webp",
+      "bytes": 100888,
+      "sha256": "6b39b9d471c70a44a7a7ab6bc250212fe4d9b9cdfd2c4fb208f5426beb4d4023",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/mint-terrazzo/front-tall-2.webp",
+      "bytes": 26588,
+      "sha256": "98f5f2ed2a188f4fd1f05b1d54f1ab689637d4091fddb191b911a07bbe54cb44",
+      "w": 1082,
+      "h": 1262
+     },
+     "frontWide": {
+      "path": "wallpapers/mint-terrazzo/front-wide-2.webp",
+      "bytes": 20956,
+      "sha256": "c2df1f82ebce6976b102ba0089c1e50917f2278e4783146ab722b76d11b517e9",
+      "w": 2200,
+      "h": 747
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/mint-terrazzo/tall-3.webp",
+      "bytes": 118168,
+      "sha256": "60d3c5b7f460be9f8a5184396332991a8758fa77c8207adff6794c6d4a11b32f",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/mint-terrazzo/wide-3.webp",
+      "bytes": 99422,
+      "sha256": "7718157878f88d02f1d93ddb0e2edbb792df0c813436323b9efaeb77d07b856a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/mint-terrazzo/front-tall-3.webp",
+      "bytes": 27194,
+      "sha256": "c6575cb0e26356282214a8057dec3d939e86eefa8197cea0c3431fc8c6089b70",
+      "w": 1082,
+      "h": 1262
+     },
+     "frontWide": {
+      "path": "wallpapers/mint-terrazzo/front-wide-3.webp",
+      "bytes": 19908,
+      "sha256": "ccae2e360fb87c69c28fb6777556af54e38235c0fecae4167e99a1ba648e7d8d",
+      "w": 2200,
+      "h": 747
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/mint-terrazzo/depth-tall.webp",
+     "bytes": 1728,
+     "sha256": "cdcbef5681a1cac0a533ce7a3965e4eef2b50d2bee339a9e1bd006de362e71dc",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/mint-terrazzo/depth-wide.webp",
+     "bytes": 3904,
+     "sha256": "449adf6b0627ed680c8d4067b370e9b338703f71304a318d6b8d42b290da0e08",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2886
+    ],
+    "wide": [
+     0.5,
+     0.2836
+    ]
+   }
+  },
+  {
    "id": "pocket-post",
    "name": "Pocket Post",
    "kind": "live",
