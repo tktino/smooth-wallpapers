@@ -207,15 +207,15 @@
    "preview": {
     "day": {
      "path": "icons/save-point/preview/day.webp",
-     "bytes": 31932,
-     "sha256": "9359d4e9481edcd02d0ea8df7039c1211d33b01e85c6ce156aebd06298b6c8e6",
+     "bytes": 31836,
+     "sha256": "bed087802aafd43d266e589d63f97686b850d645385270a1040e0139c1a7d4f5",
      "w": 540,
      "h": 540
     },
     "night": {
      "path": "icons/save-point/preview/night.webp",
-     "bytes": 26018,
-     "sha256": "735018e2524f66f2315dcf9fb4cddcc89b8568f78ee3dd6a59ac763cf2965f04",
+     "bytes": 25770,
+     "sha256": "789e7a417473848c3c651da6cc804f12edaec394d1b140315072075d961a8a58",
      "w": 540,
      "h": 540
     },
@@ -2010,29 +2010,29 @@
    "preview": {
     "day": {
      "path": "icons/wet-clay/preview/day.webp",
-     "bytes": 21026,
-     "sha256": "fa707885f559a70ba591ab04d80d03f17f4dfc0e66c331732db5aceb0617f2a6",
+     "bytes": 20938,
+     "sha256": "9ded75b2720d1eb25ec8ae77bf40a8e416ae09b3b692396325d030ff5edc7707",
      "w": 540,
      "h": 540
     },
     "night": {
      "path": "icons/wet-clay/preview/night.webp",
-     "bytes": 18358,
-     "sha256": "0d90f6ca6718c2b9196350da9518730be3b756d94914766eb50096413f52e72d",
+     "bytes": 18248,
+     "sha256": "5f2bcfdf05d7c9861b718b0e13247830cd5f81c63ff75c7b13582f8fd224b35a",
      "w": 540,
      "h": 540
     },
     "day-widgets": {
      "path": "icons/wet-clay/preview/day-widgets.webp",
-     "bytes": 20216,
-     "sha256": "4c5f191617f651ed5c2424a74202292cd57f49f98ae01e954c10ac1c1e312d7e",
+     "bytes": 20302,
+     "sha256": "5f1757a0717c96c256b86c91270ec63c9e09c89b0506f6a2a03e527705e9606f",
      "w": 540,
      "h": 540
     },
     "night-widgets": {
      "path": "icons/wet-clay/preview/night-widgets.webp",
-     "bytes": 18888,
-     "sha256": "1d0611d28fddf5f9aabea9b2bb15ce5f44894c0ee8513ecea346867740961029",
+     "bytes": 18860,
+     "sha256": "5e47ca1dadbcd109b52c2b0eb8c5b466e7c2392b6723f0233e9b5d874fb62199",
      "w": 540,
      "h": 540
     }
@@ -2047,29 +2047,29 @@
     },
     "day/plate-0.webp": {
      "path": "icons/wet-clay/day/plate-0.webp",
-     "bytes": 8560,
-     "sha256": "310902f8b2943a62529e2bee126f4b2e14a4aed29a8ee10be78e568389c980f6",
+     "bytes": 8466,
+     "sha256": "0ac777fdcfea08b199e60c7fee75cb5a5bb872c20601c56de65cd6ec1d5c9baf",
      "w": 432,
      "h": 432
     },
     "day/plate-1.webp": {
      "path": "icons/wet-clay/day/plate-1.webp",
-     "bytes": 8998,
-     "sha256": "906d6acb6d3bd38c9de6142d7425ae5ec1d3bf67cea360574d21d4a5e51a2420",
+     "bytes": 8626,
+     "sha256": "f7fc31ef71244c56238bca93667b118e4bd5661d8d056c5a77957ba4b27bbc2b",
      "w": 432,
      "h": 432
     },
     "day/plate-2.webp": {
      "path": "icons/wet-clay/day/plate-2.webp",
-     "bytes": 9396,
-     "sha256": "f3906288424559750d9a0379e8768c1168fb7c4653ce8093cba8017abc907ded",
+     "bytes": 9260,
+     "sha256": "ad82f554debbe33bfe4c6bf13882362d4326380cfda6271e2fb1cbe50b461964",
      "w": 432,
      "h": 432
     },
     "day/tile.webp": {
      "path": "icons/wet-clay/day/tile.webp",
-     "bytes": 2698,
-     "sha256": "5196d6fad7b48c235b9660cc43dd5d57b45577328c6e170f33f721981747cb7f",
+     "bytes": 2712,
+     "sha256": "876d9839857ca37c80983446b200327bd65af6a156002210338b50daa32879f4",
      "w": 480,
      "h": 480
     },
@@ -2082,34 +2082,34 @@
     },
     "night/plate-0.webp": {
      "path": "icons/wet-clay/night/plate-0.webp",
-     "bytes": 7426,
-     "sha256": "5d74cdbdcbcf1ff3b33f55f3069ebb7c79195a4124e8820db7758bb41ff6c1c3",
+     "bytes": 7298,
+     "sha256": "436b913d24872cc804f794f3c8c2892fd3027afdbec089730287bc10c08dc255",
      "w": 432,
      "h": 432
     },
     "night/plate-1.webp": {
      "path": "icons/wet-clay/night/plate-1.webp",
-     "bytes": 7650,
-     "sha256": "b39d3bd92ce4eb7638e65e53052d716c0c55b74db0c7ba31a8abc294d0c8f3c4",
+     "bytes": 7426,
+     "sha256": "5db70fc36cbf03f8527b47d9f76cd26dbeb5f9c61437988b985e3e6a4801f557",
      "w": 432,
      "h": 432
     },
     "night/plate-2.webp": {
      "path": "icons/wet-clay/night/plate-2.webp",
-     "bytes": 7774,
-     "sha256": "cd5b9747735a4737478499831421b54d0880482bb6f4d6e343b3ad000db811ce",
+     "bytes": 7654,
+     "sha256": "959ee268b008b1fa47ee69c093d975cc7709c1f8380bf51ddba98881e08c044a",
      "w": 432,
      "h": 432
     },
     "night/tile.webp": {
      "path": "icons/wet-clay/night/tile.webp",
-     "bytes": 2002,
-     "sha256": "09c2d4adfee2d94371d9acedf8cbbcb3534af10ccdf67842267fc0ef5d2c2d55",
+     "bytes": 2066,
+     "sha256": "e40cb38ae3d31ff235f06338a179fe3669932214a4eef45712e59e16808722f6",
      "w": 480,
      "h": 480
     }
    },
-   "bytes": 66340,
+   "bytes": 65344,
    "day": {
     "plates": [
      "day/plate-0.webp",

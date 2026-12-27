@@ -230,8 +230,8 @@ def sand(x, y, k, g, a):
 
 
 def _clay(x, y, k, g):
-    d1, _, dx, dy, own = cells(x, y, 44, k + 2)
-    touch = np.exp(-(np.hypot(dx * 1.25, dy) / 12) ** 2) * (own[..., 0] < .7)
+    d1, d2, dx, dy, own = cells(x, y, 44, k + 2)
+    touch = np.exp(-(np.hypot(dx * 1.25, dy) / 12) ** 2) * (own[..., 0] < .7) * step(0, 9, d2 - d1)
     ridge = np.sin(TAU * np.hypot(dx * 1.2, dy + 5) / 1.5) * touch  # a finger was here
     soft = fbm(x * .03, y * .03, 3, k)
     return g * c3(1 + .09 * soft - .07 * touch + .025 * ridge + .03 * grain(x, y, k, 2)), 1.5 * soft - .9 * touch + .035 * ridge

@@ -141,7 +141,10 @@ class Sign:
     @staticmethod
     def drawn(o, dots=None):
         b, l = path(o["body"]), path(o["detail"]) if o["detail"] else []
-        return Sign(_fill(b), _lines(l, 1.7) if l else None, l, dots)
+        s = Sign(_fill(b), _lines(l, 1.7) if l else None, l, dots)
+        if o.get("thin"):                                         # it is made of lines: a line around them would close it
+            s.kept["line"], s.thin = s.d("solid"), True
+        return s
 
     @staticmethod
     def brought(im):
