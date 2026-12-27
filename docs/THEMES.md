@@ -4,12 +4,13 @@ A theme dresses a whole home at once: the wallpaper, the icons, the widgets and 
 
 Three pictures are enough to make one for yourself: [MAKE-YOUR-OWN.md](MAKE-YOUR-OWN.md).
 
-`tools/themes.py` checks every theme, makes its previews and writes `themes/themes.json`. `tools/dress.py` puts one on and draws a home with it, by day and by night. A launcher does the same.
+`tools/themes.py` checks every theme and writes `themes/themes.json`. The previews are pictures of the real home, written by a test of the launcher and taken in with `--from`. When a color, a picture or an icon of a theme changes, the check asks for new ones. `tools/dress.py` puts one on and draws a home with it, by day and by night. A launcher does the same.
 
 ```
 python3 themes/<id>/make.py           paints the parts
 python3 tools/dress.py <id> <folder>  a whole home, to look at
-python3 tools/themes.py               check, previews, list
+python3 tools/themes.py               check, list
+python3 tools/themes.py --from <folder>  new previews from the real home, then check and list
 python3 tools/themes.py --check       change nothing, fail when something is wrong
 ```
 
@@ -29,6 +30,8 @@ python3 tools/themes.py --check       change nothing, fail when something is wro
 | `sources` | Only for a craft. Two or more, `name` and `url`, opened and read |
 | `by`, `license`, `added` | As for wallpapers |
 | `wallpaper` | The `id` of a wallpaper of kind `scene`. It has a light for day and for night. |
+| `ready` | `false` for a theme that still lacks something. It is checked like the others, but stands in no list and on no shelf. |
+| `icons` | May be left out. The `id` of a set in `icons/icons.json`, worn in place of `plates` and `sign`, by day and at night. A set has its own two sides. A launcher that does not know the field or the set, or cannot load it, takes the plates, so they are always needed. Rims go by what an icon stands on: the wallpaper on home, the dock in the dock. |
 | `shape` | Of icons: Smooth, Circle, Soft, Square, Pebble, Leaf, Drop, Arch, Flower, Clover, Hexagon, Pentagon, Shield, Egg or Gem |
 | `font` | Inter, Nunito, Lora or Space Grotesk |
 | `corner` | How round a widget is, in dp |

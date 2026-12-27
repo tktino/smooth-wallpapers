@@ -1,5 +1,40 @@
 [
  {
+  "id": "front",
+  "name": "Start here",
+  "about": "Homes to fall for",
+  "themes": [
+   "cobalt-room",
+   "lilac-squiggle",
+   "quiet-arches",
+   "olive-linen"
+  ]
+ },
+ {
+  "id": "color",
+  "name": "Loud and happy",
+  "about": "One strong color",
+  "themes": [
+   "lilac-squiggle",
+   "cobalt-room"
+  ]
+ },
+ {
+  "id": "calm",
+  "name": "Quiet",
+  "about": "Stone, linen and soft light",
+  "themes": [
+   "quiet-arches",
+   "olive-linen"
+  ]
+ },
+ {
+  "id": "rooms",
+  "name": "Modern rooms",
+  "about": "All of them",
+  "kind": "room"
+ },
+ {
   "id": "by-hand",
   "name": "Made by hand",
   "about": "One place, one craft, and its true story",

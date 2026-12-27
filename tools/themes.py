@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Checks every theme and writes themes/themes.json.
 
-  python3 tools/themes.py            check, make the previews and write the list
-  python3 tools/themes.py --check    change nothing, fail when something is wrong (CI runs this)
-  python3 tools/themes.py --again    make all previews again
+  python3 tools/themes.py                  check and write the list
+  python3 tools/themes.py --check          change nothing, fail when something is wrong
+  python3 tools/themes.py --from <folder>  take the previews from there first: <theme>-day and <theme>-night, .png or .webp, 1080 by 2340
+
+A preview is a picture of the real home of the launcher, which its own test writes. Nothing here draws one. themes/previews.json
+remembers what each theme looked like then: once a color, a picture or an icon of it is another one, the check asks for a new preview.
 """
 import hashlib, json, pathlib, re, sys
 from concurrent.futures import ProcessPoolExecutor
@@ -14,11 +17,12 @@ import dress
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FORMAT, MOST = 1, 3 * 1024 * 1024
+HOME, KEPT = (1080, 2340), ROOT / "themes/previews.json"
 SHAPES = ["Smooth", "Circle", "Soft", "Square", "Pebble", "Leaf", "Drop", "Arch", "Flower", "Clover", "Hexagon", "Pentagon", "Shield", "Egg", "Gem"]
 FONTS = ["Inter", "Nunito", "Lora", "Space Grotesk"]
 HEX = re.compile(r"#[0-9A-F]{6}$")
 FIELDS = {
-    "theme": ({"id", "name", "about", "by", "license", "added", "wallpaper", "shape", "font", "corner", "day", "night"}, {"needs", "kind", "place", "craft", "story", "sources"}),
+    "theme": ({"id", "name", "about", "by", "license", "added", "wallpaper", "shape", "font", "corner", "day", "night"}, {"needs", "kind", "ready", "icons", "place", "craft", "story", "sources"}),
     "light": ({"ink", "panel", "accent", "plates", "sign", "card"}, {"dock"}),
     "sign": ({"color"}, {"image", "grid", "edge", "shadow", "dark", "rim"}),
     "card": ({"tile"}, {"border", "slice", "corner", "inset"})}
@@ -88,6 +92,8 @@ def check(folder):
         need(len(o["story"]) == 3 and all(0 < len(s) <= 240 for s in o["story"]), "a story is three sentences or short lines, 240 letters each at most")
         need(len(o["sources"]) >= 2 and all(s["url"].startswith("https://") and s["name"] for s in o["sources"]), "two sources at least, with name and https address")
     need(o["shape"] in SHAPES and o["font"] in FONTS and 0 <= o["corner"] <= 40, "shape, font or corner is not one the launcher has")
+    need(o.get("ready") in (None, False), "ready is false, or left out")
+    need("icons" not in o or o["icons"] in {x["id"] for x in json.loads((ROOT / "icons/sets.json").read_text())["sets"]}, f"there is no icon set {o.get('icons')}")
     need((ROOT / "wallpapers" / o["wallpaper"] / "wallpaper.json").exists(), f"there is no wallpaper {o['wallpaper']}")
     for part in ("day", "night"):
         p = o[part]
@@ -128,25 +134,62 @@ def entry(path):
     return e
 
 
-def preview(job):
-    """A whole home by day and by night. Needs the launcher's fonts beside this repository to look right."""
-    folder, again = job
+def looks(folder):
+    """A number for all that can be seen of a theme: its colors and files, its wallpaper and its icons. Not its words."""
     o = json.loads((folder / "theme.json").read_text())
-    names = [folder / "preview" / f"{p}.webp" for p in ("day", "night")]
-    parts = [folder / "theme.json", ROOT / "wallpapers" / o["wallpaper"] / "wallpaper.json"] + [folder / f for p in ("day", "night") for f in files(o, p)]
-    if not again and all(n.exists() and n.stat().st_mtime >= max(q.stat().st_mtime for q in parts) for n in names):
-        return None
-    if not dress.FONTS:
-        return f"{o['id']}: previews are old, and the fonts to make them are not here"
-    names[0].parent.mkdir(exist_ok=True)
-    for n, im in zip(names, dress.pair(folder)):
-        im.resize((540, 1170), Image.LANCZOS).save(n, "WEBP", quality=84, method=6)
+    w = ROOT / "wallpapers" / o["wallpaper"]
+    about = json.loads((w / "wallpaper.json").read_text())
+    h = hashlib.sha256(json.dumps([{k: o.get(k) for k in ("wallpaper", "icons", "shape", "font", "corner", "day", "night")}, about.get("peak")], sort_keys=True).encode())
+    seen = [folder / f for p in ("day", "night") for f in files(o, p)] + [w / l[k] for l in about["lights"] if l["at"] in (1, 3) for k in ("tall", "frontTall") if k in l]
+    if "icons" in o:
+        side = next(x for x in json.loads((ROOT / "icons/sets.json").read_text())["sets"] if x["id"] == o["icons"])
+        h.update(json.dumps([side["day"], side["night"]], sort_keys=True).encode())
+        seen += [ROOT / "icons/drawings.json"] if "look" in side["day"] else (ROOT / "icons" / o["icons"]).glob("*.webp")
+    for f in sorted(set(seen)):
+        h.update(hashlib.sha256(f.read_bytes()).digest())
+    return h.hexdigest()[:16]
+
+
+def take(folders, src):
+    """Previews from the real home."""
+    wrong, was = [], json.loads(KEPT.read_text()) if KEPT.exists() else {}
+    for f in folders:
+        got = [next((q for e in ("png", "webp") if (q := src / f"{f.name}-{p}.{e}").exists()), None) for p in ("day", "night")]
+        if not any(got):
+            continue
+        if not all(got):
+            wrong.append(f"{f.name}: only one of day and night is there")
+            continue
+        for p, q in zip(("day", "night"), got):
+            with Image.open(q) as im:
+                if im.size != HOME:
+                    wrong.append(f"{q.name} is {im.size}, a home is {HOME}")
+                    continue
+                (f / "preview").mkdir(exist_ok=True)
+                im.convert("RGB").resize((540, 1170), Image.LANCZOS).save(f / "preview" / f"{p}.webp", "WEBP", quality=84, method=6)
+        was[f.name] = looks(f)
+    if not wrong:
+        KEPT.write_text(json.dumps(dict(sorted(was.items())), indent=1) + "\n")
+    return wrong
+
+
+def current(folder):
+    """What is wrong with the preview of one theme."""
+    for p in ("day", "night"):
+        q = folder / "preview" / f"{p}.webp"
+        if not q.exists():
+            return [f"{folder.name}: there is no preview {p}"]
+        with Image.open(q) as im:
+            if im.size != (540, 1170):
+                return [f"{folder.name}: preview {p} is {im.size}"]
+    known = json.loads(KEPT.read_text()) if KEPT.exists() else {}
+    return [] if known.get(folder.name) == looks(folder) else [f"{folder.name}: it looks different from its preview. Take new ones from the real home (--from)"]
 
 
 def describe(folder):
     o = json.loads((folder / "theme.json").read_text())
     all_ = sorted(set(files(o, "day") + files(o, "night")))
-    x = {k: o[k] for k in ("id", "name", "kind", "place", "craft", "about", "story", "sources", "by", "license", "added", "wallpaper", "shape", "font", "corner") if k in o}
+    x = {k: o[k] for k in ("id", "name", "kind", "place", "craft", "about", "story", "sources", "by", "license", "added", "wallpaper", "icons", "shape", "font", "corner") if k in o}
     x["kind"] = o.get("kind", "craft")
     x["needs"] = o.get("needs", 1)
     x["preview"] = {p: entry(folder / "preview" / f"{p}.webp") for p in ("day", "night")}
@@ -170,15 +213,18 @@ def shelves(l, need):
 
 
 def main():
-    only, again = "--check" in sys.argv, "--again" in sys.argv
+    only = "--check" in sys.argv
     folders = sorted(p.parent for p in ROOT.glob("themes/*/theme.json"))
     with ProcessPoolExecutor(4) as pool:
         wrong = [w for l in pool.map(check, folders) for w in l]
-        if not only and not wrong:
-            wrong += [w for w in pool.map(preview, [(f, again) for f in folders]) if w]
+    if not wrong and "--from" in sys.argv:
+        wrong += take(folders, pathlib.Path(sys.argv[sys.argv.index("--from") + 1]))
+    if not wrong:
+        wrong += [w for f in folders for w in current(f)]
     if not wrong:
         turn = lambda x: json.loads((ROOT / "wallpapers" / x["wallpaper"] / "wallpaper.json").read_text()).get("order", 99)
-        l = sorted((describe(f) for f in folders), key=lambda x: (x["kind"] != "room", turn(x), x["id"]))
+        done = [f for f in folders if json.loads((f / "theme.json").read_text()).get("ready", True)]      # one that is not ready is checked, and stands in no list
+        l = sorted((describe(f) for f in done), key=lambda x: (x["kind"] != "room", turn(x), x["id"]))
         text = json.dumps({"format": FORMAT, "updated": max(x["added"] for x in l), "shelves": shelves(l, lambda ok, why: ok or wrong.append(why)), "themes": l}, indent=1, ensure_ascii=False) + "\n"
         f = ROOT / "themes/themes.json"
         if wrong:
@@ -192,7 +238,7 @@ def main():
         print("WRONG", w)
     if wrong:
         sys.exit(1)
-    print(f"{len(folders)} themes, all fine:", ", ".join(f"{x['id']} {x['bytes'] // 1024} KB" for x in l))
+    print(f"{len(l)} themes, all fine:", ", ".join(f"{x['id']} {x['bytes'] // 1024} KB" for x in l), "Not ready:", ", ".join(f.name for f in folders if f not in done) or "none")
 
 
 if __name__ == "__main__":

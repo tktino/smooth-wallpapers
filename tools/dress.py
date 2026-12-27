@@ -3,6 +3,7 @@ python3 tools/dress.py <theme> [folder]   draws a whole home by day and by night
 import hashlib, json, math, pathlib, sys
 import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
+from drawing import Drawings
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FULL, SEEN = 108, 72                                              # an adaptive icon and the part of it that its mask shows
@@ -119,7 +120,10 @@ class Dress:
     def __init__(self, folder, part):
         self.d, self.o = folder, json.loads((folder / "theme.json").read_text())
         self.p, self.shape = self.o[part], self.o["shape"]
-        self.kept = {}
+        self.kept, self.set = {}, None
+        if self.o.get("icons"):                                   # drawn icons are worn in place of the plates
+            self.set = next(x[part] for x in json.loads((ROOT / "icons/sets.json").read_text())["sets"] if x["id"] == self.o["icons"])
+            self.all = Drawings(json.loads((ROOT / "icons/drawings.json").read_text())) if "look" in self.set else None
 
     def pic(self, name):
         if name not in self.kept:
@@ -130,6 +134,12 @@ class Dress:
         """Always the same one for an app."""
         l = self.p["plates"]
         return self.pic(l[int(hashlib.sha256(app.encode()).hexdigest()[:8], 16) % len(l)])
+
+    def drawn(self, job, px, dark):
+        """The drawing of a set. [dark] is what it stands on: on home the wallpaper, in the dock the dock."""
+        if self.all:
+            return self.all.icon(job, self.set["look"], px, dark)
+        return Image.open(ROOT / "icons" / self.o["icons"] / f"{job}.webp").convert("RGBA").resize((px, px), Image.LANCZOS)
 
     def sign(self, m):
         """The one-colored picture of an app, made of the material of the theme. On a clear ground."""
@@ -310,10 +320,17 @@ def home(folder, part, wall, time="10:24", front=None, peak=0.29):
     y += c + round(26 * u)
     n = round(side * FULL / SEEN)
     label = font("Inter", 13 * u, 600)
+    dim = lambda q: float(light(q.convert("RGB")).mean()) < 0.11   # where the launcher takes the light rim
+    behind = dim(im.crop((left, y, W - left, y + 2 * side + round(38 * u))))
+
+    def one(s, app, dark):
+        if t.set:
+            return t.drawn({"shop": "shopping", None: "games"}.get(s, s), side, dark)
+        return t.icon(app, side, mark(s, n)) if s else t.icon(app, side, own=stranger(side))
     for r_ in rows:
         for i, (s, word) in enumerate(r_):
             x = left + i * (side + gap)
-            ic = t.icon(word + "@home", side, mark(s, n)) if s else t.icon(word, side, own=stranger(side))
+            ic = one(s, word + "@home" if s else word, behind)
             under(im, ic, x, y, u, 0.34, 3.5)
             w = ImageDraw.Draw(im).textlength(word, label)
             tag = Image.new("RGBA", im.size)
@@ -323,10 +340,12 @@ def home(folder, part, wall, time="10:24", front=None, peak=0.29):
         y += side + round(38 * u)
     dw, dh = round(W - 2 * 16 * u), round(92 * u)
     y = H - dh - round(24 * u)
-    under(im, t.card(dw, dh, round(32 * u), u, "dock"), (W - dw) // 2, y, u)
+    dock = t.card(dw, dh, round(32 * u), u, "dock")
+    under(im, dock, (W - dw) // 2, y, u)
+    behind = dim(dock.crop((dh // 2, dh // 4, dw - dh // 2, dh - dh // 4)))
     for i, s in enumerate(("phone", "messages", "camera", "browser")):
         x = round(left + i * (side + gap))
-        under(im, t.icon(s + "@home", side, mark(s, n)), x, y + (dh - side) // 2, u, 0.3, 3)
+        under(im, one(s, s + "@home", behind), x, y + (dh - side) // 2, u, 0.3, 3)
     return im.convert("RGB")
 
 

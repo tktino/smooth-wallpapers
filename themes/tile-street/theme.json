@@ -27,6 +27,7 @@
   "license": "LicenseRef-Smooth-Wallpapers",
   "added": "2026-12-27",
   "wallpaper": "tile-street",
+  "icons": "tile-street",
   "shape": "Square",
   "font": "Lora",
   "corner": 24,
