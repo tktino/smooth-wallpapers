@@ -1277,6 +1277,209 @@
    }
   },
   {
+   "id": "rose-marble",
+   "name": "Rose Marble",
+   "kind": "scene",
+   "category": "modern-rooms",
+   "about": "A kitchen of pink and marble. The red lamp is the only one who is loud.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "marble",
+    "pink",
+    "red",
+    "lamp",
+    "kitchen",
+    "stone",
+    "modern",
+    "interior",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#A68579",
+    "#D1BAB1",
+    "#B26954",
+    "#F6E6DE"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/rose-marble/preview/thumb.webp",
+     "bytes": 4148,
+     "sha256": "7b58da823af3aa78b3bf555cd51496951b7e3193935e6f7dc73706e0403b64c7",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/rose-marble/preview/tall.webp",
+     "bytes": 16094,
+     "sha256": "0bece605136412e5466243103b29d75c0a791df6c5be59b388daae53ff89badb",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/rose-marble/preview/wide.webp",
+     "bytes": 9612,
+     "sha256": "fcffd56cecc3f10a2010fc87555872628022c0aa4b1b7552ddd633d843768e2c",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/rose-marble/tall-0.webp",
+      "bytes": 68234,
+      "sha256": "adbc313ca3400e882853c9aed2244c9e2a8af7ce5c77f9ef13fd5e6e4c6bd660",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/rose-marble/wide-0.webp",
+      "bytes": 47864,
+      "sha256": "edc71d4aac08fb04453c2ed2d069ea54abdf209255572387a3cead96e01eca34",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/rose-marble/front-tall-0.webp",
+      "bytes": 31376,
+      "sha256": "1eb33ccdaa1026bd888d6f75a402be80695eb820b8e2a1930d1b5b39d130fed6",
+      "w": 1082,
+      "h": 1212
+     },
+     "frontWide": {
+      "path": "wallpapers/rose-marble/front-wide-0.webp",
+      "bytes": 18128,
+      "sha256": "1a92c3e4c367886fe308c69fb9d23a25fa36045b01b27074d1d4676278d08dce",
+      "w": 2200,
+      "h": 700
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/rose-marble/tall-1.webp",
+      "bytes": 66598,
+      "sha256": "fa8d69c5d5ac98435f713ff919c8ee085763197a1f055532cd884c54754a213e",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/rose-marble/wide-1.webp",
+      "bytes": 47548,
+      "sha256": "3af62775379cc7c787e703b6297d4902a64229e6a8dd415be44b3dcdd747e284",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/rose-marble/front-tall-1.webp",
+      "bytes": 31336,
+      "sha256": "e14e6d9ba5c53dc56819a467edf4a3aa2cf6212eb52f67ce5cc1e73129d97c09",
+      "w": 1082,
+      "h": 1212
+     },
+     "frontWide": {
+      "path": "wallpapers/rose-marble/front-wide-1.webp",
+      "bytes": 18144,
+      "sha256": "e0aef6205a1c307623ec3f89f5aa382064e4a677b2c7f33931dc14adee7b820a",
+      "w": 2200,
+      "h": 700
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/rose-marble/tall-2.webp",
+      "bytes": 69794,
+      "sha256": "552ab9d87f208912cf7e25f7cc477e7a08acf4bdc1835cb389345a32bba8aa93",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/rose-marble/wide-2.webp",
+      "bytes": 52614,
+      "sha256": "4201908cbb5afa7651da0948b07ad0944c7fd199586cdd973123706f26cf595a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/rose-marble/front-tall-2.webp",
+      "bytes": 30736,
+      "sha256": "d6768a506c925e975abf88808cd202c56539f2f1321010a360a052a78b93646b",
+      "w": 1082,
+      "h": 1212
+     },
+     "frontWide": {
+      "path": "wallpapers/rose-marble/front-wide-2.webp",
+      "bytes": 17890,
+      "sha256": "cf4586814185c64c086b51f46f9365458364c49e7b645aab7230bb78ba0f6e3e",
+      "w": 2200,
+      "h": 700
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/rose-marble/tall-3.webp",
+      "bytes": 55858,
+      "sha256": "1d6d3b68c42cbd9c72df3c19e0589cab0fe7f0eb156497ddc097a772ee61c71c",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/rose-marble/wide-3.webp",
+      "bytes": 49546,
+      "sha256": "619ff4777227023154383d21bece313a01af7a0b878b9529d2d5b5b8fba72f8a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/rose-marble/front-tall-3.webp",
+      "bytes": 29062,
+      "sha256": "6d06567f9e15895a196d22873d88f880053c8fb12b45efb38a8ef9ebae4d9c98",
+      "w": 1082,
+      "h": 1212
+     },
+     "frontWide": {
+      "path": "wallpapers/rose-marble/front-wide-3.webp",
+      "bytes": 14934,
+      "sha256": "bf6b97ee7b45d635d46c5a89931fa16626d0c1d5dd5af5f139ec3bd66e95f486",
+      "w": 2200,
+      "h": 700
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/rose-marble/depth-tall.webp",
+     "bytes": 2018,
+     "sha256": "bb00183aeda5b4a0e287cbae1f99c123f36238b6e597165794a5bbe631a9bbcc",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/rose-marble/depth-wide.webp",
+     "bytes": 3128,
+     "sha256": "5843826dbd3d1b16f6c5f67afc716bb5ecb6127d6fc0848affbe2623ca63a9cd",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2677
+    ],
+    "wide": [
+     0.5,
+     0.25
+    ]
+   }
+  },
+  {
    "id": "tile-street",
    "name": "Tile Street",
    "kind": "scene",
@@ -1585,6 +1788,209 @@
      "w": 2560,
      "h": 1600
     }
+   }
+  },
+  {
+   "id": "emerald-lounge",
+   "name": "Emerald Lounge",
+   "kind": "scene",
+   "category": "modern-rooms",
+   "about": "A lounge that dresses up: velvet, brass and black.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "tags": [
+    "green",
+    "emerald",
+    "velvet",
+    "brass",
+    "lounge",
+    "dark",
+    "modern",
+    "interior",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#132417",
+    "#2CC87D",
+    "#247542",
+    "#EFCC7B"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/emerald-lounge/preview/thumb.webp",
+     "bytes": 4030,
+     "sha256": "128bef9f371cf4b8c44e65b2e5413c1004560b727aa0b2faf2ddf50ed7ba599b",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/emerald-lounge/preview/tall.webp",
+     "bytes": 14108,
+     "sha256": "d057ae1e12dc5a76031601636c26285c8c960bf33da24201d669f232867e377e",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/emerald-lounge/preview/wide.webp",
+     "bytes": 13258,
+     "sha256": "d4ad035d365a4fd9fe2c08b535daf85aa78b4773281cd871324dd997ff515af8",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/emerald-lounge/tall-0.webp",
+      "bytes": 52212,
+      "sha256": "d59688b730ec50844330b399dd6c2df789e5393eef1d6537a74f1299a1bf66c6",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/emerald-lounge/wide-0.webp",
+      "bytes": 58358,
+      "sha256": "5d0574b201989a13de782f54ef99ac1175031feeb841324e4501c46fb5ad6c9b",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/emerald-lounge/front-tall-0.webp",
+      "bytes": 20312,
+      "sha256": "34d165dc3f28eb449cdc5475258a6f8a75cf0568cf2f86d0e601c27a41605292",
+      "w": 1082,
+      "h": 1284
+     },
+     "frontWide": {
+      "path": "wallpapers/emerald-lounge/front-wide-0.webp",
+      "bytes": 13232,
+      "sha256": "812cfc4386a5a06820c54d28dc4cf43d518c43f0999febc97a902306b03f1878",
+      "w": 2200,
+      "h": 769
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/emerald-lounge/tall-1.webp",
+      "bytes": 52132,
+      "sha256": "840ddee7e320ba2815494462a43d8dcb092090f57f28e0fced36a149bbeab0fc",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/emerald-lounge/wide-1.webp",
+      "bytes": 59854,
+      "sha256": "2cf0415a2b8e283183dc0062324ea52e95a2de4589901c6bb10a38b67b48ab67",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/emerald-lounge/front-tall-1.webp",
+      "bytes": 20338,
+      "sha256": "c1e63a058db048f8f25299bb084b693ed587ed2735d2b4ae64974a51d1121dc8",
+      "w": 1082,
+      "h": 1284
+     },
+     "frontWide": {
+      "path": "wallpapers/emerald-lounge/front-wide-1.webp",
+      "bytes": 13222,
+      "sha256": "ab2b50ab44214614bd2fb308ac43c72cb76c28a903eab48081966da6a33ce996",
+      "w": 2200,
+      "h": 769
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/emerald-lounge/tall-2.webp",
+      "bytes": 51380,
+      "sha256": "525e07797eb251740608bcc4a0c8d4f77587ed1f5fa3b02a08360b3f4a7d63e6",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/emerald-lounge/wide-2.webp",
+      "bytes": 57458,
+      "sha256": "801000f42423cd948df7a6c7560202718624e9306fe81e98b1bd2f21f1f67a3e",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/emerald-lounge/front-tall-2.webp",
+      "bytes": 20694,
+      "sha256": "4c5d0465effa9795efd9576c461e2c7a0e4d53c9c0563fdd264b9014bab90153",
+      "w": 1082,
+      "h": 1284
+     },
+     "frontWide": {
+      "path": "wallpapers/emerald-lounge/front-wide-2.webp",
+      "bytes": 13434,
+      "sha256": "c7d6c6de89664019d2ca968b0235a4fa969c92f58d6f391ffcdd19ea40325701",
+      "w": 2200,
+      "h": 769
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/emerald-lounge/tall-3.webp",
+      "bytes": 38184,
+      "sha256": "33218f07a9dc955766e6ee7bc7b42158f2fb0884835b59cefe4b94e9be8040f9",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/emerald-lounge/wide-3.webp",
+      "bytes": 45164,
+      "sha256": "451dceed5ee686a2b8f2c43d117e0c4f5bdd0a2b3e82e4f3ecc3bbbeb03b8099",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/emerald-lounge/front-tall-3.webp",
+      "bytes": 19670,
+      "sha256": "3f402d8c43415e90e6249c655216f3461c441e8475f463fa4b517bc35662807c",
+      "w": 1082,
+      "h": 1284
+     },
+     "frontWide": {
+      "path": "wallpapers/emerald-lounge/front-wide-3.webp",
+      "bytes": 12940,
+      "sha256": "a2844675f64ed832b8f4a3e0b658c293dedc349c27ba5d0aa081a1e9dc776d35",
+      "w": 2200,
+      "h": 769
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/emerald-lounge/depth-tall.webp",
+     "bytes": 1710,
+     "sha256": "8706dc985dfc45ad4891b5a770c6ffe0eb733591c2153ed0f33aefc8d5d59717",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/emerald-lounge/depth-wide.webp",
+     "bytes": 2816,
+     "sha256": "9ec1c875800a6f453cb1c5011d78354216acdfbbf44f9c301e0bb3a051eb78c0",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2985
+    ],
+    "wide": [
+     0.5,
+     0.2993
+    ]
    }
   },
   {
