@@ -116,7 +116,7 @@ def share(im):
 
 
 STEPS = ["Phone Messages Camera Music Maps Weather Clock Photos", "Mail Calendar Video Browser Files Settings Store Notes Calculator Games",
-         "Health Contacts Wallet Bank Shopping Food Flights Car Train Fitness",
+         "Health Contacts Wallet Bank Shopping Food Flights Car Train Travel Fitness",
          "News Books Recorder Podcasts Radio TV Translate School Drawing Recipes", "Coffee Tickets Flashlight Compass Scanner Passwords Security Assistant Search Downloads",
          "Cloud Home People Pets Plants Sleep Calm Sports Work Gifts Tasks Meetings"]
 

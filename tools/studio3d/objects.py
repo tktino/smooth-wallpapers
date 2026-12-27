@@ -7,6 +7,11 @@ import colorsys
 
 HEAD = """
 static Look clay(uint c) { Look m; m.col = lin(c); m.rough = .9; m.sheen = m.col * .30; m.coat = .22; m.coatrough = .50; return m; }
+// clean warm white, its shade light lilac. satin: shiny, but it mirrors nothing sharp. lit_: more light on the side of the light, deeper on the other
+static float3 to_light() { return normalize(float3(-.52, .72, .66)); }
+static Look white(uint c) { Look m = clay(0xFFFCF7); m.sheen = float3(.10); m.glow = float3(.235, .225, .285); return m; }
+static Look satin(uint c) { Look m; m.col = lin(c); m.coat = .7; m.coatrough = .28; return m; }
+static float3 sided(float3 c, float3 n) { float k = dot(n, to_light()); return c * mix(.50, 1.0, smoothstep(-.45, .45, k)) + .10 * smoothstep(.78, 1.0, k); }
 static Look gloss(uint c) { Look m; m.col = lin(c); m.coat = 1; m.coatrough = .05; return m; }
 // night glass: dark, clear and smooth, lighter where it is thin; lit: the one part that shines by itself
 static Look glass(uint c) { Look m; m.col = lin(c); m.coat = 1; m.coatrough = .03; m.sheen = m.col * 1.6 + .02; m.glow = m.col * .10; return m; }
@@ -58,12 +63,20 @@ def tint(c, world):
     return sum(round(v * 255) << k for v, k in zip(q, (16, 8, 0)))
 
 
+SKY = (0xD3E4FF,)                                                  # light, but not white: the cloud
+
+
 def look_of(parts, world=""):
     c = []
     if world:
         night = world == "night"
         parts = {i: (("glass" if night and k == "clay" else "lit" if night else k), *[tint(v, world) if isinstance(v, int) and v > 255 and not (night and k == "gloss") else v for v in q]) for i, (k, *q) in parts.items()}
+    else:
+        parts = {i: ("white", 0xFFFCF7) if k == "clay" and min(q[0] >> s & 255 for s in (16, 8, 0)) >= 0xD0 and q[0] not in SKY else (k, *q) for i, (k, *q) in parts.items()}
     for i, (kind, *q) in sorted(parts.items()):
+        if kind.endswith("+"):                                     # stands off by brightness too
+            c.append(f"if (id < {i}.5) {{ m = {kind[:-1]}(0x{q[0]:06X}); m.col = sided(m.col, n); }}")
+            continue
         c.append(f"if (id < {i}.5) m = {kind}(0x{q[0]:06X});" if len(q) == 1 else
                  f"if (id < {i}.5) {{ m = {kind}(0x{q[0]:06X}); Look o_ = {kind}(0x{q[1]:06X}); float k_ = smoothstep({q[2]:.3f}, {q[3]:.3f}, p.y); m.col = mix(m.col, o_.col, k_); m.sheen = mix(m.sheen, o_.sheen, k_); }}")
     return " else ".join(c)
@@ -71,10 +84,8 @@ def look_of(parts, world=""):
 
 thing("Phone", """
     float3 q = float3((p.x - p.y) * .7071, -(p.x + p.y) * .7071 - .10, p.z);
-    float body = bow(q - float3(0, -.74, 0), 1.02, .72, .20);
-    float3 e = float3(abs(q.x) - .70, q.y + .15, q.z); float ends = min(egg(e - float3(0, .06, 0), float3(.33, .30, .32)), cyl(e + float3(0, .07, 0), .315, .15, .13));
-    ADD(smin(body, ends, .16), 10)
-    ADD(cyl(float3(abs(q.x) - .70, q.y + .42, q.z), .255, .10, .085), 11)
+    { float3 c = q - float3(0, -.74, 0); float t = clamp(atan2(c.x, c.y), -.80, .80), k = abs(t) / .80; ADD((length(c - float3(sin(t) * 1.02, cos(t) * 1.02, 0)) - .195 - .135 * k * k * (3 - 2 * k)) * .85, 10) }
+    ADD(cyl(float3(abs(q.x) - .74, q.y + .345, q.z), .235, .10, .06), 11)
     { float3 a = float3((p.x - p.y) * .7071, (p.x + p.y) * .7071 + .02, p.z); ADD(bow(a, .56, .50, .085), 12) ADD(bow(a, .90, .58, .085), 12) }
 """, {10: ("clay", 0x1FC776), 11: ("clay", 0x0E8560), 12: ("gloss", 0xFFC21A)})
 
@@ -90,7 +101,7 @@ thing("Camera", """
     ADD(push(box2(p.xy - float2(-.70, .58), float2(.15, .10), .07), p.z, .13, .07), 12)
     { float3 q = p - float3(0, -.12, .30); ADD(disc(q, .55, .13, .10), 13) ADD(disc(q - float3(0, 0, .09), .41, .10, .06), 11) ADD(egg(q - float3(0, 0, .15), float3(.31, .31, .17)), 14) }
     ADD(egg(p - float3(.74, .30, .29), float3(.11, .11, .07)), 13)
-""", {10: ("clay", 0xFB8A22), 11: ("clay", 0x8A3A20), 12: ("clay", 0xF2495C), 13: ("clay", 0xFFF3E2), 14: ("gloss", 0x1FA8EE)})
+""", {10: ("clay+", 0xFF9226), 11: ("clay+", 0x8A3A20), 12: ("clay", 0xF2495C), 13: ("clay", 0xFFF3E2), 14: ("gloss", 0x1FA8EE)})
 
 thing("Music", """
     float2 l = float2(-.42, -.56), r = float2(.56, -.36);
@@ -98,7 +109,7 @@ thing("Music", """
     float3 q = p - float3(.32, .62, 0); q.y -= .225 * q.x; float beam = box(q, float3(.615, .215, .17), .12) * .95;
     ADD(smin(min(a, b), beam, .06), 10)
     for (int i = 0; i < 2; i++) { float2 c = i ? r : l; float3 k = p - float3(c.x + .02, c.y - .06, .02); k = float3(rot(k.xy, .35), k.z); ADD(egg(k, float3(.38, .29, .25)), 11) }
-""", {10: ("clay", 0x9A35F0), 11: ("gloss", 0xFF5AB4)})
+""", {10: ("clay+", 0xA545FA), 11: ("gloss+", 0xFF66BC)})
 
 thing("Maps", """
     { float x = p.x; float t = abs(fract((x + .96) / 1.28) - .5) * 2; float zz = (t - .5) * .44; float3 q = float3(x, p.y + .20 - (t - .5) * .10, p.z + .14 - zz);
@@ -108,10 +119,10 @@ thing("Maps", """
 """, {10: ("clay", 0x2CCB78), 11: ("clay", 0x2A93EE), 12: ("clay", 0xFFF8EC), 13: ("gloss", 0xF2304A)})
 
 thing("Weather", """
-    { float3 q = p - float3(.34, .34, -.22); ADD(length(q) - .43, 11) float a = atan2(q.y, q.x), k = 6.28319 / 9; a = a - k * round(a / k); float r = length(q.xy); float3 c = float3(r * cos(a), r * sin(a), q.z); ADD(rod(c, float3(.60, 0, 0), float3(.73, 0, 0), .085), 12) }
+    { float3 q = p - float3(.34, .34, -.22); ADD(length(q) - .43, 11) float a = atan2(q.y, q.x), k = 6.28319 / 9; a = a - k * round(a / k); float r = length(q.xy); float3 c = float3(r * cos(a), r * sin(a), q.z + .30); ADD(rod(c, float3(.60, 0, 0), float3(.73, 0, 0), .085), 12) }
     { float3 q = p - float3(-.12, -.34, .16); float z = q.z * 1.15; float d = length(float3(q.x + .52, q.y + .06, z)) - .36; d = smin(d, length(float3(q.x + .04, q.y - .20, z)) - .50, .10); d = smin(d, length(float3(q.x - .54, q.y + .03, z)) - .40, .10);
       d = smin(d, box(float3(q.x, q.y + .22, z), float3(.86, .20, .30), .19), .08); ADD(d * .87, 10) }
-""", {10: ("clay", 0xD3E4FF, 0x6E9BEA, .02, -.62), 11: ("gloss", 0xFFB612), 12: ("clay", 0xFF8A1E)})
+""", {10: ("clay", 0xD3E4FF, 0x6E9BEA, .02, -.62), 11: ("satin", 0xFFB612), 12: ("clay", 0xFF8A1E)})
 
 thing("Clock", """
     float3 q = p - float3(0, -.08, 0);
@@ -149,8 +160,8 @@ thing("Video", """
 """, {10: ("clay", 0xF0356E), 11: ("gloss", 0xFFC21A), 12: ("clay", 0x5646B4), 13: ("clay", 0xFFF1DE)})
 
 thing("Browser", """
-    { float3 q = p; float n = noise(q * 1.9 + float3(3.2, 1.1, 5.4)) + .4 * noise(q * 4.1); ADD(length(q) - .72, n > .10 ? 11 : 10) }
-    { float3 q = float3(rot(p.xy, .36), p.z); q = float3(q.x, rot(q.yz, -.52)); float r = length(q.xz) - 1.05; float d = length(float2(max(abs(r) - .09, 0.0), q.y)) - .10; ADD(d * .95, 12) }
+    { float3 q = p; float n = noise(q * 1.55 + float3(3.2, 1.1, 5.4)) + .4 * noise(q * 4.1); ADD(length(q) - .90, n > .10 ? 11 : 10) }
+    { float3 q = float3(rot(p.xy, .36), p.z); q = float3(q.x, rot(q.yz, -.52)); float r = length(q.xz) - 1.13; float d = length(float2(max(abs(r) - .06, 0.0), q.y)) - .085; ADD(d * .95, 12) }
 """, {10: ("clay", 0x2C86F4), 11: ("clay", 0x3FD98C), 12: ("gloss", 0xFF8A1E)})
 
 thing("Files", """
@@ -244,7 +255,7 @@ thing("Car", """
     ADD(box(p - float3(0, -.24, .06), float3(1.0, .38, .52), .24), 10)
     ADD(box(p - float3(0, -.48, .12), float3(.98, .13, .52), .12), 11)
     { float3 q = float3(abs(p.x) - .66, p.y + .16, p.z - .56); ADD(egg(q, float3(.18, .18, .11)), 14) ADD(box(float3(abs(p.x) - .68, p.y + .74, p.z - .06), float3(.18, .24, .32), .11), 12) }
-    ADD(box(p - float3(0, -.18, .58), float3(.27, .075, .06), .055), 12) ADD(box(float3(abs(p.x) - 1.0, p.y - .20, p.z - .18), float3(.11, .10, .10), .08), 11)
+    ADD(box(p - float3(0, -.18, .58), float3(.27, .075, .06), .055), 12) ADD(box(float3(abs(p.x) - .92, p.y - .20, p.z - .18), float3(.14, .11, .11), .085), 11) ADD(rod(float3(abs(p.x), p.y, p.z), float3(.66, .10, .14), float3(.90, .19, .18), .055), 11)
 """, {10: ("clay", 0xF2384C), 11: ("clay", 0xB01A3C), 12: ("clay", 0x5450A8), 13: ("gloss", 0x7AD4FF), 14: ("gloss", 0xFFC928)})
 
 thing("Train", """
@@ -303,7 +314,7 @@ thing("Translate", """
       float k = rod(q, float3(-.14, .14, .18), float3(.36, .14, .18), .048); k = min(k, rod(q, float3(.11, .28, .18), float3(.11, .20, .18), .048)); k = min(k, rod(q, float3(.22, .12, .18), float3(-.10, -.30, .18), .048)); k = min(k, rod(q, float3(.02, .02, .18), float3(.34, -.30, .18), .048)); ADD(k, 12) }
     { float3 q = p - float3(-.32, .28, .16); float d = box2(q.xy, float2(.64, .60), .22); d = smin(d, tri2(q.xy, float2(-.46, -.44), float2(-.10, -.44), float2(-.46, -.80)) - .05, .10); ADD(push(d, q.z, .19, .15), 10)
       float3 s = float3(abs(q.x), q.y, q.z); ADD(min(rod(s, float3(0, .32, .21), float3(.25, -.30, .21), .075), rod(s, float3(0, -.08, .21), float3(.15, -.08, .21), .065)), 13) }
-""", {10: ("clay", 0x2F66F6), 11: ("clay", 0xFF7434), 12: ("clay", 0xFFF1E4), 13: ("gloss", 0xFFF1E4)})
+""", {10: ("clay", 0x2F66F6), 11: ("clay", 0xFF7434), 12: ("clay", 0xFFF1E4), 13: ("clay", 0xFFF1E4)})
 
 thing("School", """
     { float3 q = p - float3(0, .30, 0); q = float3(q.x, rot(q.yz, .38)); float2 k = rot(q.xz, .785); ADD(box(float3(k.x, q.y, k.y), float3(.74, .085, .74), .07), 10) ADD(egg(q - float3(0, .10, 0), float3(.11, .07, .11)), 12) }
@@ -327,8 +338,8 @@ thing("Coffee", """
     { float3 q = p - float3(-.10, -.18, 0); float k = clamp((q.y + .5) / 1.0, 0.0, 1.0); float d = cyl(q, .48 + .16 * sqrt(k), .52, .16) * .85; d = max(d, -cyl(q - float3(0, .52, 0), .54, .16, .04)); ADD(d, 10) ADD(cyl(q - float3(0, .30, 0), .56, .06, .02), 11)
       ADD(max(hoop(q - float3(.66, .06, 0), .24, .085), -q.x + .54), 10) ADD(push(heart2(float2(q.x, q.y + .22) / .42) * .42, abs(q.z) - .62, .07, .05) * .9, 12) }
     ADD(cyl(p + float3(.04, .80, 0), .94, .075, .07), 13)
-    ADD(steam(p - float3(-.32, .72, 0), .20), 11) ADD(steam(p - float3(.10, .76, 0), .20), 11)
-""", {10: ("clay", 0xF2E8F4, 0xB9B4E0, .2, -.7), 11: ("clay", 0x8A4A24), 12: ("gloss", 0x18B98A), 13: ("clay", 0x7C8DD0)})
+    ADD(steam(p - float3(-.32, .72, 0), .20), 14) ADD(steam(p - float3(.10, .76, 0), .20), 14)
+""", {10: ("clay", 0xF2E8F4, 0xB9B4E0, .2, -.7), 11: ("clay", 0x8A4A24), 12: ("gloss", 0x18B98A), 13: ("clay", 0x7C8DD0), 14: ("clay", 0x9DB6EE)})
 
 thing("Tickets", """
     { float3 q = p - float3(.10, .26, -.16); q = float3(rot(q.xy, -.24), q.z); float d = max(box2(q.xy, float2(.92, .48), .14), .17 - length(float2(abs(q.x) - .94, q.y))); ADD(push(d, q.z, .11, .08), 11) }
@@ -384,7 +395,7 @@ thing("Downloads", """
 thing("Cloud", """
     ADD(puffs(float3((p.xy - float2(.36, .34)) / .74, (p.z + .34) / .74)) * .74, 11) ADD(puffs((p - float3(-.12, -.16, .08)) / .98) * .95, 10)
     { float2 q = p.xy - float2(-.30, -.10); float d = min(box2(q + float2(0, .10), float2(.095, .24), .06), tri2(q, float2(-.22, .06), float2(.22, .06), float2(0, .32)) - .06); ADD(push(d, p.z - .54, .10, .06), 12) }
-""", {10: ("clay", 0x3E8EFA), 11: ("clay", 0x92CEFF), 12: ("gloss", 0xFFF1E4)})
+""", {10: ("clay", 0x3E8EFA), 11: ("clay", 0x92CEFF), 12: ("clay", 0xFFF1E4)})
 
 thing("Home", """
     ADD(box(p + float3(0, .40, 0), float3(.72, .56, .44), .10), 10) ADD(box(p - float3(.52, .60, -.10), float3(.13, .32, .15), .06), 12)
@@ -440,3 +451,10 @@ thing("Meetings", """
     { float3 q = p + float3(.22, 0, 0); ADD(push(box2(q.xy, float2(.78, .70), .24), q.z, .25, .17), 10) float3 k = (q - float3(0, -.02, .26)); ADD(egg(k - float3(0, .20, 0), float3(.19, .19, .14)), 12) ADD(max(egg(k - float3(0, -.38, 0), float3(.36, .34, .14)), -k.y - .40), 12) ADD(egg(q - float3(.54, .46, .25), float3(.10, .10, .07)), 13) }
     { float3 q = p - float3(.80, 0, 0); ADD(push(box2(float2(q.x, q.y / (1 + 1.2 * clamp(q.x, -.3, .3))), float2(.23, .36), .11), q.z, .20, .12) * .78, 11) }
 """, {10: ("clay", 0x12B5C4), 11: ("clay", 0x0B7288), 12: ("clay", 0xFFF1E4), 13: ("gloss", 0xF5304E)})
+
+thing("Travel", """
+    { float3 q = p + float3(0, .10, 0); ADD(push(box2(q.xy, float2(.78, .70), .24), q.z, .28, .17), 10) float x = q.x - .40 * clamp(round(q.x / .40), -1.0, 1.0); ADD(rod(float3(x, q.y, q.z), float3(0, -.42, .27), float3(0, .42, .27), .065), 11) }
+    ADD(rod(float3(abs(p.x), p.y, p.z), float3(.30, .55, -.04), float3(.30, 1.02, -.04), .06), 13) ADD(rod(p, float3(-.30, 1.04, -.04), float3(.30, 1.04, -.04), .085), 13)
+    { float3 q = float3(abs(p.x) - .46, p.y + .88, p.z - .06); ADD(disc(q, .20, .13, .06), 13) ADD(disc(q - float3(0, 0, .12), .085, .05, .03), 14) }
+    ADD(disc(p - float3(.40, -.30, .34), .21, .07, .05), 12)
+""", {10: ("clay", 0x18B9C6), 11: ("clay", 0x0F93A6), 12: ("gloss", 0xFFC21A), 13: ("clay", 0x5C6BD0), 14: ("clay", 0xF4F1FF)})
