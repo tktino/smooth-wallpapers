@@ -1,0 +1,63 @@
+{
+  "id": "emerald-lounge",
+  "name": "Emerald Lounge",
+  "kind": "room",
+  "about": "Green velvet, black lacquer, brass. Dinner is at nine.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "wallpaper": "emerald-lounge",
+  "shape": "Circle",
+  "font": "Lora",
+  "corner": 28,
+  "day": {
+    "ink": "#0B3A28",
+    "panel": "#EDF2EA",
+    "accent": "#8A5A10",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp",
+      "day/plate-4.webp",
+      "day/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFF3D6",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  },
+  "night": {
+    "ink": "#F2EFDC",
+    "panel": "#0C2A1E",
+    "accent": "#F0BE66",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp",
+      "night/plate-4.webp",
+      "night/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFE9B8",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  }
+}

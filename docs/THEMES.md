@@ -1,6 +1,6 @@
 # Themes, version 1
 
-A theme dresses a whole home at once: the wallpaper, the icons, the widgets and the dock. It comes from one place and one craft, and it says which. A theme is data: pictures, colors and a few numbers. There is no code in it.
+A theme dresses a whole home at once: the wallpaper, the icons, the widgets and the dock. There are two kinds. A `room` is a modern interior that we invented: one color, one large shape, real materials and light. A `craft` comes from one place and one craft, and it says which. A theme is data: pictures, colors and a few numbers. There is no code in it.
 
 Three pictures are enough to make one for yourself: [MAKE-YOUR-OWN.md](MAKE-YOUR-OWN.md).
 
@@ -15,20 +15,22 @@ python3 tools/themes.py --check       change nothing, fail when something is wro
 
 ## themes.json
 
-`format` is 1. A launcher that does not know the number leaves the list alone. `updated` is the day of the newest theme. `themes` holds what is in every `theme.json`, and `preview` (`day`, `night`), `files` (`path`, `bytes`, `sha256`, `w`, `h` for every picture) and `bytes`, all of them together. `needs` is the version of this format that a theme needs.
+`format` is 1. A launcher that does not know the number leaves the list alone. `updated` is the day of the newest theme. `shelves` are the rows of the store, in their order: `id`, `name`, `about` and the ids of its `themes`. They are written in `themes/shelves.json`, where a shelf names its themes or takes all of one `kind`. A theme may stand on several and stands on one at least. Everything on them is free: there is no price in this format and no place for one. `themes` holds what is in every `theme.json`, and `preview` (`day`, `night`), `files` (`path`, `bytes`, `sha256`, `w`, `h` for every picture) and `bytes`, all of them together. `needs` is the version of this format that a theme needs.
 
 ## theme.json
 
 | Field | What it says |
 | --- | --- |
 | `id` | Its folder. Never changes. |
-| `name`, `place`, `craft`, `about` | For people |
-| `story` | Three short pieces: where this comes from. Everything in it stands in a source. |
-| `sources` | Two or more, `name` and `url`, opened and read |
+| `kind` | `room` or `craft`. Left out, it is `craft`. The list always says it. |
+| `name`, `about` | For people |
+| `place`, `craft` | Only for a craft, and needed there |
+| `story` | Only for a craft. Three short pieces: where this comes from. Everything in it stands in a source. |
+| `sources` | Only for a craft. Two or more, `name` and `url`, opened and read |
 | `by`, `license`, `added` | As for wallpapers |
 | `wallpaper` | The `id` of a wallpaper of kind `scene`. It has a light for day and for night. |
 | `shape` | Of icons: Smooth, Circle, Soft, Square, Pebble, Leaf, Drop, Arch, Flower, Clover, Hexagon, Pentagon, Shield, Egg or Gem |
-| `font` | Inter, Nunito, Lora, Archivo or Space Grotesk |
+| `font` | Inter, Nunito, Lora or Space Grotesk |
 | `corner` | How round a widget is, in dp |
 | `day`, `night` | How it looks in each light |
 
@@ -59,8 +61,10 @@ One light:
 - Signs on every plate: 4.5 to 1 against what is beside them, and 3 to 1 in the worst places
 - `ink` on the card: 4.5 to 1, and 7 to 1 on `panel`. `accent`: 3 to 1.
 - Sizes, names and fields, no field that nobody knows, and 3 MB at most without the wallpaper
-- Two sources or more, with addresses
+- For a craft: two sources or more, with addresses. For a room: none of the fields of a craft
 
 ## Where a theme may come from
 
-One place, one craft, by name. Nothing that is sacred or kept for certain people, no texts, no costumes, no people as types. No design that belongs to somebody living, and no registered pattern. If one cannot be sure, another craft is chosen. A new color for something that is there already is not a theme.
+A room is drawn from nothing but its own colors, shapes and materials: no piece of furniture or lamp that somebody is known for, no copied photograph, no names of designers or brands. `tools/studio.py` renders it, `tools/studio3d/interiors.py` says what stands in it, and `tools/studio3d/dresses.py` says what its icons and widgets are made of.
+
+A craft is one place, one craft, by name. Nothing that is sacred or kept for certain people, no texts, no costumes, no people as types. No design that belongs to somebody living, and no registered pattern. If one cannot be sure, another craft is chosen. A new color for something that is there already is not a theme.

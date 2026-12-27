@@ -15,10 +15,10 @@ import dress
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FORMAT, MOST = 1, 3 * 1024 * 1024
 SHAPES = ["Smooth", "Circle", "Soft", "Square", "Pebble", "Leaf", "Drop", "Arch", "Flower", "Clover", "Hexagon", "Pentagon", "Shield", "Egg", "Gem"]
-FONTS = ["Inter", "Nunito", "Lora", "Archivo", "Space Grotesk"]
+FONTS = ["Inter", "Nunito", "Lora", "Space Grotesk"]
 HEX = re.compile(r"#[0-9A-F]{6}$")
 FIELDS = {
-    "theme": ({"id", "name", "place", "craft", "about", "story", "sources", "by", "license", "added", "wallpaper", "shape", "font", "corner", "day", "night"}, {"needs"}),
+    "theme": ({"id", "name", "about", "by", "license", "added", "wallpaper", "shape", "font", "corner", "day", "night"}, {"needs", "kind", "place", "craft", "story", "sources"}),
     "light": ({"ink", "panel", "accent", "plates", "sign", "card"}, {"dock"}),
     "sign": ({"color"}, {"image", "grid", "edge", "shadow", "dark", "rim"}),
     "card": ({"tile"}, {"border", "slice", "corner", "inset"})}
@@ -77,9 +77,16 @@ def check(folder):
     if not fields(o, "theme", "theme.json"):
         return wrong
     need(o["id"] == folder.name and re.fullmatch(r"[a-z0-9][a-z0-9-]{0,39}", o["id"]), "id is the name of its folder")
-    need(0 < len(o["name"]) <= 24 and 0 < len(o["place"]) <= 40 and 0 < len(o["craft"]) <= 60 and 0 < len(o["about"]) <= 120, "name, place, craft or about is too long or missing")
-    need(len(o["story"]) == 3 and all(0 < len(s) <= 240 for s in o["story"]), "a story is three sentences or short lines, 240 letters each at most")
-    need(len(o["sources"]) >= 2 and all(s["url"].startswith("https://") and s["name"] for s in o["sources"]), "two sources at least, with name and https address")
+    kind = o.get("kind", "craft")
+    need(kind in ("craft", "room"), "kind is craft or room")
+    need(0 < len(o["name"]) <= 24 and 0 < len(o["about"]) <= 120, "name or about is too long or missing")
+    told = {"place", "craft", "story", "sources"}
+    if kind == "room":
+        need(not told & o.keys(), "a room is invented: it has no place, craft, story or sources")
+    elif need(told <= o.keys(), f"missing {sorted(told - o.keys())}"):
+        need(0 < len(o["place"]) <= 40 and 0 < len(o["craft"]) <= 60, "place or craft is too long or missing")
+        need(len(o["story"]) == 3 and all(0 < len(s) <= 240 for s in o["story"]), "a story is three sentences or short lines, 240 letters each at most")
+        need(len(o["sources"]) >= 2 and all(s["url"].startswith("https://") and s["name"] for s in o["sources"]), "two sources at least, with name and https address")
     need(o["shape"] in SHAPES and o["font"] in FONTS and 0 <= o["corner"] <= 40, "shape, font or corner is not one the launcher has")
     need((ROOT / "wallpapers" / o["wallpaper"] / "wallpaper.json").exists(), f"there is no wallpaper {o['wallpaper']}")
     for part in ("day", "night"):
@@ -139,13 +146,27 @@ def preview(job):
 def describe(folder):
     o = json.loads((folder / "theme.json").read_text())
     all_ = sorted(set(files(o, "day") + files(o, "night")))
-    x = {k: o[k] for k in ("id", "name", "place", "craft", "about", "story", "sources", "by", "license", "added", "wallpaper", "shape", "font", "corner")}
+    x = {k: o[k] for k in ("id", "name", "kind", "place", "craft", "about", "story", "sources", "by", "license", "added", "wallpaper", "shape", "font", "corner") if k in o}
+    x["kind"] = o.get("kind", "craft")
     x["needs"] = o.get("needs", 1)
     x["preview"] = {p: entry(folder / "preview" / f"{p}.webp") for p in ("day", "night")}
     x["files"] = {f: entry(folder / f) for f in all_}
     x["bytes"] = sum(v["bytes"] for v in x["files"].values())
     x["day"], x["night"] = o["day"], o["night"]
     return x
+
+
+def shelves(l, need):
+    """The rows of the store, in their order. A shelf names its themes, or takes all of one kind. Every theme stands on one at least."""
+    ids, out = [x["id"] for x in l], []
+    for s in json.loads((ROOT / "themes/shelves.json").read_text()):
+        need({"id", "name", "about"} <= s.keys() and (s.keys() - {"id", "name", "about"}) in ({"themes"}, {"kind"}), f"shelves.json: {s.get('id')} has other fields than it should")
+        t = s.get("themes") or [x["id"] for x in l if x["kind"] == s.get("kind")]
+        need(t and len(set(t)) == len(t) and set(t) <= set(ids), f"shelves.json: {s['id']} is empty, says one twice or names {sorted(set(t) - set(ids))}")
+        out.append({"id": s["id"], "name": s["name"], "about": s["about"], "themes": t})
+    need(len({s["id"] for s in out}) == len(out), "shelves.json: two shelves with one id")
+    need(set(ids) == {t for s in out for t in s["themes"]}, "shelves.json: a theme stands on no shelf")
+    return out
 
 
 def main():
@@ -156,11 +177,13 @@ def main():
         if not only and not wrong:
             wrong += [w for w in pool.map(preview, [(f, again) for f in folders]) if w]
     if not wrong:
-        order = {"scrap-light": 0}
-        l = sorted((describe(f) for f in folders), key=lambda x: (order.get(x["id"], 1), x["id"]))
-        text = json.dumps({"format": FORMAT, "updated": max(x["added"] for x in l), "themes": l}, indent=1, ensure_ascii=False) + "\n"
+        turn = lambda x: json.loads((ROOT / "wallpapers" / x["wallpaper"] / "wallpaper.json").read_text()).get("order", 99)
+        l = sorted((describe(f) for f in folders), key=lambda x: (x["kind"] != "room", turn(x), x["id"]))
+        text = json.dumps({"format": FORMAT, "updated": max(x["added"] for x in l), "shelves": shelves(l, lambda ok, why: ok or wrong.append(why)), "themes": l}, indent=1, ensure_ascii=False) + "\n"
         f = ROOT / "themes/themes.json"
-        if only:
+        if wrong:
+            pass
+        elif only:
             if not f.exists() or f.read_text() != text:
                 wrong.append("themes/themes.json is out of date: run python3 tools/themes.py")
         else:
