@@ -354,9 +354,27 @@ The gallery is in the edition of Smooth Launcher that you install yourself. The 
 
 The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
-## Weather looks and icons
+## Icon sets
 
-New, and not in the launcher yet: five small worlds for the weather app, each with 13 kinds of weather by day, at dusk and at night ([docs/LOOKS.md](docs/LOOKS.md)), and the first 20 icons of a drawn set ([docs/ICONS.md](docs/ICONS.md)).
+Six sets, 60 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+
+**Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
+
+<img src="docs/icons/drawn.webp" width="760" alt="60 drawn icons in four looks: without a plate, on dark tiles, on tiles in color, and in gold">
+
+**Enamel**, bright color in cells of gold.
+
+<img src="docs/icons/enamel.webp" width="760" alt="60 enamel icons with gold lines">
+
+**Cut Paper**, a little scene for each app.
+
+<img src="docs/icons/cut-paper.webp" width="760" alt="60 icons cut from layers of colored paper">
+
+All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
+
+## Weather looks
+
+New, and not in the launcher yet: five small worlds for the weather app, each with 13 kinds of weather by day, at dusk and at night ([docs/LOOKS.md](docs/LOOKS.md)).
 
 ## Add a wallpaper
 

@@ -1,0 +1,216 @@
+#!/usr/bin/env python3
+"""Checks every icon set and writes icons/icons.json, the list that the launcher reads.
+
+  python3 tools/icons.py            check, make the previews and sheets that are missing, write the list
+  python3 tools/icons.py --check    change nothing, fail when something is wrong (CI runs this)
+  python3 tools/icons.py --again    make all previews and sheets again
+  python3 tools/icons.py --numbers  also say how well every icon can be seen
+"""
+import hashlib, json, pathlib, re, sys
+from concurrent.futures import ProcessPoolExecutor
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+from drawing import Drawings, picture
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+ICONS = ROOT / "icons"
+FORMAT, SIDE, MOST_ONE, MOST_SET = 1, 432, 128 * 1024, 4 * 1024 * 1024
+JOBS = """phone messages mail camera photos maps calendar clock music video browser files weather settings store notes calculator games health contacts
+wallet bank shopping food flights car train fitness news books recorder podcasts radio tv translate school drawing recipes coffee tickets
+flashlight compass scanner passwords security assistant search downloads cloud home people pets plants sleep calm sports work gifts tasks meetings""".split()
+MUST = {"id", "name", "about", "tags", "colors", "by", "license", "added", "day", "night"}
+GROUNDS = {"light": (247, 247, 245), "middle": (122, 122, 122), "dark": (10, 13, 22)}
+LEAST, CLEAR = 3.0, 60          # at least 3 to 1, along at least 60 percent of the outline
+HEX = re.compile(r"#[0-9A-F]{6}$")
+
+
+# ---- How well an icon can be seen
+def light(rgb):
+    c = np.asarray(rgb, np.float32) / 255
+    return np.where(c <= .04045, c / 12.92, ((c + .055) / 1.055) ** 2.4) @ np.array([.2126, .7152, .0722], np.float32)
+
+
+def seen(alpha, rgb):
+    """Percent of the outline where the best of the first five rows inside is at least LEAST to 1 from what lies three rows outside."""
+    l = light(rgb); n = alpha.shape[0]; m = 6
+    mid = (slice(m, n - m),) * 2
+    at = lambda q, dx, dy: q[m + dy:n - m + dy, m + dx:n - m + dx]
+    on, done, good, all_ = alpha[mid] >= 110, np.zeros((n - 2 * m,) * 2, bool), 0, 0
+    for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+        edge = on & ~done & (at(alpha, 3 * dx, 3 * dy) < 20); b = at(l, 3 * dx, 3 * dy); best = np.zeros_like(b)
+        for z in range(5):
+            a = at(l, -z * dx, -z * dy); k = (np.maximum(a, b) + .05) / (np.minimum(a, b) + .05)
+            best = np.where(at(alpha, -z * dx, -z * dy) > 200, np.maximum(best, k), best)
+        all_ += edge.sum(); good += (edge & (best >= LEAST)).sum(); done |= edge
+    return 100 * good / all_ if all_ else 0
+
+
+def lay(im, rgb):
+    """On a plain ground, with some of it around."""
+    w = Image.new("RGBA", (208, 208), (0, 0, 0, 0)); w.paste(im, (8, 8)); g = Image.new("RGBA", w.size, rgb + (255,))
+    return np.asarray(w)[..., 3], np.asarray(Image.alpha_composite(g, w).convert("RGB"))
+
+
+def look_at(job):
+    """What is wrong with one drawing in one look, and its numbers."""
+    d, look, name = job; d = Drawings(d); wrong, out = [], {}
+    if d.looks[look].get("plate"):
+        tile, thing = d.icon(name, look, 192, True, False, True)
+        full = picture(tile * (1 - thing[..., 3:]) + thing)
+        out["tile"] = seen(np.asarray(picture(thing))[..., 3], np.asarray(Image.alpha_composite(Image.new("RGBA", full.size, (0, 0, 0, 255)), full).convert("RGB")))
+    else:
+        for g, rgb in GROUNDS.items():
+            for dark in ((False,), (False, True), (True,))[list(GROUNDS).index(g)]:
+                im = d.icon(name, look, 192, dark, False)
+                out[g + (" with a light rim" if dark and g == "middle" else "")] = seen(*lay(im, rgb))
+        a = np.asarray(d.icon(name, look, 192, False, False))[..., 3]
+        cut = max(int((e > 128).sum()) for e in (a[0], a[-1], a[:, 0], a[:, -1]))
+        if cut > 3:
+            wrong.append(f"{name}: {look} is cut off at the edge, {cut} dots")
+    return look, name, out, wrong
+
+
+def picture_at(job):
+    path, name = job; wrong, out = [], {}
+    try:
+        with Image.open(path) as im:
+            im.load(); kind, size, mode = im.format, im.size, im.mode; im = im.convert("RGBA")
+    except Exception as e:
+        return path.parent.name, name, out, [f"{path.name} cannot be read: {e}"]
+    if kind != "WEBP" or size != (SIDE, SIDE) or mode != "RGBA":
+        return path.parent.name, name, out, [f"{path.name} is {kind} {size} {mode}, it has to be WebP, {SIDE} by {SIDE}, on a clear ground"]
+    if path.stat().st_size > MOST_ONE:
+        wrong.append(f"{path.name} is {path.stat().st_size} bytes, {MOST_ONE} at most")
+    a = np.asarray(im)[..., 3]
+    if not .15 < (a > 128).mean() < .98 or a[[0, 0, -1, -1], [0, -1, 0, -1]].max() > 20:
+        wrong.append(f"{path.name} is empty, or has no clear corners")
+    small = im.resize((192, 192), Image.LANCZOS)
+    return path.parent.name, name, {g: seen(*lay(small, rgb)) for g, rgb in GROUNDS.items()}, wrong
+
+
+def check(sets, d):
+    wrong, numbers, jobs = [], {}, []
+    need = lambda ok, why: ok or wrong.append(why) or False
+    need(len(JOBS) == 60 == len(set(JOBS)), "JOBS has to name 60 different jobs")
+    need(set(d.jobs) == set(JOBS), f"drawings.json: missing {sorted(set(JOBS) - set(d.jobs))}, not known {sorted(set(d.jobs) - set(JOBS))}")
+    need(all(0 < len(j["name"]) <= 24 for j in d.jobs.values()), "drawings.json: a name is 1 to 24 letters")
+    for o in sets:
+        w = o.get("id", "?"); folder = ICONS / w
+        if not need(o.keys() == MUST, f"{w}: missing {sorted(MUST - o.keys())}, not known {sorted(o.keys() - MUST)}"):
+            continue
+        need(re.fullmatch(r"[a-z0-9][a-z0-9-]{0,39}", w) and 0 < len(o["name"]) <= 24 and 0 < len(o["about"]) <= 120, f"{w}: id, name or about")
+        need(1 <= len(o["colors"]) <= 7 and all(HEX.match(c) for c in o["colors"]), f"{w}: 1 to 7 colors, #RRGGBB in capitals")
+        for part in ("day", "night"):
+            s = o[part]
+            if not need(s.keys() in ({"look"}, {"drawn"}), f"{w}: {part} has either a look or pictures"):
+                continue
+            if "look" in s:
+                if need(s["look"] in d.looks, f"{w}: there is no look {s['look']}"):
+                    jobs += [("look", s["look"], j) for j in JOBS if j in d.jobs]
+            else:
+                files = {p.stem for p in folder.glob("*.webp")}
+                need(s["drawn"] == "all" and files == set(JOBS), f"{w}: missing {sorted(set(JOBS) - files)}, not known {sorted(files - set(JOBS))}")
+                need(sum(p.stat().st_size for p in folder.glob("*.webp")) <= MOST_SET, f"{w}: more than {MOST_SET} bytes")
+                jobs += [("picture", w, j) for j in JOBS if j in files]
+    need(len({o.get("id") for o in sets}) == len(sets), "two sets with one id")
+    jobs = list(dict.fromkeys(jobs))
+    with ProcessPoolExecutor() as pool:
+        a = pool.map(look_at, [(d.o, w, j) for k, w, j in jobs if k == "look"], chunksize=8)
+        b = pool.map(picture_at, [(ICONS / w / f"{j}.webp", j) for k, w, j in jobs if k == "picture"], chunksize=8)
+        for w, name, out, bad in [*a, *b]:
+            wrong += [f"{w}: {x}" for x in bad]
+            for g, v in out.items():
+                numbers.setdefault((w, g), {})[name] = v
+                need(v >= CLEAR, f"{w}: {name} is hard to see on {g}, {v:.0f} percent of its outline")
+    return wrong, numbers
+
+
+# ---- Pictures to look at
+def icon(o, part, job, px, d):
+    s = o[part]
+    if "look" in s:
+        return d.icon(job, s["look"], px, part == "night")
+    return Image.open(ICONS / o["id"] / f"{job}.webp").convert("RGBA").resize((px, px), Image.LANCZOS)
+
+
+def grid(o, part, jobs, wide, px, gap, d):
+    ground = {"day": (233, 237, 245), "night": (13, 17, 30)}[part]
+    if "gold" in str(o[part]):
+        ground = {"day": (244, 234, 214), "night": (11, 42, 32)}[part]
+    rows = -(-len(jobs) // wide); im = Image.new("RGBA", (wide * (px + gap) + gap, rows * (px + gap) + gap), ground + (255,))
+    for i, j in enumerate(jobs):
+        im.alpha_composite(icon(o, part, j, px, d), (gap + i % wide * (px + gap), gap + i // wide * (px + gap)))
+    return im.convert("RGB")
+
+
+FIRST = "phone messages mail camera photos maps calendar clock music weather files settings store notes games health".split()
+SHEETS = {"drawn": ["drawn", "drawn-night", "drawn-color", "drawn-gold"], "enamel": ["enamel"], "cut-paper": ["cut-paper"]}
+
+
+def pictures(sets, d, again):
+    by = {o["id"]: o for o in sets}
+    for o in sets:
+        for part in ("day", "night"):
+            p = ICONS / o["id"] / "preview" / f"{part}.webp"
+            if again or not p.exists():
+                p.parent.mkdir(parents=True, exist_ok=True); grid(o, part, FIRST, 4, 108, 21, d).crop((0, 0, 537, 537)).resize((540, 540), Image.LANCZOS).save(p, "WEBP", quality=86, method=6)
+    for name, ids in SHEETS.items():
+        p = ROOT / "docs" / "icons" / f"{name}.webp"
+        if again or not p.exists():
+            p.parent.mkdir(parents=True, exist_ok=True)
+            all_ = [grid(by[i], "night" if i in ("drawn-night", "drawn-gold") else "day", JOBS, 15, 84, 16, d) for i in ids]
+            im = Image.new("RGB", (all_[0].width, sum(q.height for q in all_))); y = 0
+            for q in all_:
+                im.paste(q, (0, y)); y += q.height
+            im.save(p, "WEBP", quality=86, method=6)
+
+
+def entry(p):
+    b = p.read_bytes()
+    return {"path": p.relative_to(ROOT).as_posix(), "bytes": len(b), "sha256": hashlib.sha256(b).hexdigest()}
+
+
+def listed(sets):
+    out = []
+    for o in sets:
+        folder = ICONS / o["id"]; x = {k: o[k] for k in ("id", "name", "about", "tags", "by", "license", "added", "colors")}
+        x["needs"] = 1; x["preview"] = {p: entry(folder / "preview" / f"{p}.webp") for p in ("day", "night")}
+        drawn = "drawn" in o["day"]
+        x["files"] = {f"{j}.webp": entry(folder / f"{j}.webp") for j in sorted(JOBS)} if drawn else {}
+        x["bytes"] = sum(f["bytes"] for f in x["files"].values())
+        x["day"], x["night"] = ({"drawn": {j: f"{j}.webp" for j in sorted(JOBS)}} if "drawn" in o[p] else o[p] for p in ("day", "night"))
+        out.append(x)
+    return json.dumps({"format": FORMAT, "updated": max(o["added"] for o in sets), "icons": out}, indent=1, ensure_ascii=False) + "\n"
+
+
+def main():
+    sets = json.loads((ICONS / "sets.json").read_text())["sets"]
+    try:
+        d = Drawings(json.loads((ICONS / "drawings.json").read_text())); wrong, numbers = check(sets, d)
+    except (ValueError, KeyError, TypeError) as e:
+        sys.exit(f"drawings.json cannot be used: {e!r}")
+    if "--numbers" in sys.argv:
+        for (w, g), v in numbers.items():
+            low = sorted(v.items(), key=lambda q: q[1])[:3]
+            print(f"{w:12} {g:24} middle {np.median(list(v.values())):3.0f}   lowest " + ", ".join(f"{n} {k:.0f}" for n, k in low))
+    if not wrong and "--check" not in sys.argv:
+        pictures(sets, d, "--again" in sys.argv); (ICONS / "icons.json").write_text(listed(sets))
+    if not wrong:
+        try:
+            ok = (ICONS / "icons.json").read_text() == listed(sets)
+        except FileNotFoundError as e:
+            ok = False
+        if not ok:
+            wrong.append("icons.json is old or a preview is missing, run python3 tools/icons.py")
+        for o in sets:
+            for p in ("day", "night"):
+                f = ICONS / o["id"] / "preview" / f"{p}.webp"
+                if f.exists() and Image.open(f).size != (540, 540):
+                    wrong.append(f"{f.relative_to(ROOT)} has to be 540 by 540")
+    if wrong:
+        sys.exit("\n".join(wrong))
+    print(f"{len(sets)} icon sets are fine, {len(JOBS)} icons each")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,160 @@
+{
+ "sets": [
+  {
+   "id": "drawn",
+   "name": "Drawn",
+   "about": "Every app is a thing of its own, in its own colors, with no plate behind it.",
+   "tags": [
+    "drawn",
+    "colorful",
+    "loose",
+    "light"
+   ],
+   "colors": [
+    "#3BE58B",
+    "#5B8CFF",
+    "#FF8A3D",
+    "#FFD84D"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "day": {
+    "look": "loose"
+   },
+   "night": {
+    "look": "loose"
+   }
+  },
+  {
+   "id": "drawn-night",
+   "name": "Drawn, on Dark",
+   "about": "The drawings on dark tiles, with the light on.",
+   "tags": [
+    "drawn",
+    "dark",
+    "night",
+    "tiles"
+   ],
+   "colors": [
+    "#2C3047",
+    "#171A2A",
+    "#5B8CFF",
+    "#FFD84D"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "day": {
+    "look": "night"
+   },
+   "night": {
+    "look": "night"
+   }
+  },
+  {
+   "id": "drawn-color",
+   "name": "Drawn, on Color",
+   "about": "White drawings with a little gold, each on a tile in its own color.",
+   "tags": [
+    "drawn",
+    "colorful",
+    "white",
+    "tiles"
+   ],
+   "colors": [
+    "#118658",
+    "#2F55F5",
+    "#F0433A",
+    "#FFD25A"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "day": {
+    "look": "gloss"
+   },
+   "night": {
+    "look": "gloss"
+   }
+  },
+  {
+   "id": "drawn-gold",
+   "name": "Drawn, in Gold",
+   "about": "The drawings in cream and gold. Deeper by day, brighter at night.",
+   "tags": [
+    "drawn",
+    "gold",
+    "cream",
+    "quiet"
+   ],
+   "colors": [
+    "#FFF7E4",
+    "#F6D48A",
+    "#D9A048",
+    "#8A5A26"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "day": {
+    "look": "gold-day"
+   },
+   "night": {
+    "look": "gold"
+   }
+  },
+  {
+   "id": "enamel",
+   "name": "Enamel",
+   "about": "Bright color in cells of gold, like a pin on a jacket.",
+   "tags": [
+    "enamel",
+    "gold",
+    "pin",
+    "colorful"
+   ],
+   "colors": [
+    "#D7263D",
+    "#1FA595",
+    "#1746A8",
+    "#E0B04A"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
+  },
+  {
+   "id": "cut-paper",
+   "name": "Cut Paper",
+   "about": "A little scene for each app, cut from layers of colored paper.",
+   "tags": [
+    "paper",
+    "layers",
+    "craft",
+    "colorful"
+   ],
+   "colors": [
+    "#E8443F",
+    "#FFD15A",
+    "#1FA08F",
+    "#4C1D7A"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
+  }
+ ]
+}

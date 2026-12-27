@@ -1,6 +1,47 @@
 # Icon sets
 
-A set has one picture for each purpose of an app: phone, camera, mail. They are own designs, never the logo of a brand or a protected sign.
+A set has one picture for each purpose of an app: phone, camera, mail. They are own designs, never the logo of a brand or a protected sign. An app without a picture keeps its own icon.
+
+`icons/icons.json` is the list that the launcher reads. `python3 tools/icons.py` writes it from `icons/sets.json`, makes the previews and the sheets, and checks everything. Do not change the list by hand.
+
+| Set | What it is | Where |
+| :--- | :--- | :--- |
+| Drawn | Loose things in their own colors | look `loose` |
+| Drawn, on Dark | The same on dark tiles | look `night` |
+| Drawn, on Color | White and a little gold on a tile in the color of the app | look `gloss` |
+| Drawn, in Gold | Cream and gold, deeper by day | looks `gold-day` and `gold` |
+| Enamel | Color in cells of gold | `icons/enamel/` |
+| Cut Paper | A scene from layers of paper | `icons/cut-paper/` |
+
+## The 60 jobs
+
+Every set has all of them: phone, messages, mail, camera, photos, maps, calendar, clock, music, video, browser, files, weather, settings, store, notes, calculator, games, health, contacts, wallet, bank, shopping, food, flights, car, train, fitness, news, books, recorder, podcasts, radio, tv, translate, school, drawing, recipes, coffee, tickets, flashlight, compass, scanner, passwords, security, assistant, search, downloads, cloud, home, people, pets, plants, sleep, calm, sports, work, gifts, tasks, meetings.
+
+## Drawings
+
+`icons/drawings.json` holds one drawing for each job, on 108 by 108 units, and the looks that color them.
+
+- **A layer** is a `path`, a `circle` [x, y, radius], a `rect` [x, y, width, height, corner] or a `group` of layers. `fill` and `line` (with `width`, round ends) name a role: a body, b second, c accent, w light, d deep, s soft. A color that begins with `#` works too.
+- **Also on a layer:** `turn` [degrees, x, y], `move`, `size`, `clip`, `solid` and `shadow`.
+- **A color** is found in the look for this job, then the job, then the look, then what is the same for all. Two colors run from the upper left to the lower right.
+- **A look** may have a `plate` (the drawing then has .66 of its size), `shine` and a `rim` in units: dark on a light ground, light on a dark one.
+
+`tools/drawing.py` draws them the way the launcher does.
+
+## Pictures
+
+`icons/<set>/<job>.webp` is 432 by 432 on a clear ground. The edge is in the picture and works on every wallpaper. Cut Paper brings its own tile: do not cut it again.
+
+## What the check asks for
+
+- Every set has all 60 jobs, nothing is missing and nothing is left over.
+- Every file can be read and has the right size. The list has the right bytes and SHA-256.
+- No drawing is cut off at its edge.
+- **Every icon can be seen:** at least 60 percent of its outline stands out 3 to 1 or more, on plain light, middle and dark. On a tile, the drawing is measured against its tile. `python3 tools/icons.py --numbers` says how each set does.
+
+**Written down, not checked:** in Cut Paper the thing in the middle is also meant to stand out from the paper around it. On 15 of 60 less than 60 percent of its outline reaches 3 to 1: calm and maps 22, notes 31, calendar 38, car 44, photos 46, music 47, gifts and weather 49, flights 54, contacts, sleep and wallet 55, flashlight 56, people 59. The shadow under each sheet helps them. All of this is measured on plain grounds, not on a busy wallpaper.
+
+## Cozy Magic, the pixel set
 
 `icons/<set>/<purpose>.webp` is 192 by 192 pixels on a clear ground, drawn as 64 by 64 with a dark line around it, so it can be seen on any wallpaper. To keep it pixel art, take every third pixel to get the 64 by 64, enlarge that by the largest whole number that fits, without a filter, and put it in the middle. `icons/<set>/make.py` draws them.
 
