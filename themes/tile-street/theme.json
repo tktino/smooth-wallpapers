@@ -26,6 +26,7 @@
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",
   "added": "2026-12-27",
+  "ready": false,
   "wallpaper": "tile-street",
   "shape": "Square",
   "font": "Lora",

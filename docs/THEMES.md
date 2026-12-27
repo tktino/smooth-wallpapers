@@ -29,6 +29,7 @@ python3 tools/themes.py --check       change nothing, fail when something is wro
 | `sources` | Only for a craft. Two or more, `name` and `url`, opened and read |
 | `by`, `license`, `added` | As for wallpapers |
 | `wallpaper` | The `id` of a wallpaper of kind `scene`. It has a light for day and for night. |
+| `ready` | `false` for a theme that still lacks something. It is checked like the others, but stands in no list and on no shelf. |
 | `icons` | May be left out. The `id` of a set in `icons/icons.json`, worn in place of `plates` and `sign`, by day and at night. A set has its own two sides. A launcher that does not know the field or the set, or cannot load it, takes the plates, so they are always needed. Rims go by what an icon stands on: the wallpaper on home, the dock in the dock. |
 | `shape` | Of icons: Smooth, Circle, Soft, Square, Pebble, Leaf, Drop, Arch, Flower, Clover, Hexagon, Pentagon, Shield, Egg or Gem |
 | `font` | Inter, Nunito, Lora or Space Grotesk |

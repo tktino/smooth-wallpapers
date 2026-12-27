@@ -18,7 +18,7 @@ SHAPES = ["Smooth", "Circle", "Soft", "Square", "Pebble", "Leaf", "Drop", "Arch"
 FONTS = ["Inter", "Nunito", "Lora", "Space Grotesk"]
 HEX = re.compile(r"#[0-9A-F]{6}$")
 FIELDS = {
-    "theme": ({"id", "name", "about", "by", "license", "added", "wallpaper", "shape", "font", "corner", "day", "night"}, {"needs", "kind", "icons", "place", "craft", "story", "sources"}),
+    "theme": ({"id", "name", "about", "by", "license", "added", "wallpaper", "shape", "font", "corner", "day", "night"}, {"needs", "kind", "ready", "icons", "place", "craft", "story", "sources"}),
     "light": ({"ink", "panel", "accent", "plates", "sign", "card"}, {"dock"}),
     "sign": ({"color"}, {"image", "grid", "edge", "shadow", "dark", "rim"}),
     "card": ({"tile"}, {"border", "slice", "corner", "inset"})}
@@ -88,6 +88,7 @@ def check(folder):
         need(len(o["story"]) == 3 and all(0 < len(s) <= 240 for s in o["story"]), "a story is three sentences or short lines, 240 letters each at most")
         need(len(o["sources"]) >= 2 and all(s["url"].startswith("https://") and s["name"] for s in o["sources"]), "two sources at least, with name and https address")
     need(o["shape"] in SHAPES and o["font"] in FONTS and 0 <= o["corner"] <= 40, "shape, font or corner is not one the launcher has")
+    need(o.get("ready") in (None, False), "ready is false, or left out")
     need("icons" not in o or o["icons"] in {x["id"] for x in json.loads((ROOT / "icons/sets.json").read_text())["sets"]}, f"there is no icon set {o.get('icons')}")
     need((ROOT / "wallpapers" / o["wallpaper"] / "wallpaper.json").exists(), f"there is no wallpaper {o['wallpaper']}")
     for part in ("day", "night"):
@@ -181,7 +182,8 @@ def main():
             wrong += [w for w in pool.map(preview, [(f, again) for f in folders]) if w]
     if not wrong:
         turn = lambda x: json.loads((ROOT / "wallpapers" / x["wallpaper"] / "wallpaper.json").read_text()).get("order", 99)
-        l = sorted((describe(f) for f in folders), key=lambda x: (x["kind"] != "room", turn(x), x["id"]))
+        done = [f for f in folders if json.loads((f / "theme.json").read_text()).get("ready", True)]      # one that is not ready is checked, and stands in no list
+        l = sorted((describe(f) for f in done), key=lambda x: (x["kind"] != "room", turn(x), x["id"]))
         text = json.dumps({"format": FORMAT, "updated": max(x["added"] for x in l), "shelves": shelves(l, lambda ok, why: ok or wrong.append(why)), "themes": l}, indent=1, ensure_ascii=False) + "\n"
         f = ROOT / "themes/themes.json"
         if wrong:
@@ -195,7 +197,7 @@ def main():
         print("WRONG", w)
     if wrong:
         sys.exit(1)
-    print(f"{len(folders)} themes, all fine:", ", ".join(f"{x['id']} {x['bytes'] // 1024} KB" for x in l))
+    print(f"{len(l)} themes, all fine:", ", ".join(f"{x['id']} {x['bytes'] // 1024} KB" for x in l), "Not ready:", ", ".join(f.name for f in folders if f not in done) or "none")
 
 
 if __name__ == "__main__":
