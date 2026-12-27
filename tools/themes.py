@@ -18,7 +18,7 @@ SHAPES = ["Smooth", "Circle", "Soft", "Square", "Pebble", "Leaf", "Drop", "Arch"
 FONTS = ["Inter", "Nunito", "Lora", "Space Grotesk"]
 HEX = re.compile(r"#[0-9A-F]{6}$")
 FIELDS = {
-    "theme": ({"id", "name", "about", "by", "license", "added", "wallpaper", "shape", "font", "corner", "day", "night"}, {"needs", "kind", "place", "craft", "story", "sources"}),
+    "theme": ({"id", "name", "about", "by", "license", "added", "wallpaper", "shape", "font", "corner", "day", "night"}, {"needs", "kind", "icons", "place", "craft", "story", "sources"}),
     "light": ({"ink", "panel", "accent", "plates", "sign", "card"}, {"dock"}),
     "sign": ({"color"}, {"image", "grid", "edge", "shadow", "dark", "rim"}),
     "card": ({"tile"}, {"border", "slice", "corner", "inset"})}
@@ -88,6 +88,7 @@ def check(folder):
         need(len(o["story"]) == 3 and all(0 < len(s) <= 240 for s in o["story"]), "a story is three sentences or short lines, 240 letters each at most")
         need(len(o["sources"]) >= 2 and all(s["url"].startswith("https://") and s["name"] for s in o["sources"]), "two sources at least, with name and https address")
     need(o["shape"] in SHAPES and o["font"] in FONTS and 0 <= o["corner"] <= 40, "shape, font or corner is not one the launcher has")
+    need("icons" not in o or o["icons"] in {x["id"] for x in json.loads((ROOT / "icons/sets.json").read_text())["sets"]}, f"there is no icon set {o.get('icons')}")
     need((ROOT / "wallpapers" / o["wallpaper"] / "wallpaper.json").exists(), f"there is no wallpaper {o['wallpaper']}")
     for part in ("day", "night"):
         p = o[part]
@@ -134,6 +135,8 @@ def preview(job):
     o = json.loads((folder / "theme.json").read_text())
     names = [folder / "preview" / f"{p}.webp" for p in ("day", "night")]
     parts = [folder / "theme.json", ROOT / "wallpapers" / o["wallpaper"] / "wallpaper.json"] + [folder / f for p in ("day", "night") for f in files(o, p)]
+    if "icons" in o:
+        parts += [ROOT / "icons/sets.json", ROOT / "icons/drawings.json"] + sorted((ROOT / "icons" / o["icons"]).glob("*.webp"))
     if not again and all(n.exists() and n.stat().st_mtime >= max(q.stat().st_mtime for q in parts) for n in names):
         return None
     if not dress.FONTS:
@@ -146,7 +149,7 @@ def preview(job):
 def describe(folder):
     o = json.loads((folder / "theme.json").read_text())
     all_ = sorted(set(files(o, "day") + files(o, "night")))
-    x = {k: o[k] for k in ("id", "name", "kind", "place", "craft", "about", "story", "sources", "by", "license", "added", "wallpaper", "shape", "font", "corner") if k in o}
+    x = {k: o[k] for k in ("id", "name", "kind", "place", "craft", "about", "story", "sources", "by", "license", "added", "wallpaper", "icons", "shape", "font", "corner") if k in o}
     x["kind"] = o.get("kind", "craft")
     x["needs"] = o.get("needs", 1)
     x["preview"] = {p: entry(folder / "preview" / f"{p}.webp") for p in ("day", "night")}

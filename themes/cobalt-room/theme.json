@@ -1,0 +1,64 @@
+{
+ "id": "cobalt-room",
+ "name": "Cobalt Room",
+ "kind": "room",
+ "about": "One blue on every wall, and an orange that does not care.",
+ "by": "Smooth Launcher",
+ "license": "LicenseRef-Smooth-Wallpapers",
+ "added": "2026-12-27",
+ "wallpaper": "cobalt-room",
+ "icons": "drawn-color",
+ "shape": "Smooth",
+ "font": "Space Grotesk",
+ "corner": 30,
+ "day": {
+  "ink": "#0E1A6E",
+  "panel": "#EDEFFB",
+  "accent": "#D9430A",
+  "plates": [
+   "day/plate-0.webp",
+   "day/plate-1.webp",
+   "day/plate-2.webp",
+   "day/plate-3.webp",
+   "day/plate-4.webp",
+   "day/plate-5.webp"
+  ],
+  "sign": {
+   "color": "#FFFFFF",
+   "edge": 0.12,
+   "shadow": 0.3
+  },
+  "card": {
+   "tile": "day/tile.webp",
+   "border": "day/border.webp",
+   "slice": 120,
+   "corner": 90,
+   "inset": 17
+  }
+ },
+ "night": {
+  "ink": "#F2F3FF",
+  "panel": "#0D1763",
+  "accent": "#FF8A4A",
+  "plates": [
+   "night/plate-0.webp",
+   "night/plate-1.webp",
+   "night/plate-2.webp",
+   "night/plate-3.webp",
+   "night/plate-4.webp",
+   "night/plate-5.webp"
+  ],
+  "sign": {
+   "color": "#FFE6D6",
+   "edge": 0.12,
+   "shadow": 0.3
+  },
+  "card": {
+   "tile": "night/tile.webp",
+   "border": "night/border.webp",
+   "slice": 120,
+   "corner": 90,
+   "inset": 17
+  }
+ }
+}

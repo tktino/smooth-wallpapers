@@ -3,6 +3,46 @@
  "updated": "2026-12-27",
  "shelves": [
   {
+   "id": "front",
+   "name": "Start here",
+   "about": "Homes to fall for",
+   "themes": [
+    "cobalt-room",
+    "lilac-squiggle",
+    "quiet-arches",
+    "olive-linen"
+   ]
+  },
+  {
+   "id": "color",
+   "name": "Loud and happy",
+   "about": "One strong color",
+   "themes": [
+    "lilac-squiggle",
+    "cobalt-room"
+   ]
+  },
+  {
+   "id": "calm",
+   "name": "Quiet",
+   "about": "Stone, linen and soft light",
+   "themes": [
+    "quiet-arches",
+    "olive-linen"
+   ]
+  },
+  {
+   "id": "rooms",
+   "name": "Modern rooms",
+   "about": "All of them",
+   "themes": [
+    "cobalt-room",
+    "quiet-arches",
+    "olive-linen",
+    "lilac-squiggle"
+   ]
+  },
+  {
    "id": "by-hand",
    "name": "Made by hand",
    "about": "One place, one craft, and its true story",
@@ -14,6 +54,788 @@
   }
  ],
  "themes": [
+  {
+   "id": "cobalt-room",
+   "name": "Cobalt Room",
+   "kind": "room",
+   "about": "One blue on every wall, and an orange that does not care.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "cobalt-room",
+   "icons": "drawn-color",
+   "shape": "Smooth",
+   "font": "Space Grotesk",
+   "corner": 30,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/cobalt-room/preview/day.webp",
+     "bytes": 48648,
+     "sha256": "967b6d9121a6dfa37fdfe55165958e3978e854fd93573273869e5aef04463c8f",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/cobalt-room/preview/night.webp",
+     "bytes": 43618,
+     "sha256": "da17608780951c2b8be8d55c982bc2ccc3c9cbe45f9c190c39f3ed1d56e8cb1b",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/cobalt-room/day/border.webp",
+     "bytes": 3380,
+     "sha256": "939c3125bd92995b9bfb9529a27d3d6f8df8301d80e5a07f4763ac55db02b99c",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/cobalt-room/day/plate-0.webp",
+     "bytes": 2560,
+     "sha256": "356c044a2414086cf409b6e1a485c68dd4882f4fe3000b054712cf3bf737cd8c",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/cobalt-room/day/plate-1.webp",
+     "bytes": 5564,
+     "sha256": "2453105541097e3da649fd9479b6ace4369e695be02127f871a6892718e7b27c",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/cobalt-room/day/plate-2.webp",
+     "bytes": 3978,
+     "sha256": "747f7b7c0694c2b09349730230bd7976c0a6ae8cf7a4133c2dc606cfd28cd703",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/cobalt-room/day/plate-3.webp",
+     "bytes": 2562,
+     "sha256": "e83425df1c5198676310ff670f0a1830ca5fd1d882a02a6aa7848668a04422ec",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/cobalt-room/day/plate-4.webp",
+     "bytes": 5484,
+     "sha256": "09a7b7ecc76a6e349597a6aa554ff54b8c6c2524aefbd19659d45eb81016a0fe",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/cobalt-room/day/plate-5.webp",
+     "bytes": 3978,
+     "sha256": "747f7b7c0694c2b09349730230bd7976c0a6ae8cf7a4133c2dc606cfd28cd703",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/cobalt-room/day/tile.webp",
+     "bytes": 142,
+     "sha256": "c89cbdd5cf8554ce213a4d020409c36ed14871c4d1dd674df191b4150b2eae41",
+     "w": 192,
+     "h": 192
+    },
+    "night/border.webp": {
+     "path": "themes/cobalt-room/night/border.webp",
+     "bytes": 3262,
+     "sha256": "f0d9c3600521dadf0c232c351c637ab4bf7118caf6998c5b96e7b76e1b7758c7",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/cobalt-room/night/plate-0.webp",
+     "bytes": 2986,
+     "sha256": "50ccec04730f5d7d70cad5a2f8bd2561f0f853923bdb25e4c36a301beb746f9e",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/cobalt-room/night/plate-1.webp",
+     "bytes": 7194,
+     "sha256": "24d1cbdf113ed705549a935a256d3209af79e1788b46f7ea5e244f13efd33068",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/cobalt-room/night/plate-2.webp",
+     "bytes": 3888,
+     "sha256": "dcf0d5865709f26acc0726452b16fb760eab7f6d5276359e0f2ca28ddd4fba6f",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/cobalt-room/night/plate-3.webp",
+     "bytes": 2986,
+     "sha256": "50ccec04730f5d7d70cad5a2f8bd2561f0f853923bdb25e4c36a301beb746f9e",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/cobalt-room/night/plate-4.webp",
+     "bytes": 6990,
+     "sha256": "6f12c63171700db4c40b4942d7b42c92358fbfd493ece82b35f546dcfc0f4de8",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/cobalt-room/night/plate-5.webp",
+     "bytes": 3888,
+     "sha256": "dcf0d5865709f26acc0726452b16fb760eab7f6d5276359e0f2ca28ddd4fba6f",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/cobalt-room/night/tile.webp",
+     "bytes": 46,
+     "sha256": "5ed08063739b5500fdb72a23fe17fe41354d29d8703e0868f41b73afad36072b",
+     "w": 192,
+     "h": 192
+    }
+   },
+   "bytes": 58888,
+   "day": {
+    "ink": "#0E1A6E",
+    "panel": "#EDEFFB",
+    "accent": "#D9430A",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFFFFF",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 90,
+     "inset": 17
+    }
+   },
+   "night": {
+    "ink": "#F2F3FF",
+    "panel": "#0D1763",
+    "accent": "#FF8A4A",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFE6D6",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 90,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "quiet-arches",
+   "name": "Quiet Arches",
+   "kind": "room",
+   "about": "Cut stone, one after the other, down to the light.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "quiet-arches",
+   "icons": "drawn-gold",
+   "shape": "Arch",
+   "font": "Lora",
+   "corner": 28,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/quiet-arches/preview/day.webp",
+     "bytes": 43172,
+     "sha256": "18bfd2564a7396495210d831b63764055005d091a0a0f89a9c47e8151110abce",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/quiet-arches/preview/night.webp",
+     "bytes": 44412,
+     "sha256": "f4f6f771f4f0139d97895e7aee8d9de60fc65be92e75e0bf5cf16625a4ea603d",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/quiet-arches/day/border.webp",
+     "bytes": 3020,
+     "sha256": "e5694ab96789b5bb8e38dba91b3215e0454d7ea59eb4c6216c2232980bcb0365",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/quiet-arches/day/plate-0.webp",
+     "bytes": 6856,
+     "sha256": "75817cba3210a71b51f8efdedc40c8d96dd7a6ee96960f6c4ed00f303ffe1062",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/quiet-arches/day/plate-1.webp",
+     "bytes": 5018,
+     "sha256": "bf94e40fc4df53ce3cc693ecd84801f2d3bf24755d5277020f6ad4decd8d09aa",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/quiet-arches/day/plate-2.webp",
+     "bytes": 2346,
+     "sha256": "3e80daa00e523c23c8618b36c8c756f35e59b3b268529ae11fd15d2c9b6f8d1f",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/quiet-arches/day/plate-3.webp",
+     "bytes": 6220,
+     "sha256": "4c91763082d3356507e77496d124c7b500e7c9ef9d247876984c7e6b3adadd44",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/quiet-arches/day/plate-4.webp",
+     "bytes": 7008,
+     "sha256": "e21471dcac6d5bbbcc78bf98750adabb09714d9dc073442f088e1796137f64e0",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/quiet-arches/day/plate-5.webp",
+     "bytes": 2132,
+     "sha256": "2885db16c2547be7621238a282430bfc3c914a3af4b5174e30cf21066ed9bd81",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/quiet-arches/day/tile.webp",
+     "bytes": 356,
+     "sha256": "cee844cb8cb09718d441d371a954a23f996c9ca5c53c5215bc43dfc61b6c5436",
+     "w": 192,
+     "h": 192
+    },
+    "night/border.webp": {
+     "path": "themes/quiet-arches/night/border.webp",
+     "bytes": 2990,
+     "sha256": "283abc60187810b70c2ec8826c990131de993286b0e86a9e7ff45d39b937de91",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/quiet-arches/night/plate-0.webp",
+     "bytes": 6158,
+     "sha256": "16ad062f3bd90e7fce6b06432f15f1d6113d2d2b441f5c7fe4e22bd6110311b7",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/quiet-arches/night/plate-1.webp",
+     "bytes": 6300,
+     "sha256": "91bbb1b4b0ad79a3e7ba3ae1e976fa037dab14a16d5ebc954e3808a315ec7cae",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/quiet-arches/night/plate-2.webp",
+     "bytes": 3344,
+     "sha256": "bd57dd6e3ffc79a47e480d19320454b3f53c02a70ab97995920493ecf9a6c1b5",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/quiet-arches/night/plate-3.webp",
+     "bytes": 7748,
+     "sha256": "d16ec8b8a45ffab8d5db0451d1370ccd65577f9af00a835ff2d44a5cae93eb57",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/quiet-arches/night/plate-4.webp",
+     "bytes": 6540,
+     "sha256": "28a368a79c0547c307f704b745c6fd96a74cf780611175b1a063a0d38b447aa9",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/quiet-arches/night/plate-5.webp",
+     "bytes": 3328,
+     "sha256": "c735a569b2ea3e9a66b9b826d9a6fd5e9c9ec0e8a38d4df77cc3d5697dac0dd1",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/quiet-arches/night/tile.webp",
+     "bytes": 46,
+     "sha256": "e2ba6cdea24c3a2ced06d66d206c82b35731a7367413cce87a9fa92d57feaae7",
+     "w": 192,
+     "h": 192
+    }
+   },
+   "bytes": 69410,
+   "day": {
+    "ink": "#43301F",
+    "panel": "#F5EBDD",
+    "accent": "#9A5522",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#42301F",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   },
+   "night": {
+    "ink": "#F8EBD8",
+    "panel": "#3A2B1E",
+    "accent": "#F2B676",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FBEBD2",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "olive-linen",
+   "name": "Olive and Linen",
+   "kind": "room",
+   "about": "Pleats, reeded oak, and a green that stays calm.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "olive-linen",
+   "icons": "enamel",
+   "shape": "Soft",
+   "font": "Lora",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/olive-linen/preview/day.webp",
+     "bytes": 57928,
+     "sha256": "ac349b3b32e276de6ae7515aafd762ed9b4d968e35dfff2f1a901d23f9f5e68c",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/olive-linen/preview/night.webp",
+     "bytes": 48756,
+     "sha256": "7bfd7ff168882a22f41749a9ea160ea042308189a69660fbbddd35bbfc6beb9d",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/olive-linen/day/border.webp",
+     "bytes": 2728,
+     "sha256": "411cc94f8dc0a35a29435e52971aca7c6810443512a14f9ab9ca57f2bf0e918d",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/olive-linen/day/plate-0.webp",
+     "bytes": 2008,
+     "sha256": "ad5f9a92112205cf7429202a9289da19c7dc732d3b17b82894a7d768b16790be",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/olive-linen/day/plate-1.webp",
+     "bytes": 9622,
+     "sha256": "20f792c262b0bf469cb4afaafea9c028fe851e0eb06c4a4a6d7a702b642cffd8",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/olive-linen/day/plate-2.webp",
+     "bytes": 2156,
+     "sha256": "57ad447c515a70aa96bb8fed025fd1170816cebe0aac698520cf7c1184b9ecd7",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/olive-linen/day/plate-3.webp",
+     "bytes": 1984,
+     "sha256": "84dcdabc66e094bec8c4955bca93339f8801e338917d0b0dab8813dc79ba8533",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/olive-linen/day/plate-4.webp",
+     "bytes": 9424,
+     "sha256": "7a2b8f40ee046e0668e0786a84c2d7bcb4ea4d3c57dd5a278f16e76b0a126da5",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/olive-linen/day/plate-5.webp",
+     "bytes": 2162,
+     "sha256": "8544ed6c07e10c2be99c8c197f88d741dcce0fc3badc6c284293ab7908ef0324",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/olive-linen/day/tile.webp",
+     "bytes": 244,
+     "sha256": "87d571ff3d564a65e167cb542eec10ce2b7ffc361994d49163d25147036d2ea2",
+     "w": 192,
+     "h": 192
+    },
+    "night/border.webp": {
+     "path": "themes/olive-linen/night/border.webp",
+     "bytes": 2706,
+     "sha256": "e7860aaec899ccd5fd9f2c5842925d1f47564e3cd586a795123290499d4b1395",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/olive-linen/night/plate-0.webp",
+     "bytes": 2012,
+     "sha256": "6ccb7c65b9254ad590797e89e80dc790e9c21f6af6eac448e4698de3480def2c",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/olive-linen/night/plate-1.webp",
+     "bytes": 9514,
+     "sha256": "a5cb9940a5b324ee9b9f00439171bc5df6f30570b3298b8aaf5751cbb5bb4752",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/olive-linen/night/plate-2.webp",
+     "bytes": 1958,
+     "sha256": "38989ef42b5c57622a7a796e0e7855798ca81069ae14466dc2a4737149229d6d",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/olive-linen/night/plate-3.webp",
+     "bytes": 2012,
+     "sha256": "6ccb7c65b9254ad590797e89e80dc790e9c21f6af6eac448e4698de3480def2c",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/olive-linen/night/plate-4.webp",
+     "bytes": 9784,
+     "sha256": "d316465ac24c0f1b3d6feff4ee79301bb7e26f77cb16973edd15571ddf7afca9",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/olive-linen/night/plate-5.webp",
+     "bytes": 1958,
+     "sha256": "38989ef42b5c57622a7a796e0e7855798ca81069ae14466dc2a4737149229d6d",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/olive-linen/night/tile.webp",
+     "bytes": 46,
+     "sha256": "9c4902be3de9bc0471cbd910e43e36ecafc9a68a5368e16d0568d7257a7ae5f4",
+     "w": 192,
+     "h": 192
+    }
+   },
+   "bytes": 60318,
+   "day": {
+    "ink": "#33340F",
+    "panel": "#F5EFDD",
+    "accent": "#96481A",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFF6E0",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 17
+    }
+   },
+   "night": {
+    "ink": "#F7EFD8",
+    "panel": "#2E3014",
+    "accent": "#EDB25E",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FBEBCB",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "lilac-squiggle",
+   "name": "Lilac Squiggle",
+   "kind": "room",
+   "about": "A straight line had enough.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "lilac-squiggle",
+   "icons": "drawn",
+   "shape": "Smooth",
+   "font": "Space Grotesk",
+   "corner": 34,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/lilac-squiggle/preview/day.webp",
+     "bytes": 44472,
+     "sha256": "54f8d12e54ddccbb74678a149beec0267c01e82271900f272195b43c061392a3",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/lilac-squiggle/preview/night.webp",
+     "bytes": 40564,
+     "sha256": "fb5fd64f80cb279acdf961198f35a464415ecd4711fc2cbfcaf14c6e2d47c4a0",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/lilac-squiggle/day/border.webp",
+     "bytes": 3562,
+     "sha256": "a578b4bc70f1ce1a09b7e957fc1b8757f432df09d8f6ef80633c3ed9d6b5796e",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/lilac-squiggle/day/plate-0.webp",
+     "bytes": 2192,
+     "sha256": "0431cb9b11c09a6e9c4722020e78367052756bcb9b91be8e75916663b95497c3",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/lilac-squiggle/day/plate-1.webp",
+     "bytes": 1898,
+     "sha256": "f92879164ca1378c21c96824e052cffc2dd7fb541cc7d4e732c3d6df1233d352",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/lilac-squiggle/day/plate-2.webp",
+     "bytes": 2212,
+     "sha256": "a59333c1c5028340c0cb0d0be06f57f15fa06271f3660505ea20cfff974ac268",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/lilac-squiggle/day/plate-3.webp",
+     "bytes": 2182,
+     "sha256": "0355991e8f855628c25738b1e9ee42aca3655534ec9cee3608a29d30a3c3611c",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/lilac-squiggle/day/plate-4.webp",
+     "bytes": 1858,
+     "sha256": "dac798c216871f21886727551f624fc331c41273ca3c588602a7a5e7484af9c7",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/lilac-squiggle/day/plate-5.webp",
+     "bytes": 2232,
+     "sha256": "9adb4f6a24ec1786c96424297fa690a123a79e4b5f405b990473e9e22d274aef",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/lilac-squiggle/day/tile.webp",
+     "bytes": 128,
+     "sha256": "426af11b33216904da469670520f3a20319826350bfacf866b6df6c46c517bd2",
+     "w": 192,
+     "h": 192
+    },
+    "night/border.webp": {
+     "path": "themes/lilac-squiggle/night/border.webp",
+     "bytes": 3562,
+     "sha256": "cfb930ccc30c35bde13052c28ffe1cfca6254c1d2bdad17895b6ca120a79b7ff",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/lilac-squiggle/night/plate-0.webp",
+     "bytes": 2156,
+     "sha256": "bd08780262992d3d2b2d374bcb0c3788cd82314c4552480087e8844a16383666",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/lilac-squiggle/night/plate-1.webp",
+     "bytes": 3024,
+     "sha256": "038f1203e6faf1897e73f5c66ea1a7b23f2a78bdb747f856e23d57032daa9980",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/lilac-squiggle/night/plate-2.webp",
+     "bytes": 1956,
+     "sha256": "918378e49c0cc248843c088eb3ad2d93a16a0b915a21989bfc9469996cc4dd62",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/lilac-squiggle/night/plate-3.webp",
+     "bytes": 2156,
+     "sha256": "bd08780262992d3d2b2d374bcb0c3788cd82314c4552480087e8844a16383666",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/lilac-squiggle/night/plate-4.webp",
+     "bytes": 3024,
+     "sha256": "038f1203e6faf1897e73f5c66ea1a7b23f2a78bdb747f856e23d57032daa9980",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/lilac-squiggle/night/plate-5.webp",
+     "bytes": 1956,
+     "sha256": "918378e49c0cc248843c088eb3ad2d93a16a0b915a21989bfc9469996cc4dd62",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/lilac-squiggle/night/tile.webp",
+     "bytes": 46,
+     "sha256": "adef5bdbad86496bb0e3e6f1c7213ebc1fcb615163c8de2a1957dc4600e42a43",
+     "w": 192,
+     "h": 192
+    }
+   },
+   "bytes": 34144,
+   "day": {
+    "ink": "#371C66",
+    "panel": "#F3ECFC",
+    "accent": "#B80F22",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#3A1A6E",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 102,
+     "inset": 17
+    }
+   },
+   "night": {
+    "ink": "#F5EDFF",
+    "panel": "#2E1A54",
+    "accent": "#FF8A98",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFF0F2",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 102,
+     "inset": 17
+    }
+   }
+  },
   {
    "id": "scrap-light",
    "name": "Scrap Light",
@@ -43,6 +865,7 @@
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "wallpaper": "scrap-light",
+   "icons": "cut-paper",
    "shape": "Soft",
    "font": "Nunito",
    "corner": 28,
@@ -51,15 +874,15 @@
    "preview": {
     "day": {
      "path": "themes/scrap-light/preview/day.webp",
-     "bytes": 66322,
-     "sha256": "099e7c52e584dd63b8f21ef6ad81a014deaec6226c781a30932c33e32692c0ec",
+     "bytes": 76400,
+     "sha256": "2ec3f0ce8c352732d743f835d62099b03194bb9e1f26b820d70132bc2182f6a1",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/scrap-light/preview/night.webp",
-     "bytes": 54886,
-     "sha256": "e2902ebc3124b8f38e8da63f0da6bcde318922ebab6463636b0f5345f6b91418",
+     "bytes": 64168,
+     "sha256": "72015b6852f25fe8dd2cdfdcd31c89b809047e695862d3362d2947a4ce265166",
      "w": 540,
      "h": 1170
     }
