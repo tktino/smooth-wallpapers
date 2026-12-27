@@ -2800,6 +2800,566 @@
     }
    ],
    "touch": 1739576
+  },
+  {
+   "id": "corner-cafe",
+   "name": "The Corner Caf\u00e9",
+   "about": "A small caf\u00e9 with a bear as its waiter. What stands outside says what the weather is.",
+   "preview": {
+    "path": "looks/corner-cafe/preview.webp",
+    "bytes": 21458,
+    "sha256": "132648dd5e345a8fb6785ac72e82abbde001722404a60599c4b6eb88572199f1"
+   },
+   "bytes": 3215457,
+   "scenes": [
+    {
+     "state": "clear",
+     "part": "day",
+     "live": {
+      "path": "looks/corner-cafe/scenes/clear-day.json",
+      "bytes": 37328,
+      "sha256": "445d19a334641b9e24d0c9d681d877c1e5f1c819e7afb7c649e0919af7cdd50d"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/clear-day.json",
+      "bytes": 73351,
+      "sha256": "82579c8bad764e5df30793453eec18e848b08587de80d328c6abd0a033bae4d9"
+     }
+    },
+    {
+     "state": "clear",
+     "part": "dusk",
+     "live": {
+      "path": "looks/corner-cafe/scenes/clear-dusk.json",
+      "bytes": 37272,
+      "sha256": "ae5a520d8067fae907fc1546384e9592b6f51f54b377562ecf256ea28a64f53e"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/clear-dusk.json",
+      "bytes": 75051,
+      "sha256": "ddf68e007a4a4772874586f4a315e801ba1eb7fb135026f2b5da6c79b494dfc2"
+     }
+    },
+    {
+     "state": "clear",
+     "part": "night",
+     "live": {
+      "path": "looks/corner-cafe/scenes/clear-night.json",
+      "bytes": 37397,
+      "sha256": "091c0ffc8fcd32c51e13442fc1311ab4d13699255f3cdf104f18d8ca166a6584"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/clear-night.json",
+      "bytes": 74530,
+      "sha256": "53b22f13c0502dc32c51b18111c3c6055e4f0acffa992e71b395210b165e63cc"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "day",
+     "live": {
+      "path": "looks/corner-cafe/scenes/fair-day.json",
+      "bytes": 72429,
+      "sha256": "66403bc5b9a55147ceadc47c9aa4c08f2d74d026b2f09f3a88773ab6d6c43320"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/fair-day.json",
+      "bytes": 73351,
+      "sha256": "3307eb1a4224a348b5571a0d5f659a45ca5ce380da2f2560e97468bc237c65d5"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "dusk",
+     "live": {
+      "path": "looks/corner-cafe/scenes/fair-dusk.json",
+      "bytes": 72513,
+      "sha256": "1f593f7ed5509a0ab58bacdfcaaa8b5352f257df34b94b7e72e5beffc4ce20e4"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/fair-dusk.json",
+      "bytes": 75051,
+      "sha256": "82149e04bbdf60caba97bdf3e7b8d0b511b626392769d99efdd00bd966d57bf0"
+     }
+    },
+    {
+     "state": "fair",
+     "part": "night",
+     "live": {
+      "path": "looks/corner-cafe/scenes/fair-night.json",
+      "bytes": 72058,
+      "sha256": "bba0e238b379f4113dc2d6c7b8a95b3665176f5023846cbf688f7914c3e09995"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/fair-night.json",
+      "bytes": 74530,
+      "sha256": "85dc91013df5b8f0567831131feecb71e1295e178fd3358ba613a5517d855979"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "day",
+     "live": {
+      "path": "looks/corner-cafe/scenes/partly-day.json",
+      "bytes": 77973,
+      "sha256": "791f41297190d0780f047b90ce14dfc677949760b2eba9471605b08a2ba98897"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/partly-day.json",
+      "bytes": 73357,
+      "sha256": "46d7e3c8aa85e3d299044ba053e124a4ad547f7c066ba0377f78231f610babd7"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "dusk",
+     "live": {
+      "path": "looks/corner-cafe/scenes/partly-dusk.json",
+      "bytes": 78197,
+      "sha256": "6d46c4102570c19c8a3c84b914416058dc187eda0c800797ff73a25882ef052a"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/partly-dusk.json",
+      "bytes": 75057,
+      "sha256": "b58835d8f95110b9e548089e063868919c7ff5e656826a579e59277e2d5a9539"
+     }
+    },
+    {
+     "state": "partly",
+     "part": "night",
+     "live": {
+      "path": "looks/corner-cafe/scenes/partly-night.json",
+      "bytes": 77658,
+      "sha256": "82f12fc9eaefabb7be504089ab99aa662e82a5235687eef89c63a6e4f094bb70"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/partly-night.json",
+      "bytes": 74536,
+      "sha256": "09dbdb39368a1f4fcd4cdd6a858325f520d87724b6481d007ff91f28bce0b845"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "day",
+     "live": {
+      "path": "looks/corner-cafe/scenes/cloudy-day.json",
+      "bytes": 78004,
+      "sha256": "0dbeab69fb98ff0ffb58d3aceecb01975873b4bf6ea0f5357a7ab08812a7b16a"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/cloudy-day.json",
+      "bytes": 72853,
+      "sha256": "c085e97924eafb8192528132f17793886d8521470955ac7cbc000948d4fd8ed4"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "dusk",
+     "live": {
+      "path": "looks/corner-cafe/scenes/cloudy-dusk.json",
+      "bytes": 77892,
+      "sha256": "0b5ea35d68d61dbf71cff034f005162fc16dee0a0410f7cccaf8894795d5339f"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/cloudy-dusk.json",
+      "bytes": 72945,
+      "sha256": "c85866b279f39d4448a3ba39cacfe18eb7cd823b99c9d2e9d000454b2198c3b9"
+     }
+    },
+    {
+     "state": "cloudy",
+     "part": "night",
+     "live": {
+      "path": "looks/corner-cafe/scenes/cloudy-night.json",
+      "bytes": 76710,
+      "sha256": "e7437d40ee3c664ba315fc2362df355f30e9deb484eac3399916c7365179ffc2"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/cloudy-night.json",
+      "bytes": 73871,
+      "sha256": "d026cc17ebab88af2644bff1b942c5a5080183c9d9df01c367061038c9a27cf2"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "day",
+     "live": {
+      "path": "looks/corner-cafe/scenes/fog-day.json",
+      "bytes": 175130,
+      "sha256": "664d8f21ada740ba278f672ec99844ce074d591df124fe8a1d16e65c47c976cc"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/fog-day.json",
+      "bytes": 72861,
+      "sha256": "064e83dfba88ac41866fb525969b7b43547a19bb84319edde1cf95834f0b20f7"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "dusk",
+     "live": {
+      "path": "looks/corner-cafe/scenes/fog-dusk.json",
+      "bytes": 174934,
+      "sha256": "0a89ca7ac33b528a1c6e1440a7351fe0444f3f89c964679812184742bb1afdc5"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/fog-dusk.json",
+      "bytes": 72945,
+      "sha256": "c85866b279f39d4448a3ba39cacfe18eb7cd823b99c9d2e9d000454b2198c3b9"
+     }
+    },
+    {
+     "state": "fog",
+     "part": "night",
+     "live": {
+      "path": "looks/corner-cafe/scenes/fog-night.json",
+      "bytes": 174906,
+      "sha256": "e5fa91db21a9e815abebf402457e6d9efc67a1475834441f4a77add4bc1eada9"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/fog-night.json",
+      "bytes": 73871,
+      "sha256": "d026cc17ebab88af2644bff1b942c5a5080183c9d9df01c367061038c9a27cf2"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "day",
+     "live": {
+      "path": "looks/corner-cafe/scenes/rain-day.json",
+      "bytes": 93959,
+      "sha256": "c722397b4b87711a40017d9d4fe76716407d443d1f8c7c0927afebffd6b9f701"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/rain-day.json",
+      "bytes": 92435,
+      "sha256": "6c0b74da7eebcbe4c409a8f92bc98798e647e4f32fe6baa36330528c709ab67c"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "dusk",
+     "live": {
+      "path": "looks/corner-cafe/scenes/rain-dusk.json",
+      "bytes": 93861,
+      "sha256": "7504bac47acc11ce371414246e374dd88a12c5a25002c73a56f53a44bef031cb"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/rain-dusk.json",
+      "bytes": 94286,
+      "sha256": "d997d731a26309d10ef146fc883e69ba4eff9c984ad93460883d695725084e10"
+     }
+    },
+    {
+     "state": "rain",
+     "part": "night",
+     "live": {
+      "path": "looks/corner-cafe/scenes/rain-night.json",
+      "bytes": 93777,
+      "sha256": "f8f3a1c477c0a2fc6f22c7f78d3cf4bc95119b34e7291b1d3e2af66e21a6be78"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/rain-night.json",
+      "bytes": 94930,
+      "sha256": "f4cb287269e2473e86d767e157af47b818f2fb5523e168a8d21f5992e7f0a985"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "day",
+     "live": {
+      "path": "looks/corner-cafe/scenes/showers-day.json",
+      "bytes": 86450,
+      "sha256": "edab7a61777984f9176fb1debab76122b7b2fc8f4b10fb21a83f1ba025c809f4"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/showers-day.json",
+      "bytes": 93436,
+      "sha256": "90cce8e7cba676f70fdf4461c1f27c0f43b167f21039d9ef65af195b349397d9"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "dusk",
+     "live": {
+      "path": "looks/corner-cafe/scenes/showers-dusk.json",
+      "bytes": 86702,
+      "sha256": "425e9a863c6fb16aae677874e5dd0bc69f35ff90e729838177a86dd405bc35b8"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/showers-dusk.json",
+      "bytes": 94938,
+      "sha256": "8b1109a1f51519c3131bf28be83229d7ec2613dd20a508d0b9f3c43fbe1dbda0"
+     }
+    },
+    {
+     "state": "showers",
+     "part": "night",
+     "live": {
+      "path": "looks/corner-cafe/scenes/showers-night.json",
+      "bytes": 88247,
+      "sha256": "0c69b646b0bbbc768271359a38362b9074660f1fd2acdc45cb53f18b64f12117"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/showers-night.json",
+      "bytes": 96585,
+      "sha256": "504e06444611398cc536f1a77208bf3845acefd120001911db408560d65ab2c5"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "day",
+     "live": {
+      "path": "looks/corner-cafe/scenes/sleet-day.json",
+      "bytes": 93942,
+      "sha256": "63b81e6e6db75ac91a26fc5527a5e2c74d7b91711bd8fedba81b2b7dee0e4983"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/sleet-day.json",
+      "bytes": 88978,
+      "sha256": "db87ac6a059a2740b34408430bff65daff8df11068b82a4f43a433144784dc0d"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "dusk",
+     "live": {
+      "path": "looks/corner-cafe/scenes/sleet-dusk.json",
+      "bytes": 93816,
+      "sha256": "94bf5843d2208ecb23c8ce8618ef30c28bb953b759a2dcf3ea55a1ff94685dee"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/sleet-dusk.json",
+      "bytes": 90786,
+      "sha256": "913cf533a0b9275fa2fb9c29a6d5cfdbff87ea1685b2a8733b6e7ee1d62c7974"
+     }
+    },
+    {
+     "state": "sleet",
+     "part": "night",
+     "live": {
+      "path": "looks/corner-cafe/scenes/sleet-night.json",
+      "bytes": 93802,
+      "sha256": "8205172ad247adb6a2e6db1f99ec6377fbfd8137218c3b33d263073ba1060f78"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/sleet-night.json",
+      "bytes": 91591,
+      "sha256": "2289c408df613a6e4c3d81d5de7538c6040b454cd801c4ec7b87eccbe20c9eec"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "day",
+     "live": {
+      "path": "looks/corner-cafe/scenes/snow-day.json",
+      "bytes": 89867,
+      "sha256": "69dc84ade954ce36e5a08f2d7a97d7e225e82d3270c2618227726523ac9db39d"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/snow-day.json",
+      "bytes": 77777,
+      "sha256": "fbb0724f5e83220e1a9c05a8dc843f02f8eff01c8d399268e79c8cce771dcea5"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "dusk",
+     "live": {
+      "path": "looks/corner-cafe/scenes/snow-dusk.json",
+      "bytes": 90049,
+      "sha256": "42e39aea64c545db695a797dd8fef936e9ce45a951d2807a2849630121b2ae75"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/snow-dusk.json",
+      "bytes": 77726,
+      "sha256": "9f024352ce46ea28d99b333062182edfa7864bd5ca5afd0b57c33bd67662aa01"
+     }
+    },
+    {
+     "state": "snow",
+     "part": "night",
+     "live": {
+      "path": "looks/corner-cafe/scenes/snow-night.json",
+      "bytes": 89755,
+      "sha256": "5242ae5b82895f0899a87b52d8e55bb51212707b18e02633fbed30aa7d43b6c0"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/snow-night.json",
+      "bytes": 77956,
+      "sha256": "e446b5759279b6e868222d434f8a918876c6993c2b539798b3effa84ff7326d5"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "day",
+     "live": {
+      "path": "looks/corner-cafe/scenes/storm-day.json",
+      "bytes": 113750,
+      "sha256": "2ed74bb3975dda8e9781cd26eff1fdeead453bc9a13fd26c9e752516b4195f19"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/storm-day.json",
+      "bytes": 62951,
+      "sha256": "3b90d4c5470f7f98b2e08f66470799da8350a120b9898445518eec006220dd9a"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "dusk",
+     "live": {
+      "path": "looks/corner-cafe/scenes/storm-dusk.json",
+      "bytes": 113004,
+      "sha256": "ad607e73d1e2e1fe4b1565f67f0c0df7f5054913f3a432ae4de424d605e303a4"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/storm-dusk.json",
+      "bytes": 62981,
+      "sha256": "e87f391d6510af19f20ab9eda26075d5b6909c826ed57282bdddc9e84370a1c0"
+     }
+    },
+    {
+     "state": "storm",
+     "part": "night",
+     "live": {
+      "path": "looks/corner-cafe/scenes/storm-night.json",
+      "bytes": 113186,
+      "sha256": "8c5372c0a586ded6d76bb3cc85e75de0e03615c0014323fbd61ef7872295b518"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/storm-night.json",
+      "bytes": 63923,
+      "sha256": "4ae747c559c5075f06d1c85ff3674d65672cc2a4c680657ce1aa1e789cbb893f"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "day",
+     "live": {
+      "path": "looks/corner-cafe/scenes/hot-day.json",
+      "bytes": 36968,
+      "sha256": "2788770eaead1289c81a287ae3046af381294ca74e1c752e24c91152e687aea0"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/hot-day.json",
+      "bytes": 73867,
+      "sha256": "7a59a369967915849c3133b347fdc8f531db0e74cc2f1d1402121c9c050e9607"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "dusk",
+     "live": {
+      "path": "looks/corner-cafe/scenes/hot-dusk.json",
+      "bytes": 36318,
+      "sha256": "fcb36f2139df404030a2db938d38a958e66bdf0d185b076befc14abdfec34ebb"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/hot-dusk.json",
+      "bytes": 74785,
+      "sha256": "0f32655bdc344720a04f2714395925fde99a81dd6cf3f094f131a777270a5e25"
+     }
+    },
+    {
+     "state": "hot",
+     "part": "night",
+     "live": {
+      "path": "looks/corner-cafe/scenes/hot-night.json",
+      "bytes": 36441,
+      "sha256": "6263a328526da1850e4fc8376560fc01ed8b287b54102259c90c21b6a807d7ed"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/hot-night.json",
+      "bytes": 74003,
+      "sha256": "c37bdbbb88563a39214ecc9c3cb17f1096357ed48e4f7a6bb025113fce62313a"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "day",
+     "live": {
+      "path": "looks/corner-cafe/scenes/frost-day.json",
+      "bytes": 37702,
+      "sha256": "c9cb9fefa98489cce89882dc004508d3e819f01b71f429a4ce416eba159bfd0b"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/frost-day.json",
+      "bytes": 71677,
+      "sha256": "360853d8558172a14d956c892f913a085b43a5fabfafa6642e91e19fc3614f83"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "dusk",
+     "live": {
+      "path": "looks/corner-cafe/scenes/frost-dusk.json",
+      "bytes": 38203,
+      "sha256": "14c4a8c1638e66a190590bba554679d0f2a0d9e3c2da58f071361c39dc0dbbae"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/frost-dusk.json",
+      "bytes": 71174,
+      "sha256": "45ccd5842f988706f39753e523fad9aab589500243682e9a6f629aa99d26b69a"
+     }
+    },
+    {
+     "state": "frost",
+     "part": "night",
+     "live": {
+      "path": "looks/corner-cafe/scenes/frost-night.json",
+      "bytes": 39359,
+      "sha256": "9897ec1465c63778e2e8648243f02f1d593275e22ac11e8c4a791b95dbf01138"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/frost-night.json",
+      "bytes": 71915,
+      "sha256": "4ca6cc3e07b7c64550682a242306d13214923f9022a2b23381cbb964ccdeac46"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "day",
+     "live": {
+      "path": "looks/corner-cafe/scenes/wind-day.json",
+      "bytes": 78227,
+      "sha256": "b5d36a952712878d32f86feea28c051e63558a1b030aad859ca537fa51443b2b"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/wind-day.json",
+      "bytes": 73354,
+      "sha256": "224753abb741e7742aea816fbbd23309abbc8fb863940d9a047de70c8485c0dc"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "dusk",
+     "live": {
+      "path": "looks/corner-cafe/scenes/wind-dusk.json",
+      "bytes": 78129,
+      "sha256": "7d7f1ec328d741051be94816c48af7375c238ef7794e1595e3c283403b46c747"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/wind-dusk.json",
+      "bytes": 75054,
+      "sha256": "a1be36ec6c9d4abcab8fde9084d0b837ef2ef1d3b9d542b8378bdf52b00313c5"
+     }
+    },
+    {
+     "state": "wind",
+     "part": "night",
+     "live": {
+      "path": "looks/corner-cafe/scenes/wind-night.json",
+      "bytes": 79542,
+      "sha256": "dd0da0d48fd1edd6757e5d18fb9b4b5f312b36a45466903db712ffd860f92416"
+     },
+     "touch": {
+      "path": "looks/corner-cafe/touch/wind-night.json",
+      "bytes": 74533,
+      "sha256": "570182657562463cefbad5734dad63eb2b4f7d7b10891ad5b37ec7a91ad9f7d1"
+     }
+    }
+   ],
+   "touch": 3029801
   }
  ]
 }

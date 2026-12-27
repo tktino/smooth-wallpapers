@@ -23,5 +23,10 @@
   "id": "pocket-whale",
   "name": "Pocket Whale",
   "about": "A whale that flies with a lighthouse on its back, in four tones."
+ },
+ {
+  "id": "corner-cafe",
+  "name": "The Corner Café",
+  "about": "A small café with a bear as its waiter. What stands outside says what the weather is."
  }
 ]
