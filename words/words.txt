@@ -633,6 +633,11 @@ Watercolor	Aquarell
 Painted with water and color, with an ink line, and cut out of paper.	Mit Wasser und Farbe gemalt, mit einer Linie aus Tusche, und aus Papier ausgeschnitten.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	Flicken aus Indigo und Leinen, mit weißer Baumwolle bestickt, jeder mit einer Kordel eingefasst.
 Painted in cobalt and yellow on white glaze, each cut out like a tile.	In Kobalt und Gelb auf weiße Glasur gemalt, jedes ausgeschnitten wie eine Kachel.
+Veined stone, soft pink, and one red lamp.	Geäderter Stein, sanftes Rosa und eine rote Lampe.
+Green velvet, black lacquer, brass. Dinner is at nine.	Grüner Samt, schwarzer Lack, Messing. Um neun gibt es Abendessen.
+A ball, a cone, a drum. Grown-ups may play too.	Eine Kugel, ein Kegel, eine Trommel. Auch Erwachsene dürfen spielen.
+Pink walls, still water, nobody else around.	Rosa Wände, stilles Wasser, und sonst niemand da.
+Honey stone with a light behind it.	Honigfarbener Stein mit einem Licht dahinter.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1271,6 +1276,11 @@ Watercolor	Aquarelle
 Painted with water and color, with an ink line, and cut out of paper.	Peint à l’eau et à la couleur, avec un trait d’encre, puis découpé dans le papier.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	Des pièces d’indigo et de lin, brodées de coton blanc, chacune bordée d’un cordon.
 Painted in cobalt and yellow on white glaze, each cut out like a tile.	Peints en cobalt et jaune sur émail blanc, chacun découpé comme un carreau.
+Veined stone, soft pink, and one red lamp.	De la pierre veinée, un rose doux et une lampe rouge.
+Green velvet, black lacquer, brass. Dinner is at nine.	Velours vert, laque noire, laiton. Le dîner est à neuf heures.
+A ball, a cone, a drum. Grown-ups may play too.	Une boule, un cône, un tambour. Les grands aussi ont le droit de jouer.
+Pink walls, still water, nobody else around.	Des murs roses, une eau calme, et personne d’autre.
+Honey stone with a light behind it.	Une pierre couleur miel, avec une lumière derrière.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -1915,6 +1925,11 @@ Watercolor	Acuarela
 Painted with water and color, with an ink line, and cut out of paper.	Pintado con agua y color, con una línea de tinta, y recortado en papel.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	Retales de índigo y lino, bordados con algodón blanco, cada uno rodeado por un cordón.
 Painted in cobalt and yellow on white glaze, each cut out like a tile.	Pintados en cobalto y amarillo sobre esmalte blanco, cada uno recortado como un azulejo.
+Veined stone, soft pink, and one red lamp.	Piedra veteada, rosa suave y una lámpara roja.
+Green velvet, black lacquer, brass. Dinner is at nine.	Terciopelo verde, laca negra, latón. La cena es a las nueve.
+A ball, a cone, a drum. Grown-ups may play too.	Una bola, un cono, un tambor. Los mayores también pueden jugar.
+Pink walls, still water, nobody else around.	Paredes rosas, agua quieta y nadie más alrededor.
+Honey stone with a light behind it.	Piedra color miel, con una luz detrás.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2576,6 +2591,11 @@ Watercolor	水彩
 Painted with water and color, with an ink line, and cut out of paper.	水と絵の具で描き、インクの線を添えて、紙から切り抜きました。
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	藍とリネンの布に、白い木綿糸の刺繍。ひとつずつ紐で縁取りました。
 Painted in cobalt and yellow on white glaze, each cut out like a tile.	白い釉薬にコバルトと黄色で描き、タイルのように切り抜きました。
+Veined stone, soft pink, and one red lamp.	筋の入った石と、やわらかなピンクと、赤いランプがひとつ。
+Green velvet, black lacquer, brass. Dinner is at nine.	緑のベルベット、黒いラッカー、真鍮。夕食は九時です。
+A ball, a cone, a drum. Grown-ups may play too.	玉と、円すいと、円柱。大人も遊んでいいのです。
+Pink walls, still water, nobody else around.	ピンクの壁と静かな水。ほかには誰もいません。
+Honey stone with a light behind it.	蜂蜜色の石と、その後ろの明かり。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3237,3 +3257,8 @@ Watercolor	수채화
 Painted with water and color, with an ink line, and cut out of paper.	물과 물감으로 그리고 잉크 선을 더해 종이에서 오려 냈어요.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	쪽빛 천과 리넨 조각에 흰 무명실로 수를 놓고, 하나하나 끈을 둘렀어요.
 Painted in cobalt and yellow on white glaze, each cut out like a tile.	흰 유약 위에 코발트색과 노란색으로 그리고, 타일처럼 하나씩 오려 냈어요.
+Veined stone, soft pink, and one red lamp.	결이 있는 돌, 은은한 분홍, 그리고 붉은 램프 하나.
+Green velvet, black lacquer, brass. Dinner is at nine.	초록 벨벳, 검은 래커, 황동. 저녁 식사는 아홉 시입니다.
+A ball, a cone, a drum. Grown-ups may play too.	공 하나, 원뿔 하나, 원기둥 하나. 어른도 놀아도 됩니다.
+Pink walls, still water, nobody else around.	분홍 벽, 잔잔한 물, 그리고 아무도 없습니다.
+Honey stone with a light behind it.	꿀빛 돌, 그리고 그 뒤의 불빛.

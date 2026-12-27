@@ -2,6 +2,7 @@
 Needs numpy, and a Mac (its graphics chip works out the light) or an NVIDIA card with the package nvidia-cuda-nvrtc, or g++ (the processor does it, slowly).
 
   python3 tools/studio.py --look <folder> <id>...   a fast look at the whole home, by day and by night
+  python3 tools/studio.py --parts <id>...           only the plates, tiles and borders of a theme
   python3 tools/studio.py <id>...                   everything, in full"""
 import importlib, json, pathlib, subprocess, sys, tempfile
 import numpy as np
@@ -10,7 +11,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "tools"), str(ROOT / "tools/studio3d")]
 from render import SCENE
 from interiors import HEAD, MID, ROOMS, TAIL
-from dresses import DRESSES
+from dresses import DRESSES, ICONS
 
 F = np.float32
 AT = {"tall": 0.29, "wide": 0.285}
@@ -193,7 +194,7 @@ def parts(ident, to):
     d = DRESSES[ident]
     plates(ident, to)
     o = {"id": ident, "name": d["name"], "kind": "room", "about": d["about"], "by": "Smooth Launcher", "license": "LicenseRef-Smooth-Wallpapers", "added": DATE, "wallpaper": ident,
-         "shape": d["shape"], "font": d["font"], "corner": d["corner"]}
+         **({"icons": ICONS[ident]} if ident in ICONS else {}), "shape": d["shape"], "font": d["font"], "corner": d["corner"], "ready": False}      # until its previews are taken
     for part in ("day", "night"):
         l, night = d[part], part == "night"
         base = lin(l["panel"])
@@ -325,6 +326,9 @@ if __name__ == "__main__":
     elif l and l[0] == "--rooms":                                # only the wallpapers, the themes later
         for ident in l[1:]:
             make(ident, theme=False)
+    elif l and l[0] == "--parts":                                # only the themes, their rooms are there
+        for ident in l[1:]:
+            parts(ident, ROOT / "themes" / ident)
     elif l and l[0] == "--redo":
         for ident in l[1:]:
             redo(ident)
