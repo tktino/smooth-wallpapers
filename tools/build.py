@@ -93,6 +93,10 @@ def seams(o):
             cuts += [(a[0], b[0]) for a, b in zip(k, k[1:]) if b[0] - a[0] < 0.0015 and not same(a[1], b[1])]
             if m.get("ease") == "step" and m["what"] == "alpha":        # pictures that take turns
                 cuts = []
+            if m.get("ease") == "step" and m["what"] in "xy" and n["kind"] == "pixels":     # pixel art that moves by whole dots, two at most
+                wide = max(map(len, n["rows"])) * n["cell"] if n.get("tile") else None
+                near = lambda a, b: abs(a - b) <= 2 * n["cell"] + 1e-6 or wide and abs(abs(a - b) - wide) <= n["cell"] + 1e-6
+                cuts = [c for c in cuts if not near(*[next(v for p, v in reversed(k) if p <= q) for q in c])]
             for a, b in cuts:
                 for r in range(round(o["loop"] / e)):
                     t0, t1 = ((a - m.get("phase", 0)) % 1 + r) * e, ((a - m.get("phase", 0)) % 1 + r + b - a) * e
@@ -172,7 +176,7 @@ def motion(live, path):
     m = round(loop * fps)
     frames = [live.draw(*MOTION, live.still + loop * i / m).convert("RGB") for i in range(m)]
     frames[0].save(path, "WEBP", save_all=True, append_images=frames[1:], duration=round(1000 / fps), loop=0, quality=45, method=4)
-    if path.stat().st_size > 4 * 1024 * 1024:                    # the whole picture moves: half as many frames, still one whole loop
+    if path.stat().st_size > 3.5 * 1024 * 1024:                  # the whole picture moves: half as many frames, still one whole loop
         frames = frames[::2]
         frames[0].save(path, "WEBP", save_all=True, append_images=frames[1:], duration=round(2000 / fps), loop=0, quality=35, method=6)
     print("made", path.relative_to(ROOT))

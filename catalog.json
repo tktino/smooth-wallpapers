@@ -346,42 +346,42 @@
    ],
    "needs": 1,
    "colors": [
-    "#59A2DD",
-    "#C1E09B",
-    "#F9EFCC",
-    "#293027"
+    "#5AA2DE",
+    "#C5DD95",
+    "#F4EAD2",
+    "#41322C"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/pocket-post/preview/thumb.webp",
-     "bytes": 16470,
-     "sha256": "e5435e45e43da8fc2d1ba7c4f6885d0dcd5a7c91af5402c6825d274130475de3",
+     "bytes": 12920,
+     "sha256": "b20c38590cef9ddc1b5d60cb0143d4a6e6499f7239e7787e67813758ea346321",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/pocket-post/preview/tall.webp",
-     "bytes": 49426,
-     "sha256": "6e369038b98de270796459af81bee47605ced5ae9836603eda0894ed0cbad5b6",
+     "bytes": 31976,
+     "sha256": "5ff8a645a266db05582066c81950b19abb5fb9e4a96ee2331d33e5dd743e12d7",
      "w": 540,
      "h": 1170
     },
     "wide": {
      "path": "wallpapers/pocket-post/preview/wide.webp",
-     "bytes": 37222,
-     "sha256": "95a0f500b89b2f587b0af1e794e59427dda88e97728079fe40c35e739df27620",
+     "bytes": 29588,
+     "sha256": "857dba5756f18911085a5f360517f870b6ac660e598342b3fbf9696d217b777d",
      "w": 880,
      "h": 560
     },
     "motion": {
      "path": "wallpapers/pocket-post/preview/motion.webp",
-     "bytes": 3580666,
-     "sha256": "ecf3b0aab875b26bac0425f2326fd3080d5404fb8457544556b980ca2c60ccbb",
+     "bytes": 1876948,
+     "sha256": "94d4ec27ceec9d82d9f8b08f7599227b7969fe41a24a467bc470b410ddfaaa98",
      "w": 216,
      "h": 468
     }
    },
-   "loop": 48,
+   "loop": 60,
    "light": "day",
    "versions": [
     {
@@ -390,20 +390,20 @@
      },
      "live": {
       "path": "wallpapers/pocket-post/live-night.json",
-      "bytes": 251975,
-      "sha256": "b92a8c95d42d113c28ee896e722623a9a9a3b051872d9c16225b48211231fda7"
+      "bytes": 257801,
+      "sha256": "fa9d17829bd0e5877c0727e32f80ca7a0504ea15587ce94207a53b84dbdb8c9b"
      },
      "thumb": {
       "path": "wallpapers/pocket-post/preview/thumb-night.webp",
-      "bytes": 12390,
-      "sha256": "fec9b38149cdc401ee5c059f22f4256063200aa822609b81013814e4d59f0b33",
+      "bytes": 10818,
+      "sha256": "5794487ffd0255a7b8caa13c9eb259a854cc60e9c04c1c8bd88f6a5bf06bb00d",
       "w": 216,
       "h": 468
      },
      "tall": {
       "path": "wallpapers/pocket-post/preview/tall-night.webp",
-      "bytes": 38158,
-      "sha256": "950f07af315d65a66ebd0622a9141d8b973f4f7585979c79ef43a174a9c5bb8c",
+      "bytes": 32620,
+      "sha256": "f92d934e37b9a3567e53f422d43b0675d6ae03c5c4d2a38ede0246f5f3862828",
       "w": 540,
       "h": 1170
      }
@@ -412,20 +412,20 @@
    "files": {
     "live": {
      "path": "wallpapers/pocket-post/live.json",
-     "bytes": 251411,
-     "sha256": "bcaf07b93fb73b5562e0284108459b8e3a7ac3e86f1360c72abab8dba7763773"
+     "bytes": 256066,
+     "sha256": "b56c806439981dd62c6a5e88849070efdd713bbfbb1e25843a918e81ba73aecb"
     },
     "tall": {
      "path": "wallpapers/pocket-post/still-tall.webp",
-     "bytes": 114958,
-     "sha256": "6b383acb578126e46f0b9b1fdbbc017a5904e6e18c740fac148d958bed3d603c",
+     "bytes": 69630,
+     "sha256": "e9fa3ce23bbb8641d813f89f8cc4fb9340fc8f924a9a049b9dab5e240760c143",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/pocket-post/still-wide.webp",
-     "bytes": 100884,
-     "sha256": "75946784f06d95d657e810f6f3a8ee2a3964e1d27dcaa22232e09a62da102182",
+     "bytes": 72334,
+     "sha256": "2d89a0ea76dfd2a1bde093a52b8d990bb3f755dc0937493ea8b9fde1d440b887",
      "w": 2560,
      "h": 1600
     }
