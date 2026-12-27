@@ -349,6 +349,20 @@ def middle(layers):
     return [{**l, "at": [0.5, 0.5], "off": [round(l["off"][0] - 269.4, 2), round(l["off"][1] - 179.4, 2)]} if l.get("at") == [0, 0] else l for l in layers]
 
 
+PLAIN = [chr(c) for c in [*range(48, 58), *range(65, 91), *range(97, 123), *range(33, 48), *range(58, 65), *range(91, 97), *range(123, 127)] if chr(c) not in '".\\']
+
+
+def short(l):
+    """Letters of one byte for the colors that are seen most, others take two."""
+    if l["kind"] != "pixels" or all(k.isascii() for k in l["colors"]):
+        return l
+    text = "".join(l["rows"])
+    order = sorted(l["colors"], key=lambda k: -text.count(k))
+    of = dict(zip(order, PLAIN + [chr(c) for c in range(161, 383) if c != 173]))
+    swap = str.maketrans(of)
+    return spell({**l, "rows": [r.translate(swap) for r in l["rows"]], "colors": {of[k]: l["colors"][k] for k in order}})
+
+
 def edged(o):
     """The first dots stand 0.6 inside the window (see middle), and some launchers round that to a bare line. So what stands
     still there gets one more row above and one more column on the left, and the ground has the colors of the picture."""
@@ -366,6 +380,7 @@ def edged(o):
         if abs(x - left) < 0.05:
             rows, x = [r[:1] + r for r in (q.ljust(wide, ".") for q in rows)], round(x - c, 2)
         o["layers"][i] = {**l, "rows": rows, "off": [x, y]}
+    o["layers"] = [short(l) for l in o["layers"]]
     if low:
         o["ground"] = {**o["ground"], "colors": [low, low]}
     return o
