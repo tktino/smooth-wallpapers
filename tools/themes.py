@@ -229,8 +229,8 @@ def main():
         wrong = [w for l in pool.map(check, folders) for w in l]
     if not wrong and "--from" in sys.argv:
         wrong += take(folders, pathlib.Path(sys.argv[sys.argv.index("--from") + 1]))
-    if not wrong:
-        wrong += [w for f in folders for w in current(f)]
+    if not wrong:                                                 # one that is not ready may still wait for its previews
+        wrong += [w for f in folders if json.loads((f / "theme.json").read_text()).get("ready", True) for w in current(f)]
     if not wrong:
         turn = lambda x: json.loads((ROOT / "wallpapers" / x["wallpaper"] / "wallpaper.json").read_text()).get("order", 99)
         done = [f for f in folders if json.loads((f / "theme.json").read_text()).get("ready", True)]      # one that is not ready is checked, and stands in no list

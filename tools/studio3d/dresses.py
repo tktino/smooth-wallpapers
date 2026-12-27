@@ -27,7 +27,7 @@ dress("cobalt-room", "Cobalt Room", "One blue on every wall, and an orange that 
 dress("sorbet-cutouts", "Sorbet Cutouts", "Three painted shapes that wandered into a peach room.", "Mint, raspberry and blue, cut out large and left standing in the sun.", ["pastel", "peach", "mint", "pink", "shapes", "fun"], "Circle", "Nunito", 36,
       ("#5A2430", "#FBE9DA", "#C03350", "#4A1C28", [pla("A9DDB4"), pla("F6A9B4"), pla("9CCDEE"), pla("FBD08A")], None, None),
       ("#FFEDE0", "#4A2A30", "#FFA9A0", "#FFF3E8", [pla("2E6B4C"), pla("9A2C46"), pla("245C8A"), pla("8A5418")], None, None))
-dress("rose-marble", "Rose Marble", "Veined stone, pink doors, and one red lamp.", "A kitchen of pink and marble. The red lamp is the only one who is loud.", ["marble", "pink", "red", "lamp", "kitchen", "stone"], "Soft", "Lora", 26,
+dress("rose-marble", "Rose Marble", "Veined stone, soft pink, and one red lamp.", "A kitchen of pink and marble. The red lamp is the only one who is loud.", ["marble", "pink", "red", "lamp", "kitchen", "stone"], "Soft", "Lora", 26,
       ("#4A1E28", "#F8ECE9", "#B0141C", "#5A0E18", [mar("F6ECE8", "A8848C", .55), mar("F3E4E0", "A8848C", .5), pla("F2C4BF")], None, ("#D9A06A", 1.1)),
       ("#FBEAE6", "#4C2029", "#FF9A8E", "#FFEFEA", [lac("8E1019", .03), lac("6E2A34"), lac("A8323A", .04)], None, ("#D9A06A", 1.1)))
 dress("emerald-lounge", "Emerald Lounge", "Green velvet, black lacquer, brass. Dinner is at nine.", "A lounge that dresses up: velvet, brass and black.", ["green", "emerald", "velvet", "brass", "lounge", "dark"], "Circle", "Lora", 28,
@@ -69,7 +69,7 @@ dress("lilac-squiggle", "Lilac Squiggle", "A straight line had enough.", "A glos
 dress("onyx-glow", "Onyx Glow", "Honey stone with a light behind it.", "A disc of honey onyx, lit from behind.", ["onyx", "stone", "gold", "black", "glow", "dark"], "Circle", "Lora", 28,
       ("#3A1C08", "#FBEACB", "#9A4A0E", "#3A1A06", [mar("F6D294", "B8641C", .8), mar("F9DDAA", "C87828", .7), mar("F2C684", "A8581C", .7)], BRASS, ("#C8923E", 1.3)),
       ("#FCEACA", "#1E1410", "#F6B65A", "#FFDFA0", [mar("1C1512", "7A5028", .5), lac("0E0B0A", .02), mar("241812", "7A5028", .5)], BRASS, ("#C8923E", 1.3)))
-dress("pool-house", "Pool House", "Pink walls, green water, nobody else around.", "A pink wall, an open sky and still water.", ["pool", "pink", "turquoise", "summer", "sky", "tiles"], "Smooth", "Nunito", 32,
+dress("pool-house", "Pool House", "Pink walls, still water, nobody else around.", "A pink wall, an open sky and still water.", ["pool", "pink", "turquoise", "summer", "sky", "tiles"], "Smooth", "Nunito", 32,
       ("#0C4650", "#EAF7F4", "#C2413C", "#FFFFFF", [lac("127E82"), lac("C4504A"), lac("0E6C78")], None, None),
       ("#E9FAF7", "#0C353E", "#FFA79E", "#EFFFFB", [lac("0E555A"), lac("86322E"), lac("0A4450")], None, None))
 dress("moss-and-concrete", "Moss and Concrete", "Hard edges, and something soft that moved in.", "A ring of concrete with moss in its lap.", ["concrete", "moss", "gray", "green", "raw", "nature"], "Soft", "Inter", 22,
@@ -96,3 +96,7 @@ dress("glass-block", "Glass Block", "A sunset, kept in cubes.", "Glass blocks wi
 dress("mint-terrazzo", "Mint Terrazzo", "Chips of everything, polished flat.", "Terrazzo steps and a round apricot moon, in mint.", ["mint", "green", "terrazzo", "apricot", "fresh", "stone"], "Soft", "Nunito", 28,
       ("#123F34", "#F1F8F2", "#B84A20", "#0F3A30", [ter("F6F0E8", "F3CDBA", "BFDCCF", "D8D2CA"), lac("A9DDC8"), lac("F8C2A2")], None, None),
       ("#EFFAF3", "#12382E", "#FFB08A", "#F2FFF8", [lac("1A5C4C"), ter("1C4A3E", "2A6A58", "3A5A4E", "163C32"), lac("8A3E1C")], None, None))
+
+# The icon set that a theme brings along
+ICONS = {"cobalt-room": "drawn-color", "quiet-arches": "drawn-gold", "lilac-squiggle": "drawn", "olive-linen": "enamel", "rose-marble": "enamel", "emerald-lounge": "drawn-gold",
+         "stripe-pop": "little-town", "pool-house": "watercolor", "onyx-glow": "drawn-night"}
