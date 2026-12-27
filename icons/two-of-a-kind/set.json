@@ -1,0 +1,71 @@
+{
+  "id": "two-of-a-kind",
+  "name": "Two of a Kind",
+  "about": "A line, and one quiet color behind it.",
+  "tags": [
+    "two tone",
+    "light",
+    "blue",
+    "clean",
+    "simple",
+    "soft"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Leaf",
+  "corner": 28,
+  "font": "Inter",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp"
+    ],
+    "sign": {
+      "hand": "two",
+      "colors": [
+        "#1B2A6B",
+        "#9DBBFF"
+      ]
+    },
+    "ink": "#131D4D",
+    "accent": "#2D49C4",
+    "panel": "#FAFBFF",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp"
+    ],
+    "sign": {
+      "hand": "two",
+      "colors": [
+        "#E6ECFF",
+        "#3D55B4"
+      ]
+    },
+    "ink": "#F2F4FF",
+    "accent": "#A9C0FF",
+    "panel": "#1A2142",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#FFFFFF",
+    "#F2F5FF",
+    "#1B2A6B"
+  ],
+  "mould": "c43534462c95"
+}

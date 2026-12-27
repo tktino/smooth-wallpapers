@@ -1,0 +1,4283 @@
+{
+ "format": 1,
+ "updated": "2026-12-27",
+ "icons": [
+  {
+   "id": "sunday-mending",
+   "name": "Sunday Mending",
+   "about": "Every app is sewn on, with a turned edge.",
+   "tags": [
+    "embroidery",
+    "denim",
+    "thread",
+    "sewing",
+    "blue",
+    "cozy"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Soft",
+   "corner": 22,
+   "font": "Nunito",
+   "colors": [
+    "#24406E",
+    "#2E5288",
+    "#1C2F52",
+    "#FFF6E4"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/sunday-mending/preview/day.webp",
+     "bytes": 71694,
+     "sha256": "b4b08f8bc8de6341337841545bca417a7f1161a5d18b24d956316a7587f75a61",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/sunday-mending/preview/night.webp",
+     "bytes": 72340,
+     "sha256": "f0313ff131fc2cefa8c259ada4e985e6a7c3acd32a59c7a37946d09bddc43812",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/sunday-mending/preview/day-widgets.webp",
+     "bytes": 49444,
+     "sha256": "ae72e562c3a59b0f213c097a410b3af3404cac77e9a0e44c481dba07e265d0e7",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/sunday-mending/preview/night-widgets.webp",
+     "bytes": 51964,
+     "sha256": "18978f5004a484df5eccbb489c20f504264acec75da75cafb8b554ea2f28ddd4",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/sunday-mending/day/border.webp",
+     "bytes": 17910,
+     "sha256": "1eaedcbfd2c212a6a131c0db495dd448bddbebc3643a7a050fed412e1427c867",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/sunday-mending/day/plate-0.webp",
+     "bytes": 64322,
+     "sha256": "2cdc97646145aaa645d99810ab73cd55b201de212f3ded6466f687920bceba64",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/sunday-mending/day/plate-1.webp",
+     "bytes": 62908,
+     "sha256": "30c625c2dde1d81f87e09c5179633bd55ffa370896e61ce0416e9ff48676fe7f",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/sunday-mending/day/plate-2.webp",
+     "bytes": 64606,
+     "sha256": "f6b64c89d2972e923b4fae7e63e920ff0125752448f1b280303270ed934cfe9a",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/sunday-mending/day/tile.webp",
+     "bytes": 29244,
+     "sha256": "be02ea6d0a19a57bea3510d738bb7a3f07778ca50eb09722cbd519c86bd828cd",
+     "w": 432,
+     "h": 432
+    },
+    "night/border.webp": {
+     "path": "icons/sunday-mending/night/border.webp",
+     "bytes": 17740,
+     "sha256": "e2e60a4c6bcf5f130ca596bfe4e9ae3c297856e193f92665ab4b165b1d9a5788",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/sunday-mending/night/plate-0.webp",
+     "bytes": 64756,
+     "sha256": "ec3aa4e8cf3db09ccb2babe105187c94aedc6a4a40bfbd66894661b6e2720087",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/sunday-mending/night/plate-1.webp",
+     "bytes": 65198,
+     "sha256": "e5879de1ccd3a9d59b0b9ee5a95773bb3e3c7d05e5923c7d09bdeaa63bcbcfaf",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/sunday-mending/night/plate-2.webp",
+     "bytes": 67906,
+     "sha256": "a86d8c90aa497d8b7e51e3c530a60d8c7b87d4a0e95dc45045237717fd8fd3a0",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/sunday-mending/night/tile.webp",
+     "bytes": 35576,
+     "sha256": "6082d3ac998e5b552405adc96cfe17f57d5329cf3ada3306b76c88c248da3cac",
+     "w": 432,
+     "h": 432
+    }
+   },
+   "bytes": 490166,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "satin",
+     "colors": [
+      "#FFF6E4",
+      "#F0A63C"
+     ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#FFD08A",
+    "panel": "#4B5876",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 66,
+     "inset": 18
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "satin",
+     "colors": [
+      "#F6E3C2",
+      "#D98A2C"
+     ]
+    },
+    "ink": "#F2F5FF",
+    "accent": "#FFC070",
+    "panel": "#484D5A",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 66,
+     "inset": 18
+    }
+   }
+  },
+  {
+   "id": "save-point",
+   "name": "Save Point",
+   "about": "Sixteen dots across, and a hard shadow.",
+   "tags": [
+    "pixel",
+    "8 bit",
+    "retro",
+    "game",
+    "dots",
+    "sky"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Square",
+   "corner": 6,
+   "font": "Space Grotesk",
+   "colors": [
+    "#2B3A9E",
+    "#7A2E8C",
+    "#0E6A78",
+    "#FFE77A"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/save-point/preview/day.webp",
+     "bytes": 31932,
+     "sha256": "9359d4e9481edcd02d0ea8df7039c1211d33b01e85c6ce156aebd06298b6c8e6",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/save-point/preview/night.webp",
+     "bytes": 26018,
+     "sha256": "735018e2524f66f2315dcf9fb4cddcc89b8568f78ee3dd6a59ac763cf2965f04",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/save-point/preview/day-widgets.webp",
+     "bytes": 27002,
+     "sha256": "a7369dfbe4474f6987fcb1682ec452aea6813ab461983a89244357c1b72a12db",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/save-point/preview/night-widgets.webp",
+     "bytes": 22752,
+     "sha256": "a4d135bde2a0e62d396b973c1c7041d1bf55d5def6a41206686791d94094ef82",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/save-point/day/border.webp",
+     "bytes": 2050,
+     "sha256": "42be073d3e1fff7979040054ef618e5761336804e68d55c929b7d24bdc02e9fd",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/save-point/day/plate-0.webp",
+     "bytes": 7332,
+     "sha256": "5d01e7ca8e640e73ae3bfc7a5cf87369807442cab72d83765c3aaff16ef568f9",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/save-point/day/plate-1.webp",
+     "bytes": 8334,
+     "sha256": "1a6f4d127eb0c02818bcc8026090f0aba50b366995a653aa1381614c6e6ed576",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/save-point/day/plate-2.webp",
+     "bytes": 8614,
+     "sha256": "1dc7e5535ee21361a1c562f296a18a8bcb3bcc5f3f129da657894568b789c919",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "icons/save-point/day/plate-3.webp",
+     "bytes": 8912,
+     "sha256": "5476872288d0af1995533e40ee4a2b028cbd0ac3be393e0198b5761ca6d24037",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/save-point/day/tile.webp",
+     "bytes": 3244,
+     "sha256": "46ff11253960461ea4a66ffbb03db3ce1d5a6b57f90ee6fb4c68df1008241469",
+     "w": 450,
+     "h": 450
+    },
+    "night/border.webp": {
+     "path": "icons/save-point/night/border.webp",
+     "bytes": 1858,
+     "sha256": "00bd4dea77c8dcea82ae064b09ff07fdfa688e3481f227a2bb2a42d71e352794",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/save-point/night/plate-0.webp",
+     "bytes": 6696,
+     "sha256": "2b414f1ba9acd5f464d119de8421ba3af0a577e0c6b12f685ee088e03972eba2",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/save-point/night/plate-1.webp",
+     "bytes": 6952,
+     "sha256": "923bd2ac5e84f7d870b88c08ed75f2640b7c0fe93720604788b8b53f830bfa9e",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/save-point/night/plate-2.webp",
+     "bytes": 6810,
+     "sha256": "7c5af6fb281488f9cf5df7291f74f643a431c49b4dd7ab4fb798af5f421c7fc5",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "icons/save-point/night/plate-3.webp",
+     "bytes": 7512,
+     "sha256": "1504aef54ca4074a018a119cbff8cb5f7506bdb5b44b9009414a38f00838e11d",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/save-point/night/tile.webp",
+     "bytes": 2822,
+     "sha256": "b10be96cc33f189bd1ffac20074911dcf515b9baec2c123e73d88c9be872d55c",
+     "w": 450,
+     "h": 450
+    }
+   },
+   "bytes": 71136,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp"
+    ],
+    "sign": {
+     "hand": "pixel",
+     "colors": [
+      "#FFE77A",
+      "#150F33"
+     ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#FFE77A",
+    "panel": "#34409C",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 18,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp"
+    ],
+    "sign": {
+     "hand": "pixel",
+     "colors": [
+      "#FFD95E",
+      "#04040C"
+     ]
+    },
+    "ink": "#F2F0FF",
+    "accent": "#FFD95E",
+    "panel": "#1A2050",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 18,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "candy-shop",
+   "name": "Candy Shop",
+   "about": "Blown up, glossy, and slightly too sweet.",
+   "tags": [
+    "candy",
+    "balloon",
+    "glossy",
+    "pink",
+    "bright",
+    "fun",
+    "cute"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Circle",
+   "corner": 34,
+   "font": "Nunito",
+   "colors": [
+    "#FFD3E0",
+    "#FFE3B8",
+    "#CDEBFF",
+    "#A80A44"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/candy-shop/preview/day.webp",
+     "bytes": 23436,
+     "sha256": "784951c35a5a785cd0248034af57634e4996c85e7ffca66c27e98ed6c6c252cb",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/candy-shop/preview/night.webp",
+     "bytes": 19212,
+     "sha256": "b85ea0e405b0094f8850e9f1aadcd7ddd8bb4dda1d009c42f18ca54a726da728",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/candy-shop/preview/day-widgets.webp",
+     "bytes": 17034,
+     "sha256": "f20f8cb73b9a1e5177d123f6ac4de9be4d7f6709f0e63010f1e50b554ae0750e",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/candy-shop/preview/night-widgets.webp",
+     "bytes": 16854,
+     "sha256": "5cf760fbdf8835cff3dbd00a6a8de43e2b91a878d9ea78719066d4affc77aeb6",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/candy-shop/day/border.webp",
+     "bytes": 6718,
+     "sha256": "c1cc8e903e4b69ca9be7d59cf5076f51bfa22b59de21ccef5819034c5b400fbe",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/candy-shop/day/plate-0.webp",
+     "bytes": 3494,
+     "sha256": "1126d98bf803217f2ef2b8352841e74d3130879b14e07e44608599b3afd733ec",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/candy-shop/day/plate-1.webp",
+     "bytes": 3870,
+     "sha256": "3cbd2034d754a2fe2eeb4e88b1d9a649d81db032dafe7b7e8a5a7ab3bf39f6e2",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/candy-shop/day/plate-2.webp",
+     "bytes": 3780,
+     "sha256": "f138d6191402d616893dde50ddcdb0f9b17694eff4d4e226ade3649e9bf7a57a",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "icons/candy-shop/day/plate-3.webp",
+     "bytes": 3620,
+     "sha256": "f8846f545c13d09306b6d80da401ef19e94ac31a24a6edd125aa97b4e1342fa8",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/candy-shop/day/tile.webp",
+     "bytes": 846,
+     "sha256": "e22448c1c7e31dcb15dd5bac40ef472bd5cadb170afa0b989fad8bcbc58390e5",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/candy-shop/night/border.webp",
+     "bytes": 5662,
+     "sha256": "89a393cdf16136ea9f06ca37e22441e5482247ecddabacf8d3d7cd9a1e9adc86",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/candy-shop/night/plate-0.webp",
+     "bytes": 2932,
+     "sha256": "1d993c2594121d73921f604ee2ad35247d819f18de4f183715692e2259d317ef",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/candy-shop/night/plate-1.webp",
+     "bytes": 3174,
+     "sha256": "2b09189a10f56706ec520666f95eaa6da00c93c6bafd2a242009363e6a9f6241",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/candy-shop/night/plate-2.webp",
+     "bytes": 3138,
+     "sha256": "3950c5bdda76a3a7e9f80a6e3b5fa7b6e8ec81a55fb3e3ac179e7972a519a929",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "icons/candy-shop/night/plate-3.webp",
+     "bytes": 2872,
+     "sha256": "09bea1b31c06d2e0d562461f9998f6e17351d7c20cac81bd822ddc8b19b0fbaa",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/candy-shop/night/tile.webp",
+     "bytes": 482,
+     "sha256": "aa4e3337bc8a64e21587262573be152ea254b6ae5178d66d13ebff920829f3c6",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 40588,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp"
+    ],
+    "sign": {
+     "hand": "puffy",
+     "colors": [
+      "#A80A44"
+     ]
+    },
+    "ink": "#4A1026",
+    "accent": "#B8104A",
+    "panel": "#EAD0D8",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 102,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp"
+    ],
+    "sign": {
+     "hand": "puffy",
+     "colors": [
+      "#FF9CC0"
+     ]
+    },
+    "ink": "#FFF0F5",
+    "accent": "#FF9CC0",
+    "panel": "#45192D",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 102,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "closing-time",
+   "name": "Closing Time",
+   "about": "Glass tubes, a dark wall, one light left on.",
+   "tags": [
+    "neon",
+    "night",
+    "light",
+    "dark",
+    "bar",
+    "city"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Smooth",
+   "corner": 28,
+   "font": "Space Grotesk",
+   "colors": [
+    "#3A3446",
+    "#2E3A4C",
+    "#433440",
+    "#FF6A9C"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/closing-time/preview/day.webp",
+     "bytes": 19748,
+     "sha256": "9161d986daadec2c4008d29bac9cb3ae357d336f748e91e6e43804aaf9b3f9c5",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/closing-time/preview/night.webp",
+     "bytes": 14218,
+     "sha256": "0212553676c9c5d30640e509e018874b50d08a9c8ffdd407820b9fd71ab4ee40",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/closing-time/preview/day-widgets.webp",
+     "bytes": 19990,
+     "sha256": "bcaecefadbc0ec7d1cd5fd9866930f10f658c820a990fc102504d61e8b9a2475",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/closing-time/preview/night-widgets.webp",
+     "bytes": 18108,
+     "sha256": "fd05421e16c8d0df70d4d4f7e8d29ccf44010350cb1773a226b1a2f92e514042",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/closing-time/day/border.webp",
+     "bytes": 10172,
+     "sha256": "e0e6dbdcc09059e93ac490f6b2845dd1e2557ea45babee5a5b9d7ddc6f9f03f3",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/closing-time/day/plate-0.webp",
+     "bytes": 4366,
+     "sha256": "02b3d73966544d7940d1ac971355706535894111635493f3309ee30d1742c2aa",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/closing-time/day/plate-1.webp",
+     "bytes": 4376,
+     "sha256": "5d60f037118e98597b82a2dfa0f750ad0ea6fbd659cc2d82f1e87da6b71808dc",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/closing-time/day/plate-2.webp",
+     "bytes": 4042,
+     "sha256": "e55fb714a681a51cf60692527b9712b86f8d279803a84afa22eaa37e1588208a",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/closing-time/day/tile.webp",
+     "bytes": 2710,
+     "sha256": "c32b6581a421cdb1f11f55ffb268405d8e2cba781c45862633a964c4b730f1f0",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/closing-time/night/border.webp",
+     "bytes": 9280,
+     "sha256": "d4c52038160cc3c1205b607840d54641b32aaad7ebe53932e5085d868eac2b59",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/closing-time/night/plate-0.webp",
+     "bytes": 1834,
+     "sha256": "357fa5458892a5f502e72c0da666e6468bc4d8df6e2d09b9b25bd036a7c0dffb",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/closing-time/night/plate-1.webp",
+     "bytes": 2258,
+     "sha256": "5bd018acd4e4d7fe7d51e50e9a426ea15490111d702b65152315c1dff8ceea0b",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/closing-time/night/plate-2.webp",
+     "bytes": 1954,
+     "sha256": "73e465d5234b084e3d0a03f50afae4933dd26617dea460795e31cd9bd24149cd",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/closing-time/night/tile.webp",
+     "bytes": 910,
+     "sha256": "c0f2f4ea28f932675379dbb3b259bf190db81e4e8289e6a07de20683830e614b",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 41902,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "neon",
+     "colors": [
+      "#FF6A9C"
+     ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#FFA9C6",
+    "panel": "#3A3447",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "neon",
+     "colors": [
+      "#FF3F7F"
+     ]
+    },
+    "ink": "#FFF2F8",
+    "accent": "#FF86B0",
+    "panel": "#17121F",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "cut-paper",
+   "name": "Cut Paper",
+   "about": "Three sheets, three pairs of scissors.",
+   "tags": [
+    "paper",
+    "layers",
+    "craft",
+    "orange",
+    "warm",
+    "cutout"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Flower",
+   "corner": 24,
+   "font": "Nunito",
+   "colors": [
+    "#FFF3DE",
+    "#FFE6D0",
+    "#E9F2E6",
+    "#B02A12"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/cut-paper/preview/day.webp",
+     "bytes": 27022,
+     "sha256": "ea695c3b9ec758cd1c86a0d56bd583428e2c0fa4ca7bccacb5f251e46c922808",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/cut-paper/preview/night.webp",
+     "bytes": 16032,
+     "sha256": "deae195e7a1e0083052c1896e3e2adf08e1f2d38970f82ea6ab8535abc0603dd",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/cut-paper/preview/day-widgets.webp",
+     "bytes": 18594,
+     "sha256": "6c0e70c31606133980596e74eba11340c7408e0143918076864fd3818d9bc5ee",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/cut-paper/preview/night-widgets.webp",
+     "bytes": 17296,
+     "sha256": "76dbde3414c3b81d1cb75b229b265d12c91a4920d3317e6ab25a69651ffaaba0",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/cut-paper/day/border.webp",
+     "bytes": 5094,
+     "sha256": "105ff085e0a6b1fa167da5c2e95640ba554618de74289691355839f4ad7d1cd6",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/cut-paper/day/plate-0.webp",
+     "bytes": 16442,
+     "sha256": "33cb50eae57fa1e9c908f498fe267943ebff00ea1cde98d317513b92b9d42acb",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/cut-paper/day/plate-1.webp",
+     "bytes": 15652,
+     "sha256": "504485ef9b1ffb35e2c17759972e17c4aa446e82a9bf42d16470b1deb140a124",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/cut-paper/day/plate-2.webp",
+     "bytes": 16212,
+     "sha256": "21348fd9950339c674e097f0c51596bb60e10ee088955f05758ead17e19e209b",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/cut-paper/day/tile.webp",
+     "bytes": 4274,
+     "sha256": "5065db7f78f0e987c274886df5176d485c28722edc5d54c3c7839d380ef7d97f",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/cut-paper/night/border.webp",
+     "bytes": 4158,
+     "sha256": "c1a08afeb76923548e821a5bcb145dfd6180e64dbb03dc7c28bbb02529408710",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/cut-paper/night/plate-0.webp",
+     "bytes": 2082,
+     "sha256": "88bd5d18f2132ed97b208cce8308a9b862fd04d1a8ab3330f9e4184a82deb392",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/cut-paper/night/plate-1.webp",
+     "bytes": 2130,
+     "sha256": "e2b32796faa4ed1686ec7875cf65f05708c4a383389c15bdc76799e856d6262e",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/cut-paper/night/plate-2.webp",
+     "bytes": 2352,
+     "sha256": "038d70bf4591e1125bfb2a926fc2b25601122d044eab93680d77938f07787d7b",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/cut-paper/night/tile.webp",
+     "bytes": 498,
+     "sha256": "c0652a4e6b25aaf4857031cb52e84b3a767f6c36f4d4b034da6cfc349dcab083",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 68894,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "paper",
+     "colors": [
+      "#B02A12",
+      "#F9BE66",
+      "#2F8F8A"
+     ]
+    },
+    "ink": "#3B2417",
+    "accent": "#B23A1B",
+    "panel": "#FFF6E6",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "paper",
+     "colors": [
+      "#FFB48A",
+      "#A83C20",
+      "#5A2A48"
+     ]
+    },
+    "ink": "#FFF2E4",
+    "accent": "#FFAA7E",
+    "panel": "#2C2342",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "grandmas-sweater",
+   "name": "Grandma's Sweater",
+   "about": "The signs are knitted in, stitch by stitch.",
+   "tags": [
+    "knit",
+    "wool",
+    "sweater",
+    "cozy",
+    "winter",
+    "red",
+    "green"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Soft",
+   "corner": 30,
+   "font": "Nunito",
+   "colors": [
+    "#B23A32",
+    "#2F6B4F",
+    "#2F5488",
+    "#FFF4DE"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/grandmas-sweater/preview/day.webp",
+     "bytes": 63154,
+     "sha256": "81439b21cb52200b6a519d8417c75695b18914749c3b174a5dae2b43c18de410",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/grandmas-sweater/preview/night.webp",
+     "bytes": 48792,
+     "sha256": "cd900b26dfdec110869c641f148f4766a4a7f1c979a016af02546458b8502dff",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/grandmas-sweater/preview/day-widgets.webp",
+     "bytes": 61208,
+     "sha256": "40a00bf8d2a3d5d623711e1c207b1f71ea895273d29d936156010e5241d649a3",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/grandmas-sweater/preview/night-widgets.webp",
+     "bytes": 36590,
+     "sha256": "8e3943ef76b2fca81577b15ee593babffc0e46ae538496b6204a5f7096e9b13d",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/grandmas-sweater/day/border.webp",
+     "bytes": 6068,
+     "sha256": "d674275b6cd5c11c63f885a795fdfa0145df0f9101575faf8a2a12f9d64d5698",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/grandmas-sweater/day/plate-0.webp",
+     "bytes": 55676,
+     "sha256": "0356572c4154c45f48ae5fa09946d9fa847466fee1313729a088b000ee668615",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/grandmas-sweater/day/plate-1.webp",
+     "bytes": 43110,
+     "sha256": "c1ce6ec6d405e71df816721477ced46767434afac77ecce305e6419d0384f65e",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/grandmas-sweater/day/plate-2.webp",
+     "bytes": 45898,
+     "sha256": "134e605879bb69849b4d9798ea43b4ea1c87e9251f5905a1f5205d228841402b",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "icons/grandmas-sweater/day/plate-3.webp",
+     "bytes": 46618,
+     "sha256": "65ab37dfe476b5a0574c1eb42a34155a902a8bb9fd40039097631af2a5f40820",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/grandmas-sweater/day/tile.webp",
+     "bytes": 25562,
+     "sha256": "d193b816b468b7700a074a6c9538f0d3c085d8ec3586a86a83ec7b55aeda6719",
+     "w": 432,
+     "h": 432
+    },
+    "night/border.webp": {
+     "path": "icons/grandmas-sweater/night/border.webp",
+     "bytes": 5130,
+     "sha256": "36b53ec94485bd2e3566e9220e1baffb27a0287e39e32688ba6e7fb8449ee08a",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/grandmas-sweater/night/plate-0.webp",
+     "bytes": 36394,
+     "sha256": "6c7900e6d6bf69d0d7753afc7eb42a1931be80c6903bde291a8a5ac756eaea27",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/grandmas-sweater/night/plate-1.webp",
+     "bytes": 30186,
+     "sha256": "34b59d943adccbd1c82afba5b7b266735e07a00c803adedcdcaa1e9ed91a2521",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/grandmas-sweater/night/plate-2.webp",
+     "bytes": 33768,
+     "sha256": "670d83b2aa2fdc762b69a59c7d534a174d6bfbcbbc0c7892cee802cd119e25fe",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "icons/grandmas-sweater/night/plate-3.webp",
+     "bytes": 30740,
+     "sha256": "4c22d2d80131d60233c1eb09241e03797a2bdb64b8357a818c24c5bceb63c69c",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/grandmas-sweater/night/tile.webp",
+     "bytes": 14148,
+     "sha256": "c4e4df758a349ff97d36625dfe7c9a7bd8d357e96aa1d986d13a4a49122f3148",
+     "w": 432,
+     "h": 432
+    }
+   },
+   "bytes": 373298,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp"
+    ],
+    "sign": {
+     "hand": "knitted",
+     "colors": [
+      "#FFF4DE"
+     ],
+     "stitch": [
+      3.75,
+      3.125
+     ]
+    },
+    "ink": "#3A2618",
+    "accent": "#A8321E",
+    "panel": "#D8CEB9",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 90,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp"
+    ],
+    "sign": {
+     "hand": "knitted",
+     "colors": [
+      "#FFE6BC"
+     ],
+     "stitch": [
+      3.75,
+      3.125
+     ]
+    },
+    "ink": "#FFEEDC",
+    "accent": "#FFB48A",
+    "panel": "#431A19",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 90,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "drawing-office",
+   "name": "Drawing Office",
+   "about": "Center lines, measured twice.",
+   "tags": [
+    "blueprint",
+    "plan",
+    "blue",
+    "lines",
+    "architect",
+    "technical"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Square",
+   "corner": 14,
+   "font": "Space Grotesk",
+   "colors": [
+    "#1756B8",
+    "#1A5CC2",
+    "#FFFFFF"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/drawing-office/preview/day.webp",
+     "bytes": 40890,
+     "sha256": "7c2153ff576687a573790b30d67801b95dd1d7307ed24fe262ee74deede1965e",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/drawing-office/preview/night.webp",
+     "bytes": 33384,
+     "sha256": "9ac86844429f1f38429fc53abce817c59e11684e561ac591e3197e307c7c52de",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/drawing-office/preview/day-widgets.webp",
+     "bytes": 26910,
+     "sha256": "9e7bbac812099a0d6e3082c733c2ccf90fc62946c843ce54d784007242d8132a",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/drawing-office/preview/night-widgets.webp",
+     "bytes": 27646,
+     "sha256": "b06e6761e5288baf3ce5cbc9e6fdba21af6888bdc39e88031d5a285f3857915b",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/drawing-office/day/border.webp",
+     "bytes": 5330,
+     "sha256": "66b0adbb9c157727fcaa0f82bc795ca897570d1310b10b231cc397ff3989f9b2",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/drawing-office/day/plate-0.webp",
+     "bytes": 16772,
+     "sha256": "2589c1da68ec85a11d2c7520459281d800883b8124f0d331c57f0147fd2b2502",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/drawing-office/day/plate-1.webp",
+     "bytes": 16360,
+     "sha256": "61ebda2a5e197892e3d3891627ab111c3af9d9242fc40a63451c087a87e8efe4",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/drawing-office/day/tile.webp",
+     "bytes": 9108,
+     "sha256": "a2cf9e380524281e540384836fbc553c419d2f979636ed974d6b218bb02f7476",
+     "w": 446,
+     "h": 446
+    },
+    "night/border.webp": {
+     "path": "icons/drawing-office/night/border.webp",
+     "bytes": 5172,
+     "sha256": "9812260018ffd700025d32ea674ed80513416614d8457a3dc2289216debc85ce",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/drawing-office/night/plate-0.webp",
+     "bytes": 11260,
+     "sha256": "5bde4f1fb0845224546927bd67c1cce8168c34c1dc0eab3ab3b1df9231a5f7e2",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/drawing-office/night/plate-1.webp",
+     "bytes": 10838,
+     "sha256": "810f275e5f223cf2d23a1a43a0d5b36905975665784dc95ba857d73a724f6532",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/drawing-office/night/tile.webp",
+     "bytes": 9470,
+     "sha256": "fa0d82d5f6f55dc6819de504047d0d204691659fcfcc90a192dccba4884a8bab",
+     "w": 446,
+     "h": 446
+    }
+   },
+   "bytes": 84310,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp"
+    ],
+    "sign": {
+     "hand": "plan",
+     "colors": [
+      "#FFFFFF",
+      "#CFE4FF"
+     ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#D6E8FF",
+    "panel": "#2758B3",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 42,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp"
+    ],
+    "sign": {
+     "hand": "plan",
+     "colors": [
+      "#E4F0FF",
+      "#7FAEEA"
+     ]
+    },
+    "ink": "#EAF3FF",
+    "accent": "#9CC8FF",
+    "panel": "#0C2C64",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 42,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "type-case",
+   "name": "Type Case",
+   "about": "Cut into wood, red at the bottom.",
+   "tags": [
+    "wood",
+    "carved",
+    "oak",
+    "natural",
+    "warm",
+    "letterpress"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Arch",
+   "corner": 20,
+   "font": "Lora",
+   "colors": [
+    "#DDB787",
+    "#D2A874",
+    "#E2C094",
+    "#8E1E12"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/type-case/preview/day.webp",
+     "bytes": 29544,
+     "sha256": "0d1b7c382333d7de71b017d02650232aee0d7cf68b59e6c0ca66274fb4d3a773",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/type-case/preview/night.webp",
+     "bytes": 24848,
+     "sha256": "d30609bfd0cb1d508507095b7f04bb7ac9e67326287634b9e2bb4bae2b985917",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/type-case/preview/day-widgets.webp",
+     "bytes": 30470,
+     "sha256": "93e7bd1dacd51ab92e7e372fddd160be50536b3baa95ad6a75f1a839572d5d7f",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/type-case/preview/night-widgets.webp",
+     "bytes": 24228,
+     "sha256": "afd1923a58703319538918fe7dd7b4c608b8bc0e674a87fbc88cf15363217a39",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/type-case/day/border.webp",
+     "bytes": 4518,
+     "sha256": "362fc187486c8e0fc01779bf14a3fadc8e5f32f326081d0d8b03f81f4cc40b74",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/type-case/day/plate-0.webp",
+     "bytes": 20844,
+     "sha256": "5e6a576e5d2528381b5b6abaea6d1a0bad41852ceb19761b9fb7fe6d6640a164",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/type-case/day/plate-1.webp",
+     "bytes": 18546,
+     "sha256": "d3ade03922608612e4f8eef3a60f1066e301672ff6151b33009dd7cf9735944c",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/type-case/day/plate-2.webp",
+     "bytes": 21458,
+     "sha256": "95cc93d01ee5a6503b21e756134c20942b29ddea664c159355337dcf9b759077",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/type-case/day/tile.webp",
+     "bytes": 11608,
+     "sha256": "2f0bba59e75d7df583e9179f91c22d22e82f493b77b820f532417a4dcfde7d74",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/type-case/night/border.webp",
+     "bytes": 3670,
+     "sha256": "6401e523bfdeec052146a2b526a1fe9ea6a4ece63ac7ee85757250da7d368752",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/type-case/night/plate-0.webp",
+     "bytes": 15778,
+     "sha256": "89b6e4c60e12bd5867d6e9d3e300c4e7b7f2c3886bce0ead2571ee7450509ec8",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/type-case/night/plate-1.webp",
+     "bytes": 15140,
+     "sha256": "5442843f58aa460b934153845e10b0c857b32a78c01d1ad64f7209e6ca9679f8",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/type-case/night/plate-2.webp",
+     "bytes": 16724,
+     "sha256": "4ac2bdace9c076e9d3d0049bf1896db10033fc7c063a339272a168855e5c3dc4",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/type-case/night/tile.webp",
+     "bytes": 7466,
+     "sha256": "43a912ebb2c5e09d958e1231a18923675437cd283722c896911013f21b81e1a5",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 135752,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "cut",
+     "colors": [
+      "#8E1E12"
+     ]
+    },
+    "ink": "#2E1A08",
+    "accent": "#7A2A0A",
+    "panel": "#D5AF81",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 60,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "cut",
+     "colors": [
+      "#FFC46A"
+     ]
+    },
+    "ink": "#FFF0D8",
+    "accent": "#FFBE74",
+    "panel": "#433024",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 60,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "second-period",
+   "name": "Second Period",
+   "about": "Chalk, with the dust that comes with it.",
+   "tags": [
+    "chalk",
+    "school",
+    "board",
+    "green",
+    "drawing",
+    "black"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Square",
+   "corner": 16,
+   "font": "Nunito",
+   "colors": [
+    "#2E4A3E",
+    "#33413C",
+    "#2A3A4A",
+    "#FFFFFF"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/second-period/preview/day.webp",
+     "bytes": 38696,
+     "sha256": "6b4618e9e78b0f78689f731f649809aa549a1af998010b6c2275e5b95f765ef6",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/second-period/preview/night.webp",
+     "bytes": 37314,
+     "sha256": "4638d8d935659afd72bc65ec1b5a1263a6478ad5b71a349bb3c7ec9943151a2b",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/second-period/preview/day-widgets.webp",
+     "bytes": 37304,
+     "sha256": "0e88ef425bc1d2cd8801fe2813328789effed24971f8018430072749e8b3da07",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/second-period/preview/night-widgets.webp",
+     "bytes": 34440,
+     "sha256": "c3cc52da3e8ffba7fb137123124bcb6491908ce14397606e17a2f979c719208e",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/second-period/day/border.webp",
+     "bytes": 6240,
+     "sha256": "83d433ea9e1236e021b52f43650766896d0c4f4850a383fe1cfa0957c51013f4",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/second-period/day/plate-0.webp",
+     "bytes": 20078,
+     "sha256": "032b68c134eb825fd600b5a10dbb47187f7c160d419e64444b46d04e62192ac2",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/second-period/day/plate-1.webp",
+     "bytes": 18990,
+     "sha256": "4ca5276ae5ff06bd29575b3b1324d70747ffaefd5cbbb5de01052a2465b28ba2",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/second-period/day/plate-2.webp",
+     "bytes": 26820,
+     "sha256": "2299f2f96a3f30b35cfe8a84c64248dbafc9fdfb120cbc869d64d01fd5ca10f4",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/second-period/day/tile.webp",
+     "bytes": 20758,
+     "sha256": "21f29d6708ff5ebf2f581c207e58701b6ec9cada497cadd9c2f50166d6280c34",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/second-period/night/border.webp",
+     "bytes": 5756,
+     "sha256": "29527a46b0b597fbfab60cd6c8d7a32947b9cb329db37bcdf6608eca8c4ef673",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/second-period/night/plate-0.webp",
+     "bytes": 16306,
+     "sha256": "fc122a8165f76f3e80f95a893a40ee2ae42a19441fa9307b6609bd39f79702d3",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/second-period/night/plate-1.webp",
+     "bytes": 15654,
+     "sha256": "0e0e6f3271664efb92a3349bafb74ad0a465bbe91a9ef3fcbcdc0c2589116b3f",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/second-period/night/plate-2.webp",
+     "bytes": 23682,
+     "sha256": "2c1daabc93cbb9e51d92aedefe44ec9a6649f0152422b20bfda521ae8682a3ef",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/second-period/night/tile.webp",
+     "bytes": 17560,
+     "sha256": "51548ff7f5c29ca10d1787e58f6f28167fbb3f995243cd3ab48ad72738d0cd5d",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 171844,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "chalk",
+     "colors": [
+      "#FFFFFF"
+     ]
+    },
+    "ink": "#F8FAF2",
+    "accent": "#FFE07A",
+    "panel": "#2F3E39",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 48,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "chalk",
+     "colors": [
+      "#FFF3BE"
+     ]
+    },
+    "ink": "#F2F6EC",
+    "accent": "#FFD95E",
+    "panel": "#17201D",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 48,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "good-brooch",
+   "name": "The Good Brooch",
+   "about": "Green glass between golden wires.",
+   "tags": [
+    "enamel",
+    "gold",
+    "jewel",
+    "green",
+    "elegant",
+    "vintage"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Gem",
+   "corner": 26,
+   "font": "Lora",
+   "colors": [
+    "#12454E",
+    "#0F3E5A",
+    "#3E1F4E",
+    "#FFD98A"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/good-brooch/preview/day.webp",
+     "bytes": 24254,
+     "sha256": "2b59fe551ffec49c60a52bcdc11a8156b0f586396651fe7598001bb72e3e400b",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/good-brooch/preview/night.webp",
+     "bytes": 20598,
+     "sha256": "d2b5486da9f9773efd6138026034bfc47966502802ceef58d95b86d1e34993b6",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/good-brooch/preview/day-widgets.webp",
+     "bytes": 21450,
+     "sha256": "87a0a3438f11bffeabd5651af64f637eed89b32ab12ccd1c3691acedf79699b1",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/good-brooch/preview/night-widgets.webp",
+     "bytes": 21194,
+     "sha256": "916d8105e3ba85aa16697b298641f21a192f9617add0630b45e705e8755b27fc",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/good-brooch/day/border.webp",
+     "bytes": 10358,
+     "sha256": "259eef13477d7ed71320adf15d2729c88ea12d783c920c40622b892baa563c66",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/good-brooch/day/plate-0.webp",
+     "bytes": 2788,
+     "sha256": "857099976afa72ad1589af850cf3ad41de4a2a67ca7720563199f15026ddf0f7",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/good-brooch/day/plate-1.webp",
+     "bytes": 2848,
+     "sha256": "2d92de2932d2460e07267b38d3fc0abd54d62f95ad7368ebbc4d740a3e099972",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/good-brooch/day/plate-2.webp",
+     "bytes": 2600,
+     "sha256": "8c9f343211c7b8932b7ab99af75ce90f9e8f0b368254d302e23f0e9203038603",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/good-brooch/day/tile.webp",
+     "bytes": 584,
+     "sha256": "26bba06e1bc752f895891c410be1a3c3c7cb8e33151539c87d381db665953741",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/good-brooch/night/border.webp",
+     "bytes": 9976,
+     "sha256": "65295a7a1d41833f1ec9c08676dff187302ec009bd7ded1b38ba0e0ff24ef59e",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/good-brooch/night/plate-0.webp",
+     "bytes": 2454,
+     "sha256": "0dacc229311b1b3b6dd89636689b5b6b86b4cc6cb899c7308a83e26ec7de3e22",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/good-brooch/night/plate-1.webp",
+     "bytes": 2582,
+     "sha256": "20d3c353a2fb5a57dae2c7a6fa9f7d94aef5f72a7436f0e78d8f1c28a2c467b9",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/good-brooch/night/plate-2.webp",
+     "bytes": 2370,
+     "sha256": "445f912645b65a6cdaeb1822f6a450551c939b5d590419a973980c7c739c2d0d",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/good-brooch/night/tile.webp",
+     "bytes": 572,
+     "sha256": "707abae6c6ef4531f51d96b2c5817d2d50bed138a8435d64976656570c92b9b0",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 37132,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "enamel",
+     "colors": [
+      "#FFD98A",
+      "#1E8C86"
+     ]
+    },
+    "ink": "#FFFAEC",
+    "accent": "#FFDC94",
+    "panel": "#194149",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 78,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "enamel",
+     "colors": [
+      "#F0C468",
+      "#14645E"
+     ]
+    },
+    "ink": "#FFF6DE",
+    "accent": "#F0C468",
+    "panel": "#13292E",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 78,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "sunday-paper",
+   "name": "Funny Pages",
+   "about": "Printed in dots, a little off the line.",
+   "tags": [
+    "comic",
+    "halftone",
+    "dots",
+    "print",
+    "retro",
+    "yellow"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Circle",
+   "corner": 12,
+   "font": "Space Grotesk",
+   "colors": [
+    "#FFF3C8",
+    "#FFE0DC",
+    "#D9F0F8",
+    "#17130F"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/sunday-paper/preview/day.webp",
+     "bytes": 37276,
+     "sha256": "1a069a1cde7f4929e3d7bb602c6d89ee31a41fc16051fbc537fe2291de9070f3",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/sunday-paper/preview/night.webp",
+     "bytes": 29472,
+     "sha256": "95f4a45df952374e4695f33ec73e4f6f762dc2cce0da5caa854de31857e049c5",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/sunday-paper/preview/day-widgets.webp",
+     "bytes": 20244,
+     "sha256": "0e9d1ac1bb625f0fb05408f3b357ec6ff1c9ffb1d59c4a5e2d4b20c9036f40e3",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/sunday-paper/preview/night-widgets.webp",
+     "bytes": 19522,
+     "sha256": "5f4446b6c28bf24cd9df1d42ebc1a038aa667b3a7185e8a40605ff5204cf0059",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/sunday-paper/day/border.webp",
+     "bytes": 4144,
+     "sha256": "ad42905e292eba3162f276cee875f6faf0eebf875ff394f7b78cdfa2e19fa703",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/sunday-paper/day/plate-0.webp",
+     "bytes": 16052,
+     "sha256": "bf667d172e23e405dfc775bf3052f32d37911bf4a48af5c75f710c7c96ddd8ca",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/sunday-paper/day/plate-1.webp",
+     "bytes": 14742,
+     "sha256": "a1683b47a7812a2b87856a362b97803a1d9e0106534d59755186f8986d006e44",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/sunday-paper/day/plate-2.webp",
+     "bytes": 16714,
+     "sha256": "cd846f27f89ee15398d1ec1c644e78c215960b8ec8a1de8a9fd0486ecd306c17",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/sunday-paper/day/tile.webp",
+     "bytes": 4738,
+     "sha256": "898686577fce65f8930a215dc4682647a81a5347d5cc334750e7a94e5ac7027d",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/sunday-paper/night/border.webp",
+     "bytes": 4642,
+     "sha256": "ff69f1e73735db58a9424a45e8aa306b61efbdce2ae7d3cbee80cc8ad5c6b4cd",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/sunday-paper/night/plate-0.webp",
+     "bytes": 2972,
+     "sha256": "d6894682c3aa9e8fca155d21b49c445058fcbc8ef103fc6a9e50514687ed8001",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/sunday-paper/night/plate-1.webp",
+     "bytes": 2982,
+     "sha256": "9b8e42526abc3364227bc4f11f615a068f954af16f270c9783d928aa817ca516",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/sunday-paper/night/plate-2.webp",
+     "bytes": 3706,
+     "sha256": "ef255cb5b36ddb96d894c8ecfe79b36418f6a959bde5ecdb8d5d10a5290f42a6",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/sunday-paper/night/tile.webp",
+     "bytes": 916,
+     "sha256": "d54f87e46f9ffc779a528d7c9956a6f91b57eb3ae375970c4ce2f9ef456c04ad",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 71608,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "halftone",
+     "colors": [
+      "#17130F",
+      "#E8402E"
+     ]
+    },
+    "ink": "#17130F",
+    "accent": "#B8241A",
+    "panel": "#FFF6D8",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 36,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "halftone",
+     "colors": [
+      "#FFE85A",
+      "#F2487A"
+     ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#FFE85A",
+    "panel": "#1A2468",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 36,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "wet-clay",
+   "name": "Wet Clay",
+   "about": "Pressed in with a stamp, dried in the sun.",
+   "tags": [
+    "clay",
+    "pottery",
+    "terracotta",
+    "beige",
+    "earth",
+    "calm"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Pebble",
+   "corner": 30,
+   "font": "Lora",
+   "colors": [
+    "#E2B08A",
+    "#D9A07A",
+    "#E8C09C",
+    "#4A1E0E"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/wet-clay/preview/day.webp",
+     "bytes": 33994,
+     "sha256": "05f840e91c203626c43997e30c4f65b87b9e1c50775679417d032e695a8a7662",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/wet-clay/preview/night.webp",
+     "bytes": 32016,
+     "sha256": "d830e29335925cd479c13b72caa453a64375d046c8a2ab00644e30e065721f77",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/wet-clay/preview/day-widgets.webp",
+     "bytes": 33732,
+     "sha256": "b67a3950b54459d17b10bbabfbfc4d23900efc0b6bc2e7223b4da4e8e69ea114",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/wet-clay/preview/night-widgets.webp",
+     "bytes": 37872,
+     "sha256": "f74fa7c755ba65711295624c0f2002560b438df18271766146d0ededa7116dff",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/wet-clay/day/border.webp",
+     "bytes": 6364,
+     "sha256": "1639d1ef9d85009d04a26ae43d85b9c871e22c3e0cfd4b667f6eb89f78e3e57e",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/wet-clay/day/plate-0.webp",
+     "bytes": 32006,
+     "sha256": "d161deb2b4792a2e3a37a8c82440a779d19d9b16b515ca208638cdad98e65dd7",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/wet-clay/day/plate-1.webp",
+     "bytes": 29914,
+     "sha256": "e1cc202157b37f033d61bfce60bf6581f4f5817709480d57b4eebbe59ce38d5d",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/wet-clay/day/plate-2.webp",
+     "bytes": 34212,
+     "sha256": "89b9eb10108f3db77c084f3eb19e028eb43236cf7fbfff0de3f7c29dc2262d49",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/wet-clay/day/tile.webp",
+     "bytes": 12538,
+     "sha256": "e99e108a0d5e4d60b41b0c20f30cfd572d82e55584486702de608210c0f92500",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/wet-clay/night/border.webp",
+     "bytes": 5178,
+     "sha256": "15047e17180f4cf81362e62c117951168e2bb347ec5549dac6ded7e0f2aac44d",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/wet-clay/night/plate-0.webp",
+     "bytes": 27216,
+     "sha256": "cd9a0a8550f5728982a0c7dd351505117451a341efec2c3950ca451fe297b9ff",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/wet-clay/night/plate-1.webp",
+     "bytes": 23764,
+     "sha256": "b59213ed13222da115ea87fd5901fcaf460c11be4355f68960e9cf7b51762190",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/wet-clay/night/plate-2.webp",
+     "bytes": 27772,
+     "sha256": "94bd508bcd0a4725252575b90bfaebf53eaebdd2c927f3eb53045c372ba9ee5f",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/wet-clay/night/tile.webp",
+     "bytes": 14682,
+     "sha256": "c80f3eafff8287176a868dbe652ab9839283c5ae980059db9dfda8e618297ee8",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 213646,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "pressed",
+     "colors": [
+      "#4A1E0E"
+     ]
+    },
+    "ink": "#35200A",
+    "accent": "#8A2A0A",
+    "panel": "#E3BB98",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 90,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "pressed",
+     "colors": [
+      "#2E1006"
+     ]
+    },
+    "ink": "#FFF0E0",
+    "accent": "#FFB684",
+    "panel": "#4F2E1C",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 90,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "street-number",
+   "name": "Street Number",
+   "about": "White on enamel, one chip in the corner.",
+   "tags": [
+    "enamel",
+    "red",
+    "simple",
+    "classic",
+    "bold",
+    "clear"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Smooth",
+   "corner": 20,
+   "font": "Inter",
+   "colors": [
+    "#C8261C",
+    "#1F4E9E",
+    "#1E6A44",
+    "#FFFFFF"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/street-number/preview/day.webp",
+     "bytes": 20606,
+     "sha256": "adc0ed29a94a93d6804d75ce7122c00e7964f683c66f630ba8adc8029f10f952",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/street-number/preview/night.webp",
+     "bytes": 16826,
+     "sha256": "419971d74a2d19d3ea1247adfb40e8c65755de9d3365b9d9d1805a57f2caf1ce",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/street-number/preview/day-widgets.webp",
+     "bytes": 17014,
+     "sha256": "cb314b513ad2c9448403e13bd683b614106de27a6a56457e56005cc45f1b3026",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/street-number/preview/night-widgets.webp",
+     "bytes": 17050,
+     "sha256": "91d7cf624f76fa61f56a24da4777882e20dcf0860398d4ca810f1788b47b9cb0",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/street-number/day/border.webp",
+     "bytes": 7076,
+     "sha256": "315db2ba50859eaf79d8723b10b23383a8cb196a49df1ff78a42bc9a05d812cb",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/street-number/day/plate-0.webp",
+     "bytes": 3304,
+     "sha256": "a0d5fb61e5a28d6a98a3b3157dfa8ff5dc659a789e11faaaebeb171e0b8efbd0",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/street-number/day/plate-1.webp",
+     "bytes": 3026,
+     "sha256": "8792d26105446c217a4e66615d238970ccbd20e19333a06d3ed0a6b4c2731f99",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/street-number/day/plate-2.webp",
+     "bytes": 2718,
+     "sha256": "e8fe61f8c9f9f934a1f4d52dae53d951a384e360712b1c5fd49a9a3e73f0b096",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/street-number/day/tile.webp",
+     "bytes": 718,
+     "sha256": "70ca3afcfd4cd01fc4451a4273916814c780563dd0448ca554b1956243306730",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/street-number/night/border.webp",
+     "bytes": 6286,
+     "sha256": "0ebc912b5ef1a4fc3adf1f8c3ade552d392164e6fb835028cc11bde829a1db2f",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/street-number/night/plate-0.webp",
+     "bytes": 2962,
+     "sha256": "9eadf0854a205b30177477b884570b7bf51a19f170580e5244d0fbba6e4aff1b",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/street-number/night/plate-1.webp",
+     "bytes": 2756,
+     "sha256": "122d3190f9ce6d22be05ab52eb9d66ffd3e5715bec6e94815d4b54140c175bed",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/street-number/night/plate-2.webp",
+     "bytes": 2660,
+     "sha256": "6f5f708d070e9d622dd8be6161f5751e1b5019fa6f15106bfe20229dea5fcc3c",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/street-number/night/tile.webp",
+     "bytes": 476,
+     "sha256": "8af5079c206dbe45a7fd4f86cb2e8384a2a9c6eebcf0761417d2bcc814d288cd",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 31982,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "solid",
+     "colors": [
+      "#FFFFFF"
+     ]
+    },
+    "ink": "#1C1614",
+    "accent": "#B81F16",
+    "panel": "#E6E4DF",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 60,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "solid",
+     "colors": [
+      "#FFF2E2"
+     ]
+    },
+    "ink": "#FFF6EE",
+    "accent": "#FF9C8C",
+    "panel": "#262120",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 60,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "ink-and-rain",
+   "name": "Ink and Rain",
+   "about": "One brush, no second try.",
+   "tags": [
+    "brush",
+    "ink",
+    "watercolor",
+    "paper",
+    "art",
+    "calm"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Pebble",
+   "corner": 28,
+   "font": "Lora",
+   "colors": [
+    "#A9C9E4",
+    "#E9C0C4",
+    "#C4DDB4",
+    "#17161C"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/ink-and-rain/preview/day.webp",
+     "bytes": 39394,
+     "sha256": "49438c04f9671d884707ac9b5d119d6c1afa9269b900b3f1b014ea11ba3db687",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/ink-and-rain/preview/night.webp",
+     "bytes": 25086,
+     "sha256": "8b3acf839dd35c2223ac364de2d17fcce6fcd1f4cbf7d14451c1d1a557738f86",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/ink-and-rain/preview/day-widgets.webp",
+     "bytes": 24146,
+     "sha256": "a7f3f2aa1e4c95dd502223fb42903e24c50f0bb9f39d75ddd0b8235269908a2b",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/ink-and-rain/preview/night-widgets.webp",
+     "bytes": 20984,
+     "sha256": "25ed14f13b830b79906924905ce61822c7cd67d012e9381912ad4f1b9b81dca9",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/ink-and-rain/day/border.webp",
+     "bytes": 5510,
+     "sha256": "b5450c3280162d6ed614eb56f8334d123201b4818cc2b049958c3cbbe7a67001",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/ink-and-rain/day/plate-0.webp",
+     "bytes": 29544,
+     "sha256": "8ada098816dc8dea676654238d90ff07f04d899152dca95fbe39140edd9708c1",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/ink-and-rain/day/plate-1.webp",
+     "bytes": 28384,
+     "sha256": "9d04a0a094c0a7d2fd5e5eb1dd90db99fc7f6c5e91db80585eadb4df2dd5fb66",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/ink-and-rain/day/plate-2.webp",
+     "bytes": 28286,
+     "sha256": "fb5d8d64f89969fefdcd90ffa8c644969f5664e4a16ea2e07b47f25c5665213b",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "icons/ink-and-rain/day/plate-3.webp",
+     "bytes": 29630,
+     "sha256": "f00a475ed195a1776ad79dae5c5df78d1fbbd847006ab7449d4c8d8815d39dad",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/ink-and-rain/day/tile.webp",
+     "bytes": 8358,
+     "sha256": "80bb265b3f0d798535e9bad1d6ef7e4c611ed5b5127cecec661ce5f2ae1a9ab6",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/ink-and-rain/night/border.webp",
+     "bytes": 4810,
+     "sha256": "5d2478b91233d163a7977817a778d573c501a13fab8ac890f33db9d5c7835b03",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/ink-and-rain/night/plate-0.webp",
+     "bytes": 8338,
+     "sha256": "4c1d3eaeecfcabb7be30c1ff0f63c870bd2ead77f1b258fc5c0bc41290bd2fad",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/ink-and-rain/night/plate-1.webp",
+     "bytes": 9122,
+     "sha256": "a68fa89c613915a645ab1824bbd3295526bd56339ca0f16c83ce472283cc2427",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/ink-and-rain/night/plate-2.webp",
+     "bytes": 8370,
+     "sha256": "e3075311f3705a0999d4ff21865f9582632076579fe0cdb8130f35e1c7301a15",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "icons/ink-and-rain/night/plate-3.webp",
+     "bytes": 12228,
+     "sha256": "ab86cba316cd7895d50197d32d1df2f14468b28fa9c2b6bc4ccc76d9e38fbcd0",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/ink-and-rain/night/tile.webp",
+     "bytes": 2776,
+     "sha256": "71cb04f1507a45aae2e9613e4ed6556136f97e2bd6c89981178a1a90d386b75e",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 175356,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp"
+    ],
+    "sign": {
+     "hand": "brush",
+     "colors": [
+      "#17161C"
+     ]
+    },
+    "ink": "#1E2638",
+    "accent": "#96284A",
+    "panel": "#E4E7E9",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp"
+    ],
+    "sign": {
+     "hand": "brush",
+     "colors": [
+      "#FFF7E8"
+     ]
+    },
+    "ink": "#F6F4EC",
+    "accent": "#FFB0BE",
+    "panel": "#252C45",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "frozen-lake",
+   "name": "Frozen Lake",
+   "about": "Clear pieces on black ice.",
+   "tags": [
+    "ice",
+    "glass",
+    "winter",
+    "blue",
+    "cold",
+    "clear"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Hexagon",
+   "corner": 28,
+   "font": "Inter",
+   "colors": [
+    "#1E5A80",
+    "#245E84",
+    "#2C5A92",
+    "#FFFFFF"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/frozen-lake/preview/day.webp",
+     "bytes": 40078,
+     "sha256": "fc5ae2fd276628a3e5ba0911a4cb2449c14faf128fe86bab337692098b7422a3",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/frozen-lake/preview/night.webp",
+     "bytes": 36564,
+     "sha256": "fe57c019665ee118de2cd50632821f0f737a8d379ca185b42ed36eff6f587e17",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/frozen-lake/preview/day-widgets.webp",
+     "bytes": 41664,
+     "sha256": "2435d597030866808835f3fa61722db020c122aeb6e5f3e39521b05360c11307",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/frozen-lake/preview/night-widgets.webp",
+     "bytes": 41542,
+     "sha256": "22d230d2297be7b3c313056426e57ed3d3a3b5309087ed98e5e1d1c8c54c9708",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/frozen-lake/day/border.webp",
+     "bytes": 10354,
+     "sha256": "eb1b18abaa44096d6d621dae1dd0d141ac76ca8c657b5095ed151acb12500e85",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/frozen-lake/day/plate-0.webp",
+     "bytes": 37686,
+     "sha256": "3e5976504e83daa7e2a86d0e3b83118689daf9772ae25fdc0b6883513e3f121f",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/frozen-lake/day/plate-1.webp",
+     "bytes": 36746,
+     "sha256": "50feb79aae6f037c52d46914b80fa20758b2001148adb1641775b821665bc264",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/frozen-lake/day/plate-2.webp",
+     "bytes": 37816,
+     "sha256": "6eab34bf61c11796a892335756ad2af01d19bbffc7ab211d2fb3cd3a58aa46f4",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/frozen-lake/day/tile.webp",
+     "bytes": 18420,
+     "sha256": "20c97bf801f38c0a08eb31da904bf1784ffd6d9d52219d556d4eac34fae6adf2",
+     "w": 432,
+     "h": 432
+    },
+    "night/border.webp": {
+     "path": "icons/frozen-lake/night/border.webp",
+     "bytes": 10836,
+     "sha256": "0056a65ebe6e1f77cbcff7f4c12ab0542cfb7edd74c3b0424c6bf048e029f0b4",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/frozen-lake/night/plate-0.webp",
+     "bytes": 38426,
+     "sha256": "369ae2b2d611cfb1e11ed0c03593e0af6a393ed2772b9bcd032fa21a236a7cd3",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/frozen-lake/night/plate-1.webp",
+     "bytes": 38820,
+     "sha256": "55315f1f9767993626a61c339e35392de84a413497c45bca58b8518b72cd02f3",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/frozen-lake/night/plate-2.webp",
+     "bytes": 36902,
+     "sha256": "4e392fd180e50bdb756b4c5a641908a40ab9d557bc78121b06ed4b4b7e9cf63f",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/frozen-lake/night/tile.webp",
+     "bytes": 17540,
+     "sha256": "029a67613d7b075bb4750b9c146c8e0994c2dfdaabc1f21e87f9ddc10487c1d3",
+     "w": 432,
+     "h": 432
+    }
+   },
+   "bytes": 283546,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "glass",
+     "colors": [
+      "#FFFFFF"
+     ]
+    },
+    "ink": "#12283A",
+    "accent": "#9A1E48",
+    "panel": "#C3DEEB",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "glass",
+     "colors": [
+      "#F2FCFF"
+     ]
+    },
+    "ink": "#F0FAFF",
+    "accent": "#9BE4FF",
+    "panel": "#25465B",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "front-desk",
+   "name": "Front Desk",
+   "about": "A thin gold line on white stone.",
+   "tags": [
+    "marble",
+    "gold",
+    "thin",
+    "elegant",
+    "hotel",
+    "minimal"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Circle",
+   "corner": 20,
+   "font": "Lora",
+   "colors": [
+    "#EFEDE8",
+    "#F3F0EA",
+    "#E9E9EA",
+    "#6E430A"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/front-desk/preview/day.webp",
+     "bytes": 27074,
+     "sha256": "8d779259b8c0871cac534e98203449186ea9f156913f5fbd4ec60204d242e848",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/front-desk/preview/night.webp",
+     "bytes": 27684,
+     "sha256": "acb5a22aa1aed81741368822c5afb15820db798ae6661686333ffac37abdf696",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/front-desk/preview/day-widgets.webp",
+     "bytes": 26876,
+     "sha256": "a92bb9ddf649540de3622360d555cfda6c2fce97206a478d6207ddc59390ca43",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/front-desk/preview/night-widgets.webp",
+     "bytes": 31096,
+     "sha256": "8a4747a9a2363261e529446500ab9df36fb6eb08bf7981c244326832b993c9d5",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/front-desk/day/border.webp",
+     "bytes": 8086,
+     "sha256": "2a424bfa038dd5641157a399783e333945672b73c6675a1ffaee923bb30b3b16",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/front-desk/day/plate-0.webp",
+     "bytes": 9794,
+     "sha256": "6062a9ab8e45175aab59ba3c40f748a9d520d46bf3c43dfe1c7a062606ff2c3f",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/front-desk/day/plate-1.webp",
+     "bytes": 9978,
+     "sha256": "e79f430e290be36d4387277c1a92c207dc093ef0bd69a8f435f8146592a1b78c",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/front-desk/day/plate-2.webp",
+     "bytes": 8712,
+     "sha256": "6ce13cb2d3dd83dda268f993998aac48fbdb0dd4cdfefca65c51edcaeea3f4ba",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/front-desk/day/tile.webp",
+     "bytes": 6614,
+     "sha256": "5b1924c7cf6a2c5e57d649e90c9c4f702e12e0adc963c62b42c01f82541c16ca",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/front-desk/night/border.webp",
+     "bytes": 7542,
+     "sha256": "521420bab4750dd21e108bd9396e1c4649fd356796c01079c79d7c99054057dd",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/front-desk/night/plate-0.webp",
+     "bytes": 12942,
+     "sha256": "ebba6b0c7578011b529310e879b61e75e638b4d29fc5fa099f02d76f82968d75",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/front-desk/night/plate-1.webp",
+     "bytes": 12672,
+     "sha256": "3f79fe3ea9f80b7c75d7be38477fd188346bd6434201d1648ed1fd0542505297",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/front-desk/night/plate-2.webp",
+     "bytes": 11942,
+     "sha256": "b4d1269dfc4a4d5140cbd8844997662eca9353eb19727ccd4128a9f90d63e061",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/front-desk/night/tile.webp",
+     "bytes": 9260,
+     "sha256": "228d1c63167ae0e6cafde6bde86e8f39417b2d9dfd4d9e753fed455a4db8cd77",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 97542,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "hair",
+     "colors": [
+      "#6E430A"
+     ]
+    },
+    "ink": "#1F1E22",
+    "accent": "#8E5A12",
+    "panel": "#EAE8E3",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 60,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "hair",
+     "colors": [
+      "#F2CE8A"
+     ]
+    },
+    "ink": "#F8F4EA",
+    "accent": "#EBC27C",
+    "panel": "#3D3835",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 60,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "pit-lane",
+   "name": "Pit Lane",
+   "about": "Orange on carbon, nothing that weighs anything.",
+   "tags": [
+    "carbon",
+    "racing",
+    "sport",
+    "orange",
+    "black",
+    "tech"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Smooth",
+   "corner": 22,
+   "font": "Space Grotesk",
+   "colors": [
+    "#33363D",
+    "#2B2E35",
+    "#FF9A5C"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/pit-lane/preview/day.webp",
+     "bytes": 54622,
+     "sha256": "3f3c4c8ecb45971376ad92e818688e8cd83ae10ef4415489b58c2e7406a0dad7",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/pit-lane/preview/night.webp",
+     "bytes": 49174,
+     "sha256": "57547c7d6908ba2ab4b56007bfb98c52170f02b59c8d822d6d89c904ad52c8ab",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/pit-lane/preview/day-widgets.webp",
+     "bytes": 59574,
+     "sha256": "01ed725ce4340bed493c5f9d827af9c4a37447033746f4fbe3379a59cb721933",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/pit-lane/preview/night-widgets.webp",
+     "bytes": 61968,
+     "sha256": "aab5009cab90cf20c9b3880175c50ae0f0c01248d56979a444fe7423dc895bb9",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/pit-lane/day/border.webp",
+     "bytes": 8560,
+     "sha256": "86b50fc258250d893578c480b58906195bf388dff732671ad460ef470e265ff0",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/pit-lane/day/plate-0.webp",
+     "bytes": 31246,
+     "sha256": "89e40625d731bfa055a20cc13e3713d484d1db4a92a863dfdee7c64fab51d6c3",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/pit-lane/day/plate-1.webp",
+     "bytes": 31750,
+     "sha256": "7bb75329417e99090a74fa846b704e62abf26a1d58f6e0fd032649a5f375e978",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/pit-lane/day/tile.webp",
+     "bytes": 19604,
+     "sha256": "43a867177c59fa06c12d5e37bf617ac5665a59f48083fdd55cad79397349b66a",
+     "w": 432,
+     "h": 432
+    },
+    "night/border.webp": {
+     "path": "icons/pit-lane/night/border.webp",
+     "bytes": 8440,
+     "sha256": "3dc326c225f9e3e0f760a0328a68816c33fbcd5c797250175706d6240f3a8c4a",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/pit-lane/night/plate-0.webp",
+     "bytes": 29422,
+     "sha256": "87dae9fa16bf0408ba431f25ab8d87e4a40437112d2c599da7f6dd39b3156081",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/pit-lane/night/plate-1.webp",
+     "bytes": 30616,
+     "sha256": "c773b4371079e3bece0e6ac6b4f7055ad54068c81c21777a7ea35a566bc9265a",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/pit-lane/night/tile.webp",
+     "bytes": 20510,
+     "sha256": "923c6a833eac21bbfb1e60f491a2441ed84106933fa48efb9e85e6d176d6317f",
+     "w": 432,
+     "h": 432
+    }
+   },
+   "bytes": 180148,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp"
+    ],
+    "sign": {
+     "hand": "line",
+     "colors": [
+      "#FF9A5C"
+     ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#FFA07C",
+    "panel": "#43464A",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 66,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp"
+    ],
+    "sign": {
+     "hand": "line",
+     "colors": [
+      "#FF7A36"
+     ]
+    },
+    "ink": "#F6F7F9",
+    "accent": "#FF8A5C",
+    "panel": "#303133",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 66,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "two-of-a-kind",
+   "name": "Two of a Kind",
+   "about": "A line, and one quiet color behind it.",
+   "tags": [
+    "two tone",
+    "light",
+    "blue",
+    "clean",
+    "simple",
+    "soft"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Leaf",
+   "corner": 28,
+   "font": "Inter",
+   "colors": [
+    "#FFFFFF",
+    "#F2F5FF",
+    "#1B2A6B"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/two-of-a-kind/preview/day.webp",
+     "bytes": 22778,
+     "sha256": "d8b7eb28a3dacf69f82b13cf062d620334ae519e2b4282205bc3ddd47e92f50b",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/two-of-a-kind/preview/night.webp",
+     "bytes": 16530,
+     "sha256": "f7204dd80f8e20144312ed6fc69cf18f0ff1165e9ff57768c723488d04a14574",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/two-of-a-kind/preview/day-widgets.webp",
+     "bytes": 21968,
+     "sha256": "a4c1456df608327073b7f4028587782b279c5395d4134c50c8a8f8289eea588e",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/two-of-a-kind/preview/night-widgets.webp",
+     "bytes": 17380,
+     "sha256": "f23c8cda63cd2c4299e30eff89950ed75d66212c83ada3e77d498de03566c32d",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/two-of-a-kind/day/border.webp",
+     "bytes": 5738,
+     "sha256": "edfdd7c326d3678170e5952f9e3be7e668d7bd370712befa1e65b595ac71b055",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/two-of-a-kind/day/plate-0.webp",
+     "bytes": 9148,
+     "sha256": "77e174bbf3f08468f2389f8e1472aeee800e2b039163330d622e4381dc474351",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/two-of-a-kind/day/plate-1.webp",
+     "bytes": 17192,
+     "sha256": "2f833a27600efe687dc114d0612d544339932f51bc58d84af314f242f583e72f",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/two-of-a-kind/day/tile.webp",
+     "bytes": 5662,
+     "sha256": "5efc4a618ac027944493dd26cfee9cbbf3fcbfaf4a72c707393257acb389b27e",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/two-of-a-kind/night/border.webp",
+     "bytes": 4666,
+     "sha256": "1ed38a77f66efc12d3c946ec9c044248c48017931a5e8edda4a5dce9017be9eb",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/two-of-a-kind/night/plate-0.webp",
+     "bytes": 2126,
+     "sha256": "17661a0d2c5702ca390c829f923195263f56f508c47fb60379f35480d51cfa18",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/two-of-a-kind/night/plate-1.webp",
+     "bytes": 1538,
+     "sha256": "afac8ba96606e94b63edba0f7fcd1612ed87c27449bffbc5f79efbe829307d14",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/two-of-a-kind/night/tile.webp",
+     "bytes": 976,
+     "sha256": "cde846c8979d46edef2523e7f8c54bf018ff62a97ffba81359745e558876716e",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 47046,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp"
+    ],
+    "sign": {
+     "hand": "two",
+     "colors": [
+      "#1B2A6B",
+      "#9DBBFF"
+     ]
+    },
+    "ink": "#131D4D",
+    "accent": "#2D49C4",
+    "panel": "#FAFBFF",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp"
+    ],
+    "sign": {
+     "hand": "two",
+     "colors": [
+      "#E6ECFF",
+      "#3D55B4"
+     ]
+    },
+    "ink": "#F2F4FF",
+    "accent": "#A9C0FF",
+    "panel": "#1A2142",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "warm-tabby",
+   "name": "Warm Tabby",
+   "about": "Fur you can almost hear.",
+   "tags": [
+    "cat",
+    "tabby",
+    "fur",
+    "animal",
+    "pet",
+    "cute",
+    "brown"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Smooth",
+   "corner": 36,
+   "font": "Nunito",
+   "colors": [
+    "#8E7252",
+    "#9A7C5A",
+    "#846A4C",
+    "#FFE9D6"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/warm-tabby/preview/day.webp",
+     "bytes": 47514,
+     "sha256": "34954d543d11bf1e446e81e7f05e8fc8ed3012a6239b8e136b110c535cdba767",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/warm-tabby/preview/night.webp",
+     "bytes": 38768,
+     "sha256": "a9fcc75fe191508c71a507d1e2459c1e135767012508d72227faa78a82bce905",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/warm-tabby/preview/day-widgets.webp",
+     "bytes": 42620,
+     "sha256": "316deabf37ce374c041607856f0e5e84894050d50e02cf0e5f652c666ffaee67",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/warm-tabby/preview/night-widgets.webp",
+     "bytes": 38458,
+     "sha256": "de04c64a0b7a45bd2082b252bdae722fac6573186335b023776ff0b04b2d8355",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/warm-tabby/day/border.webp",
+     "bytes": 7474,
+     "sha256": "b1768e35388df9a7e45e2a9ada7e010e265447b3d015b2affc12e55fe2c47539",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/warm-tabby/day/plate-0.webp",
+     "bytes": 50824,
+     "sha256": "23cfa7c3d90c3a0cabfd870e6fa919c4cad450dc224a0d851b6cd337fc6fe7eb",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/warm-tabby/day/plate-1.webp",
+     "bytes": 50678,
+     "sha256": "aeb9363d5829843639c7bb0d38a6a1045324cd3658f99386a3ae24aca045658f",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/warm-tabby/day/plate-2.webp",
+     "bytes": 48734,
+     "sha256": "472993a087d525dbd2a25d365e7fc5edb5ad0757e7ff989985a74073f910b0ab",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/warm-tabby/day/tile.webp",
+     "bytes": 24742,
+     "sha256": "41cfd698c11d2a1424d35b3d99f3512ac2bed86c6fc53e6311dc8ad76c9cc5f9",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/warm-tabby/night/border.webp",
+     "bytes": 6078,
+     "sha256": "7614b87ad20ba9e8f130bb0271da02d7f90e2f1648b10ac357f44dc12f4c6fc8",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/warm-tabby/night/plate-0.webp",
+     "bytes": 37108,
+     "sha256": "28db9c5ed7cb9f443bf4278554d2ac627e13ad3d9f92d302925015ea766ee9c6",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/warm-tabby/night/plate-1.webp",
+     "bytes": 38524,
+     "sha256": "a1d6ec406ffa907ee573f155c81673fb6b8421b6d8f56fb073daff12af358265",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/warm-tabby/night/plate-2.webp",
+     "bytes": 35906,
+     "sha256": "301529714018da4e8d2aa68dff795e6d205193f02870f2010cd002cfc5cbe745",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/warm-tabby/night/tile.webp",
+     "bytes": 18888,
+     "sha256": "82cdabf780394023207b6c4709e36a389ea8813e03b21af00bb36a2399305989",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 318956,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "puffy",
+     "colors": [
+      "#FFE9D6"
+     ]
+    },
+    "ink": "#2C1C0E",
+    "accent": "#7A260A",
+    "panel": "#C4A985",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 108,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "puffy",
+     "colors": [
+      "#FFC8B4"
+     ]
+    },
+    "ink": "#FFF2DE",
+    "accent": "#FFBE7E",
+    "panel": "#493A2B",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 108,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "donut-morning",
+   "name": "Donut Morning",
+   "about": "Chocolate on icing. Sprinkles included.",
+   "tags": [
+    "donut",
+    "sprinkles",
+    "chocolate",
+    "sweet",
+    "pink",
+    "food",
+    "cute"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Circle",
+   "corner": 34,
+   "font": "Nunito",
+   "colors": [
+    "#F9B4CB",
+    "#FBE8CE",
+    "#BDE6DC",
+    "#4A1E12"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/donut-morning/preview/day.webp",
+     "bytes": 44828,
+     "sha256": "414907fdb07d9b5a9a2ea4ff731de5d956351dc231aca43bbda1d7a978d20aff",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/donut-morning/preview/night.webp",
+     "bytes": 36050,
+     "sha256": "ab9c731ea01b5864987721a5a7a30df6f138c6e1079dc9dcc6dbd4a6adb5e0c1",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/donut-morning/preview/day-widgets.webp",
+     "bytes": 57474,
+     "sha256": "16cc961251342db58bc36abd4ccb5d6dc96748a417059f9a7fc98aca7b9b358d",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/donut-morning/preview/night-widgets.webp",
+     "bytes": 40142,
+     "sha256": "f9653aee1de0536b2bc1f731ea3f730ccedcfd4d4fd9f43fd81d95252380e07f",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/donut-morning/day/border.webp",
+     "bytes": 6892,
+     "sha256": "ffd8094e6dae94fbe065fd45c92f64851832e49478dcc38e515d207c6373cf30",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/donut-morning/day/plate-0.webp",
+     "bytes": 35016,
+     "sha256": "a3ee3f2518563caf7f5f048a25d9bf5e654715b134ee2b3c8647334c183f6652",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/donut-morning/day/plate-1.webp",
+     "bytes": 33782,
+     "sha256": "6f2c8e7e11b95d347bca58802a68a317e87aa31eeaf1ae3ededed2cadeab7935",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/donut-morning/day/plate-2.webp",
+     "bytes": 41236,
+     "sha256": "fb885cb5e42147ec35b7620b9cfec1536638a57fb1014966a4383a3f4a2d5e29",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "icons/donut-morning/day/plate-3.webp",
+     "bytes": 32038,
+     "sha256": "312f6535be79ec9ff01193e14515ee59e72266236e36fae786c0f0e89cfeb5c9",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/donut-morning/day/tile.webp",
+     "bytes": 20168,
+     "sha256": "09b1427416946a9cc51840676090953e83dd58acc4704c191237a831b4dee133",
+     "w": 432,
+     "h": 432
+    },
+    "night/border.webp": {
+     "path": "icons/donut-morning/night/border.webp",
+     "bytes": 5854,
+     "sha256": "4607b1e08aa337212ff38366a5067a34ab1aab43ec2a1e317855fd83b8464fdf",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/donut-morning/night/plate-0.webp",
+     "bytes": 31076,
+     "sha256": "81fe17003d1c7ec34448b36b945f92c63ab0482e522685f7a28bfe4d2e9fc2f9",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/donut-morning/night/plate-1.webp",
+     "bytes": 28028,
+     "sha256": "1c3c4ace03122e8629dbb50671fcd9407de8df33128a8cbd29c0313c37be66c4",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/donut-morning/night/plate-2.webp",
+     "bytes": 36270,
+     "sha256": "3915ceb7204fd60456224126759ab180c6d6c972f1cad7ac0dd14d38b53c2f9c",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "icons/donut-morning/night/plate-3.webp",
+     "bytes": 26680,
+     "sha256": "aa278d7bc2b2eb6d323158d66420639bc23c4bf08b0973d0296eedbd52d451e5",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/donut-morning/night/tile.webp",
+     "bytes": 11682,
+     "sha256": "9db9eaa3bbb8ac0e04ffbbcbefcaf131291dc225f64a4941ba4594c8ce272835",
+     "w": 432,
+     "h": 432
+    }
+   },
+   "bytes": 308722,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp"
+    ],
+    "sign": {
+     "hand": "raised",
+     "colors": [
+      "#4A1E12"
+     ]
+    },
+    "ink": "#3E1A26",
+    "accent": "#A01E50",
+    "panel": "#FDDFE8",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 102,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp"
+    ],
+    "sign": {
+     "hand": "raised",
+     "colors": [
+      "#FFF0DC"
+     ]
+    },
+    "ink": "#FFF2F5",
+    "accent": "#FFB0CC",
+    "panel": "#58313D",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 102,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "little-galaxy",
+   "name": "Little Galaxy",
+   "about": "Cut out of the night, with stars left in.",
+   "tags": [
+    "space",
+    "stars",
+    "galaxy",
+    "night",
+    "purple",
+    "blue"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Drop",
+   "corner": 32,
+   "font": "Space Grotesk",
+   "colors": [
+    "#2A3C8E",
+    "#5A2E8A",
+    "#1D5C80",
+    "#FFF6DC"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/little-galaxy/preview/day.webp",
+     "bytes": 32640,
+     "sha256": "57d36bd87e5accbd744e529226ec5a08ea57912c74cb3f3e71774eb7e80b3d85",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/little-galaxy/preview/night.webp",
+     "bytes": 32690,
+     "sha256": "2c59b6eb29a7b4cce06c3ce10d2abf7c8b002b9f9622910ec1bc89eeabb9bd57",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/little-galaxy/preview/day-widgets.webp",
+     "bytes": 28622,
+     "sha256": "0aed6a239a218e3ea24f13dae43e162290d9b1ba0cd20e2eeccccf6ac2a86fac",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/little-galaxy/preview/night-widgets.webp",
+     "bytes": 34884,
+     "sha256": "4c60910f2837863ef267b37a64b276bfb5d5d54bad020f5723c86a9110d6eee6",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/little-galaxy/day/border.webp",
+     "bytes": 5896,
+     "sha256": "38ac8989a47889316773d5c1736524fed7768b0937329071d7d1b8d9f21d2709",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/little-galaxy/day/plate-0.webp",
+     "bytes": 21732,
+     "sha256": "b87e143e71ecc7600977dd8049d077fc404978267e4a46ff0aa0f45bfdd178ec",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/little-galaxy/day/plate-1.webp",
+     "bytes": 20528,
+     "sha256": "296f97bc09afea3f356a1b7b88671c3f6533055b729adcc26273b8d96f466873",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/little-galaxy/day/plate-2.webp",
+     "bytes": 22982,
+     "sha256": "b370825f1e020bee31aba1178cd0bcba1fa06038d073e1eea31a0e4e00cba2b7",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "icons/little-galaxy/day/plate-3.webp",
+     "bytes": 21056,
+     "sha256": "370d4cd5738c48e5b55615693d9d0c25d47dde0f184f2e447ae66738d18e04ce",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/little-galaxy/day/tile.webp",
+     "bytes": 9366,
+     "sha256": "dab08458d09f8cc4fffddb8b889b7a4aae5aab16a3be4e34a23d1c663ea88c3a",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/little-galaxy/night/border.webp",
+     "bytes": 5184,
+     "sha256": "2a75bb33a281c1a8f22a60912088986f6418a94a1c404ac3c24c5c33b1f8beda",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/little-galaxy/night/plate-0.webp",
+     "bytes": 24206,
+     "sha256": "66279cf3a47f40d14eb5618929f8a1de3cffc94366b99b6116390f8f3210b940",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/little-galaxy/night/plate-1.webp",
+     "bytes": 23992,
+     "sha256": "c358379373700ea41eba5b4fa845f0f4f75e1c5c2f988685340ed73678d824cc",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/little-galaxy/night/plate-2.webp",
+     "bytes": 25064,
+     "sha256": "880795ebb512b158317c5be4ddeabf1cdb159e9a88d2f35523a877f5a6f744a8",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "icons/little-galaxy/night/plate-3.webp",
+     "bytes": 23462,
+     "sha256": "655ca590dbfd0e4b8b5af05bec6586adf7f8463bf9085ad7e8b3cfddd2e5dae6",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/little-galaxy/night/tile.webp",
+     "bytes": 17044,
+     "sha256": "0059e1ec9c1a86360c51cb65b19a6876c21a73492b8a9befcb599c68858196c2",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 220512,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp"
+    ],
+    "sign": {
+     "hand": "solid",
+     "colors": [
+      "#FFF6DC"
+     ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#FFD98A",
+    "panel": "#334185",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp"
+    ],
+    "sign": {
+     "hand": "solid",
+     "colors": [
+      "#FFE9B0"
+     ]
+    },
+    "ink": "#F2F4FF",
+    "accent": "#FFCF7A",
+    "panel": "#23243A",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "stepping-stones",
+   "name": "Stepping Stones",
+   "about": "Pale stones in deep moss.",
+   "tags": [
+    "moss",
+    "green",
+    "garden",
+    "stone",
+    "nature",
+    "forest"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Clover",
+   "corner": 28,
+   "font": "Lora",
+   "colors": [
+    "#4E8A2E",
+    "#5E8E30",
+    "#3E7A3C",
+    "#F6F0E0"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/stepping-stones/preview/day.webp",
+     "bytes": 44856,
+     "sha256": "bcfbe7bdf4c74893369e83b61bc3a97aeb2acff0e58f21ca5c88986efeb4b299",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/stepping-stones/preview/night.webp",
+     "bytes": 38922,
+     "sha256": "06ed2f60429160ebf1c8a19bfb89202fb93ed784daa47e2ee300e6bf22b0bf92",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/stepping-stones/preview/day-widgets.webp",
+     "bytes": 19624,
+     "sha256": "ed4b1e3c03407fb27e55c64623fd79af3a26f5f428f718fe3af1d3be006967c4",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/stepping-stones/preview/night-widgets.webp",
+     "bytes": 16240,
+     "sha256": "25023a19997b4dbe63e35657582033e9a12399e5fafefe0edf4b7410afd09acd",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/stepping-stones/day/border.webp",
+     "bytes": 5530,
+     "sha256": "f00ebbe48b1771b1675793d87301f0fac65daed6c6e0dcda19d7a5881de76f31",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/stepping-stones/day/plate-0.webp",
+     "bytes": 48744,
+     "sha256": "3068e2b3e87824f39b19a5c0ed0e6595b610535aa5fc789e805b3fe89271f33d",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/stepping-stones/day/plate-1.webp",
+     "bytes": 48178,
+     "sha256": "31009f0788f0767b74886c257703cb66cb9df7c159209e213f9f0e6482aec920",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/stepping-stones/day/plate-2.webp",
+     "bytes": 48832,
+     "sha256": "23c69cbfe32d11c8a22b03332d00f71a8ebdf0d5de10ecb4c02729a7c3e85a4d",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/stepping-stones/day/tile.webp",
+     "bytes": 5376,
+     "sha256": "e3d9d5f6a4f8c36dce148ee700eb08c1917f2148a2bedaaec0cf51cf5fbff2e1",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/stepping-stones/night/border.webp",
+     "bytes": 4650,
+     "sha256": "31f8f7532214754acafd1b455a3ff19e36c3ff0e7f9be252e43a28af63c33ed2",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/stepping-stones/night/plate-0.webp",
+     "bytes": 40386,
+     "sha256": "e956d49ba8e7f31f5fb2441e15fd828d5af7fd661c4b28b73b7d31d762207d3d",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/stepping-stones/night/plate-1.webp",
+     "bytes": 39716,
+     "sha256": "c55fc200138650a8a1c3219b1ddfecb804c87e5a943fadf039d858a37d62d776",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/stepping-stones/night/plate-2.webp",
+     "bytes": 38920,
+     "sha256": "3cf816569ec9560f446c6c5f7938383c72c21bee318d84a2c655f03ae6bf0e23",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/stepping-stones/night/tile.webp",
+     "bytes": 486,
+     "sha256": "398daa430a440928269c30433f77abbf2af8e01a0f529c3f2431517d01584b93",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 280818,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "raised",
+     "colors": [
+      "#F6F0E0"
+     ]
+    },
+    "ink": "#22301A",
+    "accent": "#7A3A0A",
+    "panel": "#E9EBDD",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "raised",
+     "colors": [
+      "#E6E0CC"
+     ]
+    },
+    "ink": "#F4FAE6",
+    "accent": "#C8E88A",
+    "panel": "#1A2C14",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "motherboard",
+   "name": "Motherboard",
+   "about": "Every sign is soldered.",
+   "tags": [
+    "circuit",
+    "tech",
+    "computer",
+    "green",
+    "gold",
+    "geek"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Square",
+   "corner": 16,
+   "font": "Space Grotesk",
+   "colors": [
+    "#12694A",
+    "#1A4E8A",
+    "#7A2230",
+    "#FFDF94"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/motherboard/preview/day.webp",
+     "bytes": 71510,
+     "sha256": "29689ebce64250eeddb6dc64115b70000990342323a93c9db02a1f3ce763b682",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/motherboard/preview/night.webp",
+     "bytes": 67314,
+     "sha256": "2cb5efadbbbb2afe3fcfdab97366dedfdf6f4f32f9a7ea76dd304b81a2df2f17",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/motherboard/preview/day-widgets.webp",
+     "bytes": 31948,
+     "sha256": "776e6f845b06e7a6caa74f70c9d03e5ea788b36b996fcb0590e183c8009088ab",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/motherboard/preview/night-widgets.webp",
+     "bytes": 68208,
+     "sha256": "277980fbc1e7128b55d2413aca589f25e88ad89683c96a5f1841649120a3ff1b",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/motherboard/day/border.webp",
+     "bytes": 6526,
+     "sha256": "fc17cdedb87d60d971a55b90ac38e84c060e365e90a38c1aabad4596aacf29f4",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/motherboard/day/plate-0.webp",
+     "bytes": 50920,
+     "sha256": "340454b60284478883762100a8bc5aec19e6fd42ed6fa336a29cedbc92a38905",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/motherboard/day/plate-1.webp",
+     "bytes": 51778,
+     "sha256": "0d2d4c0e25c78862eee330b3a2e9d825af86f90a243cdff5bcbe98443983d7fe",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/motherboard/day/plate-2.webp",
+     "bytes": 51278,
+     "sha256": "bab40347494ce9aec674a8631db6e9147f177d11d23a1042926501ab511c78ff",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/motherboard/day/tile.webp",
+     "bytes": 8890,
+     "sha256": "040d478cd01c06d7fecf505265c2778ed3d4acd1b4bda8bd7891d4bfdec43572",
+     "w": 432,
+     "h": 432
+    },
+    "night/border.webp": {
+     "path": "icons/motherboard/night/border.webp",
+     "bytes": 6256,
+     "sha256": "c63b88e983b923cf8c29eb5fad8062a9f6730c9c86e63545074337e1601a6fde",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/motherboard/night/plate-0.webp",
+     "bytes": 48966,
+     "sha256": "0792b89d673d2569148fcaf83470b4d5691d91721379794ac7b153f8d98c730b",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/motherboard/night/plate-1.webp",
+     "bytes": 47312,
+     "sha256": "80e35d9ffb106a26ce3aefc1ad9ace1ae4490c16c23f1005849aee7edd0d5b7c",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/motherboard/night/plate-2.webp",
+     "bytes": 47452,
+     "sha256": "f7585a5f6729b3081f58d8df7029cf5555178263556fa5696da5cc494992854a",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/motherboard/night/tile.webp",
+     "bytes": 28830,
+     "sha256": "7e566085d5ba374f3b4742051a3ebdfca8ba1166c3af065de1a12114fa73f9f3",
+     "w": 432,
+     "h": 432
+    }
+   },
+   "bytes": 348208,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "enamel",
+     "colors": [
+      "#FFDF94",
+      "#0B3A2A"
+     ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#FFE08A",
+    "panel": "#336B51",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 48,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "enamel",
+     "colors": [
+      "#F4C968",
+      "#051E15"
+     ]
+    },
+    "ink": "#ECFFF4",
+    "accent": "#F4C95A",
+    "panel": "#253930",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 48,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "block-print",
+   "name": "Block Print",
+   "about": "Cut in lino, printed on the kitchen table.",
+   "tags": [
+    "linocut",
+    "print",
+    "paper",
+    "green",
+    "craft",
+    "folk"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "shape": "Smooth",
+   "corner": 14,
+   "font": "Lora",
+   "colors": [
+    "#F2E8D4",
+    "#EFDCC0",
+    "#E2E8D8",
+    "#1E3A34"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/block-print/preview/day.webp",
+     "bytes": 40318,
+     "sha256": "37dc1f956f38c829226a3a151d27aa8e7a5afdff1c789062bca76d42f6849a5a",
+     "w": 540,
+     "h": 540
+    },
+    "night": {
+     "path": "icons/block-print/preview/night.webp",
+     "bytes": 30878,
+     "sha256": "6ac2fd48812d4f5edd7aaa9ae546cbaeee095075b62e28e309dd8df67c945a7b",
+     "w": 540,
+     "h": 540
+    },
+    "day-widgets": {
+     "path": "icons/block-print/preview/day-widgets.webp",
+     "bytes": 22042,
+     "sha256": "faeaa7b4883ea5de1145dfca0035c6c00b8bb201309bee9b25545403b29fa635",
+     "w": 540,
+     "h": 540
+    },
+    "night-widgets": {
+     "path": "icons/block-print/preview/night-widgets.webp",
+     "bytes": 18536,
+     "sha256": "8cf2baaaaafe74c8cb35780936e72eae107d525ac6fdba0ef27536d6a2dd5341",
+     "w": 540,
+     "h": 540
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "icons/block-print/day/border.webp",
+     "bytes": 4980,
+     "sha256": "1a2717cc86ae46f42bc8e8329c8a9978543dc49579a579fa378d8549943f6c08",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "icons/block-print/day/plate-0.webp",
+     "bytes": 16880,
+     "sha256": "d9fe04e8fce9865545532c0e533b3e8c634673924f576151bab97875e95d9fd0",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "icons/block-print/day/plate-1.webp",
+     "bytes": 16102,
+     "sha256": "fe85a4b8c7c9478d042849b89f579606c655193fc910fa100e519450f8a9fb39",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "icons/block-print/day/plate-2.webp",
+     "bytes": 15264,
+     "sha256": "efc5611cda761ac5e00a66499e656ba74801e912f907dd3cfd8cee85355ffeb5",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "icons/block-print/day/tile.webp",
+     "bytes": 5852,
+     "sha256": "3e326c315a07b49397ff30a4070f2ad5a8cf5bceb1ddb607799fc569997c10d3",
+     "w": 480,
+     "h": 480
+    },
+    "night/border.webp": {
+     "path": "icons/block-print/night/border.webp",
+     "bytes": 5220,
+     "sha256": "698e4634b43e0d31eb119951a6f242869de55fd61c6880784868606648698ec5",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "icons/block-print/night/plate-0.webp",
+     "bytes": 1784,
+     "sha256": "bd23628e68443d135e62e427d962c91f95d591f65a7c3948ce64c3165ccd6cec",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "icons/block-print/night/plate-1.webp",
+     "bytes": 2054,
+     "sha256": "bb2a542aff25bc4d93ae8ce06a4cd992524034f520bc9924b46e35bcd3a19769",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "icons/block-print/night/plate-2.webp",
+     "bytes": 1684,
+     "sha256": "c3da826a7050772792dc2c0e654087746e0d39fe0fc598ca81c0d5ae46d41f4b",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "icons/block-print/night/tile.webp",
+     "bytes": 480,
+     "sha256": "ea890c613a9a18f9b1f4f3ba53fbf5511c313d3e1645b8e5387e136136d92e15",
+     "w": 480,
+     "h": 480
+    }
+   },
+   "bytes": 70300,
+   "day": {
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "linocut",
+     "colors": [
+      "#1E3A34",
+      "#1E3A34"
+     ]
+    },
+    "ink": "#1B2A26",
+    "accent": "#9A3216",
+    "panel": "#F6EEDD",
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 42,
+     "inset": 17
+    }
+   },
+   "night": {
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "hand": "linocut",
+     "colors": [
+      "#F0E2C0",
+      "#C8B68E"
+     ]
+    },
+    "ink": "#F6EFDC",
+    "accent": "#F0B070",
+    "panel": "#1C2E2A",
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 42,
+     "inset": 17
+    }
+   }
+  }
+ ]
+}

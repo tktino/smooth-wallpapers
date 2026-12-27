@@ -1,0 +1,72 @@
+{
+  "id": "type-case",
+  "name": "Type Case",
+  "about": "Cut into wood, red at the bottom.",
+  "tags": [
+    "wood",
+    "carved",
+    "oak",
+    "natural",
+    "warm",
+    "letterpress"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Arch",
+  "corner": 20,
+  "font": "Lora",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "cut",
+      "colors": [
+        "#8E1E12"
+      ]
+    },
+    "ink": "#2E1A08",
+    "accent": "#7A2A0A",
+    "panel": "#D5AF81",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 60,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "cut",
+      "colors": [
+        "#FFC46A"
+      ]
+    },
+    "ink": "#FFF0D8",
+    "accent": "#FFBE74",
+    "panel": "#433024",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 60,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#DDB787",
+    "#D2A874",
+    "#E2C094",
+    "#8E1E12"
+  ],
+  "mould": "5d22e96bc874"
+}

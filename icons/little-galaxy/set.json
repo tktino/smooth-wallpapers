@@ -1,0 +1,74 @@
+{
+  "id": "little-galaxy",
+  "name": "Little Galaxy",
+  "about": "Cut out of the night, with stars left in.",
+  "tags": [
+    "space",
+    "stars",
+    "galaxy",
+    "night",
+    "purple",
+    "blue"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Drop",
+  "corner": 32,
+  "font": "Space Grotesk",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp"
+    ],
+    "sign": {
+      "hand": "solid",
+      "colors": [
+        "#FFF6DC"
+      ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#FFD98A",
+    "panel": "#334185",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp"
+    ],
+    "sign": {
+      "hand": "solid",
+      "colors": [
+        "#FFE9B0"
+      ]
+    },
+    "ink": "#F2F4FF",
+    "accent": "#FFCF7A",
+    "panel": "#23243A",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#2A3C8E",
+    "#5A2E8A",
+    "#1D5C80",
+    "#FFF6DC"
+  ],
+  "mould": "b94e2f5e5565"
+}

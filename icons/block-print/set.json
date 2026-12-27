@@ -1,0 +1,74 @@
+{
+  "id": "block-print",
+  "name": "Block Print",
+  "about": "Cut in lino, printed on the kitchen table.",
+  "tags": [
+    "linocut",
+    "print",
+    "paper",
+    "green",
+    "craft",
+    "folk"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Smooth",
+  "corner": 14,
+  "font": "Lora",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "linocut",
+      "colors": [
+        "#1E3A34",
+        "#1E3A34"
+      ]
+    },
+    "ink": "#1B2A26",
+    "accent": "#9A3216",
+    "panel": "#F6EEDD",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 42,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "linocut",
+      "colors": [
+        "#F0E2C0",
+        "#C8B68E"
+      ]
+    },
+    "ink": "#F6EFDC",
+    "accent": "#F0B070",
+    "panel": "#1C2E2A",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 42,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#F2E8D4",
+    "#EFDCC0",
+    "#E2E8D8",
+    "#1E3A34"
+  ],
+  "mould": "3794f61cdfd5"
+}

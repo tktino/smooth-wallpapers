@@ -1,0 +1,73 @@
+{
+  "id": "warm-tabby",
+  "name": "Warm Tabby",
+  "about": "Fur you can almost hear.",
+  "tags": [
+    "cat",
+    "tabby",
+    "fur",
+    "animal",
+    "pet",
+    "cute",
+    "brown"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Smooth",
+  "corner": 36,
+  "font": "Nunito",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "puffy",
+      "colors": [
+        "#FFE9D6"
+      ]
+    },
+    "ink": "#2C1C0E",
+    "accent": "#7A260A",
+    "panel": "#C4A985",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 108,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "puffy",
+      "colors": [
+        "#FFC8B4"
+      ]
+    },
+    "ink": "#FFF2DE",
+    "accent": "#FFBE7E",
+    "panel": "#493A2B",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 108,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#8E7252",
+    "#9A7C5A",
+    "#846A4C",
+    "#FFE9D6"
+  ],
+  "mould": "b431574c099c"
+}

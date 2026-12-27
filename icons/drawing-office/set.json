@@ -1,0 +1,71 @@
+{
+  "id": "drawing-office",
+  "name": "Drawing Office",
+  "about": "Center lines, measured twice.",
+  "tags": [
+    "blueprint",
+    "plan",
+    "blue",
+    "lines",
+    "architect",
+    "technical"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Square",
+  "corner": 14,
+  "font": "Space Grotesk",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp"
+    ],
+    "sign": {
+      "hand": "plan",
+      "colors": [
+        "#FFFFFF",
+        "#CFE4FF"
+      ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#D6E8FF",
+    "panel": "#2758B3",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 42,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp"
+    ],
+    "sign": {
+      "hand": "plan",
+      "colors": [
+        "#E4F0FF",
+        "#7FAEEA"
+      ]
+    },
+    "ink": "#EAF3FF",
+    "accent": "#9CC8FF",
+    "panel": "#0C2C64",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 42,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#1756B8",
+    "#1A5CC2",
+    "#FFFFFF"
+  ],
+  "mould": "015d6c335942"
+}

@@ -481,7 +481,7 @@ def knitted(s, P, c, stitch=(3.75, 3.125), size=.46):
     row = np.floor(y / h + np.abs(np.mod(x / w, 1) - .5) * 1.7)
     cx, cy = (i + .5) * w / k + 12, (row + .5 - .42) * h / k + 12  # the middle of this stitch, in parts
     at = lambda v: np.clip(((v - 12 + FIELD / 2) * PER).astype(int), 0, N - 1)
-    a = np.asarray(Image.fromarray(cov(s.d("solid"))).filter(ImageFilter.BoxBlur(min(w, h) / k * PER * .36)))
+    a = np.asarray(Image.fromarray((cov(s.d("solid")) * 255).astype(np.uint8)).filter(ImageFilter.BoxBlur(min(w, h) / k * PER * .36)), F) / 255   # Pillow blurs no floats
     on = a[at(cy), at(cx)] > .46
     wool = P.mean(-1) / np.maximum(blur(P.mean(-1), 2.2 * PER), .004)
     q = c[0] * np.clip(wool, .25, 1.35)[..., None]

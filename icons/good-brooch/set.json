@@ -1,0 +1,74 @@
+{
+  "id": "good-brooch",
+  "name": "The Good Brooch",
+  "about": "Green glass between golden wires.",
+  "tags": [
+    "enamel",
+    "gold",
+    "jewel",
+    "green",
+    "elegant",
+    "vintage"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Gem",
+  "corner": 26,
+  "font": "Lora",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "enamel",
+      "colors": [
+        "#FFD98A",
+        "#1E8C86"
+      ]
+    },
+    "ink": "#FFFAEC",
+    "accent": "#FFDC94",
+    "panel": "#194149",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 78,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "enamel",
+      "colors": [
+        "#F0C468",
+        "#14645E"
+      ]
+    },
+    "ink": "#FFF6DE",
+    "accent": "#F0C468",
+    "panel": "#13292E",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 78,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#12454E",
+    "#0F3E5A",
+    "#3E1F4E",
+    "#FFD98A"
+  ],
+  "mould": "cc6d5f1dbe9e"
+}

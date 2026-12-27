@@ -1,0 +1,69 @@
+{
+  "id": "pit-lane",
+  "name": "Pit Lane",
+  "about": "Orange on carbon, nothing that weighs anything.",
+  "tags": [
+    "carbon",
+    "racing",
+    "sport",
+    "orange",
+    "black",
+    "tech"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Smooth",
+  "corner": 22,
+  "font": "Space Grotesk",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp"
+    ],
+    "sign": {
+      "hand": "line",
+      "colors": [
+        "#FF9A5C"
+      ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#FFA07C",
+    "panel": "#43464A",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 66,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp"
+    ],
+    "sign": {
+      "hand": "line",
+      "colors": [
+        "#FF7A36"
+      ]
+    },
+    "ink": "#F6F7F9",
+    "accent": "#FF8A5C",
+    "panel": "#303133",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 66,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#33363D",
+    "#2B2E35",
+    "#FF9A5C"
+  ],
+  "mould": "9b204f1caccb"
+}

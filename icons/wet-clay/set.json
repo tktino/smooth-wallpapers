@@ -1,0 +1,72 @@
+{
+  "id": "wet-clay",
+  "name": "Wet Clay",
+  "about": "Pressed in with a stamp, dried in the sun.",
+  "tags": [
+    "clay",
+    "pottery",
+    "terracotta",
+    "beige",
+    "earth",
+    "calm"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Pebble",
+  "corner": 30,
+  "font": "Lora",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "pressed",
+      "colors": [
+        "#4A1E0E"
+      ]
+    },
+    "ink": "#35200A",
+    "accent": "#8A2A0A",
+    "panel": "#E3BB98",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 90,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "pressed",
+      "colors": [
+        "#2E1006"
+      ]
+    },
+    "ink": "#FFF0E0",
+    "accent": "#FFB684",
+    "panel": "#4F2E1C",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 90,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#E2B08A",
+    "#D9A07A",
+    "#E8C09C",
+    "#4A1E0E"
+  ],
+  "mould": "6672f60eb9bc"
+}

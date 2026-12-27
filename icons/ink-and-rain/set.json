@@ -1,0 +1,74 @@
+{
+  "id": "ink-and-rain",
+  "name": "Ink and Rain",
+  "about": "One brush, no second try.",
+  "tags": [
+    "brush",
+    "ink",
+    "watercolor",
+    "paper",
+    "art",
+    "calm"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Pebble",
+  "corner": 28,
+  "font": "Lora",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp"
+    ],
+    "sign": {
+      "hand": "brush",
+      "colors": [
+        "#17161C"
+      ]
+    },
+    "ink": "#1E2638",
+    "accent": "#96284A",
+    "panel": "#E4E7E9",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp"
+    ],
+    "sign": {
+      "hand": "brush",
+      "colors": [
+        "#FFF7E8"
+      ]
+    },
+    "ink": "#F6F4EC",
+    "accent": "#FFB0BE",
+    "panel": "#252C45",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#A9C9E4",
+    "#E9C0C4",
+    "#C4DDB4",
+    "#17161C"
+  ],
+  "mould": "5dd58d21bcc2"
+}

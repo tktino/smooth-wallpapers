@@ -1,0 +1,72 @@
+{
+  "id": "street-number",
+  "name": "Street Number",
+  "about": "White on enamel, one chip in the corner.",
+  "tags": [
+    "enamel",
+    "red",
+    "simple",
+    "classic",
+    "bold",
+    "clear"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Smooth",
+  "corner": 20,
+  "font": "Inter",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "solid",
+      "colors": [
+        "#FFFFFF"
+      ]
+    },
+    "ink": "#1C1614",
+    "accent": "#B81F16",
+    "panel": "#E6E4DF",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 60,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "solid",
+      "colors": [
+        "#FFF2E2"
+      ]
+    },
+    "ink": "#FFF6EE",
+    "accent": "#FF9C8C",
+    "panel": "#262120",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 60,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#C8261C",
+    "#1F4E9E",
+    "#1E6A44",
+    "#FFFFFF"
+  ],
+  "mould": "dc312700575b"
+}

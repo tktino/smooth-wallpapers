@@ -1,0 +1,72 @@
+{
+  "id": "closing-time",
+  "name": "Closing Time",
+  "about": "Glass tubes, a dark wall, one light left on.",
+  "tags": [
+    "neon",
+    "night",
+    "light",
+    "dark",
+    "bar",
+    "city"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Smooth",
+  "corner": 28,
+  "font": "Space Grotesk",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "neon",
+      "colors": [
+        "#FF6A9C"
+      ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#FFA9C6",
+    "panel": "#3A3447",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "neon",
+      "colors": [
+        "#FF3F7F"
+      ]
+    },
+    "ink": "#FFF2F8",
+    "accent": "#FF86B0",
+    "panel": "#17121F",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#3A3446",
+    "#2E3A4C",
+    "#433440",
+    "#FF6A9C"
+  ],
+  "mould": "e1c551853ea1"
+}

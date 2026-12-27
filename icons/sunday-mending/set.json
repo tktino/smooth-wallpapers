@@ -1,0 +1,74 @@
+{
+  "id": "sunday-mending",
+  "name": "Sunday Mending",
+  "about": "Every app is sewn on, with a turned edge.",
+  "tags": [
+    "embroidery",
+    "denim",
+    "thread",
+    "sewing",
+    "blue",
+    "cozy"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Soft",
+  "corner": 22,
+  "font": "Nunito",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "satin",
+      "colors": [
+        "#FFF6E4",
+        "#F0A63C"
+      ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#FFD08A",
+    "panel": "#4B5876",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 66,
+      "inset": 18
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "satin",
+      "colors": [
+        "#F6E3C2",
+        "#D98A2C"
+      ]
+    },
+    "ink": "#F2F5FF",
+    "accent": "#FFC070",
+    "panel": "#484D5A",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 66,
+      "inset": 18
+    }
+  },
+  "colors": [
+    "#24406E",
+    "#2E5288",
+    "#1C2F52",
+    "#FFF6E4"
+  ],
+  "mould": "e0d8050e4fd6"
+}

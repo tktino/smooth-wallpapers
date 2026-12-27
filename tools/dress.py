@@ -95,7 +95,7 @@ def outline(shape, n):
         d.rounded_rectangle((s * 0.5, 0, s - 1, s * 0.5), s * 0.1, 255)
         d.rounded_rectangle((0, s * 0.5, s * 0.5, s - 1), s * 0.1, 255)
     elif shape == "Drop":
-        d.rounded_rectangle((0, 0, s - 1, s - 1), s * 0.5, 255, corners=(True, True, False, True))
+        d.ellipse((0, 0, s - 1, s - 1), 255)                      # the corner below stands on it
         d.rounded_rectangle((s * 0.4, s * 0.4, s - 1, s - 1), s * 0.1, 255)
     elif shape == "Hexagon":
         q = [(s / 2 + s * .54 * math.cos(math.pi / 3 * i - math.pi / 2), s / 2 + s * .54 * math.sin(math.pi / 3 * i - math.pi / 2)) for i in range(6)]

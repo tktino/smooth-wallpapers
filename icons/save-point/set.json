@@ -1,0 +1,76 @@
+{
+  "id": "save-point",
+  "name": "Save Point",
+  "about": "Sixteen dots across, and a hard shadow.",
+  "tags": [
+    "pixel",
+    "8 bit",
+    "retro",
+    "game",
+    "dots",
+    "sky"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Square",
+  "corner": 6,
+  "font": "Space Grotesk",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp"
+    ],
+    "sign": {
+      "hand": "pixel",
+      "colors": [
+        "#FFE77A",
+        "#150F33"
+      ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#FFE77A",
+    "panel": "#34409C",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 18,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp"
+    ],
+    "sign": {
+      "hand": "pixel",
+      "colors": [
+        "#FFD95E",
+        "#04040C"
+      ]
+    },
+    "ink": "#F2F0FF",
+    "accent": "#FFD95E",
+    "panel": "#1A2050",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 18,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#2B3A9E",
+    "#7A2E8C",
+    "#0E6A78",
+    "#FFE77A"
+  ],
+  "mould": "ad17f12f5090"
+}

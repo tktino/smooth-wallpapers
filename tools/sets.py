@@ -169,7 +169,7 @@ def card(o, part, to):
         body = cover(e - wide, px * 1.4)
         c = rim * (1 + .60 * up + .30 * np.sin(np.clip(e / wide, 0, 1) * np.pi))[..., None]
         sh = np.exp(-(np.maximum(e - wide, 0) / 1.2) ** 2) * .30 * (1 - body)
-        col = mix(np.zeros(3, F) + mean * .1, np.clip(c, 0, 1), body[..., None])
+        col = mix(np.zeros(3, F) + mean * .1, np.clip(c, 0, 1), body)   # with one more axis on body this was 936 x 936 x 936 x 3
         k = np.maximum(body, np.maximum(sh, k * (1 - body) * .4))
     keep(np.clip(col, 0, 1), np.clip(k, 0, 1) * cover(dist, px * 1.4), to / part / "border.webp", (312, 312))
     return {"ink": l["ink"], "accent": l["accent"], "panel": "#%02X%02X%02X" % tuple(int(v) for v in panel),
@@ -230,7 +230,7 @@ def preview(o, made, kind, part, to):
 
 def mould(o):
     """Changes whenever a set or the way it is painted does."""
-    return hashlib.sha256((json.dumps(o, sort_keys=True) + "".join((ROOT / "tools" / f).read_text() for f in ("stuff.py", "hands.py", "signs.json"))).encode()).hexdigest()[:12]
+    return hashlib.sha256((json.dumps(o, sort_keys=True) + "".join((ROOT / "tools" / f).read_text() for f in ("stuff.py", "hands.py", "signs.json") + (("pixels.json",) if o["hand"] == "pixel" else ()))).encode()).hexdigest()[:12]
 
 
 def paint(o):

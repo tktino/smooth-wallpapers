@@ -1,0 +1,72 @@
+{
+  "id": "second-period",
+  "name": "Second Period",
+  "about": "Chalk, with the dust that comes with it.",
+  "tags": [
+    "chalk",
+    "school",
+    "board",
+    "green",
+    "drawing",
+    "black"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Square",
+  "corner": 16,
+  "font": "Nunito",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "chalk",
+      "colors": [
+        "#FFFFFF"
+      ]
+    },
+    "ink": "#F8FAF2",
+    "accent": "#FFE07A",
+    "panel": "#2F3E39",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 48,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "chalk",
+      "colors": [
+        "#FFF3BE"
+      ]
+    },
+    "ink": "#F2F6EC",
+    "accent": "#FFD95E",
+    "panel": "#17201D",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 48,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#2E4A3E",
+    "#33413C",
+    "#2A3A4A",
+    "#FFFFFF"
+  ],
+  "mould": "1030554b3804"
+}

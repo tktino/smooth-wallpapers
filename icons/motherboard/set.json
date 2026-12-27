@@ -1,0 +1,74 @@
+{
+  "id": "motherboard",
+  "name": "Motherboard",
+  "about": "Every sign is soldered.",
+  "tags": [
+    "circuit",
+    "tech",
+    "computer",
+    "green",
+    "gold",
+    "geek"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Square",
+  "corner": 16,
+  "font": "Space Grotesk",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "enamel",
+      "colors": [
+        "#FFDF94",
+        "#0B3A2A"
+      ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#FFE08A",
+    "panel": "#336B51",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 48,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "enamel",
+      "colors": [
+        "#F4C968",
+        "#051E15"
+      ]
+    },
+    "ink": "#ECFFF4",
+    "accent": "#F4C95A",
+    "panel": "#253930",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 48,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#12694A",
+    "#1A4E8A",
+    "#7A2230",
+    "#FFDF94"
+  ],
+  "mould": "dd7ad6840416"
+}

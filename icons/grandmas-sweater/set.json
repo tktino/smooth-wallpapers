@@ -1,0 +1,83 @@
+{
+  "id": "grandmas-sweater",
+  "name": "Grandma's Sweater",
+  "about": "The signs are knitted in, stitch by stitch.",
+  "tags": [
+    "knit",
+    "wool",
+    "sweater",
+    "cozy",
+    "winter",
+    "red",
+    "green"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Soft",
+  "corner": 30,
+  "font": "Nunito",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp"
+    ],
+    "sign": {
+      "hand": "knitted",
+      "colors": [
+        "#FFF4DE"
+      ],
+      "stitch": [
+        3.75,
+        3.125
+      ]
+    },
+    "ink": "#3A2618",
+    "accent": "#A8321E",
+    "panel": "#D8CEB9",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 90,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp"
+    ],
+    "sign": {
+      "hand": "knitted",
+      "colors": [
+        "#FFE6BC"
+      ],
+      "stitch": [
+        3.75,
+        3.125
+      ]
+    },
+    "ink": "#FFEEDC",
+    "accent": "#FFB48A",
+    "panel": "#431A19",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 90,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#B23A32",
+    "#2F6B4F",
+    "#2F5488",
+    "#FFF4DE"
+  ],
+  "mould": "5f608246e7b3"
+}

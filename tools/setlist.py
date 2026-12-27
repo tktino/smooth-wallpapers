@@ -25,7 +25,7 @@ icons("save-point", "Save Point", "Sixteen dots across, and a hard shadow.", "Wh
       ("#10163E #2C1238 #06303A #3A1220", "#241A5E #4A1A4E", "#FFD95E #04040C", "#0B0D1A", "#141A46", "#1A2050", "#F2F0FF", "#FFD95E"), thick=0, bevel=0)
 icons("candy-shop", "Candy Shop", "Blown up, glossy, and slightly too sweet.", "Whoever picks the pink one.",
       "candy, balloon, glossy, pink, bright, fun, cute", "puffy", "lacquer", "Circle", 34, "Nunito", ("plain", W),
-      ("#FFD3E0 #FFE3B8 #CDEBFF #D8F3D0", W, "#D8145A", "#FFF3F6", "#FFE3EB", W, "#4A1026", "#B8104A"),
+      ("#FFD3E0 #FFE3B8 #CDEBFF #D8F3D0", W, "#A80A44", "#FFF3F6", "#FFE3EB", W, "#4A1026", "#B8104A"),
       ("#5A1636 #5E3A10 #123E62 #1C4A26", W, "#FF9CC0", "#1A0D14", "#4A152E", W, "#FFF0F5", "#FF9CC0"), bevel=1.3)
 icons("closing-time", "Closing Time", "Glass tubes, a dark wall, one light left on.", "Whoever walks home the long way.",
       "neon, night, light, dark, bar, city", "neon", "concrete", "Smooth", 28, "Space Grotesk", ("rim", "#FF5D8F #FF3F7F", 1.0),
@@ -33,15 +33,15 @@ icons("closing-time", "Closing Time", "Glass tubes, a dark wall, one light left 
       ("#15111C #101722 #1A1018", "", "#FF3F7F", "#07060A", "#17121F", "", "#FFF2F8", "#FF86B0"), rough=.05)
 icons("cut-paper", "Cut Paper", "Three sheets, three pairs of scissors.", "Whoever is good with glue.",
       "paper, layers, craft, orange, warm, cutout", "paper", "sheet", "Flower", 24, "Nunito", ("plain", W),
-      ("#FFF3DE #FFE6D0 #E9F2E6", "", "#D23C1E #F3A13B #2F8F8A", "#F3E4CC", "#FFF6E6", "", "#3B2417", "#B23A1B"),
-      ("#2A2140 #1E2C42 #3A2036", "", "#FF9A6A #C24A2A #5A2A48", "#0F0C16", "#2C2342", "", "#FFF2E4", "#FFAA7E"))
+      ("#FFF3DE #FFE6D0 #E9F2E6", "", "#B02A12 #F9BE66 #2F8F8A", "#F3E4CC", "#FFF6E6", "", "#3B2417", "#B23A1B"),
+      ("#2A2140 #1E2C42 #3A2036", "", "#FFB48A #A83C20 #5A2A48", "#0F0C16", "#2C2342", "", "#FFF2E4", "#FFAA7E"))
 icons("grandmas-sweater", "Grandma's Sweater", "The signs are knitted in, stitch by stitch.", "Whoever is cold in July.",
       "knit, wool, sweater, cozy, winter, red, green", "knitted", "knit", "Soft", 30, "Nunito", ("plain", W),
       ("#B23A32 #2F6B4F #2F5488 #8A3A6A", "", "#FFF4DE", "#EADFCB", "#EFE3CC", "", "#3A2618", "#A8321E"),
       ("#6E1F1C #1D4634 #1C3560 #542040", "", "#FFE6BC", "#1B1512", "#4A1D1C", "", "#FFEEDC", "#FFB48A"), rough=.055, zoom=1.6)
 icons("drawing-office", "Drawing Office", "Center lines, measured twice.", "Whoever owns three rulers.",
       "blueprint, plan, blue, lines, architect, technical", "plan", "ruled", "Square", 14, "Space Grotesk", ("rim", "#CFE4FF #7CA8E0", .8),
-      ("#1756B8 #1A5CC2", W, "#FFFFFF #CFE4FF", "#DCE6F4", "#1A5CC2", W, W, "#D6E8FF"),
+      ("#1756B8 #1A5CC2", W, "#FFFFFF #CFE4FF", "#DCE6F4", "#1654B2", W, W, "#D6E8FF"),
       ("#0A2A60 #0C2F6A", "#9CC0F0", "#E4F0FF #7FAEEA", "#050B18", "#0C2C64", "#7FA8E0", "#EAF3FF", "#9CC8FF"), thick=0)
 icons("type-case", "Type Case", "Cut into wood, red at the bottom.", "Whoever smells books before reading them.",
       "wood, carved, oak, natural, warm, letterpress", "cut", "wood", "Arch", 20, "Lora", ("plain", W),

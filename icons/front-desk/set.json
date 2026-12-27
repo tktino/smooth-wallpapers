@@ -1,0 +1,72 @@
+{
+  "id": "front-desk",
+  "name": "Front Desk",
+  "about": "A thin gold line on white stone.",
+  "tags": [
+    "marble",
+    "gold",
+    "thin",
+    "elegant",
+    "hotel",
+    "minimal"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Circle",
+  "corner": 20,
+  "font": "Lora",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "hair",
+      "colors": [
+        "#6E430A"
+      ]
+    },
+    "ink": "#1F1E22",
+    "accent": "#8E5A12",
+    "panel": "#EAE8E3",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 60,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "hair",
+      "colors": [
+        "#F2CE8A"
+      ]
+    },
+    "ink": "#F8F4EA",
+    "accent": "#EBC27C",
+    "panel": "#3D3835",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 60,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#EFEDE8",
+    "#F3F0EA",
+    "#E9E9EA",
+    "#6E430A"
+  ],
+  "mould": "07f19f42439f"
+}

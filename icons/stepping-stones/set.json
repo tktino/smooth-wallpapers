@@ -1,0 +1,72 @@
+{
+  "id": "stepping-stones",
+  "name": "Stepping Stones",
+  "about": "Pale stones in deep moss.",
+  "tags": [
+    "moss",
+    "green",
+    "garden",
+    "stone",
+    "nature",
+    "forest"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Clover",
+  "corner": 28,
+  "font": "Lora",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "raised",
+      "colors": [
+        "#F6F0E0"
+      ]
+    },
+    "ink": "#22301A",
+    "accent": "#7A3A0A",
+    "panel": "#E9EBDD",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "raised",
+      "colors": [
+        "#E6E0CC"
+      ]
+    },
+    "ink": "#F4FAE6",
+    "accent": "#C8E88A",
+    "panel": "#1A2C14",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#4E8A2E",
+    "#5E8E30",
+    "#3E7A3C",
+    "#F6F0E0"
+  ],
+  "mould": "dbf42dff5d5e"
+}

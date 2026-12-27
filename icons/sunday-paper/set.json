@@ -1,0 +1,74 @@
+{
+  "id": "sunday-paper",
+  "name": "Funny Pages",
+  "about": "Printed in dots, a little off the line.",
+  "tags": [
+    "comic",
+    "halftone",
+    "dots",
+    "print",
+    "retro",
+    "yellow"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Circle",
+  "corner": 12,
+  "font": "Space Grotesk",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "halftone",
+      "colors": [
+        "#17130F",
+        "#E8402E"
+      ]
+    },
+    "ink": "#17130F",
+    "accent": "#B8241A",
+    "panel": "#FFF6D8",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 36,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "halftone",
+      "colors": [
+        "#FFE85A",
+        "#F2487A"
+      ]
+    },
+    "ink": "#FFFFFF",
+    "accent": "#FFE85A",
+    "panel": "#1A2468",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 36,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#FFF3C8",
+    "#FFE0DC",
+    "#D9F0F8",
+    "#17130F"
+  ],
+  "mould": "afff9fab179e"
+}

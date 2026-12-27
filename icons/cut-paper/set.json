@@ -1,0 +1,76 @@
+{
+  "id": "cut-paper",
+  "name": "Cut Paper",
+  "about": "Three sheets, three pairs of scissors.",
+  "tags": [
+    "paper",
+    "layers",
+    "craft",
+    "orange",
+    "warm",
+    "cutout"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Flower",
+  "corner": 24,
+  "font": "Nunito",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "paper",
+      "colors": [
+        "#B02A12",
+        "#F9BE66",
+        "#2F8F8A"
+      ]
+    },
+    "ink": "#3B2417",
+    "accent": "#B23A1B",
+    "panel": "#FFF6E6",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "paper",
+      "colors": [
+        "#FFB48A",
+        "#A83C20",
+        "#5A2A48"
+      ]
+    },
+    "ink": "#FFF2E4",
+    "accent": "#FFAA7E",
+    "panel": "#2C2342",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#FFF3DE",
+    "#FFE6D0",
+    "#E9F2E6",
+    "#B02A12"
+  ],
+  "mould": "e5f648b2dcbd"
+}

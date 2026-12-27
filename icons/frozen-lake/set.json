@@ -1,0 +1,72 @@
+{
+  "id": "frozen-lake",
+  "name": "Frozen Lake",
+  "about": "Clear pieces on black ice.",
+  "tags": [
+    "ice",
+    "glass",
+    "winter",
+    "blue",
+    "cold",
+    "clear"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "shape": "Hexagon",
+  "corner": 28,
+  "font": "Inter",
+  "day": {
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "glass",
+      "colors": [
+        "#FFFFFF"
+      ]
+    },
+    "ink": "#12283A",
+    "accent": "#9A1E48",
+    "panel": "#C3DEEB",
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  },
+  "night": {
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "hand": "glass",
+      "colors": [
+        "#F2FCFF"
+      ]
+    },
+    "ink": "#F0FAFF",
+    "accent": "#9BE4FF",
+    "panel": "#25465B",
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  },
+  "colors": [
+    "#1E5A80",
+    "#245E84",
+    "#2C5A92",
+    "#FFFFFF"
+  ],
+  "mould": "6d966beff1e1"
+}
