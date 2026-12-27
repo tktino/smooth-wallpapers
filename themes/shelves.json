@@ -2,68 +2,32 @@
  {
   "id": "front",
   "name": "Start here",
-  "about": "Seven homes to fall for",
+  "about": "Six homes to fall for",
   "themes": [
    "cobalt-room",
    "emerald-lounge",
    "rose-marble",
    "lilac-squiggle",
    "quiet-arches",
-   "butter-check",
    "olive-linen"
   ]
  },
  {
   "id": "color",
   "name": "Loud and happy",
-  "about": "One strong color, or five",
+  "about": "One strong color",
   "themes": [
-   "sorbet-cutouts",
-   "sunset-steps",
-   "stripe-pop",
    "lilac-squiggle",
-   "butter-check",
-   "pool-house",
-   "cobalt-room",
-   "mint-terrazzo"
+   "cobalt-room"
   ]
  },
  {
   "id": "calm",
   "name": "Quiet",
-  "about": "Stone, paper, oak and cream",
+  "about": "Stone, linen and soft light",
   "themes": [
    "quiet-arches",
-   "paper-moon",
-   "cloud-chair",
-   "moss-and-concrete",
-   "shell-room",
    "olive-linen"
-  ]
- },
- {
-  "id": "evening",
-  "name": "After dark",
-  "about": "Velvet, brass and low light",
-  "themes": [
-   "emerald-lounge",
-   "oxblood",
-   "plum-theater",
-   "onyx-glow",
-   "burl-and-black",
-   "amber-glass"
-  ]
- },
- {
-  "id": "back-then",
-  "name": "Good old days",
-  "about": "The seventies and the eighties, made new",
-  "themes": [
-   "seventies-swirl",
-   "glass-block",
-   "liquid-chrome",
-   "ombre-drape",
-   "burl-and-black"
   ]
  },
  {

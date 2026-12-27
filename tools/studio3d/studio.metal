@@ -66,6 +66,13 @@ static Look shine(float3 c) { Look m; m.col = 0; m.glow = c; return m; }
 
 static float gem(float3 p, float3 c, float s) { float3 q = abs(p - c); return (q.x + q.y + q.z - s) * .5773; }
 static float squiggle(float3 p, float A, float k, float r) { float a = A * sin(p.y * k), sl = A * k * cos(p.y * k); return length(float2((p.x - a) / sqrt(1 + sl * sl), p.z)) - r; }
+// The same curve measured exactly, from -h to h, with round ends: no lumps at the bends and nothing cut flat.
+static float worm(float3 p, float A, float k, float r, float h) {
+    float far = box(p, float3(A, h, 0), 0) - r; if (far > .3) return far;
+    float t = 0, best = 1e9; for (int i = 0; i <= 16; i++) { float y = h * (i / 8.0 - 1); float d = length_squared(p - float3(A * sin(y * k), y, 0)); if (d < best) { best = d; t = y; } }
+    for (float s = h / 16; s > h / 5000; s *= .5) { for (int e = -1; e <= 1; e += 2) { float y = clamp(t + e * s, -h, h); float d = length_squared(p - float3(A * sin(y * k), y, 0)); if (d < best) { best = d; t = y; } } }
+    return sqrt(best) - r;
+}
 static float pleats(float3 p, float r0, float r1, float h, float n, float deep) { float t = atan2(p.z, p.x); float k = clamp((p.y + h) / (2 * h), 0.0, 1.0); float r = length(p.xz) - mix(r0, r1, k) - deep * cos(t * n); return max(abs(r) * .7 - .006, abs(p.y) - h); }
 static float3 terrazzo(float3 p, float3 base, float3 a, float3 b, float3 c) { float3 k = cells(p * 11), l = cells(p * 25 + 7); float3 z = base * (1 + .05 * fbm(p * 5)); if (l.x < .25 && l.z > .35) z = l.z > .7 ? b : a; if (k.x < .33 && k.z > .3) z = k.z > .77 ? c : (k.z > .53 ? b : a); return z; }
 

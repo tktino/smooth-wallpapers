@@ -53,7 +53,7 @@ room("rose-marble", hero=(0, 2.05, .7), tall=4.5, wide=2.8, sun=(-.60, .58, .55)
     { float s = .62; float x = p.x - s * round(p.x / s); ADD(box(float3(x, p.y - .47, p.z - .18), float3(s / 2 - .006, .43, .17), .012), 3) ADD(ringy((float3(x, p.y - .80, p.z - .375)).xzy, .0, .022), 11) }
     ADD(box(p - float3(0, .925, .2), float3(9, .022, .22), .008), 4)
     ADD(box(p - float3(.05, .55, 1.9), float3(.95, .55, .42), .012), 10)
-    ADD(cyl(p - float3(0, 1.25, 1.9), .20, .02, .008), 12) ADD(cyl(p - float3(0, 1.52, 1.9), .032, .28, .01), 12)
+    ADD(cyl(p - float3(0, 1.12, 1.9), .20, .02, .008), 12) ADD(cyl(p - float3(0, 1.46, 1.9), .032, .34, .01), 12)
     { float3 q = p - float3(0, 1.66, 1.9); float r = length(q.xz); float shell = abs(length(float3(q.x, q.y * 1.35, q.z)) - .52) - .012; ADD(max(shell, -q.y) , 12) }
     ADD(ball(p - float3(0, 1.70, 1.9), .12), 50)
     ADD(egg(p - float3(-.62, 1.24, 1.95), float3(.16, .15, .16)), 13) ADD(cyl(p - float3(-.62, 1.44, 1.95), .05, .09, .02), 13)
@@ -179,10 +179,10 @@ room("amber-glass", hero=(0, 2.05, 1.0), tall=4.5, wide=2.8, sun=(-.64, .56, .52
 
 room("lilac-squiggle", hero=(0, 2.08, .9), tall=4.6, wide=2.9, sun=(-.62, .58, .54), shape="""
     ADD(p.z, 1) ADD(p.y, 2)
-    { float3 q = p - float3(0, 1.02, .9); float y = clamp(q.y, -.86, .90); float3 s = float3(q.x, y, q.z); float d = squiggle(s, .34, 5.2, .155); d = max(d, abs(q.y) - .9) ; float2 e = float2(.34 * sin(.9 * 5.2), .9); d = min(d, length(q - float3(e, 0)) - .155); ADD(d * .8, 10) }
+    ADD(worm(p - float3(0, 1.02, .9), .34, 5.2, .155, .9), 10)
     ADD(cyl(p - float3(0, .06, .9), .56, .06, .03), 11) 
     ADD(egg(p - float3(-.68, .28, 1.75), float3(.32, .28, .32)), 12) ADD(ball(p - float3(.72, .17, 1.65), .17), 10)
-    { float3 q = p - float3(-1.75, .85, .9); ADD(max(squiggle(q, .16, 7.0, .08), abs(q.y) - .85) * .8, 12) } { float3 q = p - float3(1.75, .85, .9); ADD(max(squiggle(q, .16, 7.0, .08), abs(q.y) - .85) * .8, 13) }
+    ADD(worm(p - float3(-1.75, .85, .9), .16, 7.0, .08, .85), 12) ADD(worm(p - float3(1.75, .85, .9), .16, 7.0, .08, .85), 13)
     """, look="""
     if (id < 1.5) m = paint(p, lin(0xB49AE2)); else if (id < 2.5) { m = lacquer(lin(0xA88AD8), .14); } else if (id < 10.5) m = lacquer(lin(0xC4101E), .012); else if (id < 11.5) m = lacquer(lin(0xF6EAF0), .04); else if (id < 12.5) m = lacquer(lin(0xF7A8C4), .03); else m = lacquer(lin(0xF6EAF0), .03);
     """, lamp=[((-1.15, 1.9, 2.4), .22, (1.0, .66, .70)), ((1.4, .8, 2.3), .14, (.70, .60, 1.0))])

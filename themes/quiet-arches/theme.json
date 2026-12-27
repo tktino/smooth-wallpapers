@@ -1,0 +1,62 @@
+{
+  "id": "quiet-arches",
+  "name": "Quiet Arches",
+  "kind": "room",
+  "about": "Cut stone, one after the other, down to the light.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "wallpaper": "quiet-arches",
+  "shape": "Arch",
+  "font": "Lora",
+  "corner": 28,
+  "day": {
+    "ink": "#43301F",
+    "panel": "#F5EBDD",
+    "accent": "#9A5522",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp",
+      "day/plate-4.webp",
+      "day/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#42301F",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  },
+  "night": {
+    "ink": "#F8EBD8",
+    "panel": "#3A2B1E",
+    "accent": "#F2B676",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp",
+      "night/plate-4.webp",
+      "night/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FBEBD2",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  }
+}
