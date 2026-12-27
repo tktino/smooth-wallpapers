@@ -33,7 +33,7 @@ dress("rose-marble", "Rose Marble", "Veined stone, pink doors, and one red lamp.
 dress("emerald-lounge", "Emerald Lounge", "Green velvet, black lacquer, brass. Dinner is at nine.", "A lounge that dresses up: velvet, brass and black.", ["green", "emerald", "velvet", "brass", "lounge", "dark"], "Circle", "Lora", 28,
       ("#0B3A28", "#EDF2EA", "#8A5A10", "#FFF3D6", [vel("0E7A4C"), vel("0B6640"), lac("0A5A38")], BRASS, ("#C8923E", 1.4)),
       ("#F2EFDC", "#0C2A1E", "#F0BE66", "#FFE9B8", [vel("0A5836"), lac("0E1512"), vel("084A2E")], BRASS, ("#C8923E", 1.4)))
-dress("oxblood", "Oxblood", "Red over red, polished until it answers.", "Three spheres before a fluted wall, all of it in deep red.", ["red", "burgundy", "chrome", "gloss", "spheres"], "Circle", "Space Grotesk", 30,
+dress("oxblood", "Oxblood", "Red over red, polished until it answers.", "A red arch before a fluted red wall, and one pale ball.", ["red", "burgundy", "arch", "gloss"], "Circle", "Space Grotesk", 30,
       ("#4A070D", "#F9ECE8", "#A5121C", "#FFF1EC", [lac("8E101A", .02), lac("6E0F16", .02), lac("A5121C", .02)], None, None),
       ("#FFECE6", "#3E080D", "#FF9A8A", "#FFE3DA", [lac("6A0C14", .02), lac("4A0A10", .02), lac("7E0E18", .02)], None, None))
 dress("quiet-arches", "Quiet Arches", "Cut stone, one after the other, down to the light.", "Arches of travertine that lead to a small warm light.", ["travertine", "stone", "arch", "beige", "calm", "warm"], "Arch", "Lora", 28,
@@ -60,7 +60,7 @@ dress("sunset-steps", "Sunset Steps", "Walls the color of late afternoon, and a 
 dress("olive-linen", "Olive and Linen", "Pleats, reeded oak, and a green that stays calm.", "A pleated lamp on reeded wood, in a room of olive.", ["olive", "green", "lamp", "wood", "linen", "midcentury"], "Soft", "Lora", 24,
       ("#33340F", "#F5EFDD", "#96481A", "#FFF6E0", [lac("5E6128", .2), woo("7A4420", "9A5E30"), lac("A5531E", .1)], None, None),
       ("#F7EFD8", "#2E3014", "#EDB25E", "#FBEBCB", [lac("5B6122", .2), woo("3E2010", "6A3C1C"), lac("6E3412", .1)], None, None))
-dress("amber-glass", "Amber Glass", "Blown glass with a small fire inside.", "Glass balls stacked on a brass foot. At night they burn.", ["amber", "glass", "brown", "brass", "glow", "warm"], "Circle", "Lora", 32,
+dress("amber-glass", "Amber Glass", "Blown glass with a small fire inside.", "Amber glass stacked on a brass foot, with a light inside.", ["amber", "glass", "brown", "brass", "glow", "warm"], "Circle", "Lora", 32,
       ("#4A2209", "#FAEBD6", "#9C4A0C", "#FFF1D8", [lac("9A4E10", .01), lac("7E3A0A", .01), lac("8A4A1A", .01)], BRASS, ("#C8923E", 1.2)),
       ("#FDEBD0", "#38190A", "#FFB04E", "#FFE8C2", [lac("5E2A08", .01), lac("4A1E08", .01), lac("6E380C", .01)], BRASS, ("#C8923E", 1.2)))
 dress("lilac-squiggle", "Lilac Squiggle", "A straight line had enough.", "A glossy red squiggle in a lilac room.", ["lilac", "purple", "red", "squiggle", "gloss", "fun"], "Smooth", "Space Grotesk", 34,
@@ -75,10 +75,10 @@ dress("pool-house", "Pool House", "Pink walls, green water, nobody else around."
 dress("moss-and-concrete", "Moss and Concrete", "Hard edges, and something soft that moved in.", "A ring of concrete with moss in its lap.", ["concrete", "moss", "gray", "green", "raw", "nature"], "Soft", "Inter", 22,
       ("#23292A", "#ECEEEA", "#3F6A1C", "#22292A", [pla("C6C8C2"), pla("D6D7D1"), pla("B9C6A0")], None, None),
       ("#EEF0EA", "#262B2C", "#A9D05A", "#F1F3EC", [pla("3E4445"), pla("34502A"), pla("2E3334")], None, None))
-dress("paper-moon", "Paper Moon", "Folded paper, oak, and a light you can sleep beside.", "Three paper lanterns, one on the other, before a wall of oak.", ["paper", "lantern", "oak", "wood", "warm", "calm"], "Circle", "Nunito", 34,
+dress("paper-moon", "Paper Moon", "Folded paper, oak, and a light you can sleep beside.", "Three paper lanterns, one on the other, before slats of oak.", ["paper", "lantern", "oak", "wood", "warm", "calm"], "Circle", "Nunito", 34,
       ("#43301C", "#FAF1E0", "#96561C", "#3E2A18", [clo("F6ECD8"), woo("D2A878", "E2BE90"), clo("EFE0C4")], None, None),
       ("#FBEFD9", "#382616", "#FFC477", "#FFEFD2", [woo("4A2C16", "6E4626"), clo("5A3E24"), woo("38200E", "583618")], None, None))
-dress("cloud-chair", "Cloud Chair", "The softest seat in the house is already yours.", "A large soft chair, with one rust-red cushion.", ["cream", "boucle", "chair", "soft", "beige", "cozy"], "Smooth", "Nunito", 36,
+dress("cloud-chair", "Cloud Chair", "The softest seat in the house is already yours.", "A large soft chair, with a round orange cushion.", ["cream", "boucle", "chair", "soft", "beige", "cozy"], "Smooth", "Nunito", 36,
       ("#4A3426", "#F9F1E6", "#AE4220", "#4A2E20", [clo("F5EDE0"), clo("EADBC8"), vel("F0C4A8")], None, None),
       ("#FAF0E4", "#40302A", "#FFA47C", "#FFF1E4", [vel("8E3A1C"), clo("5E483C"), clo("4C3A32")], None, None))
 dress("burl-and-black", "Burl and Black", "Wood with a wild grain, and black that keeps it in line.", "A dome of brass on a black table, with burl behind it.", ["burl", "wood", "black", "brass", "office", "dark"], "Soft", "Inter", 20,

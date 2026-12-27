@@ -97,6 +97,20 @@ Mint Terrazzo	Terrazzo in Minze
 Terrazzo steps and a round apricot moon, in mint.	Stufen aus Terrazzo und ein runder Mond in Aprikose, ganz in Minze.
 Moss and Concrete	Moos und Beton
 A ring of concrete with moss in its lap.	Ein Ring aus Beton, mit Moos im Schoß.
+Paper Moon	Papiermond
+Three paper lanterns, one on the other, before slats of oak.	Drei Papierlaternen, eine auf der anderen, vor Leisten aus Eiche.
+Sunset Steps	Stufen im Abendrot
+Pink, orange and violet walls under an open sky.	Wände in Pink, Orange und Violett unter freiem Himmel.
+Amber Glass	Bernsteinglas
+Amber glass stacked on a brass foot, with a light inside.	Bernsteinfarbenes Glas, gestapelt auf einem Fuß aus Messing, mit einem Licht darin.
+Onyx Glow	Leuchtender Onyx
+A disc of honey onyx, lit from behind.	Eine Scheibe aus honigfarbenem Onyx, von hinten beleuchtet.
+Cloud Chair	Wolkensessel
+A large soft chair, with a round orange cushion.	Ein großer, weicher Sessel mit einem runden orangefarbenen Kissen.
+Burl and Black	Wurzelholz und Schwarz
+A dome of brass on a black table, with burl behind it.	Eine Kuppel aus Messing auf einem schwarzen Tisch, dahinter Wurzelholz.
+Oxblood	Ochsenblut
+A red arch before a fluted red wall, and one pale ball.	Ein roter Bogen vor einer geriffelten roten Wand und eine helle Kugel.
 Pocket Post	Die Taschenpost
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	Socks trägt die Post aus, Tiny kommt mit. Zwei Städtchen, ein Wald, und wieder nach Hause.
 The Gardener of Bits	Der Bit-Gärtner
@@ -716,6 +730,20 @@ Mint Terrazzo	Terrazzo menthe
 Terrazzo steps and a round apricot moon, in mint.	Des marches en terrazzo et une lune ronde couleur abricot, dans un décor menthe.
 Moss and Concrete	Mousse et béton
 A ring of concrete with moss in its lap.	Un anneau de béton, avec de la mousse au creux des bras.
+Paper Moon	Lune de papier
+Three paper lanterns, one on the other, before slats of oak.	Trois lanternes de papier, l’une sur l’autre, devant des lattes de chêne.
+Sunset Steps	Marches au couchant
+Pink, orange and violet walls under an open sky.	Des murs roses, orange et violets à ciel ouvert.
+Amber Glass	Verre ambré
+Amber glass stacked on a brass foot, with a light inside.	Du verre ambré empilé sur un pied de laiton, avec une lumière à l’intérieur.
+Onyx Glow	Onyx lumineux
+A disc of honey onyx, lit from behind.	Un disque d’onyx miel, éclairé par derrière.
+Cloud Chair	Fauteuil nuage
+A large soft chair, with a round orange cushion.	Un grand fauteuil moelleux, avec un coussin rond orange.
+Burl and Black	Loupe et noir
+A dome of brass on a black table, with burl behind it.	Un dôme de laiton sur une table noire, devant un mur en loupe de bois.
+Oxblood	Sang-de-bœuf
+A red arch before a fluted red wall, and one pale ball.	Une arche rouge devant un mur rouge cannelé, et une boule claire.
 Pocket Post	La poste de poche
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	Socks porte le courrier, Tiny l’accompagne. Deux bourgs, une forêt, et retour à la maison.
 The Gardener of Bits	Le jardinier des bits
@@ -1342,6 +1370,20 @@ Mint Terrazzo	Terrazo menta
 Terrazzo steps and a round apricot moon, in mint.	Escalones de terrazo y una luna redonda de color albaricoque, todo en menta.
 Moss and Concrete	Musgo y hormigón
 A ring of concrete with moss in its lap.	Un anillo de hormigón con musgo en el regazo.
+Paper Moon	Luna de papel
+Three paper lanterns, one on the other, before slats of oak.	Tres farolillos de papel, uno sobre otro, ante unos listones de roble.
+Sunset Steps	Escalones al atardecer
+Pink, orange and violet walls under an open sky.	Paredes rosas, naranjas y violetas a cielo abierto.
+Amber Glass	Vidrio ámbar
+Amber glass stacked on a brass foot, with a light inside.	Vidrio ámbar apilado sobre un pie de latón, con una luz dentro.
+Onyx Glow	Ónix luminoso
+A disc of honey onyx, lit from behind.	Un disco de ónix color miel, iluminado por detrás.
+Cloud Chair	Sillón nube
+A large soft chair, with a round orange cushion.	Un sillón grande y mullido, con un cojín redondo naranja.
+Burl and Black	Raíz y negro
+A dome of brass on a black table, with burl behind it.	Una cúpula de latón sobre una mesa negra, con madera de raíz detrás.
+Oxblood	Sangre de toro
+A red arch before a fluted red wall, and one pale ball.	Un arco rojo ante una pared roja acanalada, y una bola clara.
 Pocket Post	Correo de bolsillo
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	Socks lleva el correo y Tiny lo acompaña. Dos pueblos, un bosque y de vuelta a casa.
 The Gardener of Bits	El jardinero de bits
@@ -1972,6 +2014,20 @@ Mint Terrazzo	ミント色のテラゾー
 Terrazzo steps and a round apricot moon, in mint.	テラゾーの段と、あんず色の丸い月。ミント色の部屋です。
 Moss and Concrete	苔とコンクリート
 A ring of concrete with moss in its lap.	コンクリートの輪が、ひざに苔をのせています。
+Paper Moon	紙の月
+Three paper lanterns, one on the other, before slats of oak.	オークの格子の前に、紙の灯りが三つ重なっています。
+Sunset Steps	夕焼けの階段
+Pink, orange and violet walls under an open sky.	広い空の下の、ピンクとオレンジと紫の壁。
+Amber Glass	琥珀色のガラス
+Amber glass stacked on a brass foot, with a light inside.	真鍮の台に重ねた琥珀色のガラス。中に明かりがあります。
+Onyx Glow	光るオニキス
+A disc of honey onyx, lit from behind.	後ろから照らされた、蜂蜜色のオニキスの円盤。
+Cloud Chair	雲の椅子
+A large soft chair, with a round orange cushion.	大きくてやわらかな椅子と、丸いオレンジ色のクッション。
+Burl and Black	バールウッドと黒
+A dome of brass on a black table, with burl behind it.	黒いテーブルの上の真鍮のドーム。後ろはバールウッドの壁。
+Oxblood	オックスブラッド
+A red arch before a fluted red wall, and one pale ball.	縦溝のある赤い壁の前の赤いアーチと、淡い色の玉がひとつ。
 Pocket Post	ポケット郵便
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	ソックスが配達、タイニーはお供。ふたつの町とひとつの森をめぐって、おうちへ。
 The Gardener of Bits	ビットの庭師
@@ -2619,6 +2675,20 @@ Mint Terrazzo	민트빛 테라초
 Terrazzo steps and a round apricot moon, in mint.	테라초 계단과 살구색 둥근 달. 온통 민트빛입니다.
 Moss and Concrete	이끼와 콘크리트
 A ring of concrete with moss in its lap.	무릎에 이끼를 앉힌 콘크리트 고리.
+Paper Moon	종이 달
+Three paper lanterns, one on the other, before slats of oak.	참나무 살 앞에 층층이 쌓인 종이 등 세 개.
+Sunset Steps	노을 계단
+Pink, orange and violet walls under an open sky.	탁 트인 하늘 아래 분홍, 주황, 보라색 벽.
+Amber Glass	호박색 유리
+Amber glass stacked on a brass foot, with a light inside.	황동 받침 위에 쌓은 호박색 유리, 그 안의 불빛.
+Onyx Glow	빛나는 오닉스
+A disc of honey onyx, lit from behind.	뒤에서 비춘 꿀빛 오닉스 원판.
+Cloud Chair	구름 의자
+A large soft chair, with a round orange cushion.	크고 푹신한 의자와 둥근 주황색 쿠션.
+Burl and Black	벌우드와 검정
+A dome of brass on a black table, with burl behind it.	검은 탁자 위의 황동 돔, 그 뒤의 벌우드 벽.
+Oxblood	옥스블러드
+A red arch before a fluted red wall, and one pale ball.	세로 홈이 있는 붉은 벽 앞의 붉은 아치와 옅은 색 공 하나.
 Pocket Post	주머니 우체국
 Socks brings the mail, Tiny comes along. Two towns, one forest, and home again.	삭스는 배달하고, 타이니는 따라가요. 마을 둘, 숲 하나를 지나 다시 집으로.
 The Gardener of Bits	비트 정원사
