@@ -146,7 +146,8 @@ def grid(o, part, jobs, wide, px, gap, d):
 FIRST = "phone messages mail camera photos maps calendar clock music weather files settings store notes games health".split()
 SHEETS = {"drawn": ["drawn", "drawn-night", "drawn-color", "drawn-gold"], "enamel": ["enamel"], "cut-paper": ["cut-paper"],
           "little-town": ["little-town"], "watercolor": ["watercolor"],
-          "white-thread": ["white-thread"]}
+          "white-thread": ["white-thread"],
+          "tile-street": ["tile-street"]}
 
 
 def pictures(sets, d, again):

@@ -367,7 +367,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Nine sets, 60 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Ten sets, 60 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -392,6 +392,10 @@ Nine sets, 60 icons in each. Every app is a thing of its own, not a sign on a pl
 **White Thread**: indigo and linen patches with diamonds stitched in white cotton.
 
 <img src="docs/icons/white-thread.webp" width="760" alt="60 icons sewn from indigo and linen">
+
+**Tile Street**: cobalt, yellow and green under a clear glaze, each cut out like a tile.
+
+<img src="docs/icons/tile-street.webp" width="760" alt="60 icons painted on white glaze">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

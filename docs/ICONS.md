@@ -15,6 +15,7 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | A Little Town | A building for each app, seen from above | `icons/little-town/` |
 | Watercolor | Washes and an ink line on paper | `icons/watercolor/` |
 | White Thread | Patches of indigo and linen with stitches of cotton | `icons/white-thread/` |
+| Tile Street | Cobalt, yellow and green on white glaze | `icons/tile-street/` |
 
 ## The 60 jobs
 
@@ -45,6 +46,10 @@ Every set has all of them: phone, messages, mail, camera, photos, maps, calendar
 **Written down, not checked:** in Cut Paper the thing in the middle is also meant to stand out from the paper around it. On 15 of 60 less than 60 percent of its outline reaches 3 to 1: calm and maps 22, notes 31, calendar 38, car 44, photos 46, music 47, gifts and weather 49, flights 54, contacts, sleep and wallet 55, flashlight 56, people 59. The shadow under each sheet helps them. All of this is measured on plain grounds, not on a busy wallpaper.
 
 **A Little Town and Watercolor on busy wallpapers:** all 60 were tried at 48 dp on White Thread, Tile Street, Cooling Fields, Hover Race and Pocket Post, by day and at night, each in more than 50 places. In the middle place Watercolor has 75 percent of its outline or more at 3 to 1, on all ten pictures. A Little Town has less: half to seven eighths for the middle icon, and the least is Maps with 43 on Pocket Post at night. It has one thin dark edge, and what is inside has to carry the rest. By eye all could be told apart.
+
+**White Thread and Tile Street on busy wallpapers:** tried the same way, on the same ten pictures. In the middle place every icon of White Thread has 70 percent of its outline or more, and every icon of Tile Street 66 or more. The least of all places is lower: 54 for White Thread, the radio on Pocket Post at night, and 38 for Tile Street, the weather on Hover Race by day.
+
+**What is old and what is ours:** the stitches of White Thread go over 1, 3 or 5 threads, as in kogin. The linen, the blue thread, the seams and the cord around the edge are our own. Tile Street has the metal colors of glazed tiles, on shapes that are our own. The two themes name the sources.
 
 ## Cozy Magic, the pixel set
 
