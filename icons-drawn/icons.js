@@ -39,7 +39,7 @@ const ICONS = {
   Notes: [['#FFE066', '#FFC021'], ['#E8930C', '#C97408'], ['#FF6A5A', '#E63B4A'],
     R('b', 14, 14, 78, 88, 12) + U(P('a', 'M20 8h68c7 0 12 5 12 12v48L74 94H20c-7 0-12-5-12-12V20C8 13 13 8 20 8z')) + P('w', 'M100 68H84c-6 0-10 4-10 10v16z') + L('b', 'M24 30h52M24 46h38M24 62h26', 6) + `<g transform="rotate(38 78 52)">${U(R('c', 71, 6, 15, 64, 3) + P('w', 'M71 70h15l-7.500 17z') + R('d', 71, 10, 15, 7, 0)) + P('d', 'M76 81h5l-2.500 6z')}</g>`],
   Calculator: [['#4A5578', '#2C3452'], ['#9BF2C4', '#4FD69A'], ['#FF9A3D', '#F4661B'],
-    U(R('a', 12, 4, 84, 100, 18)) + R('b', 22, 15, 64, 23, 7) + R('d', 62, 22, 16, 9, 3) + [[22, 47], [45, 47], [22, 66], [45, 66], [22, 85], [45, 85]].map(([x, y]) => U(R('w', x, y - 1, 18, 14, 5))).join('') + U(R('c', 68, 46, 18, 14, 5) + R('c', 68, 65, 18, 33, 5))],
+    U(R('a', 10, 3, 88, 102, 18)) + R('b', 20, 13, 68, 22, 7) + R('d', 60, 19, 20, 10, 3) + [[20, 42], [44, 42], [20, 63], [44, 63], [20, 84], [44, 84]].map(([x, y]) => U(R('w', x, y, 20, 16, 5))).join('') + U(R('c', 68, 42, 20, 16, 5) + R('c', 68, 63, 20, 37, 5))],
   Games: [['#9A6BFF', '#5A2BE0'], ['#3B1A9E', '#28107A'], ['#FFD84D', '#FF9E2C'],
     R('b', 22, 20, 18, 14, 6) + R('b', 68, 20, 18, 14, 6) + U(P('a', 'M30 27h48c13 0 20 9 22 22l5 30c2 16-15 21-24 9l-8-11H35l-8 11C18 100 1 95 3 79l5-30c2-13 9-22 22-22z')) + U(P('w', 'M27 40h9v9h9v9h-9v9h-9v-9h-9v-9h9z')) + U(C('c', 78, 43, 7) + C('e', 90, 55, 7) + C('g', 66, 55, 7) + C('w', 78, 67, 7))],
   Health: [['#FF6B81', '#E5214E'], ['#A80F45', '#84083B'], ['#FFD0D8', '#FF9FB2'],
@@ -47,16 +47,38 @@ const ICONS = {
   Contacts: [['#38C6F4', '#1C7FE0'], ['#134E9E', '#0D3676'], ['#FFC79A', '#F7A26B'],
     R('e', 86, 22, 16, 18, 5) + R('c', 86, 45, 16, 18, 5) + R('g', 86, 68, 16, 18, 5) + U(R('a', 8, 6, 86, 96, 16)) + P('b', 'M24 6h4v96h-4C15 102 8 95 8 86V22C8 13 15 6 24 6z') + U(C('w', 61, 42, 15)) + U(P('w', 'M35 84c0-15 11-23 26-23s26 8 26 23c0 3-2 5-5 5H40c-3 0-5-2-5-5z'))]
 };
+const PLATE = { Notes: ['#FFB52B', '#EE7F0B'], Files: ['#FFA928', '#EC7410'], Calculator: ['#55628A', '#252C48'], Flights: ['#3E8BFF', '#1E54DE'], Drawing: ['#FF8A4C', '#E2502A'], Coffee: ['#2EBF91', '#128A6B'], Passwords: ['#FFA928', '#E8730C'], Flashlight: ['#FFA928', '#E8730C'], Radio: ['#D98A45', '#A9571F'], Sleep: ['#5B6BE0', '#2B2F92'] };   // tiles that need more depth than the drawing
+// Where white is the main thing and not a detail, the glossy look needs other parts: p the tile, W white, h half of it
+const LIGHTBLUE = ['#D4EBFF', '#9CCBFF'], GLOSS = {
+  Weather: (p, W, h) => ({ w: W, a: LIGHTBLUE, b: h }), Photos: (p, W, h) => ({ w: W, a: LIGHTBLUE, b: h, d: p, g: p }),
+Mail: (p, W, h) => ({ w: h, s: p }), Calendar: (p, W, h) => ({ w: W, a: h, s: p, d: W, e: p, c: p }), Fitness: (p, W, h) => ({ s: h, w: p, d: h }), Shopping: (p, W, h) => ({ d: W }), Car: (p, W, h) => ({ d: h }), Security: (p, W, h) => ({ b: W, a: p, w: W }), Plants: (p, W, h) => ({ a: W, b: h }), Coffee: (p, W, h) => ({ c: p, b: h, s: h }), Recipes: (p, W, h) => ({ w: h, b: W, a: W }), Drawing: (p, W, h) => ({ e: p, g: p, b2: p, c: p, b: ['#FFE9A8', '#FFD25A'] }), Scanner: (p, W, h) => ({ w: h, s: p }), Calm: (p, W, h) => ({ c: W, b: h, a: W, w: p }),
+  Sleep: (p, W, h) => ({ b: ['#FFFFFF24', '#FFFFFF14'], a: ['#FFE48A', '#FFC94A'], w: W }), Sports: (p, W, h) => ({ b: p, w: p }), Tasks: (p, W, h) => ({ a: W, w: W, s: p, c: p, b: W }), Compass: (p, W, h) => ({ b: W, w: h, a: p, d: p }),
+  Bank: (p, W, h) => ({ w: h, c: p }), News: (p, W, h) => ({ w: W, a: p, s: p, b: h }), Flights: (p, W, h) => ({ b: ['#FFFFFF30', '#FFFFFF20'] }) };
+// ---- Contrast by measure
+const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)), hex = v => '#' + v.map(x => Math.round(Math.max(0, Math.min(255, x))).toString(16).padStart(2, '0')).join('');
+const lum = h => rgb(h).map(x => (x /= 255) <= .04045 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4).reduce((s, x, i) => s + x * [.2126, .7152, .0722][i], 0), ratio = (a, b) => { a = lum(a); b = lum(b); return (Math.max(a, b) + .05) / (Math.min(a, b) + .05) };
+const mix = (h, to, k) => hex(rgb(h).map((x, i) => x + (rgb(to)[i] - x) * k)), until = (h, to, ok) => { let k = 0; while (k < .9 && !ok(mix(h, to, k))) k += .02; return mix(h, to, k) };
+// Brighter, but it keeps its color: with white mixed in, navy turns to gray
+const brighter = h => { let [r, g, b] = rgb(h).map(x => x / 255), M = Math.max(r, g, b), m = Math.min(r, g, b), l = (M + m) / 2, d = M - m, s = d ? d / (1 - Math.abs(2 * l - 1)) : 0, H = !d ? 0 : M == r ? ((g - b) / d + 6) % 6 : M == g ? (b - r) / d + 2 : (r - g) / d + 4, out = h;
+  while (ratio(out, '#22263A') < 3 && l < .95) { l += .01; const c = (1 - Math.abs(2 * l - 1)) * s, x = c * (1 - Math.abs(H % 2 - 1)), q = l - c / 2; out = hex([[c, x, 0], [x, c, 0], [0, c, x], [0, x, c], [x, 0, c], [c, 0, x]][Math.floor(H) % 6].map(v => (v + q) * 255)) } return out };
+const NIGHT = ['#2C3047', '#171A2A'], onNight = h => h.length > 7 ? h : brighter(h), forWhite = (h, least = 3.5) => until(h, '#1A0820', x => ratio(x, '#FFFFFF') >= least);
 let nr = 0;
 const SQ = 'M54 2C94 2 106 14 106 54S94 106 54 106 2 94 2 54 14 2 54 2Z';
-function icon(name, look, tone) {
+const DEEP = ['Flashlight', 'Plants', 'Phone', 'Notes', 'Passwords', 'Files'];   // much half white or yellow on them
+const tile = n => (PLATE[n] || ICONS[n]?.[0]).map(h => forWhite(h, DEEP.includes(n) ? 4.5 : 3.5));
+// In one color, an accent on white has to be the deep one
+const DEEPER = ['Calendar', 'Tasks', 'Podcasts', 'Compass', 'Meetings', 'Coffee'];
+// The rim of a drawing without a tile: dark, or light on a dark wallpaper. So it is seen everywhere.
+const rim = (k, dark) => `<filter id="${k}r" x="-20%" y="-20%" width="140%" height="140%"><feMorphology in="SourceAlpha" operator="dilate" radius="1.1" result="o"/><feGaussianBlur in="o" stdDeviation=".35" result="s"/><feFlood flood-color="${dark ? '#DDE4F5' : '#14182E'}" flood-opacity="${dark ? .8 : .85}"/><feComposite in2="s" operator="in"/><feComposite in="SourceGraphic"/></filter>`;
+function icon(name, look, tone, bare, dark) {
   const [a, b, c, art] = ICONS[name], k = 'i' + nr++;
-  let col = { a, b, c, w: ['#FFFFFF', '#E6ECF7'], d: ['#2A2F4A', '#151930'], s: ['#C9D2E4', '#B4BFD6'], e: ['#FF6B7A', '#EA3557'], g: ['#5FE39A', '#1FB573'] }, plate = '', scale = '';
-  if (look == 'night') { plate = `<path d="${SQ}" fill="url(#${k}p)"/><g clip-path="url(#${k}q)"><g opacity=".10" transform="translate(54 54) scale(1.25) translate(-54 -54)" data-x="">${art.replace(/@\w/g, '#fff').replace(/<defs>.*?<\/defs>/g, '').replace(/clip-path="url\(#pl\)"/g, '').replace(/class="up"/g, '')}</g></g><path d="${SQ}" fill="none" stroke="#fff" stroke-opacity=".10" stroke-width="1.5"/>`; scale = 'translate(54 54) scale(.66) translate(-54 -54)' }
-  if (look == 'gloss') { const m = name == 'Notes' || name == 'Files' ? b : a; col = { a: ['#FFFFFF', '#F2F5FF'], b: [m[0] + 'AA', '#ffffff99'], c: ['#FFFFFF', '#FFFFFF'], w: [a[0], a[1]], d: [b[1], b[1]], s: [a[0], a[1]], e: ['#fff', '#fff'], g: ['#fff', '#fff'] }; col.b = ['#FFFFFFB0', '#FFFFFF80']; col.c = ['#FFE9A8', '#FFD25A']; if (name == 'Weather' || name == 'Photos') { col.w = ['#FFFFFF', '#F2F5FF']; col.a = ['#D4EBFF', '#9CCBFF']; col.b = ['#FFFFFF90', '#FFFFFF70']; col.d = [a[1], a[1]]; col.g = [a[0], a[1]] } plate = `<path d="${SQ}" fill="url(#${k}p)"/><path d="${SQ}" fill="url(#shine)"/>`; scale = 'translate(54 54) scale(.66) translate(-54 -54)' }
-  if (look == 'tone') { const t = tone; col = { a: [t[1], t[2]], b: [t[3], t[3]], c: [t[0], t[0]], w: [t[0], t[0]], d: [t[4], t[4]], s: [t[2], t[2]], e: [t[1], t[1]], g: [t[2], t[2]] } }
-  const p = look == 'night' ? ['#2C3047', '#171A2A'] : [a[0], a[1]];
+  let col = { a, b, c, w: ['#FFFFFF', '#E6ECF7'], d: ['#2A2F4A', '#151930'], s: ['#C9D2E4', '#B4BFD6'], e: ['#FF6B7A', '#EA3557'], g: ['#5FE39A', '#1FB573'], f: ['#BDE6FF', '#6FAEE8'], b2: ['#FFD15C', '#FFA52B'], c2: ['#FFE1A8', '#FFC76B'] }, plate = '', scale = '';
+  if (look == 'night') { plate = `<path d="${SQ}" fill="url(#${k}p)"/><path d="${SQ}" fill="none" stroke="#fff" stroke-opacity=".10" stroke-width="1.5"/>`; scale = 'translate(54 54) scale(.66) translate(-54 -54)' }
+  if (look == 'gloss') {  col = { a: ['#FFFFFF', '#F2F5FF'], c: ['#FFFFFF', '#FFFFFF'], w: tile(name), d: [b[1], b[1]], s: tile(name), e: ['#fff', '#fff'], g: ['#fff', '#fff'], f: tile(name), b2: ['#FFE9A8', '#FFD25A'], c2: tile(name) }; col.b = ['#FFFFFFDC', '#FFFFFFC4']; col.c = ['#FFE9A8', '#FFD25A']; Object.assign(col, (GLOSS[name] || (() => ({})))(tile(name), ['#FFFFFF', '#F2F5FF'], ['#FFFFFFE4', '#FFFFFFD0'])); plate = `<path d="${SQ}" fill="url(#${k}p)"/><path d="${SQ}" fill="url(#shine)"/>`; scale = 'translate(54 54) scale(.66) translate(-54 -54)' }
+  if (look == 'tone') { const t = tone; col = { a: [t[1], t[2]], b: [t[3], t[3]], c: [t[0], t[0]], w: [t[0], t[0]], d: [t[4], t[4]], s: [t[2], t[2]], e: [t[1], t[1]], g: [t[2], t[2]], f: [t[0], t[0]], b2: [t[3], t[3]], c2: [t[1], t[1]] }; col.d = [t[5] || t[4], t[5] || t[4]]; if (DEEPER.includes(name)) col.c = [t[5] || t[3], t[5] || t[3]] }
+  if (look == 'night') { col.d = ['#8E9ABF', '#66729A']; for (const r in col) col[r] = col[r].map(onNight) }
+  const p = look == 'night' ? NIGHT : tile(name);
   const g = (id, [x, y]) => `<linearGradient id="${k}${id}" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="${x}"/><stop offset="1" stop-color="${y}"/></linearGradient>`;
-  const body = art.replace(/@(\w)/g, (_, r) => `url(#${k}${r})`).replace(/pl(?=["')])/g, k + 'pl');
-  return `<svg viewBox="-4 -4 116 118" class="${look}" style="--glow:${a[1]}"><defs>${Object.entries(col).map(([r, v]) => g(r, v)).join('')}${g('p', p)}<clipPath id="${k}q"><path d="${SQ}"/></clipPath><linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".30"/><stop offset=".5" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".10"/></linearGradient></defs>${plate}<g transform="${scale}">${body}</g></svg>`
+  const body = art.replace(/@(\w\d?)/g, (_, r) => `url(#${k}${r})`).replace(/pl(?=["')])/g, k + 'pl');
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 116 118" class="${look}" style="--glow:${a[1]}"><defs>${Object.entries(col).map(([r, v]) => g(r, v)).join('')}${g('p', p)}${rim(k, dark)}<clipPath id="${k}q"><path d="${SQ}"/></clipPath><linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".07"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".10"/></linearGradient></defs>${bare ? '' : plate}<g transform="${scale}"><g ${look == 'loose' || look == 'tone' ? `filter="url(#${k}r)"` : ''}>${body}</g></g></svg>`
 }

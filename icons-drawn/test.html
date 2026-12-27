@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><style>*{box-sizing:border-box}body{margin:0;font:500 12px Inter,system-ui;background:#EEF1F7}svg{overflow:visible}
+.up{filter:drop-shadow(0 2.5px 2.5px rgba(16,18,48,.30))}
+.loose,.tone{filter:drop-shadow(0 0 .7px rgba(8,10,30,.75)) drop-shadow(0 0 1px rgba(255,255,255,.55)) drop-shadow(0 2px 3px rgba(8,10,30,.35))}.night,.gloss,.brand{filter:drop-shadow(0 3px 5px rgba(0,0,0,.30))}
+.big{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;padding:26px 40px}.big div{text-align:center}.big svg{width:150px;display:block;margin:auto}
+.row{display:grid;grid-template-columns:repeat(10,48px);gap:12px 17px;padding:16px 20px;background-size:cover;background-position:50% 60%}.row svg{width:48px;height:49px}
+.cols{display:grid;grid-template-columns:1fr 1fr}</style><div id="o"></div><script src="icons.js"></script><script src="icons2.js"></script><script>
+const q=new URLSearchParams(location.search),A=+q.get('a')||0,Z=+q.get('z')||99,N=Object.keys(ICONS).slice(A,Z),T=['#FFF3D6','#F3CC7A','#C98F35','#8A5A26','#0B2A20','#5C3714'],TD=['#FFF7E4','#F6D48A','#D9A048','#BC8238','#0B2A20','#A06A2A'];
+const row=(b,l,T1)=>`<div class="row" style="background:${b};background-size:cover;background-position:50% 60%">${N.map(n=>icon(n,l,T1||T)).join('')}</div>`;
+o.innerHTML=`<div class="big">${N.map(n=>`<div>${icon(n,'loose')}${n}</div>`).join('')}</div><div class="cols">`+row('#F7F7F5','loose')+row('#0B0D16','loose')+row('url(busy.webp)','loose')+row('url(c.webp)','loose')+row('url(d.webp)','night')+row('url(a.webp)','gloss')+row('url(b.webp)','tone',TD)+row('#F2E6D8','tone')+`</div>`</script>

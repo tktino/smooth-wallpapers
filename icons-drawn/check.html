@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><pre id="out">wait</pre><script src="icons.js"></script><script src="icons2.js"></script><script>
+// How much of the outline of a drawing stands out 3 to 1 from what lies beside it. Shadow and rim are not counted.
+const S=192,cv=document.createElement('canvas');cv.width=cv.height=S;const x=cv.getContext('2d',{willReadFrequently:true});
+const px=async s=>{const i=new Image();i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s.replace('<svg ','<svg width="192" height="192" '));await i.decode();x.clearRect(0,0,S,S);x.drawImage(i,0,0,S,S);return x.getImageData(0,0,S,S).data};
+const Y=(d,k)=>{const f=v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4;return .2126*f(d[k])+.7152*f(d[k+1])+.0722*f(d[k+2])},q=(a,b)=>(Math.max(a,b)+.05)/(Math.min(a,b)+.05);
+const T=['#FFF3D6','#F3CC7A','#C98F35','#8A5A26','#0B2A20','#5C3714'],TD=['#FFF7E4','#F6D48A','#D9A048','#BC8238','#0B2A20','#A06A2A'];
+const share=(m,d,bg)=>{let n=0,ok=0;for(let j=6;j<S-6;j++)for(let i=6;i<S-6;i++){const k=(j*S+i)*4;if(m[k+3]<110)continue;for(const [a,b] of [[1,0],[-1,0],[0,1],[0,-1]]){const o=((j+b*3)*S+i+a*3)*4;if(m[o+3]<20){const B=bg??Y(d,o);n++;let g=0;for(let z=0;z<4;z++){const e=((j-b*z)*S+i-a*z)*4;if(m[e+3]>200)g=Math.max(g,q(Y(d,e),B))}if(g>=3)ok++;break}}}return Math.round(100*ok/n)};
+(async()=>{const o=[];for(const n of Object.keys(ICONS)){const r=[n];for(const l of ['night','gloss']){const m=await px(icon(n,l,T,true)),d=await px(icon(n,l,T));r.push(share(m,d))}
+for(const b of [.93,.004,.18]){const m=await px(icon(n,'loose',T,true,b<.05));r.push(share(m,m,b))}for(const [p,b] of [[TD,.02],[T,.81]]){const m=await px(icon(n,'tone',p,true,b<.05));r.push(share(m,m,b))}o.push(r.join('\t'))}out.textContent='START\n'+o.join('\n')+'\nEND'})()</script>
