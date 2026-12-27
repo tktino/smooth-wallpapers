@@ -6,6 +6,15 @@ from drawing import trace, shape
 PX, OVER = 432, 2
 N = PX * OVER; PER = N / 108; SOFT = 1 / PER
 X, Y = [a.astype(F) for a in np.meshgrid((np.arange(N) + .5) / PER, (np.arange(N) + .5) / PER)]
+def plain(q, tol=.03):
+    """Fewer points, but every corner stays."""
+    keep = np.zeros(len(q), bool); keep[[0, -1]] = True; todo = [(0, len(q) - 1)]
+    while todo:
+        i, j = todo.pop()
+        if j - i < 2: continue
+        v = q[j] - q[i]; l = np.hypot(*v); p = q[i + 1:j] - q[i]; d = np.abs(p[:, 0] * v[1] - p[:, 1] * v[0]) / l if l > 1e-6 else np.hypot(*p.T); k = int(d.argmax())
+        if d[k] > tol: keep[i + 1 + k] = True; todo += [(i, i + 1 + k), (i + 1 + k, j)]
+    return q[keep]
 class Form:
     """d: distance to the edge in units, negative inside. a: how far along the edge."""
     def __init__(s, path=None, line=None, w=0, grow=0, **o):
@@ -14,7 +23,7 @@ class Form:
         for p, c in l:
             q = np.vstack([p, p[:1]]) if c or not line else p
             q = q[np.r_[True, np.hypot(*np.diff(q, axis=0).T) > 1e-6]]
-            m = max(1, math.ceil(len(q) / 90)); q = q if m == 1 else np.vstack([q[::m], q[-1:]])
+            q = plain(q)
             d, a = stroke(X, Y, [tuple(v) for v in q]); near = d < s.d; s.d = np.where(near, d, s.d); s.a = np.where(near, a + off, s.a); off += 50
         if line: s.d = s.d - w / 2
         else:

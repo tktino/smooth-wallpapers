@@ -7,6 +7,11 @@ if __name__ == "__main__":
     m = sys.argv[1]; J = sys.argv[2:] or list(importlib.import_module(m).ALL)
     with ProcessPoolExecutor(5, max_tasks_per_child=None) if sys.version_info > (3, 11) else ProcessPoolExecutor(5) as e:
         for k, c in e.map(one, [(m, j) for j in J]): print(k, sorted(c))
-    g = Image.new("RGB", (4 * 450, 2 * 450), {"thread": (52, 84, 142), "glaze": (232, 228, 214)}[m])
-    for i, k in enumerate(importlib.import_module(m).ALL): z = Image.open(f"{m}/{k}.webp"); g.paste(z, (i % 4 * 450 + 9, i // 4 * 450 + 9), z)
-    g.save(f"{m}-look.png")
+    import glob
+    K = "phone messages mail camera photos maps calendar clock music video browser files weather settings store notes calculator games health contacts wallet bank shopping food flights car train fitness news books recorder podcasts radio tv translate school drawing recipes coffee tickets flashlight compass scanner passwords security assistant search downloads cloud home people pets plants sleep calm sports work gifts tasks meetings".split()
+    for p in range(3):
+        g = Image.new("RGB", (5 * 380, 4 * 380), {"cloth": (52, 84, 142), "glaze": (214, 212, 204)}[m])
+        for i, k in enumerate(K[p * 20:p * 20 + 20]):
+            f = pathlib.Path(m) / f"{k}.webp"
+            if f.exists(): z = Image.open(f).resize((370, 370), Image.LANCZOS); g.paste(z, (i % 5 * 380 + 5, i // 5 * 380 + 5), z)
+        g.save(f"{m}-{p}.png")
