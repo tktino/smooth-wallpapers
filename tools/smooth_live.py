@@ -131,10 +131,12 @@ class Live:
                 much[n["cell"]] = much.get(n["cell"], 0) + sum(c in n["colors"] for r in n["rows"] for c in r)
         return min((c for c, k in much.items() if k * 20 >= sum(much.values()) and k), default=None)
 
+    whole = False                                                # True for weather looks: they have no border to spare, so nothing may be left bare
+
     def size(self, side):
         """Screen pixels for one dot where the shorter side has `side` of them: rather a little nearer than wider than the picture was painted. 0: too small to be seen as dots."""
         k = (self.dot or 0) * side / BASE_W
-        return 0 if k < 1.5 else math.ceil(k - 0.25)
+        return 0 if k < 1.5 else math.ceil(k - (0.001 if self.whole else 0.25))
 
     def dots(self, w, h, t, front=None):
         """The picture the way pixel art has to look: drawn with one pixel for a dot, then enlarged by a whole number."""

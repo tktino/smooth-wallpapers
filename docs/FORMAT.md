@@ -101,6 +101,36 @@ Every dot has the same size, a whole number of screen pixels, and everything mov
 
 What the files do for it: nothing in a picture is finer than its dot. `tools/kit.py` sees to that whenever it saves, `tools/grid.py` for files that are there already, and `tools/build.py` refuses the rest. For new pixel art take a `cell` of 3 (large dots, as in Pocket Post) or 5/3 (fine ones), use one `cell` for everything, and move with `step` by whole dots.
 
+## Pictures that answer a finger
+
+A touch file belongs to one live file and says what in it can be tapped and what happens then. It is data only. Somebody who does not know it loses nothing.
+
+```json
+{ "format": 1,
+  "things": {
+    "window": { "say": "Socks and Tiny", "at": [0.5, 0.5], "box": [-235, -180, 470, 295], "off": [], "answers": [
+      { "name": "look", "seconds": 2.6, "best": 1, "then": [["tiny", "look", 0], ["socks", "look", 0.35]], "layers": [] } ] },
+    "socks": { "say": "Socks", "at": [0.5, 0.5], "box": [25, -58, 105, 188], "off": [16, 17], "answers": [
+      { "name": "look", "seconds": 2.03, "best": 0.49, "layers": [ ... ] },
+      { "name": "paw", "seconds": 1.4, "best": 0.56, "then": [["tiny", "look", 0.5]], "layers": [ ... ] },
+      { "name": "yawn", "seconds": 1.66, "best": 0.65, "rare": true, "layers": [ ... ] } ] } } }
+```
+
+| Field | What it says |
+| --- | --- |
+| `say` | Its name, for screen readers |
+| `at`, `box` | Where a tap counts: a place as for layers, then left, top, width and height in units, counted from there. At least 48 by 48. Where two overlap, the later one wins. |
+| `off` | The numbers of the layers of the live file that rest while one of its answers plays, counted from 0. No two things share one. |
+| `answers` | Choose one at random, but never the last one again. One with `rare` should come about one time in ten. |
+| `seconds` | How long it takes |
+| `best` | With Reduce motion, show only this second of it, for about two seconds, with a soft fade |
+| `then` | Who joins in: the thing, its answer, and how many seconds after the tap. One that is busy already is left alone. |
+| `layers` | Layers as in a live file, placed the same way. Draw them **on top of everything**, in this order. Their time starts at 0 with the tap and ends at `seconds`. `every` of each move is `seconds`, so each runs once. |
+
+At the start and at the end an answer shows the resting picture, dot for dot, at any second of the loop, so nobody sees a cut. The rest of the live file goes on as before. While something answers, a tap on it does nothing.
+
+`play()` in [tools/touch.py](../tools/touch.py) is the reference, `check()` there makes sure of all this.
+
 ## Loops
 
 Every live wallpaper in this repository is a perfect loop. `loop` is 4 to 60 seconds, and after that the picture is the same again, with nothing to see at the seam.

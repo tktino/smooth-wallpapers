@@ -343,13 +343,37 @@ def slim(layers, most=60, margin=6):
     return done
 
 
+def middle(layers):
+    """Counted from the middle of the window, so that a place that is narrower or lower loses as much on both sides. The 0.6
+    keeps every sprite off the edge between two dots, where some would go one way and some the other."""
+    return [{**l, "at": [0.5, 0.5], "off": [round(l["off"][0] - 269.4, 2), round(l["off"][1] - 179.4, 2)]} if l.get("at") == [0, 0] else l for l in layers]
+
+
 def save(d, state, part, layers, colors=("#808080", "#808080")):
-    o = {"format": 1, "loop": LOOP, "fps": 30, "clock": 1.0, "still": 3.55, "ground": {"colors": list(colors), "at": [0, 1]}, "layers": slim([bigger({k: v for k, v in l.items() if k[0] != "_"}) for l in layers])}
-    (d / "scenes").mkdir(exist_ok=True)
+    """layers: what draw() gives, or (layers, things) where something answers a finger. Things then have `off`: the layers that rest meanwhile."""
     from grid import ready
-    text = json.dumps(ready(o), separators=(",", ":")) + "\n"
+    layers, things = layers if isinstance(layers, tuple) else (layers, {})
+    big = lambda ls: [bigger({k: v for k, v in l.items() if k[0] != "_"}) for l in ls]
+    own = [l for t in things.values() for l in t["off"]]
+    o = {"format": 1, "loop": LOOP, "fps": 30, "clock": 1.0, "still": 3.55, "ground": {"colors": list(colors), "at": [0, 1]}, "layers": slim(big(layers), 60 - len(own)) + [spell(l) for l in big(own)]}
+    o["layers"] = middle(o["layers"])
+    n = len(o["layers"]) - len(own)
+    (d / "scenes").mkdir(exist_ok=True)
+    text = json.dumps(ready(o), separators=(",", ":"), ensure_ascii=False) + "\n"
     (d / "scenes" / f"{state}-{part}.json").write_text(text)
-    print(f"{d.name} {state} {part}: {len(layers)} layers, {len(text) // 1024} KB", flush=True)
+    say = ""
+    if things:
+        for t in things.values():
+            t["off"], n = list(range(n, n + len(t["off"]))), n + len(t["off"])
+            x, y, w, h = (v * CELL * 1.5 for v in t["box"])
+            t["at"], t["box"] = [0.5, 0.5], [round(v, 1) for v in (x - 270, y - 180, w, h)]
+            for a in t["answers"]:
+                a["layers"] = middle([spell(l) for l in big(a["layers"])])
+        (d / "touch").mkdir(exist_ok=True)
+        touch = json.dumps({"format": 1, "things": {k: {a: t[a] for a in ("say", "at", "box", "off", "answers")} for k, t in things.items()}}, separators=(",", ":"), ensure_ascii=False) + "\n"
+        (d / "touch" / f"{state}-{part}.json").write_text(touch)
+        say = f", touch {len(touch.encode()) // 1024} KB"
+    print(f"{d.name} {state} {part}: {len(o['layers'])} layers, {len(text) // 1024} KB{say}", flush=True)
 
 
 def flat(sheet, pic, mask, depth, **more):
@@ -394,6 +418,10 @@ def check(f):
     build.need(len(o["layers"]) <= 64, f"{name}: {len(o['layers'])} layers, 64 at most")
     build.SEAMS = [(271, 181), (181, 181)]                       # a look is shown on a card or in a square, never on a whole phone
     build.check_loop(name, o)
+    t = f.parent.parent / "touch" / f.name
+    if t.exists():
+        import touch
+        touch.check(o, t, f"{name} touch", build.wrong)
     return name, list(build.wrong)
 
 
@@ -408,6 +436,9 @@ if __name__ == "__main__":
         room = sum(f.stat().st_size for f in files if f.exists() and f.parent.parent.name == a["id"])
         if room > 4_000_000:
             wrong.append(f"{a['id']}: {room / 1e6:.2f} MB, 4 at most: the launcher fetches a look whole")
+        near = {f.stem for f in (root / "looks" / a["id"] / "touch").glob("*.json")}
+        if near and len(near) != len(STATES) * len(PARTS):
+            wrong.append(f"{a['id']}: {len(near)} files in touch, one for each scene or none")
     print(*[f"WRONG {w}" for w in wrong], sep="\n", end="\n" * bool(wrong))
     with ProcessPoolExecutor(max(2, (os.cpu_count() or 4) - 2)) as pool:
         for name, w in pool.map(check, [f for f in files if f.exists()]):
@@ -426,6 +457,11 @@ if __name__ == "__main__":
             im.save(look / "preview.webp", "WEBP", quality=88, method=6)
         a["preview"] = entry(look / "preview.webp")
         a["bytes"] = sum(f.stat().st_size for f in files if f.parent.parent.name == a["id"])
-        a["scenes"] = [{"state": s, "part": p, "live": entry(root / "looks" / a["id"] / "scenes" / f"{s}-{p}.json")} for s in STATES for p in PARTS]
+        a["scenes"] = [{"state": s, "part": p, "live": entry(look / "scenes" / f"{s}-{p}.json")} for s in STATES for p in PARTS]
+        if (look / "touch").exists():
+            for x in a["scenes"]:
+                x["touch"] = entry(look / "touch" / f"{x['state']}-{x['part']}.json")
+            a["touch"] = sum(x["touch"]["bytes"] for x in a["scenes"])
+            assert a["touch"] <= 6_000_000, f"{a['id']}: {a['touch'] / 1e6:.1f} MB of answers, 6 at most"
     (root / "looks" / "looks.json").write_text(json.dumps({"format": 1, "looks": about}, indent=1) + "\n")
     print(f"{len(about)} looks, {len(files)} scenes, all fine")

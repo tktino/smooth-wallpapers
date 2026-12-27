@@ -11,14 +11,21 @@ GRAY, BLACK = 4, 5                                               # materials
 HEAD = {GRAY: (1.70, 0.20, 0.94), BLACK: (1.68, 0.22, 0.98)}     # how high and how far forward the head is, its size
 
 
-def skull(u, v, w, kind):
+def lean(p, v, u, kind, ears):
+    """Places in the space of an ear. ears: how many degrees each of the two is turned outwards, first the one at u < 0."""
+    a = np.radians((-24 if kind == GRAY else -17) - np.where(u < 0, ears[0], ears[1])) if ears != (0, 0) else math.radians(-24 if kind == GRAY else -17)
+    c, s = np.cos(a), np.sin(a)
+    return (p - 0.265) * c + (v - 0.30) * s, -(p - 0.265) * s + (v - 0.30) * c
+
+
+def skull(u, v, w, kind, ears=(0, 0), yawn=0.0):
     p = np.abs(u)
     h = ball(u, v - 0.02, w, 0.44, 0.37, 0.39)
     h = melt(h, ball(p - 0.21, v + 0.10, w - 0.13, 0.26, 0.23, 0.26), 0.08)
     h = melt(h, ball(p - 0.095, v + 0.175, w - 0.35, 0.120, 0.092, 0.115), 0.05)
     h = melt(h, stick(u, v, w, (0, 0.12, 0.33), (0, -0.105, 0.455), 0.095, 0.058), 0.05)
-    h = melt(h, ball(u, v + 0.27, w - 0.31, 0.10, 0.07, 0.10), 0.05)
-    a_, b_ = spin(p - 0.265, v - 0.30, -24 if kind == GRAY else -17)
+    h = melt(h, ball(u, v + 0.27 + 0.10 * yawn, w - 0.31 + 0.03 * yawn, 0.10 + 0.02 * yawn, 0.07 + 0.03 * yawn, 0.10), 0.05)
+    a_, b_ = lean(p, v, u, kind, ears)
     ear = np.maximum(np.maximum(np.abs(a_) * 0.90 + b_ * 0.42 - 0.165, -0.24 - b_), np.abs(w + 0.03) - 0.045)
     ear = np.maximum(ear, -np.maximum(np.maximum(np.abs(a_) * 0.90 + b_ * 0.42 - 0.128, -0.10 - b_), -0.02 - w)) * 0.75   # hollow in front
     return melt(h, ear, 0.04)
@@ -31,9 +38,13 @@ def seg(u, v, a, b, wide0, wide1):
     return np.hypot(u - a[0] - dx * t, v - a[1] - dy * t) < wide0 + (wide1 - wide0) * t
 
 
-def face(u, v, w, nz, kind, tick, hair, closed=False, wide=0.058, gaze=(0, 0), lid=0.0):
-    """The head of a cat in its own coordinates, about -0.5 to 0.5. gaze moves the pupils (right, up, and towards the nose), lid lets the eyes droop (0 to 1)."""
+def face(u, v, w, nz, kind, tick, hair, closed=False, wide=0.058, gaze=(0, 0), lid=0.0, ears=(0, 0), yawn=0.0):
+    """The head of a cat in its own coordinates, about -0.5 to 0.5. closed may be -1 or 1: only the eye on that side. yawn opens the mouth (0 to 1). gaze moves the pupils (right, up, and towards the nose), lid lets the eyes droop (0 to 1)."""
     q = np.abs(u)
+    if closed in (-1, 1) and closed is not True:                 # one eye shut, one open
+        a, b = (face(u, v, w, nz, kind, tick, hair, k, wide, gaze, lid, ears, yawn) for k in (True, False))
+        shut = (np.sign(u) == closed)[:, None]
+        return np.where(shut, a[0], b[0]), np.where(shut, a[1], b[1])
     black, white = rgb("#16120F"), rgb("#FFFCF5")
     emit = np.zeros((len(u), 3), F)
     head = np.ones(len(u), bool)
@@ -70,7 +81,7 @@ def face(u, v, w, nz, kind, tick, hair, closed=False, wide=0.058, gaze=(0, 0), l
         c = np.where(soft[:, None], rgb("#3A353C") * (0.8 + 0.4 * hair)[:, None], c)
         eyes, rim, deep, nose, lip = ("#FFEE7E", "#E0B436"), "#B88C2E", "#080608", "#5A4C50", "#050405"
     # the ears: hair in front of pink skin, a tan rim
-    a_, b_ = spin(q - 0.265, v - 0.30, -24 if kind == GRAY else -17)
+    a_, b_ = lean(q, v, u, kind, ears)
     inside = head & (np.abs(a_) * 0.90 + b_ * 0.42 < 0.128) & (b_ > -0.10) & (w > -0.10) & (nz > 0.3) & (v > 0.24)
     tuft = np.sin(a_ * 95 + b_ * 30) > 0.15
     if kind == GRAY:
@@ -112,6 +123,13 @@ def face(u, v, w, nz, kind, tick, hair, closed=False, wide=0.058, gaze=(0, 0), l
     c = np.where(hole[:, None], rgb("#B0705A") if kind == GRAY else rgb("#0A0608"), c)
     mouth = front & (w > 0.25) & (((q < 0.007) & (v < -0.168) & (v > -0.212)) | (np.abs(np.hypot(q - 0.045, v + 0.200) - 0.046) < 0.009) & (v < -0.205))
     c = np.where(mouth[:, None], rgb(lip), c)
+    if yawn > 0:
+        a, b = u / (0.115 * yawn), (v + 0.215 + 0.085 * yawn) / (0.115 * yawn)
+        gape = front & (w > 0.15) & (a * a + b * b < 1)
+        c = np.where(gape[:, None], rgb("#4A1420"), c)
+        c = np.where((gape & (a * a * 1.7 + (b + 0.62) ** 2 * 1.6 < 0.75))[:, None], rgb("#F08C98"), c)
+        c = np.where((gape & (np.abs(np.abs(a) - 0.52) < 0.17) & (b > 0.42))[:, None], rgb("#FFFFFF"), c)
+        emit = np.where(gape[:, None], c * 0.55, emit)
     return c, emit
 
 
@@ -174,10 +192,12 @@ class Cat:
     of the tail, paw lifts a front paw to a place (x, y, z) of its own space, face turns the whole cat around, way is another
     tail, breath 0 to 1. closed, wide, gaze, lid: see face()."""
 
-    def __init__(self, kind, at, pose="sit", head=None, turn=None, swing=0, paw=None, face=0, way=None, breath=0, mirror=False, closed=False, wide=0.058, gaze=(0, 0), lid=0.0, paws=True):
+    def __init__(self, kind, at, pose="sit", head=None, turn=None, swing=0, paw=None, face=0, way=None, breath=0, mirror=False, closed=False, wide=0.058, gaze=(0, 0), lid=0.0, paws=True, ears=(0, 0), yawn=0.0, reach=None):
+        """reach: {number of a limb: how far its paw goes from where it lies}"""
+        self.ears, self.yawn, self.reach = tuple(ears), yawn, reach or {}
         self.paws, self.brows = paws, 1                          # brows = 0: under a hat
         self.kind, self.at, self.pose, self.swing, self.paw, self.face, self.breath, self.mirror = kind, at, pose, swing, paw, face, breath, mirror
-        self.eyes = dict(closed=closed, wide=wide, gaze=gaze, lid=lid)
+        self.eyes = dict(closed=closed, wide=wide, gaze=gaze, lid=lid, ears=self.ears, yawn=yawn)
         y, z, self.k = HEAD[kind]
         place, look = POSES[pose] or ((0, y, z), (0, 0, 0))
         self.head, self.turn = head or place, turn or look
@@ -211,6 +231,9 @@ class Cat:
 
     def limbs(self):
         """Where the paws are, and their legs: (from, to)."""
+        return [[a, tuple(np.add(b, self.reach[i])) if i in self.reach else b] for i, (a, b) in enumerate(self.rest())]
+
+    def rest(self):
         if not self.paws:
             return [[(0, -1.0, -0.1), (0, -1.2, -0.1)]]
         if self.pose == "sit":
@@ -304,7 +327,7 @@ class Cat:
         near = np.min([np.sqrt((x - e[0]) ** 2 + (Y - e[1]) ** 2 + (z - e[2]) ** 2) for _, e in self.limbs()], 0)
         d = d + fur * (0.2 + 0.8 * step(0.14, 0.28, near)) * np.where(l < t, 0.6, 1)
         u, v, w = self.skull(x, Y, z)
-        h = skull(u, v, w, self.kind) * self.k
+        h = skull(u, v, w, self.kind, self.ears, self.yawn) * self.k
         if long:
             h = h + 0.05 * (rough(u * 6, v * 4, w * 6, 2) - 0.5) * step(0.30, 0.45, np.hypot(u, v + 0.05)) * (v < 0.25)
         return np.minimum(d, h) * self.at[3] * (0.66 if long else 0.82)
@@ -314,7 +337,7 @@ class Cat:
         kind, g = self.kind, self.pose
         u, v, w = self.skull(x, Y, z)
         t, l = self.trunk(x, Y, z), self.tail(x, Y, z)
-        head = skull(u, v, w, kind) * self.k < np.minimum(t, l) + 0.012
+        head = skull(u, v, w, kind, self.ears, self.yawn) * self.k < np.minimum(t, l) + 0.012
         tick = chance(np.floor(x * 58), np.floor(Y * 34), np.floor(z * 40))
         hair = rough(x * 15 + 2 * np.sin(Y * 5), Y * 6, z * 15, 3)
         black, white = rgb("#16120F"), rgb("#FFFCF5") * (0.78 + 0.28 * hair)[:, None]
@@ -400,7 +423,7 @@ def coat(p, n, kind, at, closed=False, wide=0.058):
 def whiskers(p, on, FINE, cats, light=0.92, hidden=None):
     """Drawn hair by hair: long and white, also over the eyes. cats: a list of Cat, or {kind: at}."""
     for one in [Cat(k, a) for k, a in cats.items()] if isinstance(cats, dict) else cats:
-        if abs(one.face) > 90:
+        if (one.whole.T @ one.R @ np.array([0, 0, 1.0]))[2] < -0.05:         # its face looks away from us
             continue
         kind = one.kind
         far, many, c = (0.46, 5, (1.0, 0.99, 0.95)) if kind == GRAY else (0.68, 7, (1.0, 1.0, 1.0))
