@@ -41,11 +41,11 @@
   {
    "name": "1.52.2",
    "title": "Easier on the battery",
-   "state": "now",
+   "state": "done",
    "items": [
     {
-     "t": "Moving wallpapers use less battery",
-     "s": "now",
+     "t": "Moving wallpapers and falling snow draw only as often as they need to",
+     "s": "done",
      "who": "app"
     }
    ]
