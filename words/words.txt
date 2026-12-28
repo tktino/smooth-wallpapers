@@ -838,6 +838,11 @@ White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.	W
 First Lesson	Erste Stunde
 A green board with the sun and its planets in five chalks, half of it wiped away.	Eine grüne Tafel mit der Sonne und ihren Planeten in fünf Kreiden, halb weggewischt.
 The bell rang, and nobody wanted to go.	Es hat geklingelt, und keiner wollte gehen.
+Foil Balloons	Folienballons
+Blown up from shiny foil, with a flat seam and small creases all around.	Aus glänzender Folie aufgeblasen, mit flacher Naht und kleinen Falten ringsum.
+Let Go	Losgelassen
+Three foil balloons drift up into a calm evening sky, over the lights of a small town.	Drei Folienballons steigen in einen ruhigen Abendhimmel, über den Lichtern einer kleinen Stadt.
+The best part of the party was after it.	Das Schönste an der Feier kam danach.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1682,6 +1687,11 @@ White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.	C
 First Lesson	Première leçon
 A green board with the sun and its planets in five chalks, half of it wiped away.	Un tableau vert avec le soleil et ses planètes en cinq craies, à moitié effacé.
 The bell rang, and nobody wanted to go.	La cloche a sonné, et personne ne voulait partir.
+Foil Balloons	Ballons métallisés
+Blown up from shiny foil, with a flat seam and small creases all around.	Gonflés dans un film brillant, avec une soudure plate et de petits plis tout autour.
+Let Go	Lâcher prise
+Three foil balloons drift up into a calm evening sky, over the lights of a small town.	Trois ballons métallisés montent dans un ciel du soir paisible, au-dessus des lumières d’une petite ville.
+The best part of the party was after it.	Le meilleur moment de la fête, c’était après.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2533,6 +2543,11 @@ White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.	T
 First Lesson	Primera lección
 A green board with the sun and its planets in five chalks, half of it wiped away.	Una pizarra verde con el sol y sus planetas en cinco tizas, medio borrada.
 The bell rang, and nobody wanted to go.	Sonó el timbre y nadie quería irse.
+Foil Balloons	Globos metalizados
+Blown up from shiny foil, with a flat seam and small creases all around.	Inflados con lámina brillante, con una costura plana y pequeños pliegues alrededor.
+Let Go	Suelta
+Three foil balloons drift up into a calm evening sky, over the lights of a small town.	Tres globos metalizados suben a un cielo tranquilo de atardecer, sobre las luces de un pueblo.
+The best part of the party was after it.	Lo mejor de la fiesta vino después.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3401,6 +3416,11 @@ White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.	�
 First Lesson	一時間目
 A green board with the sun and its planets in five chalks, half of it wiped away.	五色のチョークで太陽と惑星を描いた緑の黒板。半分はもう消されている。
 The bell rang, and nobody wanted to go.	チャイムが鳴っても、誰も帰りたがらなかった。
+Foil Balloons	アルミ風船
+Blown up from shiny foil, with a flat seam and small creases all around.	きらきらのアルミをふくらませて。平らな継ぎ目と、まわりの小さなしわ。
+Let Go	手をはなして
+Three foil balloons drift up into a calm evening sky, over the lights of a small town.	小さな町の灯りの上、静かな夕空へ三つのアルミ風船がのぼっていく。
+The best part of the party was after it.	パーティーでいちばんよかったのは、終わったあと。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4269,3 +4289,8 @@ White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.	�
 First Lesson	첫 수업
 A green board with the sun and its planets in five chalks, half of it wiped away.	다섯 가지 분필로 태양과 행성을 그린 초록 칠판. 절반은 이미 지워졌어요.
 The bell rang, and nobody wanted to go.	종이 울렸지만 아무도 가고 싶어 하지 않았어요.
+Foil Balloons	은박 풍선
+Blown up from shiny foil, with a flat seam and small creases all around.	반짝이는 은박을 부풀렸어요. 납작한 이음매와 둘레의 잔주름까지.
+Let Go	놓아주기
+Three foil balloons drift up into a calm evening sky, over the lights of a small town.	작은 마을의 불빛 위, 고요한 저녁 하늘로 은박 풍선 세 개가 떠올라요.
+The best part of the party was after it.	파티에서 가장 좋았던 건 끝난 뒤였어요.
