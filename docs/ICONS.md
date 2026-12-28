@@ -38,6 +38,7 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | Gold and Black Twenties | Black lacquer, gold rims, rays and steps | `icons/gold-and-black/` |
 | Soft Glow | Small painted things with round edges, light shining through | `icons/soft-glow/` |
 | Blue Studio | Glossy white and blue things, a little black, one bright accent | `icons/blue-studio/` |
+| Fruit Stand | Things to eat in the shape of the usual sign | `icons/fruit-stand/` |
 
 ## The 61 jobs
 
@@ -58,11 +59,11 @@ Every set has all of them: phone, messages, mail, camera, photos, maps, calendar
 
 `icons/<set>/<job>.webp` is 432 by 432 on a clear ground. The edge is in the picture and works on every wallpaper. Cut Paper brings its own tile: do not cut it again.
 
-Toy Shelf, Pastel Shelf, Glass Shelf, Front Desk, Soft Glow and Blue Studio have no edge in the picture. Their `day` and `night` carry a `halo` instead: `width` in units of 108 and how `solid` it is, 0 to 1. The launcher lays it under the picture, light on a dark ground and dark on any other. The soft shadow in the picture is thinner than the thing and gets none. Where the thing itself is, the halo is left out, so glass stays clear. Without the halo many of these icons are hard to see.
+Toy Shelf, Pastel Shelf, Glass Shelf, Front Desk, Soft Glow, Blue Studio and Fruit Stand have no edge in the picture. Their `day` and `night` carry a `halo` instead: `width` in units of 108 and how `solid` it is, 0 to 1. The launcher lays it under the picture, light on a dark ground and dark on any other. The soft shadow in the picture is thinner than the thing and gets none. Where the thing itself is, the halo is left out, so glass stays clear. Without the halo many of these icons are hard to see.
 
 **Drawn in layers:** Filled Outline, Sticker, Gradient, Neon, Flat, Frosted Glass, Two Inks, Building Blocks, On Foot, Colored Outline, Linocut, Stained Glass, Big and Clear, Woodblock and Gold and Black Twenties come from `tools/styles/`. `fit.py` measures how much of its square a thing fills and makes light things a little larger and heavy ones a little smaller. `pack.py` writes the pictures, then `tools/icons.py` checks them.
 
-**Rendered:** Front Desk is `tools/studio3d/office.py`, Soft Glow is `tools/studio3d/glow.py` and Blue Studio is `tools/studio3d/blue.py`, a small scene for every thing. `tools/small3d.py` follows the light in it and writes the pictures. It needs `tools/studio.py` and a graphics card.
+**Rendered:** Front Desk is `tools/studio3d/office.py`, Soft Glow is `tools/studio3d/glow.py`, Blue Studio is `tools/studio3d/blue.py` and Fruit Stand is `tools/studio3d/fruit.py`, a small scene for every thing. `tools/small3d.py` follows the light in it and writes the pictures. It needs `tools/studio.py` and a graphics card.
 
 **Pixel** has 27 by 27 dots, 16 by 16 each in a picture of 432, and `"dots": 27` says so. A launcher takes the middle of every dot and enlarges by whole numbers, without a filter, so no dot is wider than another. Such a set has no halo: outside of its dark line is a light one, each one dot wide, so it stands out on any ground. `"needs": 2` keeps it from launchers that do not know dots.
 **The night may have pictures of its own.** Colored Outline has deep colors by day and light ones at night, and Linocut changes its ink and its paper. In `sets.json` its night is `"drawn": "night"`, and those 61 pictures are in `icons/<set>/night/`. In `icons.json` `day` and `night` name the file of every job, so a launcher only has to follow the names. Both are measured on all three grounds.

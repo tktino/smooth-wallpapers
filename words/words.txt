@@ -703,6 +703,8 @@ Soft Glow	Sanftes Leuchten
 Small painted things with round edges, warm light shining through where they are thin.	Kleine bemalte Dinge mit runden Kanten, durch die warmes Licht scheint, wo sie dünn sind.
 Blue Studio	Blaues Studio
 Glossy white and blue things, with a little black and one bright accent.	Glänzende Dinge in Weiß und Blau, mit etwas Schwarz und einem kräftigen Farbtupfer.
+Fruit Stand	Obststand
+Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.	Alles ist etwas zu essen: Obst, Brot, Käse und Schokolade, in der Form der App.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1412,6 +1414,8 @@ Soft Glow	Douce lueur
 Small painted things with round edges, warm light shining through where they are thin.	De petits objets peints aux bords ronds, où une lumière chaude passe là où ils sont fins.
 Blue Studio	Studio bleu
 Glossy white and blue things, with a little black and one bright accent.	Des objets brillants, blancs et bleus, avec un peu de noir et une touche de couleur vive.
+Fruit Stand	Étal de fruits
+Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.	Tout se mange : fruits, pain, fromage et chocolat, à la forme de l’app.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2128,6 +2132,8 @@ Soft Glow	Brillo suave
 Small painted things with round edges, warm light shining through where they are thin.	Pequeñas cosas pintadas de bordes redondos, con luz cálida que pasa donde son finas.
 Blue Studio	Estudio azul
 Glossy white and blue things, with a little black and one bright accent.	Cosas brillantes en blanco y azul, con un poco de negro y un toque de color vivo.
+Fruit Stand	Puesto de frutas
+Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.	Todo se come: fruta, pan, queso y chocolate, con la forma de la app.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2861,6 +2867,8 @@ Soft Glow	やわらかな光
 Small painted things with round edges, warm light shining through where they are thin.	角の丸い小さな彩色の品。薄いところから暖かな光が透けます。
 Blue Studio	ブルースタジオ
 Glossy white and blue things, with a little black and one bright accent.	つやのある白と青の品々。黒を少し、鮮やかな色をひとつ添えて。
+Fruit Stand	くだもの屋台
+Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.	ぜんぶ食べもの。果物、パン、チーズ、チョコレートがアプリの形になりました。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3594,3 +3602,5 @@ Soft Glow	은은한 빛
 Small painted things with round edges, warm light shining through where they are thin.	모서리가 둥근 작은 채색 소품. 얇은 곳으로 따뜻한 빛이 비칩니다.
 Blue Studio	블루 스튜디오
 Glossy white and blue things, with a little black and one bright accent.	윤기 나는 흰색과 파란색 소품. 검정을 조금, 선명한 색을 하나 더했습니다.
+Fruit Stand	과일 가게
+Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.	모두 먹을거리입니다. 과일, 빵, 치즈, 초콜릿이 앱 모양이 되었습니다.

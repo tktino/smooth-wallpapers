@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Thirty-two sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Thirty-three sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -486,6 +486,10 @@ Thirty-two sets, 61 icons in each. Every app is a thing of its own, not a sign o
 **Blue Studio**: glossy white and blue things, with a little black and one bright accent.
 
 <img src="docs/icons/blue-studio.webp" width="760" alt="61 glossy white and blue things">
+
+**Fruit Stand**: everything is something to eat, and still looks like its app: fruit, bread, cheese and chocolate.
+
+<img src="docs/icons/fruit-stand.webp" width="760" alt="61 things made of fruit, bread, cheese and chocolate">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

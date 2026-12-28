@@ -1019,6 +1019,43 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "fruit-stand",
+   "name": "Fruit Stand",
+   "about": "Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.",
+   "tags": [
+    "3d",
+    "food",
+    "fruit",
+    "colorful",
+    "playful"
+   ],
+   "colors": [
+    "#E3202A",
+    "#FFC93A",
+    "#E3A052",
+    "#4A2413",
+    "#7CBF3A",
+    "#F58FAE"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }
