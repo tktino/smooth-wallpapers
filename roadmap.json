@@ -212,6 +212,14 @@
     {
      "t": "Fixes for the largest letters",
      "s": "now"
+    },
+    {
+     "t": "Fix: letters typed quickly on home stay in order",
+     "s": "now"
+    },
+    {
+     "t": "Fix: with a screen reader, the page stays at the wallpaper you went to",
+     "s": "now"
     }
    ]
   },
@@ -237,6 +245,21 @@
    "items": [
     {
      "t": "Home comes into focus with the hinge as the phone opens",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "1.61",
+   "title": "Folders by the corner",
+   "state": "later",
+   "items": [
+    {
+     "t": "Pull a folder by its corner to make it large, push it together for an icon",
+     "s": "next"
+    },
+    {
+     "t": "Wallpapers that follow the day need less memory",
      "s": "next"
     }
    ]
