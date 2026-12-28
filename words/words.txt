@@ -678,6 +678,8 @@ Colored Outline	Farbige Kontur
 Thick lines in two colors: what a thing is, and what it does.	Dicke Linien in zwei Farben: was etwas ist, und was es tut.
 Linocut	Linolschnitt
 One dark red ink, and light where the knife took the block away. At night the other way round.	Eine dunkelrote Farbe, und Licht, wo das Messer etwas weggenommen hat. Nachts umgekehrt.
+Front Desk	Am Empfang
+Black lacquer, brushed steel and stitched leather, with one bright blue.	Schwarzer Lack, gebürsteter Stahl und genähtes Leder, dazu ein leuchtendes Blau.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1362,6 +1364,8 @@ Colored Outline	Contour coloré
 Thick lines in two colors: what a thing is, and what it does.	Des traits épais en deux couleurs : ce que c’est, et ce que ça fait.
 Linocut	Linogravure
 One dark red ink, and light where the knife took the block away. At night the other way round.	Une seule encre rouge sombre, et de la lumière là où la gouge est passée. La nuit, c’est l’inverse.
+Front Desk	À la réception
+Black lacquer, brushed steel and stitched leather, with one bright blue.	Laque noire, acier brossé et cuir cousu, avec un bleu éclatant.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2053,6 +2057,8 @@ Colored Outline	Contorno de color
 Thick lines in two colors: what a thing is, and what it does.	Trazos gruesos en dos colores: qué es cada cosa y qué hace.
 Linocut	Linograbado
 One dark red ink, and light where the knife took the block away. At night the other way round.	Una sola tinta rojo oscuro, y luz donde pasó la gubia. De noche, al revés.
+Front Desk	Recepción
+Black lacquer, brushed steel and stitched leather, with one bright blue.	Laca negra, acero cepillado y cuero cosido, con un azul intenso.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2761,6 +2767,8 @@ Colored Outline	カラーライン
 Thick lines in two colors: what a thing is, and what it does.	太い線を2色で。それが何か、そして何をするものか。
 Linocut	リノカット
 One dark red ink, and light where the knife took the block away. At night the other way round.	深い赤のインクひとつ。彫ったところが光になります。夜は逆になります。
+Front Desk	フロントデスク
+Black lacquer, brushed steel and stitched leather, with one bright blue.	黒い漆、磨いた鋼、縫った革に、鮮やかな青をひとつ。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3469,3 +3477,5 @@ Colored Outline	컬러 윤곽선
 Thick lines in two colors: what a thing is, and what it does.	굵은 선을 두 가지 색으로, 무엇인지와 무엇을 하는지 보여 줘요.
 Linocut	리노컷
 One dark red ink, and light where the knife took the block away. At night the other way round.	짙은 붉은 잉크 하나, 칼이 지나간 자리는 빛이 됩니다. 밤에는 반대로.
+Front Desk	프런트 데스크
+Black lacquer, brushed steel and stitched leather, with one bright blue.	검은 옻칠과 결을 낸 강철, 바느질한 가죽에 선명한 파랑 하나.

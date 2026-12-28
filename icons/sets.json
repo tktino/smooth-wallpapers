@@ -778,6 +778,43 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "front-desk",
+   "name": "Front Desk",
+   "about": "Black lacquer, brushed steel and stitched leather, with one bright blue.",
+   "tags": [
+    "3d",
+    "office",
+    "steel",
+    "leather",
+    "blue",
+    "light and shadow"
+   ],
+   "colors": [
+    "#15161A",
+    "#C9CCD2",
+    "#0A55FF",
+    "#FF9408",
+    "#F2F0EC"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }
