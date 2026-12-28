@@ -1,0 +1,65 @@
+{
+  "id": "oxblood",
+  "name": "Oxblood",
+  "kind": "room",
+  "about": "Red over red, polished until it answers.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "wallpaper": "oxblood",
+  "icons": "linocut",
+  "shape": "Circle",
+  "font": "Space Grotesk",
+  "corner": 30,
+  "ready": false,
+  "day": {
+    "ink": "#4A070D",
+    "panel": "#F9ECE8",
+    "accent": "#A5121C",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp",
+      "day/plate-4.webp",
+      "day/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFF1EC",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 90,
+      "inset": 17
+    }
+  },
+  "night": {
+    "ink": "#FFECE6",
+    "panel": "#3E080D",
+    "accent": "#FF9A8A",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp",
+      "night/plate-4.webp",
+      "night/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFE3DA",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 90,
+      "inset": 17
+    }
+  }
+}

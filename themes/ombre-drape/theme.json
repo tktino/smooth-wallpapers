@@ -1,0 +1,65 @@
+{
+  "id": "ombre-drape",
+  "name": "Ombre Drape",
+  "kind": "room",
+  "about": "A curtain that starts as air and ends as ink.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "wallpaper": "ombre-drape",
+  "icons": "blue-studio",
+  "shape": "Smooth",
+  "font": "Nunito",
+  "corner": 32,
+  "ready": false,
+  "day": {
+    "ink": "#1C2A6A",
+    "panel": "#EEF0FB",
+    "accent": "#C8341C",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp",
+      "day/plate-4.webp",
+      "day/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFFFFF",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 17
+    }
+  },
+  "night": {
+    "ink": "#F0F0FF",
+    "panel": "#1A2360",
+    "accent": "#FF9478",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp",
+      "night/plate-4.webp",
+      "night/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFEDE4",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 17
+    }
+  }
+}
