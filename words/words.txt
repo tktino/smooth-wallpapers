@@ -680,6 +680,8 @@ Linocut	Linolschnitt
 One dark red ink, and light where the knife took the block away. At night the other way round.	Eine dunkelrote Farbe, und Licht, wo das Messer etwas weggenommen hat. Nachts umgekehrt.
 Front Desk	Am Empfang
 Black lacquer, brushed steel and stitched leather, with one bright blue.	Schwarzer Lack, gebürsteter Stahl und genähtes Leder, dazu ein leuchtendes Blau.
+Lamp in the Wave	Lampe in der Welle
+A round lamp rests in a curl of thick glass, and its light runs along the wave.	Eine runde Lampe ruht in einer Welle aus dickem Glas, und ihr Licht läuft daran entlang.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1366,6 +1368,8 @@ Linocut	Linogravure
 One dark red ink, and light where the knife took the block away. At night the other way round.	Une seule encre rouge sombre, et de la lumière là où la gouge est passée. La nuit, c’est l’inverse.
 Front Desk	À la réception
 Black lacquer, brushed steel and stitched leather, with one bright blue.	Laque noire, acier brossé et cuir cousu, avec un bleu éclatant.
+Lamp in the Wave	La lampe dans la vague
+A round lamp rests in a curl of thick glass, and its light runs along the wave.	Une lampe ronde repose au creux d’une vague de verre épais, et sa lumière court le long de la vague.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2059,6 +2063,8 @@ Linocut	Linograbado
 One dark red ink, and light where the knife took the block away. At night the other way round.	Una sola tinta rojo oscuro, y luz donde pasó la gubia. De noche, al revés.
 Front Desk	Recepción
 Black lacquer, brushed steel and stitched leather, with one bright blue.	Laca negra, acero cepillado y cuero cosido, con un azul intenso.
+Lamp in the Wave	La lámpara en la ola
+A round lamp rests in a curl of thick glass, and its light runs along the wave.	Una lámpara redonda descansa en una ola de vidrio grueso, y su luz recorre la ola.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2769,6 +2775,8 @@ Linocut	リノカット
 One dark red ink, and light where the knife took the block away. At night the other way round.	深い赤のインクひとつ。彫ったところが光になります。夜は逆になります。
 Front Desk	フロントデスク
 Black lacquer, brushed steel and stitched leather, with one bright blue.	黒い漆、磨いた鋼、縫った革に、鮮やかな青をひとつ。
+Lamp in the Wave	波のなかの灯り
+A round lamp rests in a curl of thick glass, and its light runs along the wave.	厚いガラスの波のくぼみに丸い灯り。光が波をつたいます。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3479,3 +3487,5 @@ Linocut	리노컷
 One dark red ink, and light where the knife took the block away. At night the other way round.	짙은 붉은 잉크 하나, 칼이 지나간 자리는 빛이 됩니다. 밤에는 반대로.
 Front Desk	프런트 데스크
 Black lacquer, brushed steel and stitched leather, with one bright blue.	검은 옻칠과 결을 낸 강철, 바느질한 가죽에 선명한 파랑 하나.
+Lamp in the Wave	물결 속 등불
+A round lamp rests in a curl of thick glass, and its light runs along the wave.	두꺼운 유리 물결 안에 둥근 등이 놓이고, 빛이 물결을 따라 흐릅니다.

@@ -755,6 +755,205 @@
    }
   },
   {
+   "id": "lamp-in-the-wave",
+   "name": "Lamp in the Wave",
+   "kind": "scene",
+   "category": "day-and-night",
+   "about": "A round lamp rests in a curl of thick glass, and its light runs along the wave.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "glass",
+    "lamp",
+    "wave",
+    "light",
+    "calm"
+   ],
+   "needs": 1,
+   "colors": [
+    "#28348D",
+    "#5B6DAC",
+    "#9CA6DE",
+    "#4572E2"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/lamp-in-the-wave/preview/thumb.webp",
+     "bytes": 5302,
+     "sha256": "0c7583b6f1c15ced83dcbc5bce903b84e54a1ba40de5f5c35f0aa783cdceb598",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/lamp-in-the-wave/preview/tall.webp",
+     "bytes": 32158,
+     "sha256": "f63a7bad586930ef5294df004d09ea9e8da17f61b001b4df9e81c0e9ce67206b",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/lamp-in-the-wave/preview/wide.webp",
+     "bytes": 26648,
+     "sha256": "ae21447e15ab4fe067bd676bb4271cf1628c9095979ba1e2431e5b8866f32dd2",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/lamp-in-the-wave/tall-0.webp",
+      "bytes": 262958,
+      "sha256": "d502a6e7e36edaed8236f8bdd904bed130a1d5236536015fe32e6f1403689270",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/lamp-in-the-wave/wide-0.webp",
+      "bytes": 387934,
+      "sha256": "2de8078a219daad975f023a97e823c12f66360a3fa0248c6da8238d36556efa6",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/lamp-in-the-wave/front-tall-0.webp",
+      "bytes": 57816,
+      "sha256": "6bf842a030139ca80df11ff19e1a4ca07d131e9ffadaf2277726e1a5058a0c76",
+      "w": 1082,
+      "h": 1162
+     },
+     "frontWide": {
+      "path": "wallpapers/lamp-in-the-wave/front-wide-0.webp",
+      "bytes": 55202,
+      "sha256": "01ce7625a04d07e2a7f24ded6f8f9a808ee839ad2fcd3fc2314fbf3b205ba97d",
+      "w": 2200,
+      "h": 674
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/lamp-in-the-wave/tall-1.webp",
+      "bytes": 267044,
+      "sha256": "b24c81a875fc281a767af45748ac9f7f82d6451804d0855d4cafcee4c54db50a",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/lamp-in-the-wave/wide-1.webp",
+      "bytes": 388400,
+      "sha256": "d6403aba13b181996b148316135aa4d3a6cd2f6957b5754f74a51c642040782b",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/lamp-in-the-wave/front-tall-1.webp",
+      "bytes": 61542,
+      "sha256": "ebf45a38b8ac3c1a5e739186cb40f9a766f4e5d5b169a2a73578bf1a8bdadb74",
+      "w": 1082,
+      "h": 1162
+     },
+     "frontWide": {
+      "path": "wallpapers/lamp-in-the-wave/front-wide-1.webp",
+      "bytes": 60154,
+      "sha256": "c067fa6aab1297831bef41579d165034b3fcf3795384e27af377b933a115400b",
+      "w": 2200,
+      "h": 674
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/lamp-in-the-wave/tall-2.webp",
+      "bytes": 251134,
+      "sha256": "1b7ac86333eee76405d2e2e113940e13218a18ff0d34bc599c64c10b55e1bbfd",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/lamp-in-the-wave/wide-2.webp",
+      "bytes": 378942,
+      "sha256": "bdafe62467690dc1f35e5e979bc90046c5a25be3322aaab2fc0b5e22f691b84a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/lamp-in-the-wave/front-tall-2.webp",
+      "bytes": 61426,
+      "sha256": "e0b903f969947109bd5873f28935f6572ecef68c15087d9dd7cbde9bee0fa017",
+      "w": 1082,
+      "h": 1162
+     },
+     "frontWide": {
+      "path": "wallpapers/lamp-in-the-wave/front-wide-2.webp",
+      "bytes": 59526,
+      "sha256": "0ec3d1be6e209012fa65b563c42c334f31c0e3f69662d813b80bc855dbd6d36a",
+      "w": 2200,
+      "h": 674
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/lamp-in-the-wave/tall-3.webp",
+      "bytes": 239006,
+      "sha256": "a6c2630eb4d097cd226f48a537d3b8d564cc87b2f6ac2f9fced8951cf21333a4",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/lamp-in-the-wave/wide-3.webp",
+      "bytes": 399636,
+      "sha256": "b2732fd25433fab30547815658b1202c64f1781da1669812ebf1d7effef9b73e",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/lamp-in-the-wave/front-tall-3.webp",
+      "bytes": 73728,
+      "sha256": "e2860b7c2d89f7c308ae318f879bc6b62970a9100f575fa18653754a9431dbef",
+      "w": 1082,
+      "h": 1162
+     },
+     "frontWide": {
+      "path": "wallpapers/lamp-in-the-wave/front-wide-3.webp",
+      "bytes": 60776,
+      "sha256": "d1eaf2ba27771c8a6c7f355d7eeb188b7e163045659295b967d98ba303fe1405",
+      "w": 2200,
+      "h": 674
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/lamp-in-the-wave/depth-tall.webp",
+     "bytes": 3684,
+     "sha256": "ae253d482687c9a68fcaea6524ec1bd25637696e0298c72a187645852a9e8985",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/lamp-in-the-wave/depth-wide.webp",
+     "bytes": 4924,
+     "sha256": "ba7d9298fc05656b5f762fe16d00ecf734ff43897c4b5383d233c2380da369d5",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2459
+    ],
+    "wide": [
+     0.5,
+     0.2314
+    ]
+   }
+  },
+  {
    "id": "cobalt-room",
    "name": "Cobalt Room",
    "kind": "scene",

@@ -275,12 +275,12 @@ Not much to look at, and hard to stop looking.
 
 One place that follows the light, from morning to night.
 
-| **Moon over Dunes** | **Glass Street** | **Ridge** | **Wave** |
+| **Moon over Dunes** | **Glass Street** | **Lamp in the Wave** | **Ridge** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/moon-over-dunes/preview/tall.webp" width="200" alt="Moon over Dunes"> | <img src="wallpapers/glass-street/preview/tall.webp" width="200" alt="Glass Street"> | <img src="wallpapers/ridge/preview/tall.webp" width="200" alt="Ridge"> | <img src="wallpapers/wave/preview/tall.webp" width="200" alt="Wave"> |
-| A warm light in a ball of glass, floating over violet dunes. | Glass houses by the water, and somebody is home. | A mountain by a lake, from first light to a night of stars. | One long wave of color, by day and by night. |
+| <img src="wallpapers/moon-over-dunes/preview/tall.webp" width="200" alt="Moon over Dunes"> | <img src="wallpapers/glass-street/preview/tall.webp" width="200" alt="Glass Street"> | <img src="wallpapers/lamp-in-the-wave/preview/tall.webp" width="200" alt="Lamp in the Wave"> | <img src="wallpapers/ridge/preview/tall.webp" width="200" alt="Ridge"> |
+| A warm light in a ball of glass, floating over violet dunes. | Glass houses by the water, and somebody is home. | A round lamp rests in a curl of thick glass, and its light runs along the wave. | A mountain by a lake, from first light to a night of stars. |
 
-[See all 9](gallery/day-and-night.md)
+[See all 10](gallery/day-and-night.md)
 
 ### Modern rooms
 
