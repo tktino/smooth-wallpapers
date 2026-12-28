@@ -1,0 +1,63 @@
+{
+  "id": "butter-check",
+  "name": "Butter Check",
+  "kind": "room",
+  "about": "Butter walls, a checkered floor, and a very good tower.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "wallpaper": "butter-check",
+  "icons": "toy-shelf",
+  "shape": "Circle",
+  "font": "Inter",
+  "corner": 28,
+  "day": {
+    "ink": "#241A0E",
+    "panel": "#FFF3D2",
+    "accent": "#B8280F",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp",
+      "day/plate-4.webp",
+      "day/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#1C1510",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  },
+  "night": {
+    "ink": "#FFF0CC",
+    "panel": "#2A2016",
+    "accent": "#F7C64E",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp",
+      "night/plate-4.webp",
+      "night/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFF1D2",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  }
+}

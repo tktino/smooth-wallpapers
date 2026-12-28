@@ -65,9 +65,10 @@ def blur(a, r):
 
 
 def edged(im, halo, dark):
-    """A picture with the soft edge that the launcher lays under it: light on a dark ground, dark on any other. The shadow in the picture gets none."""
-    z = blur(np.clip((np.asarray(im)[..., 3] / 255 - .6) / .3, 0, 1), halo["width"] * im.width / 108)
-    q = np.zeros((im.height, im.width, 4), np.uint8); q[..., :3] = WHITE if dark else NIGHT; q[..., 3] = np.clip(z * 2, 0, 1) * halo["solid"] * 255 + .5
+    """A picture with the soft edge that the launcher lays under it: light on a dark ground, dark on any other. The shadow in the picture gets none.
+    It is left out where the thing itself is, so glass stays clear."""
+    a = np.asarray(im)[..., 3] / 255; z = blur(np.clip((a - .6) / .3, 0, 1), halo["width"] * im.width / 108)
+    q = np.zeros((im.height, im.width, 4), np.uint8); q[..., :3] = WHITE if dark else NIGHT; q[..., 3] = np.clip(z * 2, 0, 1) * (1 - np.clip((a - .6) / .2, 0, 1)) * halo["solid"] * 255 + .5
     return Image.alpha_composite(Image.fromarray(q), im)
 
 

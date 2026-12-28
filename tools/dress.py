@@ -4,6 +4,7 @@ import hashlib, json, math, pathlib, sys
 import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 from drawing import Drawings
+from icons import edged
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FULL, SEEN = 108, 72                                              # an adaptive icon and the part of it that its mask shows
@@ -139,7 +140,8 @@ class Dress:
         """The drawing of a set. [dark] is what it stands on: on home the wallpaper, in the dock the dock."""
         if self.all:
             return self.all.icon(job, self.set["look"], px, dark)
-        return Image.open(ROOT / "icons" / self.o["icons"] / f"{job}.webp").convert("RGBA").resize((px, px), Image.LANCZOS)
+        im = Image.open(ROOT / "icons" / self.o["icons"] / f"{job}.webp").convert("RGBA").resize((px, px), Image.LANCZOS)
+        return edged(im, self.set["halo"], dark) if "halo" in self.set else im      # the soft edge that a set may ask for
 
     def sign(self, m):
         """The one-colored picture of an app, made of the material of the theme. On a clear ground."""

@@ -37,9 +37,19 @@
    "about": "All of them",
    "themes": [
     "cobalt-room",
+    "sorbet-cutouts",
+    "rose-marble",
+    "emerald-lounge",
     "quiet-arches",
+    "butter-check",
+    "liquid-chrome",
+    "shell-room",
     "olive-linen",
-    "lilac-squiggle"
+    "lilac-squiggle",
+    "onyx-glow",
+    "pool-house",
+    "plum-theater",
+    "stripe-pop"
    ]
   },
   {
@@ -251,6 +261,592 @@
    }
   },
   {
+   "id": "sorbet-cutouts",
+   "name": "Sorbet Cutouts",
+   "kind": "room",
+   "about": "Three painted shapes that wandered into a peach room.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "sorbet-cutouts",
+   "icons": "toy-shelf",
+   "shape": "Circle",
+   "font": "Nunito",
+   "corner": 36,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/sorbet-cutouts/preview/day.webp",
+     "bytes": 44068,
+     "sha256": "0dec18f7583f66922ddd103271ae18ba83be14d0e0d8b030a99058d2e63ed227",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/sorbet-cutouts/preview/night.webp",
+     "bytes": 45012,
+     "sha256": "408256844d133c11f48258f9f419f57e6252c11d015ccc91b268f0e6189c8370",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/sorbet-cutouts/day/border.webp",
+     "bytes": 3856,
+     "sha256": "c3a52bb2346a9ab8c59bef6f09e23e549b7309df0473e8bd2b5b4c1bb4d1e1ed",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/sorbet-cutouts/day/plate-0.webp",
+     "bytes": 3498,
+     "sha256": "971555bd61f92d6bcaa1c3ef88da62aa6dfd2c2762cb3f921e4d6c86f1ccc246",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/sorbet-cutouts/day/plate-1.webp",
+     "bytes": 3796,
+     "sha256": "fb54cd74704fb5a3e4cc98fb56ba276078b04e15357fdad5200e04004f5a1c74",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/sorbet-cutouts/day/plate-2.webp",
+     "bytes": 3714,
+     "sha256": "b1f03a41dc0fb9db958c43132fe1695682e1ab81c915ae5e061cba960010d5ed",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/sorbet-cutouts/day/plate-3.webp",
+     "bytes": 3796,
+     "sha256": "eaddbb827dd1a1d269de619e566d31d487b1167c1e09491bd7ad210cfce12f73",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/sorbet-cutouts/day/plate-4.webp",
+     "bytes": 3606,
+     "sha256": "331dc4816726bdfb2333454de414524cdb339191bcc5c4f2e8920af79e35032b",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/sorbet-cutouts/day/plate-5.webp",
+     "bytes": 3750,
+     "sha256": "03ff92819fa9b3e1e5a028b21e1cc69aa87dae108ab258048f8afb9033506217",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/sorbet-cutouts/day/tile.webp",
+     "bytes": 232,
+     "sha256": "137a81f2894378a40fff7723924d7c40af41e240e6b4a88cb0656a553c0c36f4",
+     "w": 192,
+     "h": 192
+    },
+    "night/border.webp": {
+     "path": "themes/sorbet-cutouts/night/border.webp",
+     "bytes": 3868,
+     "sha256": "136652390c4b7b8d63871388842fa4bad8c175fe104d091c95004c8abc01a305",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/sorbet-cutouts/night/plate-0.webp",
+     "bytes": 3826,
+     "sha256": "610abeb1506615c8d4365c064a412177894ffbea5651912041dfe44d8d6ce7b8",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/sorbet-cutouts/night/plate-1.webp",
+     "bytes": 4632,
+     "sha256": "a47fae5db9bba6c01fda5595de55192a290618f05b62217dafc08df9d30856a4",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/sorbet-cutouts/night/plate-2.webp",
+     "bytes": 4792,
+     "sha256": "3b6a40579ca2b7b3be3c191188a37b931d0acc4bb1e1f45da5b8f5906efd801c",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/sorbet-cutouts/night/plate-3.webp",
+     "bytes": 4684,
+     "sha256": "6434b895450926a270991454d965452ca6c989e062081a52d3e632d2f638fa0a",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/sorbet-cutouts/night/plate-4.webp",
+     "bytes": 3900,
+     "sha256": "880fa47756829efd02ab60bd39b81773217ce7083fe74ac88721ec5f0fe3d967",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/sorbet-cutouts/night/plate-5.webp",
+     "bytes": 4528,
+     "sha256": "fd17ae4432a59ada36efc993df2c7043fe731f425526e5cf514c0694efe93703",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/sorbet-cutouts/night/tile.webp",
+     "bytes": 144,
+     "sha256": "586f7d759b37176908f4a31459a911a6cb3ce5978d036a78dc0729f27d16f3fb",
+     "w": 192,
+     "h": 192
+    }
+   },
+   "bytes": 56622,
+   "day": {
+    "ink": "#5A2430",
+    "panel": "#FBE9DA",
+    "accent": "#C03350",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#4A1C28",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 108,
+     "inset": 17
+    }
+   },
+   "night": {
+    "ink": "#FFEDE0",
+    "panel": "#4A2A30",
+    "accent": "#FFA9A0",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFF3E8",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 108,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "rose-marble",
+   "name": "Rose Marble",
+   "kind": "room",
+   "about": "Veined stone, soft pink, and one red lamp.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "rose-marble",
+   "icons": "enamel",
+   "shape": "Soft",
+   "font": "Lora",
+   "corner": 26,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/rose-marble/preview/day.webp",
+     "bytes": 48940,
+     "sha256": "42705b63be0f318c89521bdd3e25c1bbb25e5bf6e0efd5030e62260f0dc57843",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/rose-marble/preview/night.webp",
+     "bytes": 46460,
+     "sha256": "36ae81308e95bfbdc4040687b4d9c1b1e70090a1585effa85c4527e33f84c63d",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/rose-marble/day/border.webp",
+     "bytes": 8342,
+     "sha256": "557dfec66d6a578571602ef053b2a134f67b66216bdc042efcb8a0eda6322121",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/rose-marble/day/plate-0.webp",
+     "bytes": 2504,
+     "sha256": "53f613148495f4ece40ad61be39fda5d063be193d87188b27bb206bd9103ee72",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/rose-marble/day/plate-1.webp",
+     "bytes": 2862,
+     "sha256": "31bdc24efd42bd88d174da1cc70166741bd62774b31ebcb16f42e1f117b0eb4a",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/rose-marble/day/plate-2.webp",
+     "bytes": 2868,
+     "sha256": "70b4d5f8a3698fc51b5cc9d1a2743998080ec6812dccf25c843ba1a8b6aee016",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/rose-marble/day/plate-3.webp",
+     "bytes": 2296,
+     "sha256": "a7c54538123468a3eec26d2d92a11b2a9250c91c39b6bf4d68b699ed287f539a",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/rose-marble/day/plate-4.webp",
+     "bytes": 2880,
+     "sha256": "56f75beee64690ecd7a2b55a09f4dff1ef74c6947d47de15d368f07b92899ca2",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/rose-marble/day/plate-5.webp",
+     "bytes": 2978,
+     "sha256": "2243250ce78b00ad486e40ebee8f565988481dc9bb78cebbfaea775906089448",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/rose-marble/day/tile.webp",
+     "bytes": 270,
+     "sha256": "5dd7de03d5e3f26e334cb70a18311ede64c324e4c92bf0754d124bb516d5983a",
+     "w": 192,
+     "h": 192
+    },
+    "night/border.webp": {
+     "path": "themes/rose-marble/night/border.webp",
+     "bytes": 8230,
+     "sha256": "61cc8d45437e66138f73b2713a45cdb885510940dd8de72678ddd710b78a364f",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/rose-marble/night/plate-0.webp",
+     "bytes": 2100,
+     "sha256": "6aa5c68b5517d6f9f2159a2844fa23bcbba5a650238f2e665590b08b3d45685f",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/rose-marble/night/plate-1.webp",
+     "bytes": 2298,
+     "sha256": "5efa98449c4a7d4ccb8ff411f2876ce6327c00b94382791517041a7d088bb1a9",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/rose-marble/night/plate-2.webp",
+     "bytes": 1910,
+     "sha256": "d55ae357980ea272d610c3d819fbc22290be4f62f5d50b9804179c885738617f",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/rose-marble/night/plate-3.webp",
+     "bytes": 2100,
+     "sha256": "6aa5c68b5517d6f9f2159a2844fa23bcbba5a650238f2e665590b08b3d45685f",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/rose-marble/night/plate-4.webp",
+     "bytes": 2298,
+     "sha256": "5efa98449c4a7d4ccb8ff411f2876ce6327c00b94382791517041a7d088bb1a9",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/rose-marble/night/plate-5.webp",
+     "bytes": 1910,
+     "sha256": "d55ae357980ea272d610c3d819fbc22290be4f62f5d50b9804179c885738617f",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/rose-marble/night/tile.webp",
+     "bytes": 154,
+     "sha256": "4e98270331be5b9bf898cebcaee87e090d536d5c08a1947cff3a262566f23c41",
+     "w": 192,
+     "h": 192
+    }
+   },
+   "bytes": 46000,
+   "day": {
+    "ink": "#4A1E28",
+    "panel": "#F8ECE9",
+    "accent": "#B0141C",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#5A0E18",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 78,
+     "inset": 17
+    }
+   },
+   "night": {
+    "ink": "#FBEAE6",
+    "panel": "#4C2029",
+    "accent": "#FF9A8E",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFEFEA",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 78,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "emerald-lounge",
+   "name": "Emerald Lounge",
+   "kind": "room",
+   "about": "Green velvet, black lacquer, brass. Dinner is at nine.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "emerald-lounge",
+   "icons": "drawn-gold",
+   "shape": "Circle",
+   "font": "Lora",
+   "corner": 28,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/emerald-lounge/preview/day.webp",
+     "bytes": 46190,
+     "sha256": "ee305a111c94d6df27843e6f9603e2ba7ee7bb69286c5a315d6b61b2d66d519a",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/emerald-lounge/preview/night.webp",
+     "bytes": 43474,
+     "sha256": "a15f983f5cd00a13e448d281506f75837f6d5a32e0880fa9755312fac10df6f8",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/emerald-lounge/day/border.webp",
+     "bytes": 9326,
+     "sha256": "c9fb0a226086d3da246ea3e53be1ed0ac594da2cb28eb4e552da513ebe73b340",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/emerald-lounge/day/plate-0.webp",
+     "bytes": 11670,
+     "sha256": "0dedec4b9e12f586bdf0aad75192ad783dc5686bbd0b695b21fd1fc01e2acda3",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/emerald-lounge/day/plate-1.webp",
+     "bytes": 11052,
+     "sha256": "a99297e15f83780c790789bf4cb5951c5ae658de3f7cecc4e7422a2035ea75da",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/emerald-lounge/day/plate-2.webp",
+     "bytes": 7990,
+     "sha256": "455bef850a3057a406f3ee7cc4a516d34539fc3937fa6e127a3985b180b84454",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/emerald-lounge/day/plate-3.webp",
+     "bytes": 11828,
+     "sha256": "5ef99f3827441d14515b4733fdab622b02fd773c7c72208fd13a2d7d1ffd56bd",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/emerald-lounge/day/plate-4.webp",
+     "bytes": 10808,
+     "sha256": "35dacb1ac05e04992096ad497da31e5f7de71dd644446efdd410c26cb5396ac6",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/emerald-lounge/day/plate-5.webp",
+     "bytes": 7956,
+     "sha256": "1999c7348cc8dc5909e5d282b823ee83d739bdc8f8ba2704199053df514e502e",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/emerald-lounge/day/tile.webp",
+     "bytes": 274,
+     "sha256": "1e9d8573f70078f1f097cf2ba8ddb6f767b63b4a592249a9c5fbbb0a0d9dfa6c",
+     "w": 192,
+     "h": 192
+    },
+    "night/border.webp": {
+     "path": "themes/emerald-lounge/night/border.webp",
+     "bytes": 9212,
+     "sha256": "1bf0b004f25dd93e6913f172d3b3714899b46d959d7b7c434a12e92d93d9e24d",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/emerald-lounge/night/plate-0.webp",
+     "bytes": 9802,
+     "sha256": "801730e85d2c8d85845e0ec8f8f90cc5ce1d2ec60b41bcf5ab4fecc9c8aa6c46",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/emerald-lounge/night/plate-1.webp",
+     "bytes": 6636,
+     "sha256": "2f864e1a20db2a84bb2a4e1dfcf2422d49620f25a141a08c89dc680c0cbae10a",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/emerald-lounge/night/plate-2.webp",
+     "bytes": 9452,
+     "sha256": "11265bac887d33e8f04b38332f5bd416517a97a37d9d207717cd3e1070e56a89",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/emerald-lounge/night/plate-3.webp",
+     "bytes": 9798,
+     "sha256": "c39a984f55e89ba0cdd7796295f317d47c866e4dbbeded86aebd5ea2072d357a",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/emerald-lounge/night/plate-4.webp",
+     "bytes": 6636,
+     "sha256": "204ac6f3d6d114d73f4d2bc975e65b61385e1c2f01026ad8b71b5c86a9fcafcb",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/emerald-lounge/night/plate-5.webp",
+     "bytes": 9594,
+     "sha256": "4a486a84df2778e70160a971ec2e3de816007ac86ec12caaebb611755681fab9",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/emerald-lounge/night/tile.webp",
+     "bytes": 134,
+     "sha256": "30f5de74a61fd1395bbba0f83ebb6d1854ffc5cc4997e6132c627bc1b3637acc",
+     "w": 192,
+     "h": 192
+    }
+   },
+   "bytes": 132168,
+   "day": {
+    "ink": "#0B3A28",
+    "panel": "#EDF2EA",
+    "accent": "#8A5A10",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFF3D6",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   },
+   "night": {
+    "ink": "#F2EFDC",
+    "panel": "#0C2A1E",
+    "accent": "#F0BE66",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFE9B8",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   }
+  },
+  {
    "id": "quiet-arches",
    "name": "Quiet Arches",
    "kind": "room",
@@ -441,6 +1037,591 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 84,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "butter-check",
+   "name": "Butter Check",
+   "kind": "room",
+   "about": "Butter walls, a checkered floor, and a very good tower.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "butter-check",
+   "icons": "toy-shelf",
+   "shape": "Circle",
+   "font": "Inter",
+   "corner": 28,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/butter-check/preview/day.webp",
+     "bytes": 50458,
+     "sha256": "b8890ed6ace5ac5c91e29d87335dd477135be6dd4b2659ada8729be0686b0658",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/butter-check/preview/night.webp",
+     "bytes": 49016,
+     "sha256": "8c5c56b67fcef97553f33b3e8981acdf47e079811fa4ba3858361a2031a936a0",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/butter-check/day/border.webp",
+     "bytes": 7292,
+     "sha256": "a7afa6a854758374617e02276ee3683eaa494453a1194cd6cb9ab68f2ccb3f72",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/butter-check/day/plate-0.webp",
+     "bytes": 1784,
+     "sha256": "84a1f7d9f27b7c02d31af86c5c78d2eac79987d9dac4c6776bfa2ccc4d6fb825",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/butter-check/day/plate-1.webp",
+     "bytes": 2606,
+     "sha256": "9ba6fb34798f149db4d7cbca33932a8ba5f9e2d1b7b70711b6b7a7d9e0c6fda6",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/butter-check/day/plate-2.webp",
+     "bytes": 2322,
+     "sha256": "b71339aed502463c5f7c3ce6c84d575c2386458c3955f1e60b7ff71b36ad5bc7",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/butter-check/day/plate-3.webp",
+     "bytes": 1788,
+     "sha256": "b55932f80856d858a9ac14c101b87bf05d39a2dd266143fb101cdc06faf8d483",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/butter-check/day/plate-4.webp",
+     "bytes": 2600,
+     "sha256": "5b635316d681708028f3e12a7727c49cbc318b031b4126625098a47368a15920",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/butter-check/day/plate-5.webp",
+     "bytes": 2332,
+     "sha256": "f57b362761d2f9daaeb75d01a02fddf3d7e6714b062c257332abb3e2f11f5ed4",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/butter-check/day/tile.webp",
+     "bytes": 300,
+     "sha256": "316f257cd58cfe4e93ce557b11570f68b657b11d7f93f2fc4607586254ebd47e",
+     "w": 192,
+     "h": 192
+    },
+    "night/border.webp": {
+     "path": "themes/butter-check/night/border.webp",
+     "bytes": 8822,
+     "sha256": "0504b69324916be79738d21ab1829f5b35fd848f504df9b98c7167a766a16478",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/butter-check/night/plate-0.webp",
+     "bytes": 1836,
+     "sha256": "c09f92e9e8336008986e6962c6b3933be12dff8229f162c373e49194932b28f9",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/butter-check/night/plate-1.webp",
+     "bytes": 4230,
+     "sha256": "72e838a22b63df9a82a6d2e1cc114e0864627b0b3042b33af7614beb154a60b4",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/butter-check/night/plate-2.webp",
+     "bytes": 3102,
+     "sha256": "f2a4e32bf34aa7578933d26a2bdbb25e7f5107964e751d9ddd89fe870b9f3ec5",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/butter-check/night/plate-3.webp",
+     "bytes": 1836,
+     "sha256": "c09f92e9e8336008986e6962c6b3933be12dff8229f162c373e49194932b28f9",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/butter-check/night/plate-4.webp",
+     "bytes": 4230,
+     "sha256": "72e838a22b63df9a82a6d2e1cc114e0864627b0b3042b33af7614beb154a60b4",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/butter-check/night/plate-5.webp",
+     "bytes": 3102,
+     "sha256": "f2a4e32bf34aa7578933d26a2bdbb25e7f5107964e751d9ddd89fe870b9f3ec5",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/butter-check/night/tile.webp",
+     "bytes": 140,
+     "sha256": "7ed3cf199e0f45efbd95a00fb2f6ca6e11ba3bdea81ece5ecb739d965454d88d",
+     "w": 192,
+     "h": 192
+    }
+   },
+   "bytes": 48322,
+   "day": {
+    "ink": "#241A0E",
+    "panel": "#FFF3D2",
+    "accent": "#B8280F",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#1C1510",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   },
+   "night": {
+    "ink": "#FFF0CC",
+    "panel": "#2A2016",
+    "accent": "#F7C64E",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFF1D2",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "liquid-chrome",
+   "name": "Liquid Chrome",
+   "kind": "room",
+   "about": "A mirror that melted, and liked it.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "liquid-chrome",
+   "icons": "pastel-shelf",
+   "shape": "Circle",
+   "font": "Space Grotesk",
+   "corner": 34,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/liquid-chrome/preview/day.webp",
+     "bytes": 42158,
+     "sha256": "9e07242259788fdcae17d2e347bff20926413d922ffbc4f72c75479897044ca2",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/liquid-chrome/preview/night.webp",
+     "bytes": 38728,
+     "sha256": "62ae8d0c35a9c3d8d9d65aa1ec4ccf5fc69affaf44288ac28f933b02554d3b92",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/liquid-chrome/day/border.webp",
+     "bytes": 9274,
+     "sha256": "516a14d7ed1ef0ab3757e5190c7d07c1f8923723e7db887426804ad03e848ff8",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/liquid-chrome/day/plate-0.webp",
+     "bytes": 7008,
+     "sha256": "0b8ef02e4bbd0d42a535379180c4e1b228dcb89a0874104aedb6698a5490516b",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/liquid-chrome/day/plate-1.webp",
+     "bytes": 7504,
+     "sha256": "4dc73eac7a1cc1cc98504be46a6df0ddbb3dd1bd0f46d422b94b887bd5a644b3",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/liquid-chrome/day/plate-2.webp",
+     "bytes": 7912,
+     "sha256": "906c5ea56d07ccf20bfa6181262c62a9087c9e526c67b2feaa992ef8467d759e",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/liquid-chrome/day/plate-3.webp",
+     "bytes": 7110,
+     "sha256": "be9a88e184ffb593481fa2aa512aefb9b70b88d3b1cc12d7fd07668643a66902",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/liquid-chrome/day/plate-4.webp",
+     "bytes": 7472,
+     "sha256": "1328f29814a5c9736977088001cf5d1458d97499d8ef7c6e5f176be5b940ea8b",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/liquid-chrome/day/plate-5.webp",
+     "bytes": 8026,
+     "sha256": "8f01fe193f93b99550fb52db6c0cec46511f0005361db290220fafd07941b2aa",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/liquid-chrome/day/tile.webp",
+     "bytes": 280,
+     "sha256": "6795af12b45e02138c08a33339889416deee70647d1c547654b4474088028b9d",
+     "w": 192,
+     "h": 192
+    },
+    "night/border.webp": {
+     "path": "themes/liquid-chrome/night/border.webp",
+     "bytes": 10442,
+     "sha256": "9055c2bf43ead22bbf856c59ea83e31bc8c30e33bdb9ad8826e8f22ae5a5ec73",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/liquid-chrome/night/plate-0.webp",
+     "bytes": 6092,
+     "sha256": "66ae5c04175456b3bfcd3e299bbb52a59eaa1fb2b0c8dbeba1c2c921c2a6af15",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/liquid-chrome/night/plate-1.webp",
+     "bytes": 6772,
+     "sha256": "c0a6ab2818508bdd6403da68d40b9f33914757452fb25be501c85ed52b6a8bd9",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/liquid-chrome/night/plate-2.webp",
+     "bytes": 6378,
+     "sha256": "1f497f66bfde60a91a54124cddb648130385b99aecce70cb0bc416a8053eb313",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/liquid-chrome/night/plate-3.webp",
+     "bytes": 6100,
+     "sha256": "80d9843ee3d93cc3d100364742e27c35c4b9ec915ee27dff677d5524da129046",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/liquid-chrome/night/plate-4.webp",
+     "bytes": 6748,
+     "sha256": "4d2521b4c534d47e391ec638cd1f4c0919909ede26582a1471731c6a62a7624c",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/liquid-chrome/night/plate-5.webp",
+     "bytes": 6398,
+     "sha256": "5af4520b2ba5a78d170434b20868e30d795fe1b63413b49fbb6dc14260c43ebc",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/liquid-chrome/night/tile.webp",
+     "bytes": 134,
+     "sha256": "288e7933b64bbc31da3f3d5a80925f2081b531157fc515f2cedc79d51f28af0e",
+     "w": 192,
+     "h": 192
+    }
+   },
+   "bytes": 103650,
+   "day": {
+    "ink": "#2A2648",
+    "panel": "#EFEDF7",
+    "accent": "#5A3AB8",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#241F42",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 102,
+     "inset": 17
+    }
+   },
+   "night": {
+    "ink": "#F3F0FF",
+    "panel": "#26223F",
+    "accent": "#DDF75A",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#F4F1FF",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 102,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "shell-room",
+   "name": "Shell Room",
+   "kind": "room",
+   "about": "A velvet seat that thinks it is a pearl.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "shell-room",
+   "icons": "pastel-shelf",
+   "shape": "Flower",
+   "font": "Nunito",
+   "corner": 34,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/shell-room/preview/day.webp",
+     "bytes": 44456,
+     "sha256": "f2c0c8e9ebaf0b8f4462dbcd769ea93397d026ee64f1d49302bea73648485b66",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/shell-room/preview/night.webp",
+     "bytes": 41676,
+     "sha256": "d7e41d5f18d6aeabc22b5af000612b9572c3b67e44ef4d76ad7a27b9617b8c34",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/shell-room/day/border.webp",
+     "bytes": 10926,
+     "sha256": "676c4fd86091237d311f891752077109c32e02f9f4f714e1a308cbf2a78a0f8b",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/shell-room/day/plate-0.webp",
+     "bytes": 2724,
+     "sha256": "c1c7a4723d5f364e57643d8f4c5315d7fb3af0690d6963a0114f10f121adc0d0",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/shell-room/day/plate-1.webp",
+     "bytes": 2302,
+     "sha256": "cb850648d73325453ae0c1b015eb9adbf4d4174270a59d549b0f40b997c1c711",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/shell-room/day/plate-2.webp",
+     "bytes": 2620,
+     "sha256": "8a3101940e78e9b45a1fc38ad7ede1e3edb24cebc09632fc6c84d1848db11a20",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/shell-room/day/plate-3.webp",
+     "bytes": 2714,
+     "sha256": "8d7f3c4ec159d12078f4809feaca9c0a6875197852c1babe922e9c94e947d07e",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/shell-room/day/plate-4.webp",
+     "bytes": 2284,
+     "sha256": "d46dc01f43d76e7b851fa40f37891bd8e422338b7adb3004b4c6dd74345c25b2",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/shell-room/day/plate-5.webp",
+     "bytes": 2628,
+     "sha256": "9a1e42850c8ef0bddd94c65255c117e854270c22ee821d62ca0d10c5780144ad",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/shell-room/day/tile.webp",
+     "bytes": 282,
+     "sha256": "148e0184f797a03912d25fa3995a06e0eace0d57c0025a4e6986e5d058334d7c",
+     "w": 192,
+     "h": 192
+    },
+    "night/border.webp": {
+     "path": "themes/shell-room/night/border.webp",
+     "bytes": 10864,
+     "sha256": "02d17c1311ef936a98530b995a1368c36ad2f78782fba77541553d6d1634d981",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/shell-room/night/plate-0.webp",
+     "bytes": 3286,
+     "sha256": "b488746402499f48f1f97126861a86fcc69a7315742837e9663ded6aad58393f",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/shell-room/night/plate-1.webp",
+     "bytes": 3156,
+     "sha256": "f296aeaebf846ee6b963149d1a86eb94094a5fea648ddd6ef20967d4f92a59ed",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/shell-room/night/plate-2.webp",
+     "bytes": 3538,
+     "sha256": "5613792b1d5d688d9e09530c2e1ceda7906d69d34af19bd9a4d4a029e67bd48b",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/shell-room/night/plate-3.webp",
+     "bytes": 3286,
+     "sha256": "b488746402499f48f1f97126861a86fcc69a7315742837e9663ded6aad58393f",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/shell-room/night/plate-4.webp",
+     "bytes": 3156,
+     "sha256": "f296aeaebf846ee6b963149d1a86eb94094a5fea648ddd6ef20967d4f92a59ed",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/shell-room/night/plate-5.webp",
+     "bytes": 3538,
+     "sha256": "5613792b1d5d688d9e09530c2e1ceda7906d69d34af19bd9a4d4a029e67bd48b",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/shell-room/night/tile.webp",
+     "bytes": 144,
+     "sha256": "cf3a4eb35c533e3096f6ee734be3822af45b5afbb2b025918a1ae08ed47dc9aa",
+     "w": 192,
+     "h": 192
+    }
+   },
+   "bytes": 57448,
+   "day": {
+    "ink": "#5E231E",
+    "panel": "#FCEAE4",
+    "accent": "#B0342C",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#561C18",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 102,
+     "inset": 17
+    }
+   },
+   "night": {
+    "ink": "#FFEAE2",
+    "panel": "#54231F",
+    "accent": "#FFB49C",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFEBE2",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 102,
      "inset": 17
     }
    }
@@ -832,6 +2013,789 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 102,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "onyx-glow",
+   "name": "Onyx Glow",
+   "kind": "room",
+   "about": "Honey stone with a light behind it.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "onyx-glow",
+   "icons": "drawn-night",
+   "shape": "Circle",
+   "font": "Lora",
+   "corner": 28,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/onyx-glow/preview/day.webp",
+     "bytes": 48970,
+     "sha256": "964b862435a9670a5c2c2bd4d74774d529c66857eead7e9b2727d2a84ef0e317",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/onyx-glow/preview/night.webp",
+     "bytes": 44766,
+     "sha256": "3af9e06a747ab71a2d86e4159c06e9248c3f88888cea720e00078a3dcef9a6e0",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/onyx-glow/day/border.webp",
+     "bytes": 9300,
+     "sha256": "728dce2e87b56b90b21eb900e43ae3d67725141bc297ce2edf6794e82e9dda3e",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/onyx-glow/day/plate-0.webp",
+     "bytes": 13742,
+     "sha256": "46527bd9ebc82fb086ff5f94b4df6960b830631c0c32ce55ea959948986a78a3",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/onyx-glow/day/plate-1.webp",
+     "bytes": 13282,
+     "sha256": "e191b2d3a8ae0eb27608d774d08cfc124c562a6314bb2370e1f2ed3b3b4c44bd",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/onyx-glow/day/plate-2.webp",
+     "bytes": 13388,
+     "sha256": "8431049cbf917886160d825be67e74105c1de7801ea8d8bf5f03406697cf959f",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/onyx-glow/day/plate-3.webp",
+     "bytes": 13818,
+     "sha256": "e7d27b199d0b18e7e26427ba40e6ce39c1c78c85a0597e0d482d249f90d9b155",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/onyx-glow/day/plate-4.webp",
+     "bytes": 12874,
+     "sha256": "bcae006cf7142660cff7ef28066c4458573a85c6df479399387bffec08af3633",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/onyx-glow/day/plate-5.webp",
+     "bytes": 13508,
+     "sha256": "e74baf61e7e32969be58d401e6374ffc626ff957e6e7f6197da58820281ecd75",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/onyx-glow/day/tile.webp",
+     "bytes": 244,
+     "sha256": "6ad533ec3873f49f709b64e870f14a31d5e343b861f047a21e69f33e2b38cc77",
+     "w": 192,
+     "h": 192
+    },
+    "night/border.webp": {
+     "path": "themes/onyx-glow/night/border.webp",
+     "bytes": 9124,
+     "sha256": "6c48fef12a103b6d0a0e8bf922632c42b2e428264b3438edf739eccca02937e1",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/onyx-glow/night/plate-0.webp",
+     "bytes": 12884,
+     "sha256": "f38d6f976a07f69b7c81b2759344d0a89c7a093629cba9616fcd019973f632b5",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/onyx-glow/night/plate-1.webp",
+     "bytes": 6434,
+     "sha256": "f81160401cb92dab1687a2fffbeae1219858a19b204fc9f1d4f8e4679d24f5b9",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/onyx-glow/night/plate-2.webp",
+     "bytes": 13022,
+     "sha256": "605a9b70959c833808806a645d064eeed33dd04ac1e9e81872bfc19c69a75b2a",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/onyx-glow/night/plate-3.webp",
+     "bytes": 12354,
+     "sha256": "ef7c09954dcf6f43a152d1c525087c929e0b052b16d88b5952c244699f285afc",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/onyx-glow/night/plate-4.webp",
+     "bytes": 6422,
+     "sha256": "0af2f7ee4b52746a64d3d346c5bdac8a904ed97e906e619836a0535440a3406c",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/onyx-glow/night/plate-5.webp",
+     "bytes": 11260,
+     "sha256": "138f5fc7568d413127bb9029c7873c13f347d4379735b16927f468a94099b72a",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/onyx-glow/night/tile.webp",
+     "bytes": 136,
+     "sha256": "0b42350e0a49c8c87a6a11adee7bef67bced64d72b1d47ea1d420cc6691fb7db",
+     "w": 192,
+     "h": 192
+    }
+   },
+   "bytes": 161792,
+   "day": {
+    "ink": "#3A1C08",
+    "panel": "#FBEACB",
+    "accent": "#9A4A0E",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#3A1A06",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   },
+   "night": {
+    "ink": "#FCEACA",
+    "panel": "#1E1410",
+    "accent": "#F6B65A",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFDFA0",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 84,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "pool-house",
+   "name": "Pool House",
+   "kind": "room",
+   "about": "Pink walls, still water, nobody else around.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "pool-house",
+   "icons": "watercolor",
+   "shape": "Smooth",
+   "font": "Nunito",
+   "corner": 32,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/pool-house/preview/day.webp",
+     "bytes": 47094,
+     "sha256": "abbbfc6ea8984aff32f2e51d4aae77986a548efae32e227125d2670dd0c4e5b0",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/pool-house/preview/night.webp",
+     "bytes": 47888,
+     "sha256": "3b1b38f2574bcca03e642b88bdcc49e4fa80f5517f9af87c19a9e4de495d7ae6",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/pool-house/day/border.webp",
+     "bytes": 3434,
+     "sha256": "ff7ec955b12d9db5d10fdc16940ef7234bcda07a46fbf382a5ea6dc070e38620",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/pool-house/day/plate-0.webp",
+     "bytes": 2234,
+     "sha256": "5d30e9fac9c47029b9fe951fb626662b6b0613ef8d74ba3b554409037a0edfa9",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/pool-house/day/plate-1.webp",
+     "bytes": 2180,
+     "sha256": "a1e908eaa1a13463ef724c7f6d709aba69485d1e04e19e54b62c03337b0717d2",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/pool-house/day/plate-2.webp",
+     "bytes": 2336,
+     "sha256": "6a2f3c420bebebfed1ea7cca3a7c3a10dabb3c63f7f3f165267e093667500cc1",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/pool-house/day/plate-3.webp",
+     "bytes": 2228,
+     "sha256": "005f0f5bad9c1fee866026cb668a37734494a9d05c3018c3eea363b2cc8e279f",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/pool-house/day/plate-4.webp",
+     "bytes": 2190,
+     "sha256": "edcfea195d92c66c3d6376e0d91809151e9e17f98951f924d566b33aa7b7d8c6",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/pool-house/day/plate-5.webp",
+     "bytes": 2330,
+     "sha256": "ee47675e0d3953d857cc9e47cb1dc5333476f42d32937310fc22a26b2c7c30e6",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/pool-house/day/tile.webp",
+     "bytes": 290,
+     "sha256": "7a21129bc81f9f77af85a32ba87a437a1870d38148afa9402af7da71182c2ddb",
+     "w": 192,
+     "h": 192
+    },
+    "night/border.webp": {
+     "path": "themes/pool-house/night/border.webp",
+     "bytes": 3426,
+     "sha256": "5f53a5ca573f41dfa74f029459cf759b2bf597a1c76b4d4ee7477fc02a5e31db",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/pool-house/night/plate-0.webp",
+     "bytes": 2364,
+     "sha256": "342a66e2560062b43715ff587b87f1cb88e76228658b46e218aacd372a6ed7e1",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/pool-house/night/plate-1.webp",
+     "bytes": 2440,
+     "sha256": "1df6a3fe0b4f8aeb92de1b72dad3513509b37701feea1294ab1851a675d1a9bf",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/pool-house/night/plate-2.webp",
+     "bytes": 2018,
+     "sha256": "6e967bb97e5a76200e13faeaa7c13ceb5dece65532bea59520a2f54b46c6eb88",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/pool-house/night/plate-3.webp",
+     "bytes": 2364,
+     "sha256": "342a66e2560062b43715ff587b87f1cb88e76228658b46e218aacd372a6ed7e1",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/pool-house/night/plate-4.webp",
+     "bytes": 2440,
+     "sha256": "1df6a3fe0b4f8aeb92de1b72dad3513509b37701feea1294ab1851a675d1a9bf",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/pool-house/night/plate-5.webp",
+     "bytes": 2018,
+     "sha256": "6e967bb97e5a76200e13faeaa7c13ceb5dece65532bea59520a2f54b46c6eb88",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/pool-house/night/tile.webp",
+     "bytes": 146,
+     "sha256": "316aefdf465e7ad9eba2c0ca0680a9f851447487ab22112345abd17daf33c226",
+     "w": 192,
+     "h": 192
+    }
+   },
+   "bytes": 34438,
+   "day": {
+    "ink": "#0C4650",
+    "panel": "#EAF7F4",
+    "accent": "#C2413C",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFFFFF",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 17
+    }
+   },
+   "night": {
+    "ink": "#E9FAF7",
+    "panel": "#0C353E",
+    "accent": "#FFA79E",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#EFFFFB",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "plum-theater",
+   "name": "Plum Theater",
+   "kind": "room",
+   "about": "Heavy curtains, low light, first row.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "plum-theater",
+   "icons": "glass-shelf",
+   "shape": "Circle",
+   "font": "Lora",
+   "corner": 30,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/plum-theater/preview/day.webp",
+     "bytes": 49318,
+     "sha256": "b2969594192a0f4dcacc659cee0addc734d7794d6e7fbfff1021d9d9f28b5585",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/plum-theater/preview/night.webp",
+     "bytes": 46042,
+     "sha256": "3889308645b48fab4404784e8eaaea26571036dfa253f09c866f2550bbcfbb06",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/plum-theater/day/border.webp",
+     "bytes": 9874,
+     "sha256": "f03f9096d3dcb13e3d7ae2e6757093a31516032e5a5f64ed3b7162ff6e1e6d1b",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/plum-theater/day/plate-0.webp",
+     "bytes": 6034,
+     "sha256": "685b0756501baf39a2c8174f6084b1ac704354661239d1bc7a7e6c9c91be494d",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/plum-theater/day/plate-1.webp",
+     "bytes": 5056,
+     "sha256": "f5f3df167be3408bbfe08d29521f8c0a25137eb215653391e0634d441e3438fb",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/plum-theater/day/plate-2.webp",
+     "bytes": 3042,
+     "sha256": "bcbb140aefc718eff27f39d8246eb32163eadc5fa7a07c8fcf06fd4dc651a084",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/plum-theater/day/plate-3.webp",
+     "bytes": 5970,
+     "sha256": "24c08fe59c98288287315fc675763c27a52053d96927ba854da85f04bf49fa90",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/plum-theater/day/plate-4.webp",
+     "bytes": 5012,
+     "sha256": "3c74d502966a564556a6d3a193ffd563479cc3aa748c12764defd94cc9c0f2a9",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/plum-theater/day/plate-5.webp",
+     "bytes": 3020,
+     "sha256": "1761a3671591ce28c6dea5570588057a32d6d3f57ef0ec474ffcacc895c4d812",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/plum-theater/day/tile.webp",
+     "bytes": 214,
+     "sha256": "7e3a0231406ab4d425aa6db082c1f8f59ebf83ed46f797b640c391279d84e3df",
+     "w": 192,
+     "h": 192
+    },
+    "night/border.webp": {
+     "path": "themes/plum-theater/night/border.webp",
+     "bytes": 9852,
+     "sha256": "98eb28396bdc164ffead3575e6c12f6a19820305d23e273e6d9fc15ff2f8c8ba",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/plum-theater/night/plate-0.webp",
+     "bytes": 4608,
+     "sha256": "28698761123e4d89c115093b7bc7a9029cf4266f474f1597849283e601c8b5ff",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/plum-theater/night/plate-1.webp",
+     "bytes": 3444,
+     "sha256": "bf555de55a28b51001892aa8547038a28b75621c084bbc57847e639f91078bcf",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/plum-theater/night/plate-2.webp",
+     "bytes": 2452,
+     "sha256": "77e2e0d5880bee8329c93cbbc60f3f039281b1279da90af86ab08df145d09bf4",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/plum-theater/night/plate-3.webp",
+     "bytes": 4522,
+     "sha256": "148fc185e905054198c2f5f2b8d94a229dff55b81cb45db01b6f34d61c9663d1",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/plum-theater/night/plate-4.webp",
+     "bytes": 3434,
+     "sha256": "8683b2fc4c562595f49b406ed6fc1a117174ea67f2264d436824a28a6014dcf4",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/plum-theater/night/plate-5.webp",
+     "bytes": 2452,
+     "sha256": "77e2e0d5880bee8329c93cbbc60f3f039281b1279da90af86ab08df145d09bf4",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/plum-theater/night/tile.webp",
+     "bytes": 142,
+     "sha256": "52fc65ca5ec2b2639d978b848f8c1e31c14a1a307f68dee05f0e7d22ef948afe",
+     "w": 192,
+     "h": 192
+    }
+   },
+   "bytes": 69128,
+   "day": {
+    "ink": "#4A1038",
+    "panel": "#FAEBF3",
+    "accent": "#A81C56",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFF0F4",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 90,
+     "inset": 17
+    }
+   },
+   "night": {
+    "ink": "#FFEAF3",
+    "panel": "#3A1030",
+    "accent": "#FFB46E",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFE9DC",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 90,
+     "inset": 17
+    }
+   }
+  },
+  {
+   "id": "stripe-pop",
+   "name": "Stripe Pop",
+   "kind": "room",
+   "about": "A ball, a cone, a drum. Grown-ups may play too.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "wallpaper": "stripe-pop",
+   "icons": "little-town",
+   "shape": "Circle",
+   "font": "Space Grotesk",
+   "corner": 26,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/stripe-pop/preview/day.webp",
+     "bytes": 51600,
+     "sha256": "36c159975b3eac7b7a93c8511c405186f110914e435f9d71f991b055f32a279a",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/stripe-pop/preview/night.webp",
+     "bytes": 48484,
+     "sha256": "d4f6206754f3d1943fa6e075737f6fe7472525c1fe4be3c2cc49646c118643df",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/stripe-pop/day/border.webp",
+     "bytes": 2902,
+     "sha256": "ef722e28889381b64e3e0b1f03180e11c8bd7d0aa5c8f3a0ec4ba33355edae83",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/stripe-pop/day/plate-0.webp",
+     "bytes": 3072,
+     "sha256": "83435049763a370ae04463b69a4982af15c107a54613709763d2bb22f03760d9",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/stripe-pop/day/plate-1.webp",
+     "bytes": 3100,
+     "sha256": "543e54edcd096e4222422cb3abd7c91e96409ac39a26ff3148fa0eff589a8d10",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/stripe-pop/day/plate-2.webp",
+     "bytes": 3274,
+     "sha256": "12f80254b21d2a603a152f4f9f9d8020741deb39579eb744d7f0ee5d7280540e",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-3.webp": {
+     "path": "themes/stripe-pop/day/plate-3.webp",
+     "bytes": 3078,
+     "sha256": "7f5da013eea6f40b9409d1771bd89e6cf824befc3480f73b5e32f2eca1e9b716",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-4.webp": {
+     "path": "themes/stripe-pop/day/plate-4.webp",
+     "bytes": 3120,
+     "sha256": "98afa8c8f26c72325ef68036753cff07ee33cd1d7846570b842917cb70f1f995",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-5.webp": {
+     "path": "themes/stripe-pop/day/plate-5.webp",
+     "bytes": 3270,
+     "sha256": "531ff72a5838df7c0d471732899dcfa4106c8eeb860069486043cfe337002ccc",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/stripe-pop/day/tile.webp",
+     "bytes": 292,
+     "sha256": "b0653316ccd77e3fadb21507165f100fa1d239da6ec5dd0a4734cbb394f183c8",
+     "w": 192,
+     "h": 192
+    },
+    "night/border.webp": {
+     "path": "themes/stripe-pop/night/border.webp",
+     "bytes": 2886,
+     "sha256": "9abc8753a26f11f6c191dc16cfd4d6f8cb86aa05f7b4a11d517efae1e4580edb",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/stripe-pop/night/plate-0.webp",
+     "bytes": 2972,
+     "sha256": "3e45ee74479c3b7e8e87928bc02756a9817fdf1b3411ebb163571b126c90dc88",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/stripe-pop/night/plate-1.webp",
+     "bytes": 3308,
+     "sha256": "fbbf203f770a24c8a884d40dbb0490b83b67a42204f967ef868eb10ff2f108eb",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/stripe-pop/night/plate-2.webp",
+     "bytes": 2646,
+     "sha256": "cfe49db0787d42c74f59f53fd633e77d46e48cdf357945a5e088914c45ba4e11",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-3.webp": {
+     "path": "themes/stripe-pop/night/plate-3.webp",
+     "bytes": 2972,
+     "sha256": "3e45ee74479c3b7e8e87928bc02756a9817fdf1b3411ebb163571b126c90dc88",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-4.webp": {
+     "path": "themes/stripe-pop/night/plate-4.webp",
+     "bytes": 3308,
+     "sha256": "fbbf203f770a24c8a884d40dbb0490b83b67a42204f967ef868eb10ff2f108eb",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-5.webp": {
+     "path": "themes/stripe-pop/night/plate-5.webp",
+     "bytes": 2646,
+     "sha256": "cfe49db0787d42c74f59f53fd633e77d46e48cdf357945a5e088914c45ba4e11",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/stripe-pop/night/tile.webp",
+     "bytes": 146,
+     "sha256": "5ece7a219204ca0fe443c33f71f3d3b0870d67ce7c7dbaf267cfcc52785030b2",
+     "w": 192,
+     "h": 192
+    }
+   },
+   "bytes": 42992,
+   "day": {
+    "ink": "#12295E",
+    "panel": "#F6F1E4",
+    "accent": "#CC2712",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp",
+     "day/plate-3.webp",
+     "day/plate-4.webp",
+     "day/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFFFFF",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 78,
+     "inset": 17
+    }
+   },
+   "night": {
+    "ink": "#F8F2E2",
+    "panel": "#142A60",
+    "accent": "#FFC93A",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp",
+     "night/plate-3.webp",
+     "night/plate-4.webp",
+     "night/plate-5.webp"
+    ],
+    "sign": {
+     "color": "#FFF6E0",
+     "edge": 0.12,
+     "shadow": 0.3
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 78,
      "inset": 17
     }
    }

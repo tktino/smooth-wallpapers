@@ -1,0 +1,63 @@
+{
+  "id": "onyx-glow",
+  "name": "Onyx Glow",
+  "kind": "room",
+  "about": "Honey stone with a light behind it.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "wallpaper": "onyx-glow",
+  "icons": "drawn-night",
+  "shape": "Circle",
+  "font": "Lora",
+  "corner": 28,
+  "day": {
+    "ink": "#3A1C08",
+    "panel": "#FBEACB",
+    "accent": "#9A4A0E",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp",
+      "day/plate-4.webp",
+      "day/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#3A1A06",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  },
+  "night": {
+    "ink": "#FCEACA",
+    "panel": "#1E1410",
+    "accent": "#F6B65A",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp",
+      "night/plate-4.webp",
+      "night/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFDFA0",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 17
+    }
+  }
+}

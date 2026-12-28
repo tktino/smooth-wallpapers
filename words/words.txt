@@ -641,6 +641,17 @@ Pastel Shelf	Pastellregal
 The round things of Toy Shelf in milky pastel, soft and quiet.	Die runden Dinge aus dem Spielzeugregal in milchigem Pastell, sanft und leise.
 Glass Shelf	Glasregal
 Things of violet and blue glass, with a small warm light inside.	Dinge aus violettem und blauem Glas, mit einem kleinen warmen Licht darin.
+Veined stone, soft pink, and one red lamp.	Geäderter Stein, sanftes Rosa und eine rote Lampe.
+Green velvet, black lacquer, brass. Dinner is at nine.	Grüner Samt, schwarzer Lack, Messing. Um neun gibt es Abendessen.
+A ball, a cone, a drum. Grown-ups may play too.	Eine Kugel, ein Kegel, eine Trommel. Auch Erwachsene dürfen spielen.
+Pink walls, still water, nobody else around.	Rosa Wände, stilles Wasser, und sonst niemand da.
+Honey stone with a light behind it.	Honigfarbener Stein mit einem Licht dahinter.
+Butter walls, a checkered floor, and a very good tower.	Buttergelbe Wände, ein karierter Boden und ein sehr guter Turm.
+Three painted shapes that wandered into a peach room.	Drei bemalte Formen, die sich in ein pfirsichfarbenes Zimmer verirrt haben.
+A velvet seat that thinks it is a pearl.	Ein Samtsitz, der sich für eine Perle hält.
+A mirror that melted, and liked it.	Ein Spiegel, der geschmolzen ist und es mochte.
+A sunset, kept in cubes.	Ein Sonnenuntergang, in Würfeln aufbewahrt.
+Heavy curtains, low light, first row.	Schwere Vorhänge, gedämpftes Licht, erste Reihe.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1287,6 +1298,17 @@ Pastel Shelf	Étagère pastel
 The round things of Toy Shelf in milky pastel, soft and quiet.	Les objets ronds de l’étagère à jouets en pastel laiteux, tout en douceur.
 Glass Shelf	Étagère de verre
 Things of violet and blue glass, with a small warm light inside.	Des objets en verre violet et bleu, avec une petite lumière chaude à l’intérieur.
+Veined stone, soft pink, and one red lamp.	De la pierre veinée, un rose doux et une lampe rouge.
+Green velvet, black lacquer, brass. Dinner is at nine.	Velours vert, laque noire, laiton. Le dîner est à neuf heures.
+A ball, a cone, a drum. Grown-ups may play too.	Une boule, un cône, un tambour. Les grands aussi ont le droit de jouer.
+Pink walls, still water, nobody else around.	Des murs roses, une eau calme, et personne d’autre.
+Honey stone with a light behind it.	Une pierre couleur miel, avec une lumière derrière.
+Butter walls, a checkered floor, and a very good tower.	Des murs jaune beurre, un sol à damier et une très belle tour.
+Three painted shapes that wandered into a peach room.	Trois formes peintes qui se sont égarées dans une pièce couleur pêche.
+A velvet seat that thinks it is a pearl.	Un siège de velours qui se prend pour une perle.
+A mirror that melted, and liked it.	Un miroir qui a fondu, et qui a aimé ça.
+A sunset, kept in cubes.	Un coucher de soleil, gardé en cubes.
+Heavy curtains, low light, first row.	Lourds rideaux, lumière tamisée, premier rang.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -1939,6 +1961,17 @@ Pastel Shelf	Estante pastel
 The round things of Toy Shelf in milky pastel, soft and quiet.	Los objetos redondeados del estante de juguetes en tonos pastel lechosos, suaves y serenos.
 Glass Shelf	Estante de cristal
 Things of violet and blue glass, with a small warm light inside.	Objetos de cristal violeta y azul, con una pequeña luz cálida dentro.
+Veined stone, soft pink, and one red lamp.	Piedra veteada, rosa suave y una lámpara roja.
+Green velvet, black lacquer, brass. Dinner is at nine.	Terciopelo verde, laca negra, latón. La cena es a las nueve.
+A ball, a cone, a drum. Grown-ups may play too.	Una bola, un cono, un tambor. Los mayores también pueden jugar.
+Pink walls, still water, nobody else around.	Paredes rosas, agua quieta y nadie más alrededor.
+Honey stone with a light behind it.	Piedra color miel, con una luz detrás.
+Butter walls, a checkered floor, and a very good tower.	Paredes de color mantequilla, un suelo de cuadros y una torre muy buena.
+Three painted shapes that wandered into a peach room.	Tres formas pintadas que se colaron en una habitación color melocotón.
+A velvet seat that thinks it is a pearl.	Un asiento de terciopelo que se cree una perla.
+A mirror that melted, and liked it.	Un espejo que se derritió, y le gustó.
+A sunset, kept in cubes.	Una puesta de sol, guardada en cubos.
+Heavy curtains, low light, first row.	Cortinas pesadas, luz tenue, primera fila.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2608,6 +2641,17 @@ Pastel Shelf	パステルの棚
 The round things of Toy Shelf in milky pastel, soft and quiet.	「おもちゃの棚」のまるいものたちを、ミルクのようなパステルカラーで。やさしく、静かに。
 Glass Shelf	ガラスの棚
 Things of violet and blue glass, with a small warm light inside.	紫と青のガラスでできたものたち。中に小さなあたたかい明かりがともっています。
+Veined stone, soft pink, and one red lamp.	筋の入った石と、やわらかなピンクと、赤いランプがひとつ。
+Green velvet, black lacquer, brass. Dinner is at nine.	緑のベルベット、黒いラッカー、真鍮。夕食は九時です。
+A ball, a cone, a drum. Grown-ups may play too.	玉と、円すいと、円柱。大人も遊んでいいのです。
+Pink walls, still water, nobody else around.	ピンクの壁と静かな水。ほかには誰もいません。
+Honey stone with a light behind it.	蜂蜜色の石と、その後ろの明かり。
+Butter walls, a checkered floor, and a very good tower.	バター色の壁と、市松模様の床と、とてもよくできた塔。
+Three painted shapes that wandered into a peach room.	桃色の部屋に迷い込んだ、色を塗った三つのかたち。
+A velvet seat that thinks it is a pearl.	自分を真珠だと思っている、ベルベットの椅子。
+A mirror that melted, and liked it.	溶けてしまって、それが気に入った鏡。
+A sunset, kept in cubes.	四角いガラスにしまった夕焼け。
+Heavy curtains, low light, first row.	重いカーテン、落とした明かり、最前列。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3277,3 +3321,14 @@ Pastel Shelf	파스텔 선반
 The round things of Toy Shelf in milky pastel, soft and quiet.	장난감 선반의 둥근 물건들을 우윳빛 파스텔로. 부드럽고 차분해요.
 Glass Shelf	유리 선반
 Things of violet and blue glass, with a small warm light inside.	보랏빛과 푸른빛 유리로 만든 물건들. 안에 작고 따뜻한 불빛이 있어요.
+Veined stone, soft pink, and one red lamp.	결이 있는 돌, 은은한 분홍, 그리고 붉은 램프 하나.
+Green velvet, black lacquer, brass. Dinner is at nine.	초록 벨벳, 검은 래커, 황동. 저녁 식사는 아홉 시입니다.
+A ball, a cone, a drum. Grown-ups may play too.	공 하나, 원뿔 하나, 원기둥 하나. 어른도 놀아도 됩니다.
+Pink walls, still water, nobody else around.	분홍 벽, 잔잔한 물, 그리고 아무도 없습니다.
+Honey stone with a light behind it.	꿀빛 돌, 그리고 그 뒤의 불빛.
+Butter walls, a checkered floor, and a very good tower.	버터색 벽, 체크무늬 바닥, 그리고 아주 잘 쌓은 탑.
+Three painted shapes that wandered into a peach room.	복숭아색 방에 흘러든, 색칠한 모양 세 개.
+A velvet seat that thinks it is a pearl.	스스로를 진주라고 여기는 벨벳 의자.
+A mirror that melted, and liked it.	녹아내렸는데, 그게 마음에 든 거울.
+A sunset, kept in cubes.	네모난 유리 속에 담아 둔 노을.
+Heavy curtains, low light, first row.	묵직한 커튼, 낮춘 조명, 맨 앞줄.

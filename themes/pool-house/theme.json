@@ -1,0 +1,64 @@
+{
+  "id": "pool-house",
+  "name": "Pool House",
+  "kind": "room",
+  "about": "Pink walls, still water, nobody else around.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "wallpaper": "pool-house",
+  "icons": "watercolor",
+  "shape": "Smooth",
+  "font": "Nunito",
+  "corner": 32,
+  "day": {
+    "ink": "#0C4650",
+    "panel": "#EAF7F4",
+    "accent": "#C2413C",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp",
+      "day/plate-4.webp",
+      "day/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFFFFF",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 17
+    }
+  },
+  "night": {
+    "ink": "#E9FAF7",
+    "panel": "#0C353E",
+    "accent": "#FFA79E",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp",
+      "night/plate-4.webp",
+      "night/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#EFFFFB",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 17
+    }
+  }
+}
