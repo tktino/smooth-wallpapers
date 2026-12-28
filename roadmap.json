@@ -175,6 +175,10 @@
    "state": "now",
    "items": [
     {
+     "t": "Fix: with the largest letters and display size, holding an icon no longer closes Prism",
+     "s": "now"
+    },
+    {
      "t": "Default icons: one tap back to your own",
      "s": "now"
     },
