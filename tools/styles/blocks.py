@@ -1,7 +1,7 @@
 """Building Blocks, all 61: circles, halves, quarters, squares and triangles in seven colors, put together until they are a thing. Nothing else is allowed: no line, no free curve."""
 from pen import *
 
-r_, b_, y_, g_, p_, n_, k_ = "#F2452D", "#2457F5", "#FFC21A", "#12A56B", "#FF9FC2", "#F4EBDC", "#15172B"
+r_, b_, y_, g_, p_, n_, k_ = "#F2452D", "#2457F5", "#FFC21A", "#12A56B", "#FF9FC2", "#F0DAAF", "#15172B"
 q = lambda x, y, r, k, c: F({"tl": f"M{x} {y}V{y-r}A{r} {r} 0 0 0 {x-r} {y}Z", "tr": f"M{x} {y}H{x+r}A{r} {r} 0 0 0 {x} {y-r}Z", "br": f"M{x} {y}V{y+r}A{r} {r} 0 0 0 {x+r} {y}Z", "bl": f"M{x} {y}H{x-r}A{r} {r} 0 0 0 {x} {y+r}Z"}[k], c)
 h = lambda x, y, r, k, c: F({"t": f"M{x-r} {y}A{r} {r} 0 0 1 {x+r} {y}Z", "b": f"M{x+r} {y}A{r} {r} 0 0 1 {x-r} {y}Z", "l": f"M{x} {y+r}A{r} {r} 0 0 1 {x} {y-r}Z", "r": f"M{x} {y-r}A{r} {r} 0 0 1 {x} {y+r}Z"}[k], c)      # half a circle, on the side k of its middle
 T = lambda d, c: F(d + "Z", c)
@@ -32,7 +32,7 @@ BLOCKS = dict(
     bank=[T("M54 4L4 40H54", b_), T("M54 4L104 40H54", r_), C(54, 28, 8, y_), *[S(10 + 25 * i, 46, 14, 36, c) for i, c in enumerate((n_, y_, n_, y_))], S(4, 88, 100, 14, g_)],
     shopping=[T("M4 8H26L41 66H100V78H31L16 20H4", k_), T("M29 30H104L96 66H38.500", y_), T("M50 30H68V66H54", r_), T("M84 30H104L96 66H82", r_), S(56, 8, 22, 22, b_), h(44, 30, 11, "t", g_), C(44, 92, 11, b_), C(86, 92, 11, p_)],
     food=[h(54, 46, 48, "t", y_), S(4, 50, 100, 12, g_), S(4, 64, 100, 14, r_), S(14, 80, 80, 8, n_), S(24, 82, 60, 20, y_), q(24, 82, 20, "bl", y_), q(84, 82, 20, "br", y_), C(36, 26, 4, n_), C(56, 16, 4, n_), C(74, 30, 4, n_)],
-    flights=[h(54, 18, 13, "t", n_), S(41, 18, 13, 66, n_), S(54, 18, 13, 66, "#DDD0BA"), T("M41 34V66H4", b_), T("M67 34V66H104", r_), T("M41 78V100H18", y_), T("M67 78V100H90", g_), T("M41 84H67L54 104", k_), S(47, 18, 14, 8, k_)],
+    flights=[h(54, 18, 13, "t", n_), S(41, 18, 13, 66, n_), S(54, 18, 13, 66, "#D8BC86"), T("M41 34V66H4", b_), T("M67 34V66H104", r_), T("M41 78V100H18", y_), T("M67 78V100H90", g_), T("M41 84H67L54 104", k_), S(47, 18, 14, 8, k_)],
     travel=[S(34, 4, 40, 10, k_), S(34, 4, 9, 24, k_), S(65, 4, 9, 24, k_), S(6, 24, 32, 70, r_), S(38, 24, 32, 70, y_), S(70, 24, 32, 70, b_), C(54, 59, 14, n_), q(54, 59, 14, "br", g_), q(54, 59, 14, "tl", p_), C(24, 98, 7, k_), C(84, 98, 7, k_)],
     car=[q(48, 50, 34, "tl", b_), q(56, 50, 34, "tr", b_), S(48, 16, 8, 34, k_), q(48, 50, 24, "tl", n_), q(56, 50, 24, "tr", n_), S(4, 50, 100, 32, r_), S(4, 56, 14, 12, y_), S(90, 56, 14, 12, y_), S(38, 58, 32, 12, k_), S(4, 82, 100, 6, k_), h(24, 88, 14, "b", k_), h(84, 88, 14, "b", k_)],
     train=[h(54, 40, 38, "t", g_), S(16, 40, 76, 46, g_), S(26, 28, 26, 28, n_), S(56, 28, 26, 28, n_), C(34, 71, 8, y_), C(74, 71, 8, r_), S(16, 82, 76, 8, k_), T("M24 90H42L28 106H10", b_), T("M84 90H66L80 106H98", b_)],
@@ -76,4 +76,4 @@ def tight(l):
     return [{**x, "group": tight(x["group"])} if "group" in x else {**x, "line": x["fill"], "width": .5} for x in l]
 
 
-STYLE = dict(name="Building Blocks", colors={"a": [r_]}, halo=1.0, jobs={j: dict(layers=tight(l)) for j, l in BLOCKS.items()}, fit="building-blocks")
+STYLE = dict(rim=(1.7, "#FFF6E4"), name="Building Blocks", colors={"a": [r_]}, halo=.95, edge=1.2, jobs={j: dict(layers=tight(l)) for j, l in BLOCKS.items()}, fit="building-blocks")

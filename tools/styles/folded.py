@@ -140,7 +140,7 @@ def folded(job, px, dark):
         if dark:
             inner = np.clip(.18 + 1.05 * glow, 0, 1)[..., None]; warm = hexa("#D8762E") * (1 - inner) + hexa("#FFEBB8" if c in (c_, p_) else "#FF9A45" if c == r_ else "#F0AE68") * inner
             col = col * (.50 + .12 * (c in (o_, b_))) * (1 - lit) + warm * np.clip(t, .6, 1.15)[..., None] ** (.9) * lit
-            if c == b_: col = hexa("#4A2B18") * t[..., None]
+            if c == b_: col = hexa("#6E4527") * t[..., None]
         col = col * paper(px); col = col + (1 - col) * (e * (.55 if not dark else .35))[..., None]; col = col * (1 - (.22 * s))[..., None]
         if up > 0:
             sh = np.clip(soft(go(m, 1.1 * up, 1.9 * up), 1.5 * up) * (1 - m), 0, 1) * (.36 if not dark else .30); rgb *= (1 - sh * (al > 0))[..., None]

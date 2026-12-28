@@ -8609,311 +8609,311 @@
    "files": {
     "assistant.webp": {
      "path": "icons/building-blocks/assistant.webp",
-     "bytes": 4314,
-     "sha256": "ba870285d5bec804fd6d679903a9fdcba23bb4f856d17f71cc21fae077e0bb3b"
+     "bytes": 5278,
+     "sha256": "35f649badb63d42ed3a7590afae712346a5455699c62422e85b57710989449f4"
     },
     "bank.webp": {
      "path": "icons/building-blocks/bank.webp",
-     "bytes": 4282,
-     "sha256": "6b08424bb4991705e4590ffb0e6a0757557b4023dc3c5043180216c30df0272c"
+     "bytes": 5986,
+     "sha256": "5627abca7cc7154d13a7f0b4dd4ae8985bb61b3b48bc2b08c50053232d2d2f04"
     },
     "books.webp": {
      "path": "icons/building-blocks/books.webp",
-     "bytes": 5380,
-     "sha256": "8e4d92e67442fc588bf194e7fb1e1ad8cb8869fd307a2504133e850c5c90482e"
+     "bytes": 6272,
+     "sha256": "fae4212b7740487372f21588f3f211f965799f3a95d738ae1c67a680d54aa907"
     },
     "browser.webp": {
      "path": "icons/building-blocks/browser.webp",
-     "bytes": 5790,
-     "sha256": "ebe4ead33d383805443b6eb5d104b1a5b8abe382b6cd317ec1f474da382fb964"
+     "bytes": 5670,
+     "sha256": "f6ef5f1c216cbf64aeddd53bf56837ab8e375e33c173205621f6683c421356b9"
     },
     "calculator.webp": {
      "path": "icons/building-blocks/calculator.webp",
-     "bytes": 4772,
-     "sha256": "1fed3677d480f7cf475969ab9bd57ee64cd10449c4b5ba7d54266c22317b8280"
+     "bytes": 4990,
+     "sha256": "7c97ee0b3eb7de0078bae07b245bb5cae288be162c8bf2abafe3be5ac4ef8e1c"
     },
     "calendar.webp": {
      "path": "icons/building-blocks/calendar.webp",
-     "bytes": 3050,
-     "sha256": "1455459b2d75a59998166a4c4da041f39bb52410064551bcd1ece77ea402696d"
+     "bytes": 3396,
+     "sha256": "a31159b7dd7c125385b5487376900cd522e8405455e3f6fbed6964afeabdff47"
     },
     "calm.webp": {
      "path": "icons/building-blocks/calm.webp",
-     "bytes": 5132,
-     "sha256": "00ea5a667dde7a0626305beeaeff9f98e2a2e913e48397bfec3173da41643005"
+     "bytes": 6000,
+     "sha256": "6c80255f307787b43d07efbd62035cdc7e288cf6ceaf1b3fede28883520744fc"
     },
     "camera.webp": {
      "path": "icons/building-blocks/camera.webp",
-     "bytes": 5410,
-     "sha256": "87981ba25113454eb09353b7fa43a197bfe4112ca5f428611a1fcccef43212a7"
+     "bytes": 5724,
+     "sha256": "54f9944f367114d7f8fadc37e21beb53355d26038b92a24ba57f8d3e2f13476b"
     },
     "car.webp": {
      "path": "icons/building-blocks/car.webp",
-     "bytes": 5504,
-     "sha256": "461080948d08b6cc4aee65df4557ae1b1f96ca4001d6eecd1b585ff5d46a4b2f"
+     "bytes": 7380,
+     "sha256": "44615060ecf755667aa1a9536e8d84debb4e16b705a9af17978452017aad4db3"
     },
     "clock.webp": {
      "path": "icons/building-blocks/clock.webp",
-     "bytes": 8352,
-     "sha256": "fa6a0d4b95b9132e2a6e6a1abcad47d8081056fa097e835257442f5739cc562d"
+     "bytes": 9652,
+     "sha256": "1926d9790f5e0ba423b93f44ab8ea38acaa217a5050197db1cef064da054424c"
     },
     "cloud.webp": {
      "path": "icons/building-blocks/cloud.webp",
-     "bytes": 4716,
-     "sha256": "aa9c2633863ff8fdf6d72ad93b665312c88b82baa9b29c14dc0d95a194bc206a"
+     "bytes": 6174,
+     "sha256": "1c1e850f1541d4c14d545a0039127cfa3b4718889b4334592fda4ac5f5bcc5b5"
     },
     "coffee.webp": {
      "path": "icons/building-blocks/coffee.webp",
-     "bytes": 3836,
-     "sha256": "fe52bc3677f214e8d2ef62883b0efa89955056953676aafe2e56fe7c0caf3660"
+     "bytes": 5572,
+     "sha256": "c8c4d4cb51cb1e0da0b9b66486061e0ca4f1ef8ed7ad6679c5f74e934a46110b"
     },
     "compass.webp": {
      "path": "icons/building-blocks/compass.webp",
-     "bytes": 9384,
-     "sha256": "b0541613bfa3f05d1c470445a47f3fde0862276bf067ca6ff9e869f33ce3e7f8"
+     "bytes": 11352,
+     "sha256": "6e84913964e354c2fa88cc42629b877b0fd5a899810f5d7754543a993753fc4a"
     },
     "contacts.webp": {
      "path": "icons/building-blocks/contacts.webp",
-     "bytes": 4240,
-     "sha256": "ea3a66d815bf4bf820dd4e3c74cf892f34653cfee5b70bbd6654cf98a17b7f6c"
+     "bytes": 4810,
+     "sha256": "a180d715da6722d5cb0739df5be21e44ae2e654c89b638e4128d10a544a668a1"
     },
     "downloads.webp": {
      "path": "icons/building-blocks/downloads.webp",
-     "bytes": 2384,
-     "sha256": "4e429ed7acb0de51ced9079ae93b4ba50aa074fb9702d9a442c7464831de4e61"
+     "bytes": 4018,
+     "sha256": "306be0b48a7164360f8843a66efd0561816ad486996c3553a750df8bcf18f4bf"
     },
     "drawing.webp": {
      "path": "icons/building-blocks/drawing.webp",
-     "bytes": 7280,
-     "sha256": "d9dd58e5908b4bd2058efac1f5f355a84b42b1a63a3f565619eaced4b1fd8643"
+     "bytes": 7740,
+     "sha256": "5c3a0a135e882468d7942702f6fe8f620981bbff82e4038d80ba732b4138dac7"
     },
     "files.webp": {
      "path": "icons/building-blocks/files.webp",
-     "bytes": 1824,
-     "sha256": "ca6e40d58f0ec1d4e3c640b07c4bd8b1c66003c2e3de790a2261673f7c35ec25"
+     "bytes": 2258,
+     "sha256": "a504a59019e826ac74c9e3a72bedcaec23ef1ec65c845f8d51457913d4b6e013"
     },
     "fitness.webp": {
      "path": "icons/building-blocks/fitness.webp",
-     "bytes": 2574,
-     "sha256": "7bd553d00b874d94bdd5b147a2506dbd0617a225f5816be3a02125b4a39b4df7"
+     "bytes": 3064,
+     "sha256": "11a6ea001a02f35824fc01b115293b22125378fc7a1d53103ddeb16324ad0eda"
     },
     "flashlight.webp": {
      "path": "icons/building-blocks/flashlight.webp",
-     "bytes": 3266,
-     "sha256": "548327ce636e60657da6a8bd361dfc4077616ecfb3dbe320f25f7ccf5025c7b9"
+     "bytes": 3500,
+     "sha256": "310cdf9e4db361569f9d83f469f57f2a3a3a65a42319311fe8f43be9c1f8ed6f"
     },
     "flights.webp": {
      "path": "icons/building-blocks/flights.webp",
-     "bytes": 5014,
-     "sha256": "96a880328bea7770907fae10a78ec27fc1edd3e3f739e87840034b4797faeb37"
+     "bytes": 7012,
+     "sha256": "e318cd520f7424266c824c95d89b5f4dff6635dd918820c4a635def55cf8000a"
     },
     "food.webp": {
      "path": "icons/building-blocks/food.webp",
-     "bytes": 5080,
-     "sha256": "ada04089ecbfc7bae2ebc92db3e67e7fc731d4e8d09d49e13f9240f2c179c7aa"
+     "bytes": 5604,
+     "sha256": "0e28663daf286c917ca293fed8fcf88c2a3b962d5570e38cbebc7565d12c6b36"
     },
     "games.webp": {
      "path": "icons/building-blocks/games.webp",
-     "bytes": 4240,
-     "sha256": "ca604217c0d785d10e5e943672109194539e6117e7b546fdf69701fe52872256"
+     "bytes": 5142,
+     "sha256": "391e59bf5e9b863bd13d0887aea793ec6cb4ed5597d5bec9461bf6bf612e51ae"
     },
     "gifts.webp": {
      "path": "icons/building-blocks/gifts.webp",
-     "bytes": 3424,
-     "sha256": "ab81e6fdd923698c099555a357760f11fd2dd36067e686471ad330fda5fdefe9"
+     "bytes": 4094,
+     "sha256": "d86f5cead1928b6e43fc5b687168f3b4de349d84bc3830801eb256bd0c05874e"
     },
     "health.webp": {
      "path": "icons/building-blocks/health.webp",
-     "bytes": 5420,
-     "sha256": "e776671805765012687a70e3df6959873ac7aba7ffb7e7a5a6f6cfc4591e3bbe"
+     "bytes": 7170,
+     "sha256": "0f02c741a3a552179a00efcc08fd0059fb1dd51a8353ac1b1a4734da2180ae09"
     },
     "home.webp": {
      "path": "icons/building-blocks/home.webp",
-     "bytes": 5112,
-     "sha256": "11d6df1d9c5f46d702561890204cb3e9e772a3f34d57003e412731607dd5ab44"
+     "bytes": 5642,
+     "sha256": "9b98f81f7eb86f6dc9f38f138e9ec7d1cea449a09dc622bfbd703f48cbc6cd4f"
     },
     "mail.webp": {
      "path": "icons/building-blocks/mail.webp",
-     "bytes": 4200,
-     "sha256": "fb17d88037a728205be24827300b8f73f752110eeabf427155b183f83ccd95ac"
+     "bytes": 4140,
+     "sha256": "dfbb36a0101d6f6c0291661df2e534b86bd879e32aabaec62455c8233476f6f7"
     },
     "maps.webp": {
      "path": "icons/building-blocks/maps.webp",
-     "bytes": 6002,
-     "sha256": "8605f6d33c26c2bee44da2863f1ceac9a4bfbb7226d2c384f8230deb2ff76d2d"
+     "bytes": 6400,
+     "sha256": "1ba5bd89ef84ca439b94cacf5b4ecf32d0d195708397c125fb5920fd12b8943b"
     },
     "meetings.webp": {
      "path": "icons/building-blocks/meetings.webp",
-     "bytes": 4760,
-     "sha256": "cb152c6601e0a8511dcff4ffdbb81556a53c4917ada83ca2467834789890e205"
+     "bytes": 5286,
+     "sha256": "591e974e4a405a953634642546d11702bc5c8dc3c684ad1f72ab07f4eac4953f"
     },
     "messages.webp": {
      "path": "icons/building-blocks/messages.webp",
-     "bytes": 6670,
-     "sha256": "6cb6b73dc3bf06b9083cd86c6c441232a244fc6cbac98c2d12e2a48917cc5f3d"
+     "bytes": 8356,
+     "sha256": "e459a8a80107a2ed6a1de6cb1f885580a013573c8ffe135f7151c3a48a940c82"
     },
     "music.webp": {
      "path": "icons/building-blocks/music.webp",
-     "bytes": 5108,
-     "sha256": "69e00ad031f03d897852c4f287a8c6acc291affc8337cfe885cef4a4e27eb3d2"
+     "bytes": 6612,
+     "sha256": "9f5fc002766d1509659d1007ed438bef8aa558bdde38a95e5db239feaa6c3506"
     },
     "news.webp": {
      "path": "icons/building-blocks/news.webp",
-     "bytes": 2760,
-     "sha256": "6893428769853dd903d06af822edeb10b10eb3b9a0274c1cacc1c918f7ec6760"
+     "bytes": 3140,
+     "sha256": "87ebda0bbdb1f0aa1ab3c2ad9a2a44ea1fbf1a00d305a699890a7ebdea315544"
     },
     "notes.webp": {
      "path": "icons/building-blocks/notes.webp",
-     "bytes": 1992,
-     "sha256": "75941e5d25f5e32b1049c739c1c5ed67a87b14eab8c274396833e95367d49e7b"
+     "bytes": 2682,
+     "sha256": "5fe706f3cf8746e34098692c9f288d2e32026d8645a81094328ccdaa6035a1a9"
     },
     "passwords.webp": {
      "path": "icons/building-blocks/passwords.webp",
-     "bytes": 3586,
-     "sha256": "5abb08da77c17ac8a40c52a0847a0267ab678db22223715d944302b77d834473"
+     "bytes": 5286,
+     "sha256": "7d825eeaabbf472e3476a37c93acc98a650603be556626930bdb2c207b8e88df"
     },
     "people.webp": {
      "path": "icons/building-blocks/people.webp",
-     "bytes": 5602,
-     "sha256": "eee7d261c9b89109e4b0b26153ccfde11d68a74ca918a6d8f588492272953bab"
+     "bytes": 7806,
+     "sha256": "18ace5589d9946d2f325d69a145abbd91182df88190c3b620daa73ac136dc3ac"
     },
     "pets.webp": {
      "path": "icons/building-blocks/pets.webp",
-     "bytes": 8324,
-     "sha256": "a1db6640eda8429b222e5fc3fc42a7db33ba26c6f4946079c5b01787728951d9"
+     "bytes": 9626,
+     "sha256": "566bd8ee633eafa04aa21aeabe34a81c389ce0565fabd693e7208b0a1d790820"
     },
     "phone.webp": {
      "path": "icons/building-blocks/phone.webp",
-     "bytes": 6582,
-     "sha256": "14d6e490b5adc71da14279d0dcfc901120571979d195f662d1f6c043723c0a74"
+     "bytes": 7734,
+     "sha256": "680db96bf85dba637027b9cc738396afa6a8b4a8690ee5467ce293645d403436"
     },
     "photos.webp": {
      "path": "icons/building-blocks/photos.webp",
-     "bytes": 4122,
-     "sha256": "cd6650bd82805240d210f450da9a79f7ebf05bd906eeba3665532f4ba6c6fe1d"
+     "bytes": 4282,
+     "sha256": "3749be20d7eee065c530669f43bdd687acdc0288d4144bdc73e73fc776625b88"
     },
     "plants.webp": {
      "path": "icons/building-blocks/plants.webp",
-     "bytes": 4332,
-     "sha256": "2210b2a88e0f153245b392c37280462727016e515205ebbe55b1ec2647ee7444"
+     "bytes": 5882,
+     "sha256": "13861d5cc1067b743b4d9c7a732e901174f34099e7c8a3bf094c3410aff17c0f"
     },
     "podcasts.webp": {
      "path": "icons/building-blocks/podcasts.webp",
-     "bytes": 5284,
-     "sha256": "09d465cc2d94fcdeffea4ac17b44455f6bf14b91d8d7885b44349319b9aabd44"
+     "bytes": 8420,
+     "sha256": "6fcc9e0c00979954896cbc893addf719f1128034527c515c0500271137e37537"
     },
     "radio.webp": {
      "path": "icons/building-blocks/radio.webp",
-     "bytes": 5512,
-     "sha256": "64f3524958d7663aae044bb116e6ae40e11f3b0145897366ac7df98d73116ced"
+     "bytes": 7430,
+     "sha256": "b08101349c71f4dde5e439c656201c615ae48ac915c6d7f6df0a4c225f3fa904"
     },
     "recipes.webp": {
      "path": "icons/building-blocks/recipes.webp",
-     "bytes": 3284,
-     "sha256": "cb48c4aee1af0c9fff57f21e33272a9606d73692bdbbbfc2c1900f5c53890e0e"
+     "bytes": 3518,
+     "sha256": "e0f97b98036bbf8fef2376cd377d6d981396733d9dab0a36df662485f9eb7528"
     },
     "recorder.webp": {
      "path": "icons/building-blocks/recorder.webp",
-     "bytes": 6246,
-     "sha256": "06fa5656b4b1d29473892a44ab287f348de6d02e92ae0fb5e376b712e3e89e2d"
+     "bytes": 7926,
+     "sha256": "4a67263c0adfe997fada4d4336daf5df2e571fe65564146b5d9a4a83becd154b"
     },
     "scanner.webp": {
      "path": "icons/building-blocks/scanner.webp",
-     "bytes": 2024,
-     "sha256": "8fdeecc8acbfce83ecf229b75598734c81cac995cc34679eb59972e2758aff3b"
+     "bytes": 2522,
+     "sha256": "cf5562948aa1a4cf9b61316e1472021be7a6984ac742868b7ada6abaa092a980"
     },
     "school.webp": {
      "path": "icons/building-blocks/school.webp",
-     "bytes": 4424,
-     "sha256": "d818307404acb095933d73101bdd744a8d455762117859283e2481d3ea6839c3"
+     "bytes": 6476,
+     "sha256": "1a5aa151ec72dec93c329bff4a9be4f3b8efebd0883a39d30031a5be9db2f3aa"
     },
     "search.webp": {
      "path": "icons/building-blocks/search.webp",
-     "bytes": 7266,
-     "sha256": "f6b3889c16ab9c528c0266d7446543b622e51666c5463cc4451af6a0fd06bad3"
+     "bytes": 9600,
+     "sha256": "9c92b4dab8e22cb7225b3824c24d258a921da846296770f697da737b02e5161e"
     },
     "security.webp": {
      "path": "icons/building-blocks/security.webp",
-     "bytes": 5152,
-     "sha256": "22a8316103247e346706504ce2b1eb6dd646d27d409dc4058416a5eaa966e8a5"
+     "bytes": 6326,
+     "sha256": "f947586d2644015cedf51399a306ef271763f138955fbc7ebbc0a18b67aeb396"
     },
     "settings.webp": {
      "path": "icons/building-blocks/settings.webp",
-     "bytes": 7820,
-     "sha256": "ed53e78582aa05410da0b985ecce5739b7abb6854bd5a651661ab79fd5eeb4b9"
+     "bytes": 8534,
+     "sha256": "5b0d9150cc198e51a62c6a32b7c9e1db4c11bab09b22139fb54bc43caf61ba07"
     },
     "shopping.webp": {
      "path": "icons/building-blocks/shopping.webp",
-     "bytes": 6578,
-     "sha256": "ee5141d05a5bb1eb235e62a4486f3ee010c436bb11fc90ca49b7bc6d05037cda"
+     "bytes": 8648,
+     "sha256": "c0d5264474399d5d9e64d2699d2c33355ab766b1d6cdc4d08d5f6b7a2656700b"
     },
     "sleep.webp": {
      "path": "icons/building-blocks/sleep.webp",
-     "bytes": 8436,
-     "sha256": "b0b2d081c508d30ff7f90b09a2c9b8386bc48b3b982596133e7ae2a9ba1cae0f"
+     "bytes": 10392,
+     "sha256": "a1120441cef452a7bf0018317512434b6009d7944dea87c8b66b6431aa7bb7e0"
     },
     "sports.webp": {
      "path": "icons/building-blocks/sports.webp",
-     "bytes": 8516,
-     "sha256": "3171879e2263f2bfa95d201f14ecbd2c682035c7ef1280b8025c33bb90d06e3e"
+     "bytes": 8742,
+     "sha256": "732346942c6267f81b5ca8fd2c9687e7ba999117e8c7019edd68e071ce143c20"
     },
     "store.webp": {
      "path": "icons/building-blocks/store.webp",
-     "bytes": 3550,
-     "sha256": "098812d3e6280e4b9d6b0f9e96843e8ba90904d013f269c6284318db38771101"
+     "bytes": 3532,
+     "sha256": "9f0ca97436f981ef760ccda51f8022a078a2e9d3061079a43d4d0d57071fd263"
     },
     "tasks.webp": {
      "path": "icons/building-blocks/tasks.webp",
-     "bytes": 1878,
-     "sha256": "689d5d586ef98bcbc26f89019f7a2ff9537fa2c1fbb9aa04a17ad9cd446d3392"
+     "bytes": 2218,
+     "sha256": "e0a3ea14622566357a08bb0243ef2017e184fa0a7b77aff14bd1539d5d8ee4b7"
     },
     "tickets.webp": {
      "path": "icons/building-blocks/tickets.webp",
-     "bytes": 4478,
-     "sha256": "0fb9c3a2288c974da25a8b5cad0eaf44482f9ba4dd8f144dde280b060ce5671e"
+     "bytes": 4372,
+     "sha256": "8d5ee4ab5ab1cd660a3216ead20eacf3eb187887675dff20feb7aaa79ea331b8"
     },
     "train.webp": {
      "path": "icons/building-blocks/train.webp",
-     "bytes": 5314,
-     "sha256": "44fe2ca4acdc798abdbb4490a617f569c3474a7c425e4c69f00fbe088a392681"
+     "bytes": 7028,
+     "sha256": "4e0750ac5bda9708799ac6a508efe8d986ed13675a98cd6b89e3648ff59686a0"
     },
     "translate.webp": {
      "path": "icons/building-blocks/translate.webp",
-     "bytes": 6222,
-     "sha256": "11f35dca4581cae08c312069863f13d10b6a2e83c464e505afdbc854b13a5047"
+     "bytes": 6724,
+     "sha256": "cbe75132f0317fe02eb8e158fd98eb54f515ae14a563bacfd6efa63efcdde0e9"
     },
     "travel.webp": {
      "path": "icons/building-blocks/travel.webp",
-     "bytes": 3662,
-     "sha256": "3ca0f315e8172b72ceae7c16d1bbd5e45bb16d7f4909e067afbaa1798920874d"
+     "bytes": 4394,
+     "sha256": "2aafae1be643e15dbde93442edc399ac77ee315db40eab5fde216e5da7a0b4c6"
     },
     "tv.webp": {
      "path": "icons/building-blocks/tv.webp",
-     "bytes": 5598,
-     "sha256": "6adb928a5d3b9ed7bb3a024ccf11b266d98d8b9501fd5e29c19d2c7a4a0a8ee8"
+     "bytes": 7556,
+     "sha256": "6b78892d5e2b887d92a837cf006ed236d4659d4bfe40242e256b63835116de9f"
     },
     "video.webp": {
      "path": "icons/building-blocks/video.webp",
-     "bytes": 3454,
-     "sha256": "bd16e70d70781bb9998b39eca00852943b69b4a2ecdae3519d41b178c9e14751"
+     "bytes": 3754,
+     "sha256": "9cc4fa73ec0d9203e503fda5cd59e845843611dae9c7ea1a5ac74bc62a9b0ed8"
     },
     "wallet.webp": {
      "path": "icons/building-blocks/wallet.webp",
-     "bytes": 3034,
-     "sha256": "4c9c3c09e5715655e9f13b31cd8413730499080290994cd3dbf5a4d202e55020"
+     "bytes": 3224,
+     "sha256": "338b3200173a037ab2a0c60dd507e7f37e1b499fa0bc0833f01b54a793010e80"
     },
     "weather.webp": {
      "path": "icons/building-blocks/weather.webp",
-     "bytes": 5698,
-     "sha256": "8862f458ba3ab4568a4bd5a3b0ac1d99cf46df2181de8cd6cfc7a778c9842183"
+     "bytes": 6202,
+     "sha256": "e2e96af2edd16419f300a57a20f7ea01df5b048a635ba7b0b1d668d4d3e7b3aa"
     },
     "work.webp": {
      "path": "icons/building-blocks/work.webp",
-     "bytes": 2044,
-     "sha256": "a2ba84e28a208bae7ae2781b01c5be4743eedfe9f6e9b0c1d3fe2acd392d2bdb"
+     "bytes": 2530,
+     "sha256": "db3307d3749f79bebbe091b7a3c156a21e167892b92941939d02202aedc1a2df"
     }
    },
-   "bytes": 299294,
+   "bytes": 360800,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -8979,8 +8979,8 @@
      "work": "work.webp"
     },
     "halo": {
-     "width": 1.0,
-     "solid": 0.9
+     "width": 1.2,
+     "solid": 0.95
     }
    },
    "night": {
@@ -9048,8 +9048,8 @@
      "work": "work.webp"
     },
     "halo": {
-     "width": 1.0,
-     "solid": 0.9
+     "width": 1.2,
+     "solid": 0.95
     }
    }
   },
@@ -10351,311 +10351,311 @@
    "files": {
     "assistant.webp": {
      "path": "icons/on-foot/assistant.webp",
-     "bytes": 9938,
-     "sha256": "63940fafa560fc5163d9d6bf211a48f8f71043df1142199541b2e714e80f5186"
+     "bytes": 13890,
+     "sha256": "79b1787d03bacaea92ec1985e09d121effd92b94f8d57a7a141e49d01649b2a5"
     },
     "bank.webp": {
      "path": "icons/on-foot/bank.webp",
-     "bytes": 5784,
-     "sha256": "2fe18c189e8a086c43f0a9a6ab4d3d220f4650b5c5a4d0151a5f24d8c6e0d5f8"
+     "bytes": 9394,
+     "sha256": "cc03909298a8501b4d81f5f55298a3eebdaee2eee9b3293f0b23874cf3da7e25"
     },
     "books.webp": {
      "path": "icons/on-foot/books.webp",
-     "bytes": 7776,
-     "sha256": "473aace9b7fbad1356cb71c11ab0610a75e2b527c7fc2c4a602eba888552eb3d"
+     "bytes": 10694,
+     "sha256": "ce0f812332425af344eb296817493dc7fc4a44c07cf7e791ae7a9f16afa13e10"
     },
     "browser.webp": {
      "path": "icons/on-foot/browser.webp",
-     "bytes": 12428,
-     "sha256": "0ee943872211596ce0ba89644c67e899c084a043c0b9bcb194b0030287505d4e"
+     "bytes": 16274,
+     "sha256": "769ed9629cce7f282efda601b6b0775e7babc5a4c1796238a6e99aaf192e010a"
     },
     "calculator.webp": {
      "path": "icons/on-foot/calculator.webp",
-     "bytes": 8568,
-     "sha256": "ed98ad389bcc3e647bb7a2e5247ebf76a3a8228aea06526c2050f08e1fb56f13"
+     "bytes": 12064,
+     "sha256": "d8451b4f3bddbc7dae212853796756d991f863f8f0a39af9cdabd750b590c19b"
     },
     "calendar.webp": {
      "path": "icons/on-foot/calendar.webp",
-     "bytes": 7768,
-     "sha256": "bedb8c36160d8eadc66b2afee04424ebbf52be3ff2cca8ae180ccb435a997389"
+     "bytes": 10814,
+     "sha256": "8e0bba19bb97cfc14ea6ea4ee9c2a101a8e34ae7327b750f34b83161e3fb58d7"
     },
     "calm.webp": {
      "path": "icons/on-foot/calm.webp",
-     "bytes": 9804,
-     "sha256": "88b3f11921a11ab44b9ec091c2805a29a7b61eb9ea732d0bfed4ee197f157540"
+     "bytes": 13934,
+     "sha256": "8724825aef97d4676c809a2fb9ffd78973b7cc8cb539b22402b2f04c4693de5e"
     },
     "camera.webp": {
      "path": "icons/on-foot/camera.webp",
-     "bytes": 9658,
-     "sha256": "13a279e378bde05cbc24129b2171f895b7c3ec35c14cda5db38777fc0a689993"
+     "bytes": 12470,
+     "sha256": "581fb7a6373357e9f09be14a2b4b90e0a3106f0ff03862a3d161145b011af4a1"
     },
     "car.webp": {
      "path": "icons/on-foot/car.webp",
-     "bytes": 11478,
-     "sha256": "843f1457edbd1eba3d033be3a775296c40bbdad44ba40fe0e393f4c586e6e003"
+     "bytes": 14186,
+     "sha256": "8b7861d13451440848c784db196151389f24e11f28ed059b2eb0fd632eaa8376"
     },
     "clock.webp": {
      "path": "icons/on-foot/clock.webp",
-     "bytes": 15714,
-     "sha256": "4c10778c0c3729b672e5bfa636101e53d976edc31fb3e4581912d46f4ec71ea3"
+     "bytes": 20448,
+     "sha256": "ba2be80239666b1823de6d376a14be566e0549921491daa863ddea6b1126accf"
     },
     "cloud.webp": {
      "path": "icons/on-foot/cloud.webp",
-     "bytes": 10206,
-     "sha256": "60590aa3a076ca118f79838a2a7699652b5c5eaf87c02ac5b5a0fcf056a7e362"
+     "bytes": 14918,
+     "sha256": "8dc733783f1ed911937703129f1f3a04ad5456c4c86a08c7536b6f64770fbfc2"
     },
     "coffee.webp": {
      "path": "icons/on-foot/coffee.webp",
-     "bytes": 9350,
-     "sha256": "a5f8fd6dfcd2194fa64e12e63c8b6c16091a9823858d3d4cd28517a1df25b5e0"
+     "bytes": 13930,
+     "sha256": "7d1f0e395f70d4f8a4d5a6cd7856c224e3c4968050e1bad069f2682a2c39c59f"
     },
     "compass.webp": {
      "path": "icons/on-foot/compass.webp",
-     "bytes": 16460,
-     "sha256": "a191455ecaba0fe1ff0e82dca3d72839150c82d9753351f9dbd1d9243713df1c"
+     "bytes": 20592,
+     "sha256": "ed3815a9d489f2e14c44a894a8522d1e585f3b1b3eaaa557f70d9125a73561fd"
     },
     "contacts.webp": {
      "path": "icons/on-foot/contacts.webp",
-     "bytes": 9866,
-     "sha256": "8ea201305923877656f16b78cda39cf317396066389130645c4fa899b8c40691"
+     "bytes": 12464,
+     "sha256": "8957f3bb4ec984c560b4dd1c31d5e760afbb4f00ec3cfd28d6dea6860dd33502"
     },
     "downloads.webp": {
      "path": "icons/on-foot/downloads.webp",
-     "bytes": 7570,
-     "sha256": "ed3b15586432b4b7fbd110550e62154ebd71b06b53f558b38850ddc065975741"
+     "bytes": 10832,
+     "sha256": "b229e66e0469413908a72358f75ad2aeb8ab4dcb0fea952c0fbaab0fc0e2ab4e"
     },
     "drawing.webp": {
      "path": "icons/on-foot/drawing.webp",
-     "bytes": 15202,
-     "sha256": "01a512722e1374f4d26ad5eaabcc7a38d9c9010a707ec0f7963fbc9eaa62b9b5"
+     "bytes": 19654,
+     "sha256": "2855f3a617c9b556654eac51775cdcfecb928b621c7219d8165d90b4f4608751"
     },
     "files.webp": {
      "path": "icons/on-foot/files.webp",
-     "bytes": 9288,
-     "sha256": "0655702329a429cdd681d8db31cafa83f1904e574d11caeca3409eac76994b28"
+     "bytes": 12876,
+     "sha256": "e725055e395449174239a8ff556f073621fcaea61759e6f6c3918fb1304769e0"
     },
     "fitness.webp": {
      "path": "icons/on-foot/fitness.webp",
-     "bytes": 9954,
-     "sha256": "0ef24ec3a1d6e3265c1a5ad7c86e2fdf2e599951b0a57bad86c4a14663c3626d"
+     "bytes": 13464,
+     "sha256": "65a7a69535937b17ac1397a7d2a39b417cf90911f19529f9c8a599228d31d29e"
     },
     "flashlight.webp": {
      "path": "icons/on-foot/flashlight.webp",
-     "bytes": 8736,
-     "sha256": "ac25bf89e552e8cec1db02f78788793a36778c6b370520d2bf0790a9c3092774"
+     "bytes": 12014,
+     "sha256": "b782af55a21eecb297cc004b933a39b012a1f4d9adc9b96314bd14ece4733b2b"
     },
     "flights.webp": {
      "path": "icons/on-foot/flights.webp",
-     "bytes": 9760,
-     "sha256": "0ba00ce0585073208b791f4cc33e6bce0c23df1423644c194b68a5d34ec0e1f7"
+     "bytes": 14284,
+     "sha256": "b3cb3126425948f56ed3e14c28288ca3b84471935247f3c0d5ebee3c1db93c74"
     },
     "food.webp": {
      "path": "icons/on-foot/food.webp",
-     "bytes": 11174,
-     "sha256": "e8e2b3276c320da50410eb92c5050770a70319b5fc5fc91e7736b6dc70240406"
+     "bytes": 15256,
+     "sha256": "6d821557d5be2bfc352868c43cd4f38fb2440ed550bb539849e17f76f10c8e9a"
     },
     "games.webp": {
      "path": "icons/on-foot/games.webp",
-     "bytes": 10338,
-     "sha256": "2695c32b0e70e4bd6a5f15058dff5e08bbc5b81cdcb8aa6fc7536cda9bdf49bc"
+     "bytes": 14536,
+     "sha256": "89949325a344478bb9f9066f71b401019e87a1582eb8d21adef447af3f8d1e14"
     },
     "gifts.webp": {
      "path": "icons/on-foot/gifts.webp",
-     "bytes": 10228,
-     "sha256": "72a7fcf897dd3e857d9c789801ac3b414bd58ece90a5bcc31b8a01e9a6f40182"
+     "bytes": 14322,
+     "sha256": "5aa502eabae70aac1823b5d8b1e89b0b264ac62db7ef5a57a3627ca3f70b3657"
     },
     "health.webp": {
      "path": "icons/on-foot/health.webp",
-     "bytes": 10852,
-     "sha256": "1cdf1de4b4145cfc29257722492bba8d94aa33c9a4c52d92c6aa68e7d26ce24f"
+     "bytes": 15576,
+     "sha256": "eafa554ca4c754c827c191e600cf03159a6110bfcff5f91a2443f5bc3d1310ed"
     },
     "home.webp": {
      "path": "icons/on-foot/home.webp",
-     "bytes": 9840,
-     "sha256": "5e1e3a51c16c0d42f20c9c3b64e1c458e1fe995157bc4a6eb77b97afc9ccc5d0"
+     "bytes": 13992,
+     "sha256": "660f774aba0ea98ed586e777b96fa9eed84f811f90ec4ad32c5ee1ffbf060e66"
     },
     "mail.webp": {
      "path": "icons/on-foot/mail.webp",
-     "bytes": 9124,
-     "sha256": "ba53389ff9ffc8d034bd0a0a2ffb0594d1bb22e94d6c56ac97900ed5f287dc89"
+     "bytes": 12038,
+     "sha256": "9c71e789f16b24302f226aaebd8cd63490b3e4aff191bc5d5b1f9e140ba56baa"
     },
     "maps.webp": {
      "path": "icons/on-foot/maps.webp",
-     "bytes": 12360,
-     "sha256": "ae6042fcf93dd920698cd7b885ecbe1824c6d815fb97949db8176feaaabbe6fe"
+     "bytes": 16098,
+     "sha256": "f0fc06bf19cf05e70a48dc06b39529153cd5ac5dfb6ae7bc166a9509ef73abe6"
     },
     "meetings.webp": {
      "path": "icons/on-foot/meetings.webp",
-     "bytes": 11546,
-     "sha256": "730d55c017832d9ecce37e70b34e9158575011547963ed0209e020e7dcbd5b7f"
+     "bytes": 14514,
+     "sha256": "3f6592f4e149f41c9bac9b533d053198fd281a1340f6952e90b047ea48cbec18"
     },
     "messages.webp": {
      "path": "icons/on-foot/messages.webp",
-     "bytes": 10008,
-     "sha256": "f76f1e4d88baadf976bde751d2d7bfdc69ed31734e95ad5a27965eac248dc5e0"
+     "bytes": 13562,
+     "sha256": "d647b37cc94d9275380f897d1bb6f0e7f01dd2f450b846a0d5c223a9cf9b84cd"
     },
     "music.webp": {
      "path": "icons/on-foot/music.webp",
-     "bytes": 11846,
-     "sha256": "801d06af347d08460166f0839347fb0188a42fb75e6a62042f9811c984b0f33c"
+     "bytes": 16554,
+     "sha256": "5e30e40159004a74ff372fbccffbf7e2ef329d535b0c800a65a132d126e97e95"
     },
     "news.webp": {
      "path": "icons/on-foot/news.webp",
-     "bytes": 6744,
-     "sha256": "e70d2e2c5999c0277489ff85863ca4cdd315c38a3feab1873a6eeb38e4cea704"
+     "bytes": 9056,
+     "sha256": "be68ea3b36db7c3c381553b5d01b3c83f11b28a2ebb07b9f14f3abb0979ff9be"
     },
     "notes.webp": {
      "path": "icons/on-foot/notes.webp",
-     "bytes": 11524,
-     "sha256": "cb577fa8e4516c9c4fedc4029b35f8c831011d82bb4ca40b6729a1951c1be3a8"
+     "bytes": 14762,
+     "sha256": "660890cfe577e117dc715f0ac6fab122567a958e587d9f7ffef1b3cf82dddee3"
     },
     "passwords.webp": {
      "path": "icons/on-foot/passwords.webp",
-     "bytes": 7680,
-     "sha256": "882872ebc8003d4a61158006ba649f4704d55342ca0eeeaa0b5a919800d5cfc3"
+     "bytes": 11882,
+     "sha256": "6a154f838154445e6c8355b66d7d54ce63093ad04b3354303347055fbe9df02b"
     },
     "people.webp": {
      "path": "icons/on-foot/people.webp",
-     "bytes": 13332,
-     "sha256": "5d31fd3595116a32ff1899687a9aacd9e6210887d354dc386f798ffcd00057b7"
+     "bytes": 17546,
+     "sha256": "75866e125060ac31d98e6443e9ee7246fab15bb003d3d2139c17f5575b67d67b"
     },
     "pets.webp": {
      "path": "icons/on-foot/pets.webp",
-     "bytes": 11032,
-     "sha256": "bd03bbec815f1d20132f35afc670763ece1c8b742753259415a3def046e06b82"
+     "bytes": 14488,
+     "sha256": "313a6c6ab1d8529c223d5b0c8dab3d348efa90469fe7417733b61012ccc94540"
     },
     "phone.webp": {
      "path": "icons/on-foot/phone.webp",
-     "bytes": 12844,
-     "sha256": "97ed47d52ff9376f6bdd40fb53877ab9b00a47f51e416c112c41ff08c15ee58b"
+     "bytes": 18118,
+     "sha256": "2977df1859b98028d97e9189f59a358d71975b3bc5c0861c7bd5a0b764ada084"
     },
     "photos.webp": {
      "path": "icons/on-foot/photos.webp",
-     "bytes": 8816,
-     "sha256": "8516df8bacedfb05130dfaf7e2ab277b3615b84710d993f1d7d96c7e8e2e12b3"
+     "bytes": 12448,
+     "sha256": "8791c2a390fa358cb0f801153937ea55be1a868e516d08bd391d7e61fbdd60ae"
     },
     "plants.webp": {
      "path": "icons/on-foot/plants.webp",
-     "bytes": 10042,
-     "sha256": "4c812c324c00ee9ca04205553d0b95eeb86f4a566a4502bababd450bad6c7080"
+     "bytes": 14802,
+     "sha256": "c74438f39153a1a65078975fa982933489c273757a326c0ce145e689bdc8c9fa"
     },
     "podcasts.webp": {
      "path": "icons/on-foot/podcasts.webp",
-     "bytes": 13228,
-     "sha256": "4a91d1d34da04b70c7719d1b3ade5916bf3b3f354b7379394dcd59341917cead"
+     "bytes": 18194,
+     "sha256": "9f60edecc8bef59c4bd01d840f5ec89a25a42e06614c11fa7a748dd300f66b71"
     },
     "radio.webp": {
      "path": "icons/on-foot/radio.webp",
-     "bytes": 11720,
-     "sha256": "79a303df47f1ee51ca7da5d40b74049b81413a5ee984c25c5f9794b639e855cc"
+     "bytes": 15786,
+     "sha256": "60f14d39680cd7c8dc2eb19c491d1e6fa87a8855b224df9bc45c35f175e1e9bf"
     },
     "recipes.webp": {
      "path": "icons/on-foot/recipes.webp",
-     "bytes": 9248,
-     "sha256": "184d731506edaf11356109d933b268a81bc12df133c6033151a3bd98439d74b2"
+     "bytes": 12798,
+     "sha256": "cff0d1d26a313c04db0e17d23cf775f18e87cddc27dbc536c141f10486423715"
     },
     "recorder.webp": {
      "path": "icons/on-foot/recorder.webp",
-     "bytes": 9828,
-     "sha256": "bae9b31a3604d8a6adb20b76439f12b893e3a826b1bd5fe669bd64ab4ac5017b"
+     "bytes": 15164,
+     "sha256": "5136a135ebfc3466afa4108efc29323c48330d2eef62e35c04aaccfe9852f546"
     },
     "scanner.webp": {
      "path": "icons/on-foot/scanner.webp",
-     "bytes": 7258,
-     "sha256": "acef17f743b80f540a9331234ef314ffa83037649a662a910e60e6c8a12e6df3"
+     "bytes": 10480,
+     "sha256": "c3184959b77b399f49bd2986430408939fbc4ebd52bd55622b1fb481bd371fbb"
     },
     "school.webp": {
      "path": "icons/on-foot/school.webp",
-     "bytes": 12222,
-     "sha256": "def9b321b456a2ebe8dcf2d97af7e9ed8d639e8b083e17e4aa67bc81320decc1"
+     "bytes": 17220,
+     "sha256": "c2a6234bff65ae1e3809b28555eb2aad9070d7f9a4eaf54a1b1c963734f643c0"
     },
     "search.webp": {
      "path": "icons/on-foot/search.webp",
-     "bytes": 15690,
-     "sha256": "62cefddd25073f6fac64145c234586db90fcb8d4aff07346c6a124b36d1b6821"
+     "bytes": 20486,
+     "sha256": "1f169a334e76abb8b2184233fbd3ca78ef7b4697c0d1b2914808060bcb23a6c2"
     },
     "security.webp": {
      "path": "icons/on-foot/security.webp",
-     "bytes": 8314,
-     "sha256": "090a9ef4da0fa20e6b1ffe7fd43e4d0869fd8da1857e53435dbb7bdc3207705c"
+     "bytes": 11986,
+     "sha256": "6cd8f7143a6c01bae99dfc9bfc241b4843f0b67b9ce47bfa931c6b0d7e0f3f80"
     },
     "settings.webp": {
      "path": "icons/on-foot/settings.webp",
-     "bytes": 14054,
-     "sha256": "7e3ce3ae2ae524d6aa3ce01e8653442f0b3ca51558a385816cee7eaede2487e7"
+     "bytes": 18726,
+     "sha256": "e37c28e71ed926ce8ba3c62a7a70803d77514f96816c021244563acdbb3f1ef3"
     },
     "shopping.webp": {
      "path": "icons/on-foot/shopping.webp",
-     "bytes": 9190,
-     "sha256": "e291a383c74584b265f194facca72e8233903ddd1beb5e63e08a9ef09063f963"
+     "bytes": 13216,
+     "sha256": "51cda604b7bd043c5ebe868da20222b54761b5e81df89652e49567ce45d839d3"
     },
     "sleep.webp": {
      "path": "icons/on-foot/sleep.webp",
-     "bytes": 10152,
-     "sha256": "212fa662408d92d8c62a9d6e66524c5379257bfa6349a115ba0949acdddf3d38"
+     "bytes": 14996,
+     "sha256": "d3939d505a260e7da93ce857dfd42d24f328772a78dea26b529874ce263e343c"
     },
     "sports.webp": {
      "path": "icons/on-foot/sports.webp",
-     "bytes": 14810,
-     "sha256": "fd8c653c0a9a971d38f6447bcebb56ac6bb52dc2825656649ba59fe533ced7f1"
+     "bytes": 19236,
+     "sha256": "a60d73e418300f0b9a46d5ecd25f2df04efe0f01d40a1f64c91de372f74af670"
     },
     "store.webp": {
      "path": "icons/on-foot/store.webp",
-     "bytes": 9218,
-     "sha256": "ee43d1a3e27600246e3989875a663e0191b4b1b4be8b417c6c98ea8eb17e6789"
+     "bytes": 12272,
+     "sha256": "c74e764f23a516d3cb9aa897637104b9bda34acc0521b12e4990d0e42c7621a8"
     },
     "tasks.webp": {
      "path": "icons/on-foot/tasks.webp",
-     "bytes": 9064,
-     "sha256": "4ff1405dc3c43a10f4fd094427fadb2732c6e1ed5549f0a10f5aedf3cdc0505c"
+     "bytes": 12192,
+     "sha256": "8ef9e2f3b508ef1a61dd13cc82cb27050a99cc6488f03a63aaa2b5ea2ebe9419"
     },
     "tickets.webp": {
      "path": "icons/on-foot/tickets.webp",
-     "bytes": 10332,
-     "sha256": "7f438bbd6037bcdba5a129739f5ce6a61226aff7c8dca919513e4227c5d7c5af"
+     "bytes": 14824,
+     "sha256": "d209c2794f6bc0b32f6e65a93f06d02bcb4f891c24ea8f1f15f97bfa2953d08d"
     },
     "train.webp": {
      "path": "icons/on-foot/train.webp",
-     "bytes": 10778,
-     "sha256": "a187517eca9ce05022f03c0687c07d0453a6d18edbcc1e42677c586fb459780b"
+     "bytes": 14004,
+     "sha256": "a7208c2835d094a986b6adbfd3540fbf9ea5f5be3ce905203fbe2be2b322c111"
     },
     "translate.webp": {
      "path": "icons/on-foot/translate.webp",
-     "bytes": 10318,
-     "sha256": "75dc62d5684537594e6fd4a63a0856d97eb5f23b20bddc1452536ed7917220ed"
+     "bytes": 13122,
+     "sha256": "e9b3d22578284f97611bb8274a8bd44700ef8c279df87df530422ce27ab8c1d6"
     },
     "travel.webp": {
      "path": "icons/on-foot/travel.webp",
-     "bytes": 8104,
-     "sha256": "74567b1d4d683f1d3fb324e4e6af437988167680bf7c3ec097a1d4de3d694033"
+     "bytes": 11300,
+     "sha256": "0641e1cf120cf3fb942de82b2917bc4bb66a42fc48e3ce85fecfb7f7c1e992b3"
     },
     "tv.webp": {
      "path": "icons/on-foot/tv.webp",
-     "bytes": 9598,
-     "sha256": "0e6e4644b4d9944ea2a70e9adb7879bd06a065ac26bbd726934a0e7603bc7d47"
+     "bytes": 13394,
+     "sha256": "77df6192f307679c5c84a8a5fc51bf50e4f0e8e790bb210c21cc52e596fe7356"
     },
     "video.webp": {
      "path": "icons/on-foot/video.webp",
-     "bytes": 9244,
-     "sha256": "b8c7da28a9038173e27e8b5117e88cc5d3d83c355a6848b49c37da9e208e6f07"
+     "bytes": 13274,
+     "sha256": "1070ac914ec8533bb2de74d2a750efdb969bdd27bcdcba4e1b7b01b7acf873ea"
     },
     "wallet.webp": {
      "path": "icons/on-foot/wallet.webp",
-     "bytes": 8894,
-     "sha256": "526601512c6c26d12eab4ba163d519798d3c5d92df61f9a4175ae9768df6dd44"
+     "bytes": 11862,
+     "sha256": "5fadaeff313409e1813068a7a53e80f37670e78e9dc86b2e73e687ece68f6761"
     },
     "weather.webp": {
      "path": "icons/on-foot/weather.webp",
-     "bytes": 11576,
-     "sha256": "c04a7d5d67617a6969e49234fd888cd2086b77454f02e1b3e99fbc78c07c88f4"
+     "bytes": 15970,
+     "sha256": "05cd5ac1415ce85b24b4546a98efbb609ff41b2918ee43f10dc752235a6281cf"
     },
     "work.webp": {
      "path": "icons/on-foot/work.webp",
-     "bytes": 9046,
-     "sha256": "2891e8cc50a0cae412b5dbce604c158cec839b0451f683f4bad98b8001e1e606"
+     "bytes": 12082,
+     "sha256": "2331fcc40b77a5e7bb8d72d77adb388e6ec40abba917ed00c78efeb3ed951a0e"
     }
    },
-   "bytes": 636524,
+   "bytes": 871330,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -10721,7 +10721,7 @@
      "work": "work.webp"
     },
     "halo": {
-     "width": 0.95,
+     "width": 1.2,
      "solid": 0.95
     }
    },
@@ -10790,7 +10790,7 @@
      "work": "work.webp"
     },
     "halo": {
-     "width": 0.95,
+     "width": 1.2,
      "solid": 0.95
     }
    }
@@ -11135,23 +11135,23 @@
     },
     "night/assistant.webp": {
      "path": "icons/folded/night/assistant.webp",
-     "bytes": 20010,
-     "sha256": "e51f13a5c3c5a55241a8510d1856256415941a0d02dd9d637b4bb5f88820bfa6"
+     "bytes": 20490,
+     "sha256": "7f2df81ce1010139cca9c623761738f36b585e223078ef2353f6fc4cd93ff12c"
     },
     "night/bank.webp": {
      "path": "icons/folded/night/bank.webp",
-     "bytes": 20588,
-     "sha256": "bf118f48fc160c2d9ff663b5d97a9753656a8e121dc64d409c5e84674c597930"
+     "bytes": 20842,
+     "sha256": "4423c7abd2cbae0482a087b0c3e0a8de93e383b2e901c535fcef0e35412edbad"
     },
     "night/books.webp": {
      "path": "icons/folded/night/books.webp",
-     "bytes": 21384,
-     "sha256": "82ab33a4f20e9e872aa8f1802d764ac8fc5aaacacd5e0ddce04cad3d46973464"
+     "bytes": 21486,
+     "sha256": "db4b9be0a13b14189c7f08ecfa3deb6d6b1b3c996e3ac51d8c6933f7c97c0f31"
     },
     "night/browser.webp": {
      "path": "icons/folded/night/browser.webp",
-     "bytes": 24004,
-     "sha256": "d09a4bcd8dabb2dbc2c71ca13f9898de2228fc638190f2188072a9f7747d20c8"
+     "bytes": 23958,
+     "sha256": "f5fe43e349cbb6d2d7908b99becd6ceb173ac0093084c03aa92f11e7712eba70"
     },
     "night/calculator.webp": {
      "path": "icons/folded/night/calculator.webp",
@@ -11160,8 +11160,8 @@
     },
     "night/calendar.webp": {
      "path": "icons/folded/night/calendar.webp",
-     "bytes": 20170,
-     "sha256": "310ee9b8547ec3e52536b293db00413cf7e6fda1aca9378f8ccd17e4475e8bad"
+     "bytes": 19872,
+     "sha256": "cec3427cea636375c225461d96a8afc6922352eb85deb3a8f162602a50012b19"
     },
     "night/calm.webp": {
      "path": "icons/folded/night/calm.webp",
@@ -11170,18 +11170,18 @@
     },
     "night/camera.webp": {
      "path": "icons/folded/night/camera.webp",
-     "bytes": 17220,
-     "sha256": "b240ecd9d038a4505109b17cf3be76a8d16509168461d625d183d43fed441631"
+     "bytes": 17386,
+     "sha256": "1183fe6fdf0b37bd114c8680a86933786fc69ef4e0b1bb1c50dc02257288c7fa"
     },
     "night/car.webp": {
      "path": "icons/folded/night/car.webp",
-     "bytes": 16978,
-     "sha256": "7cd943fee42e33615a1500c8f524d822146a92fcb664648ac291b91018e4eb22"
+     "bytes": 17184,
+     "sha256": "7b70f09a2205d5038527ef9d59a854ed169616356473262a2a6734c6b7d563b6"
     },
     "night/clock.webp": {
      "path": "icons/folded/night/clock.webp",
-     "bytes": 25872,
-     "sha256": "e1e4e1a37f3b027d1589682237064b60d3ed69575a7da0e2357b66323ab38348"
+     "bytes": 25864,
+     "sha256": "095bee10f4654fddafa6ead1c236919354288341fca28b4df348c978ef51c514"
     },
     "night/cloud.webp": {
      "path": "icons/folded/night/cloud.webp",
@@ -11190,18 +11190,18 @@
     },
     "night/coffee.webp": {
      "path": "icons/folded/night/coffee.webp",
-     "bytes": 24104,
-     "sha256": "8f798bc1eb037015094f1f2678066f0699d41588bb58ffd6f239d822ecb5dd7c"
+     "bytes": 24252,
+     "sha256": "bce5887c57e5fff913cb77a2d20b712095350a11359ca6bd90d838ccd9eae89a"
     },
     "night/compass.webp": {
      "path": "icons/folded/night/compass.webp",
-     "bytes": 25296,
-     "sha256": "d03c16f06b81b5d7a9242c792d5ec51cead826af17f312b42102c66093700ef6"
+     "bytes": 25482,
+     "sha256": "4e1d274ce203eb78b161e99923e8e258f477d2e8ebe20aa2987f99dff70ce18b"
     },
     "night/contacts.webp": {
      "path": "icons/folded/night/contacts.webp",
-     "bytes": 18710,
-     "sha256": "6c1382c9b039179514bcccd25e5b5816ff461be4aef739e77f4f1413de12f5b0"
+     "bytes": 18936,
+     "sha256": "2cc5bee162a2e32c945db55a36477f5416617edf16215fd16b2ddd6ee0bcd044"
     },
     "night/downloads.webp": {
      "path": "icons/folded/night/downloads.webp",
@@ -11210,8 +11210,8 @@
     },
     "night/drawing.webp": {
      "path": "icons/folded/night/drawing.webp",
-     "bytes": 27872,
-     "sha256": "baf83fc4a019ee82a9f5f9193fb72b6054ec94c6fe73d4b73e9c6e8991e3a15b"
+     "bytes": 27816,
+     "sha256": "d29d051ed1da01be0a1708375c950fb2b69654ad5513707bc02a57385188527a"
     },
     "night/files.webp": {
      "path": "icons/folded/night/files.webp",
@@ -11220,28 +11220,28 @@
     },
     "night/fitness.webp": {
      "path": "icons/folded/night/fitness.webp",
-     "bytes": 10582,
-     "sha256": "e46b822f8a98b41c18a915fd1c2e2da266dca345feec94109761fcee4a59a172"
+     "bytes": 10738,
+     "sha256": "ecd5a0ebfe12672733fb9d111c7558fc6164e64a53415127797ab9ddc9094c86"
     },
     "night/flashlight.webp": {
      "path": "icons/folded/night/flashlight.webp",
-     "bytes": 12880,
-     "sha256": "043c2a2b8db579fea9eeba2777ef1009079f32e8fb05a79a400fcaca9c716ad6"
+     "bytes": 13064,
+     "sha256": "df522f85bf998428c183c90dd287d6388328b71aba835563a4e56989070677eb"
     },
     "night/flights.webp": {
      "path": "icons/folded/night/flights.webp",
-     "bytes": 20828,
-     "sha256": "5d1a67ecd19adb450196eafa8f9235ebe341366a1a48327e567205d6025b40df"
+     "bytes": 20536,
+     "sha256": "a83eb91baf89ecc8ac441d694bf9002ed511a924d7f74dcfc242cafe082539c5"
     },
     "night/food.webp": {
      "path": "icons/folded/night/food.webp",
-     "bytes": 22550,
-     "sha256": "bc0c82fd6bdef1321b7d099a1dba0760141d20ef37a0194a582a25b6e2da2388"
+     "bytes": 22836,
+     "sha256": "9192390e567d0d40f6cdd21ceb9d1f25fb50d63bd633c6c1758f83d5b9bb92a3"
     },
     "night/games.webp": {
      "path": "icons/folded/night/games.webp",
-     "bytes": 17258,
-     "sha256": "db8e0a9835d759fe46d01a44b426e413f2d50bcd845a94c0b5dcc3c9f829adf8"
+     "bytes": 17310,
+     "sha256": "1d2597ad809a2c3a8b72288b4adf9a9acaca2830a3c66a4ecb67748a9432eee9"
     },
     "night/gifts.webp": {
      "path": "icons/folded/night/gifts.webp",
@@ -11255,8 +11255,8 @@
     },
     "night/home.webp": {
      "path": "icons/folded/night/home.webp",
-     "bytes": 17274,
-     "sha256": "263f1568ce62eab1a248c9a5cfa3db78040b45bb0d8c49336f17c526632d651f"
+     "bytes": 17406,
+     "sha256": "4657fcbc8ee58e0bdd233ab1dcc7fd54d0a0529fdb7e1c57045e2070eccd087e"
     },
     "night/mail.webp": {
      "path": "icons/folded/night/mail.webp",
@@ -11275,8 +11275,8 @@
     },
     "night/messages.webp": {
      "path": "icons/folded/night/messages.webp",
-     "bytes": 19864,
-     "sha256": "3e546f72235451b38c83a0ded8708bd74de2abad90693d7e284e6bbcecd71476"
+     "bytes": 19920,
+     "sha256": "24807e1fd9e391f0925b15d62b92045c12a0f2ddcdf21414309717f1233bf09f"
     },
     "night/music.webp": {
      "path": "icons/folded/night/music.webp",
@@ -11285,18 +11285,18 @@
     },
     "night/news.webp": {
      "path": "icons/folded/night/news.webp",
-     "bytes": 19146,
-     "sha256": "24a5b18dc64f837647258babd431e31b13f1a6a9fcc7a7bb8544dd572235df3a"
+     "bytes": 18754,
+     "sha256": "4ad5fec835d2bb698b4b30b3f16823d8ccb769d881936d7c811acd2d16291a1c"
     },
     "night/notes.webp": {
      "path": "icons/folded/night/notes.webp",
      "bytes": 22012,
-     "sha256": "aa98438c78534a40a0425d12305b0657bd262d862ea8823e61e8b0348ddd90b0"
+     "sha256": "90219d146d910b4a841f502743e79eb9f414cd10612a0fdb554262b43003e8ce"
     },
     "night/passwords.webp": {
      "path": "icons/folded/night/passwords.webp",
-     "bytes": 15404,
-     "sha256": "cde3dc9bbed3fc7de6332ca867065ef6f0023af16d3854f75c3ce6dadd2414e3"
+     "bytes": 15976,
+     "sha256": "52094a3642faae92f532eb1aa9297276c516daa7c1085a32145f1932ec698b18"
     },
     "night/people.webp": {
      "path": "icons/folded/night/people.webp",
@@ -11305,8 +11305,8 @@
     },
     "night/pets.webp": {
      "path": "icons/folded/night/pets.webp",
-     "bytes": 22904,
-     "sha256": "af49071d1dbd8f9274a75ec3478556249801e1d7174bc99e9aa2dba634baf2a0"
+     "bytes": 22986,
+     "sha256": "65d1b660b9ee6902682208d3a1801da0312931a56a4de0ca74a8445bc35f02a1"
     },
     "night/phone.webp": {
      "path": "icons/folded/night/phone.webp",
@@ -11315,13 +11315,13 @@
     },
     "night/photos.webp": {
      "path": "icons/folded/night/photos.webp",
-     "bytes": 20628,
-     "sha256": "f9635a487b74373a7d5f55b6797ff2aa501b36b5d9179f35ed488ae651732f75"
+     "bytes": 20646,
+     "sha256": "952389bd7498a94da1aae7a6a81872e88884044642bccdd26993b0758bed8acf"
     },
     "night/plants.webp": {
      "path": "icons/folded/night/plants.webp",
-     "bytes": 21338,
-     "sha256": "5931086a5b9bf189229e00040dab5f31d558477f3c7c90145cd889f44eafac52"
+     "bytes": 21524,
+     "sha256": "e99ad2f94342dd9bba9c5dd52e6bae5909bea83e99814b0a1765a8782312025b"
     },
     "night/podcasts.webp": {
      "path": "icons/folded/night/podcasts.webp",
@@ -11330,33 +11330,33 @@
     },
     "night/radio.webp": {
      "path": "icons/folded/night/radio.webp",
-     "bytes": 20240,
-     "sha256": "2d1d0be755be46ef0fc35f918428fe01d945b09e96dc9f471a48e0dd44264ea1"
+     "bytes": 20662,
+     "sha256": "49e2cc5cf8324635fa6614238bc8bdfc381220504f82fa75c5f6c1cf7efc3fea"
     },
     "night/recipes.webp": {
      "path": "icons/folded/night/recipes.webp",
-     "bytes": 16394,
-     "sha256": "e3baa73156ed1ae9aef5f39c69d686a19bc30f6901ab033385364c3b597bdd5f"
+     "bytes": 16648,
+     "sha256": "caaf688a4d517aecbcd8573451b42341e770f63e121ae746954cefffec63b2d4"
     },
     "night/recorder.webp": {
      "path": "icons/folded/night/recorder.webp",
-     "bytes": 13970,
-     "sha256": "15c6209ef4cede01432018905b0a5ae86e5d2a4ebcf9cdd85936b2978424db9e"
+     "bytes": 14576,
+     "sha256": "8c91206819a4b46953b49366ae4f08e57080bfa3cd8f165583602513c8d0d7ba"
     },
     "night/scanner.webp": {
      "path": "icons/folded/night/scanner.webp",
-     "bytes": 17470,
-     "sha256": "780539c6b7bed6a8379fc32f7445b825241c15bf6cad731e8d0451e5d3207709"
+     "bytes": 17534,
+     "sha256": "a23a92929ec31fbe06d0c1927419131022faef3be7f02f27adb14228163f66d9"
     },
     "night/school.webp": {
      "path": "icons/folded/night/school.webp",
-     "bytes": 15416,
-     "sha256": "b62041f1c48645f7fbd0d8262228cea682115cf600b8eeeac4ba9427c6a539fb"
+     "bytes": 16380,
+     "sha256": "ce7137ca19cada839dfe59944d6e9efe3e68616398b524329ef065980530fbc8"
     },
     "night/search.webp": {
      "path": "icons/folded/night/search.webp",
-     "bytes": 22264,
-     "sha256": "c763ba2079b36a7d657bd74ef60d09a680746c1580d4bcd2e93c334737d80200"
+     "bytes": 22674,
+     "sha256": "a3a7488186dbef69af2d9ea58f848487ca5ae0ed09729b9cbc89c5eedab74452"
     },
     "night/security.webp": {
      "path": "icons/folded/night/security.webp",
@@ -11370,8 +11370,8 @@
     },
     "night/shopping.webp": {
      "path": "icons/folded/night/shopping.webp",
-     "bytes": 25082,
-     "sha256": "4860f81a64f0ae4019c849b188a866eaa5f90527cf8fba826339d84d428fa238"
+     "bytes": 25382,
+     "sha256": "d4514ab953cae1f40efef96f4cd6dc83743555a2636a9bbadcb28b858e79f1f9"
     },
     "night/sleep.webp": {
      "path": "icons/folded/night/sleep.webp",
@@ -11380,18 +11380,18 @@
     },
     "night/sports.webp": {
      "path": "icons/folded/night/sports.webp",
-     "bytes": 27618,
-     "sha256": "7ba4482a1317e8d13dae4fe0304c2b094478eb8a0b5f79f2cf0fc4e3f66d6090"
+     "bytes": 27672,
+     "sha256": "6b03a363035e56582d7db515b507af37cc0d53a0435e09cf99c757ddee6e90bc"
     },
     "night/store.webp": {
      "path": "icons/folded/night/store.webp",
-     "bytes": 21976,
-     "sha256": "da753bd0258a63c7f6b823cd87830a7525898c74ee3a1dc661778c9e48cb3f21"
+     "bytes": 22574,
+     "sha256": "9afb2e3cf87eecf193724be9a15bd89f35a3bad31efc29a7f922b66a9944b229"
     },
     "night/tasks.webp": {
      "path": "icons/folded/night/tasks.webp",
-     "bytes": 18302,
-     "sha256": "4075cbd42051dcccf8dfe7ca4e5b726ec939ceb10cf74aef99ffadac8da87eb6"
+     "bytes": 18590,
+     "sha256": "3c5ae8b6a672722ae8e64a1f9033e178eef5dbcaebc3d0d84a9db0b093d3df8f"
     },
     "night/tickets.webp": {
      "path": "icons/folded/night/tickets.webp",
@@ -11400,28 +11400,28 @@
     },
     "night/train.webp": {
      "path": "icons/folded/night/train.webp",
-     "bytes": 20596,
-     "sha256": "3837b46ef80426cf467ce8dacb810e54e7c8da4be690f0b3ac5d84fba92c2d93"
+     "bytes": 20744,
+     "sha256": "186a03447539736e0724abeaa03f005197bdad052fac96ba9d6c400ca2e62dd3"
     },
     "night/translate.webp": {
      "path": "icons/folded/night/translate.webp",
-     "bytes": 20102,
-     "sha256": "8dd7d319acc97940aa88592df08532146a99f6438062676e634bde31ca9079b6"
+     "bytes": 19920,
+     "sha256": "8c74bc794a467a8b15013cae22b3c30dffc31048139dbcf42f0390205b541e59"
     },
     "night/travel.webp": {
      "path": "icons/folded/night/travel.webp",
-     "bytes": 15406,
-     "sha256": "c4f35fdb4fd577ec2cb0511b60d876c87bb83eaea40ec7f63138384b2d45b2cf"
+     "bytes": 15604,
+     "sha256": "3f9926159804e1c0a9e6e55a1fcb8d0152f11252e6f72ea7d671eed98a45086e"
     },
     "night/tv.webp": {
      "path": "icons/folded/night/tv.webp",
-     "bytes": 21164,
-     "sha256": "4e09ed51e24d2957b6429cc835e3d9ca1b5b1724d23447520ad13a2675b25f64"
+     "bytes": 21922,
+     "sha256": "6d33ae2a6ed60802c0d63acc9a19d8b9ec5c2788a7985c26170c615a686b1dfd"
     },
     "night/video.webp": {
      "path": "icons/folded/night/video.webp",
-     "bytes": 20408,
-     "sha256": "9b3f956eb44c575fbfd16a544b343273395a91fd74ea9ee10085b70cf9d235fe"
+     "bytes": 20236,
+     "sha256": "ae45aec36a9b996b452db4eae0545eb84fc20f3ff9361c94fbf05002cf7b5c0f"
     },
     "night/wallet.webp": {
      "path": "icons/folded/night/wallet.webp",
@@ -11435,11 +11435,11 @@
     },
     "night/work.webp": {
      "path": "icons/folded/night/work.webp",
-     "bytes": 15962,
-     "sha256": "adc45b7cc40841a6ca4cd72e9dafa35d0db255c1268c0062f2b5a8f354b709c2"
+     "bytes": 16206,
+     "sha256": "ef5b17f471522b4211bbf69936535bc7bf322ca6d6053682b88c7457efcd684d"
     }
    },
-   "bytes": 2471856,
+   "bytes": 2479210,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",

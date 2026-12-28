@@ -75,5 +75,5 @@ MORE = dict(
     tasks=(go([*B_(18, 10, 72, 68, 7), *t(rr(27, 20, 54, 50, 3), "w", 4), *B_(38, 3, 32, 14, 4, "b"), L("M34 60L38 64L45 56", GR, 4.500), K("M52 61H73", w=4)], 78, (54, 34, .85), down, up, (18, 54, 90, 54)), BL, YE),
     meetings=(go([*t("M76 38L98 22V66L76 52Z", "b"), *B_(10, 14, 66, 64, 11), C(43, 44, 24, "w"), O(43, 44, 24, "k", 4)], 78, (43, 40, .95), down, None, (10, 58, 90, 58), (34, 56)), TE, YE))
 ALL_ = {**{j: (l, *FOOT_C[j]) for j, l in FOOT.items()}, **MORE}
-STYLE = dict(name="On Foot", colors={"w": ["#FFFFFF"], "k": ["#15172B"]}, halo=.95, edge=1.1, fit="on-foot",
+STYLE = dict(rim=(1.7, "#FFF6E4"), name="On Foot", colors={"w": ["#FFFFFF"], "k": ["#15172B"]}, halo=.95, edge=1.2, fit="on-foot",
              jobs={j: dict(layers=[G(l, size=.96)], colors={"a": [a], "b": [b]}) for j, (l, a, b) in ALL_.items()})

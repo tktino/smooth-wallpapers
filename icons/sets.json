@@ -665,15 +665,15 @@
    "day": {
     "drawn": "all",
     "halo": {
-     "width": 1.0,
-     "solid": 0.9
+     "width": 1.2,
+     "solid": 0.95
     }
    },
    "night": {
     "drawn": "all",
     "halo": {
-     "width": 1.0,
-     "solid": 0.9
+     "width": 1.2,
+     "solid": 0.95
     }
    }
   },
@@ -767,14 +767,14 @@
    "day": {
     "drawn": "all",
     "halo": {
-     "width": 0.95,
+     "width": 1.2,
      "solid": 0.95
     }
    },
    "night": {
     "drawn": "all",
     "halo": {
-     "width": 0.95,
+     "width": 1.2,
      "solid": 0.95
     }
    }

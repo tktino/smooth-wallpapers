@@ -31,6 +31,16 @@ def edge(im, solid, dark, width=1.2):
     return Image.alpha_composite(Image.fromarray(q), im)
 
 
+def rimmed(im, width, color, size=.955):
+    """A clean edge of paper around the whole thing, so that dark parts hold on a dark ground. It is a part of the picture. The thing gets a little smaller to make room."""
+    px = im.width; k = round(px * size); o = Image.new("RGBA", im.size, (0, 0, 0, 0)); o.paste(im.resize((k, k), Image.LANCZOS), ((px - k) // 2,) * 2)
+    a = np.asarray(o.getchannel("A")); r = width * px / 108; z = a.copy()
+    for q in range(48):
+        for w in (r, r / 2):
+            z = np.maximum(z, np.roll(a, (round(w * np.sin(q * np.pi / 24)), round(w * np.cos(q * np.pi / 24))), (0, 1)))
+    b = Image.new("RGBA", im.size, color); b.putalpha(Image.fromarray(np.uint8(np.clip((z / 255 - .2) / .6, 0, 1) * 255 + .5))); im = Image.alpha_composite(b, o); im.putalpha(b.getchannel("A")); return im
+
+
 def icon(s, job, px, dark):
     """One icon. dark is what it stands on."""
     if "draw" in s:
@@ -41,6 +51,8 @@ def icon(s, job, px, dark):
         if s.get("fit") in FIT:
             z, x, y = FIT[s["fit"]][job]; q = {**q, "layers": [{"group": q["layers"], "size": z, "move": [x, y]}]}
         im = Drawings({"format": 1, "colors": c, "jobs": {job: q}, "looks": {"x": {}}}).icon(job, "x", px)
+    if s.get("rim"):
+        im = rimmed(im, *s["rim"])
     if s.get("halo"):                                            # Line and Glyph change their ink, so their edge is the other one
         im = edge(im, s["halo"], (not dark) if "night" in s else dark, s.get("edge", 1.2))
     return im

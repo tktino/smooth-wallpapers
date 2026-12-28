@@ -21,6 +21,8 @@ flashlight compass scanner passwords security assistant search downloads cloud h
 MUST = {"id", "name", "about", "tags", "colors", "by", "license", "added", "day", "night"}
 GROUNDS = {"light": (247, 247, 245), "middle": (122, 122, 122), "dark": (10, 13, 22)}
 LEAST, CLEAR = 3.0, 60          # at least 3 to 1, along at least 60 percent of the outline
+NEAR, PART = 20, 5             # a color is as good as the ground if it is closer than this, and no lost part may have more than 5 percent of a thing
+FROM_BEFORE = {"little-town", "tile-street", "toy-shelf", "pastel-shelf", "glass-shelf", "sticker", "gradient", "pixel", "flat", "linocut", "folded"}     # looked at and passed by eye before there was this rule: said with --numbers, not refused
 SOFT_MIDDLE = 2.0               # a soft edge cannot reach 3 to 1 on middle gray, where even black has only 4.5: 2 to 1 there
 LEVELS = 60                     # a soft shadow with fewer steps of transparency turns into rings
 NIGHT, WHITE = (7, 12, 30), (255, 255, 255)
@@ -96,6 +98,38 @@ def seen_dots(im, n, rgb):
     return 100 * good / all_ if all_ else 0
 
 
+def lab(rgb):
+    c = np.asarray(rgb, np.float32) / 255; c = np.where(c > .04045, ((c + .055) / 1.055) ** 2.4, c / 12.92)
+    x = np.stack([(c * m).sum(-1) for m in ((.4339, .3762, .1899), (.2126, .7152, .0722), (.0177, .1095, .8728))], -1); q = np.where(x > .008856, np.cbrt(x), 7.787 * x + 16 / 116)
+    return np.stack([116 * q[..., 1] - 16, 500 * (q[..., 0] - q[..., 1]), 200 * (q[..., 1] - q[..., 2])], -1)
+
+
+def grow(m, n):
+    for _ in range(n):
+        q = m.copy(); q[1:] |= m[:-1]; q[:-1] |= m[1:]; q[:, 1:] |= m[:, :-1]; q[:, :-1] |= m[:, 1:]; m = q
+    return m
+
+
+def flood(seed, free):
+    """All that can be reached from seed through free."""
+    while True:
+        q = seed.copy(); q[1:] |= seed[:-1] & free[1:]; q[:-1] |= q[1:] & free[:-1]; q[:, 1:] |= q[:, :-1] & free[:, 1:]; q[:, :-1] |= q[:, 1:] & free[:, :-1]
+        if (q == seed).all():
+            return q
+        seed = q
+
+
+def lost(thing, full, rgb):
+    """Percent of the thing that its largest lost part has. A part is lost if it has nearly the color of the ground and no line of three pixels of 192 keeps it from running out into it: the dark shackle of a lock on a dark ground."""
+    m = 6; a = np.pad(np.asarray(thing)[..., 3], m) > 153; g = Image.new("RGBA", (a.shape[1], a.shape[0]), rgb + (255,)); g.alpha_composite(full, (m, m))
+    wall = np.sqrt(((lab(np.asarray(g)[..., :3]) - lab(np.array(rgb, np.float32))) ** 2).sum(-1)) >= NEAR; same = ~wall
+    wall = grow(~grow(~wall, 1), 1); rim = np.zeros_like(a); rim[0] = rim[-1] = rim[:, 0] = rim[:, -1] = True
+    p = flood(rim, ~wall) & a & same; left = grow(~grow(~p, 3), 3) & p; best = 0                                      # a thin rim is no part
+    while left.sum() > best:
+        s = np.zeros_like(a); s[tuple(np.argwhere(left)[0])] = True; s = flood(s, left); best = max(best, int(s.sum())); left &= ~s
+    return 100 * best / a.sum()
+
+
 def look_at(job):
     """What is wrong with one drawing in one look, and its numbers."""
     d, look, name = job; d = Drawings(d); wrong, out = [], {}
@@ -132,12 +166,15 @@ def picture_at(job):
     n = len(np.unique(a[(a > 0) & (a < 128)]))
     if ((a > 0) & (a < 60)).mean() > .01 and n < LEVELS:          # a hundredth of the picture that is faint is a shadow, less is only a smooth edge
         wrong.append(f"{path.name} has only {n} levels in its shadow, it needs {LEVELS}: store the transparency without loss")
+    small = im.resize((192, 192), Image.LANCZOS)
+    for g, rgb in GROUNDS.items():
+        if (q := lost(small, edged(small, halo, g == "dark") if halo else small, rgb)) > PART:
+            wrong.append(("later " if own.split("/")[0] in FROM_BEFORE else "") + f"{name}: a part of {q:.0f} percent vanishes on {g}")
     if dots:
         k = SIDE // dots; b = np.asarray(im).astype(int).reshape(dots, k, dots, k, 4)
         if np.ptp(b, (1, 3)).any() or not set(np.unique(a)) <= {0, 255}:
             wrong.append(f"{path.name} is not made of {dots} by {dots} even dots, each solid or clear")
         return own, name, {g: seen_dots(im, dots, rgb) for g, rgb in GROUNDS.items()}, wrong
-    small = im.resize((192, 192), Image.LANCZOS)
     if halo:
         return own, name, {g: seen_soft(small, edged(small, halo, g == "dark"), rgb, SOFT_MIDDLE if g == "middle" else LEAST) for g, rgb in GROUNDS.items()}, wrong
     return own, name, {g: seen(*lay(small, rgb)) for g, rgb in GROUNDS.items()}, wrong
@@ -180,7 +217,9 @@ def check(sets, d):
         a = pool.map(look_at, [(d.o, w, j) for k, w, j in jobs if k == "look"], chunksize=8)
         b = pool.map(picture_at, [(ICONS / w / f"{j}.webp", j, soft.get(w.split("/")[0]), dots.get(w.split("/")[0])) for k, w, j in jobs if k == "picture"], chunksize=8)
         for w, name, out, bad in [*a, *b]:
-            wrong += [f"{w}: {x}" for x in bad]
+            wrong += [f"{w}: {x}" for x in bad if not x.startswith("later ")]
+            if "--numbers" in sys.argv:
+                print(*(f"{w}: {x[6:]}, from before this rule" for x in bad if x.startswith("later ")), sep="\n", end="\n" if any(x.startswith("later ") for x in bad) else "")
             for g, v in out.items():
                 numbers.setdefault((w, g), {})[name] = v
                 need(v >= CLEAR, f"{w}: {name} is hard to see on {g}, {v:.0f} percent of its outline")
