@@ -140,7 +140,7 @@ class Dress:
         """The drawing of a set. [dark] is what it stands on: on home the wallpaper, in the dock the dock."""
         if self.all:
             return self.all.icon(job, self.set["look"], px, dark)
-        im = Image.open(ROOT / "icons" / self.o["icons"] / f"{job}.webp").convert("RGBA").resize((px, px), Image.LANCZOS)
+        im = Image.open(ROOT / "icons" / self.o["icons"] / ("night" if self.set["drawn"] == "night" else "") / f"{job}.webp").convert("RGBA").resize((px, px), Image.LANCZOS)
         return edged(im, self.set["halo"], dark) if "halo" in self.set else im      # the soft edge that a set may ask for
 
     def sign(self, m):
