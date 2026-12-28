@@ -1943,6 +1943,143 @@
    }
   },
   {
+   "id": "let-go",
+   "name": "Let Go",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Three foil balloons drift up into a calm evening sky, over the lights of a small town.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "balloons",
+    "foil",
+    "sky",
+    "evening",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#1C264E",
+    "#5E446C",
+    "#353766",
+    "#CE848B"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/let-go/preview/thumb.webp",
+     "bytes": 4354,
+     "sha256": "b4e14e6eddc86c259857c391ec7d85ce534a5a3b49ec66809327ab6486d5998e",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/let-go/preview/tall.webp",
+     "bytes": 16842,
+     "sha256": "03ffb4ea4aa3b80f549af75613676af49be607aac39c26cdbf89238c410d8d25",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/let-go/preview/wide.webp",
+     "bytes": 13178,
+     "sha256": "ee6388b9b9083921712ca6edc286d64b6f42d0c8e9f54b2f5191c4764fced23e",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/let-go/tall-1.webp",
+      "bytes": 53996,
+      "sha256": "1004648b7f9a56d7ff931913c54f829034ae35e3d1926d438c2ca2914e2a6a6f",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/let-go/wide-1.webp",
+      "bytes": 57068,
+      "sha256": "ea7ea6d5f243613d7c1e9a047f4bdb0e0e456de7a7e82771d7d7c92d90018235",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/let-go/front-tall-1.webp",
+      "bytes": 64806,
+      "sha256": "60e40dbac642661bcebc4abbb0202da5fe7a824ea984749bc913b96405f90413",
+      "w": 1082,
+      "h": 1225
+     },
+     "frontWide": {
+      "path": "wallpapers/let-go/front-wide-1.webp",
+      "bytes": 54056,
+      "sha256": "736694be2ae3efba4d5f54d004c8655043b8b47ba637986e190ebf33387fc230",
+      "w": 2200,
+      "h": 723
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/let-go/tall-3.webp",
+      "bytes": 44656,
+      "sha256": "53f263d8cf99b34e4c8ee2a02bcc7e1c5547c83a7e0cbe5cdb1194ef1bba159f",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/let-go/wide-3.webp",
+      "bytes": 48136,
+      "sha256": "b9e914df54701aa394f62f87dcea077690aa7788f9ebe9e97ed0a1cd7ad48b57",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/let-go/front-tall-3.webp",
+      "bytes": 56958,
+      "sha256": "cbab9f1b52a1bb1db9aa99642fb073fa751d2cf1ff4db4f0e9608530b9c0f793",
+      "w": 1082,
+      "h": 1225
+     },
+     "frontWide": {
+      "path": "wallpapers/let-go/front-wide-3.webp",
+      "bytes": 47288,
+      "sha256": "6d1f14854838104b9b8dd86215d2f93d25e1186596e531e6c06b8657c8b0336e",
+      "w": 2200,
+      "h": 723
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/let-go/depth-tall.webp",
+     "bytes": 1044,
+     "sha256": "fcf024cd0f4b3fbd41cb70d71edf2b3532bf7adc910d8e77b8a219d0b13ae19e",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/let-go/depth-wide.webp",
+     "bytes": 1050,
+     "sha256": "569e3029599c0676742fd0679b9c403bca94f8730ff98129bcbe7a865360cb91",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2731
+    ],
+    "wide": [
+     0.5,
+     0.2667
+    ]
+   }
+  },
+  {
    "id": "low-tide",
    "name": "Low Tide",
    "kind": "scene",

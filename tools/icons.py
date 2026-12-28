@@ -255,7 +255,8 @@ SHEETS = {"drawn": ["drawn", "drawn-night", "drawn-color", "drawn-gold"], **{x: 
     "enamel", "cut-paper", "little-town", "watercolor", "white-thread", "tile-street", "toy-shelf", "pastel-shelf", "glass-shelf", "filled-outline", "sticker", "gradient", "neon", "flat", "frosted-glass", "pixel", "two-inks", "building-blocks", "on-foot", "colored-outline", "linocut", "front-desk", "stained-glass", "big-and-clear", "woodblock", "gold-and-black", "soft-glow", "blue-studio", "fruit-stand",
     "line-and-one-blue", "color-cards", "lit-tiles", "adventure-bag", "colored-shadow", "night-tiles", "pastel-corner", "blocks-and-thread", "one-ribbon", "chubby", "gray-and-black", "small-planets", "one-dot-of-black", "little-movers", "street-party", "line-with-a-lamp", "broken-line", "folder-for-each",
     "little-stones", "sewn-on", "blue-brushwork", "loud-dots", "washed-ashore", "leather-and-brass",
-    "rolled-paper", "iced-cookies", "mid-century", "snowed-in", "burin-and-ink", "five-chalks")}}
+    "rolled-paper", "iced-cookies", "mid-century", "snowed-in", "burin-and-ink", "five-chalks",
+    "foil-balloons")}}
 
 
 def pictures(sets, d, again):

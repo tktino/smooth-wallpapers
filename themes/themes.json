@@ -19,7 +19,8 @@
     "jean-jacket",
     "quiet-firs",
     "icing",
-    "first-lesson"
+    "first-lesson",
+    "let-go"
    ]
   },
   {
@@ -43,7 +44,8 @@
     "curled-garden",
     "icing",
     "kidney-table",
-    "first-lesson"
+    "first-lesson",
+    "let-go"
    ]
   },
   {
@@ -63,7 +65,8 @@
     "blue-cup",
     "old-spines",
     "quiet-firs",
-    "uncharted-island"
+    "uncharted-island",
+    "let-go"
    ]
   },
   {
@@ -87,7 +90,8 @@
     "moon-over-dunes",
     "glass-street",
     "wave",
-    "orbit"
+    "orbit",
+    "let-go"
    ]
   },
   {
@@ -7334,6 +7338,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 21
+    }
+   }
+  },
+  {
+   "id": "let-go",
+   "name": "Let Go",
+   "kind": "scene",
+   "about": "The best part of the party was after it.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "let-go",
+   "icons": "foil-balloons",
+   "shape": "Circle",
+   "font": "Nunito",
+   "corner": 26,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/let-go/preview/day.webp",
+     "bytes": 64528,
+     "sha256": "20fa92da3286a8f088dc069ef12c95458417bb944891c4649174b02426db9d5c",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/let-go/preview/night.webp",
+     "bytes": 58708,
+     "sha256": "092eacb7a5c4114f4faf4b61ee18e7f160b19bdda8af3bbf31aee70368c3b29b",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/let-go/day/border.webp",
+     "bytes": 35730,
+     "sha256": "e9d1159d557a95d1d926d70ac84855d78232fb594d316c752e40381111c45e2f",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/let-go/day/dock.webp",
+     "bytes": 42942,
+     "sha256": "5ddf084f8bf4cce808b7a2d6ced05f9f8c1f2fa6d7ac8ec4fb90c656009aca54",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/let-go/day/plate-0.webp",
+     "bytes": 1732,
+     "sha256": "b5923ce9a086d67e46e8e5f990568f6ac233d650fa0ead3db69bb5797bcbef27",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/let-go/day/plate-1.webp",
+     "bytes": 1622,
+     "sha256": "5845ec16d68f40657fd08e94320c5d2a548e9ca66ee20ea7b42d81050ab1b229",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/let-go/day/plate-2.webp",
+     "bytes": 1488,
+     "sha256": "cfc4558dd1db33db7a3334e47e6bc79758ffff4714e38b806e18f432e3683630",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/let-go/day/tile.webp",
+     "bytes": 44,
+     "sha256": "5bf73872105cd05af4c028a45b057d3ae1e7eb565f8e4edd10e1d1f2f6d8a99b",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/let-go/night/border.webp",
+     "bytes": 34038,
+     "sha256": "4cbb0a3e4c3eb89838997165792b8bb5d0e695d9b038e1371ab2d202811c22a0",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/let-go/night/dock.webp",
+     "bytes": 41394,
+     "sha256": "be50fe3cb86cbffabfb7dcb2065c255798a9caf684872658c1186d8886019dbf",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/let-go/night/plate-0.webp",
+     "bytes": 654,
+     "sha256": "576de36bc0f8bf85318b20783d23e0b9a86e243a877d669e407e613e4626df54",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/let-go/night/plate-1.webp",
+     "bytes": 742,
+     "sha256": "0d230cfbb5980ea6523bfe3360d9e2cdeee144dc0adb61904319ad8abf58125e",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/let-go/night/plate-2.webp",
+     "bytes": 744,
+     "sha256": "6146e4a32480e8f53121e25ac53fae6f7a616a2b8adf615b02d2d62b5d82d401",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/let-go/night/tile.webp",
+     "bytes": 44,
+     "sha256": "d5b3db6c3a99636ab71e41ce43be02c128fac5311ab6f11632ced1ed60693d41",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 161174,
+   "day": {
+    "ink": "#2A1E4A",
+    "panel": "#FBF2F6",
+    "accent": "#B3213F",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#2A1E4A",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 78,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F6EDF8",
+    "panel": "#1A1838",
+    "accent": "#FF9DB0",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F6EDF8",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 78,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
     }
    }
   },

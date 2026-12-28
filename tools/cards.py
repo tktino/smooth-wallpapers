@@ -278,6 +278,14 @@ def slate(s, night, dock):
     w = 8.3 + .32 * np.sin(v * np.pi / 6) + .2 * np.sin(v * np.pi / 3 + 2); r = np.random.default_rng(5).random((N, N)); r[:, 120:192] = r[:, 48:120]; r[120:192] = r[48:120]; s.lay("#F4F1E6" if not night else "#C9CFC4", soft((.62 - np.abs(s.e - w)) * 3) * np.where(r < .24, .25, .92)); s.lay("#F4F1E6", soft((1.5 - np.abs(s.e - w)) * 1.2) * (r > .8) * .3)
 
 
+def blown(s, night, dock):
+    """A tube of shiny foil, blown up: a flat welded seam outside and inside, creases that run in from both, and a mirror band on the belly."""
+    v = around(s, 24, 4.3); w = (s.e - 4.3) / 3.0; wave = np.sin(v * np.pi / 4) + .6 * np.sin(v * np.pi * 5 / 12 + 1) + .5 * np.sin(v * np.pi * 7 / 12 + 2); crease = np.clip(np.abs(w), 0, 1) ** 2.2; h = np.clip(w * (.62 + .38 * s.up) + .30 * crease * wave + .05 * np.sin(v * np.pi / 12), -1.2, 1.2)
+    at = [-1.2, -.75, -.42, -.2, -.02, .06, .3, .7, 1.2]; tone = ["#7E1530", "#D83A58", "#FFC4CC", "#FFF1F2", "#F0899A", "#6E1028", "#A81F40", "#E2506C", "#8E1A36"]; c = np.stack([np.interp(h, at, [rgb(t)[k] for t in tone]) for k in range(3)], -1)
+    if night: c = c * np.array([.74, .72, .84])
+    s.lay("#0E0A22", np.exp(-np.maximum(s.e - 8.1, 0) / 1.2) * (s.e > 8.1) * .34); s.lay("#C22C4A" if not night else "#8C2440", soft((8.1 - s.e) * 3)); s.lay("#FFD2D8", soft((.22 - np.abs(v % 1 - .5)) * 3) * np.maximum(soft((1.15 - s.e) * 3), soft((.5 - np.abs(s.e - 7.7)) * 3)) * .45); s.lay(np.clip(c, 0, 1), soft((3.05 - np.abs(s.e - 4.3)) * 3)); s.lay("#4A0A1E", soft((.16 - np.abs(np.abs(s.e - 4.3) - 3.05)) * 3) * .6)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -314,6 +322,7 @@ OF = {
     "quiet-firs": ("snowed-in", knitted, 0, 24, 24, "Nunito", "Soft", "Quiet Firs", "Somebody left the light on for you.", ("#1D2C40", "#F6F2E9", "#A8222B"), ("#EDF3FC", "#152238", "#F5B85A")),
     "uncharted-island": ("burin-and-ink", chart, 0, 12, 23, "Lora", "Square", "Uncharted Island", "X marks something. Nobody knows what.", ("#1E2A44", "#F5EBD3", "#B42B24"), ("#F1E5C8", "#18272F", "#F08A78")),
     "first-lesson": ("five-chalks", slate, 0, 16, 24, "Nunito", "Soft", "First Lesson", "The bell rang, and nobody wanted to go.", ("#FBF8EC", "#2A5545", "#FFD75A"), ("#EEF1E6", "#15251F", "#F5C94E")),
+    "let-go": ("foil-balloons", blown, 0, 26, 24, "Nunito", "Circle", "Let Go", "The best part of the party was after it.", ("#2A1E4A", "#FBF2F6", "#B3213F"), ("#F6EDF8", "#1A1838", "#FF9DB0")),
 }
 
 

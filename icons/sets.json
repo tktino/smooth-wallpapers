@@ -2064,6 +2064,42 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "foil-balloons",
+   "name": "Foil Balloons",
+   "about": "Blown up from shiny foil, with a flat seam and small creases all around.",
+   "tags": [
+    "balloons",
+    "foil",
+    "shiny",
+    "party",
+    "colorful"
+   ],
+   "colors": [
+    "#D93A52",
+    "#E5B23C",
+    "#7A4FC0",
+    "#3E8FD0",
+    "#2FA38C"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }
