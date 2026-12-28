@@ -12,6 +12,7 @@ hx = lambda h: np.array([int(h[i:i + 2], 16) for i in (1, 3, 5)], np.float32) / 
 PIN = "M54 4C36 4 24 17 24 33C24 52 44 66 54 88C64 66 84 52 84 33C84 17 72 4 54 4Z"
 CAT = "M14 6L38 24Q54 20 70 24L94 6Q100 34 96 58C92 84 76 100 54 100S16 84 12 58Q8 34 14 6Z"
 disc = lambda x, y, r: ring(x, y, r, False)
+star5 = lambda x, y, r, s: "M" + "L".join(f"{f(x + (s if i % 2 else r) * math.sin(math.pi * i / 5))} {f(y - (s if i % 2 else r) * math.cos(math.pi * i / 5))}" for i in range(10)) + "Z"
 over = lambda under, top: under * (1 - top[1][..., None]) + top[0] * top[1][..., None]
 
 
@@ -36,7 +37,7 @@ def done(c, a, px):
 
 # ---- Stained Glass: panes P(shape, color, inside what) and lines of lead K(line, inside what)
 P = lambda d, c, i=None: ("pane", d, c, i)
-K = lambda d, i=None: ("lead", d, None, i)
+K = lambda d, i=None, w=3.6: ("lead", d, w, i)
 RU, AM, CO, EM, VI, MI, RO, SK = "#D21F3C", "#FFB21E", "#1F55D6", "#0E9E62", "#7A35C9", "#FFF1CF", "#FF7FA0", "#63C6F2"
 E1 = "M8 22H100V88H8Z"; SQ = lambda x, y, w, h: f"M{x} {y}h{w}v{h}h{-w}Z"
 GLASS = dict(
@@ -52,7 +53,7 @@ GLASS = dict(
     weather=[P(disc(70, 38, 32), AM), K("M70 38V6M70 38L102 38M70 38L93 15M70 38L47 15M70 38L38 38M70 38L93 61"), P(disc(70, 38, 17), "#FF7A1E"), P("M28 98C14 98 6 88 6 76S15 56 27 56C31 42 41 36 53 36C68 36 78 46 80 60C92 60 100 68 100 79C100 90 92 98 82 98Z", SK), P("M0 80H108V108H0Z", CO, "M28 98C14 98 6 88 6 76S15 56 27 56C31 42 41 36 53 36C68 36 78 46 80 60C92 60 100 68 100 79C100 90 92 98 82 98Z"), K("M34 98L46 80M74 98L64 80M40 80L36 50M66 80L80 60")],
     settings=[P(cog(54, 54, 50, 37, 8, .5, .66), EM), *[P(f"M54 54L{f(54+80*math.sin(math.radians(a-22.5)))} {f(54-80*math.cos(math.radians(a-22.5)))}L{f(54+80*math.sin(math.radians(a+22.5)))} {f(54-80*math.cos(math.radians(a+22.5)))}Z", CO, cog(54, 54, 50, 37, 8, .5, .66)) for a in range(0, 360, 90)], P(disc(54, 54, 24), MI), K("M54 30V42M54 66V78M30 54H42M66 54H78"), P(disc(54, 54, 11), AM)],
     store=[P(SQ(14, 40, 80, 62), MI), P(SQ(58, 58, 24, 44), CO), K("M58 74H82"), P(SQ(23, 58, 26, 24), AM), K("M36 58V82M23 70H49M23 82L14 102M49 82L58 102"), *[P(f"M{18+14.4*i:.1f} 8H{32.4+14.4*i:.1f}L{24.4+19.6*i:.1f} 40A9.8 11 0 0 1 {4.8+19.6*i:.1f} 40Z", (RU, MI)[i % 2]) for i in range(5)]],
-    health=[P(heart, RU), P("M54 24L30 56L54 100L78 56Z", RO, heart), K("M30 56L4 40M78 56L104 40M54 24L30 8M54 24L78 8M30 56H78", heart), P("M54 24L66 40H42Z", AM, heart), P("M42 40H66L54 56Z", MI, heart)],
+    health=[P(heart, RU), P("M54 24L30 56L54 100L78 56Z", RO, heart), K("M30 56L4 40M78 56L104 40M54 24L30 8M54 24L78 8M30 56H42M66 56H78M54 76V100", heart), P("M54 38L67 56L54 76L41 56Z", AM, heart)],
     food=[P("M6 44C6 20 28 6 54 6S102 20 102 44Z", AM), K("M36 44L30 11M72 44L78 11M54 44V6", "M6 44C6 20 28 6 54 6S102 20 102 44Z"), P("M4 46H104L94 60L80 54L66 64L52 54L38 64L24 54L12 60Z", EM), P(SQ(8, 62, 92, 14), RU), K("M36 62V76M70 62V76"), P("M8 78H100C100 94 92 102 80 102H28C16 102 8 94 8 78Z", AM), K("M54 78V102")],
     home=[P(SQ(76, 10, 14, 34), CO), P(SQ(16, 46, 76, 56), MI), P("M54 6L104 50H4Z", RU), K("M54 6V50M30 28V50M78 28V50"), P(SQ(58, 64, 22, 38), EM), P(SQ(26, 62, 22, 22), AM), K("M37 62V84M26 73H48M16 84H26M48 84H58M80 74H92")],
     pets=[P(CAT, AM), P("M14 6L38 24L30 46L12 58Z", "#FF7A1E", CAT), P("M94 6L70 24L78 46L96 58Z", "#FF7A1E", CAT), K("M38 24L54 44L70 24M54 44V64M10 66L38 70M98 66L70 70", CAT), P("M54 64L78 76L68 100H40L30 76Z", MI, CAT), P("M28 50Q38 42 46 54Q36 60 28 50Z", EM), P("M80 50Q70 42 62 54Q72 60 80 50Z", EM), P("M46 68H62L54 78Z", RO)])
@@ -64,9 +65,9 @@ def glass(job, px, dark):
         k = {"clip": inside} if inside else {}
         if kind == "pane":
             m = g([F(d, **k)]); t = math.radians(47 * i + 20); u = noise(n, i + 3, n / 5, n / 26) if i % 2 else noise(n, i + 3, n / 26, n / 5); deep = np.clip(blur(m, n / 26) * 1.5 - .5, 0, 1)
-            q = hx(col) * (.70 + .22 * deep + .34 * (u - .5) + .20 * (1 - y))[..., None]; hot = np.clip(1 - np.hypot(x - .42, y - .36) / .5, 0, 1) * deep; q = q + (1 - q) * ((.16 if not dark else .30) * hot + .10 * np.clip(noise(n, i + 40, n / 40, n / 40) - .72, 0, 1) * 3)[..., None]
+            q = hx(col) * (.70 + .22 * deep + .34 * (u - .5) + .20 * (1 - y))[..., None]; hot = np.clip(1 - np.hypot(x - .42, y - .36) / .5, 0, 1) * deep; q = q + (1 - q) * (.22 * hot + .10 * np.clip(noise(n, i + 40, n / 40, n / 40) - .72, 0, 1) * 3)[..., None]
             c = c * (1 - m[..., None]) + q * m[..., None]; lead = lead * (1 - m); a = np.maximum(a, m)
-        lead = np.maximum(lead, g([L(d, "a", 3.6, **k)]))
+        lead = np.maximum(lead, g([L(d, "a", col if kind == "lead" else 3.6, **k)]))
     out = around(a, 2.1 * n / 108) * (1 - a); lead = np.maximum(lead, np.clip(out, 0, 1)); s = blur(lead, n / 160); relief = np.clip((s - np.roll(s, (n // 150, n // 150), (0, 1))) * 2.2, -1, 1)
     metal = hx("#343A46") * (1 + .1 * noise(n, 9, 6, 6))[..., None] + (np.clip(relief, 0, 1) * .55 - np.clip(-relief, 0, 1) * .16)[..., None]; lit = c * (1 - .28 * np.clip(blur(lead, n / 90) * 1.2, 0, 1) * (1 - lead))[..., None]
     return done(over(lit, (metal, lead)), np.maximum(a, lead), px)
@@ -76,7 +77,7 @@ def glass(job, px, dark):
 k, w, u = "k", "w", "u"
 BIG = dict(
     phone=[turned(F("M8 42C8 22 28 14 54 14S100 22 100 42V54C100 60 96 63 91 62L73 58C69 57 67 54 67 50V44H41V50C41 54 39 57 35 58L17 62C12 63 8 60 8 54Z", k), m=(4, -2), t=-135), L("M66 12C82 16 92 26 96 42", u, 11)],
-    messages=[F("M18 8H90C98 8 104 14 104 22V68C104 76 98 82 90 82H52L26 104V82H18C10 82 4 76 4 68V22C4 14 10 8 18 8Z", k), *[C(x, 45, 9, u) for x in (28, 54, 80)]],
+    messages=[F("M18 8H90C98 8 104 14 104 22V68C104 76 98 82 90 82H52L26 104V82H18C10 82 4 76 4 68V22C4 14 10 8 18 8Z", k), L("M24 34H84", u, 11), L("M24 57H62", u, 11)],
     mail=[F(rr(3, 16, 102, 76, 10), k), L("M14 30L54 62L94 30", u, 10)],
     camera=[F("M14 28H28L37 12H71L80 28H94C100 28 105 33 105 39V85C105 91 100 96 94 96H14C8 96 3 91 3 85V39C3 33 8 28 14 28Z", k), C(54, 60, 25, w), C(54, 60, 13, k)],
     photos=[F(rr(3, 10, 102, 88, 10), k), C(75, 34, 11, u), F("M14 86L42 40L62 70L72 58L94 86Z", w)],
@@ -86,17 +87,17 @@ BIG = dict(
     music=[F("M34 16L100 2V72H84V34L50 41V88H34Z", k), C(30, 86, 20, k), C(80, 74, 20, k), C(30, 86, 8, u), C(80, 74, 8, u)],
     weather=[C(74, 34, 28, u), F("M28 102C13 102 3 91 3 77S13 52 27 52C31 36 43 28 57 28C74 28 86 40 88 56C99 57 106 66 106 78C106 91 96 102 83 102Z", k)],
     settings=[F(cog(54, 54, 53, 38, 6, .5, .72), k), C(54, 54, 18, u)],
-    store=[F("M18 4H90L105 40C105 50 98 55 90 55V104H18V55C10 55 3 50 3 40Z", k), R(30, 60, 20, 22, 2, w), R(60, 60, 18, 44, 2, w), L("M36 10L32 38M72 10L76 38M54 10V38", u, 7)],
+    store=[F("M18 4H90L105 40C105 50 98 55 90 55V104H18V55C10 55 3 50 3 40Z", k), L("M18 40H90", u, 11), R(42, 64, 24, 40, 2, w)],
     health=[F("M54 104C22 80 2 62 2 36C2 17 16 5 32 5C42 5 50 11 54 19C58 11 66 5 76 5C92 5 106 17 106 36C106 62 86 80 54 104Z", k), L("M14 50H34L46 30L60 70L70 50H94", u, 10)],
     food=[F("M4 46C4 18 26 4 54 4S104 18 104 46Z", k), F(rr(2, 53, 104, 17, 8), u), F("M4 77H104C104 96 94 104 80 104H28C14 104 4 96 4 77Z", k)],
     home=[F("M54 2L106 50V58H94V104H14V58H2V50Z", k), R(42, 60, 24, 44, 3, u)],
-    pets=[F("M8 4L38 20H70L100 4V58C100 86 80 104 54 104S8 86 8 58Z", k), C(34, 52, 9, u), C(74, 52, 9, u), F("M42 70H66L54 84Z", w)])
+    pets=[F("M8 4L38 20H70L100 4V58C100 86 80 104 54 104S8 86 8 58Z", k), C(34, 52, 9, u), C(74, 52, 9, u)])
 
 
 def big(job, px, dark):
     n = 2 * px; ink = {k: hx("#0B0C10"), w: hx("#FFFFFF"), u: hx("#FFD60A")}; c, a = np.zeros((n, n, 3), np.float32), np.zeros((n, n), np.float32)
     for l in BIG[job]:
-        l, t = plain(l); q = mask([G([l], size=.9)], n); c = over(c, (ink[t], q)); a = np.maximum(a, q)
+        l, t = plain(l); q = mask([G([l], size=.87)], n); c = over(c, (ink[t], q)); a = np.maximum(a, q)
     white = around(a, 3.0 * n / 108); line = around(white, 1.8 * n / 108)
     return done(over(np.where(white[..., None] > 0, white[..., None], 0) * ink[w] + (1 - white[..., None]) * ink[k], (c / np.maximum(a, 1e-3)[..., None], a)), line, px)
 
@@ -166,7 +167,7 @@ WOOD = dict(
     weather=([N_(disc(74, 32, 26), PE, "b"), N_("M6 56C18 46 30 54 34 46C40 34 62 32 68 46C76 42 88 46 90 54C100 54 104 62 100 68H14C6 68 2 62 6 56Z", PA)], [disc(74, 32, 26), "M14 68C4 68 2 58 10 54C18 48 30 56 34 46C40 34 62 32 68 46C76 42 88 46 90 54C102 54 106 66 96 68Z", "M34 46C40 50 40 56 34 58M68 46C64 48 62 52 64 56", "M28 74L18 102M46 74L36 102M64 74L54 102M82 74L72 102M96 74L88 96"]),
     settings=([N_(cog(54, 54, 50, 38, 8, .5, .64), IN, "t"), N_(disc(54, 54, 28), OC, "b"), N_(disc(54, 54, 12), PA)], [cog(54, 54, 50, 38, 8, .5, .64), disc(54, 54, 28), disc(54, 54, 12), rays(54, 54, 17, 23, 8)]),
     store=([N_("M12 44H96V100H12Z", PA), N_("M20 12H88L104 40C88 46 20 46 4 40Z", MO, "b"), N_("M14 44H94V64H76L72 60L54 64L36 60L32 64H14Z", IN, "t"), N_("M58 64H86V100H58Z", OC, "b")], ["M12 46V100H96V46", "M20 12H88L104 40C88 46 20 46 4 40Z", "M36 12L28 43M54 12V44M72 12L80 43", "M34 46V62M54 46V63M74 46V62M14 64H94", "M58 64V100M72 64V100M86 64V100M20 74H48V90H20Z"]),
-    health=([N_(heart, PE, "b"), N_("M4 62C24 50 36 74 54 64S88 54 104 58L108 108H0Z", IN, "t", heart)], [heart, "M8 58C24 50 36 74 54 64S88 54 100 58", "M18 72C30 66 40 84 54 78S78 70 88 74", "M22 28C24 22 28 19 34 18"]),
+    health=([N_(heart, PE, "b"), N_("M4 62C24 50 36 74 54 64S88 54 104 58L108 108H0Z", IN, "t", heart)], [heart, "M12 58C24 51 36 74 54 64S86 54 96 58", "M25 75C32 70 42 84 54 78S76 71 83 75", "M22 28C24 22 28 19 34 18"]),
     food=([N_("M8 50H100C100 76 84 92 70 94H38C24 92 8 76 8 50Z", IN, "t"), N_("M34 94H74L78 102H30Z", IN), N_("M14 50C18 36 32 30 40 36C46 24 64 24 70 36C80 30 92 38 94 50Z", PA), N_(disc(70, 44, 9), OC), N_("M30 50C30 42 40 38 46 44L48 50Z", MO)], ["M8 50H100C100 76 84 92 70 94H38C24 92 8 76 8 50Z", "M34 94L30 102H78L74 94", "M14 50C18 36 32 30 40 36C46 24 64 24 70 36C80 30 92 38 94 50", "M42 22C36 14 48 12 42 4M58 20C52 12 64 10 58 2", "M22 62C32 68 40 58 50 64S72 58 86 62"]),
     home=([N_("M18 50H90V100H18Z", PA), N_("M54 8L104 50L98 56H10L4 50Z", IN, "b"), N_("M46 64H64V100H46Z", PE, "b"), N_("M70 64H84V80H70Z", OC), N_("M2 100C14 90 28 96 40 100Z", MO)], ["M18 54V100H90V54", "M54 8L104 50L98 56H10L4 50Z", "M54 20V48M38 34L32 48M70 34L76 48", "M46 100V64H64V100", "M70 64H84V80H70ZM77 64V80", "M2 100C14 90 28 96 40 100H104"]),
     pets=([N_(cat, OC, "b"), N_("M30 0H78L64 34L54 44L44 34Z", PE, None, cat), N_("M54 62C70 62 78 74 74 86L54 104L34 86C30 74 38 62 54 62Z", PA)], [cat, "M44 24L48 40M54 22V42M64 24L60 40", "M28 52C32 46 42 46 46 54C40 58 32 58 28 52ZM80 52C76 46 66 46 62 54C68 58 76 58 80 52Z", "M47 68H61L54 76ZM54 76V82C50 88 44 88 40 84M54 82C58 88 64 88 68 84", "M2 66L26 70M4 80L26 78M106 66L82 70M104 80L82 78"]))
