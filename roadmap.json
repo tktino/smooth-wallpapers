@@ -80,16 +80,16 @@
   {
    "name": "1.54",
    "title": "Themes",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Set a whole theme: wallpaper, icons, dock and widgets",
-     "s": "now",
+     "s": "done",
      "who": "amd"
     },
     {
-     "t": "16 whole themes",
-     "s": "now",
+     "t": "17 whole themes",
+     "s": "done",
      "who": "themes"
     },
     {
@@ -118,50 +118,30 @@
      "who": "themes"
     },
     {
-     "t": "Three soft 3D icon sets: Toy Shelf, Pastel Shelf and one of glass",
-     "s": "now",
+     "t": "Three soft 3D icon sets: Toy Shelf, Pastel Shelf and Glass Shelf",
+     "s": "done",
      "who": "nvidia"
-    },
-    {
-     "t": "Make your own icon set",
-     "s": "next",
-     "who": "amd"
-    },
-    {
-     "t": "Your own theme from one prompt and one file",
-     "s": "next",
-     "who": "app"
-    },
-    {
-     "t": "Make a wallpaper your own with Gemini",
-     "s": "next",
-     "who": "app"
-    },
-    {
-     "t": "Wallpapers that answer a tap",
-     "s": "next",
-     "who": "app"
     }
    ]
   },
   {
    "name": "1.55",
    "title": "What people ask for in All apps",
-   "state": "later",
+   "state": "now",
    "items": [
     {
      "t": "Put your apps in your own order",
-     "s": "next",
+     "s": "now",
      "who": "app"
     },
     {
      "t": "Hide apps there that are already on home",
-     "s": "next",
+     "s": "now",
      "who": "app"
     },
     {
      "t": "Archive an app from its menu, where Android allows it",
-     "s": "next",
+     "s": "now",
      "who": "app"
     }
    ]
@@ -196,6 +176,31 @@
    "title": "On the list, no date",
    "state": "later",
    "items": [
+    {
+     "t": "Make your own icon set",
+     "s": "next",
+     "who": "amd"
+    },
+    {
+     "t": "Your own theme from one prompt and one file",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "Make a wallpaper your own with Gemini",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "Wallpapers that answer a tap",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "Wallpapers of glass and light",
+     "s": "now",
+     "who": "nvidia"
+    },
     {
      "t": "Wallpaper names in every language",
      "s": "next",
