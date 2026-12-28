@@ -157,38 +157,38 @@
   {
    "name": "1.56",
    "title": "The icon studio",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Icon studio: make your own icon set",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "A clear word when themes cannot be reached",
-     "s": "now"
+     "s": "done"
     }
    ]
   },
   {
    "name": "1.57",
    "title": "Your own icons back, any time",
-   "state": "next",
+   "state": "now",
    "items": [
     {
      "t": "Default icons: one tap back to your own",
-     "s": "next"
+     "s": "now"
     },
     {
      "t": "Pixel icons, sharp dot by dot",
-     "s": "next"
+     "s": "now"
     },
     {
      "t": "Line icons that follow light and dark wallpapers",
-     "s": "next"
+     "s": "now"
     },
     {
-     "t": "Large folders, if they are ready",
-     "s": "next"
+     "t": "Large folders: open the apps in them with one tap",
+     "s": "now"
     }
    ]
   },
