@@ -1850,6 +1850,184 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "rolled-paper",
+   "name": "Rolled Paper",
+   "about": "Strips of colored paper, rolled up and stood on edge, seen from above.",
+   "tags": [
+    "paper",
+    "rolls",
+    "handmade",
+    "colorful",
+    "garden"
+   ],
+   "colors": [
+    "#D9483B",
+    "#E9A23B",
+    "#2FA39A",
+    "#4F7FD0",
+    "#8C5BB5"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "iced-cookies",
+   "name": "Iced Cookies",
+   "about": "Baked, iced and decorated with sugar pearls. Please do not eat the phone.",
+   "tags": [
+    "cookies",
+    "icing",
+    "sweet",
+    "baked",
+    "colorful"
+   ],
+   "colors": [
+    "#E23E68",
+    "#5FC7AE",
+    "#F6C744",
+    "#8FC4F0",
+    "#B9824A"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "mid-century",
+   "name": "Mid-Century",
+   "about": "Things of the fifties in mustard, teal and rust, with sprayed grain.",
+   "tags": [
+    "fifties",
+    "retro",
+    "grain",
+    "teal",
+    "mustard"
+   ],
+   "colors": [
+    "#E0562F",
+    "#1F8C92",
+    "#E9AE33",
+    "#8DA23A",
+    "#F6EBD0"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "snowed-in",
+   "name": "Snowed In",
+   "about": "Wood, wool and brass, and fresh snow on everything that looks up.",
+   "tags": [
+    "winter",
+    "snow",
+    "wool",
+    "wood",
+    "cozy"
+   ],
+   "colors": [
+    "#B3262E",
+    "#1F6B4A",
+    "#E0A93A",
+    "#9A6235",
+    "#F5F9FF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "burin-and-ink",
+   "name": "Burin and Ink",
+   "about": "Engraved in fine lines that swell in the shade, in blue-black and red.",
+   "tags": [
+    "engraving",
+    "lines",
+    "ink",
+    "red",
+    "classic"
+   ],
+   "colors": [
+    "#1E2A44",
+    "#D8382F",
+    "#F5EBD3"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

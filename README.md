@@ -297,12 +297,12 @@ One color, one large shape, and light that moves through the day.
 
 One place, one craft, and the light it was made for.
 
-| **Blocks and Thread** | **Blue Cup** | **Golden Fan** | **Hilltop Watch** |
+| **Blocks and Thread** | **Blue Cup** | **Curled Garden** | **Golden Fan** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/blocks-and-thread/preview/tall.webp" width="200" alt="Blocks and Thread"> | <img src="wallpapers/blue-cup/preview/tall.webp" width="200" alt="Blue Cup"> | <img src="wallpapers/golden-fan/preview/tall.webp" width="200" alt="Golden Fan"> | <img src="wallpapers/hilltop-watch/preview/tall.webp" width="200" alt="Hilltop Watch"> |
-| Painted wooden blocks stand like a small town, with one thread laid and sewn around them. | A white cup from near with three strokes of blue, in the shade of a blue room. | Gold rays laid into lacquer. Green by day, black by night. | A watchtower and a small house on green hills, painted with a thick dark line. |
+| <img src="wallpapers/blocks-and-thread/preview/tall.webp" width="200" alt="Blocks and Thread"> | <img src="wallpapers/blue-cup/preview/tall.webp" width="200" alt="Blue Cup"> | <img src="wallpapers/curled-garden/preview/tall.webp" width="200" alt="Curled Garden"> | <img src="wallpapers/golden-fan/preview/tall.webp" width="200" alt="Golden Fan"> |
+| Painted wooden blocks stand like a small town, with one thread laid and sewn around them. | A white cup from near with three strokes of blue, in the shade of a blue room. | A garden of rolled paper on dark plum card, with a round flower below the clock. | Gold rays laid into lacquer. Green by day, black by night. |
 
-[See all 16](gallery/made-by-hand.md)
+[See all 21](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Fifty-seven sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Sixty-two sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -586,6 +586,26 @@ Fifty-seven sets, 61 icons in each. Every app is a thing of its own, not a sign 
 **Leather and Brass**: out of an old study: leather, brass, dark wood and red sealing wax.
 
 <img src="docs/icons/leather-and-brass.webp" width="760" alt="61 icons of leather, brass, dark wood and paper">
+
+**Rolled Paper**: strips of colored paper, rolled up and stood on edge, seen from above.
+
+<img src="docs/icons/rolled-paper.webp" width="760" alt="61 icons made of rolled paper strips">
+
+**Iced Cookies**: baked, iced and decorated with sugar pearls. Please do not eat the phone.
+
+<img src="docs/icons/iced-cookies.webp" width="760" alt="61 iced cookies in the shape of apps">
+
+**Mid-Century**: things of the fifties in mustard, teal and rust, with sprayed grain.
+
+<img src="docs/icons/mid-century.webp" width="760" alt="61 icons of the fifties in muted colors">
+
+**Snowed In**: wood, wool and brass, and fresh snow on everything that looks up.
+
+<img src="docs/icons/snowed-in.webp" width="760" alt="61 icons of wood and wool under snow">
+
+**Burin and Ink**: engraved in fine lines that swell in the shade, in blue-black and red.
+
+<img src="docs/icons/burin-and-ink.webp" width="760" alt="61 engraved icons in blue-black and red">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

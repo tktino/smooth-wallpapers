@@ -1,0 +1,49 @@
+{
+  "id": "quiet-firs",
+  "name": "Quiet Firs",
+  "kind": "scene",
+  "category": "made-by-hand",
+  "added": "2026-12-28",
+  "about": "Firs under the first snow, a calm white slope, and one lit window far away.",
+  "tags": [
+    "snow",
+    "winter",
+    "forest",
+    "firs",
+    "cabin",
+    "calm",
+    "blue",
+    "cozy",
+    "day and night"
+  ],
+  "lights": [
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp",
+      "frontTall": "front-tall-1.webp",
+      "frontWide": "front-wide-1.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp",
+      "frontTall": "front-tall-3.webp",
+      "frontWide": "front-wide-3.webp"
+    }
+  ],
+  "peak": {
+    "tall": [
+      0.5,
+      0.2677
+    ],
+    "wide": [
+      0.5,
+      0.2685
+    ]
+  },
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

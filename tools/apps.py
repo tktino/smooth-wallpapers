@@ -12,6 +12,7 @@
 PRIVATE_WORDS may name a file outside the repository with one word on each line that no id or name may hold.
 """
 import collections, csv, json, os, pathlib, re, sys
+from concurrent.futures import ProcessPoolExecutor
 from PIL import Image
 from drawing import Drawings
 from icons import ICONS, JOBS, GROUNDS, CLEAR, look_at
@@ -63,9 +64,9 @@ def check():
         if wrong or not apps:
             return wrong
         o = drawings(apps)
-        for look in LOOKS:
-            for i in apps:
-                _, _, out, more = look_at((o, look, i))
+        todo = [(o, look, i) for look in LOOKS for i in apps]
+        with ProcessPoolExecutor() as pool:                      # in the order of todo, so the list reads the same every time
+            for (_, look, i), (_, _, out, more) in zip(todo, pool.map(look_at, todo, chunksize=20)):
                 wrong += [f"apps.json: {x}" for x in more]
                 wrong += [f"apps.json: {i} is hard to see on {g} in {look}, {v:.0f} percent of its outline" for g, v in out.items() if v < CLEAR]
         return wrong

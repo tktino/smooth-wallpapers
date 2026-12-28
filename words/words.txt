@@ -808,6 +808,31 @@ The sea has gone out and left you something.	Das Meer ist fort und hat dir etwas
 One more chapter, then sleep.	Noch ein Kapitel, dann schlafen.
 From close up	Ganz nah
 One thing, and you can almost touch it	Ein Ding, und fast kann man es anfassen
+Rolled Paper	Gerolltes Papier
+Strips of colored paper, rolled up and stood on edge, seen from above.	Streifen aus buntem Papier, gerollt und hochkant gestellt, von oben gesehen.
+Iced Cookies	Verzierte Kekse
+Baked, iced and decorated with sugar pearls. Please do not eat the phone.	Gebacken, glasiert und mit Zuckerperlen verziert. Das Telefon bitte nicht essen.
+Mid-Century	Fünfzigerjahre
+Things of the fifties in mustard, teal and rust, with sprayed grain.	Dinge der Fünfziger in Senf, Petrol und Rost, mit gespritztem Korn.
+Snowed In	Eingeschneit
+Wood, wool and brass, and fresh snow on everything that looks up.	Holz, Wolle und Messing, und frischer Schnee auf allem, was nach oben schaut.
+Burin and Ink	Stichel und Tinte
+Engraved in fine lines that swell in the shade, in blue-black and red.	In feinen Linien gestochen, die im Schatten dicker werden, in Blauschwarz und Rot.
+Curled Garden	Garten aus Papier
+A garden of rolled paper on dark plum card, with a round flower below the clock.	Ein Garten aus gerolltem Papier auf dunkel pflaumenfarbenem Karton, mit einer runden Blüte unter der Uhr.
+Icing	Zuckerguss
+One cookie as large as the screen: dark chocolate icing, a piped flower and a few sugar pearls.	Ein Keks, so groß wie der Bildschirm: dunkler Schokoladenguss, eine gespritzte Blüte und ein paar Zuckerperlen.
+Kidney Table	Nierentisch
+A low table of the fifties with a lamp and one leaf, in muted colors and sprayed grain.	Ein niedriger Tisch der Fünfziger mit Lampe und einem Blatt, in gedämpften Farben und gespritztem Korn.
+Quiet Firs	Stille Tannen
+Firs under the first snow, a calm white slope, and one lit window far away.	Tannen im ersten Schnee, ein ruhiger weißer Hang und weit weg ein erleuchtetes Fenster.
+Uncharted Island	Unbekannte Insel
+An engraved sea chart of an island that is on no other map, a small ship, and much empty water.	Eine gestochene Seekarte einer Insel, die auf keiner anderen Karte steht, ein kleines Schiff und viel leeres Wasser.
+It grows without water.	Er wächst ganz ohne Wasser.
+Look, but do not nibble.	Nur gucken, nicht knabbern.
+The record is still playing in the next room.	Nebenan läuft noch die Schallplatte.
+Somebody left the light on for you.	Jemand hat das Licht für dich angelassen.
+X marks something. Nobody knows what.	Das X markiert etwas. Niemand weiß, was.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1622,6 +1647,31 @@ The sea has gone out and left you something.	La mer s’est retirée et vous a l
 One more chapter, then sleep.	Encore un chapitre, et au lit.
 From close up	De tout près
 One thing, and you can almost touch it	Une seule chose, que l’on pourrait presque toucher
+Rolled Paper	Papier roulé
+Strips of colored paper, rolled up and stood on edge, seen from above.	Des bandes de papier coloré, roulées et posées sur la tranche, vues d’en haut.
+Iced Cookies	Biscuits glacés
+Baked, iced and decorated with sugar pearls. Please do not eat the phone.	Cuits, glacés et décorés de perles de sucre. Prière de ne pas manger le téléphone.
+Mid-Century	Années cinquante
+Things of the fifties in mustard, teal and rust, with sprayed grain.	Des objets des années cinquante en moutarde, canard et rouille, au grain vaporisé.
+Snowed In	Sous la neige
+Wood, wool and brass, and fresh snow on everything that looks up.	Bois, laine et laiton, et de la neige fraîche sur tout ce qui regarde le ciel.
+Burin and Ink	Burin et encre
+Engraved in fine lines that swell in the shade, in blue-black and red.	Gravé en traits fins qui s’épaississent dans l’ombre, en bleu-noir et rouge.
+Curled Garden	Jardin de papier
+A garden of rolled paper on dark plum card, with a round flower below the clock.	Un jardin de papier roulé sur un carton prune sombre, avec une fleur ronde sous l’horloge.
+Icing	Glaçage
+One cookie as large as the screen: dark chocolate icing, a piped flower and a few sugar pearls.	Un biscuit grand comme l’écran : glaçage au chocolat noir, une fleur à la poche et quelques perles de sucre.
+Kidney Table	Table haricot
+A low table of the fifties with a lamp and one leaf, in muted colors and sprayed grain.	Une table basse des années cinquante, une lampe et une feuille, en couleurs sourdes au grain vaporisé.
+Quiet Firs	Sapins silencieux
+Firs under the first snow, a calm white slope, and one lit window far away.	Des sapins sous la première neige, une pente blanche et calme, et une fenêtre allumée au loin.
+Uncharted Island	Île inconnue
+An engraved sea chart of an island that is on no other map, a small ship, and much empty water.	Une carte marine gravée d’une île absente de toutes les autres, un petit navire et beaucoup d’eau vide.
+It grows without water.	Il pousse sans eau.
+Look, but do not nibble.	On regarde, on ne grignote pas.
+The record is still playing in the next room.	Le disque tourne encore dans la pièce d’à côté.
+Somebody left the light on for you.	Quelqu’un vous a laissé la lumière allumée.
+X marks something. Nobody knows what.	Le X marque quelque chose. Personne ne sait quoi.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2443,6 +2493,31 @@ The sea has gone out and left you something.	El mar se ha retirado y te ha dejad
 One more chapter, then sleep.	Un capítulo más, y a dormir.
 From close up	Muy de cerca
 One thing, and you can almost touch it	Una sola cosa, y casi la puedes tocar
+Rolled Paper	Papel enrollado
+Strips of colored paper, rolled up and stood on edge, seen from above.	Tiras de papel de color, enrolladas y puestas de canto, vistas desde arriba.
+Iced Cookies	Galletas glaseadas
+Baked, iced and decorated with sugar pearls. Please do not eat the phone.	Horneadas, glaseadas y decoradas con perlas de azúcar. No te comas el teléfono.
+Mid-Century	Años cincuenta
+Things of the fifties in mustard, teal and rust, with sprayed grain.	Cosas de los cincuenta en mostaza, verde azulado y óxido, con grano pulverizado.
+Snowed In	Bajo la nieve
+Wood, wool and brass, and fresh snow on everything that looks up.	Madera, lana y latón, y nieve fresca en todo lo que mira hacia arriba.
+Burin and Ink	Buril y tinta
+Engraved in fine lines that swell in the shade, in blue-black and red.	Grabado en líneas finas que engordan en la sombra, en azul negro y rojo.
+Curled Garden	Jardín de papel
+A garden of rolled paper on dark plum card, with a round flower below the clock.	Un jardín de papel enrollado sobre cartulina ciruela oscura, con una flor redonda bajo el reloj.
+Icing	Glaseado
+One cookie as large as the screen: dark chocolate icing, a piped flower and a few sugar pearls.	Una galleta tan grande como la pantalla: glaseado de chocolate negro, una flor de manga y unas perlas de azúcar.
+Kidney Table	Mesa riñón
+A low table of the fifties with a lamp and one leaf, in muted colors and sprayed grain.	Una mesa baja de los cincuenta con una lámpara y una hoja, en colores apagados y grano pulverizado.
+Quiet Firs	Abetos en silencio
+Firs under the first snow, a calm white slope, and one lit window far away.	Abetos bajo la primera nieve, una ladera blanca en calma y una ventana encendida a lo lejos.
+Uncharted Island	Isla sin mapa
+An engraved sea chart of an island that is on no other map, a small ship, and much empty water.	Una carta náutica grabada de una isla que no está en ningún otro mapa, un barquito y mucha agua vacía.
+It grows without water.	Crece sin agua.
+Look, but do not nibble.	Se mira, no se muerde.
+The record is still playing in the next room.	El disco sigue sonando en la habitación de al lado.
+Somebody left the light on for you.	Alguien te ha dejado la luz encendida.
+X marks something. Nobody knows what.	La X marca algo. Nadie sabe qué.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3281,6 +3356,31 @@ The sea has gone out and left you something.	海は引いて、何かを置い�
 One more chapter, then sleep.	あと一章だけ読んで、おやすみ。
 From close up	すぐ近くで
 One thing, and you can almost touch it	ひとつのもの。手が届きそうなほど近くに
+Rolled Paper	巻いた紙
+Strips of colored paper, rolled up and stood on edge, seen from above.	色紙の帯を巻いて立て、上から見たもの。
+Iced Cookies	アイシングクッキー
+Baked, iced and decorated with sugar pearls. Please do not eat the phone.	焼いて、アイシングをかけ、砂糖の粒で飾りました。電話は食べないでください。
+Mid-Century	1950年代
+Things of the fifties in mustard, teal and rust, with sprayed grain.	からし色、青緑、さび色の1950年代の品々。吹きつけたような粒つき。
+Snowed In	雪ごもり
+Wood, wool and brass, and fresh snow on everything that looks up.	木と毛糸と真鍮。上を向いたところには、みな新しい雪。
+Burin and Ink	ビュランとインク
+Engraved in fine lines that swell in the shade, in blue-black and red.	影で太くなる細い線で彫った版画。青黒と赤の二色。
+Curled Garden	紙の庭
+A garden of rolled paper on dark plum card, with a round flower below the clock.	濃いプラム色の台紙に、巻いた紙の庭。時計の下に丸い花がひとつ。
+Icing	アイシング
+One cookie as large as the screen: dark chocolate icing, a piped flower and a few sugar pearls.	画面いっぱいの一枚のクッキー。ダークチョコのアイシングに、絞った花と砂糖の粒。
+Kidney Table	ビーンズ形のテーブル
+A low table of the fifties with a lamp and one leaf, in muted colors and sprayed grain.	1950年代の低いテーブルに、ランプと一枚の葉。落ち着いた色と吹きつけの粒。
+Quiet Firs	静かなもみの木
+Firs under the first snow, a calm white slope, and one lit window far away.	初雪のもみの木、静かな白い斜面、そして遠くに灯る窓がひとつ。
+Uncharted Island	地図にない島
+An engraved sea chart of an island that is on no other map, a small ship, and much empty water.	ほかのどの地図にもない島の、銅版の海図。小さな船と、広い空っぽの海。
+It grows without water.	水がなくても育つ庭。
+Look, but do not nibble.	見るだけ。かじらないで。
+The record is still playing in the next room.	隣の部屋で、まだレコードが回っている。
+Somebody left the light on for you.	誰かが、あなたのために灯りを残してくれた。
+X marks something. Nobody knows what.	Xの印に何かがある。何なのかは誰も知らない。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4119,3 +4219,28 @@ The sea has gone out and left you something.	바다가 물러가며 무언가를
 One more chapter, then sleep.	한 장만 더 읽고, 자요.
 From close up	아주 가까이
 One thing, and you can almost touch it	물건 하나, 손에 닿을 듯이
+Rolled Paper	돌돌 만 종이
+Strips of colored paper, rolled up and stood on edge, seen from above.	색종이 띠를 말아 세우고 위에서 본 모습.
+Iced Cookies	아이싱 쿠키
+Baked, iced and decorated with sugar pearls. Please do not eat the phone.	굽고, 아이싱을 입히고, 설탕 구슬로 꾸몄습니다. 전화기는 먹지 마세요.
+Mid-Century	50년대
+Things of the fifties in mustard, teal and rust, with sprayed grain.	겨자색, 청록색, 적갈색의 50년대 물건들. 뿌린 듯한 알갱이가 있습니다.
+Snowed In	눈에 갇힌 날
+Wood, wool and brass, and fresh snow on everything that looks up.	나무와 털실과 황동, 위를 향한 곳마다 갓 내린 눈.
+Burin and Ink	뷰린과 잉크
+Engraved in fine lines that swell in the shade, in blue-black and red.	그늘에서 굵어지는 가는 선으로 새겼습니다. 검푸른색과 빨간색으로.
+Curled Garden	종이 정원
+A garden of rolled paper on dark plum card, with a round flower below the clock.	짙은 자두색 판지 위의 종이 정원. 시계 아래 둥근 꽃 한 송이.
+Icing	아이싱
+One cookie as large as the screen: dark chocolate icing, a piped flower and a few sugar pearls.	화면만 한 쿠키 하나. 다크 초콜릿 아이싱에 짜서 그린 꽃과 설탕 구슬 몇 알.
+Kidney Table	콩팥 모양 탁자
+A low table of the fifties with a lamp and one leaf, in muted colors and sprayed grain.	램프와 잎 하나가 놓인 50년대의 낮은 탁자. 차분한 색과 뿌린 듯한 알갱이.
+Quiet Firs	고요한 전나무
+Firs under the first snow, a calm white slope, and one lit window far away.	첫눈 쌓인 전나무, 고요한 흰 비탈, 그리고 멀리 불 켜진 창 하나.
+Uncharted Island	지도에 없는 섬
+An engraved sea chart of an island that is on no other map, a small ship, and much empty water.	다른 지도에는 없는 섬을 새긴 해도. 작은 배 한 척과 넓은 빈 바다.
+It grows without water.	물 없이도 자라요.
+Look, but do not nibble.	보기만 하고, 깨물지는 마세요.
+The record is still playing in the next room.	옆방에서는 아직 레코드가 돌고 있어요.
+Somebody left the light on for you.	누군가 당신을 위해 불을 켜 두었어요.
+X marks something. Nobody knows what.	X 표시에 무언가 있어요. 무엇인지는 아무도 몰라요.

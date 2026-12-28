@@ -1,0 +1,70 @@
+{
+  "id": "kidney-table",
+  "name": "Kidney Table",
+  "kind": "scene",
+  "about": "The record is still playing in the next room.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "kidney-table",
+  "icons": "mid-century",
+  "shape": "Soft",
+  "font": "Space Grotesk",
+  "corner": 22,
+  "day": {
+    "ink": "#2E1E2C",
+    "panel": "#F8EED6",
+    "accent": "#B93F1C",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#2E1E2C",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 66,
+      "inset": 23
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 23
+    }
+  },
+  "night": {
+    "ink": "#F8EACB",
+    "panel": "#122B38",
+    "accent": "#F0B840",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F8EACB",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 66,
+      "inset": 23
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 23
+    }
+  }
+}

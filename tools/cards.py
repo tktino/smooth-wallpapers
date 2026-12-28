@@ -234,6 +234,43 @@ def gilt(s, night, dock):
     s.lay(c, soft((1.7 - np.abs(v) - np.abs(s.e - 3.95)) * 2.4)); s.lay(c, soft((.42 - np.hypot(np.abs(v) - 3.6, s.e - 3.95)) * 3))
 
 
+def coils(s, night, dock):
+    """Strips of colored paper rolled up and stood on edge, one roll beside the other, between two straight strips."""
+    v = around(s, 24, 4.1); m = soft((8.0 - s.e) * 3); s.lay("#3A2438" if not night else "#241628", m); c = ("#D9483B", "#E9A23B", "#2FA39A") if not night else ("#B83A34", "#C8872E", "#26867E"); w = s.e - 4.1
+    for k in range(3):
+        u = (v - 8 * k) % 24 - 4; r = np.hypot(u, w); a = np.arctan2(w, u); f = (r / 1.05 - a / (2 * np.pi)) % 1; q = soft((3.35 - r) * 3) * (np.abs(u) < 4); edge = np.clip(1 - np.abs(f - .5) / .34, 0, 1) ** .6
+        s.lay(np.clip(rgb(c[k])[None, None] * (.42 + .75 * edge[..., None]) + .16 * (edge ** 6)[..., None], 0, 1), q)
+        z = np.abs(np.abs((v - 8 * k) % 24 - 8)); s.lay("#F3E3C4" if not night else "#B9A58A", soft((.62 - np.hypot(z, np.abs(w) - 2.55)) * 3))
+    for at, k in ((0, 2), (7.4, 0)): s.lay(np.clip(rgb(c[k]) * 1.12, 0, 1), soft((.5 - np.abs(s.e - at - .45)) * 3))
+
+
+def piped(s, night, dock):
+    """The baked rim of a cookie, and along it a row of piped icing drops."""
+    n = .5 + .5 * np.sin(s.x * np.pi / 6 + np.sin(s.y * np.pi / 4)) * np.sin(s.y * np.pi / 6 + 1); a, b = (rgb("#C58B4C"), rgb("#8A5426")) if not night else (rgb("#8E6240"), rgb("#573620")); k = np.clip(np.abs(s.e - 2.0) / 3.4, 0, 1)[..., None]; s.lay(np.clip((a * (1 - k) + b * k) * (.95 + .09 * n[..., None]), 0, 1), soft((5.4 - s.e) * 3)); s.lay("#2A1208", np.exp(-np.maximum(s.e - 5.4, 0) / 1.0) * (s.e > 5.4) * .35)
+    v = around(s, 4, 5.4) % 4 - 2; r = np.hypot(v, s.e - 5.4); q = soft((1.72 - r) * 3); s.lay("#2A1208", soft((1.9 - np.hypot(v - .25, s.e - 5.8)) * 2) * .25); s.lay("#FFF8EE" if not night else "#D9C8D8", q); s.lay("#C9A2B0" if not night else "#8A6E90", q * np.clip(r / 1.72, 0, 1) ** 3 * .55); s.lay("#FFFFFF", soft((.42 - np.hypot(v + .5, s.e - 4.9)) * 3) * .95)
+
+
+def atomic(s, night, dock):
+    """Long diamonds in the colors of the fifties, sprayed with grain; their thin lines sit a little beside them."""
+    r = np.random.default_rng(8).random((N, N)); r[:, 120:192] = r[:, 48:120]; r[120:192] = r[48:120]; v = around(s, 24, 4.2); w = s.e - 4.2; c = ("#E0562F", "#1F8C92", "#E9AE33", "#8DA23A") if not night else ("#C24A28", "#1C7A80", "#C9922A", "#75882F"); line = "#2A1E2C" if not night else "#F1DFB8"
+    for k in range(4):
+        u = (v - 6 * k) % 24 - 3; u = np.where(u > 12, u - 24, u); f = np.abs(u) / 2.75 + np.abs(w) / 3.3; q = soft((1 - f) * 6); s.lay(c[k], q); s.lay("#FFF3D2", q * (r < np.clip(.42 - .16 * (u + w), 0, .7)) * .55); g = np.abs(np.abs(u - .45) / 2.75 + np.abs(w - .45) / 3.3 - 1); s.lay(line, soft((.055 - g) * 7) * (np.abs(u) < 3.6) * .85)
+    s.line(line, .1, .55, .8)
+
+
+def knitted(s, night, dock):
+    """A knitted cuff in red with one row of cream, and snow that has settled on the upper edge."""
+    v = around(s, 3, 4); m = soft((8.2 - s.e) * 3); row = np.floor(s.e / 2.05); h = (s.e % 2.05) / 2.05; u = np.abs(v % 3 - 1.5); f = (h + u * .55) % 1; light = np.sin(np.pi * f) ** .8 * np.clip(1.25 - np.abs(u - .75) * .75, 0, 1); red, cream = ("#B3262E", "#F4E8D2") if not night else ("#94222C", "#C9BFB0"); base = np.where((row == 1)[..., None], rgb(cream), rgb(red)); s.lay(np.clip(base * (.50 + .62 * light[..., None]), 0, 1), m); s.lay("#1A0A10", np.exp(-np.maximum(s.e - 8.2, 0) / 1.1) * (s.e > 8.2) * .3)
+    t = (s.x - 40) / 24 * 2 * np.pi; deep = 3.1 + .7 * np.sin(t) + .45 * np.sin(2 * t + 1) + .2 * np.sin(3 * t); up = np.clip((s.up - .45) / .4, 0, 1); deep = deep * up; q = soft((deep - s.e) * 3) * (up > 0); s.lay("#20304A", soft((deep + .9 - s.e) * 1.6) * up * .28); s.lay("#F7FBFF" if not night else "#C4D3EA", q); s.lay("#9DB6D6" if not night else "#7F97C0", q * np.exp(-np.maximum(deep - s.e, 0) / .7) * .65)
+
+
+def chart(s, night, dock):
+    """The frame of a sea chart, divided into degrees, dark and light in turn, between fine engraved lines."""
+    ink, paper, red = ("#1E2A44", "#F5EBD3", "#C8382F") if not night else ("#E9DDC0", "#22343F", "#D8584A"); v = along(s) - 4; m = soft((7.4 - s.e) * 3); s.lay(paper, m); k = np.floor(v / 6) % 2 == 0; band = soft((1.15 - np.abs(s.e - 3.3)) * 3); hatch = soft((.30 - np.abs((v + s.e) % 1.2 - .6)) * 3); s.lay(ink, band * k * np.maximum(hatch, soft((.35 - np.abs(np.abs(s.e - 3.3) - .8)) * 3)))
+    for at, w, a in ((.3, .9, 1), (2.0, .3, 1), (4.45, .3, 1), (6.7, .55, 1)): s.lay(ink, soft((w / 2 - np.abs(s.e - at - w / 2)) * 3) * a)
+    s.lay(ink, soft((.16 - np.abs((v + 3) % 6 - 3)) * 3) * soft((.9 - np.abs(s.e - 5.6)) * 3)); s.lay(red, soft((.62 - np.abs((v + 6) % 12 - 6) - np.abs(s.e - 5.6)) * 3))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -264,6 +301,11 @@ OF = {
     "rooftop-leap": ("loud-dots", halftone, 0, 14, 22, "Nunito", "Soft", "Rooftop Leap", "Nobody saw it. It was a perfect jump.", ("#1A1026", "#FFF6DC", "#BC1C38"), ("#FFF3D0", "#1E1242", "#FFC62E")),
     "low-tide": ("washed-ashore", rope, 0, 28, 23, "Nunito", "Smooth", "Low Tide", "The sea has gone out and left you something.", ("#22333A", "#F1EADB", "#A5432A"), ("#EAF1EF", "#16272E", "#7FD0CC")),
     "old-spines": ("leather-and-brass", gilt, 0, 16, 25, "Lora", "Soft", "Old Spines", "One more chapter, then sleep.", ("#3A1A14", "#F5EAD0", "#8C2B2B"), ("#F6E6C4", "#2A1512", "#E8B450")),
+    "curled-garden": ("rolled-paper", coils, 0, 26, 24, "Nunito", "Soft", "Curled Garden", "It grows without water.", ("#3A2036", "#FBF1E2", "#B0352C"), ("#F8E9D6", "#2A1A30", "#F2B04E")),
+    "icing": ("iced-cookies", piped, 0, 24, 24, "Nunito", "Smooth", "Icing", "Look, but do not nibble.", ("#43210F", "#FFF4E6", "#C22350"), ("#FFEFE0", "#2A150D", "#F9A3BC")),
+    "kidney-table": ("mid-century", atomic, 0, 22, 23, "Space Grotesk", "Soft", "Kidney Table", "The record is still playing in the next room.", ("#2E1E2C", "#F8EED6", "#B93F1C"), ("#F8EACB", "#122B38", "#F0B840")),
+    "quiet-firs": ("snowed-in", knitted, 0, 24, 24, "Nunito", "Soft", "Quiet Firs", "Somebody left the light on for you.", ("#1D2C40", "#F6F2E9", "#A8222B"), ("#EDF3FC", "#152238", "#F5B85A")),
+    "uncharted-island": ("burin-and-ink", chart, 0, 12, 23, "Lora", "Square", "Uncharted Island", "X marks something. Nobody knows what.", ("#1E2A44", "#F5EBD3", "#B42B24"), ("#F1E5C8", "#18272F", "#F08A78")),
 }
 
 
