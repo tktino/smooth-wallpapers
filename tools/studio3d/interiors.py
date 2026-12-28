@@ -72,7 +72,7 @@ room("emerald-lounge", hero=(0, 2.05, .2), tall=4.5, wide=2.8, sun=(-.60, .60, .
     ADD(ringy(p - float3(0, .36, 2.35), .42, .018), 13) ADD(cyl(p - float3(0, .37, 2.35), .42, .012, .006), 14) for (int i = 0; i < 3; i++) { float t = i * 2.094; ADD(rod(p, float3(.36 * cos(t), .36, 2.35 + .36 * sin(t)), float3(.3 * cos(t), 0, 2.35 + .3 * sin(t)), .014), 13) }
     """, look="""
     if (id < 1.5) m = lacquer(lin(0x12402E), .12); else if (id < 2.5) { m = boards(p, lin(0x1C100B), lin(0x3A2014)); } else if (id < 5.5) m = velvet(p, lin(0x0C6B45), .9); else if (id < 10.5) m = gilt(p, float3(.86, .52, .16));
-    else if (id < 12.5) { m = velvet(p, lin(0x118A55), 1.1); m.bh = .003; } else if (id < 13.5) { m = steel(float3(1.0, .64, .22), .1); if (L == 3) m.glow = float3(1.0, .56, .18) * .035 * (.3 + .7 * max(0.0, n.z + .6 * n.y)); } else m = lacquer(lin(0x101412), .02);
+    else if (id < 12.5) { m = velvet(p, lin(0x118A55), 1.1); } else if (id < 13.5) { m = steel(float3(1.0, .64, .22), .1); if (L == 3) m.glow = float3(1.0, .56, .18) * .035 * (.3 + .7 * max(0.0, n.z + .6 * n.y)); } else m = lacquer(lin(0x101412), .02);
     """, lamp=[((-1.0, 2.0, 2.4), .16, (1.0, .74, .44)), ((0, .95, .75), .07, (1.0, .66, .34))])
 
 room("oxblood", hero=(0, 2.05, .9), tall=4.5, wide=2.8, sun=(-.66, .56, .50), shape="""
@@ -110,7 +110,7 @@ room("ombre-drape", hero=(0, 1.95, 1.0), tall=4.5, wide=2.8, sun=(-.45, .55, .70
     for (int i = -1; i < 2; i += 2) { float3 q = p - float3(i * 1.55, 0, 1.0); ADD(cyl(q - float3(0, .24, 0), .34, .24, .10), 13) }
     """, look="""
     if (id < 1.5) m = paint(p, lin(0xF0E8F0)); else if (id < 2.5) { m = boards(p, lin(0x3A4A78), lin(0x6A7AA8)); m.coat = .8; m.coatrough = .15; }
-    else if (id < 3.5) { float k = smoothstep(2.75, .35, p.y + .12 * noise(float3(p.x * 2, p.y, 0))); m = cloth(p, mix(mix(lin(0x8C7BD6), lin(0x7FA2DC), smoothstep(0.0, .5, k)), lin(0x1D3FA0), smoothstep(.45, 1.0, k))); m.thin = .30; }
+    else if (id < 3.5) { float k = smoothstep(2.75, .35, p.y + .12 * noise(float3(p.x * 2, p.y, 0))); m = cloth(float3(p.x, p.y, 0), mix(mix(lin(0x8C7BD6), lin(0x7FA2DC), smoothstep(0.0, .5, k)), lin(0x1D3FA0), smoothstep(.45, 1.0, k))); m.thin = .30; }
     else if (id < 10.5) m = lacquer(lin(0xB79BE0), .04); else if (id < 11.5) m = lacquer(lin(0xE8452C), .02); else if (id < 12.5) m = lacquer(lin(0xF7D9C9), .03); else if (id < 20) m = velvet(p, lin(0xE8452C)); else m = shine(U3(44));
     """, lamp=[((0, 1.66, 1.0), .11, (1.0, .74, .46)), ((-1.3, 1.9, 2.8), .16, (.80, .72, 1.0))])
 
@@ -121,7 +121,7 @@ room("seventies-swirl", hero=(0, 2.08, .15), tall=4.5, wide=2.8, sun=(-.62, .58,
     { float3 q = p - float3(.18, .5, 1.5); ADD(cyl(q - float3(0, .10, 0), .15, .10, .02), 12) ADD(ball(q - float3(0, .46, 0), .30), 50) }
     { float3 q = p - float3(-1.75, 0, .9); for (int i = 0; i < 4; i++) ADD(ringy(q - float3(0, .16 + i * .2, 0), .36 + .03 * i, .11), 13) ADD(cyl(q - float3(0, .3, 0), .4, .25, .05), 13) } { float3 q = p - float3(1.8, 0, .9); for (int i = 0; i < 4; i++) ADD(ringy(q - float3(0, .16 + i * .2, 0), .36 + .03 * i, .11), 13) ADD(cyl(q - float3(0, .3, 0), .4, .25, .05), 13) }
     """, look="""
-    if (id < 1.5) m = plaster(p, lin(0x8A5A3A)); else if (id < 2.5) { m = cloth(p, lin(0x7A3E20)); m.bh = .003; }
+    if (id < 1.5) m = plaster(p, lin(0x8A5A3A)); else if (id < 2.5) { m = cloth(p, lin(0x7A3E20)); }
     else if (id < 10.5) { float3 q = float3(p.xy * float2(1.1, .95), 0); float2 w = float2(noise(q * 1.5 + 4), noise(q * 1.5 + 14)); float v = noise(float3(q.xy + .62 * w, 3.3) * 1.25) + .22 * w.x; float k = fract(v * 3.1 + .15) * 6; float3 c = k < 1 ? lin(0xF3E3C3) : k < 2 ? lin(0xE9A53A) : k < 3 ? lin(0xC85A1E) : k < 4 ? lin(0x7A2A16) : k < 5 ? lin(0xE9A53A) : lin(0xF3E3C3); m = cloth(p, c); m.bs = 70; m.bh = .0013; }
     else if (id < 11.5) m = burl(p * 1.2, lin(0x3E1A0C), lin(0xA8622E)); else if (id < 12.5) m = steel(float3(1.0, .64, .22), .1); else if (id < 20) m = velvet(p, lin(0xB5702E), .7); else { float s[4] = {.0, .0, 2.0, 1.7}; float k = max(0.0, dot(n, normalize(float3(-.15, .1, 1)))); m = lacquer(lin(0xF7F1E6), .25); m.glow = float3(1.0, .70, .40) * s[L] * (.22 + .78 * k * k); }
     """, lamp=[((.18, .96, 1.5), .30, (.16, .095, .042)), ((-1.3, 2.0, 2.8), .16, (1.0, .68, .40))])
@@ -143,7 +143,7 @@ room("shell-room", hero=(0, 2.0, .8), tall=4.4, wide=2.75, sun=(-.62, .60, .54),
     ADD(ball(p - float3(.44, .70, 1.55), .15), 13)
     for (int i = -1; i < 2; i += 2) { float3 q = p - float3(i * 1.75, 0, .8); ADD(cyl(q - float3(0, .5, 0), .12 + .04 * sin(q.y * 18), .5, .02), 12) ADD(ball(q - float3(0, 1.18, 0), .19), 50 + (i > 0 ? 1 : 0)) }
     """, look="""
-    if (id < 1.5) m = paint(p, lin(0xD98E86)); else if (id < 2.5) { m = cloth(p, lin(0xC56A62)); m.bh = .003; } else if (id < 11.5) { m = velvet(p, lin(0xF0B0A0), .8); m.bh = .0025; } else if (id < 12.5) m = steel(float3(.95, .76, .50), .12); else if (id < 20) m = velvet(p, lin(0xB5202A)); else m = shine(id < 50.5 ? U3(44) : U3(51));
+    if (id < 1.5) m = paint(p, lin(0xD98E86)); else if (id < 2.5) { m = cloth(p, lin(0xC56A62)); } else if (id < 11.5) { m = velvet(p, lin(0xF0B0A0), .8); } else if (id < 12.5) m = steel(float3(.95, .76, .50), .12); else if (id < 20) m = velvet(p, lin(0xB5202A)); else m = shine(id < 50.5 ? U3(44) : U3(51));
     """, lamp=[((-1.75, 1.18, .8), .19, (.42, .27, .16)), ((1.75, 1.18, .8), .19, (.42, .27, .16)), ((-.7, 2.1, 3.2), .22, (2.0, 1.40, 1.0))])
 
 SKY = """ if (id > 8.5 && id < 9.5) { float k = clamp((p.y + 1) / 8, 0.0, 1.0); float3 a = L == 0 ? lin(0xF3C2B4) : L == 1 ? lin(0x9CCBEA) : L == 2 ? lin(0xF79A6A) : lin(0x1A2552), b = L == 0 ? lin(0x7D97CC) : L == 1 ? lin(0x2F7CC8) : L == 2 ? lin(0x6A4E94) : lin(0x070B20); m.col = 0; m.glow = mix(a, b, pow(k, .8)) * (L == 3 ? .8 : 1.15); return m; } """
@@ -227,7 +227,7 @@ room("paper-moon", hero=(0, 2.05, .8), tall=4.5, wide=2.8, sun=(-.62, .58, .54),
     for (int i = -1; i < 2; i += 2) { float3 q = p - float3(i * 1.7, .53, .8); ADD(cyl(q + float3(0, .50, 0), .22, .03, .01), 11) ADD((abs(length(q * float3(1, .8, 1)) - .40) - .006 - .006 * pow(abs(cos(q.y * 42)), 6.0)) * .7, 10) }
     """, look="""
     if (id < 1.5) { float i = round(p.x / .085), v = h1(float3(i + 200, 3, 5)), x = p.x - .085 * i, up = clamp((p.y - .9) / 1.5, 0.0, 1.0); float g = fbm(float3(x * 34 + v * 50, p.y * .22 + v * 9, v * 31)), f = noise(float3(x * 420, p.y * 5 + v * 40, v * 13));
-        m.col = mix(lin(0x8A5A34), lin(0xC08A56), clamp(.5 + (1 - .5 * up) * (.44 * (v - .5) + .55 * g), 0.0, 1.0)) * (1 + .06 * f); m.rough = .5; m.coat = .5; m.coatrough = .25; } else if (id < 2.5) { m = cloth(p, lin(0xB9A88C)); m.bh = .004; } else if (id < 5.5) m = plaster(p, lin(0xB07A50), .6); else if (id < 10.5) { m.col = lin(0xF7EEDC) * (1 + .07 * fbm(p * 9)); m.thin = .5; m.rough = 1; float s[4] = {.10, .0, .26, .27}; float3 c = float3(0, p.y < .99 ? .52 : (p.y < 1.55 ? 1.24 : 1.80), .8); if (abs(p.x) > 1) c = float3(sign(p.x) * 1.7, .53, .8); float k = max(0.0, dot(normalize(p - c), n)); m.glow = float3(1.0, .74, .44) * s[L] * (.55 + .75 * k) * (1 + .12 * fbm(p * 9)); } else if (id < 11.5) m = wood(p, lin(0x2A1810), lin(0x4A2C1A)); else m = lacquer(lin(0x2B3A34), .15);
+        m.col = mix(lin(0x8A5A34), lin(0xC08A56), clamp(.5 + (1 - .5 * up) * (.44 * (v - .5) + .55 * g), 0.0, 1.0)) * (1 + .06 * f); m.rough = .5; m.coat = .5; m.coatrough = .25; } else if (id < 2.5) { m = cloth(p, lin(0xB9A88C)); } else if (id < 5.5) m = plaster(p, lin(0xB07A50), .6); else if (id < 10.5) { m.col = lin(0xF7EEDC) * (1 + .07 * fbm(p * 9)); m.thin = .5; m.rough = 1; float s[4] = {.10, .0, .26, .27}; float3 c = float3(0, p.y < .99 ? .52 : (p.y < 1.55 ? 1.24 : 1.80), .8); if (abs(p.x) > 1) c = float3(sign(p.x) * 1.7, .53, .8); float k = max(0.0, dot(normalize(p - c), n)); m.glow = float3(1.0, .74, .44) * s[L] * (.55 + .75 * k) * (1 + .12 * fbm(p * 9)); } else if (id < 11.5) m = wood(p, lin(0x2A1810), lin(0x4A2C1A)); else m = lacquer(lin(0x2B3A34), .15);
     """, lamp=[((-1.2, 2.0, 2.8), .16, (1.0, .74, .46)), ((0, 1.2, 1.7), .10, (1.0, .70, .40))])
 
 room("cloud-chair", hero=(0, 1.95, .8), tall=4.4, wide=2.75, sun=(-.62, .60, .54), shape="""
@@ -237,7 +237,7 @@ room("cloud-chair", hero=(0, 1.95, .8), tall=4.4, wide=2.75, sun=(-.62, .60, .54
     ADD(ball(p - float3(.20, .90, 1.02), .185), 12)
     ADD(cyl(p - float3(-1.7, .28, 1.1), .42, .28, .05), 13) ADD(ball(p - float3(1.7, .40, 1.0), .40), 12) ADD(ball(p - float3(-1.7, .72, 1.1), .16), 12)
     """, look="""
-    if (id < 1.5) m = plaster(p, lin(0xB79C86)); else if (id < 2.5) { m = cloth(p, lin(0xC9B09A)); m.bh = .004; } else if (id < 10.5) { m.col = lin(0xF5EDE0); m.sheen = lin(0xF5EDE0) * .35; } else if (id < 11.5) m = wood(p.yxz, lin(0x3A2012), lin(0x6A3C20)); else if (id < 12.5) m = velvet(p, lin(0xC8542A)); else m = marble(p * 1.6, lin(0xE0A898), lin(0x7A2E2A), 1.3);
+    if (id < 1.5) m = plaster(p, lin(0xB79C86)); else if (id < 2.5) { m = cloth(p, lin(0xC9B09A)); } else if (id < 10.5) { m.col = lin(0xF5EDE0); m.sheen = lin(0xF5EDE0) * .35; } else if (id < 11.5) m = wood(p.yxz, lin(0x3A2012), lin(0x6A3C20)); else if (id < 12.5) m = velvet(p, lin(0xC8542A)); else m = marble(p * 1.6, lin(0xE0A898), lin(0x7A2E2A), 1.3);
     """)
 
 room("burl-and-black", hero=(0, 2.05, .9), tall=4.5, wide=2.8, sun=(-.64, .56, .52), shape="""

@@ -46,13 +46,13 @@ static float sofa(float3 p, float3 c, float R, float a, float s = 1.0) { float3 
     return min(smin(seat, back, .05 * s), foot); }
 
 // ---- stuff
-static float vein(float3 p, float f, float w) { float3 q = p + 0.55 * float3(fbm(p * 1.3), fbm(p * 1.3 + 9.1), fbm(p * 1.3 + 21.7)); float n = abs(noise(q * f)); return exp(-n * n / (w * w)); }
+static float vein(float3 p, float f, float w) { float3 q = p + 0.55 * float3(fbm(p * 1.3), fbm(p * 1.3 + 9.1), fbm(p * 1.3 + 21.7)) + .012 * float3(noise(p * 21), noise(p * 21 + 4), noise(p * 21 + 8)); float n = abs(noise(q * f)), k = .45 + .55 * smoothstep(-.3, .3, noise(p * 5 + 2)); return min(.96f, .50f * exp(-n * n / (w * w * 1.3f)) + 1.05f * k * exp(-n * n / (w * w * .10f))); }
 static Look marble(float3 p, float3 base, float3 dark, float f = 1.4, float much = 1) { Look m; float a = vein(p, f, .035) * (.35 + .65 * smoothstep(-.2, .35, noise(p * 1.7 + 3))), b = vein(p + 5, f * 2.6, .03) * .35, c = .5 + .5 * fbm(p * 1.6 + 2);
     m.col = mix(base * (.90 + .10 * c), dark, clamp((a * .8 + b * .6 + .16 * smoothstep(.45, .8, c)) * much, 0.0, 1.0)); m.coat = 1; m.coatrough = .06; m.rough = .6; return m; }
 static Look travertine(float3 p, float3 base) { Look m; float l = fbm(float3(p.x * .8, p.y * 9 + .6 * noise(p * 1.7), p.z * .8)); float pit = smoothstep(.56, .84, noise(float3(p.x * 22, p.y * 80, p.z * 22)) * .6 + .5 * noise(float3(p.x * 3, p.y * 14, p.z * 3)));
     m.col = base * (1 + .26 * l) * (1 - .55 * pit); m.rough = .75; m.coat = .25; m.coatrough = .3; return m; }
-static Look burl(float3 p, float3 a, float3 b) { Look m; float3 q = p * 2.2 + .9 * float3(fbm(p * 2.4), fbm(p * 2.4 + 5), fbm(p * 2.4 + 11)); float r = length(fract(q * .9) - .5) * 7 + 5 * fbm(q * 2.0); float g = .5 + .5 * sin(r * 6.0); g = g * .55 + .45 * (.5 + .5 * fbm(q * 9, 3) * 2);
-    float eye = smoothstep(.23, .1, cells(q * 3).x); m.col = mix(a, b, clamp(g, 0.0, 1.0)) * (1 - .55 * eye) * (1 + .4 * fbm(p * 1.3)); m.coat = 1; m.coatrough = .05; return m; }
+static Look burl(float3 p, float3 a, float3 b) { Look m; float3 q = p * 2.2 + .9 * float3(fbm(p * 2.4), fbm(p * 2.4 + 5), fbm(p * 2.4 + 11)); float r = length(fract(q * .9) - .5) * 7 + 5 * fbm(q * 2.0); float w = .5 + .5 * sin(r * 6.0), line = pow(w, 9.0f), fine = noise(float3(r * 26, q.x * 7, q.y * 7)), pore = smoothstep(.42, .75, noise(q * 95)); float g = w * .5 + .45 * (.5 + .5 * fbm(q * 9, 4) * 2);
+    float3 e = cells(q * 3); float eye = smoothstep(.20, .13, e.x), ring = .5 + .5 * sin(e.x * 130); m.col = mix(a, b, clamp(g, 0.0, 1.0)) * (1 - .58 * eye * (.7 + .3 * ring)) * (1 + .36 * fbm(p * 1.3)) * (1 + .09 * fine - .22 * pore - .20 * line); m.coat = 1; m.coatrough = .05; return m; }
 static Look wood(float3 p, float3 a, float3 b) { Look m; float g = fbm(float3(p.x * 1.2, p.y * 14 + 1.5 * noise(p * .9), p.z * 14)); float f = noise(float3(p.x * 6, p.y * 160, p.z * 160)); m.col = mix(a, b, clamp(.5 + .9 * g, 0.0, 1.0)) * (1 + .10 * f); m.rough = .5; m.coat = .5; m.coatrough = .25; return m; }
 // A floor of boards that run toward the eye: each its own piece of wood, with short fine grain and an end
 static Look boards(float3 p, float3 a, float3 b, float w = .15) { Look m; float i = floor(p.x / w), k = fract(sin(i * 12.9898 + 4.1) * 43758.5453); float z = p.z / 1.25 + k * 7, j = floor(z), v = fract(sin((i * 7.13 + j * 3.71) * 12.9898) * 43758.5453);
@@ -60,14 +60,15 @@ static Look boards(float3 p, float3 a, float3 b, float w = .15) { Look m; float 
     float g = fbm(float3(q.x * 26 + 1.7 * wave, q.y * 2.6, q.z)), f = noise(float3(q.x * 210, q.y * 17, q.z)), pore = smoothstep(.35, .75, noise(float3(q.x * 330, q.y * 30, q.z + 5)));
     m.col = mix(a, b, clamp(.36 + .34 * v + .62 * g, 0.0, 1.0)) * (1 + .07 * f) * (1 - .16 * pore);
     float s = min(.5 * w - abs(x), 1.25 * min(z - j, 1 - z + j)); m.col *= 1 - .55 * smoothstep(.0022, .0006, s); m.rough = .5; m.coat = .5; m.coatrough = .22; return m; }
-static Look velvet(float3 p, float3 c, float s = 1.0) { Look m; float n = fbm(p * 3.0) * .5 + .5; m.col = c * (.55 + .5 * n); m.sheen = (c * 1.7 + .05) * s; m.rough = 1; m.bs = 9; m.bh = .010; return m; }
-static Look paint(float3 p, float3 c) { Look m; m.col = c * (1 + .05 * fbm(p * 1.7)); m.rough = .9; m.coat = .30; m.coatrough = .45; m.bs = 30; m.bh = .0007; return m; }
-static Look plaster(float3 p, float3 c, float s = 1) { Look m; m.col = c * (1 + .13 * s * fbm(p * 1.4) + .05 * s * fbm(p * 9)); m.rough = 1; m.bs = 3.2; m.bh = .010 * s; return m; }
+static Look velvet(float3 p, float3 c, float s = 1.0) { Look m; float t = p.x + .6 * p.z; float pile = noise(float3(t * 230, p.y * 120, p.z * 70)) * .6 + noise(float3(t * 420, p.y * 230, p.z * 140 + 3)) * .5; float nap = fbm(float3(t * 14 + 2 * p.y, p.y * 3.0, p.z * 4 + 1), 4), hand = smoothstep(-.05, .16, noise(float3(t * 1.7 + .8 * p.y, p.y * 1.5 - .5 * t, p.z * 1.2)) + .12 * nap);
+    float k = .80 + .10 * pile + .13 * nap + .12 * (hand - .5); m.col = c * max(k, .15f); m.sheen = (c * 1.7 + .05) * s * (1 + .20 * pile + .30 * nap + .36 * (hand - .5)); m.rough = 1; m.bs = 190; m.bh = .00032; return m; }
+static Look paint(float3 p, float3 c) { Look m; m.col = c * (1 + .03 * fbm(p * 1.7) + .030 * noise(p * 190)); m.rough = .9; m.coat = .30; m.coatrough = .45; m.bs = 130; m.bh = .00022; return m; }
+static Look plaster(float3 p, float3 c, float s = 1) { Look m; s = min(s, 1.2f); float grain = noise(p * 170) * .6 + noise(p * 330 + 5) * .5, trowel = fbm(float3(p.x * 3.2 + 1.2 * p.y, p.y * 7 - 1.5 * p.x, p.z * 4), 4); m.col = c * (1 + .04 * s * fbm(p * 1.4) + .035 * s * trowel + .06 * s * grain); m.rough = 1; m.bs = 75; m.bh = .00050 * s; return m; }
 static Look lacquer(float3 c, float r = .015) { Look m; m.col = c; m.coat = 1; m.coatrough = r; return m; }
 static Look steel(float3 c, float r = .08) { Look m; m.col = c; m.metal = 1; m.rough = r; return m; }
-static Look gilt(float3 p, float3 c) { Look m; m.col = c * (1 + .10 * fbm(p * 5)); m.coat = 1; m.coatrough = .22; m.sheen = c * .5; return m; }
+static Look gilt(float3 p, float3 c) { Look m; float a = noise(float3(p.x * 5, p.y * 260, p.z * 9)) * .6 + noise(float3(p.x * 11, p.y * 480, 3)) * .4; m.col = c * (1 + .05 * fbm(p * 2.2) + .09 * a); m.coat = 1; m.coatrough = .22 + .06 * a; m.sheen = c * .5; m.bs = 70; m.bh = .0003; return m; }
 static Look glassy(float3 tint) { Look m; m.glass = 1; m.tint = tint; m.col = 1; return m; }
-static Look cloth(float3 p, float3 c) { Look m; m.col = c * (1 + .10 * fbm(p * 60, 2) + .06 * fbm(p * 2)); m.sheen = c * .35; m.bs = 90; m.bh = .0012; return m; }
+static Look cloth(float3 p, float3 c) { Look m; float s = p.x + .17 * p.z, t = p.y + .83 * p.z; float v = noise(float3(s * 200, t * 7, 1)), h = noise(float3(s * 7, t * 200, 7)); m.col = c * (1 + .11 * v + .10 * h + .05 * fbm(p * 2)); m.sheen = c * .35; m.bs = 160; m.bh = .00025; return m; }
 static Look shine(float3 c) { Look m; m.col = 0; m.glow = c; return m; }
 
 static float gem(float3 p, float3 c, float s) { float3 q = abs(p - c); return (q.x + q.y + q.z - s) * .5773; }
