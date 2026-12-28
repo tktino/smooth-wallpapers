@@ -20,7 +20,8 @@
     "quiet-firs",
     "icing",
     "first-lesson",
-    "let-go"
+    "let-go",
+    "plant-press"
    ]
   },
   {
@@ -66,7 +67,8 @@
     "old-spines",
     "quiet-firs",
     "uncharted-island",
-    "let-go"
+    "let-go",
+    "plant-press"
    ]
   },
   {
@@ -106,7 +108,8 @@
     "icing",
     "curled-garden",
     "kidney-table",
-    "first-lesson"
+    "first-lesson",
+    "plant-press"
    ]
   },
   {
@@ -8208,6 +8211,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 23
+    }
+   }
+  },
+  {
+   "id": "plant-press",
+   "name": "Plant Press",
+   "kind": "scene",
+   "about": "Last summer, kept between two pages.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "plant-press",
+   "icons": "pressed-flowers",
+   "shape": "Leaf",
+   "font": "Lora",
+   "corner": 25,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/plant-press/preview/day.webp",
+     "bytes": 74884,
+     "sha256": "f1b82e7616b8a7588bd40d0de82c034df5eb0898f0dc853228249afe342072a1",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/plant-press/preview/night.webp",
+     "bytes": 66002,
+     "sha256": "ec3481e055abf6623d67e8b533b99b5457c6a5b3e55aa2e1eb71d8686579d37c",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/plant-press/day/border.webp",
+     "bytes": 37294,
+     "sha256": "8cdc7b1ac0abd4bb188caa255bfc2d27d22813a6506102fa9453b69c807d6001",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/plant-press/day/dock.webp",
+     "bytes": 41678,
+     "sha256": "3b675fba1bfabbf6ea753b3dd2deeec87a427cd7ea5e2da96364ac7b2395fe6e",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/plant-press/day/plate-0.webp",
+     "bytes": 1356,
+     "sha256": "03c62abf6f843b648881e10159f357dec51d43397441e531b555ad58e9e60510",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/plant-press/day/plate-1.webp",
+     "bytes": 1532,
+     "sha256": "825ed80aca0e564135b4b6854eed38cdd000376f640fd3bd03a6df0ad246c26a",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/plant-press/day/plate-2.webp",
+     "bytes": 1528,
+     "sha256": "309a7f187c6f24e52737bb9a11451814db2eb17d647745e33dad77e7b81ff73e",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/plant-press/day/tile.webp",
+     "bytes": 44,
+     "sha256": "c55f93a4891d9d62373ebdb17d2caa1d6305551a5b3255458598a2374e105e99",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/plant-press/night/border.webp",
+     "bytes": 35196,
+     "sha256": "59a2d2e5855080654c6f5223e8f01151bf84b98b304833df1a7a8bc8b159ebea",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/plant-press/night/dock.webp",
+     "bytes": 40476,
+     "sha256": "20c95d089fb4a26626040ad9b6eb8c67c4565edce358e7192b25b407cd0062cb",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/plant-press/night/plate-0.webp",
+     "bytes": 742,
+     "sha256": "f362a395ba415361bda9653d11164a97650e9465da3ebb0ddef7791193ea19c9",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/plant-press/night/plate-1.webp",
+     "bytes": 760,
+     "sha256": "2436280df064470b5343124375402ea203a0a8839159da7a817c95275759a061",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/plant-press/night/plate-2.webp",
+     "bytes": 750,
+     "sha256": "cd0bc8e9aa7c694eea6a0357742a4cd8f1787cf396a947092a70850fe8a8d0d9",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/plant-press/night/tile.webp",
+     "bytes": 44,
+     "sha256": "0eee0ed027e193809c6156d67f5a0722eb9863164c06e9a8e229352c2034fa9c",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 161400,
+   "day": {
+    "ink": "#2B3A26",
+    "panel": "#F7F0DC",
+    "accent": "#A83222",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#2B3A26",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 75,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F0E9D3",
+    "panel": "#1A2A21",
+    "accent": "#EDB95A",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F0E9D3",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 75,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
     }
    }
   },

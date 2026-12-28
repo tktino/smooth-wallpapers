@@ -2100,6 +2100,42 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "pressed-flowers",
+   "name": "Pressed Flowers",
+   "about": "Laid from dried leaves, petals, seeds and twigs, as on a page of an old plant book.",
+   "tags": [
+    "flowers",
+    "leaves",
+    "nature",
+    "dried",
+    "garden"
+   ],
+   "colors": [
+    "#4F7A3A",
+    "#C93A2C",
+    "#E3AE33",
+    "#7A8FD0",
+    "#8A5A34"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

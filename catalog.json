@@ -2778,6 +2778,147 @@
    }
   },
   {
+   "id": "plant-press",
+   "name": "Plant Press",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A large fern, a daisy and a cosmos, pressed flat on deep green card and held by strips of paper.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "pressed flowers",
+    "fern",
+    "daisy",
+    "botanical",
+    "garden",
+    "green",
+    "vintage",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#3A5142",
+    "#364C3D",
+    "#927753",
+    "#E2DAC3"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/plant-press/preview/thumb.webp",
+     "bytes": 3902,
+     "sha256": "44e9ff1c384fb67b1aeb3ea58b4e69e7547c6b0c00af5a80a671ba5ac7da12c4",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/plant-press/preview/tall.webp",
+     "bytes": 23146,
+     "sha256": "eb0f262a395a84013e1446f0913a7e4b97e8399896a1ba7f5b5f343bc7a472b1",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/plant-press/preview/wide.webp",
+     "bytes": 20644,
+     "sha256": "5d366fbcc2bd932ee61e3a2c83e8dc2831d2b3e62c67e4ca8c61e25038b4c515",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/plant-press/tall-1.webp",
+      "bytes": 190180,
+      "sha256": "1bf8328f4806e33a893ade8f8bd87744cede31861270fe3e64db0ed159f363da",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/plant-press/wide-1.webp",
+      "bytes": 219932,
+      "sha256": "60da18c655c9308be57856ef6478f78945cd4fc0a0348277d1405679afd6117b",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/plant-press/front-tall-1.webp",
+      "bytes": 153310,
+      "sha256": "0b6e47bdb694aeb99401a87af590e3e39472244ec9b9859d226d6d95c5fed75d",
+      "w": 1082,
+      "h": 1185
+     },
+     "frontWide": {
+      "path": "wallpapers/plant-press/front-wide-1.webp",
+      "bytes": 112808,
+      "sha256": "163cdc4b886abde308a37935cfe7fa8cac43d8caaee4d088535c4e34b7b21bb8",
+      "w": 2200,
+      "h": 714
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/plant-press/tall-3.webp",
+      "bytes": 128796,
+      "sha256": "cdd20d63078b78a4e2fadc5a9c732e5a2ef1e1cf8797343b6e7a257e24809028",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/plant-press/wide-3.webp",
+      "bytes": 156406,
+      "sha256": "92352d8ce60b0e9d6659d38be211543619498504574345e15f4caa6786b7f25f",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/plant-press/front-tall-3.webp",
+      "bytes": 138252,
+      "sha256": "c45c44b16683c5ab49604ed558df3f32d3cbe5271ec3d4b77e9beebed735c710",
+      "w": 1082,
+      "h": 1185
+     },
+     "frontWide": {
+      "path": "wallpapers/plant-press/front-wide-3.webp",
+      "bytes": 100750,
+      "sha256": "b1a63ebeb5e8848b1fe23332a77960ee69782c83a5eae18ebcd17b6c45f8be34",
+      "w": 2200,
+      "h": 714
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/plant-press/depth-tall.webp",
+     "bytes": 4382,
+     "sha256": "14451a67f96d9490ed4e6bc9d9085d3bb86add48d87c09d2b750c3bb814dd91e",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/plant-press/depth-wide.webp",
+     "bytes": 6468,
+     "sha256": "cf290548dea0a733fd43d330db10f9c42947282b224a6685351330cdae9fd1c5",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2558
+    ],
+    "wide": [
+     0.5,
+     0.26
+    ]
+   }
+  },
+  {
    "id": "quiet-firs",
    "name": "Quiet Firs",
    "kind": "scene",

@@ -843,6 +843,11 @@ Blown up from shiny foil, with a flat seam and small creases all around.	Aus gl�
 Let Go	Losgelassen
 Three foil balloons drift up into a calm evening sky, over the lights of a small town.	Drei Folienballons steigen in einen ruhigen Abendhimmel, über den Lichtern einer kleinen Stadt.
 The best part of the party was after it.	Das Schönste an der Feier kam danach.
+Pressed Flowers	Gepresste Blumen
+Laid from dried leaves, petals, seeds and twigs, as on a page of an old plant book.	Aus getrockneten Blättern, Blüten, Samen und Zweigen gelegt, wie in einem alten Herbarium.
+Plant Press	Pflanzenpresse
+A large fern, a daisy and a cosmos, pressed flat on deep green card and held by strips of paper.	Ein großer gepresster Farn und zwei Blumen auf tiefgrünem Karton, mit Papierstreifen gehalten.
+Last summer, kept between two pages.	Der letzte Sommer, zwischen zwei Seiten bewahrt.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1692,6 +1697,11 @@ Blown up from shiny foil, with a flat seam and small creases all around.	Gonflé
 Let Go	Lâcher prise
 Three foil balloons drift up into a calm evening sky, over the lights of a small town.	Trois ballons métallisés montent dans un ciel du soir paisible, au-dessus des lumières d’une petite ville.
 The best part of the party was after it.	Le meilleur moment de la fête, c’était après.
+Pressed Flowers	Fleurs pressées
+Laid from dried leaves, petals, seeds and twigs, as on a page of an old plant book.	Feuilles, pétales, graines et brindilles séchés, posés comme dans un vieil herbier.
+Plant Press	Presse à plantes
+A large fern, a daisy and a cosmos, pressed flat on deep green card and held by strips of paper.	Une grande fougère pressée et deux fleurs sur un carton vert profond, tenues par des bandes de papier.
+Last summer, kept between two pages.	L’été dernier, gardé entre deux pages.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2548,6 +2558,11 @@ Blown up from shiny foil, with a flat seam and small creases all around.	Inflado
 Let Go	Suelta
 Three foil balloons drift up into a calm evening sky, over the lights of a small town.	Tres globos metalizados suben a un cielo tranquilo de atardecer, sobre las luces de un pueblo.
 The best part of the party was after it.	Lo mejor de la fiesta vino después.
+Pressed Flowers	Flores prensadas
+Laid from dried leaves, petals, seeds and twigs, as on a page of an old plant book.	Hojas, pétalos, semillas y ramitas secas, dispuestas como en un viejo herbario.
+Plant Press	Prensa de plantas
+A large fern, a daisy and a cosmos, pressed flat on deep green card and held by strips of paper.	Un gran helecho prensado y dos flores sobre cartulina verde oscuro, sujetos con tiras de papel.
+Last summer, kept between two pages.	El verano pasado, guardado entre dos páginas.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3421,6 +3436,11 @@ Blown up from shiny foil, with a flat seam and small creases all around.	きら�
 Let Go	手をはなして
 Three foil balloons drift up into a calm evening sky, over the lights of a small town.	小さな町の灯りの上、静かな夕空へ三つのアルミ風船がのぼっていく。
 The best part of the party was after it.	パーティーでいちばんよかったのは、終わったあと。
+Pressed Flowers	押し花
+Laid from dried leaves, petals, seeds and twigs, as on a page of an old plant book.	乾いた葉や花びら、種、小枝を並べて。古い植物標本帳の一ページのように。
+Plant Press	植物標本
+A large fern, a daisy and a cosmos, pressed flat on deep green card and held by strips of paper.	深い緑の台紙に、大きな押し葉のシダと二輪の花。細い紙でとめてある。
+Last summer, kept between two pages.	二枚のページのあいだに、去年の夏。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4294,3 +4314,8 @@ Blown up from shiny foil, with a flat seam and small creases all around.	반짝�
 Let Go	놓아주기
 Three foil balloons drift up into a calm evening sky, over the lights of a small town.	작은 마을의 불빛 위, 고요한 저녁 하늘로 은박 풍선 세 개가 떠올라요.
 The best part of the party was after it.	파티에서 가장 좋았던 건 끝난 뒤였어요.
+Pressed Flowers	누름꽃
+Laid from dried leaves, petals, seeds and twigs, as on a page of an old plant book.	마른 잎과 꽃잎, 씨앗, 잔가지를 오래된 식물 표본책처럼 놓았어요.
+Plant Press	식물 표본
+A large fern, a daisy and a cosmos, pressed flat on deep green card and held by strips of paper.	짙은 초록 판지 위에 커다란 고사리와 꽃 두 송이. 가는 종이띠로 붙였어요.
+Last summer, kept between two pages.	두 쪽 사이에 간직한 지난여름.

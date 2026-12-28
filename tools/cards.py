@@ -286,6 +286,16 @@ def blown(s, night, dock):
     s.lay("#0E0A22", np.exp(-np.maximum(s.e - 8.1, 0) / 1.2) * (s.e > 8.1) * .34); s.lay("#C22C4A" if not night else "#8C2440", soft((8.1 - s.e) * 3)); s.lay("#FFD2D8", soft((.22 - np.abs(v % 1 - .5)) * 3) * np.maximum(soft((1.15 - s.e) * 3), soft((.5 - np.abs(s.e - 7.7)) * 3)) * .45); s.lay(np.clip(c, 0, 1), soft((3.05 - np.abs(s.e - 4.3)) * 3)); s.lay("#4A0A1E", soft((.16 - np.abs(np.abs(s.e - 4.3) - 3.05)) * 3) * .6)
 
 
+def vine(s, night, dock):
+    """A pressed vine on the page of a plant book: a thin stem, leaves with their veins on both sides by turns, and a small red berry now and then."""
+    v = around(s, 24, 4.4); w = s.e - 4.4 - .45 * np.sin(v * np.pi / 6); dim = 1 if not night else .72; paper = "#E4D6B4" if not night else "#2C4034"; s.lay(paper, np.exp(-np.maximum(s.e, 0) / 3.2) * .55)
+    s.lay("#3A2A14" if not night else "#050B08", soft((.7 - np.abs(w - .3)) * 1.6) * .25); s.lay(np.clip(rgb("#7A5B2E") * dim, 0, 1), soft((.42 - np.abs(w)) * 3))
+    for k, (tone, tip) in enumerate((("#5E8A3C", "#A98A3A"), ("#3F7A4A", "#8A6A34"), ("#B9572C", "#8A3A20"), ("#5E8A3C", "#A98A3A"), ("#C79A34", "#9A6A28"), ("#3F7A4A", "#8A6A34"))):
+        side = 1 if k % 2 else -1; u = (v - 4 * k + 6) % 24 - 6; a, b = u, side * w; t = (a * .80 + b * .60) / 4.7; q = -a * .60 + b * .80; wide = 1.62 * np.sin(np.pi * np.clip(t, 0, 1) ** .82) * (1 + .07 * np.sin(t * 38)); d = np.where((t > 0) & (t < 1), wide - np.abs(q), -1.0)
+        s.lay("#1E1608", soft((np.where((t > -.02) & (t < 1.03), wide + .5 - np.abs(q - .3), -1)) * 1.6) * .22); f = np.clip((t - .55) / .45, 0, 1)[..., None] * .6; c = rgb(tone) * (1 - f) + rgb(tip) * f; side_light = np.where(q > 0, 1.12, .90)[..., None]; s.lay(np.clip(c * side_light * dim, 0, 1), soft(d * 3)); vein = np.maximum(soft((.13 - np.abs(q)) * 4), soft((.10 - np.abs((t * 6 - np.abs(q) * .9) % 1 - .5) * .8) * 4) * .5); s.lay("#F1E3B0", vein * soft(d * 3) * .62 * dim)
+    z = (v + 8.2) % 24; z = np.where(z > 12, z - 24, z); r = np.hypot(z, w + 1.9); s.lay(np.clip(rgb("#C22A22") * dim, 0, 1), soft((.95 - r) * 3)); s.lay("#FFE2D2", soft((.26 - np.hypot(z + .3, w + 2.2)) * 3) * .85); s.line("#8A6E3E" if not night else "#7F8F6A", .1, .4, .55)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -323,6 +333,7 @@ OF = {
     "uncharted-island": ("burin-and-ink", chart, 0, 12, 23, "Lora", "Square", "Uncharted Island", "X marks something. Nobody knows what.", ("#1E2A44", "#F5EBD3", "#B42B24"), ("#F1E5C8", "#18272F", "#F08A78")),
     "first-lesson": ("five-chalks", slate, 0, 16, 24, "Nunito", "Soft", "First Lesson", "The bell rang, and nobody wanted to go.", ("#FBF8EC", "#2A5545", "#FFD75A"), ("#EEF1E6", "#15251F", "#F5C94E")),
     "let-go": ("foil-balloons", blown, 0, 26, 24, "Nunito", "Circle", "Let Go", "The best part of the party was after it.", ("#2A1E4A", "#FBF2F6", "#B3213F"), ("#F6EDF8", "#1A1838", "#FF9DB0")),
+    "plant-press": ("pressed-flowers", vine, 0, 25, 24, "Lora", "Leaf", "Plant Press", "Last summer, kept between two pages.", ("#2B3A26", "#F7F0DC", "#A83222"), ("#F0E9D3", "#1A2A21", "#EDB95A")),
 }
 
 
