@@ -1,7 +1,7 @@
 {
  "format": 1,
  "home": "https://raw.githubusercontent.com/tktino/smooth-wallpapers/main/",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "categories": [
   {
    "id": "living",
@@ -348,6 +348,412 @@
   }
  ],
  "wallpapers": [
+  {
+   "id": "moon-over-dunes",
+   "name": "Moon over Dunes",
+   "kind": "scene",
+   "category": "day-and-night",
+   "about": "A warm light in a ball of glass, floating over violet dunes.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "glass",
+    "moon",
+    "dunes",
+    "desert",
+    "night",
+    "sand",
+    "blue",
+    "violet",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#8D92EB",
+    "#B2AEF5",
+    "#3E62B0",
+    "#6373CF"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/moon-over-dunes/preview/thumb.webp",
+     "bytes": 6080,
+     "sha256": "809b5ed58e68bb95b52c30a79f45c49a115625985f073437ea126d10c33d37b3",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/moon-over-dunes/preview/tall.webp",
+     "bytes": 29980,
+     "sha256": "e14c8811e4130c58b69edfcc72a2d99dc6e582745108d8094d44b8aef4424551",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/moon-over-dunes/preview/wide.webp",
+     "bytes": 20328,
+     "sha256": "40893b58bdc95e8ffa99352daac3c93a047d48e47edafd09e76dffe6e6cef022",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/moon-over-dunes/tall-0.webp",
+      "bytes": 279586,
+      "sha256": "4600265139762786031ebd9c94d8204ff80f145cbc0cfb752bab669c52466d52",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/moon-over-dunes/wide-0.webp",
+      "bytes": 363630,
+      "sha256": "2d315daad166ce45cdbc2ec54a4e4c02d4e97d0ca9b7a587d11ffd1c74d3be66",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/moon-over-dunes/front-tall-0.webp",
+      "bytes": 47334,
+      "sha256": "86fd5c0cbc8735acd0241739d97ff9f42c16ccc0842cabb86adf69bee350b5cf",
+      "w": 1082,
+      "h": 1250
+     },
+     "frontWide": {
+      "path": "wallpapers/moon-over-dunes/front-wide-0.webp",
+      "bytes": 28678,
+      "sha256": "00c93d2f57f95008cb6e97dbdfbb85b464fda31e601641b283a7a92494b14a4f",
+      "w": 2200,
+      "h": 746
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/moon-over-dunes/tall-1.webp",
+      "bytes": 290104,
+      "sha256": "a26d34534baea9a5435cb540179c6ba2fd26322139ae04688cf1df5f06820915",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/moon-over-dunes/wide-1.webp",
+      "bytes": 412064,
+      "sha256": "5d28243a1b80f1002cc7eadfcee7dae78d87adef50dc8dfedc833eafa45e7d1e",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/moon-over-dunes/front-tall-1.webp",
+      "bytes": 50730,
+      "sha256": "7bd6d10b9f79ab81e925df09e7ddaa9c41c5783f3b6907b99a0b022d93179888",
+      "w": 1082,
+      "h": 1250
+     },
+     "frontWide": {
+      "path": "wallpapers/moon-over-dunes/front-wide-1.webp",
+      "bytes": 30514,
+      "sha256": "bf7e4ea5bf993d3521fc0e6b0faac2ed09e36889ae66405a1a4f5fe3458843ab",
+      "w": 2200,
+      "h": 746
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/moon-over-dunes/tall-2.webp",
+      "bytes": 269958,
+      "sha256": "460a2daab22a28fb6a04ddf485f7692ceb77c04ce2b0b04ebe67b6fe39e7a30c",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/moon-over-dunes/wide-2.webp",
+      "bytes": 398656,
+      "sha256": "39d3a35a625cf03350ccecdaa3cd808bb112c199fa0a436b720c361f6602b7bf",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/moon-over-dunes/front-tall-2.webp",
+      "bytes": 44932,
+      "sha256": "7db9504617daa62ca08663169765e4efdeddbda967e5030f6bb53e7b959b6d1d",
+      "w": 1082,
+      "h": 1250
+     },
+     "frontWide": {
+      "path": "wallpapers/moon-over-dunes/front-wide-2.webp",
+      "bytes": 28288,
+      "sha256": "731eeeb63a260e35ccaa57e7bb522dbb5db47eae9798b1ff4ae343f7b3b1660f",
+      "w": 2200,
+      "h": 746
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/moon-over-dunes/tall-3.webp",
+      "bytes": 248018,
+      "sha256": "ef53a5006aa322bda4186561dc3d201557884b29cb94ec4fa19004d48f253ad0",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/moon-over-dunes/wide-3.webp",
+      "bytes": 373444,
+      "sha256": "30c64aaa7364fa0c671b1906bef03bb50f745dbd9814e7547df722eee0baad63",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/moon-over-dunes/front-tall-3.webp",
+      "bytes": 45410,
+      "sha256": "b2618cde3014a0acdf5cb1e8aef7d6bfe21505587f30c1995452f191157030fe",
+      "w": 1082,
+      "h": 1250
+     },
+     "frontWide": {
+      "path": "wallpapers/moon-over-dunes/front-wide-3.webp",
+      "bytes": 28336,
+      "sha256": "b992804bfab2e5114c1cb147a8406b0f1de3259493c476307583fa44afee5ddd",
+      "w": 2200,
+      "h": 746
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/moon-over-dunes/depth-tall.webp",
+     "bytes": 2664,
+     "sha256": "e861818318697dc9d7c93ebfc00ddcc7f3db1b7b44c3331bf8ae3d7a289463bc",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/moon-over-dunes/depth-wide.webp",
+     "bytes": 3466,
+     "sha256": "44525f9ad5d777ad942d10fd14af39cb771d99304abf0984c3e67036f9bfcb6c",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5083,
+     0.2837
+    ],
+    "wide": [
+     0.5027,
+     0.2825
+    ]
+   }
+  },
+  {
+   "id": "glass-street",
+   "name": "Glass Street",
+   "kind": "scene",
+   "category": "day-and-night",
+   "about": "Glass houses by the water, and somebody is home.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "glass",
+    "houses",
+    "street",
+    "water",
+    "night",
+    "windows",
+    "blue",
+    "violet",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#2D4098",
+    "#5169AD",
+    "#7E99DC",
+    "#505DE8"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/glass-street/preview/thumb.webp",
+     "bytes": 6900,
+     "sha256": "d806710927ed48fd8b73250092e6f92dbf6f8e2c7125cd2259e43d478ba873f1",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/glass-street/preview/tall.webp",
+     "bytes": 31124,
+     "sha256": "9cd876a34742a51d1d23a0092e437056515eea2cc55ff396d8cb66f18ffc2120",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/glass-street/preview/wide.webp",
+     "bytes": 38306,
+     "sha256": "2e172fc00e549d18d0a940b2f92597e91e13b5822a8a399c9b72205cc8474303",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/glass-street/tall-0.webp",
+      "bytes": 264198,
+      "sha256": "65c117480d59efe97576f800197dcfbe0b59d9bd4b480b4a3aab607f4649503e",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/glass-street/wide-0.webp",
+      "bytes": 383022,
+      "sha256": "3f07fbfd814f11d782c34596ce758ea0d656bf1149d1486373f8cdfd221f9860",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/glass-street/front-tall-0.webp",
+      "bytes": 114622,
+      "sha256": "f852e6c5ee71444f9fd73154a7c96fb8aef5815b8ebf6386859632b6e5bda46c",
+      "w": 1082,
+      "h": 1295
+     },
+     "frontWide": {
+      "path": "wallpapers/glass-street/front-wide-0.webp",
+      "bytes": 140448,
+      "sha256": "ae176a53dbeb0dd90ec081868fe0a8efa82da2a0c3b4a89d2666513c6ad183fd",
+      "w": 2200,
+      "h": 789
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/glass-street/tall-1.webp",
+      "bytes": 269592,
+      "sha256": "fd6f0f707a1ea42d0630530ff8d9e6bedd8854e36dac71fe967826433b96f01a",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/glass-street/wide-1.webp",
+      "bytes": 375486,
+      "sha256": "2326f9feba9de396d51c9313fa5b8c963209eb40310383fa33985442e397970c",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/glass-street/front-tall-1.webp",
+      "bytes": 118580,
+      "sha256": "69f0fa31add63b80a36dc9f49eb29ec5203746ebff0e55a789f97059df4d8033",
+      "w": 1082,
+      "h": 1295
+     },
+     "frontWide": {
+      "path": "wallpapers/glass-street/front-wide-1.webp",
+      "bytes": 144764,
+      "sha256": "91944b6a2782e34e6e6ee94d37c2ec786963ad21746461bfdbd5644db01dfe81",
+      "w": 2200,
+      "h": 789
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/glass-street/tall-2.webp",
+      "bytes": 267326,
+      "sha256": "4e7bda7c2ffac22658a7b23ee550a97939529e57b1e59516044fae5bbc89b242",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/glass-street/wide-2.webp",
+      "bytes": 389258,
+      "sha256": "4205fe0525d7dd64dbf355e9fc301f02ffad9cadb4141d6a869818440512e838",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/glass-street/front-tall-2.webp",
+      "bytes": 119510,
+      "sha256": "fd7fef9b10a22a072a475c521f9da95efc3e18774497993c58538c810ba0f574",
+      "w": 1082,
+      "h": 1295
+     },
+     "frontWide": {
+      "path": "wallpapers/glass-street/front-wide-2.webp",
+      "bytes": 145150,
+      "sha256": "d1ad85dab1a39a6d70021bcc91295770e2434d63f1d9dec086b8a5de969c4d44",
+      "w": 2200,
+      "h": 789
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/glass-street/tall-3.webp",
+      "bytes": 233676,
+      "sha256": "65dd843f5d9e4cacd15bc61b468d87bb2c4fafc7838f06d86367cb2db4426a1d",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/glass-street/wide-3.webp",
+      "bytes": 406610,
+      "sha256": "38e1051808738a5b9029b62fa4600f86c2beb2d6c668791d909ce56e89780316",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/glass-street/front-tall-3.webp",
+      "bytes": 125110,
+      "sha256": "81863e3de880b78187f567a09ed105686efebf0e13d8201ae3239463cb3e09c8",
+      "w": 1082,
+      "h": 1295
+     },
+     "frontWide": {
+      "path": "wallpapers/glass-street/front-wide-3.webp",
+      "bytes": 158942,
+      "sha256": "f0c968bcae217949a097a4557507826c8005b24dce1afdad54100f3d402935c4",
+      "w": 2200,
+      "h": 789
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/glass-street/depth-tall.webp",
+     "bytes": 1980,
+     "sha256": "6b5500d0d907e632d36970c3eb111db27b27cd1e4d5d9e4ffde6fb272833cc19",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/glass-street/depth-wide.webp",
+     "bytes": 3640,
+     "sha256": "93558e80ad44fa860c78aa7bf798da0bf42ef7f5187bd7c1cc33977123627dc1",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.3027
+    ],
+    "wide": [
+     0.5,
+     0.3136
+    ]
+   }
+  },
   {
    "id": "cobalt-room",
    "name": "Cobalt Room",

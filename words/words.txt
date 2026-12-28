@@ -663,6 +663,10 @@ Frosted Glass	Milchglas
 Bent tubes of light on dark glass, each in two or three colors.	Gebogene Leuchtröhren auf dunklem Glas, jede Figur in zwei oder drei Farben.
 Cut from plain color and folded once down the middle.	Aus reiner Farbe geschnitten und einmal in der Mitte gefaltet.
 A frosted pane in the shape of the app, with something bright behind it.	Eine Scheibe aus Milchglas in der Form der App, dahinter etwas Leuchtendes.
+Moon over Dunes	Mond über den Dünen
+A warm light in a ball of glass, floating over violet dunes.	Ein warmes Licht in einer Kugel aus Glas, die über violetten Dünen schwebt.
+Glass Street	Glasstraße
+Glass houses by the water, and somebody is home.	Häuser aus Glas am Wasser, und jemand ist zu Hause.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1332,6 +1336,10 @@ Frosted Glass	Verre dépoli
 Bent tubes of light on dark glass, each in two or three colors.	Des tubes de lumière courbés sur du verre sombre, chacun en deux ou trois couleurs.
 Cut from plain color and folded once down the middle.	Découpés dans des couleurs unies et pliés une fois au milieu.
 A frosted pane in the shape of the app, with something bright behind it.	Une vitre dépolie à la forme de l’app, avec quelque chose de vif derrière.
+Moon over Dunes	Lune sur les dunes
+A warm light in a ball of glass, floating over violet dunes.	Une lumière chaude dans une boule de verre, qui flotte au-dessus de dunes violettes.
+Glass Street	Rue de verre
+Glass houses by the water, and somebody is home.	Des maisons de verre au bord de l’eau, et quelqu’un est là.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2007,6 +2015,10 @@ Frosted Glass	Vidrio esmerilado
 Bent tubes of light on dark glass, each in two or three colors.	Tubos de luz doblados sobre vidrio oscuro, cada uno en dos o tres colores.
 Cut from plain color and folded once down the middle.	Recortados en colores lisos y doblados una vez por la mitad.
 A frosted pane in the shape of the app, with something bright behind it.	Un cristal esmerilado con la forma de la app y algo vivo detrás.
+Moon over Dunes	Luna sobre las dunas
+A warm light in a ball of glass, floating over violet dunes.	Una luz cálida en una bola de cristal que flota sobre dunas violetas.
+Glass Street	Calle de cristal
+Glass houses by the water, and somebody is home.	Casas de cristal junto al agua, y hay alguien en casa.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2699,6 +2711,10 @@ Frosted Glass	すりガラス
 Bent tubes of light on dark glass, each in two or three colors.	暗いガラスの上に曲げた光の管。どれも2色か3色です。
 Cut from plain color and folded once down the middle.	無地の色から切り出し、まん中で一度だけ折りました。
 A frosted pane in the shape of the app, with something bright behind it.	アプリの形をしたすりガラス。その後ろに明るい色がのぞきます。
+Moon over Dunes	砂丘の月
+A warm light in a ball of glass, floating over violet dunes.	ガラスの玉の中のあたたかい明かりが、紫の砂丘の上に浮かんでいます。
+Glass Street	ガラスの通り
+Glass houses by the water, and somebody is home.	水辺に立つガラスの家々。だれかが帰っています。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3391,3 +3407,7 @@ Frosted Glass	젖빛 유리
 Bent tubes of light on dark glass, each in two or three colors.	어두운 유리 위에 구부린 빛의 관, 저마다 두세 가지 색이에요.
 Cut from plain color and folded once down the middle.	단색을 오려 가운데를 한 번 접었어요.
 A frosted pane in the shape of the app, with something bright behind it.	앱 모양의 젖빛 유리 뒤로 밝은 것이 비쳐요.
+Moon over Dunes	모래언덕 위의 달
+A warm light in a ball of glass, floating over violet dunes.	유리구슬 속 따뜻한 불빛이 보랏빛 모래언덕 위에 떠 있어요.
+Glass Street	유리 거리
+Glass houses by the water, and somebody is home.	물가에 선 유리 집들, 누군가 집에 있어요.

@@ -275,12 +275,12 @@ Not much to look at, and hard to stop looking.
 
 One place that follows the light, from morning to night.
 
-| **Ridge** | **Wave** | **Orbit** | **Dunes** |
+| **Moon over Dunes** | **Glass Street** | **Ridge** | **Wave** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/ridge/preview/tall.webp" width="200" alt="Ridge"> | <img src="wallpapers/wave/preview/tall.webp" width="200" alt="Wave"> | <img src="wallpapers/orbit/preview/tall.webp" width="200" alt="Orbit"> | <img src="wallpapers/dunes/preview/tall.webp" width="200" alt="Dunes"> |
-| A mountain by a lake, from first light to a night of stars. | One long wave of color, by day and by night. | The edge of a planet, by day and by night. | A star dune, from first light to a night of stars. |
+| <img src="wallpapers/moon-over-dunes/preview/tall.webp" width="200" alt="Moon over Dunes"> | <img src="wallpapers/glass-street/preview/tall.webp" width="200" alt="Glass Street"> | <img src="wallpapers/ridge/preview/tall.webp" width="200" alt="Ridge"> | <img src="wallpapers/wave/preview/tall.webp" width="200" alt="Wave"> |
+| A warm light in a ball of glass, floating over violet dunes. | Glass houses by the water, and somebody is home. | A mountain by a lake, from first light to a night of stars. | One long wave of color, by day and by night. |
 
-[See all 7](gallery/day-and-night.md)
+[See all 9](gallery/day-and-night.md)
 
 ### Modern rooms
 
