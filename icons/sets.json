@@ -638,6 +638,78 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "building-blocks",
+   "name": "Building Blocks",
+   "about": "Circles, squares and triangles in five colors, put together into things.",
+   "tags": [
+    "shapes",
+    "geometric",
+    "colorful",
+    "modern"
+   ],
+   "colors": [
+    "#F2452D",
+    "#FFC21A",
+    "#2356F6",
+    "#12A56B",
+    "#FFA0C4",
+    "#15172B"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "on-foot",
+   "name": "On Foot",
+   "about": "Every app has legs and somewhere to be.",
+   "tags": [
+    "funny",
+    "characters",
+    "outline",
+    "colorful"
+   ],
+   "colors": [
+    "#FF6B4A",
+    "#FFC93A",
+    "#4FA8FF",
+    "#4CCB7F",
+    "#9A82FF",
+    "#15172B"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

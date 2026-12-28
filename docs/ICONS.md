@@ -27,6 +27,8 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | Frosted Glass | A frosted pane, something bright behind it | `icons/frosted-glass/` |
 | Pixel | 27 by 27 dots, with a dark line and a light one | `icons/pixel/` |
 | Two Inks | Red and blue from a small press, a little out of place | `icons/two-inks/` |
+| Building Blocks | Circles, squares and triangles in five colors | `icons/building-blocks/` |
+| On Foot | Every app has legs, most have a face | `icons/on-foot/` |
 
 ## The 61 jobs
 
@@ -49,7 +51,7 @@ Every set has all of them: phone, messages, mail, camera, photos, maps, calendar
 
 Toy Shelf, Pastel Shelf and Glass Shelf have no edge in the picture. Their `day` and `night` carry a `halo` instead: `width` in units of 108 and how `solid` it is, 0 to 1. The launcher lays it under the picture, light on a dark ground and dark on any other. The soft shadow in the picture is thinner than the thing and gets none. Where the thing itself is, the halo is left out, so glass stays clear. Without the halo many of these icons are hard to see.
 
-**Drawn in layers:** Filled Outline, Sticker, Gradient, Neon, Flat, Frosted Glass and Two Inks come from `tools/styles/`. `fit.py` measures how much of its square a thing fills and makes light things a little larger and heavy ones a little smaller. `pack.py` writes the pictures, then `tools/icons.py` checks them.
+**Drawn in layers:** Filled Outline, Sticker, Gradient, Neon, Flat, Frosted Glass, Two Inks, Building Blocks and On Foot come from `tools/styles/`. `fit.py` measures how much of its square a thing fills and makes light things a little larger and heavy ones a little smaller. `pack.py` writes the pictures, then `tools/icons.py` checks them.
 
 **Pixel** has 27 by 27 dots, 16 by 16 each in a picture of 432, and `"dots": 27` says so. A launcher takes the middle of every dot and enlarges by whole numbers, without a filter, so no dot is wider than another. Such a set has no halo: outside of its dark line is a light one, each one dot wide, so it stands out on any ground. `"needs": 2` keeps it from launchers that do not know dots.
 
@@ -59,6 +61,7 @@ Toy Shelf, Pastel Shelf and Glass Shelf have no edge in the picture. Their `day`
 - Every file can be read and has the right size. The list has the right bytes and SHA-256.
 - No drawing is cut off at its edge.
 - **Every icon can be seen:** at least 60 percent of its outline stands out 3 to 1 or more, on plain light, middle and dark. On a tile, the drawing is measured against its tile. `python3 tools/icons.py --numbers` says how each set does.
+- **No part vanishes:** a part that has nearly the color of the ground, with no line of three pixels of 192 around it, may have at most 5 percent of a drawing. That is how the dark shackle of a lock is found on a dark ground. Sets from before this rule are named by `--numbers` and not refused: `FROM_BEFORE` in `tools/icons.py`.
 - **A shadow is smooth:** where more than a hundredth of a picture is faint, it has at least 60 levels of transparency. With fewer a soft shadow turns into rings, so store the transparency without loss.
 - **A set of dots is measured in dots:** the outermost dot or the one behind it has to stand out 3 to 1, on all three grounds. Every dot has to be even, and solid or clear.
 - **A set with a halo is measured with it,** from four dots inside its outline to five outside. On light and on dark it needs 3 to 1 like all others. On middle gray it needs 2 to 1: even black has only 4.5 to 1 there, so an edge that stays soft cannot reach 3. In Toy Shelf the color does the rest. Pastel Shelf is the other way around: without its halo no icon of it passes on light, with it the least on pure white is 90 percent of the outline.

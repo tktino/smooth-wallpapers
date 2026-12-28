@@ -670,6 +670,10 @@ Glass houses by the water, and somebody is home.	Häuser aus Glas am Wasser, und
 Drawn dot by dot, 24 by 24, with light from above.	Punkt für Punkt gezeichnet, 24 mal 24, mit Licht von oben.
 Two Inks	Zwei Farben
 Red and blue from a small press, with dots for the shade and one ink a little out of place.	Rot und Blau aus einer kleinen Druckpresse, Punkte als Schatten, und eine Farbe sitzt ein wenig daneben.
+Building Blocks	Bauklötze
+Circles, squares and triangles in five colors, put together into things.	Kreise, Quadrate und Dreiecke in fünf Farben, zu Dingen zusammengesetzt.
+On Foot	Zu Fuß
+Every app has legs and somewhere to be.	Jede App hat Beine und noch etwas vor.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1346,6 +1350,10 @@ Glass houses by the water, and somebody is home.	Des maisons de verre au bord de
 Drawn dot by dot, 24 by 24, with light from above.	Dessinés point par point, 24 sur 24, avec la lumière d’en haut.
 Two Inks	Deux encres
 Red and blue from a small press, with dots for the shade and one ink a little out of place.	Du rouge et du bleu d’une petite presse, des points pour l’ombre et une encre un peu décalée.
+Building Blocks	Jeu de cubes
+Circles, squares and triangles in five colors, put together into things.	Des cercles, des carrés et des triangles de cinq couleurs, assemblés en objets.
+On Foot	À pied
+Every app has legs and somewhere to be.	Chaque appli a des jambes et un endroit où aller.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2029,6 +2037,10 @@ Pixel	Píxel
 Drawn dot by dot, 24 by 24, with light from above.	Dibujados punto a punto, 24 por 24, con luz desde arriba.
 Two Inks	Dos tintas
 Red and blue from a small press, with dots for the shade and one ink a little out of place.	Rojo y azul de una pequeña prensa, puntos para la sombra y una tinta un poco corrida.
+Building Blocks	Bloques
+Circles, squares and triangles in five colors, put together into things.	Círculos, cuadrados y triángulos de cinco colores que forman cosas.
+On Foot	A pie
+Every app has legs and somewhere to be.	Cada app tiene piernas y un sitio adonde ir.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2729,6 +2741,10 @@ Pixel	ピクセル
 Drawn dot by dot, 24 by 24, with light from above.	24×24のドットで一つずつ描き、上から光を当てました。
 Two Inks	二色刷り
 Red and blue from a small press, with dots for the shade and one ink a little out of place.	小さな印刷機の赤と青。影は網点で、片方の色が少しずれています。
+Building Blocks	つみき
+Circles, squares and triangles in five colors, put together into things.	丸と四角と三角、五つの色を組み合わせて形にしました。
+On Foot	おさんぽ
+Every app has legs and somewhere to be.	どのアプリにも足があって、行くところがあります。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3429,3 +3445,7 @@ Pixel	픽셀
 Drawn dot by dot, 24 by 24, with light from above.	가로세로 24칸에 점 하나하나 찍어 그리고, 위에서 빛을 비췄어요.
 Two Inks	두 가지 잉크
 Red and blue from a small press, with dots for the shade and one ink a little out of place.	작은 인쇄기로 찍은 빨강과 파랑. 그늘은 점으로, 한 색은 살짝 어긋나게.
+Building Blocks	쌓기 블록
+Circles, squares and triangles in five colors, put together into things.	다섯 가지 색의 동그라미, 네모, 세모를 맞춰 만든 물건들.
+On Foot	걸어서
+Every app has legs and somewhere to be.	앱마다 다리가 있고, 갈 곳도 있습니다.
