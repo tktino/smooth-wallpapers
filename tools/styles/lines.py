@@ -1,21 +1,41 @@
-"""Four styles that live on their line: Line, Glyph, Colored Outline and Filled Outline. Every one has its own things, its own width and its own corners."""
+"""Five styles that live on their line: Line, Broken Line, Glyph, Colored Outline and Filled Outline. Every one has its own things, its own width and its own corners."""
 from pen import *
 
-# ---- Line: one thin round line that never quite closes. The small gap is its sign.
+# ---- Line: one even round line, every shape closed.
 w = 6
 LINE = dict(
-    phone=[G([L("M31 36C38 33 46 32 54 32C78 32 96 45 96 63v5c0 5-3 8-8 8H75c-5 0-8-3-8-8v-6c-8-3-18-3-26 0v6c0 5-3 8-8 8H20c-5 0-8-3-8-8v-5C12 54 16 47 22 42", w=w)], -135, (3, -4))],
-    messages=[L("M58 87H42L25 98V86C16 83 11 77 11 68V34C11 22 19 14 31 14H77C89 14 97 22 97 34V67C97 79 89 87 77 87H72M34 41H74M34 59H56", w=w)],
-    mail=[L("M40 89H25C17 89 11 83 11 75V33C11 25 17 19 25 19H83C91 19 97 25 97 33V75C97 83 91 89 83 89H54M23 36L46 55C51 59 57 59 62 55L85 36", w=w)],
-    camera=[L("M43 91H25C17 91 11 85 11 77V44C11 36 17 31 25 31H31L38 21C40 18 42 17 45 17H63C66 17 68 18 70 21L77 31H83C91 31 97 36 97 44V77C97 85 91 91 83 91H57", w=w), O(54, 59, 16, w=w), C(81, 46, 4)],
-    photos=[L("M39 96H29C18 96 12 90 12 79V29C12 18 18 12 29 12H79C90 12 96 18 96 29V79C96 90 90 96 79 96H53M13 77L33 57C37 53 42 53 46 57L69 80M61 72L69 64C73 60 78 60 82 64L95 77", w=w), O(68, 36, 8, w=w)],
-    maps=[L("M62 94C58 99 50 99 46 94C34 79 19 65 19 45C19 25 35 10 54 10S89 25 89 45C89 57 83 68 74 80", w=w), O(54, 45, 13, w=w)],
-    calendar=[L("M40 96H29C18 96 12 90 12 79V35C12 24 18 18 29 18H79C90 18 96 24 96 35V79C96 90 90 96 79 96H54M13 42H95M35 9V26M73 9V26", w=w), *[C(x, y, 4.2) for x, y in ((35, 60), (54, 60), (73, 60), (35, 78), (54, 78))]],
-    clock=[L(arc(54, 54, 43, 165, 502) + "M54 28V55L72 66", w=w)],
+    phone=[G([L("M31 36C38 33 46 32 54 32C78 32 96 45 96 63v5c0 5-3 8-8 8H75c-5 0-8-3-8-8v-6c-8-3-18-3-26 0v6c0 5-3 8-8 8H20c-5 0-8-3-8-8v-5C12 48 22 40 31 36Z", w=w)], -135, (3, -4))],
+    messages=[L("M58 87H42L25 98V86C16 83 11 77 11 68V34C11 22 19 14 31 14H77C89 14 97 22 97 34V67C97 79 89 87 77 87H58M34 41H74M34 59H56", w=w)],
+    mail=[L("M54 89H25C17 89 11 83 11 75V33C11 25 17 19 25 19H83C91 19 97 25 97 33V75C97 83 91 89 83 89H54M23 36L46 55C51 59 57 59 62 55L85 36", w=w)],
+    camera=[L("M57 91H25C17 91 11 85 11 77V44C11 36 17 31 25 31H31L38 21C40 18 42 17 45 17H63C66 17 68 18 70 21L77 31H83C91 31 97 36 97 44V77C97 85 91 91 83 91H57", w=w), O(54, 59, 16, w=w), C(81, 46, 4)],
+    photos=[L("M53 96H29C18 96 12 90 12 79V29C12 18 18 12 29 12H79C90 12 96 18 96 29V79C96 90 90 96 79 96H53M13 77L33 57C37 53 42 53 46 57L69 80M61 72L69 64C73 60 78 60 82 64L95 77", w=w), O(68, 36, 8, w=w)],
+    maps=[L("M62 94C58 99 50 99 46 94C34 79 19 65 19 45C19 25 35 10 54 10S89 25 89 45C89 65 74 79 62 94Z", w=w), O(54, 45, 13, w=w)],
+    calendar=[L("M54 96H29C18 96 12 90 12 79V35C12 24 18 18 29 18H79C90 18 96 24 96 35V79C96 90 90 96 79 96H54M13 42H95M35 9V26M73 9V26", w=w), *[C(x, y, 4.2) for x, y in ((35, 60), (54, 60), (73, 60), (35, 78), (54, 78))]],
+    clock=[L(ring(54, 54, 43) + "M54 28V55L72 66", w=w)],
     music=[L("M39 78V27L90 15V67M39 46L90 34", w=w), O(26, 79, 13, w=w), O(77, 68, 13, w=w)],
-    weather=[L("M50 92H33C20 92 11 83 11 72S19 53 30 52C33 39 44 31 57 31C73 31 85 42 87 56C94 59 98 66 98 73C98 84 90 92 79 92H64" + "M19 39A17 17 0 0 1 46 21M30 5V3M8 13L7 12M53 12L54 11", w=w)],
+    weather=[L("M64 92H33C20 92 11 83 11 72S19 53 30 52C33 39 44 31 57 31C73 31 85 42 87 56C94 59 98 66 98 73C98 84 90 92 79 92H64" + "M19 39A17 17 0 0 1 46 21M30 5V3M8 13L7 12M53 12L54 11", w=w)],
     settings=[L("M11 27H47M75 27H97M11 54H25M53 54H97M11 81H56M84 81H97", w=w), O(61, 27, 11, w=w), O(39, 54, 11, w=w), O(70, 81, 11, w=w)],
-    games=[L("M57 27H72C86 27 94 37 96 51L99 74C100 84 95 91 87 91C81 91 77 88 74 83L69 75H39L34 83C31 88 27 91 21 91C13 91 8 84 9 74L12 51C14 37 22 27 36 27H44M35 42V60M26 51H44", w=w), C(69, 58, 4.6), C(80, 46, 4.6)])
+    games=[L("M57 27H72C86 27 94 37 96 51L99 74C100 84 95 91 87 91C81 91 77 88 74 83L69 75H39L34 83C31 88 27 91 21 91C13 91 8 84 9 74L12 51C14 37 22 27 36 27H57M35 42V60M26 51H44", w=w), C(69, 58, 4.6), C(80, 46, 4.6)])
+
+# ---- Broken Line: the line lets go where the light falls on a thing, up on the right: gap, short dash, gap. One more gap lies across from it. The eye closes the rest.
+w = 6.5
+bk = lambda d, *gaps, c="a": L(cuts(d, *gaps), c, w)
+_ear = "M31 38C38 35 46 34 54 34C78 34 96 47 96 65v5c0 5-3 8-8 8H75c-5 0-8-3-8-8v-6c-8-3-18-3-26 0v6c0 5-3 8-8 8H20c-5 0-8-3-8-8v-5C12 50 22 42 31 38Z"
+_round = "M54 13C80 13 98 29 98 50S80 87 54 87C48 87 43 86 38 85L19 95L22 76C14 69 10 60 10 50C10 29 28 13 54 13Z"
+_big = "M29 92C16 92 8 83 8 72S17 52 29 52C32 38 43 29 57 29C73 29 85 41 86 56C95 57 101 64 101 74C101 84 93 92 82 92Z"
+BROKEN = dict(
+    phone=[G([bk(_ear, (40, 35, 7), (20, 45, 7))], -135, (-4, 4)), L("M70 10C86 13 96 23 99 38", w=w), L("M69 28C76 30 80 34 82 40", w=w)],
+    messages=[bk(_round, (72, 16, 7), (92, 31, 7), (16, 68, 7)), *[C(x, 50, 4.8) for x in (34, 54, 74)]],
+    mail=[bk("M26 20H82C92 20 98 26 98 36V74C98 84 92 90 82 90H26C16 90 10 84 10 74V36C10 26 16 20 26 20Z", (76, 20, 7), (98, 38, 7), (30, 90, 7)), L("M27 41L47 56C51 59 57 59 61 56L81 41", w=w)],
+    camera=[bk("M42 17H66C70 17 72 19 74 22L79 31H85C93 31 98 36 98 44V78C98 86 93 91 85 91H23C15 91 10 86 10 78V44C10 36 15 31 23 31H29L34 22C36 19 38 17 42 17Z", (84, 31, 7), (98, 52, 7), (28, 91, 7)), O(54, 60, 16, w=w)],
+    photos=[bk("M30 11H78C90 11 97 18 97 30V78C97 90 90 97 78 97H30C18 97 11 90 11 78V30C11 18 18 11 30 11Z", (74, 11, 7), (97, 34, 7), (11, 62, 7)), L("M27 81L45 57C48 53 52 53 55 57L63 68L68 62C71 58 75 58 78 62L83 69", w=w), O(69, 38, 7.5, w=w)],
+    maps=[bk("M46 95C34 80 18 65 18 45C18 24 34 9 54 9S90 24 90 45C90 65 74 80 62 95C58 100 50 100 46 95Z", (70, 13, 7), (88, 33, 7), (31, 76, 7)), O(54, 45, 12, w=w)],
+    calendar=[bk("M30 19H78C90 19 97 26 97 38V78C97 90 90 97 78 97H30C18 97 11 90 11 78V38C11 26 18 19 30 19Z", (86, 21, 6), (97, 42, 6), (30, 97, 7)), L("M36 9V28M72 9V28M29 45H79", w=w), L("M39 71L50 81L70 62", w=w)],
+    clock=[bk(ring(54, 54, 44), (70, 13, 7), (90, 29, 7), (18, 79, 7)), L("M54 29V56L71 64", w=w)],
+    music=[bk("M38 79V29L91 16V68", (58, 24, 7), (91, 40, 7)), L("M38 49L74 40", w=w), O(25, 79, 13, w=w), O(78, 68, 13, w=w)],
+    weather=[bk(_big, (70, 32, 7), (84, 46, 6), (29, 92, 7)), L("M39 14V7M19 22L14 17M12 40H5M64 19L69 14", w=w)],
+    settings=[bk(cog(54, 54, 46, 34, 8, .42, .66), (80, 27, 8), (28, 80, 8)), O(54, 54, 14, w=w)],
+    games=[bk("M36 26H72C86 26 94 36 96 50L99 74C100 84 95 91 87 91C81 91 77 88 74 83L69 75H39L34 83C31 88 27 91 21 91C13 91 8 84 9 74L12 50C14 36 22 26 36 26Z", (78, 27, 7), (95, 44, 7), (10, 66, 7)), L("M35 42V60M26 51H44", w=w), C(69, 58, 4.8), C(80, 47, 4.8)])
 
 # ---- Glyph: heavy, cut from one piece. A narrow slit parts it where two things meet.
 GLYPH = dict(
@@ -73,6 +93,7 @@ FILLED_COLORS = dict(phone=("#34C97B", "#1D9A5A", "#FFC933", "#1D9A5A"), message
 
 STYLES = {
     "line": dict(name="Line", colors={"a": ["#141A30"]}, night={"a": ["#F8F9FE"]}, halo=.45, jobs={j: dict(layers=LINE[j]) for j in JOBS}),
+    "broken-line": dict(name="Broken Line", colors={"a": ["#141A30"]}, night={"a": ["#F8F9FE"]}, halo=.45, jobs={j: dict(layers=BROKEN[j]) for j in JOBS}),
     "glyph": dict(name="Glyph", colors={"a": ["#141A30"]}, night={"a": ["#F8F9FE"]}, halo=.45, jobs={j: dict(layers=GLYPH[j]) for j in JOBS}),
     "colored-outline": dict(name="Colored Outline", colors={}, night={}, halo=.95, edge=2.2, jobs={j: dict(layers=OUT[j], colors={"a": [OUT_COLORS[j][0]], "b": [OUT_COLORS[j][1]]}, night={"a": [OUT_NIGHT[j][0]], "b": [OUT_NIGHT[j][1]]}) for j in JOBS}),
     "filled-outline": dict(name="Filled Outline", colors={"k": ["#1A1838"], "w": ["#FFFFFF"], "e": ["#FF6A5A"]}, halo=.8, jobs={j: dict(layers=[G(FILLED[j], size=.94)], colors=dict(zip("abcs", ([c] for c in FILLED_COLORS[j])))) for j in JOBS})}

@@ -1,5 +1,5 @@
 """What every style draws with: layers as in icons/drawings.json, on 108 by 108 units. Outer lines run clockwise, holes the other way."""
-import math, pathlib, sys
+import itertools, math, pathlib, sys
 import numpy as np
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 from drawing import trace
@@ -65,4 +65,26 @@ def hand(d, seed, much=1.1, step=3.5):
         for a in range(1, len(w) - 1):
             w[a] = (w[a - 1] + 2 * w[a] + w[a + 1]) / 4
         q += w; out += "M" + "L".join(f"{f(a)} {f(b)}" for a, b in q)
+    return out
+
+
+def cuts(d, *gaps):
+    """The line with gaps: (x, y, how wide the opening is to be seen). A gap lies where the line passes nearest to x, y; room for the round ends is added."""
+    out, runs = "", []
+    for p, closed in trace(d):
+        p = np.array(p + p[:1] if closed else p, float); l = np.r_[0, np.cumsum(np.hypot(*np.diff(p, axis=0).T))]; t = np.arange(0, l[-1], .8); t = np.r_[t, l[-1]]
+        runs.append((np.c_[np.interp(t, l, p[:, 0]), np.interp(t, l, p[:, 1])], t, closed, np.ones(len(t), bool)))
+    for x, y, wide in gaps:
+        q, t, closed, keep = min(runs, key=lambda r: np.hypot(*(r[0] - (x, y)).T).min()); a = np.abs(t - t[np.hypot(*(q - (x, y)).T).argmin()])
+        keep &= (np.minimum(a, t[-1] - a) if closed else a) > (wide + 6.5) / 2
+    for q, t, closed, keep in runs:
+        n = len(q)
+        if closed and not keep.all():                              # begin behind a gap, so that no piece is parted at the start of the path
+            k = int(np.flatnonzero(~keep)[0]); q, keep = np.roll(q[:-1], -k, 0), np.roll(keep[:-1], -k)
+        i = 0
+        for on, part in itertools.groupby(keep):
+            m = len(list(part))
+            if on and m > 1:
+                out += "M" + "L".join(f"{f(a)} {f(b)}" for a, b in q[i:i + m]) + ("Z" if closed and m == n else "")
+            i += m
     return out

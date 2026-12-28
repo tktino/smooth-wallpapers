@@ -14,7 +14,7 @@ def light(p):
 
 
 def main():
-    s = styles(); keys = list(s); high = TOP * (len(keys) // 2) + 20; low = ROW * len(keys) + 40
+    s = styles(); keys = list(s); high = TOP * ((len(keys) + 1) // 2) + 20; low = ROW * len(keys) + 40
     grounds = [ImageOps.fit(Image.open(ROOT / g).convert("RGB"), (WIDE, low), centering=(.5, .35)) for g in GROUNDS]
     dark = [light(g) < .18 for g in grounds]                       # light ink stands out more below this, dark ink above
     print(dict(zip(GROUNDS, ((round(light(g), 3), d) for g, d in zip(grounds, dark)))))
