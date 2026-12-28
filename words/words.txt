@@ -639,6 +639,8 @@ Toy Shelf	Spielzeugregal
 Round things in bright colors, each with real light and a soft shadow of its own.	Runde Dinge in kräftigen Farben, jedes mit echtem Licht und einem eigenen weichen Schatten.
 Pastel Shelf	Pastellregal
 The round things of Toy Shelf in milky pastel, soft and quiet.	Die runden Dinge aus dem Spielzeugregal in milchigem Pastell, sanft und leise.
+Glass Shelf	Glasregal
+Things of violet and blue glass, with a small warm light inside.	Dinge aus violettem und blauem Glas, mit einem kleinen warmen Licht darin.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1283,6 +1285,8 @@ Toy Shelf	Étagère à jouets
 Round things in bright colors, each with real light and a soft shadow of its own.	Des objets tout ronds aux couleurs vives, chacun avec une vraie lumière et son ombre douce.
 Pastel Shelf	Étagère pastel
 The round things of Toy Shelf in milky pastel, soft and quiet.	Les objets ronds de l’étagère à jouets en pastel laiteux, tout en douceur.
+Glass Shelf	Étagère de verre
+Things of violet and blue glass, with a small warm light inside.	Des objets en verre violet et bleu, avec une petite lumière chaude à l’intérieur.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -1933,6 +1937,8 @@ Toy Shelf	Estante de juguetes
 Round things in bright colors, each with real light and a soft shadow of its own.	Objetos redondeados de colores vivos, cada uno con luz real y su propia sombra suave.
 Pastel Shelf	Estante pastel
 The round things of Toy Shelf in milky pastel, soft and quiet.	Los objetos redondeados del estante de juguetes en tonos pastel lechosos, suaves y serenos.
+Glass Shelf	Estante de cristal
+Things of violet and blue glass, with a small warm light inside.	Objetos de cristal violeta y azul, con una pequeña luz cálida dentro.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2600,6 +2606,8 @@ Toy Shelf	おもちゃの棚
 Round things in bright colors, each with real light and a soft shadow of its own.	まるみのある、色あざやかなものたち。ひとつひとつに本物の光とやわらかな影があります。
 Pastel Shelf	パステルの棚
 The round things of Toy Shelf in milky pastel, soft and quiet.	「おもちゃの棚」のまるいものたちを、ミルクのようなパステルカラーで。やさしく、静かに。
+Glass Shelf	ガラスの棚
+Things of violet and blue glass, with a small warm light inside.	紫と青のガラスでできたものたち。中に小さなあたたかい明かりがともっています。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3267,3 +3275,5 @@ Toy Shelf	장난감 선반
 Round things in bright colors, each with real light and a soft shadow of its own.	둥글둥글하고 색이 선명한 물건들. 하나하나 진짜 빛과 부드러운 그림자가 있어요.
 Pastel Shelf	파스텔 선반
 The round things of Toy Shelf in milky pastel, soft and quiet.	장난감 선반의 둥근 물건들을 우윳빛 파스텔로. 부드럽고 차분해요.
+Glass Shelf	유리 선반
+Things of violet and blue glass, with a small warm light inside.	보랏빛과 푸른빛 유리로 만든 물건들. 안에 작고 따뜻한 불빛이 있어요.

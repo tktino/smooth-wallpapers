@@ -331,6 +331,41 @@
      "solid": 0.75
     }
    }
+  },
+  {
+   "id": "glass-shelf",
+   "name": "Glass Shelf",
+   "about": "Things of violet and blue glass, with a small warm light inside.",
+   "tags": [
+    "glass",
+    "violet",
+    "glow",
+    "light and shadow"
+   ],
+   "colors": [
+    "#4B45D8",
+    "#8A45DC",
+    "#35C6DC",
+    "#FFB84A",
+    "#C98AF0"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.75
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.75
+    }
+   }
   }
  ]
 }

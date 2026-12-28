@@ -367,7 +367,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Twelve sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Thirteen sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -404,6 +404,10 @@ Twelve sets, 61 icons in each. Every app is a thing of its own, not a sign on a 
 **Pastel Shelf**: the round things of Toy Shelf in milky pastel, soft and quiet.
 
 <img src="docs/icons/pastel-shelf.webp" width="760" alt="61 round icons in pastel with soft shadows">
+
+**Glass Shelf**: things of violet and blue glass, with a small warm light inside.
+
+<img src="docs/icons/glass-shelf.webp" width="760" alt="61 icons of violet and blue glass">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

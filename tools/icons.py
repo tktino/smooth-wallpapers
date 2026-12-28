@@ -22,6 +22,7 @@ MUST = {"id", "name", "about", "tags", "colors", "by", "license", "added", "day"
 GROUNDS = {"light": (247, 247, 245), "middle": (122, 122, 122), "dark": (10, 13, 22)}
 LEAST, CLEAR = 3.0, 60          # at least 3 to 1, along at least 60 percent of the outline
 SOFT_MIDDLE = 2.0               # a soft edge cannot reach 3 to 1 on middle gray, where even black has only 4.5: 2 to 1 there
+LEVELS = 60                     # a soft shadow with fewer steps of transparency turns into rings
 NIGHT, WHITE = (7, 12, 30), (255, 255, 255)
 HEX = re.compile(r"#[0-9A-F]{6}$")
 
@@ -118,6 +119,9 @@ def picture_at(job):
     a = np.asarray(im)[..., 3]
     if not .15 < (a > 128).mean() < .98 or a[[0, 0, -1, -1], [0, -1, 0, -1]].max() > 20:
         wrong.append(f"{path.name} is empty, or has no clear corners")
+    n = len(np.unique(a[(a > 0) & (a < 128)]))
+    if ((a > 0) & (a < 60)).mean() > .01 and n < LEVELS:          # a hundredth of the picture that is faint is a shadow, less is only a smooth edge
+        wrong.append(f"{path.name} has only {n} levels in its shadow, it needs {LEVELS}: store the transparency without loss")
     small = im.resize((192, 192), Image.LANCZOS)
     if halo:
         return path.parent.name, name, {g: seen_soft(small, edged(small, halo, g == "dark"), rgb, SOFT_MIDDLE if g == "middle" else LEAST) for g, rgb in GROUNDS.items()}, wrong
@@ -189,7 +193,8 @@ SHEETS = {"drawn": ["drawn", "drawn-night", "drawn-color", "drawn-gold"], "ename
           "white-thread": ["white-thread"],
           "tile-street": ["tile-street"],
           "toy-shelf": ["toy-shelf"],
-          "pastel-shelf": ["pastel-shelf"]}
+          "pastel-shelf": ["pastel-shelf"],
+          "glass-shelf": ["glass-shelf"]}
 
 
 def pictures(sets, d, again):
