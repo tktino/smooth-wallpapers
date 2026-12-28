@@ -92,7 +92,7 @@ def phone(s):
 
 def messages(s):
     s.push("M36 10H88C92 10 95 13 95 17V48C95 52 92 55 88 55H82V67L68 55H36Z", "y", 22, 36, MINT, BLUE, WHITE, False)
-    s.push("M6 32H66C70 32 72 35 72 38V76C72 80 70 82 66 82H32L14 100V82H6C2 82 0 80 0 76V38C0 35 2 32 6 32Z", "y", 0, 15, ROSE, BLUE, CREAM)
+    s.push("M6 32H66C70 32 72 35 72 38V76C72 80 70 82 66 82H32L14 100V82H6C2 82 0 80 0 76V38C0 35 2 32 6 32Z", "y", 0, 15, ROSE, BLUE, CREAM, False); s.shade.append((s.to([(12, -1, 0), (13, 15, 0), (30, 19, 0), (72, 19, 0), (60, 3, 0)]), True))
     for x in (18, 36, 54): s.on(front(), disc(x, 57, 5.6), WHITE, 1)
 
 
@@ -144,8 +144,8 @@ def music(s):
     s.push(box(25, 32, 34, 26), "y", 14, 16, WHITE, BLUE, WHITE, False).on(front(14), disc(36, 51, 3.4) + disc(48, 49, 3.4), INK).on(front(14), "M38.6 51V39L50.6 37V49", None, 1.3)
     for x in (0, 77): s.block(x, 0, 72, 7, 7, 28, ROSE, BLUE, WHITE)
     s.block(0, 0, 60, 84, 18, 12, ROSE, BLUE, "#FFFFFF", False)
-    for i in range(1, 12): s.on(top(40), f"M{i*7} 0V15", None, .7)
-    for i in (1, 2, 4, 5, 6, 8, 9, 11): s.on(top(40), box(i * 7 - 2.3, 6, 4.6, 9), INK)
+    for i in range(1, 7): s.on(top(40), f"M{i*12} 0V15", None, .7)
+    for i in (1, 2, 4, 5, 6): s.on(top(40), box(i * 12 - 3.4, 5.5, 6.8, 9.5), INK)
 
 
 def weather(s):
@@ -198,9 +198,12 @@ def home(s):
 
 def pets(s):
     s.face(((0, 0, 40), (76, 0, 40), (76, 44, 40), (0, 44, 40)), "#8F79C9", False)
-    s.push("M10 74V38C10 26 9 12 13 3C22 7 27 13 31 19C36 17 44 17 49 19C53 13 58 7 67 3C71 12 70 26 70 38V74Z", "y", 10, 27, WHITE, BLUE, CREAM, False)
-    s.on(front(10), "M16 11C21 14 25 18 27 22L17 28ZM64 11C59 14 55 18 53 22L63 28Z", ROSE, .8).on(front(10), "M31 19C36 17 44 17 49 19L46 31H34Z", SUN, .8)
-    s.on(front(10), disc(27, 38, 4) + disc(53, 38, 4), INK).on(front(10), disc(28.4, 36.6, 1.4) + disc(54.4, 36.6, 1.4), "#FFFFFF").on(front(10), "M36.5 44H43.5L40 48Z", CORAL, .7).on(front(10), "M40 48C40 53 34 54 32 50M40 48C40 53 46 54 48 50M12 43L20 44.4M12 50L20 48.6M68 43L60 44.4M68 50L60 48.6", None, .9)
+    for x, t in ((25, -5), (52, 5)):
+        ear = lambda w, h: f"M{x-w} 34C{x-w+t} 22 {x-w+t} {h+8} {x+t} {h}C{x+w+t} {h+8} {x+w+t} 22 {x+w} 34Z"
+        s.push(ear(9, -16), "y", 14, 23, WHITE, BLUE, CREAM, False).on(front(14), ear(4, -6), ROSE, .8)
+    s.push("M9 78V48C9 34 20 25 38 25S67 34 67 48V78Z", "y", 10, 28, WHITE, BLUE, CREAM, False)
+    s.on(front(10), disc(26, 43, 4) + disc(51, 43, 4), INK).on(front(10), disc(27.4, 41.6, 1.4) + disc(52.4, 41.6, 1.4), "#FFFFFF").on(front(10), "M34.5 47H42.5L38.5 51.5Z", CORAL, .7)
+    s.on(front(10), disc(18, 50, 3.6) + disc(59, 50, 3.6), ROSE).on(front(10), "M38.5 51.5V55M34 55H43V60H34ZM38.5 55V60", WHITE, .8)
     s.face(((76, 0, 40), (76, 44, 40), (92, 44, 30), (92, 0, 30)), CREAM, False)
     s.block(0, 0, 60, 76, .01, 40, "#F7CE96", BLUE, WHITE).face(((76, 0, 0), (76, 44, 0), (76, 44, 40), (76, 0, 40)), BLUE).face(((76, 0, 40), (76, 44, 40), (92, 44, 27), (92, 0, 27)), CREAM, False)
     for x in (14, 50): s.on(front(-.5), box(x, 54, 14, 14, 7), WHITE, 1).on(front(-.5), f"M{x+5} 63V67M{x+9} 63V67", None, .8)
@@ -212,8 +215,8 @@ FULL = 98
 
 
 def draw(job, px, dark=False):
-    s = Corner(108, .5); DRAW[job](s); b = s.done().getchannel("A").point(lambda v: 255 * (v > 100)).getbbox()
-    size = .5 * (FULL - 1.8) / (max(b[2] - b[0], b[3] - b[1]) - 1.8); t = Corner(px, size, tuple(54 - ((b[i] + b[i + 2]) / 2 - 54) * size / .5 for i in (0, 1))); DRAW[job](t); return t.done()
+    s = Corner(108, .4); DRAW[job](s); b = s.done().getchannel("A").point(lambda v: 255 * (v > 20)).getbbox()
+    size = .4 * (FULL - 1.8) / (max(b[2] - b[0], b[3] - b[1]) - 1.8); t = Corner(px, size, tuple(54 - ((b[i] + b[i + 2]) / 2 - 54) * size / .4 for i in (0, 1))); DRAW[job](t); return t.done()
 
 
 STYLE = dict(name="Pastel Corner", halo=.95, has=tuple(DRAW), draw=draw)

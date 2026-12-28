@@ -31,6 +31,13 @@ class Glow:
         if rim: f3 = f3 + (1 - f3) * (np.clip(1 - moved(blur(m, 1.4 * z), .9 * z, 1.7 * z), 0, 1) * rim)[..., None]
         s.all = over(s.all, np.concatenate([f3 * m[..., None], m[..., None]], -1).astype(np.float32)); s.last = m; return s
 
+    def edge(s, width=1.35, light=.022):
+        """A fine edge that is no line of one color: everywhere the deep tone of what lies beside it, dark enough to hold on light and on middle gray."""
+        a, r = s.all[..., 3], width * s.k; z = a.copy()
+        for q in range(32): z = np.maximum(z, moved(a, r * math.sin(q * math.pi / 16), r * math.cos(q * math.pi / 16)))
+        q = np.stack([blur(s.all[..., i], 1.3 * s.k) for i in range(4)], -1); c = np.clip(q[..., :3] / np.maximum(q[..., 3:], 1e-3), 0, 1); c = np.clip(c - .88 * c.min(-1, keepdims=True), 0, 1) ** 2.2; c = c + c.max(-1, keepdims=True) * np.array([.16, 0, .30]) + 1e-4; c = np.clip(c * light / (c @ np.array([.2126, .7152, .0722]))[..., None], 0, 1) ** (1 / 2.2)
+        s.all = over(np.concatenate([c * z[..., None], z[..., None]], -1).astype(np.float32), s.all); return s
+
     def done(s, below=True):
         if not below: return picture(s.all)
         out = np.zeros_like(s.all)
@@ -56,7 +63,7 @@ def messages(s):
 
 def mail(s):
     s.lay("M4 48C4 42 6 39 11 35L46 9C51 5 57 5 62 9L97 35C102 39 104 42 104 48V80H4Z", ("#7A3BF5", "#3A1AA8"), 160)
-    s.lay(box(16, 18, 76, 66, 9), ("#FFF6DC", "#FFC98A"), 170).lay("M30 34H64M30 47H78", ("#FF9A6B", "#F2388F"), 90, 6, shade=0, rim=0)
+    s.lay(box(16, 18, 76, 66, 9), ("#FFE2AE", "#FFB878"), 170).lay("M30 34H64M30 47H78", ("#FF9A6B", "#F2388F"), 90, 6, shade=0, rim=0)
     s.lay("M4 44C20 56 36 64 54 72L20 102C10 102 4 96 4 86Z", SKY, 135, fall=(1, 1.5)).lay("M104 44C88 56 72 64 54 72L88 102C98 102 104 96 104 86Z", ("#3BA0FF", "#4A2BE0"), 200, fall=(-1, 1.5))
     s.lay("M8 97L42 68C50 61 58 61 66 68L100 97C97 101 92 102 88 102H20C16 102 11 101 8 97Z", FIRE, 110, fall=(0, -1.6))
 
@@ -105,7 +112,7 @@ def weather(s):
     s.lay(petals(68, 40, 34, 3.6, 10), ("#FFE45C", "#FF9A2B"), 150).lay(disc(68, 40, 24), FIRE, 150, shade=.4)
     c = "M24 82C12 82 3 74 3 63S12 45 23 45C26 33 37 25 50 25S72 34 74 47C87 45 97 53 97 64S88 82 77 82Z"
     s.lay("M46 82C36 82 29 75 29 66S36 51 46 50C49 41 58 35 68 35S85 42 87 52C98 51 106 58 106 67S99 82 90 82Z", ("#B08AFF", "#6A3BF0"), 170, fall=(0, -1))
-    s.lay("M20 98C9 98 2 91 2 81S9 65 19 64C22 53 32 46 43 46S63 54 65 65C76 64 84 71 84 81S76 98 66 98Z", ("#FFFFFF", "#A8ECFF", "#4FB8FF"), 170, fall=(1, -1)); m = s.last
+    s.lay("M20 98C9 98 2 91 2 81S9 65 19 64C22 53 32 46 43 46S63 54 65 65C76 64 84 71 84 81S76 98 66 98Z", ("#D2F3FF", "#8FE0FF", "#4FB8FF"), 170, fall=(1, -1)); m = s.last
     s.lay("M0 92C22 96 30 76 48 80S70 92 90 84V104H0Z", ("#5FD0FF", "#2F7FF5"), 120, inside=m, rim=.25, fall=(0, -1.4), shade=.25)
 
 
@@ -159,13 +166,12 @@ def pets(s):
 
 
 DRAW = {j: globals()[j] for j in "phone messages mail camera photos maps calendar clock music weather settings store health food home pets".split()}
-FULL = 86
 
 
 def draw(job, px, dark=False):
-    """The thing takes 86 units; it sits a little high, so that its shadow has room."""
-    s = Glow(108, .6); DRAW[job](s); b = s.done(False).getchannel("A").point(lambda v: 255 * (v > 100)).getbbox(); size = .6 * FULL / max(b[2] - b[0], b[3] - b[1])
-    t = Glow(px, size, (54 - ((b[0] + b[2]) / 2 - 54) * size / .6, 49.5 - ((b[1] + b[3]) / 2 - 54) * size / .6)); DRAW[job](t); return t.done()
+    """As large as the shadow allows: 95 units wide or 92 high, with room for the shadow below."""
+    s = Glow(108, .6); DRAW[job](s); b = s.done(False).getchannel("A").point(lambda v: 255 * (v > 100)).getbbox(); w, h = b[2] - b[0], b[3] - b[1]; size = .6 * min(95 / w, 92 / h); k = size / .6
+    t = Glow(px, size, (54 - ((b[0] + b[2]) / 2 - 54) * k, 54 - max(0, h * k / 2 - 42.5) - ((b[1] + b[3]) / 2 - 54) * k)); DRAW[job](t); return t.edge().done()
 
 
-STYLE = dict(name="Colored Shadow", halo=.95, has=tuple(DRAW), draw=draw)
+STYLE = dict(name="Colored Shadow", has=tuple(DRAW), draw=draw)
