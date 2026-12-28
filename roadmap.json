@@ -217,8 +217,23 @@
   },
   {
    "name": "1.59",
-   "title": "Opens with light, for folding phones",
+   "title": "One swipe, two depths",
    "state": "next",
+   "items": [
+    {
+     "t": "Short swipe up for search, full swipe up for all apps",
+     "s": "next"
+    },
+    {
+     "t": "Two actions for every direction, chosen in Settings",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "1.60",
+   "title": "Opens with light, for folding phones",
+   "state": "later",
    "items": [
     {
      "t": "Home comes into focus with the hinge as the phone opens",
