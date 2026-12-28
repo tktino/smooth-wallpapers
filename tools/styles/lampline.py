@@ -2,12 +2,14 @@
 from four import *
 
 W = 4.3
-LIT = ("messages", "photos", "weather", "health")                  # one in each row of four, never two side by side; the other 45 go on from here
+LIT = ("messages", "photos", "weather", "health", "books", "flashlight", "sleep", "gifts")    # eight of 61, never two side by side in the list; no others, so that a home screen has a lamp or two
 T = lambda *d: [("line", L(q, "a", W)) for q in d]
 Q = lambda x, y, r: ("line", O(x, y, r, "a", W))
 D = lambda x, y, r=3: ("line", C(x, y, r))
 V = lambda d: ("glow", F(d))                                       # what fills with light when the lamp is on
 K = lambda *d: [("dark", L(q, "a", W)) for q in d]                 # stays dark in a lit one
+E = lambda *q: [("off", F(x) if isinstance(x, str) else x) for x in q]     # clears the place for what lies in front
+spin = lambda parts, **k: [(t, G([l], **k)) for t, l in parts]
 BUB = "M22 18H86C95 18 101 24 101 33V66C101 75 95 81 86 81H56L36 98V81H22C13 81 7 75 7 66V33C7 24 13 18 22 18Z"
 FRAME = "M24 24H92C98 24 102 28 102 34V90C102 96 98 100 92 100H24C18 100 14 96 14 90V34C14 28 18 24 24 24Z"
 HEARTS = "M54 97C27 77 8 60 8 38C8 22 19 12 32 12C42 12 50 17 54 26C58 17 66 12 76 12C89 12 100 22 100 38C100 60 81 77 54 97Z"
@@ -44,14 +46,100 @@ LAMP = dict(
     pets=[*T("M30 14H78", "M34 14C36 22 32 25 26 29C12 38 6 48 6 62C6 82 22 101 42 101H66C86 101 102 82 102 62C102 48 96 38 82 29C76 25 72 22 74 14", "M12 44C22 38 30 50 40 44S58 38 68 44S88 50 96 44",
              "M36 72C44 58 64 58 74 72C64 86 44 86 36 72ZM36 72L22 62V82Z", "M58 64C54 69 54 75 58 80"), D(66, 69, 2.6), Q(82, 58, 2.6)])
 
+BOOKS = (rr(9, 12, 20, 78, 4), rr(29, 26, 22, 64, 4), "M58 33L75 27C77 26 78 27 79 29L98 82C99 84 98 85 96 86L79 91C77 92 76 91 75 89L56 37C55 35 56 34 58 33Z")
+CUP = "M12 42H80V70C80 84 70 92 57 92H35C22 92 12 84 12 70Z"
+MOON = "M62 6C36 8 14 30 14 56S36 103 64 103C80 103 92 96 99 85C72 88 50 70 48 44C47 28 53 14 62 6Z"
+RACKET = "M54 2C70 2 80 15 80 32S68 62 54 62S28 49 28 32S38 2 54 2Z"
+TICKET = "M12 34H96C99 34 101 36 101 39V48C91 50 91 64 101 66V75C101 78 99 80 96 80H12C9 80 7 78 7 75V66C17 64 17 50 7 48V39C7 36 9 34 12 34Z"
+BLADE = "M54 5C67 14 81 18 97 18V50C97 76 81 93 54 103C27 93 11 76 11 50V18C27 18 41 14 54 5Z"
+
+LAMP.update(
+    # two reels, three legs
+    video=[Q(32, 23, 16), Q(66, 27, 12), D(32, 23), D(66, 27), *T(rr(10, 44, 66, 32, 6), "M76 55L100 43V77L76 65", "M20 56H36", "M34 76L20 102M43 76V102M52 76L66 102")],
+    # the world, and where you point
+    browser=[Q(48, 48, 41), *T("M48 7C22 28 22 68 48 89M48 7C74 28 74 68 48 89", "M12 32H84M12 64H84"), *E(L("M56 52L70 100L80 82L99 76Z", "a", 13), "M56 52L70 100L80 82L99 76Z"), *T("M56 52L70 100L80 82L99 76Z", "M80 82L95 99")],
+    # a cabinet, papers in the upper drawer
+    files=T("M16 44H92V96C92 99 90 101 87 101H21C18 101 16 99 16 96Z", "M16 72H92", "M44 58H64M44 87H64", "M26 44V10C26 8 28 6 30 6H62L78 22V44", "M62 6V22H78", "M37 20H50M37 32H66"),
+    notes=[*T(rr(10, 14, 70, 87, 8), "M26 6V22M45 6V22M64 6V22", "M24 40H62M24 56H54M24 72H44"), *E("M90 26L108 38L68 98L44 108L48 84Z"), *T("M90 32L102 40L66 93L52 99L53 84Z", "M82 43L94 51")],
+    # the kind that prints its sum
+    calculator=[*T("M32 38V6L40 12L47 6L54 12L61 6L68 12L76 6V38", "M43 24H65", rr(12, 38, 84, 63, 9), rr(24, 48, 60, 14, 3)), *[D(x, y, 3.6) for x in (28, 45, 63, 80) for y in (74, 88)]],
+    # a stick and two buttons
+    games=[Q(40, 20, 14), *T("M40 34V62", "M26 62C26 54 54 54 54 62", "M14 62H94L102 82V96C102 99 100 101 97 101H11C8 101 6 99 6 96V82ZM6 82H102"), Q(77, 50, 7), *T("M70 56V62M84 56V62")],
+    # a badge on its band
+    contacts=[*T("M44 3V18H64V3", "M54 18V38", rr(46, 26, 16, 12, 5), "M46 30H25C19 30 16 33 16 39V92C16 98 19 101 25 101H83C89 101 92 98 92 92V39C92 33 89 30 83 30H62"), Q(38, 61, 8.4), *T("M24 86C24 72 52 72 52 86", "M64 58H80M64 70H80M64 82H74")],
+    wallet=[*T("M20 40V14C20 11 22 9 25 9H83C86 9 88 11 88 14V40", "M8 48C8 43 11 40 16 40H92C97 40 100 43 100 48V93C100 98 97 101 92 101H16C11 101 8 98 8 93Z", "M100 59H80C67 59 67 82 80 82H100", "M31 21V28M77 21V28"), Q(54, 25, 7), D(82, 70.5)],
+    # a coin in the gable
+    bank=[*T("M54 6L102 34V44H6V34Z", "M16 44V84M30 44V84M47 44V84M61 44V84M78 44V84M92 44V84", "M10 84H98M4 98H104"), Q(54, 29, 6.4)],
+    # a basket for the market
+    shopping=T("M6 44H102V56H6Z", "M12 56L20 96C21 99 23 101 26 101H82C85 101 87 99 88 96L96 56", "M22 44L42 10M86 44L66 10", "M36 68L39 88M54 68V88M72 68L69 88"),
+    flights=[*spin(T("M54 2C60 2 63 10 63 22V38L102 62V73L63 62V82L76 93V101L54 96L32 101V93L45 82V62L6 73V62L45 38V22C45 10 48 2 54 2Z"), turn=45, size=.86, move=(6, -6)), *T("M8 78L20 66M12 98L32 78M34 101L44 91")],
+    # rolling along, with a label
+    travel=[*T("M36 30V8C36 6 38 4 40 4H68C70 4 72 6 72 8V30", rr(18, 30, 72, 60, 9), "M34 42V78M54 42V52M74 42V78"), Q(30, 97, 5), Q(78, 97, 5), *T("M54 52L63 60V78H45V60Z")],
+    # packed for the holidays
+    car=[*T("M16 80H9C7 80 6 78 6 76V62C6 57 9 54 14 53L26 51L38 34C40 31 43 30 46 30H70C74 30 77 32 79 35L90 51L97 53C101 54 103 57 103 61V76C103 78 101 80 99 80H92M66 80H42", "M37 51L45 40H55V51ZM65 51V40H69C71 40 72 41 73 42L79 51Z"), Q(29, 82, 12), Q(79, 82, 12), D(29, 82), D(79, 82), *T("M40 30V14H78V30M52 14V7H66V14M34 30H82")],
+    # under steam
+    train=[*T("M60 20H103M66 20V74H97V20", "M74 30H89V44H74Z", "M66 40H22C15 40 11 45 11 52V74H97", "M23 40V25M36 40V25M18 25H41", "M46 40C46 30 58 30 58 40", "M11 74L4 96H14", "M28 14C28 6 38 3 42 9C47 3 56 7 54 14", "M23 57H54"), Q(30, 87, 12), Q(58, 87, 12), Q(86, 87, 12), D(30, 87), D(58, 87), D(86, 87)],
+    # off for a run
+    fitness=T("M8 78V34C8 29 12 27 16 30C22 34 28 32 32 25C34 21 39 21 41 24L58 48C63 55 72 57 83 60C96 63 102 69 102 78Z", "M8 78V88C8 93 11 96 16 96H94C99 96 102 93 102 88V78", "M42 47L53 39M50 58L61 51M61 66L71 57", "M8 56C20 56 26 64 28 78"),
+    news=T("M82 14H8V90C8 97 12 101 19 101H91", "M82 14V90C82 97 86 101 91 101S101 97 101 90V36H82", "M20 28H70", "M20 42H42V64H20Z", "M54 44H70M54 54H70M54 64H70M20 77H70M20 88H54"),
+    books=[*[V(d) for d in BOOKS], *T(*BOOKS, "M3 99H105"), *K("M19 26V44M40 40V56M70 42L77 62")],
+    # a tape turning
+    recorder=[*T(rr(5, 18, 98, 72, 9), rr(18, 30, 72, 34, 6), "M26 90L31 76H77L82 90", "M48 47H60"), Q(36, 47, 8), Q(72, 47, 8), D(44, 83, 2.4), D(64, 83, 2.4)],
+    # a voice in the ears
+    podcasts=T("M15 62V48C15 25 32 7 54 7S93 25 93 48V62", rr(6, 62, 17, 28, 6), rr(85, 62, 17, 28, 6), rr(43, 27, 22, 40, 11), "M33 56C33 83 75 83 75 56", "M54 76V100M39 100H69"),
+    radio=[*T(rr(6, 38, 96, 61, 9), "M24 38V24C24 21 26 19 29 19H72C75 19 77 21 77 24V38", "M90 38L99 6", "M64 52H92M71 52V60M82 52V60"), Q(34, 68, 20), Q(34, 68, 8), Q(69, 81, 7), Q(89, 81, 7)],
+    tv=[*T(rr(6, 26, 96, 62, 9), rr(16, 36, 58, 42, 11), "M54 26L34 6M54 26L76 4", "M26 88L20 102M82 88L88 102", "M83 70H93M83 78H93"), Q(88, 42, 4.4), Q(88, 56, 4.4)],
+    # one page for each tongue
+    translate=T("M54 24C42 13 22 11 5 15V90C22 86 42 88 54 99C66 88 86 86 103 90V15C86 11 66 13 54 24Z", "M54 24V99", "M17 72L29 36L41 72M22 60H36", "M79 32V40", "M64 44H95", "M88 44C85 58 77 68 64 74", "M70 44C73 58 82 68 95 74"),
+    # on two shoulders
+    school=T("M20 46C20 28 34 17 54 17S88 28 88 46V93C88 98 85 101 80 101H28C23 101 20 98 20 93Z", "M42 17V10C42 7 44 5 47 5H61C64 5 66 7 66 10V17", "M32 60H76V90H32ZM32 71H76M54 71V79", "M40 38H68", "M20 62H12C8 62 6 64 6 68V88C6 92 8 94 12 94H20M88 62H96C100 62 102 64 102 68V88C102 92 100 94 96 94H88"),
+    # everything in one jar
+    drawing=T("M22 50H86L79 97C78 100 77 101 74 101H34C31 101 30 100 29 97Z", "M25 66H83", "M39 50L31 27", "M31 27C22 24 17 15 21 5C32 7 39 15 37 25Z", "M48 50V19L55 5L62 19V50M48 19H62", "M71 50L78 10L95 13L88 50M77 20L84 21M75 31L82 32"),
+    # it is boiling over
+    recipes=[*T("M18 50H90V84C90 95 84 101 73 101H35C24 101 18 95 18 84Z", "M18 62H6V74H18M90 62H102V74H90"), *spin(T("M16 42H92C90 28 76 22 54 22S18 28 16 42Z"), turn=-11, move=(2, -3)), *spin([Q(54, 15, 6)], turn=-11, move=(2, -3)), *T("M32 76V83C32 86 34 88 37 88", "M8 34C2 28 14 22 8 15M22 22C16 16 28 11 22 4")],
+    coffee=[V(CUP), *T(CUP, "M80 50H87C104 50 104 78 87 78H78", "M6 102H88", "M30 31C24 24 36 18 30 10M46 31C40 24 52 18 46 10M62 31C56 24 68 18 62 10"), *K("M46 54C35 57 33 74 44 80C57 78 59 60 46 54ZM46 54C41 63 51 70 44 80")],
+    # for two
+    tickets=[*spin(T(TICKET), turn=16, size=.9, move=(2, -15)), *spin(E(F(TICKET), L(TICKET, "a", 13)), turn=-12, size=.92, move=(-1, 14)), *spin(T(TICKET, "M34 43V47M34 55V59M34 67V71", star5(65, 58, 13, 6)), turn=-12, size=.92, move=(-1, 14))],
+    flashlight=spin([V("M30 40L15 10C38 2 70 2 93 10L78 40Z"), *T("M30 40L15 10C38 2 70 2 93 10L78 40", "M54 27V16M41 28L36 18M67 28L72 18", "M29 40H79V50L69 65V99C69 102 67 104 64 104H44C41 104 39 102 39 99V65L29 50Z", "M39 65H69"), *K("M54 76V87")], turn=42, size=.9, move=(-3, 3)),
+    compass=[Q(54, 61, 41), Q(54, 11, 7), *T("M73 42L62 69L35 80L46 53Z", "M46 53L62 69", "M54 29V33M54 89V93M22 61H26M82 61H86")],
+    scanner=T("M6 30V16C6 10 10 6 16 6H30M78 6H92C98 6 102 10 102 16V30M102 78V92C102 98 98 102 92 102H78M30 102H16C10 102 6 98 6 92V78", "M4 54H104", "M24 26V42M36 26V42M44 26V42M58 26V42M72 26V42M84 26V42", "M24 66V82M36 66V82M44 66V82M58 66V82M72 66V82M84 66V82"),
+    # a key with a label
+    passwords=[*spin([Q(28, 54, 23), Q(20, 54, 6), *T("M50 47H103V61H95V73H85V61H77V69H67V61H50")], turn=45, size=.98, at=(54, 54), move=(5, -1)), *T("M10 86H44V101H10Z"), D(18, 93.5, 2.3), D(27, 93.5, 2.3), D(36, 93.5, 2.3)],
+    security=[*T(BLADE), *spin(T(BLADE), size=.72), Q(54, 47, 9), *T("M54 56V70")],
+    # hello
+    assistant=[*T(rr(24, 18, 56, 40, 14), "M52 18V10", "M18 32V44M86 32V44", "M44 45C47 49 57 49 60 45", "M32 66H72V84C72 91 68 95 61 95H43C36 95 32 91 32 84Z", "M72 73L91 69L99 52", "M32 73L18 81V93", "M43 95V103M61 95V103", "M46 80H58"), Q(52, 6, 4), D(42, 36, 3.6), D(62, 36, 3.6)],
+    search=[Q(43, 43, 37), Q(43, 43, 27), *T("M66 73L73 66L100 91C106 97 97 106 91 100Z", "M29 42C30 35 34 31 41 30")],
+    downloads=T("M42 5H66V36H86L54 70L22 36H42Z", "M6 62V92C6 98 9 101 15 101H93C99 101 102 98 102 92V62", "M30 85H78"),
+    # it hands things down
+    cloud=[*T("M29 66H26C13 66 5 58 5 47S14 27 27 27C31 13 41 5 55 5C70 5 81 15 83 30C95 31 103 38 103 48C103 59 95 66 83 66Z", "M54 66V86M30 66V80H22M78 66V80H86"), Q(54, 94, 8), Q(14, 80, 8), Q(94, 80, 8)],
+    people=[Q(36, 28, 18), *T("M6 101V84C6 67 17 57 36 57S66 67 66 84V101Z", "M26 58L36 70L46 58", "M66 16C78 12 90 21 90 33C90 43 83 51 73 51", "M78 60C94 61 102 70 102 85V101H78")],
+    # one that needs no water
+    plants=[*T("M22 66H86V77H22ZM28 77L33 101H75L80 77", "M41 66V22C41 4 67 4 67 22V66", "M41 52H33C24 52 19 47 19 39V31C19 24 29 24 29 31V38C29 41 30 42 33 42H41", "M67 44H74C77 44 78 43 78 40V30C78 23 88 23 88 30V41C88 49 83 54 75 54H67", "M54 22V28M54 40V46M54 56V58")],
+    sleep=[V(MOON), *T(MOON), *K("M25 58C27 63 34 63 36 58M42 76C46 79 51 78 54 75"), *T("M70 34H85L70 52H85M88 8H101L88 24H101")],
+    # stone upon stone
+    calm=T(rr(8, 78, 92, 23, 11.5), rr(22, 53, 62, 25, 12.5), rr(34, 33, 38, 20, 10), "M53 33V22", "M53 22C39 22 32 15 32 5C45 5 53 11 53 22ZM53 22C53 12 62 6 74 7C74 17 66 23 53 22Z"),
+    sports=[*spin(T(RACKET, "M44 5V59M64 5V59M29 22H79M29 42H79", "M44 60L50 74M64 60L58 74", "M49 74H59V105H49Z"), turn=38, size=.98, move=(6, 3)), Q(22, 25, 14), *T("M13 15C20 19 21 28 14 36")],
+    # a desk of one's own
+    work=[*T("M3 62H105", "M12 62V102M96 62V102M62 62V102H96M62 82H96", "M75 72H83M75 92H83", rr(16, 10, 54, 38, 6), "M43 48V62M32 20H54M32 31H46", "M80 44H93V56C93 60 91 62 88 62H85C82 62 80 60 80 56Z", "M86 36V31")],
+    gifts=[V("M14 54H94V101H14Z"), V(rr(6, 34, 96, 20, 4)), *T(rr(6, 34, 96, 20, 4), "M14 54V97C14 100 16 101 18 101H90C92 101 94 100 94 97V54"), *K("M54 34V101", "M54 33C30 34 20 26 24 14C29 3 48 8 54 33ZM54 33C78 34 88 26 84 14C79 3 60 8 54 33Z")],
+    # done, done, and one to go
+    tasks=T("M16 6H92V96L82 101L73 95L63 101L54 95L45 101L35 95L26 101L16 96Z", "M27 25L33 31L43 19M27 49L33 55L43 43", "M28 68H41V81H28Z", "M54 26H80M54 50H80M54 75H72"),
+    # over the table
+    meetings=[Q(20, 46, 11), Q(88, 46, 11), *T("M8 101V78C8 63 32 63 32 78V101M100 101V78C100 63 76 63 76 78V101", "M40 76H68M54 76V101M44 101H64", "M34 6H74C78 6 80 8 80 12V28C80 32 78 34 74 34H60L54 42L48 34H34C30 34 28 32 28 28V12C28 8 30 6 34 6Z", "M40 20H68")])
+
 
 def draw(job, px, dark):
     ink, violet, pale, rim = [hx(q) for q in (("#F1F0FA", "#B79BFF", "#4B3A8C", "#0B0E1C") if dark else ("#1C1B29", "#6A35DB", "#DDD0FF", "#FFFFFF"))]
-    n = 2 * px; none = np.zeros((n, n), np.float32); lit = job in LIT
-    part = lambda kind: mask([G([l for t, l in LAMP[job] if t == kind], size=.93)], n) if any(t == kind for t, _ in LAMP[job]) else none
-    a, k, glow = part("line"), part("dark"), part("glow") * lit; s = np.maximum(np.maximum(a, k), glow)
-    c = over(over(over(np.ones((n, n, 1)) * rim, (pale, glow)), (violet if lit else ink, a)), (ink, k))
-    return done(c, around(s, 1.8 * n / 108), px)
+    n = 2 * px; k, a, d, glow = n / 108, *np.zeros((3, n, n), np.float32)
+    for kind, l in LAMP[job]:
+        m = mask([G([l], size=.93)], n)
+        if kind == "off": a, d, glow = a * (1 - m), d * (1 - m), glow * (1 - m)
+        elif kind == "line": a = np.maximum(a, m)
+        elif kind == "dark": d = np.maximum(d, m)
+        elif job in LIT: glow = np.maximum(glow, m)
+    s = np.maximum(np.maximum(a, d), glow)
+    c = over(over(over(np.ones((n, n, 1)) * rim, (pale, glow)), (violet if job in LIT else ink, a)), (ink, d))
+    return done(c, around(s, 1.8 * k), px)
 
 
 STYLE = dict(name="Line with a Lamp", has=tuple(LAMP), draw=draw)
