@@ -1,0 +1,70 @@
+{
+  "id": "canyon",
+  "name": "Canyon",
+  "kind": "scene",
+  "about": "The river took its time. So can you.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "canyon",
+  "icons": "two-inks",
+  "shape": "Square",
+  "font": "Lora",
+  "corner": 14,
+  "day": {
+    "ink": "#3E1A12",
+    "panel": "#FFF2E2",
+    "accent": "#1F4FA8",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#3E1A12",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 42,
+      "inset": 21
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 21
+    }
+  },
+  "night": {
+    "ink": "#FBE9E2",
+    "panel": "#2C1A34",
+    "accent": "#FFA07C",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#FBE9E2",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 42,
+      "inset": 21
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 21
+    }
+  }
+}

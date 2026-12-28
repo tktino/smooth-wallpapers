@@ -765,6 +765,17 @@ A window that has its own weather.	Ein Fenster mit eigenem Wetter.
 Sit down. The rest can wait.	Setz dich. Der Rest kann warten.
 Everybody can look in, and nobody minds.	Jeder kann hineinsehen, und keinen stört es.
 The desert keeps the light on for you.	Die Wüste lässt das Licht für dich an.
+The evening sun, in many small windows.	Die Abendsonne, in vielen kleinen Fenstern.
+One orange juice, please, with everything.	Einen Orangensaft, bitte, mit allem.
+The river took its time. So can you.	Der Fluss hat sich Zeit gelassen. Du kannst das auch.
+No ferry before Monday. What a pity.	Keine Fähre vor Montag. Wie schade.
+The wind draws it new every night.	Der Wind zeichnet sie jede Nacht neu.
+One yellow thing, and nothing else.	Ein gelbes Ding, und sonst nichts.
+Doors open at eight. Wear something green.	Einlass ab acht. Zieh etwas Grünes an.
+The record is still warm.	Die Schallplatte ist noch warm.
+Sixteen sunrises a day, and all of them yours.	Sechzehn Sonnenaufgänge am Tag, und alle für dich.
+Folded paper, oak, and a light you can sleep beside.	Gefaltetes Papier, Eiche und ein Licht, neben dem man schlafen kann.
+Blown glass with a small fire inside.	Geblasenes Glas mit einem kleinen Feuer darin.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1536,6 +1547,17 @@ A window that has its own weather.	Une fenêtre qui a sa propre météo.
 Sit down. The rest can wait.	Asseyez-vous. Le reste peut attendre.
 Everybody can look in, and nobody minds.	Tout le monde peut regarder, et personne ne s'en plaint.
 The desert keeps the light on for you.	Le désert laisse la lumière allumée pour vous.
+The evening sun, in many small windows.	Le soleil du soir, dans plein de petites fenêtres.
+One orange juice, please, with everything.	Un jus d'orange, s'il vous plaît, avec tout.
+The river took its time. So can you.	La rivière a pris son temps. Vous aussi, vous pouvez.
+No ferry before Monday. What a pity.	Pas de ferry avant lundi. Quel dommage.
+The wind draws it new every night.	Le vent les redessine chaque nuit.
+One yellow thing, and nothing else.	Une chose jaune, et rien d'autre.
+Doors open at eight. Wear something green.	Ouverture à huit heures. Portez du vert.
+The record is still warm.	Le disque est encore chaud.
+Sixteen sunrises a day, and all of them yours.	Seize levers de soleil par jour, et tous pour vous.
+Folded paper, oak, and a light you can sleep beside.	Du papier plié, du chêne, et une lumière près de laquelle dormir.
+Blown glass with a small fire inside.	Du verre soufflé avec un petit feu dedans.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2314,6 +2336,17 @@ A window that has its own weather.	Una ventana con su propio tiempo.
 Sit down. The rest can wait.	Siéntate. Lo demás puede esperar.
 Everybody can look in, and nobody minds.	Todos pueden mirar dentro y a nadie le importa.
 The desert keeps the light on for you.	El desierto te deja la luz encendida.
+The evening sun, in many small windows.	El sol de la tarde, en muchas ventanitas.
+One orange juice, please, with everything.	Un zumo de naranja, por favor, con todo.
+The river took its time. So can you.	El río se tomó su tiempo. Tú también puedes.
+No ferry before Monday. What a pity.	No hay ferry hasta el lunes. Qué pena.
+The wind draws it new every night.	El viento las dibuja de nuevo cada noche.
+One yellow thing, and nothing else.	Una cosa amarilla, y nada más.
+Doors open at eight. Wear something green.	Abrimos a las ocho. Ponte algo verde.
+The record is still warm.	El disco aún está caliente.
+Sixteen sunrises a day, and all of them yours.	Dieciséis amaneceres al día, y todos tuyos.
+Folded paper, oak, and a light you can sleep beside.	Papel plegado, roble y una luz junto a la que dormir.
+Blown glass with a small fire inside.	Vidrio soplado con un pequeño fuego dentro.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3109,6 +3142,17 @@ A window that has its own weather.	自分だけの天気をもつ窓。
 Sit down. The rest can wait.	座って。あとのことは、あとでいい。
 Everybody can look in, and nobody minds.	だれでものぞけて、だれも気にしません。
 The desert keeps the light on for you.	砂漠が、あなたのために明かりをつけています。
+The evening sun, in many small windows.	夕日を、たくさんの小さな窓に。
+One orange juice, please, with everything.	オレンジジュースをひとつ、全部のせで。
+The river took its time. So can you.	川はゆっくり時間をかけた。あなたもどうぞ。
+No ferry before Monday. What a pity.	月曜まで船はない。それは残念。
+The wind draws it new every night.	風が毎晩、描きなおす。
+One yellow thing, and nothing else.	黄色いものがひとつ、ほかには何もない。
+Doors open at eight. Wear something green.	開場は八時。緑のものを身につけて。
+The record is still warm.	レコードはまだ温かい。
+Sixteen sunrises a day, and all of them yours.	一日に十六回の日の出、ぜんぶあなたのもの。
+Folded paper, oak, and a light you can sleep beside.	折り紙とオーク、そばで眠れるあかり。
+Blown glass with a small fire inside.	小さな火を抱いた吹きガラス。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3904,3 +3948,14 @@ A window that has its own weather.	자기만의 날씨를 가진 창문.
 Sit down. The rest can wait.	앉으세요. 나머지는 기다려도 돼요.
 Everybody can look in, and nobody minds.	누구나 들여다볼 수 있고, 아무도 신경 쓰지 않아요.
 The desert keeps the light on for you.	사막이 당신을 위해 불을 켜 두었어요.
+The evening sun, in many small windows.	작은 창마다 담긴 저녁 해.
+One orange juice, please, with everything.	오렌지 주스 한 잔, 다 넣어서요.
+The river took its time. So can you.	강은 서두르지 않았어요. 당신도 그래도 돼요.
+No ferry before Monday. What a pity.	월요일까지 배가 없대요. 아쉬워라.
+The wind draws it new every night.	바람이 밤마다 새로 그려요.
+One yellow thing, and nothing else.	노란 것 하나, 그것뿐.
+Doors open at eight. Wear something green.	여덟 시에 문을 열어요. 초록색을 입고 오세요.
+The record is still warm.	레코드가 아직 따뜻해요.
+Sixteen sunrises a day, and all of them yours.	하루에 열여섯 번의 해돋이, 모두 당신 거예요.
+Folded paper, oak, and a light you can sleep beside.	접은 종이, 참나무, 곁에 두고 잠들 수 있는 불빛.
+Blown glass with a small fire inside.	작은 불을 품은 유리.

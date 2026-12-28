@@ -222,14 +222,6 @@ def shelves(l, need):
     return out
 
 
-# White must be 4.5 to 1 on the wallpaper behind the clock, without help from the launcher. These came before that was tested: by day (by night, where it says so)
-# they still need the shade of the launcher. The list only gets shorter: mend the picture, and take the name out.
-SHADED = {
-    "day": set("butter-check cloud-chair front-desk glass-street hilltop-watch lilac-squiggle liquid-chrome moon-over-dunes olive-linen ombre-drape onyx-glow plum-theater pool-house quiet-arches reed-lake ridge rose-marble satin-dusk shell-room sorbet-cutouts sunset-steps tile-street wave".split()),
-    "night": set("butter-check cobalt-room quiet-arches reed-lake satin-dusk sorbet-cutouts".split()),
-}
-
-
 def clock(folder):
     """Can the clock be read where it stands? See behind() in preview.py."""
     from preview import behind
@@ -238,9 +230,7 @@ def clock(folder):
         return [f"{folder.name}: its wallpaper has no peak, so nothing can say what is behind the clock"]
     for part in ("day", "night"):
         c, d, e = behind(o, part)
-        if c < 4.5 and folder.name not in SHADED[part]: wrong.append(f"{folder.name}: {part}: white is only {c:.1f} to 1 behind the clock, 4.5 is needed")
-        if c >= 4.5 and folder.name in SHADED[part]: wrong.append(f"{folder.name}: {part}: the clock can be read now, take it out of SHADED")
-        if d < 3: wrong.append(f"{folder.name}: {part}: even with the shade of the launcher white is only {d:.1f} to 1 behind the clock")
+        if c < 4.5: wrong.append(f"{folder.name}: {part}: white is only {c:.1f} to 1 behind the clock, 4.5 is needed")
         if e > 5: wrong.append(f"{folder.name}: {part}: {e:.1f} % hard edges behind the clock, 5 is the most")
     return wrong
 

@@ -111,6 +111,78 @@ def puffs(s, night, dock):
             f = np.hypot(s.x - x, s.y - y) / z; b = f < 1; c = rgb("#F3EADD" if not night else "#8E7466") + tone; l = (1.05 - .22 * f + .06 * (y - s.y) / z)[..., None]; s.lay(np.clip(c * l, 0, 1), soft((1 - f) * z * 3) * b)
 
 
+def along(s): return np.where(np.abs(s.up) > np.abs(s.left), s.x, s.y)
+
+
+def bricks(s, night, dock):
+    """A row of glass blocks in white joints, each with light in it."""
+    v = (along(s) - 4) % 8 - 4; w = s.e - 3.6; s.lay("#F6EDEA" if not night else "#C9BFD6", soft((7.4 - s.e) * 3)); q = np.maximum(np.abs(v), np.abs(w)) - 3.2; top, low = (rgb("#F9A48C"), rgb("#9CC6EA")) if not night else (rgb("#F0705A"), rgb("#4A6FD0")); k = np.clip(s.y / 104, 0, 1)[..., None]
+    s.lay(top * k + low * (1 - k), soft(-q * 3)); s.lay("#FFFFFF", soft(-q * 3) * np.exp(-((np.maximum(np.abs(v), np.abs(w)) - 1.7) / .45) ** 2) * .55); s.lay("#FFFFFF", soft((.75 - np.hypot(v + 1.1, w + 1.1)) * 3) * .8)
+
+
+def chips(s, night, dock):
+    """Terrazzo: chips of stone, ground flat and set in pale cement."""
+    r = np.random.default_rng(9); s.lay("#F4EFE6" if not night else "#3A4A44", soft((7 - s.e) * 3)); c = ("#2F7D62", "#F09A78", "#2C3A36", "#8CC9AE", "#E2C6A0") if not night else ("#4FB08E", "#E08A66", "#101C18", "#2E6A54", "#B8996E")
+    for _ in range(46):                                              # each comes back after 24
+        t, e, z, a, b, col = r.uniform(0, 24), r.uniform(.4, 6.4), r.uniform(.55, 1.5), r.uniform(0, 3.1), r.uniform(.55, .95), c[r.integers(5)]; n = r.uniform(.75, 1.2, 6)
+        for x, y in [(t + 24 * k - 8, e) for k in range(6)] + [(t + 24 * k - 8, 104 - e) for k in range(6)] + [(e, t + 24 * k - 8) for k in range(6)] + [(104 - e, t + 24 * k - 8) for k in range(6)]:
+            dx, dy = s.x - x, s.y - y; near = (np.abs(dx) < 3) & (np.abs(dy) < 3)
+            if not near.any(): continue
+            u, v = dx * np.cos(a) + dy * np.sin(a), (dy * np.cos(a) - dx * np.sin(a)) / b; f = np.max([(u * np.cos(j * 1.047 + n[j]) + v * np.sin(j * 1.047 + n[j])) / n[j] for j in range(6)], 0); s.lay(col, soft((z - f) * 3) * soft((6.7 - s.e) * 3) * soft((s.e - .2) * 3) * near)
+    s.line("#C98F4E", 6.8, .8, .95)
+
+
+def strata(s, night, dock):
+    """Layers of red rock along the lower edge, the oldest lowest."""
+    d = 104 - s.y; u = (s.x - 40) / 24 * 2 * np.pi; tone = ("#F2B27A", "#DD7A4A", "#F0C79A", "#B8512F", "#8C3A28") if not night else ("#8A5470", "#6A3A5C", "#9A6A80", "#4E2848", "#381C38")
+    for k, (h, c) in enumerate(zip((12.2, 9.8, 7.4, 5.8, 3.0), tone)):
+        w = h + .55 * np.sin(u + k * 1.7) + .3 * np.sin(3 * u + k); s.lay("#2A0E08", soft((w + .8 - d) * 1.2) * .16); s.lay(c, soft((w - d) * 3)); s.lay("#FFFFFF", np.exp(-((w - d - .5) / .35) ** 2) * .22)
+
+
+def tide(s, night, dock):
+    """The sea comes in along the lower edge, with foam in front."""
+    d = 104 - s.y; u = (s.x - 40) / 24 * 2 * np.pi
+    for h, c, a, q in (((10.6, "#8FE3DC", .75, 0), (8.0, "#35BFC6", .9, 1.9), (4.6, "#1487B0", 1, 3.6)) if not night else ((10.6, "#3C7F9A", .7, 0), (8.0, "#235F86", .9, 1.9), (4.6, "#143C68", 1, 3.6))):
+        w = h + 1.1 * np.sin(u + q) + .4 * np.sin(2 * u + q * 2); s.lay(c, soft((w - d) * 3) * a); s.lay("#FFFFFF" if not night else "#BFE4F2", soft((.55 + .3 * np.sin(2 * u + q) - np.abs(w - d - .4)) * 3) * .92)
+
+
+def ripples(s, night, dock):
+    """Lines the wind has drawn in sand, all around."""
+    v = along(s) / 24 * 2 * np.pi; w = s.e + .55 * np.sin(v * 2) + .25 * np.sin(v * 3 + 1); f = w % 2.3 / 2.3; s.lay("#E9C48E" if not night else "#4A4A7C", soft((7.4 - s.e) * 3)); s.lay("#8A5426" if not night else "#15163A", soft((7.4 - s.e) * 3) * np.clip(f, 0, 1) ** 2 * .55); s.lay("#FFF3D6" if not night else "#A9B0E8", soft((7.4 - s.e) * 3) * np.exp(-((f - .12) / .10) ** 2) * .7)
+
+
+def lacquer(s, night, dock):
+    """A rim of black lacquer with a thread of gold, and the lamp mirrored in its upper edge."""
+    s.lay("#17171B", soft((6.2 - s.e) * 3)); s.lay("#FFFFFF", np.exp(-((s.e - 1.5) / .8) ** 2) * np.clip(s.up, 0, 1) * (.55 if not night else .4)); s.line("#E3B230", 6.0, 1.0)
+
+
+def deco(s, night, dock):
+    """Gold lines as on the doors of an old cinema: one thick, two thin, and a step in between."""
+    g = np.clip(.62 + .38 * np.sin((s.x + s.y) / 104 * 2 * np.pi + .6), 0, 1)[..., None]; a, b = (rgb("#8A5A12"), rgb("#E9C063")) if not night else (rgb("#A8741E"), rgb("#FFE29A")); c = a * (1 - g) + b * g
+    for at, w in ((1.0, 1.7), (3.9, .6), (5.5, .6)): s.lay(c, soft((w / 2 - np.abs(s.e - at - w / 2)) * 3))
+    v = (along(s) - 4) % 12 - 6; s.lay(c, soft((1.35 - np.abs(v) - np.abs(s.e - 4.9)) * 3))
+
+
+def stripes(s, night, dock):
+    """Four stripes in the colors of a camper van, once around the corner and back."""
+    for k, c in enumerate(("#6B2A14", "#C8501E", "#F0982C", "#F8D27A") if not night else ("#3A140A", "#A63C18", "#D8801F", "#E8BC62")): s.lay(c, soft((1.72 * (4 - k) - s.e) * 3)) if k == 0 else s.lay(c, soft((.86 - np.abs(s.e - 7.0 + 1.72 * k - .5)) * 3))
+
+
+def air(s, night, dock):
+    """The thin blue line of air around a planet, brightest where the sun is."""
+    k = np.clip(.45 + .55 * s.up + .25 * s.left, .12, 1); s.lay("#2F8BFF", np.exp(-(np.maximum(s.e, 0) / 5.5) ** 1.1) * k * .85); s.lay("#A8E4FF", np.exp(-(np.maximum(s.e - .4, 0) / 1.7) ** 1.4) * k); s.line("#FFFFFF", .1, .8, .9 if not night else .75)
+
+
+def pleats(s, night, dock):
+    """Paper folded back and forth, as on the lamp."""
+    v = (along(s) - 4) % 4 / 4; m = soft((6.6 - s.e) * 3); f = np.abs(v * 2 - 1); a, b = (rgb("#FFF8E8"), rgb("#D9BF97")) if not night else (rgb("#FFDFA8"), rgb("#A8703A")); s.lay(a * f[..., None] + b * (1 - f[..., None]), m); s.lay("#FFFFFF", m * np.exp(-((v - .02) / .07) ** 2) * .5); s.line("#B98B52" if not night else "#6A4020", 6.3, .7, .9); s.line("#B98B52" if not night else "#6A4020", 0, .6, .6)
+
+
+def honey(s, night, dock):
+    """A thick rim of blown amber glass: dark where it is deep, with a clear line of light."""
+    s.lay("#C8660F" if not night else "#B04E08", soft((6.6 - s.e) * 3) * .92); s.lay("#FFC24A", np.exp(-((s.e - 3.6) / 1.5) ** 2) * (.75 if not night else .9)); s.lay("#5A2204", np.exp(-(np.maximum(s.e, 0) / 1.1) ** 1.5) * .75); s.lay("#FFFFFF", np.exp(-((s.e - 2.3) / .45) ** 2) * np.clip(s.up + .2, 0, 1) * .85); s.lay("#7A3408", np.exp(-((s.e - 6.4) / .5) ** 2) * .6)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -123,7 +195,19 @@ OF = {
     "leaded-hills": ("stained-glass", lead, 0, 14, 21, "Lora", "Arch", "Leaded Hills", "A window that has its own weather.", ("#1A2440", "#F6F1E2", "#9A4A0E"), ("#F6EBD0", "#182040", "#F7BE5A")),
     "cloud-chair": ("chubby", puffs, 0, 38, 21, "Nunito", "Circle", "Cloud Chair", "Sit down. The rest can wait.", ("#43291C", "#FAF1E6", "#B0431C"), ("#FBEDE0", "#3A2820", "#FFA477"), "room"),
     "moon-over-dunes": ("gradient", dusk, 0, 36, 18, "Nunito", "Pebble", "Moon over Dunes", "The desert keeps the light on for you.", ("#3B1E55", "#FBEDF3", "#A33A5E"), ("#FBEAF6", "#2E1B4F", "#FFB48A")),
-    "glass-street": ("frosted-glass", pane, 0, 30, 18, "Inter", "Smooth", "Glass Street", "Everybody can look in, and nobody minds.", ("#0F3A4A", "#E8F7F9", "#0B6A7D"), ("#E9FBFF", "#12303F", "#7CEBFF"))}
+    "glass-street": ("frosted-glass", pane, 0, 30, 18, "Inter", "Smooth", "Glass Street", "Everybody can look in, and nobody minds.", ("#0F3A4A", "#E8F7F9", "#0B6A7D"), ("#E9FBFF", "#12303F", "#7CEBFF")),
+    "glass-block": ("lit-tiles", bricks, 0, 18, 22, "Inter", "Soft", "Glass Block", "The evening sun, in many small windows.", ("#2C2440", "#FFF4F0", "#B4412C"), ("#FFEFEA", "#26203C", "#FF9A7E"), "room"),
+    "mint-terrazzo": ("fruit-stand", chips, 0, 24, 22, "Nunito", "Smooth", "Mint Terrazzo", "One orange juice, please, with everything.", ("#17392E", "#F3FAF4", "#B2481F"), ("#E6F7EE", "#17302A", "#FFAB82"), "room"),
+    "canyon": ("two-inks", strata, 0, 14, 21, "Lora", "Square", "Canyon", "The river took its time. So can you.", ("#3E1A12", "#FFF2E2", "#1F4FA8"), ("#FBE9E2", "#2C1A34", "#FFA07C")),
+    "islands": ("filled-outline", tide, 0, 28, 20, "Nunito", "Smooth", "Islands", "No ferry before Monday. What a pity.", ("#0E3A48", "#EFFBFA", "#0B6E86"), ("#E4F8FA", "#10293E", "#7FDCE8")),
+    "dunes": ("linocut", ripples, 0, 20, 21, "Lora", "Pebble", "Dunes", "The wind draws it new every night.", ("#48260F", "#FFF5E2", "#A8361C"), ("#F6E9D4", "#23234A", "#FFB48A")),
+    "one-sun": ("night-tiles", lacquer, 0, 22, 21, "Space Grotesk", "Smooth", "One Sun", "One yellow thing, and nothing else.", ("#F6F1E4", "#24221F", "#F5C63C"), ("#F6F1E4", "#151412", "#F5C63C"), "room"),
+    "golden-fan": ("big-and-clear", deco, 0, 8, 21, "Lora", "Hexagon", "Golden Fan", "Doors open at eight. Wear something green.", ("#123528", "#F8F3E2", "#7E5510"), ("#F8EBC8", "#131A20", "#F0C560"), "room"),
+    "seventies-swirl": ("flat", stripes, 0, 30, 23, "Nunito", "Smooth", "Seventies Swirl", "The record is still warm.", ("#42190A", "#FFF3DC", "#B0420F"), ("#FFEBCB", "#34170C", "#FFAE4E"), "room"),
+    "orbit": ("neon", air, 0, 32, 19, "Space Grotesk", "Circle", "Orbit", "Sixteen sunrises a day, and all of them yours.", ("#EAF5FF", "#0E1A38", "#7CC8FF"), ("#EAF5FF", "#0A1024", "#7CC8FF")),
+    "paper-moon": ("sticker", pleats, 0, 34, 21, "Nunito", "Circle", "Paper Moon", "Folded paper, oak, and a light you can sleep beside.", ("#43301C", "#FAF1E0", "#96561C"), ("#FBEFD9", "#382616", "#FFC477"), "room"),
+    "amber-glass": ("one-ribbon", honey, 0, 32, 21, "Lora", "Circle", "Amber Glass", "Blown glass with a small fire inside.", ("#4A2209", "#FAEBD6", "#9C4A0C"), ("#FDEBD0", "#38190A", "#FFB04E"), "room"),
+}
 
 
 def plate(color, k):

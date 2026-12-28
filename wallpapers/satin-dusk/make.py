@@ -4,7 +4,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
 from craft import *
 from render import SCENE
 
-DAY = dict(sky=["#33277A", "#5A3A98", "#B2559C", "#FF9F88"], sheet=[("#E07860", "#B03C66", "#742666"), ("#BE4C9C", "#863CA6", "#562C94"), ("#7C52D0", "#4E4AC4", "#2E369C"), ("#3C64C8", "#2270AA", "#184E88")], shadow=["#7A1E5A", "#5A1A7A", "#2C1A80", "#12206E"], sun=("#FFE79A", "#FFA268", "#F55C8C"), glow="#FF7A6A", rim="#FFFFFF", deep=.74)
+DAY = dict(sky=["#33277A", "#55358F", "#9C4490", "#FF9A84"], sheet=[("#E07860", "#B03C66", "#742666"), ("#BE4C9C", "#863CA6", "#562C94"), ("#7C52D0", "#4E4AC4", "#2E369C"), ("#3C64C8", "#2270AA", "#184E88")], shadow=["#7A1E5A", "#5A1A7A", "#2C1A80", "#12206E"], sun=("#FFE79A", "#FFA268", "#F55C8C"), glow="#FF7A6A", rim="#FFFFFF", deep=.74)
 NIGHT = dict(sky=["#0C0A2A", "#150E3E", "#26134F", "#3A1A5C"], sheet=[("#8A3170", "#58256E", "#371858"), ("#5E2B84", "#40238A", "#281460"), ("#3C2C96", "#28308A", "#171A5C"), ("#253C8C", "#174A78", "#0D2A52")], shadow=["#12041E", "#0E0426", "#080428", "#040822"], sun=("#FFF0CC", "#F7B4CC", "#A46CF0"), glow="#C050E0", rim="#E29AE8", deep=.85)
 
 
@@ -42,4 +42,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Satin Dusk", "added": "2026-12-28", "about": "Sheets of satin paper before a low sun, each with a soft shadow of its own color.", "tags": ["paper", "satin", "sun", "waves", "soft", "gradient", "calm", "day and night"]}, paint, {"tall": (390 - 96) / 780, "wide": (180 - 76) / 360}, over=1.5, jobs=2, lights=(1, 3))
+    scene(__file__, {"name": "Satin Dusk", "added": "2026-12-28", "about": "Sheets of satin paper before a low sun, each with a soft shadow of its own color.", "tags": ["paper", "satin", "sun", "waves", "soft", "gradient", "calm", "day and night"]}, paint, {"tall": (390 - 112) / 780, "wide": (180 - 86) / 360}, over=1.5, jobs=2, lights=(1, 3))

@@ -1,0 +1,70 @@
+{
+  "id": "orbit",
+  "name": "Orbit",
+  "kind": "scene",
+  "about": "Sixteen sunrises a day, and all of them yours.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "orbit",
+  "icons": "neon",
+  "shape": "Circle",
+  "font": "Space Grotesk",
+  "corner": 32,
+  "day": {
+    "ink": "#EAF5FF",
+    "panel": "#0E1A38",
+    "accent": "#7CC8FF",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#EAF5FF",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 19
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 19
+    }
+  },
+  "night": {
+    "ink": "#EAF5FF",
+    "panel": "#0A1024",
+    "accent": "#7CC8FF",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#EAF5FF",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 19
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 19
+    }
+  }
+}

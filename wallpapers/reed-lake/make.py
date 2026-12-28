@@ -4,7 +4,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
 from craft import *
 from render import SCENE
 
-DAY = dict(paper="#F6EAD0", sky="#4F8FB4", low="#F0B65A", sun="#E0603A", hill=["#A9C0C0", "#7FA6A0", "#5B8B6C", "#3D6F55"], water="#3E7FA6", deep="#1F5078", reed="#2F6148", boat="#C9502E", key="#1B2233", light=1.0)
+DAY = dict(paper="#F6EAD0", sky="#184A7B", low="#F0B65A", sun="#E0603A", hill=["#A9C0C0", "#7FA6A0", "#5B8B6C", "#3D6F55"], water="#3E7FA6", deep="#1F5078", reed="#2F6148", boat="#C9502E", key="#1B2233", light=1.0)
 NIGHT = dict(paper="#C9CEDC", sky="#14244C", low="#4A5F92", sun="#F6E7BC", hill=["#3C5484", "#2B4470", "#1E365A", "#152A48"], water="#1D3A66", deep="#0C1A36", reed="#12263C", boat="#8A3E34", key="#070C1A", light=.86)
 
 
@@ -24,12 +24,12 @@ def paint(name, i, over):
         k = cover(np.abs(d + wob * .35) - wide * (.8 + .5 * noise(x * .05, y * .05, 14)), px * 1.6) * solid * (1 - .4 * np.clip(speck - .55, 0, 1)); a = a * (1 - k)[..., None] + lin(c["key"]) * k[..., None]
     everywhere = np.full(x.shape, -99, F)
     # ---- Sky, fading twice: from the top down and from the hills up
-    t = (y + H) / (shore + H); ink(everywhere, c["sky"], np.clip(1.06 - 1.12 * t, 0, 1) ** 1.05 * .96, .10); ink(everywhere, c["low"], np.clip((t - .62) / .38, 0, 1) ** 1.6 * .82, .10)
-    if i == 3: ink(everywhere, c["sky"], .60, .06)
+    t = (y + H) / (shore + H); ink(everywhere, c["sky"], np.clip((1.0 - t) / (.27 if tall else .32), 0, 1) ** 1.25 * (.97 if i == 1 else .98), .10); ink(everywhere, c["low"], np.clip((t - .66) / .34, 0, 1) ** 1.3 * .86, .10)
+    if i == 3: ink(everywhere, c["sky"], .86, .06)
     sx, sy, sr = (52, -84, 33) if tall else (96, -56, 25); sun = np.hypot(x - sx, y - sy) - sr
     if i == 3: a = a + lin(c["sun"]) * (.10 * np.exp(-np.maximum(sun, 0) / 26))[..., None]
     k = cover(sun + wob * .5, px * 2); a = mix(a, lin(c["sun"]) * (1 - .10 * grain)[..., None], k * .96); key(sun, .45, .8 if i == 1 else 0)
-    for bx, by, bw in (((-88, -118, 58), (-30, -106, 40), (96, -62, 54)) if tall else ((-170, -84, 70), (-96, -74, 44), (170, -40, 60), (20, -96, 50))):                                       # long thin clouds
+    for bx, by, bw in (((-88, -76, 58), (-30, -64, 40), (96, -62, 54)) if tall else ((-170, -58, 70), (-96, -48, 44), (170, -40, 60), (0, -40, 40))):                                       # long thin clouds
         d = np.abs(y - by + 1.2 * np.sin(x * .05 + bx)) - 3.2 * np.sqrt(np.clip(1 - ((x - bx) / bw) ** 2, 0, 1)); d = np.where(np.abs(x - bx) < bw, d, 9); kk = cover(d, px * 2) * (.86 if i == 1 else .28); a = mix(a, paper, kk)
     # ---- Low, rolling hills
     s = 1 if tall else 1.5
@@ -62,4 +62,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Reed Lake", "added": "2026-12-28", "about": "An evening by the water, printed from wooden blocks.", "tags": ["woodblock", "print", "lake", "reeds", "boat", "hills", "calm", "day and night"]}, paint, {"tall": (390 - 118) / 780, "wide": (180 - 90) / 360}, over=1.5, jobs=2, lights=(1, 3))
+    scene(__file__, {"name": "Reed Lake", "added": "2026-12-28", "about": "An evening by the water, printed from wooden blocks.", "tags": ["woodblock", "print", "lake", "reeds", "boat", "hills", "calm", "day and night"]}, paint, {"tall": (390 - 132) / 780, "wide": (180 - 92) / 360}, over=1.5, jobs=2, lights=(1, 3))

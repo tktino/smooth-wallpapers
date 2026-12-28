@@ -1,0 +1,70 @@
+{
+  "id": "glass-block",
+  "name": "Glass Block",
+  "kind": "room",
+  "about": "The evening sun, in many small windows.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "glass-block",
+  "icons": "lit-tiles",
+  "shape": "Soft",
+  "font": "Inter",
+  "corner": 18,
+  "day": {
+    "ink": "#2C2440",
+    "panel": "#FFF4F0",
+    "accent": "#B4412C",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#2C2440",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 54,
+      "inset": 22
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 22
+    }
+  },
+  "night": {
+    "ink": "#FFEFEA",
+    "panel": "#26203C",
+    "accent": "#FF9A7E",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#FFEFEA",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 54,
+      "inset": 22
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 22
+    }
+  }
+}

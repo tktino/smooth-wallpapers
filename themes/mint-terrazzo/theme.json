@@ -1,0 +1,70 @@
+{
+  "id": "mint-terrazzo",
+  "name": "Mint Terrazzo",
+  "kind": "room",
+  "about": "One orange juice, please, with everything.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "mint-terrazzo",
+  "icons": "fruit-stand",
+  "shape": "Smooth",
+  "font": "Nunito",
+  "corner": 24,
+  "day": {
+    "ink": "#17392E",
+    "panel": "#F3FAF4",
+    "accent": "#B2481F",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#17392E",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 22
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 22
+    }
+  },
+  "night": {
+    "ink": "#E6F7EE",
+    "panel": "#17302A",
+    "accent": "#FFAB82",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#E6F7EE",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 22
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 22
+    }
+  }
+}

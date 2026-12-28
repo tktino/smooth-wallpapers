@@ -34,7 +34,9 @@ def paint(x, z, h, l, i):
     return o * (0.93 + 0.12 * fbm(x * 14, z * 14 + h * 20, 3, 44))[..., None]
 lights = [
     {"sky": [(0, "#5E78B4"), (0.5, "#C2A4C4"), (0.82, "#F7BDA0"), (1, "#FFDDAE")], "from": 74, "high": 13, "light": "#FFC090", "power": 1.3, "shade": "#8C80AC", "spot": (0.90, 0.90, 0.0, "#FFD0A0", 0.6), "clouds": (0.1, "#F8C8BC")},
-    {"sky": [(0, "#2E7CC4"), (0.55, "#7FBBE4"), (1, "#EAF0E4")], "from": 128, "high": 44, "light": "#FFF2DA", "power": 1.0, "shade": "#9A9AB2", "clouds": (0.1, "#FFFFFF"), "haze": 0.75},
+    {"sky": [(0, "#164F8E"), (0.5, "#2268A8"), (0.8, "#7FBBE4"), (1, "#EAF0E4")], "from": 128, "high": 44, "light": "#FFF2DA", "power": 1.0, "shade": "#9A9AB2", "clouds": (0.42, "#FFFFFF"), "haze": 0.75},
     {"sky": [(0, "#35306C"), (0.4, "#8A4280"), (0.75, "#EC7056"), (1, "#FFBE6E")], "from": -104, "high": 15, "light": "#FF9C5C", "power": 1.35, "shade": "#70508A", "spot": (0.14, 0.88, 0.0, "#FFB868", 0.8), "clouds": (0.0, "#F4826A")},
-    {"sky": [(0, "#090F2C"), (0.6, "#1B2858"), (1, "#44508A")], "from": 120, "high": 36, "light": "#B8C6FF", "power": 0.55, "shade": "#30376A", "spot": (0.82, 0.30, 0.032, "#DCE4FF", 0.35), "stars": 1700, "haze": 0.8}]
+    {"sky": [(0, "#090F2C"), (0.6, "#1B2858"), (1, "#44508A")], "from": 120, "high": 36, "light": "#B8C6FF", "power": 0.55, "shade": "#30376A", "spot": (0.84, 0.77, 0.032, "#DCE4FF", 0.35), "stars": 1700, "haze": 0.8}]
 peak(__file__, land(__file__, height, paint, lights, 1.05, {"tall": (0.5, 0.29), "wide": (0.31, 0.285)}, {"tall": 0.47, "wide": 0.52}, (Z0 - 0.5, 10.4), fog=30))
+import subprocess
+subprocess.run([sys.executable, str(pathlib.Path(__file__).resolve().parents[2] / "tools/deepen.py"), pathlib.Path(__file__).resolve().parent.name], check=True)                 # the sky behind the clock

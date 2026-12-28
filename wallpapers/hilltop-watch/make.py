@@ -4,7 +4,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
 from board import *
 from render import SCENE
 
-DAY = dict(sky=["#17559E", "#1F6CB2", "#6CB6E2", "#F6EBCB"], cloud=["#FFFFFF", "#DCEBF7", "#A9C3E4"], rock=["#B9B2E2", "#7F78BE"], snow=["#FFFFFF", "#C9D3F2"], hill=[("#C3E07C", "#7FB95A"), ("#4A8A38", "#286832"), ("#438F3F", "#28663A"), ("#357C3B", "#1E5636")],
+DAY = dict(sky=["#154D90", "#17528E", "#5CA8D8", "#F6EBCB"], cloud=["#FFFFFF", "#DCEBF7", "#A9C3E4"], rock=["#B9B2E2", "#7F78BE"], snow=["#FFFFFF", "#C9D3F2"], hill=[("#C3E07C", "#7FB95A"), ("#4A8A38", "#286832"), ("#438F3F", "#28663A"), ("#357C3B", "#1E5636")],
            stone=["#DCD6CB", "#8D8AA0"], roof=["#F0705A", "#A8323E"], wall=["#FBEBC8", "#CDA988"], wood="#8A5636", path=["#B08A50", "#7A5A34"], pine=["#4FA06A", "#1F5F54"], flag="#FFC53A", win="#5A4B78", ink="#231A33", glow=0, sun=(-.62, -.78))
 NIGHT = dict(sky=["#0D1236", "#172056", "#2A3A7C", "#4A5C9E"], cloud=["#6777B4", "#465594", "#2F3B74"], rock=["#4A5596", "#2A3168"], snow=["#A9B6E6", "#5765A6"], hill=[("#3F7480", "#28535F"), ("#2F6470", "#1E4654"), ("#255361", "#193C4B"), ("#1E4553", "#153342")],
              stone=["#8C93BC", "#3F4573"], roof=["#A94A63", "#572645"], wall=["#9A93B4", "#514D7C"], wood="#4A3448", path=["#6F7E98", "#45597A"], pine=["#2B6068", "#12323F"], flag="#E0A63C", win="#FFD574", ink="#090B1E", glow=1, sun=(-.62, -.78))
@@ -112,4 +112,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Hilltop Watch", "added": "2026-12-28", "about": "A watchtower and a small house on green hills, painted with a thick dark line.", "tags": ["painted", "tower", "hills", "adventure", "mountains", "path", "day and night"]}, paint, {"tall": (390 - 124) / 780, "wide": (180 - 88) / 360}, over=1.5, jobs=2, lights=(1, 3))
+    scene(__file__, {"name": "Hilltop Watch", "added": "2026-12-28", "about": "A watchtower and a small house on green hills, painted with a thick dark line.", "tags": ["painted", "tower", "hills", "adventure", "mountains", "path", "day and night"]}, paint, {"tall": (390 - 138) / 780, "wide": (180 - 96) / 360}, over=1.5, jobs=2, lights=(1, 3))

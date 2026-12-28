@@ -10,7 +10,7 @@ def paint(name, i, over):
     cx, cy, r = (0, -34, 104) if tall else (0, -14, 82); floor = cy + r * .93
     # ---- The wall: warm gray plaster by day, darkest at the top where the clock stands in white; black plaster by night
     hand = fbm(x * .010, y * .016, 5, 3); fine = fbm(x * .22, y * .22, 3, 6); wall = relief(hand * 2.2 + fine * .10, unit, sun=(-.6, -.6, .6)); far = np.hypot((x + 60) / 330, (y + (250 if tall else 90)) / 420)
-    if day: low = np.clip((y + h / min(w, h) * 180) / (floor + h / min(w, h) * 180), 0, 1); a = mix(lin("#635C56"), lin("#B9AA98"), low ** 2.2) * ((1.06 - .16 * np.hypot((x + 60) / 330, 0)) * (.50 + .50 * wall))[..., None]
+    if day: low = np.clip((y + h / min(w, h) * 180) / (floor + h / min(w, h) * 180), 0, 1); a = mix(lin("#4B4540"), lin("#B09E88"), low ** 4.2) * ((1.06 - .16 * np.hypot((x + 60) / 330, 0)) * (.50 + .50 * wall))[..., None]
     else: a = lin("#15171C") * ((1.25 - .5 * far) * (.4 + .6 * wall))[..., None] + lin("#FF9A3C") * (.040 * np.exp(-((x - cx) ** 2 + (y - cy) ** 2) / (r * 1.75) ** 2))[..., None]
     a = a * (1 - (.32 if day else .2) * np.exp(-np.maximum(0, np.hypot((x - cx - 26) / 1.05, y - cy - 16) - r * .9) / 24))[..., None] if day else a
     # ---- The ball: thick pigment, soft light, a rim of light from the floor
@@ -32,4 +32,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "One Sun", "category": "calm", "added": "2026-12-28", "about": "One yellow ball on black lacquer. Easy to see, easy to rest on.", "tags": ["high contrast", "yellow", "black", "ball", "simple", "calm", "day and night"]}, paint, {"tall": (390 - 138) / 780, "wide": (180 - 96) / 360}, over=1.5, jobs=2, quality=95, lights=(1, 3))
+    scene(__file__, {"name": "One Sun", "category": "calm", "added": "2026-12-28", "about": "One yellow ball on black lacquer. Easy to see, easy to rest on.", "tags": ["high contrast", "yellow", "black", "ball", "simple", "calm", "day and night"]}, paint, {"tall": (390 - 138 - 14) / 780, "wide": (180 - 96 - 10) / 360}, over=1.5, jobs=2, quality=95, lights=(1, 3))
