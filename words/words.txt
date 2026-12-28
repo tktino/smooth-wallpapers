@@ -674,6 +674,8 @@ Linocut	Linolschnitt
 One dark red ink, and light where the knife took the block away. At night the other way round.	Eine dunkelrote Farbe, und Licht, wo das Messer etwas weggenommen hat. Nachts umgekehrt.
 On Foot	Zu Fuß
 Every app has legs and somewhere to be.	Jede App hat Beine und noch etwas vor.
+Folded	Gefaltet
+Cream and oak paper, folded into things. At night a light burns inside.	Papier in Creme und Eiche, zu Dingen gefaltet. Nachts brennt innen ein Licht.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1354,6 +1356,8 @@ Linocut	Linogravure
 One dark red ink, and light where the knife took the block away. At night the other way round.	Une seule encre rouge sombre, et de la lumière là où la gouge est passée. La nuit, c'est l'inverse.
 On Foot	À pied
 Every app has legs and somewhere to be.	Chaque appli a des jambes et un endroit où aller.
+Folded	Plié
+Cream and oak paper, folded into things. At night a light burns inside.	Du papier crème et chêne, plié en objets. La nuit, une lumière brûle à l'intérieur.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2041,6 +2045,8 @@ Linocut	Linograbado
 One dark red ink, and light where the knife took the block away. At night the other way round.	Una sola tinta rojo oscuro, y luz donde pasó la gubia. De noche, al revés.
 On Foot	A pie
 Every app has legs and somewhere to be.	Cada app tiene piernas y un sitio adonde ir.
+Folded	Plegado
+Cream and oak paper, folded into things. At night a light burns inside.	Papel crema y roble, doblado en forma de cosas. De noche arde una luz dentro.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2745,6 +2751,8 @@ Linocut	リノカット
 One dark red ink, and light where the knife took the block away. At night the other way round.	深い赤のインクひとつ。彫ったところが光になります。夜は逆になります。
 On Foot	おさんぽ
 Every app has legs and somewhere to be.	どのアプリにも足があって、行くところがあります。
+Folded	折り紙
+Cream and oak paper, folded into things. At night a light burns inside.	クリーム色とオーク色の紙を折りました。夜は中に明かりがともります。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3449,3 +3457,5 @@ Linocut	리노컷
 One dark red ink, and light where the knife took the block away. At night the other way round.	짙은 붉은 잉크 하나, 칼이 지나간 자리는 빛이 됩니다. 밤에는 반대로.
 On Foot	걸어서
 Every app has legs and somewhere to be.	앱마다 다리가 있고, 갈 곳도 있습니다.
+Folded	접은 종이
+Cream and oak paper, folded into things. At night a light burns inside.	크림색과 참나무색 종이를 접어 만든 물건들. 밤에는 안에 불이 켜집니다.
