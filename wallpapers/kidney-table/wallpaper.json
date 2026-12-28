@@ -1,0 +1,48 @@
+{
+  "id": "kidney-table",
+  "name": "Kidney Table",
+  "kind": "scene",
+  "category": "made-by-hand",
+  "about": "A low table of the fifties with a lamp and one leaf, in muted colors and sprayed grain.",
+  "added": "2026-12-28",
+  "tags": [
+    "table",
+    "lamp",
+    "leaf",
+    "fifties",
+    "retro",
+    "grain",
+    "room",
+    "day and night"
+  ],
+  "lights": [
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp",
+      "frontTall": "front-tall-1.webp",
+      "frontWide": "front-wide-1.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp",
+      "frontTall": "front-tall-3.webp",
+      "frontWide": "front-wide-3.webp"
+    }
+  ],
+  "peak": {
+    "tall": [
+      0.5,
+      0.283
+    ],
+    "wide": [
+      0.5,
+      0.335
+    ]
+  },
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}
