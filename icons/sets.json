@@ -496,19 +496,13 @@
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-28",
+   "dots": 27,
+   "needs": 2,
    "day": {
-    "drawn": "all",
-    "halo": {
-     "width": 0.75,
-     "solid": 1
-    }
+    "drawn": "all"
    },
    "night": {
-    "drawn": "all",
-    "halo": {
-     "width": 0.75,
-     "solid": 1
-    }
+    "drawn": "all"
    }
   },
   {

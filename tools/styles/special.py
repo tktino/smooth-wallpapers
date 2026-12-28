@@ -98,11 +98,14 @@ class Dots:
                 if c.isupper():                                   # a body: light on its upper edge, shade on its lower and right one
                     k = .76 if at(y + 1, x) == " " or at(y, x + 1) == " " else 1.42 if at(y - 1, x) == " " or at(y, x - 1) == " " else 1
                 o[y, x] = tone(self.c[c], k)
-        n = max(1, px // 27); im = Image.fromarray(o).resize((24 * n, 24 * n), Image.NEAREST); l, t, r, b = Image.fromarray(o).getchannel("A").getbbox()
+        on = np.pad(o[..., 3] > 0, 1); g = np.zeros((26, 26, 4), np.uint8); g[1:-1, 1:-1] = o
+        near = on | np.roll(on, 1, 0) | np.roll(on, -1, 0) | np.roll(on, 1, 1) | np.roll(on, -1, 1); g[near & ~on] = tone(EDGE, 1); o = g      # a light line outside of the dark one, so it is seen on a dark home without a soft edge
+        n = max(1, px // 27); im = Image.fromarray(o).resize((26 * n, 26 * n), Image.NEAREST); l, t, r, b = Image.fromarray(o).getchannel("A").getbbox()
         out = Image.new("RGBA", (px, px)); e = (px - 27 * n) // 2; out.paste(im, (e + (27 - l - r) // 2 * n, e + (27 - t - b) // 2 * n)); return out      # always on the same grid
 
 
 W, K = "#FFFFFF", "#1B1A3A"
+EDGE = "#F4F1FF"
 PIX = dict(
     phone=Dots(A="#35CF7C", y="#FFC93C").s(2, 4, "..AAAA/.AAAAAA/AAAAAAA/AAAAAAA/AAAAAA/AAAAA/.AAAA/.AAAAA/..AAAAA/..AAAAAA..AA/...AAAAAAAAAAA/....AAAAAAAAAAAA/.....AAAAAAAAAAA/......AAAAAAAAAA/........AAAAAAA/..........AAAA").s(12, 3, "yyyyy.../yyyyyyy./....yyyy/......yy/......yy/......yy"),
     messages=Dots(A="#4A92FF", B="#FF7DB0", w=W).r(9, 9, 14, 10, "B", 1).s(17, 19, "BBB/.BB/..B").r(1, 2, 17, 12, "A", 1).s(3, 14, "AAAA/AAA/AA/A").r(4, 7, 2, 2, "w").r(8, 7, 2, 2, "w").r(12, 7, 2, 2, "w"),

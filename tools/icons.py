@@ -87,6 +87,15 @@ def seen_soft(thing, full, rgb, least):
     return 100 * good / all_ if all_ else 0
 
 
+def seen_dots(im, n, rgb):
+    """The same for a picture of n by n dots, counted in dots: percent of the outline where the outermost dot or the one behind it is at least LEAST to 1 from the ground."""
+    k = im.width // n; q = np.asarray(im)[k // 2::k, k // 2::k]; on, l, b = np.pad(q[..., 3] > 0, 2), np.pad(light(q[..., :3]), 2), float(light(rgb))
+    far = on & ((np.maximum(l, b) + .05) / (np.minimum(l, b) + .05) >= LEAST); at = lambda a, dx, dy: np.roll(a, (-dy, -dx), (0, 1)); good = all_ = 0
+    for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+        edge = on & ~at(on, dx, dy); all_ += edge.sum(); good += (edge & (far | at(far, -dx, -dy))).sum()
+    return 100 * good / all_ if all_ else 0
+
+
 def look_at(job):
     """What is wrong with one drawing in one look, and its numbers."""
     d, look, name = job; d = Drawings(d); wrong, out = [], {}
@@ -107,7 +116,7 @@ def look_at(job):
 
 
 def picture_at(job):
-    path, name, halo = job; wrong, out = [], {}; own = path.parent.relative_to(ICONS).as_posix()
+    path, name, halo, dots = job; wrong, out = [], {}; own = path.parent.relative_to(ICONS).as_posix()
     try:
         with Image.open(path) as im:
             im.load(); kind, size, mode = im.format, im.size, im.mode; im = im.convert("RGBA")
@@ -123,6 +132,11 @@ def picture_at(job):
     n = len(np.unique(a[(a > 0) & (a < 128)]))
     if ((a > 0) & (a < 60)).mean() > .01 and n < LEVELS:          # a hundredth of the picture that is faint is a shadow, less is only a smooth edge
         wrong.append(f"{path.name} has only {n} levels in its shadow, it needs {LEVELS}: store the transparency without loss")
+    if dots:
+        k = SIDE // dots; b = np.asarray(im).astype(int).reshape(dots, k, dots, k, 4)
+        if np.ptp(b, (1, 3)).any() or not set(np.unique(a)) <= {0, 255}:
+            wrong.append(f"{path.name} is not made of {dots} by {dots} even dots, each solid or clear")
+        return own, name, {g: seen_dots(im, dots, rgb) for g, rgb in GROUNDS.items()}, wrong
     small = im.resize((192, 192), Image.LANCZOS)
     if halo:
         return own, name, {g: seen_soft(small, edged(small, halo, g == "dark"), rgb, SOFT_MIDDLE if g == "middle" else LEAST) for g, rgb in GROUNDS.items()}, wrong
@@ -137,10 +151,12 @@ def check(sets, d):
     need(all(0 < len(j["name"]) <= 24 for j in d.jobs.values()), "drawings.json: a name is 1 to 24 letters")
     for o in sets:
         w = o.get("id", "?"); folder = ICONS / w
-        if not need(o.keys() == MUST, f"{w}: missing {sorted(MUST - o.keys())}, not known {sorted(o.keys() - MUST)}"):
+        if not need(o.keys() - {"dots", "needs"} == MUST, f"{w}: missing {sorted(MUST - o.keys())}, not known {sorted(o.keys() - MUST - {'dots', 'needs'})}"):
             continue
         need(re.fullmatch(r"[a-z0-9][a-z0-9-]{0,39}", w) and 0 < len(o["name"]) <= 24 and 0 < len(o["about"]) <= 120, f"{w}: id, name or about")
         need(1 <= len(o["colors"]) <= 7 and all(HEX.match(c) for c in o["colors"]), f"{w}: 1 to 7 colors, #RRGGBB in capitals")
+        need(("dots" in o) == ("needs" in o) and ("dots" not in o or o["needs"] == 2 and o["dots"] in range(8, 109) and SIDE % o["dots"] == 0 and not any("halo" in o[p] or "look" in o[p] for p in ("day", "night"))),
+             f"{w}: a set of dots says how many, a whole number of times in {SIDE}, needs 2, and has pictures without a halo")
         for part in ("day", "night"):
             s = o[part]
             if not need(s.keys() in ({"look"}, {"drawn"}, {"drawn", "halo"}), f"{w}: {part} has either a look or pictures, and only pictures may have a halo"):
@@ -159,10 +175,10 @@ def check(sets, d):
                 need(sum(p.stat().st_size for p in own.glob("*.webp")) <= MOST_SET, f"{w}: more than {MOST_SET} bytes")
                 jobs += [("picture", own.relative_to(ICONS).as_posix(), j) for j in JOBS if j in files]
     need(len({o.get("id") for o in sets}) == len(sets), "two sets with one id")
-    jobs = list(dict.fromkeys(jobs)); soft = {o.get("id"): o.get("day", {}).get("halo") for o in sets}
+    jobs = list(dict.fromkeys(jobs)); soft = {o.get("id"): o.get("day", {}).get("halo") for o in sets}; dots = {o.get("id"): o.get("dots") for o in sets}
     with ProcessPoolExecutor() as pool:
         a = pool.map(look_at, [(d.o, w, j) for k, w, j in jobs if k == "look"], chunksize=8)
-        b = pool.map(picture_at, [(ICONS / w / f"{j}.webp", j, soft.get(w.split("/")[0])) for k, w, j in jobs if k == "picture"], chunksize=8)
+        b = pool.map(picture_at, [(ICONS / w / f"{j}.webp", j, soft.get(w.split("/")[0]), dots.get(w.split("/")[0])) for k, w, j in jobs if k == "picture"], chunksize=8)
         for w, name, out, bad in [*a, *b]:
             wrong += [f"{w}: {x}" for x in bad]
             for g, v in out.items():
@@ -234,7 +250,7 @@ def listed(sets):
     out = []
     for o in sets:
         folder = ICONS / o["id"]; x = {k: o[k] for k in ("id", "name", "about", "tags", "by", "license", "added", "colors")}
-        x["needs"] = 1; x["preview"] = {p: entry(folder / "preview" / f"{p}.webp") for p in ("day", "night")}
+        x["needs"] = o.get("needs", 1); x |= {"dots": o["dots"]} if "dots" in o else {}; x["preview"] = {p: entry(folder / "preview" / f"{p}.webp") for p in ("day", "night")}
         drawn = "drawn" in o["day"]
         x["files"] = {n: entry(folder / n) for p in ("day", "night") for n in files_of(o[p]).values()} if drawn else {}
         x["bytes"] = sum(f["bytes"] for f in x["files"].values())

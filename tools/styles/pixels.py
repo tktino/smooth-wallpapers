@@ -1,4 +1,4 @@
-"""Pixel, all 61: 24 by 24 dots of one size, one dark line of one dot, light from above. Things that fill a square are drawn a little smaller than round and thin ones, so all weigh the same to the eye."""
+"""Pixel, all 61: 24 by 24 dots of one size, a dark line of one dot and a light one round it, light from above. Things that fill a square are drawn a little smaller than round and thin ones, so all weigh the same to the eye."""
 from pen import *
 from special import Dots as Old, PIX, W, K
 from PIL import Image
@@ -83,4 +83,4 @@ NEW = dict(
     tasks=Dots(A="#4A92FF", w=W, g="#22A866", s="#A9B7D4", Y="#FFC93C").r(3, 3, 18, 19, "A", 1).r(5, 6, 14, 14, "w").r(8, 1, 8, 4, "Y", 1).s(6, 8, "....g/g..g./.gg..").s(6, 12, "....g/g..g./.gg..").s(6, 16, "....g/g..g./.gg..").r(12, 9, 6, 1, "s").r(12, 13, 6, 1, "s").r(12, 17, 6, 1, "s"),
     meetings=Dots(A="#38B6C6", B="#1F8797", w=W, r="#F2555A").s(17, 6, "....BB/...BBB/..BBBB/.BBBBB/BBBBBB/BBBBBB/BBBBBB/BBBBBB/BBBBBB/.BBBBB/..BBBB/...BBB/....BB").r(1, 4, 16, 17, "A", 1).s(5, 7, "..wwww../..wwww../..wwww../..wwww../......../.wwwwww./wwwwwwww/wwwwwwww/wwwwwwww").r(14, 6, 1, 1, "r"))
 q = NEW["sleep"]; b_, a_ = np.mgrid[0:24, 0:24]; q.a[(a_ + .5 - 16) ** 2 + (b_ + .5 - 8) ** 2 <= 8.2 ** 2] = " "; q.s(14, 3, "cccccccc/cccccccc/....ccc./...ccc../..ccc.../.ccc..../cccccccc/cccccccc")
-STYLE = dict(name="Pixel", halo=1, edge=.75, has=tuple(NEW), draw=lambda j, px, dark: NEW[j].draw(j, px, dark))
+STYLE = dict(name="Pixel", halo=0, has=tuple(NEW), draw=lambda j, px, dark: NEW[j].draw(j, px, dark))
