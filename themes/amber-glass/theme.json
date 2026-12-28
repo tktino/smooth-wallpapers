@@ -1,0 +1,65 @@
+{
+  "id": "amber-glass",
+  "name": "Amber Glass",
+  "kind": "room",
+  "about": "Blown glass with a small fire inside.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "amber-glass",
+  "icons": "drawn-gold",
+  "shape": "Circle",
+  "font": "Lora",
+  "corner": 32,
+  "ready": false,
+  "day": {
+    "ink": "#4A2209",
+    "panel": "#FAEBD6",
+    "accent": "#9C4A0C",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp",
+      "day/plate-4.webp",
+      "day/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFF1D8",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 17
+    }
+  },
+  "night": {
+    "ink": "#FDEBD0",
+    "panel": "#38190A",
+    "accent": "#FFB04E",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp",
+      "night/plate-4.webp",
+      "night/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFE8C2",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 17
+    }
+  }
+}
