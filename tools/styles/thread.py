@@ -9,8 +9,16 @@ T = lambda d, dash=False: ("thread", d, dash)
 N = lambda *d: ("dots", "".join(d), 0)
 slice_ = lambda x, y, r, a, b: f"M{f(x)} {f(y)}L" + arc(x, y, r, a, b)[1:] + "Z"
 
+
+
+def turned(d, by=-135):
+    """A path turned round the middle."""
+    c, n = math.cos(math.radians(by)), math.sin(math.radians(by))
+    return "".join("M" + "L".join(f"{f(54 + c * (x - 54) - n * (y - 54))} {f(54 + n * (x - 54) + c * (y - 54))}" for x, y in q) + ("Z" if z else "") for q, z in trace(d))
+
+
 THINGS = dict(
-    phone=[(VIOLET, "M10 6H38A64 64 0 0 0 102 70V98A92 92 0 0 1 10 6Z"), (RED, box(6, 6, 38, 30)), (YELLOW, box(72, 64, 30, 38)), T(arc(58, 50, 17, 0, 90)), T(arc(58, 50, 31, 0, 90), True), T(arc(58, 50, 45, 0, 90))],
+    phone=[(VIOLET, turned("M36 20H72V44H36Z")), (RED, turned("M4 66V42A22 22 0 0 1 26 20H38V66Z")), (YELLOW, turned("M104 66V42A22 22 0 0 0 82 20H70V66Z")), T(arc(56, 52, 14, 0, 90)), T(arc(56, 52, 28, 0, 90), True), T(arc(56, 52, 42, 0, 90))],
     messages=[(SEA, "M4 12H74V70H32L14 90V70H4Z"), (VIOLET, "M76 42A28 28 0 0 1 104 70V98H76A28 28 0 0 1 76 42Z"), T("M18 30H52M18 44H40"), T("M48 4H84V32", True)],
     mail=[(YELLOW, box(4, 30, 82, 60)), (RED, "M4 30H86L45 66Z"), (SEA, disc(86, 88, 15)), T("M16 20H102V68M16 20L59 57L102 20"), T("M79 88L84 93L93 83")],
     camera=[(YELLOW, box(16, 14, 32, 18)), (VIOLET, box(4, 28, 94, 66)), (SEA, disc(48, 61, 25)), (YELLOW, "M48 61V47A14 14 0 0 1 62 61Z"), T(disc(56, 55, 25)), T("M56 20H90V28")],
