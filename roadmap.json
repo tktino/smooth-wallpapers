@@ -52,7 +52,7 @@
   },
   {
    "name": "1.53",
-   "title": "Backup of everything",
+   "title": "Weather alerts and a Battery page",
    "state": "now",
    "items": [
     {
@@ -103,8 +103,8 @@
      "who": "amd"
     },
     {
-     "t": "Seven whole themes, ready in the library",
-     "s": "done",
+     "t": "16 whole themes",
+     "s": "now",
      "who": "themes"
     },
     {
@@ -133,6 +133,11 @@
      "who": "themes"
     },
     {
+     "t": "Three soft 3D icon sets: Toy Shelf, Pastel Shelf and one of glass",
+     "s": "now",
+     "who": "nvidia"
+    },
+    {
      "t": "Make your own icon set",
      "s": "next",
      "who": "amd"
@@ -149,6 +154,28 @@
     },
     {
      "t": "Wallpapers that answer a tap",
+     "s": "next",
+     "who": "app"
+    }
+   ]
+  },
+  {
+   "name": "1.55",
+   "title": "What people ask for in All apps",
+   "state": "next",
+   "items": [
+    {
+     "t": "Put your apps in your own order",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "Hide apps there that are already on home",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "Archive an app from its menu, where Android allows it",
      "s": "next",
      "who": "app"
     }
@@ -187,10 +214,6 @@
     {
      "t": "More icon families, each drawn in its own way",
      "s": "next"
-    },
-    {
-     "t": "Five more whole themes",
-     "s": "now"
     },
     {
      "t": "More cozy and adventurous worlds",
