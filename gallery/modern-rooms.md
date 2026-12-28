@@ -10,7 +10,7 @@ One color, one large shape, and light that moves through the day.
 | **Oxblood** | **Quiet Arches** | **Butter Check** | **Ombre Drape** |
 | :---: | :---: | :---: | :---: |
 | <img src="../wallpapers/oxblood/preview/tall.webp" width="200" alt="Oxblood"> | <img src="../wallpapers/quiet-arches/preview/tall.webp" width="200" alt="Quiet Arches"> | <img src="../wallpapers/butter-check/preview/tall.webp" width="200" alt="Butter Check"> | <img src="../wallpapers/ombre-drape/preview/tall.webp" width="200" alt="Ombre Drape"> |
-| A red arch before a fluted red wall, and one pale ball. | Arches of travertine that lead to a small warm light. | A tower of glossy rings on a checkered floor. | Blue that deepens down a curtain, and a lamp the color of tomatoes. |
+| Three spheres before a fluted wall, all of it in deep red. | Arches of travertine that lead to a small warm light. | A tower of glossy rings on a checkered floor. | Blue that deepens down a curtain, and a lamp the color of tomatoes. |
 
 | **Seventies Swirl** | **Liquid Chrome** | **Shell Room** | **Sunset Steps** |
 | :---: | :---: | :---: | :---: |

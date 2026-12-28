@@ -1566,29 +1566,29 @@
      "at": 0,
      "tall": {
       "path": "wallpapers/cobalt-room/tall-0.webp",
-      "bytes": 55708,
-      "sha256": "447f7d6760bbfe963c974ba8ada052bd6de8866652c703d2b8dcc6d86e9d4a79",
+      "bytes": 218306,
+      "sha256": "0a3bf9a00e0f42f8f7b5b1239ab7a6ba06f6b93f930f45e6cf73554655f9eedd",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/cobalt-room/wide-0.webp",
-      "bytes": 60190,
-      "sha256": "18abb6107cc70ca45f97c26ee9c298e0329e443c8e63b66c0c7a8852f8704033",
+      "bytes": 371344,
+      "sha256": "4d710bb9bcd0ddfea7a2c6271a4e3761e5033c874945d63380efe1b2e9b662c5",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/cobalt-room/front-tall-0.webp",
-      "bytes": 24848,
-      "sha256": "d24f64de910e2fd48efbd214e5c412d639c0870529af016122e8b0535cd64d9d",
+      "bytes": 32068,
+      "sha256": "5bdd64aff2c92ad58dbe0508b78c5110945ba5cf290171e31fd177255cf83d18",
       "w": 1082,
-      "h": 1264
+      "h": 1262
      },
      "frontWide": {
       "path": "wallpapers/cobalt-room/front-wide-0.webp",
-      "bytes": 16178,
-      "sha256": "1cad717a531e3f62c88f00bafc1171f85be81326494e4904667d4290858d97e9",
+      "bytes": 20128,
+      "sha256": "c74a6071db0b4874a3257192e571c7114fc3a23bb9f2f7b2d322ddcf3c842b4e",
       "w": 2200,
       "h": 748
      }
@@ -1597,29 +1597,29 @@
      "at": 1,
      "tall": {
       "path": "wallpapers/cobalt-room/tall-1.webp",
-      "bytes": 59564,
-      "sha256": "7f782b67da6a2b36fd3794ca4b41258f17ac9318727891db6126fd17a2dff8b7",
+      "bytes": 226908,
+      "sha256": "ec1398d735027ff08ad02704672314d5d882267509ae422b2a756d8dd036cffe",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/cobalt-room/wide-1.webp",
-      "bytes": 62812,
-      "sha256": "a17efe0cdf08b488bce7702e6b87f62e4fe6db131fe41fa4091a3b4ca151b0f1",
+      "bytes": 367544,
+      "sha256": "ac4a7a77252d0da3c49ce1269ec115f7ae7db839c3f528a06a440b0cf41f65ee",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/cobalt-room/front-tall-1.webp",
-      "bytes": 27354,
-      "sha256": "c07e935ac6bd2d1ea829d4e900ef375135baef5eb338f0f4c9952718160f8c7a",
+      "bytes": 32772,
+      "sha256": "0c5046d610d618cc2a757c3ebb63a67ab4e0e023f1116b19772aa8e89d11b158",
       "w": 1082,
-      "h": 1264
+      "h": 1262
      },
      "frontWide": {
       "path": "wallpapers/cobalt-room/front-wide-1.webp",
-      "bytes": 17622,
-      "sha256": "08273240eebd56e524f523dfa1e29b488b8beb13a00b0ed0daa2bea932a49d8c",
+      "bytes": 20854,
+      "sha256": "bcc26eaeb4e39c0311484c61390e7c02c54c39c0f21cb71821ecb3de64e166be",
       "w": 2200,
       "h": 748
      }
@@ -1628,29 +1628,29 @@
      "at": 2,
      "tall": {
       "path": "wallpapers/cobalt-room/tall-2.webp",
-      "bytes": 51538,
-      "sha256": "3c1cc0b5ecade82a0f32f49f24c83908c79edd01c46b9df08b4bbbdd9661171f",
+      "bytes": 199142,
+      "sha256": "1016d2dfbbd651e3d3e7a8ca75e4091057659bc049f2276a25d61589b0922934",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/cobalt-room/wide-2.webp",
-      "bytes": 55006,
-      "sha256": "1d8c1f06bd044a6b25408920995bb73dd5428fab09e9e635c4bd59c99bdccbdd",
+      "bytes": 356226,
+      "sha256": "78e0c2a8f8bb0e88f224e565657b6b43ff9099d6a7acc747ecd964ae8b49803e",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/cobalt-room/front-tall-2.webp",
-      "bytes": 23796,
-      "sha256": "17a05359c2bc4f97a649e80b0070fb228593865012d0d54b0458333376462b28",
+      "bytes": 29650,
+      "sha256": "3248e2c55dbc88d5dee0b414dd1fe0726a1942cb10edaff7446a481076b9bf3b",
       "w": 1082,
-      "h": 1264
+      "h": 1262
      },
      "frontWide": {
       "path": "wallpapers/cobalt-room/front-wide-2.webp",
-      "bytes": 15242,
-      "sha256": "717857287fb3af0e51ae6c5b4f14d2bb184284b66e348371a31a4e986b8eda95",
+      "bytes": 18360,
+      "sha256": "b759353cc61d1cea3acb4246283c9b391deed548bd6df72b029346e594ddfaac",
       "w": 2200,
       "h": 748
      }
@@ -1659,29 +1659,29 @@
      "at": 3,
      "tall": {
       "path": "wallpapers/cobalt-room/tall-3.webp",
-      "bytes": 43946,
-      "sha256": "400fab68c6209382287309aeb48c087509aa21f8ae71a935f5a87341742f8dc6",
+      "bytes": 210584,
+      "sha256": "0124ec9c937bba4d84adb4c7030f2c6566452dd27294b6e10346e5f1f88e62b7",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/cobalt-room/wide-3.webp",
-      "bytes": 45192,
-      "sha256": "a22b1a753801f562fe5abec4d7a4269eb97ee763c547aecde0c87674e14957ab",
+      "bytes": 355198,
+      "sha256": "36f731555c28e1da32e4dd5e8ed979b92494ce1c50a8d937bd86d8616d3bf1db",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/cobalt-room/front-tall-3.webp",
-      "bytes": 21896,
-      "sha256": "1fbfa1481fd52622d1f4caa547e78702b2ee8b3da8280895279622ea33a20c70",
+      "bytes": 25746,
+      "sha256": "e7f5409fdad3fa415af61b5c2b7919aecebfb309858792bbdfd1c6b259011a8c",
       "w": 1082,
-      "h": 1264
+      "h": 1262
      },
      "frontWide": {
       "path": "wallpapers/cobalt-room/front-wide-3.webp",
-      "bytes": 14354,
-      "sha256": "b0502896cab8724c2f2dde6e6bcebd060e212172367ab05bd2d585d37ca9472e",
+      "bytes": 16824,
+      "sha256": "f1ebfc35463578c3d556e7fb9e18971f23fa0acffd54368a0a3f0106d3cca6e5",
       "w": 2200,
       "h": 748
      }
@@ -1690,15 +1690,15 @@
    "files": {
     "depthTall": {
      "path": "wallpapers/cobalt-room/depth-tall.webp",
-     "bytes": 2494,
-     "sha256": "547e847c673722c2eac42477ee9b171dcaf124e4123db428d3787c88d7ca0726",
+     "bytes": 2486,
+     "sha256": "45f76a182b5dbc6fbd9dd5c61edc1b8c71cba3205c2f43231d652703fd266ff6",
      "w": 207,
      "h": 448
     },
     "depthWide": {
      "path": "wallpapers/cobalt-room/depth-wide.webp",
-     "bytes": 3400,
-     "sha256": "a0d3ba5d14c01b7365c379402d7d2d8a915b55ea80e2f440d39d8cea7c04fd39",
+     "bytes": 3318,
+     "sha256": "6b783b5159cda342ec35cc44168d990f299ca9f0e9f7177d4e28e2df6ed88dcb",
      "w": 448,
      "h": 285
     }
@@ -1706,7 +1706,7 @@
    "peak": {
     "tall": [
      0.5,
-     0.2895
+     0.2891
     ],
     "wide": [
      0.5,
@@ -2698,29 +2698,29 @@
      "at": 0,
      "tall": {
       "path": "wallpapers/rose-marble/tall-0.webp",
-      "bytes": 68234,
-      "sha256": "adbc313ca3400e882853c9aed2244c9e2a8af7ce5c77f9ef13fd5e6e4c6bd660",
+      "bytes": 203692,
+      "sha256": "1a521e7e4fa1cc575401eeee2cd87d3def157ee8f854422553b298bb09f3f652",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/rose-marble/wide-0.webp",
-      "bytes": 47864,
-      "sha256": "edc71d4aac08fb04453c2ed2d069ea54abdf209255572387a3cead96e01eca34",
+      "bytes": 345832,
+      "sha256": "02a9ab85c636d91e62b52cd7902ac998fecffba1492072fb19426c38f229fe12",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/rose-marble/front-tall-0.webp",
-      "bytes": 31376,
-      "sha256": "1eb33ccdaa1026bd888d6f75a402be80695eb820b8e2a1930d1b5b39d130fed6",
+      "bytes": 36910,
+      "sha256": "d254c23a2f3daa8806a6fe15d09115a5e2053ed6d7a1dcad25a0a28ab06f48d1",
       "w": 1082,
       "h": 1212
      },
      "frontWide": {
       "path": "wallpapers/rose-marble/front-wide-0.webp",
-      "bytes": 18128,
-      "sha256": "1a92c3e4c367886fe308c69fb9d23a25fa36045b01b27074d1d4676278d08dce",
+      "bytes": 21650,
+      "sha256": "0fedaf69e73e24501691d057ee12a98df2f4c5293adb6d28dbe7a40a8d916a62",
       "w": 2200,
       "h": 700
      }
@@ -2729,29 +2729,29 @@
      "at": 1,
      "tall": {
       "path": "wallpapers/rose-marble/tall-1.webp",
-      "bytes": 66598,
-      "sha256": "fa8d69c5d5ac98435f713ff919c8ee085763197a1f055532cd884c54754a213e",
+      "bytes": 208840,
+      "sha256": "109f7d6ec9604a293f51a7f661619409c04d09e55d6d0744852d78d87b7054d4",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/rose-marble/wide-1.webp",
-      "bytes": 47548,
-      "sha256": "3af62775379cc7c787e703b6297d4902a64229e6a8dd415be44b3dcdd747e284",
+      "bytes": 349106,
+      "sha256": "1881fde87ecfde27f05be1b697bd0ca7361cf9e926e1ab757da58a405d994bb8",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/rose-marble/front-tall-1.webp",
-      "bytes": 31336,
-      "sha256": "e14e6d9ba5c53dc56819a467edf4a3aa2cf6212eb52f67ce5cc1e73129d97c09",
+      "bytes": 36338,
+      "sha256": "6c1c926bc7360b12e8cdfda9c5efdfbba148fe50589af32cf9e17c389ea74357",
       "w": 1082,
       "h": 1212
      },
      "frontWide": {
       "path": "wallpapers/rose-marble/front-wide-1.webp",
-      "bytes": 18144,
-      "sha256": "e0aef6205a1c307623ec3f89f5aa382064e4a677b2c7f33931dc14adee7b820a",
+      "bytes": 21326,
+      "sha256": "a138a387497bbc0080ce88d0a85ba95de4250b2c1269b437bfa8df4fca3ea9c8",
       "w": 2200,
       "h": 700
      }
@@ -2760,29 +2760,29 @@
      "at": 2,
      "tall": {
       "path": "wallpapers/rose-marble/tall-2.webp",
-      "bytes": 69794,
-      "sha256": "552ab9d87f208912cf7e25f7cc477e7a08acf4bdc1835cb389345a32bba8aa93",
+      "bytes": 200484,
+      "sha256": "8d26a5c077e92f831dc1ce3c64fad6d7bbbb07e51b0653191def7b44a3ac4ddf",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/rose-marble/wide-2.webp",
-      "bytes": 52614,
-      "sha256": "4201908cbb5afa7651da0948b07ad0944c7fd199586cdd973123706f26cf595a",
+      "bytes": 343538,
+      "sha256": "596d3f1cd1f067b83a11ea994b8ab6754c4b0011999ed1e2aa8e81630d82b86b",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/rose-marble/front-tall-2.webp",
-      "bytes": 30736,
-      "sha256": "d6768a506c925e975abf88808cd202c56539f2f1321010a360a052a78b93646b",
+      "bytes": 35986,
+      "sha256": "8f6e779d4a432a70ae5d3a81294a48edf279c12b5f069f45deeb40e375afc375",
       "w": 1082,
       "h": 1212
      },
      "frontWide": {
       "path": "wallpapers/rose-marble/front-wide-2.webp",
-      "bytes": 17890,
-      "sha256": "cf4586814185c64c086b51f46f9365458364c49e7b645aab7230bb78ba0f6e3e",
+      "bytes": 21016,
+      "sha256": "60e6e2a60359bb535f57ba948d51d57c86e3d26a428a7ea3f8a3f5d9c1560bad",
       "w": 2200,
       "h": 700
      }
@@ -2791,29 +2791,29 @@
      "at": 3,
      "tall": {
       "path": "wallpapers/rose-marble/tall-3.webp",
-      "bytes": 55858,
-      "sha256": "1d6d3b68c42cbd9c72df3c19e0589cab0fe7f0eb156497ddc097a772ee61c71c",
+      "bytes": 206164,
+      "sha256": "5f0786871cd7fffac980d133bc0b19853c80b6879a0cb3a966574ad3f87747bb",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/rose-marble/wide-3.webp",
-      "bytes": 49546,
-      "sha256": "619ff4777227023154383d21bece313a01af7a0b878b9529d2d5b5b8fba72f8a",
+      "bytes": 354414,
+      "sha256": "03daca82a16e155937cbf12be8216235f3d6a39b57cc39541788e4fc11ec8b65",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/rose-marble/front-tall-3.webp",
-      "bytes": 29062,
-      "sha256": "6d06567f9e15895a196d22873d88f880053c8fb12b45efb38a8ef9ebae4d9c98",
+      "bytes": 33940,
+      "sha256": "6bd88b6727ea09253c66925d9281aa026462330fae753a8c5c9219eeeea6a2f2",
       "w": 1082,
       "h": 1212
      },
      "frontWide": {
       "path": "wallpapers/rose-marble/front-wide-3.webp",
-      "bytes": 14934,
-      "sha256": "bf6b97ee7b45d635d46c5a89931fa16626d0c1d5dd5af5f139ec3bd66e95f486",
+      "bytes": 18152,
+      "sha256": "a814f76f35325e8141b2fc8a61a73e0a824a3c58fadc7ac05c2c3db017208a17",
       "w": 2200,
       "h": 700
      }
@@ -2822,15 +2822,15 @@
    "files": {
     "depthTall": {
      "path": "wallpapers/rose-marble/depth-tall.webp",
-     "bytes": 2018,
-     "sha256": "bb00183aeda5b4a0e287cbae1f99c123f36238b6e597165794a5bbe631a9bbcc",
+     "bytes": 2000,
+     "sha256": "c79641af0a0d8f5f7da696049765cb23139cd424a7c3311dba363f0fecd8c525",
      "w": 207,
      "h": 448
     },
     "depthWide": {
      "path": "wallpapers/rose-marble/depth-wide.webp",
-     "bytes": 3128,
-     "sha256": "5843826dbd3d1b16f6c5f67afc716bb5ecb6127d6fc0848affbe2623ca63a9cd",
+     "bytes": 3150,
+     "sha256": "676d5ca8d563aa3948db03d23e3b3dce9b64894f587a6c2ceb0df57295e8c4ef",
      "w": 448,
      "h": 285
     }
@@ -3212,29 +3212,29 @@
      "at": 0,
      "tall": {
       "path": "wallpapers/emerald-lounge/tall-0.webp",
-      "bytes": 52212,
-      "sha256": "d59688b730ec50844330b399dd6c2df789e5393eef1d6537a74f1299a1bf66c6",
+      "bytes": 238762,
+      "sha256": "71ed80e265a9181e2c8720f055e6662e8b5632cbca750078f049c9f30c72ae0c",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/emerald-lounge/wide-0.webp",
-      "bytes": 58358,
-      "sha256": "5d0574b201989a13de782f54ef99ac1175031feeb841324e4501c46fb5ad6c9b",
+      "bytes": 355446,
+      "sha256": "0f89fff9794c8272f6ca938238317288c7ef44838242724a179bdf2847f92f67",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/emerald-lounge/front-tall-0.webp",
-      "bytes": 20312,
-      "sha256": "34d165dc3f28eb449cdc5475258a6f8a75cf0568cf2f86d0e601c27a41605292",
+      "bytes": 32620,
+      "sha256": "deb6fd8dd0c80b2253f0d6e2832ede4ea51fab95b8107696fe3c4bdf62fbdf2a",
       "w": 1082,
-      "h": 1284
+      "h": 1283
      },
      "frontWide": {
       "path": "wallpapers/emerald-lounge/front-wide-0.webp",
-      "bytes": 13232,
-      "sha256": "812cfc4386a5a06820c54d28dc4cf43d518c43f0999febc97a902306b03f1878",
+      "bytes": 17414,
+      "sha256": "ee192ecc01e7ec1dd810cc26e0b967d8d33549485c36768dfa77a79ef67272e9",
       "w": 2200,
       "h": 769
      }
@@ -3243,29 +3243,29 @@
      "at": 1,
      "tall": {
       "path": "wallpapers/emerald-lounge/tall-1.webp",
-      "bytes": 52132,
-      "sha256": "840ddee7e320ba2815494462a43d8dcb092090f57f28e0fced36a149bbeab0fc",
+      "bytes": 241058,
+      "sha256": "c3796c4540ee6d078ccf061c31f01008ff30600e763d6e20176313e6dc81930d",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/emerald-lounge/wide-1.webp",
-      "bytes": 59854,
-      "sha256": "2cf0415a2b8e283183dc0062324ea52e95a2de4589901c6bb10a38b67b48ab67",
+      "bytes": 353746,
+      "sha256": "47e3b17f238429a59b87093a7a57b1896c4e099446352ae2c7575dd1420cec17",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/emerald-lounge/front-tall-1.webp",
-      "bytes": 20338,
-      "sha256": "c1e63a058db048f8f25299bb084b693ed587ed2735d2b4ae64974a51d1121dc8",
+      "bytes": 33018,
+      "sha256": "748579b2dd08e3c8a5b090583dcfdfdc4a9520a4b7077c8bd722bd583fe44687",
       "w": 1082,
-      "h": 1284
+      "h": 1283
      },
      "frontWide": {
       "path": "wallpapers/emerald-lounge/front-wide-1.webp",
-      "bytes": 13222,
-      "sha256": "ab2b50ab44214614bd2fb308ac43c72cb76c28a903eab48081966da6a33ce996",
+      "bytes": 17938,
+      "sha256": "d80f37c0ab1b17cefbb69b744bb3e11b8e8a5f71b3f0fea17ad39ea72688c0cc",
       "w": 2200,
       "h": 769
      }
@@ -3274,29 +3274,29 @@
      "at": 2,
      "tall": {
       "path": "wallpapers/emerald-lounge/tall-2.webp",
-      "bytes": 51380,
-      "sha256": "525e07797eb251740608bcc4a0c8d4f77587ed1f5fa3b02a08360b3f4a7d63e6",
+      "bytes": 229058,
+      "sha256": "2a834637d26db376db90e6341b223544f9a03d6d2c899ab08c323515a56a1a4d",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/emerald-lounge/wide-2.webp",
-      "bytes": 57458,
-      "sha256": "801000f42423cd948df7a6c7560202718624e9306fe81e98b1bd2f21f1f67a3e",
+      "bytes": 368368,
+      "sha256": "198b35eacd9ad2e204dcc453095750dd3d3d9ca34359ecc136630d0cf5ca28b3",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/emerald-lounge/front-tall-2.webp",
-      "bytes": 20694,
-      "sha256": "4c5d0465effa9795efd9576c461e2c7a0e4d53c9c0563fdd264b9014bab90153",
+      "bytes": 32664,
+      "sha256": "c139ee98a2da83923ec0f5b21fd606c1e8a78ec273a96bb73de3788c69327879",
       "w": 1082,
-      "h": 1284
+      "h": 1283
      },
      "frontWide": {
       "path": "wallpapers/emerald-lounge/front-wide-2.webp",
-      "bytes": 13434,
-      "sha256": "c7d6c6de89664019d2ca968b0235a4fa969c92f58d6f391ffcdd19ea40325701",
+      "bytes": 17114,
+      "sha256": "5dd6f99e3333107e7cb5a112ebc1e97f250cd2fcd43376fee04b34aab353ea35",
       "w": 2200,
       "h": 769
      }
@@ -3305,29 +3305,29 @@
      "at": 3,
      "tall": {
       "path": "wallpapers/emerald-lounge/tall-3.webp",
-      "bytes": 38184,
-      "sha256": "33218f07a9dc955766e6ee7bc7b42158f2fb0884835b59cefe4b94e9be8040f9",
+      "bytes": 221074,
+      "sha256": "b38a05da048a420581eec6d3d3d5f8e18e058b91074f2b8c0b4aed69e285606d",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/emerald-lounge/wide-3.webp",
-      "bytes": 45164,
-      "sha256": "451dceed5ee686a2b8f2c43d117e0c4f5bdd0a2b3e82e4f3ecc3bbbeb03b8099",
+      "bytes": 372278,
+      "sha256": "22e5d52f627011ef9904feb9f9019c2c0f2bd49bbe333a4baaca3846175efb95",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/emerald-lounge/front-tall-3.webp",
-      "bytes": 19670,
-      "sha256": "3f402d8c43415e90e6249c655216f3461c441e8475f463fa4b517bc35662807c",
+      "bytes": 30046,
+      "sha256": "dd716ee52f93fbd79db4471f698f6ae9ed655ae0ba78246ac3cc8d4d52250f29",
       "w": 1082,
-      "h": 1284
+      "h": 1283
      },
      "frontWide": {
       "path": "wallpapers/emerald-lounge/front-wide-3.webp",
-      "bytes": 12940,
-      "sha256": "a2844675f64ed832b8f4a3e0b658c293dedc349c27ba5d0aa081a1e9dc776d35",
+      "bytes": 16338,
+      "sha256": "0f71a08418b627e18b7784d1fb4e0a1169b7b8d8f0de607ee8334ad1fc1f0ff6",
       "w": 2200,
       "h": 769
      }
@@ -3336,15 +3336,15 @@
    "files": {
     "depthTall": {
      "path": "wallpapers/emerald-lounge/depth-tall.webp",
-     "bytes": 1710,
-     "sha256": "8706dc985dfc45ad4891b5a770c6ffe0eb733591c2153ed0f33aefc8d5d59717",
+     "bytes": 1788,
+     "sha256": "562d22d6968e922bf32065601b652a8ec5a8aa3331e4c4f2b5b3dcf5f0a5e673",
      "w": 207,
      "h": 448
     },
     "depthWide": {
      "path": "wallpapers/emerald-lounge/depth-wide.webp",
-     "bytes": 2816,
-     "sha256": "9ec1c875800a6f453cb1c5011d78354216acdfbbf44f9c301e0bb3a051eb78c0",
+     "bytes": 2868,
+     "sha256": "4001ddbf17b724af60f8f75fd0853263dd27b4ae49c639fba326f83fb5a99a15",
      "w": 448,
      "h": 285
     }
@@ -3352,7 +3352,7 @@
    "peak": {
     "tall": [
      0.5,
-     0.2985
+     0.298
     ],
     "wide": [
      0.5,
@@ -3470,15 +3470,16 @@
    "name": "Oxblood",
    "kind": "scene",
    "category": "modern-rooms",
-   "about": "A red arch before a fluted red wall, and one pale ball.",
+   "about": "Three spheres before a fluted wall, all of it in deep red.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "tags": [
     "red",
     "burgundy",
-    "arch",
+    "chrome",
     "gloss",
+    "spheres",
     "modern",
     "interior",
     "day and night"
@@ -3518,29 +3519,29 @@
      "at": 0,
      "tall": {
       "path": "wallpapers/oxblood/tall-0.webp",
-      "bytes": 44802,
-      "sha256": "2f87313d928a5a6c846ff329e3dd04a712c29b34bd1378ded64270967594a2b4",
+      "bytes": 233124,
+      "sha256": "35605435f4b4a1c76e38b74618bcb6ff3b1d1a69b6784a3cecce2c461ffccb57",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/oxblood/wide-0.webp",
-      "bytes": 55546,
-      "sha256": "64ecb810778d728e5dca1e5e6df04f9386239353ae2ec0e2139d052b40442779",
+      "bytes": 321102,
+      "sha256": "676e35853541f21e18c17e0d965a2c3168a3a75290efa42ed205a694d555447a",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/oxblood/front-tall-0.webp",
-      "bytes": 21600,
-      "sha256": "77a3b07d17430ccdf84972cbdcc9f6f63496b58e30b67d660c912ca50864f03b",
+      "bytes": 25484,
+      "sha256": "b8f2770bf3b7b478484799b25941873658075d198a1cd6b4081feb9bc3e1c5a6",
       "w": 1082,
       "h": 1302
      },
      "frontWide": {
       "path": "wallpapers/oxblood/front-wide-0.webp",
-      "bytes": 18570,
-      "sha256": "c28c42fdbfc4f7d86541d75e06284e2fd0debf9a564ac7c0ab9b405a7e23ce0a",
+      "bytes": 21958,
+      "sha256": "7108547f2332291508d876217d3f335263540201f70adff2cdb46a0358a0c718",
       "w": 2200,
       "h": 785
      }
@@ -3549,29 +3550,29 @@
      "at": 1,
      "tall": {
       "path": "wallpapers/oxblood/tall-1.webp",
-      "bytes": 45090,
-      "sha256": "7fcde48fb5d2b7501d0ac7823312d657d45c7a038ecb07accfbfa42313756f09",
+      "bytes": 225340,
+      "sha256": "c8745e9788d57a2f4038c28db27aa5a03a93c52f05c8933c6b4ff8d94b845efe",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/oxblood/wide-1.webp",
-      "bytes": 55780,
-      "sha256": "a1149e9066dd79f120760107d3b6799899389b6da012e976ddba824705daabb1",
+      "bytes": 308992,
+      "sha256": "e5d0e40d78f65805a4ba64ceeb8ed838adeba164861cd6a257ecb36e792cf586",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/oxblood/front-tall-1.webp",
-      "bytes": 22146,
-      "sha256": "6906f79552bf980e8cc82d28506b0e6217ab46f3b57b6a3676d0bdd54038c35f",
+      "bytes": 26390,
+      "sha256": "2b90710bc1ddd08b22383d703e1cb3235609474e62bcc6d53b0f47a29e3ad2f2",
       "w": 1082,
       "h": 1302
      },
      "frontWide": {
       "path": "wallpapers/oxblood/front-wide-1.webp",
-      "bytes": 18738,
-      "sha256": "397f9376c5b269b412ba482485fead2c7dd36b891795e698a2545a0514095e9b",
+      "bytes": 22456,
+      "sha256": "1188bc3b7477356639e10eebc9850087576af2c74b2359578787643765d0a5c5",
       "w": 2200,
       "h": 785
      }
@@ -3580,29 +3581,29 @@
      "at": 2,
      "tall": {
       "path": "wallpapers/oxblood/tall-2.webp",
-      "bytes": 45754,
-      "sha256": "d0f1c80f8c670dae613c2715cf51b8dae87cfb65628404bc02d84f06d926939c",
+      "bytes": 244114,
+      "sha256": "fa0bddfed2378409ae10c629eb6f05cbbce9878d19afb587d5cd7f34f35316e4",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/oxblood/wide-2.webp",
-      "bytes": 55336,
-      "sha256": "d75ca6835f736e6714b16776727460e2024c8266611b808c8a9e5f8f6a4f6f42",
+      "bytes": 335644,
+      "sha256": "df772b45125f85ea25e95b4a3b903f12b3f6e3f782136ff236853ed19ae9a9b2",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/oxblood/front-tall-2.webp",
-      "bytes": 20834,
-      "sha256": "224bd0be4c7f6e4701bdd05e6b6fcd48888bd6cd85107ca6f3963121bd10a291",
+      "bytes": 24642,
+      "sha256": "8eb43c56483c8ab1890f1a88b3ad2232a0c4a65ad37400bb35886bb5f9872faa",
       "w": 1082,
       "h": 1302
      },
      "frontWide": {
       "path": "wallpapers/oxblood/front-wide-2.webp",
-      "bytes": 17632,
-      "sha256": "fe3f8a477579b61f2a11e19223d6c2f0539793b92cdcff4774524522b0fd118b",
+      "bytes": 21152,
+      "sha256": "9a824d5fb0acafe01c9cff950cf4758ae2595e4136f04df2d2353ea39657b7e9",
       "w": 2200,
       "h": 785
      }
@@ -3611,29 +3612,29 @@
      "at": 3,
      "tall": {
       "path": "wallpapers/oxblood/tall-3.webp",
-      "bytes": 33704,
-      "sha256": "f881f5e25696866bb7c37608c31e4aa47c6513f6edb0423b400ed639bcf9e547",
+      "bytes": 186490,
+      "sha256": "dd88a6d0a592a4be00fbe2079afbdcec850a2e68580afaed26355a24011c373b",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/oxblood/wide-3.webp",
-      "bytes": 42216,
-      "sha256": "c88e37af3c51454871284ceac34ce761d5253d97c2f900e29d67c8b538f6a2d6",
+      "bytes": 329984,
+      "sha256": "c0ab7c91cd79804ede767f8c0c0175a857d29b2d6ef9f3684bb994fd856a4bbb",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/oxblood/front-tall-3.webp",
-      "bytes": 18572,
-      "sha256": "815b6c83ef8f7a25f081b0e219e7d5201a3506ab300dc6663e021b208c27ee45",
+      "bytes": 21166,
+      "sha256": "c7a7587aaf4e68b58149d43080584df8fb252630fbafdad2739c5b37bb165a2e",
       "w": 1082,
       "h": 1302
      },
      "frontWide": {
       "path": "wallpapers/oxblood/front-wide-3.webp",
-      "bytes": 15164,
-      "sha256": "7cae4bb9d078fcc11430ca4bbe385dacc3f058ebcb42473a8820bd613a8096aa",
+      "bytes": 17900,
+      "sha256": "c80d48c48ec6f732df4a5989cab3a281523e885fd9692637564a01037c00c949",
       "w": 2200,
       "h": 785
      }
@@ -3642,15 +3643,15 @@
    "files": {
     "depthTall": {
      "path": "wallpapers/oxblood/depth-tall.webp",
-     "bytes": 1794,
-     "sha256": "23ce3ed8d62ade545ad0ccd0a9f0b1c362da0103ebe9ed27b068c316492cca77",
+     "bytes": 1738,
+     "sha256": "c28c245f4829dadb6b50ac940fc8c1cc0a44f996304068cfd8189a20951f4764",
      "w": 207,
      "h": 448
     },
     "depthWide": {
      "path": "wallpapers/oxblood/depth-wide.webp",
-     "bytes": 3248,
-     "sha256": "e2a1eb7cdbba0c92e815e2eca651dd36bbff2889c27e6df95b743906e80eb9a3",
+     "bytes": 3232,
+     "sha256": "3d94766c6e0015f1277e38b8b81cec0e94bdef0ce13c913f370e31cc6ea39095",
      "w": 448,
      "h": 285
     }
@@ -3721,29 +3722,29 @@
      "at": 0,
      "tall": {
       "path": "wallpapers/quiet-arches/tall-0.webp",
-      "bytes": 54884,
-      "sha256": "ec98bc5f32b1aeb87c73102e820250aa078ec508e64250976485674ddbb17b57",
+      "bytes": 191368,
+      "sha256": "0c0fe83194e2aa6717be460a7bb4a2504a0975fb256809d8c55f36629f4fea03",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/quiet-arches/wide-0.webp",
-      "bytes": 55350,
-      "sha256": "afa21fd4659228af4d968918320bbe2702aa113c29f45d26cebc97fafeb38cf2",
+      "bytes": 361974,
+      "sha256": "1ff1e8aa5c333cdedeff84c1ca1af3086807af40c7cf0ed628eacb864a7336e9",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/quiet-arches/front-tall-0.webp",
-      "bytes": 49724,
-      "sha256": "00ac49c5c6faaf0044f8184178739f88dbc11f0b5735bb52ed34cf25ea9ebe4d",
+      "bytes": 59014,
+      "sha256": "b5c433b923caae3b08b003a7c09f711ffa39cba9ea50d1f62b1eb2f96ae2d2de",
       "w": 1082,
-      "h": 1259
+      "h": 1257
      },
      "frontWide": {
       "path": "wallpapers/quiet-arches/front-wide-0.webp",
-      "bytes": 32498,
-      "sha256": "6c247b1a2760cb5eee6b2d583eca29d387783e0b987b58a42cf27c288b18c9e3",
+      "bytes": 38758,
+      "sha256": "210ebc2befb66660bf68ed2baeac19678d8621dbbb60b1d8b1dc573dfa5f1129",
       "w": 2200,
       "h": 744
      }
@@ -3752,29 +3753,29 @@
      "at": 1,
      "tall": {
       "path": "wallpapers/quiet-arches/tall-1.webp",
-      "bytes": 49576,
-      "sha256": "db38db3e00d06e07442b4d5c9e24af48162ce28bfe049b17c1be28504c5d017a",
+      "bytes": 195674,
+      "sha256": "b1bc02d160bcc3d401239d5adcc3e950e2647651468ba862bba56e923008fb20",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/quiet-arches/wide-1.webp",
-      "bytes": 50244,
-      "sha256": "64e16f4a8b59938fc58dff871bb597056f2f5a30aca20649241ec1ced12056dd",
+      "bytes": 364076,
+      "sha256": "3a4680878583021a8f4d6c4bf708f26fdf8bb17e32d09d18c243bb4370caf90a",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/quiet-arches/front-tall-1.webp",
-      "bytes": 47550,
-      "sha256": "ca82a65d2f790197137552b28b1fe1a53a8378f5d4b46589b19ec25cc3241aa2",
+      "bytes": 56522,
+      "sha256": "8331c97dc997c22f9d8294bb330a37f1b9843fd71d4099015f622b05f1053b25",
       "w": 1082,
-      "h": 1259
+      "h": 1257
      },
      "frontWide": {
       "path": "wallpapers/quiet-arches/front-wide-1.webp",
-      "bytes": 31024,
-      "sha256": "2d488baf6575b8a87ea865eef3872c76bd0821cf9ccdb2c070c24d2390e7dd36",
+      "bytes": 37196,
+      "sha256": "1e1f3729384f1941d061e9cf0a38ea1f7188d3f25dbbe81b0f5e2fbb64ae2c64",
       "w": 2200,
       "h": 744
      }
@@ -3783,29 +3784,29 @@
      "at": 2,
      "tall": {
       "path": "wallpapers/quiet-arches/tall-2.webp",
-      "bytes": 59582,
-      "sha256": "cfd9a10835c62684f7afcdf89be0ee053527e46032412e5fcfd8d7bbe7853371",
+      "bytes": 191330,
+      "sha256": "d03863a52cfa87a94d61cefaac57b61ce6cb38756ebf6d9e440a14607cdb9e67",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/quiet-arches/wide-2.webp",
-      "bytes": 61496,
-      "sha256": "dd2f5639478d616f26ae481fbfc162e3680fc06dd6470d70a9eb61118a9d5421",
+      "bytes": 371120,
+      "sha256": "68150102c631754d79fece52e4a938f0e775dbcd48ae53391846efb619296a7d",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/quiet-arches/front-tall-2.webp",
-      "bytes": 52610,
-      "sha256": "d4f9b82bcff97617fcba25af23f8a36889d39711d9ea3cd4b6f7c46831e9c602",
+      "bytes": 62144,
+      "sha256": "f328dbdcfc5ee061061a6c45d8f85875c17babb9499058b54f044b4fc05f1337",
       "w": 1082,
-      "h": 1259
+      "h": 1257
      },
      "frontWide": {
       "path": "wallpapers/quiet-arches/front-wide-2.webp",
-      "bytes": 34674,
-      "sha256": "718bce03a934cc77d7b70bbfc927fe25fd6f5eb2d65e55940e91681e26295c7a",
+      "bytes": 41364,
+      "sha256": "3f2cb1341649ecb95b247c813579cac19ee1b03f7b4d9f40f375502b3ecf3898",
       "w": 2200,
       "h": 744
      }
@@ -3814,29 +3815,29 @@
      "at": 3,
      "tall": {
       "path": "wallpapers/quiet-arches/tall-3.webp",
-      "bytes": 64128,
-      "sha256": "1fc1f68551ff51f1d3cbeab3986e474b9d2db0b576d3c65739a13d0d70eadcbb",
+      "bytes": 244986,
+      "sha256": "11be04c88463eff1ee441a686648112b6068c513cfe5f40a13dbb2d7e9958922",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/quiet-arches/wide-3.webp",
-      "bytes": 63636,
-      "sha256": "fa1cf147180031b80f862bedf9b7417abc47d4c1eac09833a42c45e4fc2eed41",
+      "bytes": 296936,
+      "sha256": "514799e3ee5f34fa984f0403c92f9cd7ccac9cc61e26ae3665be3c930ce4e6d0",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/quiet-arches/front-tall-3.webp",
-      "bytes": 57586,
-      "sha256": "33b4ea8e6d344755761ff501b217ff29874540f003b1ffff29f00ea34ae71e37",
+      "bytes": 69456,
+      "sha256": "cbd437a2d86f871253af374ee2d604544ce520258ebacd0d725aedd35f5e14f8",
       "w": 1082,
-      "h": 1259
+      "h": 1257
      },
      "frontWide": {
       "path": "wallpapers/quiet-arches/front-wide-3.webp",
-      "bytes": 37090,
-      "sha256": "4cece1e289a1a0faf98a50f2db961bacc44dc5fd96d09d66d3b08a6277ee1bdf",
+      "bytes": 45208,
+      "sha256": "fec8dde6e9591c120c6b4083299b4604d8b612bb31d322b944f202e3a650703d",
       "w": 2200,
       "h": 744
      }
@@ -3845,15 +3846,15 @@
    "files": {
     "depthTall": {
      "path": "wallpapers/quiet-arches/depth-tall.webp",
-     "bytes": 2852,
-     "sha256": "9e03a32612b23931c12090fcc93358f1eab098d70e0c4a0b5400cc90f684d1a3",
+     "bytes": 2792,
+     "sha256": "825c9c9169ab42b403b2298ac62c4138cce58f8e32b21ec4531cb88178133607",
      "w": 207,
      "h": 448
     },
     "depthWide": {
      "path": "wallpapers/quiet-arches/depth-wide.webp",
-     "bytes": 5654,
-     "sha256": "539143f14ae50e2e622f41c272346b924d455a7815ece66bdcf3fdeb96d55eb6",
+     "bytes": 5660,
+     "sha256": "cc55d8d698d235ce402fb433fd29204902e29f6150740787760232f0632efc4c",
      "w": 448,
      "h": 285
     }
@@ -3861,7 +3862,7 @@
    "peak": {
     "tall": [
      0.5,
-     0.2874
+     0.2869
     ],
     "wide": [
      0.5,
@@ -4126,29 +4127,29 @@
      "at": 0,
      "tall": {
       "path": "wallpapers/ombre-drape/tall-0.webp",
-      "bytes": 107022,
-      "sha256": "b9e46bc8b407fc34d6282fbfd15a56a7216a1391ac005ef4eb4e6c791bb3b6f9",
+      "bytes": 221658,
+      "sha256": "993400893b584b1e2c8465a01243accf801ecad40b57750c96aefa735355171e",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/ombre-drape/wide-0.webp",
-      "bytes": 106034,
-      "sha256": "07f7c9eb051254f3ad65736de4b1e8006948cdc31e1ce1e7f479d0b70fdc1e9f",
+      "bytes": 352238,
+      "sha256": "a79f1c2902ea73c16318baa789e9979e10f248648078cc3599a5c71600404084",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/ombre-drape/front-tall-0.webp",
-      "bytes": 18292,
-      "sha256": "ccf6ebc974bfdaf2dd10c599304029351f05d0cf64ebc85cd5aa65ff5fbd40f4",
+      "bytes": 21068,
+      "sha256": "c7c1397a6c541bf4b622ff1a8f2b85b02449c2670d5bcfb6cb8d6ae7192ed6d1",
       "w": 1082,
       "h": 1256
      },
      "frontWide": {
       "path": "wallpapers/ombre-drape/front-wide-0.webp",
-      "bytes": 12988,
-      "sha256": "77942b6cdb7518d3a6af6a52d98b011add04cc1d4b9cd0d10cc2f12963c1b391",
+      "bytes": 15382,
+      "sha256": "5c67f7d75b317a306d183b4ec24a1ecbf44806780431a94abf08eb504a55aa55",
       "w": 2200,
       "h": 741
      }
@@ -4157,29 +4158,29 @@
      "at": 1,
      "tall": {
       "path": "wallpapers/ombre-drape/tall-1.webp",
-      "bytes": 111472,
-      "sha256": "4d8e320026ce2281ce5151c4366ec997ad1203dab85eb6ed2c871025186c4d36",
+      "bytes": 245650,
+      "sha256": "82904bdc62ffb7ed13cafc52c34b56769873b7cf8a5dca5ba6965a0602b987d4",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/ombre-drape/wide-1.webp",
-      "bytes": 112078,
-      "sha256": "86070e110030844b17d770056ef6714c5cb123eeab8499b452211f5a8f6e533b",
+      "bytes": 361318,
+      "sha256": "1c68f9a216d60e77102cd9394766e2ff074ebb84261c44d82248eeadb538c193",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/ombre-drape/front-tall-1.webp",
-      "bytes": 18742,
-      "sha256": "a748c399b712ac095545797eaf090360a6ec088755c59bac822b1b698dbf4556",
+      "bytes": 21672,
+      "sha256": "ec88283501e42415925d8ece72a640ff9a3255164363a7d4f2a39b13c3935e51",
       "w": 1082,
       "h": 1256
      },
      "frontWide": {
       "path": "wallpapers/ombre-drape/front-wide-1.webp",
-      "bytes": 13588,
-      "sha256": "f8cc6f28d29bd1d8da1b3a1b5767ce1c3636242bec3e67d06c870415e22651f7",
+      "bytes": 16056,
+      "sha256": "418632254c829967234c082eb459323215398a22d87cc736aa84f6652d1d1013",
       "w": 2200,
       "h": 741
      }
@@ -4188,29 +4189,29 @@
      "at": 2,
      "tall": {
       "path": "wallpapers/ombre-drape/tall-2.webp",
-      "bytes": 98718,
-      "sha256": "6e371037e31e4863e743e3952622aa24c9db2c329d22951f6db2b6c2fc9b8073",
+      "bytes": 220646,
+      "sha256": "33d1c73750cd3182bbf91d3e808dcf002051b2584f84d0cd41e16cddba51eccb",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/ombre-drape/wide-2.webp",
-      "bytes": 96488,
-      "sha256": "072a077ce5abaa150c22ac8e12c3d114f136468fba6b71dcf1dc2bcb2be8983d",
+      "bytes": 350234,
+      "sha256": "c62eaad75e8c176734171d4765b28840d583cb282902a156e49a6323e992738c",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/ombre-drape/front-tall-2.webp",
-      "bytes": 17694,
-      "sha256": "e4abcea187a39e2100b0319aeb843d36018687c9238bdc40c76d09eb332978d8",
+      "bytes": 19680,
+      "sha256": "9430bebcb7c427ed214fd1af9c53cfb98b727eb3a98498acdc89ef43471c3956",
       "w": 1082,
       "h": 1256
      },
      "frontWide": {
       "path": "wallpapers/ombre-drape/front-wide-2.webp",
-      "bytes": 12166,
-      "sha256": "6bb68407ea21563ebd92af992fca525480dbfe7bfb9479c3bf5a79401d57b59b",
+      "bytes": 14516,
+      "sha256": "bcfa055d999fa07dcde2daec203e0c850488d6b988217352c421b11af20437b7",
       "w": 2200,
       "h": 741
      }
@@ -4219,29 +4220,29 @@
      "at": 3,
      "tall": {
       "path": "wallpapers/ombre-drape/tall-3.webp",
-      "bytes": 75190,
-      "sha256": "26d68c6a75d399fa208ec42a01e7c5a3e5a1fbc8c86cbe9d96a0400be5645725",
+      "bytes": 234054,
+      "sha256": "7358bc66ee0dc1aaa7ac29cb3de33c0f2e1a0c4f6fbed6966096dd795e827667",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/ombre-drape/wide-3.webp",
-      "bytes": 71468,
-      "sha256": "a36fd2019d0e92f5c40502e1b5fd67fc988ab943dacd2c8d1578af36259b279d",
+      "bytes": 383888,
+      "sha256": "ebe854b73a69a628d9da2263525f59670bed4d6783eef10e24869f33bfd35edb",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/ombre-drape/front-tall-3.webp",
-      "bytes": 17236,
-      "sha256": "5a8c8f8b76b9a640ab6c63477a3f9d33e03c4e4c02a7138b7c2a418b280e5a7a",
+      "bytes": 19706,
+      "sha256": "b24fd244590bc705627c022f721ccb71ad59b9fa3b1940af67ade14f2b9d689c",
       "w": 1082,
       "h": 1256
      },
      "frontWide": {
       "path": "wallpapers/ombre-drape/front-wide-3.webp",
-      "bytes": 11626,
-      "sha256": "7d2c9b361501a3ec6d4b96439d4d523b598d914f2b52b9ba99976b41592bd272",
+      "bytes": 13674,
+      "sha256": "73b4acb0803f209b211cc33b1093903d24265e25bf167867663136258fe7128f",
       "w": 2200,
       "h": 741
      }
@@ -4250,15 +4251,15 @@
    "files": {
     "depthTall": {
      "path": "wallpapers/ombre-drape/depth-tall.webp",
-     "bytes": 1942,
-     "sha256": "034e551a3c53df65d1d13ef8a6abe0dc227ceb8b440a5e84bb1e51fa88640a7d",
+     "bytes": 1984,
+     "sha256": "8b8ef2c76633c69f88c6b421b09c822f6554d85e11a5f5304f7b04dbea122931",
      "w": 207,
      "h": 448
     },
     "depthWide": {
      "path": "wallpapers/ombre-drape/depth-wide.webp",
-     "bytes": 4292,
-     "sha256": "0ee6adc7f37a9fe09f210843af5e431ec36bfc469e980b4d407ec4a9b881bd89",
+     "bytes": 4330,
+     "sha256": "93021e82dec3865bbd818bb3e0a66dc707635555ca193bb49d4465fe66a19b9a",
      "w": 448,
      "h": 285
     }
@@ -4735,29 +4736,29 @@
      "at": 0,
      "tall": {
       "path": "wallpapers/shell-room/tall-0.webp",
-      "bytes": 75742,
-      "sha256": "9f8b2d70ac64e259ed4ac590f3302f2b39acaf498231725faa9ebf7d3a39f716",
+      "bytes": 212228,
+      "sha256": "e0f891ebae5cf7e72f5503a483ee0bdfe76398cf6da2ebfd9e00696b29550a31",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/shell-room/wide-0.webp",
-      "bytes": 77684,
-      "sha256": "a382b611bca63f41a28a823cb0f73a41b69db4066cb3e1bb7d43b37be48e19df",
+      "bytes": 310670,
+      "sha256": "7c51eed4cccaa031fe4eee932768ea8a15ee5f155a93e866f88dc957ef5c2d58",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/shell-room/front-tall-0.webp",
-      "bytes": 36060,
-      "sha256": "387acecdf03650e6f7040319fe1557709be69fc33f6950f5c3dd73a571cb4d8b",
+      "bytes": 74206,
+      "sha256": "7219cfe2bcd5a5096b5720c8b2604ba0abbc95f4a99ad00282fdf414a7a13972",
       "w": 1082,
-      "h": 1269
+      "h": 1268
      },
      "frontWide": {
       "path": "wallpapers/shell-room/front-wide-0.webp",
-      "bytes": 28576,
-      "sha256": "a5a83399242d357a49884a39c512733a5b974d1eb1bbbae2482508b5e0202166",
+      "bytes": 50960,
+      "sha256": "6d66b2b9ae0b11391706f017e6fe7c892c4d18a853be41ccff57dd4160948887",
       "w": 2200,
       "h": 756
      }
@@ -4766,29 +4767,29 @@
      "at": 1,
      "tall": {
       "path": "wallpapers/shell-room/tall-1.webp",
-      "bytes": 79114,
-      "sha256": "f5ac6db3a2496f28ba239248fcf073cf897cf59b48db55723ffba33d646f44e6",
+      "bytes": 217878,
+      "sha256": "fc4920f7bc472aa2c529299b01108e781a8cd0a73d0d10c69d48896863a51c21",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/shell-room/wide-1.webp",
-      "bytes": 78874,
-      "sha256": "71985c63e4a65d35cae0fd858db53307e3aedbd2e6b72474560414b9c79ad44b",
+      "bytes": 378096,
+      "sha256": "1c5cfe685d8d5129e136af3597695d7cdffe21771826bc498083a2120678e364",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/shell-room/front-tall-1.webp",
-      "bytes": 36650,
-      "sha256": "f70d1d3a0ddd3f8610c8da568cff02e7fc9a4bb1040fa786dd8646c5556c850c",
+      "bytes": 81792,
+      "sha256": "70d6cddd3e4e100dc5f23959e7147785a00218cdd14065e1da79e6cb71455cc4",
       "w": 1082,
-      "h": 1269
+      "h": 1268
      },
      "frontWide": {
       "path": "wallpapers/shell-room/front-wide-1.webp",
-      "bytes": 28320,
-      "sha256": "016cfc8487229e3078e92c8b14a7aa5e7a1db2050bcf60d23d0673fb26327f20",
+      "bytes": 53638,
+      "sha256": "bae114d575ca1d2692790f9dcbda05f0671eabd746933d30771b6957663cd733",
       "w": 2200,
       "h": 756
      }
@@ -4797,29 +4798,29 @@
      "at": 2,
      "tall": {
       "path": "wallpapers/shell-room/tall-2.webp",
-      "bytes": 68394,
-      "sha256": "e44eac44455e62d251b61afdafb6ec34760d827d76393105ebaf76f73e7f8fb0",
+      "bytes": 225238,
+      "sha256": "392b3239db50457f0862a22b17be61986c5811d8d7a8fc005d63088a8ea84d84",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/shell-room/wide-2.webp",
-      "bytes": 75614,
-      "sha256": "35357580f8f035722a264971891e704a794531d9e045af41ac64d659763f7f80",
+      "bytes": 345008,
+      "sha256": "4b6664f952d8b9a26138db53790821905c4bfbaddbbf6dc3f3b69c063eb43633",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/shell-room/front-tall-2.webp",
-      "bytes": 32702,
-      "sha256": "e2cd80c352d4702b5f25de071e0e0f539a98d5ae63fc7ce6ff9050885332c84a",
+      "bytes": 64034,
+      "sha256": "49e69dc94e2f47577d71bf700989bb5cda9b26426d9873d3070519ddc8962b15",
       "w": 1082,
-      "h": 1269
+      "h": 1268
      },
      "frontWide": {
       "path": "wallpapers/shell-room/front-wide-2.webp",
-      "bytes": 26998,
-      "sha256": "043950dde7aa5fed37463de231ede40a99bcede31e58eca2cc77dc39e37e9bad",
+      "bytes": 45578,
+      "sha256": "847ac6c217ba091c09e263b94512a92c0162fd6d05ff08f1998a0632721b20c0",
       "w": 2200,
       "h": 756
      }
@@ -4828,29 +4829,29 @@
      "at": 3,
      "tall": {
       "path": "wallpapers/shell-room/tall-3.webp",
-      "bytes": 58288,
-      "sha256": "e051c37ace1cf17b6d47172c7fef19770c02948819192c9c972f44b273221d2e",
+      "bytes": 241036,
+      "sha256": "6e5272a16930d2c5e2de143bfde652459ede3972a9e74b8ea46e85c55dec2cc9",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/shell-room/wide-3.webp",
-      "bytes": 70120,
-      "sha256": "cd82726f1cf9c3a2e7ceda7063d16e791b8110cb11b9acec4406ccfd4c176b06",
+      "bytes": 399376,
+      "sha256": "3ef226a06ef1200a05f0c95ee12ec6291a90cfadb8af6de354e31aec2434e854",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/shell-room/front-tall-3.webp",
-      "bytes": 26580,
-      "sha256": "d0127b79d0ff53f93ac691d7ddf367891273d4914d67d929edb261b8fdb3f07c",
+      "bytes": 51886,
+      "sha256": "6f6f9f042fd255a0c824e69d543ac5987687b2c0c13643057f320c63c4540fca",
       "w": 1082,
-      "h": 1269
+      "h": 1268
      },
      "frontWide": {
       "path": "wallpapers/shell-room/front-wide-3.webp",
-      "bytes": 23398,
-      "sha256": "d615825371dc771990dc9cf800ad08425ab9cc68cd3be02362edb3c827e1fafa",
+      "bytes": 38586,
+      "sha256": "df20d9373f79c33b696d7a33714a03df70870ddcff9eba4fa6bed4bd0e07f82b",
       "w": 2200,
       "h": 756
      }
@@ -4859,15 +4860,15 @@
    "files": {
     "depthTall": {
      "path": "wallpapers/shell-room/depth-tall.webp",
-     "bytes": 2098,
-     "sha256": "9805e1643c9f3c2af7cffb1d177c3c233b4576c5e2549f2b90e70b96fe581442",
+     "bytes": 2106,
+     "sha256": "6bad8fc79d4b9d093149e45d74f89d6a7859fb39b0b43840f8b0aed76a364384",
      "w": 207,
      "h": 448
     },
     "depthWide": {
      "path": "wallpapers/shell-room/depth-wide.webp",
-     "bytes": 5448,
-     "sha256": "96776c4bf9afffa6acce314ad3db16eacdc764f135055500e05011b4d14a8d69",
+     "bytes": 5506,
+     "sha256": "6fac8bf12c99fa8b0ba206e1d51bbc335d521092eea7d679b4ded3e565463d70",
      "w": 448,
      "h": 285
     }
@@ -4875,7 +4876,7 @@
    "peak": {
     "tall": [
      0.5,
-     0.2916
+     0.2912
     ],
     "wide": [
      0.5,
@@ -4938,29 +4939,29 @@
      "at": 0,
      "tall": {
       "path": "wallpapers/sunset-steps/tall-0.webp",
-      "bytes": 33196,
-      "sha256": "cb2b555963e3ffbe7d426fc0963726d95d16284c645bd05352791b991a55f41a",
+      "bytes": 229276,
+      "sha256": "615830dcfa5c5dca679888eeb1f2dfe09b8333b407833d3a828cdbfea6b8363c",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/sunset-steps/wide-0.webp",
-      "bytes": 37086,
-      "sha256": "b4779c9697b9d5b189d7949aaba019d09698c67f91a5a673105430f61725e353",
+      "bytes": 319242,
+      "sha256": "8f5d2144265a75b4f8e3bb12705aee07c93e63a13ef7229f65a6b6e241cb6174",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/sunset-steps/front-tall-0.webp",
-      "bytes": 17858,
-      "sha256": "93235e0984f82a43df67d72231a655933a047fea25b613f8ef0a1ef9932b4894",
+      "bytes": 33542,
+      "sha256": "f0b2e5f0386b182cedf3494e6fb1fddfa9c698860772e986fc7bf91566708b77",
       "w": 1082,
       "h": 1284
      },
      "frontWide": {
       "path": "wallpapers/sunset-steps/front-wide-0.webp",
-      "bytes": 17950,
-      "sha256": "d8d4ad806dd55734a4af9c098ad430038eef6edf54dbe5767a27c7b24030a738",
+      "bytes": 35164,
+      "sha256": "ae8e0247977e7c9d332136bca7a4b60350ab2f1f6e6016ce914c9c15a01636cf",
       "w": 2200,
       "h": 771
      }
@@ -4969,29 +4970,29 @@
      "at": 1,
      "tall": {
       "path": "wallpapers/sunset-steps/tall-1.webp",
-      "bytes": 33204,
-      "sha256": "3cf0e2570a0e67af32dbfcc6b31e3ca3d24c2512a83a328591bee64203318a3b",
+      "bytes": 216406,
+      "sha256": "209dfc2bd3f0283a5794213231265e86ac1e9ad486ad37fccaac2757dd0d50d4",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/sunset-steps/wide-1.webp",
-      "bytes": 38438,
-      "sha256": "c47b7ec0bc7d75df8fdfc89fa937b2f817a20022c0979baa501a9c57468df835",
+      "bytes": 386756,
+      "sha256": "79762b11735ad11d80c8f513dec80a05207c27cfe851bb384c54c0e03ad1d08e",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/sunset-steps/front-tall-1.webp",
-      "bytes": 18486,
-      "sha256": "b9a2632b013b04e721ec2499f1c6864cd2e9c28b010a88c3497828b51d8ee9bc",
+      "bytes": 37316,
+      "sha256": "595074c20e190f3847301031bf5df4ae58d6e0410cf386ec9db4e06cfa1477c6",
       "w": 1082,
       "h": 1284
      },
      "frontWide": {
       "path": "wallpapers/sunset-steps/front-wide-1.webp",
-      "bytes": 18578,
-      "sha256": "ab8ffe43341c124fba8ceffebeff0590dadb57b3ade104695d6d46f3cce62bc6",
+      "bytes": 39762,
+      "sha256": "8ee6ce171f35ef947dfdf19affa96ddcfa130aa1d386fa0a12973b3aa27b3e32",
       "w": 2200,
       "h": 771
      }
@@ -5000,29 +5001,29 @@
      "at": 2,
      "tall": {
       "path": "wallpapers/sunset-steps/tall-2.webp",
-      "bytes": 32994,
-      "sha256": "38cc6e8d69953085a37d4553cf84c126a7edfce9b0a2ae31fdd1643b286aef30",
+      "bytes": 226708,
+      "sha256": "7e267f7b62be2066e5ff0cc5d1b7698ab959794ac362062d199ccb33cc5e1034",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/sunset-steps/wide-2.webp",
-      "bytes": 38356,
-      "sha256": "cc594fc0235f763256753dd5a4bae9992935a0a0ccf6ee2afb7445be2c4097e3",
+      "bytes": 362824,
+      "sha256": "66a7c0454d1c127ff5e73cb206b7dec1c77eba2370fa6198105096d21820e2d0",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/sunset-steps/front-tall-2.webp",
-      "bytes": 18280,
-      "sha256": "d80c6993a0dc97f0cf8914f01ead00a925ba476bdca07171d4ee61fcbd99dd84",
+      "bytes": 31430,
+      "sha256": "d661ad809f633a8c3290f2cf7cc0aad3d2a738f7dc421fc0bbd0d068ccb7164c",
       "w": 1082,
       "h": 1284
      },
      "frontWide": {
       "path": "wallpapers/sunset-steps/front-wide-2.webp",
-      "bytes": 17856,
-      "sha256": "1509eb1da91dce8ee4545f9853a053d69b39f0ab9bf8fa377160d81011d8cee3",
+      "bytes": 32866,
+      "sha256": "30ed9df25572e693343f636e25b2f37596608b00918ba85ca1bb9e60edc17fe8",
       "w": 2200,
       "h": 771
      }
@@ -5031,29 +5032,29 @@
      "at": 3,
      "tall": {
       "path": "wallpapers/sunset-steps/tall-3.webp",
-      "bytes": 29106,
-      "sha256": "b26f5bd10ae25c2f7d3bd893db42b43585b6ff92af2ac3f4b6fea159325ec702",
+      "bytes": 229762,
+      "sha256": "c1b3fc9861077665d55e879487af60d0686a93b81427b2092950e84f7e930e06",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/sunset-steps/wide-3.webp",
-      "bytes": 31960,
-      "sha256": "8bb3d95b8c91793e9e3ed5d7907030dd1e06d8842692e0b72829ea558df45d98",
+      "bytes": 380364,
+      "sha256": "e3d9767ee4c84d6290d8b5094a92890a4fff22cbb7c166e1b39ac5f6d1f34191",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/sunset-steps/front-tall-3.webp",
-      "bytes": 17656,
-      "sha256": "5072cf729f4ed18add40cfbada407f1aec2b9ab40ef6f5a519fd1b0f39e392c7",
+      "bytes": 25856,
+      "sha256": "2cb05ba9528c3e5acf72ae69cae2727723e48caa767e89d00437e3aa65798e23",
       "w": 1082,
-      "h": 1285
+      "h": 1284
      },
      "frontWide": {
       "path": "wallpapers/sunset-steps/front-wide-3.webp",
-      "bytes": 17428,
-      "sha256": "6be80885b02c4f3e90d2d2c7780c526aa4b004eae14f9cd6b8463f5de75a4c5a",
+      "bytes": 25570,
+      "sha256": "45aeede2c8b5d2482a86cade00b1b9b73f6f0d49613e7320aa087de865028212",
       "w": 2200,
       "h": 771
      }
@@ -5062,15 +5063,15 @@
    "files": {
     "depthTall": {
      "path": "wallpapers/sunset-steps/depth-tall.webp",
-     "bytes": 1356,
-     "sha256": "af2c7c348715f1fc8cfa0608575e30b6e37e1dbbcdbecb01520f08a3da5956c7",
+     "bytes": 1364,
+     "sha256": "740d10670c730bfaafb954458cc414e1b79c98adeba364477f70fc48df117cdd",
      "w": 207,
      "h": 448
     },
     "depthWide": {
      "path": "wallpapers/sunset-steps/depth-wide.webp",
-     "bytes": 1884,
-     "sha256": "7d6e47e2b4c680c5e6cda54a3b903215ca7c3604710c754919ef6114e2254b4d",
+     "bytes": 1874,
+     "sha256": "79fa6bc8814b1168b6594ebc189239f2396dc80bb74c5e8201b868891d7d392e",
      "w": 448,
      "h": 285
     }
@@ -5141,29 +5142,29 @@
      "at": 0,
      "tall": {
       "path": "wallpapers/olive-linen/tall-0.webp",
-      "bytes": 105140,
-      "sha256": "69c36d47373998479359401c6243bff8f1ec79010a11966e48148bdff5262320",
+      "bytes": 228728,
+      "sha256": "5ea66ff97919a1de828f2b75972753e630aba48d2c9c894fa12c176094729ce0",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/olive-linen/wide-0.webp",
-      "bytes": 82214,
-      "sha256": "c6e2bc8a9e66da358a1203017167815b28d34e1745ac6e714e11e18ec98aa823",
+      "bytes": 348198,
+      "sha256": "be36e9cbbb51aa630072d79b7ce24b30d7f17379dc4d4c3bc0bee7dcec034a1f",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/olive-linen/front-tall-0.webp",
-      "bytes": 33420,
-      "sha256": "a0d3ceb9d8d5380e1b2ef03bb4fa4b4b4afe1123f19c9be5723e42c15025de88",
+      "bytes": 39564,
+      "sha256": "b05fa217f33bd8200ac43c37f6c54fd84844681ad38a772aecff173347e31d7d",
       "w": 1082,
       "h": 1325
      },
      "frontWide": {
       "path": "wallpapers/olive-linen/front-wide-0.webp",
-      "bytes": 22290,
-      "sha256": "be3489d4e8a2fd07d9a7afd8ecd67f82e0738ae6b5c45a5463f6e7299d858973",
+      "bytes": 26378,
+      "sha256": "378f437657495f5b8ba0862b1242b0791c611a278f342a5d80be31d0dcc84b2c",
       "w": 2200,
       "h": 807
      }
@@ -5172,29 +5173,29 @@
      "at": 1,
      "tall": {
       "path": "wallpapers/olive-linen/tall-1.webp",
-      "bytes": 110738,
-      "sha256": "ac56cd5dfeb9ef613d98ad26499dfa88319ff4b1913b4208a95fae2423560000",
+      "bytes": 203216,
+      "sha256": "cce8f4d4b7b7c977b3ea4e2afd4158348645881da94c8baafec00515bc02b807",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/olive-linen/wide-1.webp",
-      "bytes": 83390,
-      "sha256": "529474cab97e510f14f61a6e3dc68405aa1e57cf158bcef2d045a29886bd2a28",
+      "bytes": 359524,
+      "sha256": "38cb84242799b5eb996e6279b2b12a46170757cb56d2ea6f39ba0c362b377be3",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/olive-linen/front-tall-1.webp",
-      "bytes": 33518,
-      "sha256": "cfbd19449721adea3f4e36e925c5d7765fc662970314f1ad6444deed7276a898",
+      "bytes": 38896,
+      "sha256": "7f8fc78f6361346cc35d7681eb6f881764e8de059916572a1736bf0eead8e692",
       "w": 1082,
       "h": 1325
      },
      "frontWide": {
       "path": "wallpapers/olive-linen/front-wide-1.webp",
-      "bytes": 22838,
-      "sha256": "270a9ab6dc79ab3e3366ba04099b08fd71d67b38111cfea56cef9f8b5c323b49",
+      "bytes": 27008,
+      "sha256": "c1be107430ba9b8a878e96ac3fc6ee1829ad53d6f5fee3c0ddcc622f7dd8c779",
       "w": 2200,
       "h": 807
      }
@@ -5203,29 +5204,29 @@
      "at": 2,
      "tall": {
       "path": "wallpapers/olive-linen/tall-2.webp",
-      "bytes": 104694,
-      "sha256": "e42f9a032111d3d17a186cedb09984ea1d9abb08c4b06f62fbe520b132f90820",
+      "bytes": 231628,
+      "sha256": "564adc9fda410cf20a79c96c1e01db82706b7442025d137153336f347a8b8c16",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/olive-linen/wide-2.webp",
-      "bytes": 83682,
-      "sha256": "e35f12335480b4a65683cbf83ac5e27d8651f596d1adc8e11c8ace2238d4ea9c",
+      "bytes": 353426,
+      "sha256": "feb09034ab9135fdb58d069091e3cfca2215f7ef3e009ff4b1fca74369720acd",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/olive-linen/front-tall-2.webp",
-      "bytes": 32204,
-      "sha256": "e330763d9eef698a149f6871591d851dd4449c01f8fe5b9ccd1438b71d1fe336",
+      "bytes": 40286,
+      "sha256": "5fe1c311071b7fcfc4a9b9a0e02a6b8cf6c31b5d8f3873d2c8b70663966e218f",
       "w": 1082,
       "h": 1325
      },
      "frontWide": {
       "path": "wallpapers/olive-linen/front-wide-2.webp",
-      "bytes": 21268,
-      "sha256": "252261b032a66f1088b4d680b1d63f9b0ab2d8ba6f19d58983293b8f5df7cc9b",
+      "bytes": 26706,
+      "sha256": "423fc0b2b83519e910f25c679324cab99fc940eeff190a25a7d07b80021cc37e",
       "w": 2200,
       "h": 807
      }
@@ -5234,29 +5235,29 @@
      "at": 3,
      "tall": {
       "path": "wallpapers/olive-linen/tall-3.webp",
-      "bytes": 74438,
-      "sha256": "2013c4775ba11036e59e7527ac47236d3905c9c3aab8be896149ddfac0a6d4b5",
+      "bytes": 215818,
+      "sha256": "d81c24bb9eb53afe0399035eba9800a2926b47cb91d75ab22bfe4af1de39249b",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/olive-linen/wide-3.webp",
-      "bytes": 61590,
-      "sha256": "b3af11d521805e3d54f0c52f7bab863bbaf67f764e0cdaca64f70685a38b8e4f",
+      "bytes": 340396,
+      "sha256": "2951761114bad378c731fa66893b47156cf3b60d4e8a03f630fdcddcf87b3439",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/olive-linen/front-tall-3.webp",
-      "bytes": 32550,
-      "sha256": "32151640a0651ecfe4e980dfd26dec58cc44cc9f789722eb2d95da7aefa8f80c",
+      "bytes": 40020,
+      "sha256": "0bb79e1f119e136c3326b87ddf8f0f3c0aaac0eeff996a521bfe5a865269a310",
       "w": 1082,
       "h": 1325
      },
      "frontWide": {
       "path": "wallpapers/olive-linen/front-wide-3.webp",
-      "bytes": 22580,
-      "sha256": "5bb4a19522a33c38b42bd26ede65365504ba34b9f24a1cfdc62080d6bb3bc3f1",
+      "bytes": 28372,
+      "sha256": "457b3982e3ee0e0a81c8eb39179e44c340376a19e2769a6d5bd67c0bace14b57",
       "w": 2200,
       "h": 807
      }
@@ -5265,15 +5266,15 @@
    "files": {
     "depthTall": {
      "path": "wallpapers/olive-linen/depth-tall.webp",
-     "bytes": 1732,
-     "sha256": "28d93e6a91e29b04fcb7cd076659b6871aa07224e644a32345df59a0b968d0a8",
+     "bytes": 1730,
+     "sha256": "9309d6e5e168addf5e95d945202ee4c459541c350ae35f0f795d091b0e2a9b44",
      "w": 207,
      "h": 448
     },
     "depthWide": {
      "path": "wallpapers/olive-linen/depth-wide.webp",
-     "bytes": 3562,
-     "sha256": "27e39a2213fb8b9b7fb8b55b9b9839d97948d75995c5266659f56b584cae5d08",
+     "bytes": 3570,
+     "sha256": "69e77b73c82a9e13b163206e0ac579703ffc4245c53e37293c0b074dd0b6aaeb",
      "w": 448,
      "h": 285
     }
@@ -6156,29 +6157,29 @@
      "at": 0,
      "tall": {
       "path": "wallpapers/moss-and-concrete/tall-0.webp",
-      "bytes": 95206,
-      "sha256": "2520afe7cebb627dc6db0a4e9ee3ffeb44ef32318af855fb8f7f04c688e75f64",
+      "bytes": 226114,
+      "sha256": "d90de960680be5bd1d5a42b1b9621488ef7385ccd4dbb49dbcb05b06e148a123",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/moss-and-concrete/wide-0.webp",
-      "bytes": 102462,
-      "sha256": "49b803ae022aaf0c06ec903e98dec0b830c7e58d7090dc34d421edb0b71599d8",
+      "bytes": 337168,
+      "sha256": "8852c88abde5abc7e9dbb8b13aaca0bcda8e6882e4b6f5494660cf17becf9b7e",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/moss-and-concrete/front-tall-0.webp",
-      "bytes": 26110,
-      "sha256": "85f3107aa27353421bb50f5a21562078ac3e0e9cbe7a3b709021f73c804c2308",
+      "bytes": 33936,
+      "sha256": "aa8695baadf6df289afc49ce05fe853c57ef81734aa71773811a4c0dda2426ab",
       "w": 1082,
       "h": 1256
      },
      "frontWide": {
       "path": "wallpapers/moss-and-concrete/front-wide-0.webp",
-      "bytes": 22016,
-      "sha256": "33bb41f660e1971fd9ba6ab0c202c7e2e1bc23ca1108affed7cda32aea8c020d",
+      "bytes": 27708,
+      "sha256": "d4946cce4c5edc6ab83729a509d77f21795fa13e941f64db70f8c18c85d49eef",
       "w": 2200,
       "h": 742
      }
@@ -6187,29 +6188,29 @@
      "at": 1,
      "tall": {
       "path": "wallpapers/moss-and-concrete/tall-1.webp",
-      "bytes": 89178,
-      "sha256": "69bc0dea66ae2a0454401969a25c79095907211c622977c8ca6661cc4c5f28fe",
+      "bytes": 221866,
+      "sha256": "af4ab04f93a8b6c1a811475f3b351265b86dfed4be1740702830b21876870c54",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/moss-and-concrete/wide-1.webp",
-      "bytes": 99424,
-      "sha256": "0dcddb7b0136201d44548564c36feaf5cef0d8ac2102666003f384ecf1892da0",
+      "bytes": 338214,
+      "sha256": "e4ba82dd17791d0e999469d5490b7acb66053acb6572f1dd6e85af7513572cb6",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/moss-and-concrete/front-tall-1.webp",
-      "bytes": 24264,
-      "sha256": "9c1745940f7c8c7d781f9c6f8a22f74e5f7dc855214663ae38b9ee438f8bbcaf",
+      "bytes": 31212,
+      "sha256": "035b99b9502561caf695000429b281aea7a89ec35d42aa60c54d49101ed05b05",
       "w": 1082,
       "h": 1256
      },
      "frontWide": {
       "path": "wallpapers/moss-and-concrete/front-wide-1.webp",
-      "bytes": 21132,
-      "sha256": "32d21f411c9cfef10173faa18bf26e3da19af89f948c0e0c4d880e353a39139a",
+      "bytes": 26368,
+      "sha256": "d7adb5459b64f518b11fa59ce6b8264d7a69be6b76168e942ab7d515c091e8ce",
       "w": 2200,
       "h": 742
      }
@@ -6218,29 +6219,29 @@
      "at": 2,
      "tall": {
       "path": "wallpapers/moss-and-concrete/tall-2.webp",
-      "bytes": 92676,
-      "sha256": "9b66905837d03cacd2ec2cd950f36139ada344d4ecd0644f621469e19f61ac85",
+      "bytes": 237652,
+      "sha256": "e80abcac6ca3585acf88f2475845d84e5f7281b99f8acbe8ced20a2692973633",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/moss-and-concrete/wide-2.webp",
-      "bytes": 99336,
-      "sha256": "eb3b62d3f9a30197629536643650a2168968c12a81ad9f1774e348e7c91f3f02",
+      "bytes": 321442,
+      "sha256": "c4d2d21dfee9142aa647ee35adf68100a093d6517f1da388e038ba801f193313",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/moss-and-concrete/front-tall-2.webp",
-      "bytes": 28648,
-      "sha256": "6681c43710de86f3b9e7356ae70c2fa5322dd861d8ccf42216a1e64fb5f1b608",
+      "bytes": 36718,
+      "sha256": "aff5b43cdc594df59a15876683b7b442d87118db24621e5c36064211badcb9f3",
       "w": 1082,
       "h": 1256
      },
      "frontWide": {
       "path": "wallpapers/moss-and-concrete/front-wide-2.webp",
-      "bytes": 23868,
-      "sha256": "12e647473fd1bafc4cdb79c644fd5a63df3b984b76d5f8f3021b2e4473c320c5",
+      "bytes": 29862,
+      "sha256": "a023c23bf44d38913ed2bbafe88f7f4e41d70d4601b0f90babd1dca40aec7146",
       "w": 2200,
       "h": 742
      }
@@ -6249,29 +6250,29 @@
      "at": 3,
      "tall": {
       "path": "wallpapers/moss-and-concrete/tall-3.webp",
-      "bytes": 71282,
-      "sha256": "0ebb9d7afc0f620c2503411e1161c9a5e7242194a352b8a54a90770005db6640",
+      "bytes": 212950,
+      "sha256": "8a4cb9507615974a9552a37d35eb12d4a286f764c65c71d452591bb7cfb86e60",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/moss-and-concrete/wide-3.webp",
-      "bytes": 84038,
-      "sha256": "c2ec3d08f8674b69b55817c919c95b80e619a0e4b90a188575a622dd22092034",
+      "bytes": 353816,
+      "sha256": "8c075320bbfdbd196181cdf444269b4f87f84e4dfdfb75c230d05f2d99662f51",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/moss-and-concrete/front-tall-3.webp",
-      "bytes": 26230,
-      "sha256": "638a04bd60092e47ce5c00e8fd5c6ee9d6a123c40a3869a2b09f67e08c3cf074",
+      "bytes": 41958,
+      "sha256": "298500003ad5ed6c076a8e333a489af7a9a65b57d8b6f1d7525cf19b2282c72b",
       "w": 1082,
       "h": 1256
      },
      "frontWide": {
       "path": "wallpapers/moss-and-concrete/front-wide-3.webp",
-      "bytes": 21332,
-      "sha256": "77c0c081c23109903acd3449819ea6fd5090a26f965bfc873acae0c8be9e5109",
+      "bytes": 31384,
+      "sha256": "c691435f4f8f13375bd9bcb0003630ce098366c2f3a6d5e9cc80fb7eed2f5f29",
       "w": 2200,
       "h": 742
      }
@@ -6280,15 +6281,15 @@
    "files": {
     "depthTall": {
      "path": "wallpapers/moss-and-concrete/depth-tall.webp",
-     "bytes": 2494,
-     "sha256": "55114fa24d356f0b4dfe3e85bc9d68028a3dd708aa63e7d4293ae37df4ca3e6c",
+     "bytes": 2456,
+     "sha256": "daae4b1903c5b692674ec6026265042ebe9e3719243585c0029a49949d992f69",
      "w": 207,
      "h": 448
     },
     "depthWide": {
      "path": "wallpapers/moss-and-concrete/depth-wide.webp",
-     "bytes": 4246,
-     "sha256": "aa36adc2ea949e6b255a5a636cc167ad352740d25aff1ba137bdf71110ba162d",
+     "bytes": 4308,
+     "sha256": "48cbcfd23f417ee43abfaa6ff08f695085d879a160a5a647e6384433ba7a0bb5",
      "w": 448,
      "h": 285
     }
@@ -6562,29 +6563,29 @@
      "at": 0,
      "tall": {
       "path": "wallpapers/cloud-chair/tall-0.webp",
-      "bytes": 146732,
-      "sha256": "21b197b83cc98b2d056a9d96c88a45658533d31db962b9e57bfa43fdf4da039b",
+      "bytes": 226234,
+      "sha256": "9c68a3f45cd2397afb5dfbfdef41ccc1be5b8bdea1bcd92f4aa7b2415b43ef13",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/cloud-chair/wide-0.webp",
-      "bytes": 109302,
-      "sha256": "dfaa1eed795803ccf02c4bac6040deb79f28d53f38a7aefba11e93e1142e6217",
+      "bytes": 365454,
+      "sha256": "806ec0076a76fcc1b403ce680f09d3e008eb4caba13e276d180e190f0a1de361",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/cloud-chair/front-tall-0.webp",
-      "bytes": 59630,
-      "sha256": "5a55ecc672aebd6a5a119d181ef1ee45fef56c82888ef38b035301a5ad4e5934",
+      "bytes": 74958,
+      "sha256": "67cbea62382185a2726ce3c41035328fe3307a2a9fd30c4025cee47676bbbd4e",
       "w": 1082,
-      "h": 1407
+      "h": 1406
      },
      "frontWide": {
       "path": "wallpapers/cloud-chair/front-wide-0.webp",
-      "bytes": 35274,
-      "sha256": "2c0bf8273c69bc4b3e6972e9bdf9ec7cfb60b992174408857ac025d36b9cce64",
+      "bytes": 43398,
+      "sha256": "e61f4d55e2f7a3b77a8d8db753b63e62272dfa4cbcb24e2a6dfc25997283196e",
       "w": 2200,
       "h": 886
      }
@@ -6593,29 +6594,29 @@
      "at": 1,
      "tall": {
       "path": "wallpapers/cloud-chair/tall-1.webp",
-      "bytes": 146038,
-      "sha256": "00b19f0d09db8399daa52f5930f4c9a0eb55e4dcf446282d143734abbe0ffd69",
+      "bytes": 220472,
+      "sha256": "8c778eff3daaff417d89f6a3f413014a28919021075e4f84509ecbc9891580a5",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/cloud-chair/wide-1.webp",
-      "bytes": 106194,
-      "sha256": "bc2b653a1d037360807ef9966f36bf73f381f9cf66e744365a11dd4564c93202",
+      "bytes": 323436,
+      "sha256": "ba40dc6b41070dea8f491e0e95656d8d05356bf2b0fb186d94df6d4400b49828",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/cloud-chair/front-tall-1.webp",
-      "bytes": 53654,
-      "sha256": "175330a3d81b30ec091dd590b422ed70caf272a1864735ed579af99e5326b71c",
+      "bytes": 66728,
+      "sha256": "ab9cb992a94638dbde3039c88777b4961fde0e311d89b18186a0cb3c621d8644",
       "w": 1082,
-      "h": 1407
+      "h": 1406
      },
      "frontWide": {
       "path": "wallpapers/cloud-chair/front-wide-1.webp",
-      "bytes": 32076,
-      "sha256": "de21efd3a58fda8f434d5a9d4b384d5e0fd37f8e9f63285a0e29d6512da89f90",
+      "bytes": 39298,
+      "sha256": "8e8eff17e3786ef716cf7a1c1aac910df5b7c5aacb2d1bab99b082686ef3bcb2",
       "w": 2200,
       "h": 886
      }
@@ -6624,29 +6625,29 @@
      "at": 2,
      "tall": {
       "path": "wallpapers/cloud-chair/tall-2.webp",
-      "bytes": 128710,
-      "sha256": "08ddf1f43c345816547e8a5d9204a51e62884efa931ef95f6ea55067b6fa22c4",
+      "bytes": 245050,
+      "sha256": "907d3c50fd5d17f4557b98ad41236d60c6ec5d874033251122dad580eb8990d9",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/cloud-chair/wide-2.webp",
-      "bytes": 109972,
-      "sha256": "6fed6ba938b19159b967c1f7bf53eb08da5803a50bb08458ddd46a11801ac8c5",
+      "bytes": 327922,
+      "sha256": "f61b7e47be05682995460d568c3ed823e3d5d6b10e0239bc75d1a9c9632b45cb",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/cloud-chair/front-tall-2.webp",
-      "bytes": 59318,
-      "sha256": "1752647b73f4e3af4231396f62c646ca73a29d78b0eb66f4ad68746ecc5540e7",
+      "bytes": 74206,
+      "sha256": "ac3dbe44aa1e0dacf9a412c1d2ffa2fa7c3a41b9b2ac7ef01154a889de4c1020",
       "w": 1082,
-      "h": 1407
+      "h": 1406
      },
      "frontWide": {
       "path": "wallpapers/cloud-chair/front-wide-2.webp",
-      "bytes": 36928,
-      "sha256": "005eb0d64642247aaa3e525539895e4fccf6ded24a0a9bd5acf010de1e6fe436",
+      "bytes": 45278,
+      "sha256": "79d705b7fc0c843e75291f9e26a8a3c7d2e395a491ac78ed77c556f8b74ded0d",
       "w": 2200,
       "h": 886
      }
@@ -6655,29 +6656,29 @@
      "at": 3,
      "tall": {
       "path": "wallpapers/cloud-chair/tall-3.webp",
-      "bytes": 157322,
-      "sha256": "be9fdf9100554cffd210c7607d1f6620ec089d159989d01fc8ee0552651d02a1",
+      "bytes": 237964,
+      "sha256": "64b3b80ebcaeae7136c127cda4eb052366ca46b210a782cbc9aeea9046382bf8",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/cloud-chair/wide-3.webp",
-      "bytes": 106608,
-      "sha256": "7d9fdbce59bc9259111050959dbdc6c72dec07d3d5e8c47bebb39915fbc0b86e",
+      "bytes": 346802,
+      "sha256": "36eba2dd66d25ef9e8540b292169813548f4a3141db9a82b91ccfda2d7870c01",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/cloud-chair/front-tall-3.webp",
-      "bytes": 62648,
-      "sha256": "982e345ca366eb971c447e2bcc1fa77f72c651dfe2728870a59684ba7ca1bd1b",
+      "bytes": 82750,
+      "sha256": "9de4afe898c7be4c027fffaddfa4d53eb66481ca3b03242f8cbb97451d1a09da",
       "w": 1082,
-      "h": 1407
+      "h": 1406
      },
      "frontWide": {
       "path": "wallpapers/cloud-chair/front-wide-3.webp",
-      "bytes": 35486,
-      "sha256": "cf75d9bf8cdc5ee51f831091cea722df1c6ab63729dc037a2bcf3891f2731dd4",
+      "bytes": 44640,
+      "sha256": "2bc363fd008b358612ea2637deb8b855a915a0051d1b54b25f8e4e22bfb4b1aa",
       "w": 2200,
       "h": 886
      }
@@ -6686,15 +6687,15 @@
    "files": {
     "depthTall": {
      "path": "wallpapers/cloud-chair/depth-tall.webp",
-     "bytes": 1914,
-     "sha256": "c8b118f8bc5b5eb5d5b4d85f9a440c252cb745113b134112fbaf8135cb9b6d9c",
+     "bytes": 1916,
+     "sha256": "c641c5ff897e7ca104b3e6f050011f01dbf851e5c20d1342e1cbeb10882cc910",
      "w": 207,
      "h": 448
     },
     "depthWide": {
      "path": "wallpapers/cloud-chair/depth-wide.webp",
-     "bytes": 4252,
-     "sha256": "133321d69b890be580c569703e1aed485f308b1d0f07e6559152346174a0c44f",
+     "bytes": 4314,
+     "sha256": "5cde7d6bd5ea462202049eb1d3a8f0ff482bb04d20da5e58ae823528d266ee04",
      "w": 448,
      "h": 285
     }
@@ -6702,7 +6703,7 @@
    "peak": {
     "tall": [
      0.5,
-     0.351
+     0.3506
     ],
     "wide": [
      0.5,
@@ -6765,29 +6766,29 @@
      "at": 0,
      "tall": {
       "path": "wallpapers/burl-and-black/tall-0.webp",
-      "bytes": 102250,
-      "sha256": "14fbb15edfbd2d75a6407feec4d6277bc1d205e99e4ca7d781379af727ae5673",
+      "bytes": 232324,
+      "sha256": "32a8c7d19654f58121da98f8f90f2759d6914a2b3acb9f05cedc4d58b9c620e7",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/burl-and-black/wide-0.webp",
-      "bytes": 158806,
-      "sha256": "c83a3477e0816eacaaa2aea7ed3aa203aaa64b21c8be073dfa2bedfa7e522016",
+      "bytes": 347376,
+      "sha256": "71ed4dde73947e8626a8e693fe59a6bd65b3907e85f68634eceb287b07f63b08",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/burl-and-black/front-tall-0.webp",
-      "bytes": 19378,
-      "sha256": "948a3c99fd0a55dcdbc1f0bc2703d93328f76b563c23bc406c7f843fa0f955ac",
+      "bytes": 23160,
+      "sha256": "eaae2678aee55d3ecf238010cdcb00deeccf5bd3120b358527f88a3b9c1301de",
       "w": 1082,
       "h": 1260
      },
      "frontWide": {
       "path": "wallpapers/burl-and-black/front-wide-0.webp",
-      "bytes": 15768,
-      "sha256": "2e9d4b17230c75ef1ad63f992c1fe2ff27a48b242b1fdefe00e81d404b8724a8",
+      "bytes": 18912,
+      "sha256": "e04bf3b6745a8f33c6eb0d4bd72f84ff27469857a6cf2b1a81f95c276ce86f61",
       "w": 2200,
       "h": 745
      }
@@ -6796,29 +6797,29 @@
      "at": 1,
      "tall": {
       "path": "wallpapers/burl-and-black/tall-1.webp",
-      "bytes": 102420,
-      "sha256": "a307bc5c979dbc8b8153763259df6c3ba2f9df4ce7bb5c517106b7304226bcc2",
+      "bytes": 195268,
+      "sha256": "86ab79a5a142c30dfd6a5a0516590236867227351dd7791996334b2f24b2fb1d",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/burl-and-black/wide-1.webp",
-      "bytes": 159222,
-      "sha256": "18cdea11694cffed85f4243d10a5be0669e0845198fb9971413dd1086bec80b5",
+      "bytes": 395362,
+      "sha256": "800587bb66c487f6dff63522972c71a8c9966245f7a063323096e972af530bc6",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/burl-and-black/front-tall-1.webp",
-      "bytes": 18664,
-      "sha256": "442417a85ceafeb83ea0a2c236bb009d2153b2fbcc1a21e2814bf35bcf32c7fb",
+      "bytes": 22380,
+      "sha256": "227c27d1a43557297ca580bc88b4b2885ee14bb7f4dec06d2b16e848a199cb17",
       "w": 1082,
       "h": 1260
      },
      "frontWide": {
       "path": "wallpapers/burl-and-black/front-wide-1.webp",
-      "bytes": 15128,
-      "sha256": "6c2fc791a2eccad9c1aa1ee2b29aaed25f22e27fb4c3cac2756f7da312a9e076",
+      "bytes": 18136,
+      "sha256": "b8cb886e4402947f2a501fd56308e34a07ee0453926806e465a03717d4d2ee64",
       "w": 2200,
       "h": 745
      }
@@ -6827,29 +6828,29 @@
      "at": 2,
      "tall": {
       "path": "wallpapers/burl-and-black/tall-2.webp",
-      "bytes": 96856,
-      "sha256": "a9a3ad85ea3997bfd654f0d22034f7803c2d5773e9bd9316f2d031f3cc4d301a",
+      "bytes": 199964,
+      "sha256": "7ea4137b59240cb1c1c042fa33c311edb347038851bc0c2ef1f310866ac39a5b",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/burl-and-black/wide-2.webp",
-      "bytes": 148904,
-      "sha256": "a2d5440ca5df2f7720abdf54694aadef21da86d645003a08fe8b461bf8b970c7",
+      "bytes": 346032,
+      "sha256": "df32ef6401bad241d2b329b608d6d019a0fb0a2c14904fcde46d6b7a7249d35b",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/burl-and-black/front-tall-2.webp",
-      "bytes": 19086,
-      "sha256": "3ddbe8cccaa86e93960d898d9477799f93caab45974a8887887e8a38e8a09c29",
+      "bytes": 22706,
+      "sha256": "502ac00ae88c53f79771e05e31be0ad260eb64476daf15f11bfb620ec4345f43",
       "w": 1082,
       "h": 1260
      },
      "frontWide": {
       "path": "wallpapers/burl-and-black/front-wide-2.webp",
-      "bytes": 15648,
-      "sha256": "5c5f4b4ac5e8cf7e4501afece446eb75d4ffe52c800e228016bc982dd0ba558c",
+      "bytes": 18788,
+      "sha256": "02196105202cbd9ed1ea021c65cc9f495da8fb4fd64bfa7083ac0bf764bb058d",
       "w": 2200,
       "h": 745
      }
@@ -6858,29 +6859,29 @@
      "at": 3,
      "tall": {
       "path": "wallpapers/burl-and-black/tall-3.webp",
-      "bytes": 59278,
-      "sha256": "82b93e83bc38dde340ccef1d2799b1654a71c2c0f2523941c38f9db6bef45ef1",
+      "bytes": 228188,
+      "sha256": "ef6f4ad719c1e9972e61ccd9eb797b03792c4eb6baeaf07aa6f9fa05a6098412",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/burl-and-black/wide-3.webp",
-      "bytes": 82582,
-      "sha256": "b261519109cf6f673687fce486768f340a0564f4080c90ac2e58e1fd67ffd993",
+      "bytes": 282724,
+      "sha256": "f40986aaa7816734827817e56ce0400b90ff052e5386bba576e8f073e8baba3b",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/burl-and-black/front-tall-3.webp",
-      "bytes": 14534,
-      "sha256": "54b569bac28f2df6bf59f5e75d0db89e94b12f4b5c48f29c81182806d86062af",
+      "bytes": 17846,
+      "sha256": "3918acedb9f87971cbc0505a05d6310cae9409b398ee151dbaa5479941f6013d",
       "w": 1082,
       "h": 1260
      },
      "frontWide": {
       "path": "wallpapers/burl-and-black/front-wide-3.webp",
-      "bytes": 11632,
-      "sha256": "5943ff80d9910ccf2a3e7286c67e0756bf4d25f1ad2281f8adbdac589109120a",
+      "bytes": 14268,
+      "sha256": "8c0dd3ca976d8ed0076d16c223c10377f18696f160baa8a82169bdea127d22e7",
       "w": 2200,
       "h": 745
      }
@@ -6889,15 +6890,15 @@
    "files": {
     "depthTall": {
      "path": "wallpapers/burl-and-black/depth-tall.webp",
-     "bytes": 1682,
-     "sha256": "f98989cb2b61c82edd219072f5e37a5759d25f55d3b493bca40e28ebdf8b8bc9",
+     "bytes": 1672,
+     "sha256": "6dafa5ebdbb724f299a521e8b57b6410fbdc7aaabb64ca325947933a53ef308f",
      "w": 207,
      "h": 448
     },
     "depthWide": {
      "path": "wallpapers/burl-and-black/depth-wide.webp",
-     "bytes": 2826,
-     "sha256": "5957433bb40bbbe4556b15ee064cd4661bebb07567c3f569ca74d36d2cf7f9b8",
+     "bytes": 2858,
+     "sha256": "eb6ce9bb1241ee5c4df7d86e25c22429269086d543c5ac36ad0ba28878afbc05",
      "w": 448,
      "h": 285
     }
@@ -6968,29 +6969,29 @@
      "at": 0,
      "tall": {
       "path": "wallpapers/plum-theater/tall-0.webp",
-      "bytes": 60286,
-      "sha256": "86a9c36673972ce9a3737e9ad3023062f01bb94cf4b4c81a2292fd4caaa53e9e",
+      "bytes": 243784,
+      "sha256": "77eb9ccd3137252a03ce4967db37d73cfcb68a760cbede27136866fd924cb420",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/plum-theater/wide-0.webp",
-      "bytes": 79322,
-      "sha256": "2251231de4f6310f21716a620648e654e74ab8f7ea22fd44060bd76efe9b46a5",
+      "bytes": 392604,
+      "sha256": "86acb86b735b8cfeb2a4431d0cd678d25375cfb0f1cc007824e6191a72a3fffe",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/plum-theater/front-tall-0.webp",
-      "bytes": 24212,
-      "sha256": "9c4945934a7adc031e7f029be9c7ce6f4e216ffb91a7a4515f72c4068e760a49",
+      "bytes": 29724,
+      "sha256": "2d091cee3efb54411a67d83ab3325b6e03004043e508f67aa93724d6681eb424",
       "w": 1082,
       "h": 1265
      },
      "frontWide": {
       "path": "wallpapers/plum-theater/front-wide-0.webp",
-      "bytes": 13146,
-      "sha256": "1e694f6f71cb0cf6cc08986d164ca98da8330efb2288d6435183841d5ca37e6e",
+      "bytes": 15138,
+      "sha256": "4f87ef9d8ea95ea6a3153ccb257632f24d08be0c78400f7854e6a1f4879df3b9",
       "w": 2200,
       "h": 751
      }
@@ -6999,29 +7000,29 @@
      "at": 1,
      "tall": {
       "path": "wallpapers/plum-theater/tall-1.webp",
-      "bytes": 60358,
-      "sha256": "2a8756519c087711136ed6f90460a485795c75696152e6e8b5c0db5aa32c043c",
+      "bytes": 241190,
+      "sha256": "64cc6e1180271abfaebe9cc1b054259b6ddbbbe4069364e4ec17e731db06dc23",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/plum-theater/wide-1.webp",
-      "bytes": 79840,
-      "sha256": "6413d95fabd18f281a515cdd79d10ecde3e8eed899269f201281d6ce17f29308",
+      "bytes": 393572,
+      "sha256": "53dbd343b1ffa16bdd8a49a1511e13315a4d0b24bb514a050d0525422a85d0c5",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/plum-theater/front-tall-1.webp",
-      "bytes": 23970,
-      "sha256": "4398d4c5513ada52fb21b009493a635a8be9a8e58e1d8738ea2f90b24e307f98",
+      "bytes": 29920,
+      "sha256": "19b54254862450115c12de83bfec27c2ee72f8e5c4ce5af10aa75d1003530ff8",
       "w": 1082,
       "h": 1265
      },
      "frontWide": {
       "path": "wallpapers/plum-theater/front-wide-1.webp",
-      "bytes": 12928,
-      "sha256": "2f86ab4d59d25f0efb664145a0a3621bb63d2b90047041b38ec3c997100e7d2d",
+      "bytes": 15216,
+      "sha256": "822d55b06b4629c24faec4a07f82f152ae946e4cf53e57e30817f8ba141c2c19",
       "w": 2200,
       "h": 751
      }
@@ -7030,29 +7031,29 @@
      "at": 2,
      "tall": {
       "path": "wallpapers/plum-theater/tall-2.webp",
-      "bytes": 61722,
-      "sha256": "0a2c73fb5198b59eedb04b32aafa0e612c3a6a76f0a056ef1ba95006c2f7f6db",
+      "bytes": 248006,
+      "sha256": "a0d944bea333eaca39a97e964c1f2aa7ea5b16f6e0e372a063e647626e9a3e01",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/plum-theater/wide-2.webp",
-      "bytes": 81716,
-      "sha256": "609bda4168e7cbb3d92bba2fa85dc4d5ff6301fa578cfa0c0d647a63c7ab9e6d",
+      "bytes": 314292,
+      "sha256": "d3015793ca75ff37da2f097a3d0998a109ba25d66ff8751c9443ed21a2e3d46c",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/plum-theater/front-tall-2.webp",
-      "bytes": 24008,
-      "sha256": "3495fd0ad8a72c1d4a3e737b02a9ecd8682e38c4baffd3c409542a5508b6df6e",
+      "bytes": 28570,
+      "sha256": "f57b13af23f88ec0c38bd7022e69b7118be7702b19b29fba491c02d64ac64d29",
       "w": 1082,
       "h": 1265
      },
      "frontWide": {
       "path": "wallpapers/plum-theater/front-wide-2.webp",
-      "bytes": 12914,
-      "sha256": "6273113036c889bb0e44ac3b522350b857f5fa3cdce97c1c9f926cc7c00de04e",
+      "bytes": 14844,
+      "sha256": "794f5010404c22f7abafa9ea64306270cc356b45ee4c56144a0bbbb161196985",
       "w": 2200,
       "h": 751
      }
@@ -7061,29 +7062,29 @@
      "at": 3,
      "tall": {
       "path": "wallpapers/plum-theater/tall-3.webp",
-      "bytes": 50758,
-      "sha256": "349c3babd9e3bd201ad657dd2a3590ad7f92d51bef3262a6bbbea55c39e1fcfb",
+      "bytes": 242072,
+      "sha256": "b9eb8d2d1bd0b320f0afa8fad949b2e5275c05cf4da84f129a019dd3d69a8a11",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/plum-theater/wide-3.webp",
-      "bytes": 66726,
-      "sha256": "bafa569b21c9e7a02e524045a935939006f1d953cd50d15edcd85685cedd8edc",
+      "bytes": 301898,
+      "sha256": "ba8146055063018a9817a3f31abf11678e35f1d599d490e36b209ca0c479021e",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/plum-theater/front-tall-3.webp",
-      "bytes": 24110,
-      "sha256": "72311c8a40bf2786f5e908fdbf8dfd009951a71c9b2578dfc4cafbe85bbb9ea7",
+      "bytes": 28478,
+      "sha256": "efed01f783f55bcddf82ed14bd9de16f66f641ebd3dfac8158fb503e0d8eebd5",
       "w": 1082,
       "h": 1265
      },
      "frontWide": {
       "path": "wallpapers/plum-theater/front-wide-3.webp",
-      "bytes": 13146,
-      "sha256": "ba963e03733f72854d9b580e855b3df401b20939d6f8d58888c2b1fa866e2ae5",
+      "bytes": 14988,
+      "sha256": "69c3e893073c0da983a48879835c64d50e46207928c3342c2ea69d406a91847d",
       "w": 2200,
       "h": 751
      }
@@ -7092,15 +7093,15 @@
    "files": {
     "depthTall": {
      "path": "wallpapers/plum-theater/depth-tall.webp",
-     "bytes": 1948,
-     "sha256": "897b234211ca612ee7591a15f8d1122c5cf1174802a400a0d9ac24c724ddad77",
+     "bytes": 1972,
+     "sha256": "3781e65fd7141abcf6731e707a6e38758d9923f0ea5b87ab3a5fafbfbafa05b9",
      "w": 207,
      "h": 448
     },
     "depthWide": {
      "path": "wallpapers/plum-theater/depth-wide.webp",
-     "bytes": 3540,
-     "sha256": "2594d005e43ff9f39430bad7658309a4df8ef5ee8b3728d24ebc61317b3730cf",
+     "bytes": 3532,
+     "sha256": "f1e7d65227af3fbd8ed42404a071c9a4e1a1ffbcba0fca99cbd1cd317c643dc8",
      "w": 448,
      "h": 285
     }
