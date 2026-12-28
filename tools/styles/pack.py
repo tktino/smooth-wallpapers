@@ -4,7 +4,8 @@ from concurrent.futures import ProcessPoolExecutor
 from look import *
 from icons import JOBS as ALL
 
-NIGHT_TOO = ("colored-outline", "linocut", "folded")                               # these have other colors at night
+NIGHT_TOO = ("colored-outline", "linocut", "folded", "blocks-and-thread", "gray-and-black", "small-planets", "one-dot-of-black", "line-and-one-blue", "little-movers",
+             "line-with-a-lamp", "broken-line")          # these have other colors at night
 FINE = ("stained-glass", "big-and-clear", "woodblock", "gold-and-black")            # long straight edges: without their faintest fringe, so that they are crisp and no check takes it for a shadow
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "icons"
 

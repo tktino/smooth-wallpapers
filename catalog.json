@@ -554,6 +554,145 @@
    }
   },
   {
+   "id": "blocks-and-thread",
+   "name": "Blocks and Thread",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Painted wooden blocks stand like a small town, with one thread laid and sewn around them.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "wood",
+    "blocks",
+    "thread",
+    "toys",
+    "shapes",
+    "colorful",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#2C609F",
+    "#30201D",
+    "#392624",
+    "#EC8D63"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/blocks-and-thread/preview/thumb.webp",
+     "bytes": 4350,
+     "sha256": "b2ad976605962b5f934e653524dc8b617eefe77b2f6afb6710c7fd65678e6512",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/blocks-and-thread/preview/tall.webp",
+     "bytes": 19734,
+     "sha256": "cd2c75ba62c4d522be4dfdfe849eaf354a4011174b61a17be439c57b9afde512",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/blocks-and-thread/preview/wide.webp",
+     "bytes": 22352,
+     "sha256": "cf2cf25aabff23bf719c0af6c27c3c0746fa091cc521cbcd7f753f510d68be29",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/blocks-and-thread/tall-1.webp",
+      "bytes": 91150,
+      "sha256": "b4b92d7c43831ad65a2af564434388fe1b722909c0920e68ef30bdca6a28e9c9",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/blocks-and-thread/wide-1.webp",
+      "bytes": 127562,
+      "sha256": "3b499b6ebbd6cd167e10c58d87a8161b906e7b92b2aa23f04901089189159048",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/blocks-and-thread/front-tall-1.webp",
+      "bytes": 2796,
+      "sha256": "962c404db452eeba85b15ce610387abd662b535a0bcf4fd290e134cdcfbf7eda",
+      "w": 1082,
+      "h": 1345
+     },
+     "frontWide": {
+      "path": "wallpapers/blocks-and-thread/front-wide-1.webp",
+      "bytes": 2480,
+      "sha256": "5543cb817ef6ea24b05c275d686ecd4c528ef4cbbf06850b1a91300695ed2224",
+      "w": 2200,
+      "h": 591
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/blocks-and-thread/tall-3.webp",
+      "bytes": 56310,
+      "sha256": "86bcc43ed9fc2348daff424e915109d67338e8820506608a8e09173f7a6e0275",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/blocks-and-thread/wide-3.webp",
+      "bytes": 82548,
+      "sha256": "42f283ca0ca505a3f7a56570c188f61f276f8beba6d5b7711fcada32ba00eeb2",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/blocks-and-thread/front-tall-3.webp",
+      "bytes": 2796,
+      "sha256": "962c404db452eeba85b15ce610387abd662b535a0bcf4fd290e134cdcfbf7eda",
+      "w": 1082,
+      "h": 1345
+     },
+     "frontWide": {
+      "path": "wallpapers/blocks-and-thread/front-wide-3.webp",
+      "bytes": 2480,
+      "sha256": "5543cb817ef6ea24b05c275d686ecd4c528ef4cbbf06850b1a91300695ed2224",
+      "w": 2200,
+      "h": 591
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/blocks-and-thread/depth-tall.webp",
+     "bytes": 1708,
+     "sha256": "10e97e989793015ffd0e4fbdd5d5cca083e77ddd24c424f36883cb1c72b626db",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/blocks-and-thread/depth-wide.webp",
+     "bytes": 3106,
+     "sha256": "a05d291b44d52af22cc50cd1b2a2a0a971180aac720aa25724bd2592de6d20f5",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.3244
+    ],
+    "wide": [
+     0.5,
+     0.1722
+    ]
+   }
+  },
+  {
    "id": "golden-fan",
    "name": "Golden Fan",
    "kind": "scene",
@@ -686,6 +825,145 @@
     "tall": [
      0.5,
      0.2795
+    ],
+    "wide": [
+     0.5,
+     0.2556
+    ]
+   }
+  },
+  {
+   "id": "hilltop-watch",
+   "name": "Hilltop Watch",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A watchtower and a small house on green hills, painted with a thick dark line.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "painted",
+    "tower",
+    "hills",
+    "adventure",
+    "mountains",
+    "path",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#2E6B39",
+    "#276DB0",
+    "#B1C9DD",
+    "#9FAB67"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/hilltop-watch/preview/thumb.webp",
+     "bytes": 5592,
+     "sha256": "57b1ad3603e27acdbad1a1547221e673e9d2a1a73a8b69b727014ce42bd16a40",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/hilltop-watch/preview/tall.webp",
+     "bytes": 25702,
+     "sha256": "05a63c76695e491b4e0dd907d2bbd49c7afb5ee8e32b0e944941c7934d8a96fc",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/hilltop-watch/preview/wide.webp",
+     "bytes": 30462,
+     "sha256": "ff6ef4b87bf6aa5dfd80f8ebad7fdfdd0b53765b92f20764bbd1fea40180569a",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/hilltop-watch/tall-1.webp",
+      "bytes": 106640,
+      "sha256": "ee0e4dce6b5b142b31005b7a0cec05d496945b168d3bc13fd1ffc0797049c48b",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/hilltop-watch/wide-1.webp",
+      "bytes": 166038,
+      "sha256": "2ad247098e39fa70c2cfdc43d84c83069b79004a72cf332356019ba12507eda3",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/hilltop-watch/front-tall-1.webp",
+      "bytes": 2858,
+      "sha256": "957a163ef5539a9310ff91402c8fb045a27f6179ec2e95297dd860963cea0037",
+      "w": 1082,
+      "h": 1384
+     },
+     "frontWide": {
+      "path": "wallpapers/hilltop-watch/front-wide-1.webp",
+      "bytes": 2996,
+      "sha256": "9afafe2eebd4626e5e018937cf73d397503a987f6b4d37bcd53d439f190629c2",
+      "w": 2200,
+      "h": 708
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/hilltop-watch/tall-3.webp",
+      "bytes": 75128,
+      "sha256": "6e89b4ff3163e4fdd5c77ab1bfbacba1ee0d6e3917873ac310adea59818d2c33",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/hilltop-watch/wide-3.webp",
+      "bytes": 117086,
+      "sha256": "82434aa679ae6e0e832737116a5ccac9b9ce860b7f3f01847911d050cb528bee",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/hilltop-watch/front-tall-3.webp",
+      "bytes": 2858,
+      "sha256": "957a163ef5539a9310ff91402c8fb045a27f6179ec2e95297dd860963cea0037",
+      "w": 1082,
+      "h": 1384
+     },
+     "frontWide": {
+      "path": "wallpapers/hilltop-watch/front-wide-3.webp",
+      "bytes": 2996,
+      "sha256": "9afafe2eebd4626e5e018937cf73d397503a987f6b4d37bcd53d439f190629c2",
+      "w": 2200,
+      "h": 708
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/hilltop-watch/depth-tall.webp",
+     "bytes": 730,
+     "sha256": "034e6e17b866facabc7d345ab2b93070ac55732b182d7e4c2a73fa5d12c1c442",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/hilltop-watch/depth-wide.webp",
+     "bytes": 994,
+     "sha256": "ae20244103b687e0c1b6923f36f6b8ed7c692b6236f73036b3464ec7e922e454",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.341
     ],
     "wide": [
      0.5,
@@ -973,6 +1251,146 @@
    }
   },
   {
+   "id": "pastel-street",
+   "name": "Pastel Street",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A street corner on a stone quay, with small houses, awnings and plants, and still water.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "pastel",
+    "street",
+    "houses",
+    "plants",
+    "water",
+    "quay",
+    "drawn",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#175160",
+    "#474EA1",
+    "#5F6F85",
+    "#D2C8CB"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/pastel-street/preview/thumb.webp",
+     "bytes": 7524,
+     "sha256": "8149ad80bba81a05b3b7ad65f9202379da64a044fee71b0db6c39b995e3fbcec",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/pastel-street/preview/tall.webp",
+     "bytes": 33902,
+     "sha256": "8ba16d6e9cd953b520ca51e047dde220079541eb67523fd41494d5ac1c4ac806",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/pastel-street/preview/wide.webp",
+     "bytes": 34196,
+     "sha256": "d0dc236957efa360c8348cea74c1a4a5acd96fc530373e0dac38b62d40552e4b",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/pastel-street/tall-1.webp",
+      "bytes": 120532,
+      "sha256": "e957267f5defd21cdf69162cf0efe9e4d83e4435bb6d5e66937469bd871edb6a",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/pastel-street/wide-1.webp",
+      "bytes": 171350,
+      "sha256": "51f0917dd79882f254b243664a7d58a6842ceac5fdefdbdb932dfbb2e3fd437f",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/pastel-street/front-tall-1.webp",
+      "bytes": 2766,
+      "sha256": "697be73efa3249b0ca8c182cb2d2716823005681b10af3868b4b8c9465cef7d4",
+      "w": 1082,
+      "h": 1330
+     },
+     "frontWide": {
+      "path": "wallpapers/pastel-street/front-wide-1.webp",
+      "bytes": 3058,
+      "sha256": "3a6fb5e26a39f678f3e7ff66af5e0bc5caea5169c4e24cfca36938ce9703ea57",
+      "w": 2200,
+      "h": 723
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/pastel-street/tall-3.webp",
+      "bytes": 90790,
+      "sha256": "68db3b5111ec3ab586760e5c0324e12ecab7f171443d8eb1454515b3ddf29467",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/pastel-street/wide-3.webp",
+      "bytes": 125554,
+      "sha256": "1d8d5b83cad6b32e978d47df2cf2732f5e856dd8f2960b434dd2fcaba3f46f6d",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/pastel-street/front-tall-3.webp",
+      "bytes": 2766,
+      "sha256": "697be73efa3249b0ca8c182cb2d2716823005681b10af3868b4b8c9465cef7d4",
+      "w": 1082,
+      "h": 1330
+     },
+     "frontWide": {
+      "path": "wallpapers/pastel-street/front-wide-3.webp",
+      "bytes": 3058,
+      "sha256": "3a6fb5e26a39f678f3e7ff66af5e0bc5caea5169c4e24cfca36938ce9703ea57",
+      "w": 2200,
+      "h": 723
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/pastel-street/depth-tall.webp",
+     "bytes": 524,
+     "sha256": "b74ddab1bdcfefb692d849bfa3e8e51decfc32776cdfc2d1be6b0f6874373286",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/pastel-street/depth-wide.webp",
+     "bytes": 752,
+     "sha256": "73b8259f0dd7bd4ab10602b47a538a3b02f3d01585120b7e4dd86380797632f1",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.3179
+    ],
+    "wide": [
+     0.5,
+     0.2667
+    ]
+   }
+  },
+  {
    "id": "reed-lake",
    "name": "Reed Lake",
    "kind": "scene",
@@ -1109,6 +1527,146 @@
     "wide": [
      0.5,
      0.25
+    ]
+   }
+  },
+  {
+   "id": "satin-dusk",
+   "name": "Satin Dusk",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Sheets of satin paper before a low sun, each with a soft shadow of its own color.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "paper",
+    "satin",
+    "sun",
+    "waves",
+    "soft",
+    "gradient",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#994992",
+    "#4E338A",
+    "#4161B7",
+    "#D77D84"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/satin-dusk/preview/thumb.webp",
+     "bytes": 3462,
+     "sha256": "6d88516af2855e55f9a1343573da69a6cc6693ec9fa5dff747ad9cf4cc6fcaef",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/satin-dusk/preview/tall.webp",
+     "bytes": 12296,
+     "sha256": "fd8f1b1047da6a31da3035c2d4ad2a0cef9c29b1635520bdce8bfb6607486bb6",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/satin-dusk/preview/wide.webp",
+     "bytes": 12912,
+     "sha256": "6876c35a209f0280a0f4bd406f1d2f426ebcb3b21200474ab63b6e505141c12f",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/satin-dusk/tall-1.webp",
+      "bytes": 45132,
+      "sha256": "00dc031cf2d2bac8b62cffad0bd5b414dab102f5bfd43e01aca5bb42f7733a63",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/satin-dusk/wide-1.webp",
+      "bytes": 62796,
+      "sha256": "69908112508b58c0c9c7dff62382a565d2c1c3d8b6b020a22ca4906e5ed8c758",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/satin-dusk/front-tall-1.webp",
+      "bytes": 3018,
+      "sha256": "159af6687b9f403edc6135042a5d89efe35e9f2d44144a1bb662a1a985739e99",
+      "w": 1082,
+      "h": 1468
+     },
+     "frontWide": {
+      "path": "wallpapers/satin-dusk/front-wide-1.webp",
+      "bytes": 3188,
+      "sha256": "b7cb19818e680f9644aaffac9846ec88860b60ce42c1cdef4c0fd83111884eba",
+      "w": 2200,
+      "h": 754
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/satin-dusk/tall-3.webp",
+      "bytes": 36460,
+      "sha256": "98e20cf1ea9ae07f61af39e7c3b932f2494e5cba7e5e7e21e43bd9ded0be9476",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/satin-dusk/wide-3.webp",
+      "bytes": 49348,
+      "sha256": "7c534064b0fc124124241016e6b3b8117d482486e2538596cdfa041564309a21",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/satin-dusk/front-tall-3.webp",
+      "bytes": 3018,
+      "sha256": "159af6687b9f403edc6135042a5d89efe35e9f2d44144a1bb662a1a985739e99",
+      "w": 1082,
+      "h": 1468
+     },
+     "frontWide": {
+      "path": "wallpapers/satin-dusk/front-wide-3.webp",
+      "bytes": 3188,
+      "sha256": "b7cb19818e680f9644aaffac9846ec88860b60ce42c1cdef4c0fd83111884eba",
+      "w": 2200,
+      "h": 754
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/satin-dusk/depth-tall.webp",
+     "bytes": 1280,
+     "sha256": "f99b90edddcb3db9d7eb510fa6fb3349ac7358d741e92bb1bfc880551bed5161",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/satin-dusk/depth-wide.webp",
+     "bytes": 2182,
+     "sha256": "8ba7a97c9e1b4348478fb26a4e8e4030199a600228fe107257eae5061eebafdd",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.3769
+    ],
+    "wide": [
+     0.5,
+     0.2889
     ]
    }
   },

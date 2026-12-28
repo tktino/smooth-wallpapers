@@ -39,6 +39,24 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | Soft Glow | Small painted things with round edges, light shining through | `icons/soft-glow/` |
 | Blue Studio | Glossy white and blue things, a little black, one bright accent | `icons/blue-studio/` |
 | Fruit Stand | Things to eat in the shape of the usual sign | `icons/fruit-stand/` |
+| Line and One Blue | A heavy even outline, exactly one part filled with blue | `icons/line-and-one-blue/` |
+| Color Cards | One very thick round line on a bright card | `icons/color-cards/` |
+| Lit Tiles | Tiles of one deep color, a raised sign and its glow | `icons/lit-tiles/` |
+| Adventure Bag | Chunky treasures, a thick black line, flat steps of shade | `icons/adventure-bag/` |
+| Colored Shadow | Soft stacked shapes, each with a shadow in its own color | `icons/colored-shadow/` |
+| Night Tiles | A thin white sign that floats above a dark slanted tile | `icons/night-tiles/` |
+| Pastel Corner | Small pastel boxes, all seen from the same corner | `icons/pastel-corner/` |
+| Blocks and Thread | Flat squares, circles and quarters with one fine line | `icons/blocks-and-thread/` |
+| One Ribbon | One broad band that folds over itself | `icons/one-ribbon/` |
+| Chubby | One fat soft shape in one color, signs are holes | `icons/chubby/` |
+| Gray and Black | Two solid parts, gray and black; at night dark gray and white | `icons/gray-and-black/` |
+| Small Planets | Things from space in black, with short gray strokes | `icons/small-planets/` |
+| One Dot of Black | A pale gray shape with one small black thing | `icons/one-dot-of-black/` |
+| Little Movers | A small person in one thick line who does what the app does | `icons/little-movers/` |
+| Street Party | Drums, horns, bunting and paper bits, flat and round | `icons/street-party/` |
+| Line with a Lamp | A fine open line, a few of them lit in violet | `icons/line-with-a-lamp/` |
+| Broken Line | One outline with one or two gaps | `icons/broken-line/` |
+| A Folder for Each | One pale blue folder, the sign cut into its corner | `icons/folder-for-each/` |
 
 ## The 61 jobs
 
@@ -59,14 +77,14 @@ Every set has all of them: phone, messages, mail, camera, photos, maps, calendar
 
 `icons/<set>/<job>.webp` is 432 by 432 on a clear ground. The edge is in the picture and works on every wallpaper. Cut Paper brings its own tile: do not cut it again.
 
-Toy Shelf, Pastel Shelf, Glass Shelf, Front Desk, Soft Glow, Blue Studio and Fruit Stand have no edge in the picture. Their `day` and `night` carry a `halo` instead: `width` in units of 108 and how `solid` it is, 0 to 1. The launcher lays it under the picture, light on a dark ground and dark on any other. The soft shadow in the picture is thinner than the thing and gets none. Where the thing itself is, the halo is left out, so glass stays clear. Without the halo many of these icons are hard to see.
+Toy Shelf, Pastel Shelf, Glass Shelf, Front Desk, Soft Glow, Blue Studio, Fruit Stand, Color Cards, Lit Tiles, Adventure Bag, Pastel Corner, Blocks and Thread, One Ribbon, Chubby, Gray and Black, Small Planets, One Dot of Black, Street Party and A Folder for Each have no edge in the picture. Their `day` and `night` carry a `halo` instead: `width` in units of 108 and how `solid` it is, 0 to 1. The launcher lays it under the picture, light on a dark ground and dark on any other. The soft shadow in the picture is thinner than the thing and gets none. Where the thing itself is, the halo is left out, so glass stays clear. Without the halo many of these icons are hard to see.
 
-**Drawn in layers:** Filled Outline, Sticker, Gradient, Neon, Flat, Frosted Glass, Two Inks, Building Blocks, On Foot, Colored Outline, Linocut, Stained Glass, Big and Clear, Woodblock and Gold and Black Twenties come from `tools/styles/`. `fit.py` measures how much of its square a thing fills and makes light things a little larger and heavy ones a little smaller. `pack.py` writes the pictures, then `tools/icons.py` checks them.
+**Drawn in layers:** Filled Outline, Sticker, Gradient, Neon, Flat, Frosted Glass, Two Inks, Building Blocks, On Foot, Colored Outline, Linocut, Stained Glass, Big and Clear, Woodblock, Gold and Black Twenties, Line and One Blue, Color Cards, Lit Tiles, Adventure Bag, Colored Shadow, Night Tiles, Pastel Corner, Blocks and Thread, One Ribbon, Chubby, Gray and Black, Small Planets, One Dot of Black, Little Movers, Street Party, Line with a Lamp, Broken Line and A Folder for Each come from `tools/styles/`. `fit.py` measures how much of its square a thing fills and makes light things a little larger and heavy ones a little smaller. `pack.py` writes the pictures, then `tools/icons.py` checks them.
 
 **Rendered:** Front Desk is `tools/studio3d/office.py`, Soft Glow is `tools/studio3d/glow.py`, Blue Studio is `tools/studio3d/blue.py` and Fruit Stand is `tools/studio3d/fruit.py`, a small scene for every thing. `tools/small3d.py` follows the light in it and writes the pictures. It needs `tools/studio.py` and a graphics card.
 
 **Pixel** has 27 by 27 dots, 16 by 16 each in a picture of 432, and `"dots": 27` says so. A launcher takes the middle of every dot and enlarges by whole numbers, without a filter, so no dot is wider than another. Such a set has no halo: outside of its dark line is a light one, each one dot wide, so it stands out on any ground. `"needs": 2` keeps it from launchers that do not know dots.
-**The night may have pictures of its own.** Colored Outline has deep colors by day and light ones at night, and Linocut changes its ink and its paper. In `sets.json` its night is `"drawn": "night"`, and those 61 pictures are in `icons/<set>/night/`. In `icons.json` `day` and `night` name the file of every job, so a launcher only has to follow the names. Both are measured on all three grounds.
+**The night may have pictures of its own.** Colored Outline has deep colors by day and light ones at night, and Linocut changes its ink and its paper. Line and One Blue, Blocks and Thread, Gray and Black, Small Planets, One Dot of Black, Little Movers, Line with a Lamp and Broken Line turn their dark parts light. In `sets.json` their night is `"drawn": "night"`, and those 61 pictures are in `icons/<set>/night/`. In `icons.json` `day` and `night` name the file of every job, so a launcher only has to follow the names. Both are measured on all three grounds.
 
 ## What the check asks for
 

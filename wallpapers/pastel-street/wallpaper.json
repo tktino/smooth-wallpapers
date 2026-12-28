@@ -1,0 +1,48 @@
+{
+  "id": "pastel-street",
+  "name": "Pastel Street",
+  "kind": "scene",
+  "category": "made-by-hand",
+  "about": "A street corner on a stone quay, with small houses, awnings and plants, and still water.",
+  "added": "2026-12-28",
+  "tags": [
+    "pastel",
+    "street",
+    "houses",
+    "plants",
+    "water",
+    "quay",
+    "drawn",
+    "day and night"
+  ],
+  "lights": [
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp",
+      "frontTall": "front-tall-1.webp",
+      "frontWide": "front-wide-1.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp",
+      "frontTall": "front-tall-3.webp",
+      "frontWide": "front-wide-3.webp"
+    }
+  ],
+  "peak": {
+    "tall": [
+      0.5,
+      0.3179
+    ],
+    "wide": [
+      0.5,
+      0.2667
+    ]
+  },
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

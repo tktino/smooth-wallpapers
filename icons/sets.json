@@ -1056,6 +1056,586 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "line-and-one-blue",
+   "name": "Line and One Blue",
+   "about": "A heavy round line, and in every icon one part filled with blue.",
+   "tags": [
+    "line",
+    "blue",
+    "clean",
+    "bold",
+    "simple"
+   ],
+   "colors": [
+    "#2F6BFF",
+    "#14161F",
+    "#F4F6FF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "night"
+   }
+  },
+  {
+   "id": "color-cards",
+   "name": "Color Cards",
+   "about": "One very thick line on a loud card, sometimes too big for it.",
+   "tags": [
+    "cards",
+    "loud",
+    "colorful",
+    "bold",
+    "thick"
+   ],
+   "colors": [
+    "#FF5A3C",
+    "#FFD23F",
+    "#2D5BFF",
+    "#17B890",
+    "#F7A8D8"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "lit-tiles",
+   "name": "Lit Tiles",
+   "about": "Deep colored tiles under one lamp, each sign glowing on its own.",
+   "tags": [
+    "tiles",
+    "glow",
+    "dark",
+    "raised",
+    "light"
+   ],
+   "colors": [
+    "#3B2BB8",
+    "#0E6B5C",
+    "#A3264F",
+    "#FFFFFF",
+    "#FFC24B"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "adventure-bag",
+   "name": "Adventure Bag",
+   "about": "Treasures from a long journey, with a thick black line and a little crooked.",
+   "tags": [
+    "treasure",
+    "cartoon",
+    "chunky",
+    "colorful",
+    "adventure"
+   ],
+   "colors": [
+    "#E0482E",
+    "#F2B233",
+    "#3E8E5A",
+    "#3A6FB5",
+    "#15110F"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "colored-shadow",
+   "name": "Colored Shadow",
+   "about": "Soft shapes in layers, and each one throws a shadow in its own color.",
+   "tags": [
+    "gradient",
+    "layers",
+    "soft",
+    "bright",
+    "shadow"
+   ],
+   "colors": [
+    "#FF6A88",
+    "#FF9A3D",
+    "#7A5CFF",
+    "#22B8CF",
+    "#FFD166"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
+  },
+  {
+   "id": "night-tiles",
+   "name": "Night Tiles",
+   "about": "White signs that float above dark, slanted tiles and leave their light on them.",
+   "tags": [
+    "dark",
+    "tiles",
+    "white",
+    "light",
+    "floating"
+   ],
+   "colors": [
+    "#1B1D26",
+    "#3A3E4D",
+    "#FFFFFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
+  },
+  {
+   "id": "pastel-corner",
+   "name": "Pastel Corner",
+   "about": "Small boxes in cream, mint and rose, all seen from the same corner.",
+   "tags": [
+    "pastel",
+    "boxes",
+    "isometric",
+    "soft",
+    "small"
+   ],
+   "colors": [
+    "#FBEFD9",
+    "#BFE6D3",
+    "#F4B9C6",
+    "#CDBEF0",
+    "#4B3A66"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "blocks-and-thread",
+   "name": "Blocks and Thread",
+   "about": "Two or three flat blocks, and one fine thread laid beside them.",
+   "tags": [
+    "shapes",
+    "thread",
+    "flat",
+    "playful",
+    "minimal"
+   ],
+   "colors": [
+    "#E8483F",
+    "#F5B82E",
+    "#2BA8A0",
+    "#7A5BD0",
+    "#232838"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "night",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "one-ribbon",
+   "name": "One Ribbon",
+   "about": "Every app is one broad band that turns and folds over itself.",
+   "tags": [
+    "ribbon",
+    "band",
+    "folded",
+    "gradient",
+    "smooth"
+   ],
+   "colors": [
+    "#FF5F6D",
+    "#FFB03A",
+    "#6C5CE7",
+    "#1FA2C8",
+    "#2EBD85"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "chubby",
+   "name": "Chubby",
+   "about": "One fat, soft shape in one cheerful color. The signs are holes.",
+   "tags": [
+    "fat",
+    "soft",
+    "flat",
+    "cheerful",
+    "simple"
+   ],
+   "colors": [
+    "#FF6B4A",
+    "#FFC531",
+    "#3DBE7B",
+    "#4C8DFF",
+    "#B36BFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.7
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.7
+    }
+   }
+  },
+  {
+   "id": "gray-and-black",
+   "name": "Gray and Black",
+   "about": "Gray is the thing, black is the part that does something.",
+   "tags": [
+    "gray",
+    "black",
+    "calm",
+    "solid",
+    "night"
+   ],
+   "colors": [
+    "#8A8F9A",
+    "#15171C",
+    "#FFFFFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "night",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "small-planets",
+   "name": "Small Planets",
+   "about": "Every app is something from space, and something always circles or shines.",
+   "tags": [
+    "space",
+    "planets",
+    "black",
+    "gray",
+    "night"
+   ],
+   "colors": [
+    "#15171C",
+    "#9AA0AC",
+    "#FFFFFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "night",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "one-dot-of-black",
+   "name": "One Dot of Black",
+   "about": "Calm, pale gray shapes with one small black thing, where you look first.",
+   "tags": [
+    "gray",
+    "pale",
+    "calm",
+    "minimal",
+    "night"
+   ],
+   "colors": [
+    "#C9CDD6",
+    "#15171C",
+    "#4A4F5C"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "night",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "little-movers",
+   "name": "Little Movers",
+   "about": "Every app is a small person who does it.",
+   "tags": [
+    "people",
+    "motion",
+    "line",
+    "playful",
+    "night"
+   ],
+   "colors": [
+    "#14161F",
+    "#F4F6FF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "night"
+   }
+  },
+  {
+   "id": "street-party",
+   "name": "Street Party",
+   "about": "Drums, horns, bunting and paper bits. Something is always playing or flying.",
+   "tags": [
+    "party",
+    "music",
+    "confetti",
+    "colorful",
+    "happy"
+   ],
+   "colors": [
+    "#FF7A2F",
+    "#F0438C",
+    "#28A864",
+    "#FFCB2E",
+    "#7B4FD6"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "line-with-a-lamp",
+   "name": "Line with a Lamp",
+   "about": "Fine, airy lines, and a few of the icons have the light on.",
+   "tags": [
+    "line",
+    "fine",
+    "violet",
+    "airy",
+    "night"
+   ],
+   "colors": [
+    "#262A3B",
+    "#7C5CFF",
+    "#E4DCFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "night"
+   }
+  },
+  {
+   "id": "broken-line",
+   "name": "Broken Line",
+   "about": "One line that opens once or twice, and your eye closes it.",
+   "tags": [
+    "line",
+    "minimal",
+    "open",
+    "simple",
+    "night"
+   ],
+   "colors": [
+    "#1B1E29",
+    "#FFFFFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "night"
+   }
+  },
+  {
+   "id": "folder-for-each",
+   "name": "A Folder for Each",
+   "about": "The same pale blue folder for every app, with its sign cut into the corner.",
+   "tags": [
+    "folders",
+    "blue",
+    "flat",
+    "tidy",
+    "office"
+   ],
+   "colors": [
+    "#A9D2FF",
+    "#2E6FE0",
+    "#FFFFFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

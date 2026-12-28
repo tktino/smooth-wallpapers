@@ -297,12 +297,12 @@ One color, one large shape, and light that moves through the day.
 
 One place, one craft, and the light it was made for.
 
-| **Golden Fan** | **Leaded Hills** | **Reed Lake** | **Scrap Light** |
+| **Blocks and Thread** | **Golden Fan** | **Hilltop Watch** | **Leaded Hills** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/golden-fan/preview/tall.webp" width="200" alt="Golden Fan"> | <img src="wallpapers/leaded-hills/preview/tall.webp" width="200" alt="Leaded Hills"> | <img src="wallpapers/reed-lake/preview/tall.webp" width="200" alt="Reed Lake"> | <img src="wallpapers/scrap-light/preview/tall.webp" width="200" alt="Scrap Light"> |
-| Gold rays laid into lacquer. Green by day, black by night. | Hills and a lake in stained glass. By night the moon stands behind it. | An evening by the water, printed from wooden blocks. | A Korean wrapping cloth, sewn from what was left over, with the sun behind it. |
+| <img src="wallpapers/blocks-and-thread/preview/tall.webp" width="200" alt="Blocks and Thread"> | <img src="wallpapers/golden-fan/preview/tall.webp" width="200" alt="Golden Fan"> | <img src="wallpapers/hilltop-watch/preview/tall.webp" width="200" alt="Hilltop Watch"> | <img src="wallpapers/leaded-hills/preview/tall.webp" width="200" alt="Leaded Hills"> |
+| Painted wooden blocks stand like a small town, with one thread laid and sewn around them. | Gold rays laid into lacquer. Green by day, black by night. | A watchtower and a small house on green hills, painted with a thick dark line. | Hills and a lake in stained glass. By night the moon stands behind it. |
 
-[See all 6](gallery/made-by-hand.md)
+[See all 10](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Thirty-three sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Fifty-one sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -490,6 +490,78 @@ Thirty-three sets, 61 icons in each. Every app is a thing of its own, not a sign
 **Fruit Stand**: everything is something to eat, and still looks like its app: fruit, bread, cheese and chocolate.
 
 <img src="docs/icons/fruit-stand.webp" width="760" alt="61 things made of fruit, bread, cheese and chocolate">
+
+**Line and One Blue**: a heavy round line, and in every icon one part filled with blue.
+
+<img src="docs/icons/line-and-one-blue.webp" width="760" alt="61 thick line icons, each with one blue part">
+
+**Color Cards**: one very thick line on a loud card, sometimes too big for it.
+
+<img src="docs/icons/color-cards.webp" width="760" alt="61 icons of a thick line on cards in loud colors">
+
+**Lit Tiles**: deep colored tiles under one lamp, each sign glowing on its own.
+
+<img src="docs/icons/lit-tiles.webp" width="760" alt="61 raised signs that glow on deep colored tiles">
+
+**Adventure Bag**: treasures from a long journey, with a thick black line and a little crooked.
+
+<img src="docs/icons/adventure-bag.webp" width="760" alt="61 chunky treasures with a thick black outline">
+
+**Colored Shadow**: soft shapes in layers, and each one throws a shadow in its own color.
+
+<img src="docs/icons/colored-shadow.webp" width="760" alt="61 soft layered icons with colored shadows">
+
+**Night Tiles**: white signs that float above dark, slanted tiles and leave their light on them.
+
+<img src="docs/icons/night-tiles.webp" width="760" alt="61 white signs floating above dark slanted tiles">
+
+**Pastel Corner**: small boxes in cream, mint and rose, all seen from the same corner.
+
+<img src="docs/icons/pastel-corner.webp" width="760" alt="61 small pastel things seen from one corner">
+
+**Blocks and Thread**: two or three flat blocks, and one fine thread laid beside them.
+
+<img src="docs/icons/blocks-and-thread.webp" width="760" alt="61 icons of flat blocks and one fine line">
+
+**One Ribbon**: every app is one broad band that turns and folds over itself.
+
+<img src="docs/icons/one-ribbon.webp" width="760" alt="61 icons, each one folded ribbon">
+
+**Chubby**: one fat, soft shape in one cheerful color. The signs are holes.
+
+<img src="docs/icons/chubby.webp" width="760" alt="61 fat soft icons, each in one color">
+
+**Gray and Black**: gray is the thing, black is the part that does something.
+
+<img src="docs/icons/gray-and-black.webp" width="760" alt="61 solid icons in gray and black">
+
+**Small Planets**: every app is something from space, and something always circles or shines.
+
+<img src="docs/icons/small-planets.webp" width="760" alt="61 things from space in black and gray">
+
+**One Dot of Black**: calm, pale gray shapes with one small black thing, where you look first.
+
+<img src="docs/icons/one-dot-of-black.webp" width="760" alt="61 pale gray icons with one black detail each">
+
+**Little Movers**: every app is a small person who does it.
+
+<img src="docs/icons/little-movers.webp" width="760" alt="61 small line people in motion">
+
+**Street Party**: drums, horns, bunting and paper bits. Something is always playing or flying.
+
+<img src="docs/icons/street-party.webp" width="760" alt="61 festive icons with drums, bunting and paper bits">
+
+**Line with a Lamp**: fine, airy lines, and a few of the icons have the light on.
+
+<img src="docs/icons/line-with-a-lamp.webp" width="760" alt="61 fine line icons, some of them lit in violet">
+
+**Broken Line**: one line that opens once or twice, and your eye closes it.
+
+<img src="docs/icons/broken-line.webp" width="760" alt="61 line icons with small gaps">
+
+**A Folder for Each**: the same pale blue folder for every app, with its sign cut into the corner.
+
+<img src="docs/icons/folder-for-each.webp" width="760" alt="61 pale blue folders, each with its own sign">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

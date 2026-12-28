@@ -709,6 +709,49 @@ Blue Studio	Blaues Studio
 Glossy white and blue things, with a little black and one bright accent.	Glänzende Dinge in Weiß und Blau, mit etwas Schwarz und einem kräftigen Farbtupfer.
 Fruit Stand	Obststand
 Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.	Alles ist etwas zu essen: Obst, Brot, Käse und Schokolade, in der Form der App.
+Line and One Blue	Linie und ein Blau
+A heavy round line, and in every icon one part filled with blue.	Eine kräftige runde Linie, und in jedem Symbol ist ein Teil blau gefüllt.
+Color Cards	Farbkarten
+One very thick line on a loud card, sometimes too big for it.	Eine sehr dicke Linie auf einer knalligen Karte, manchmal zu groß für sie.
+Lit Tiles	Beleuchtete Kacheln
+Deep colored tiles under one lamp, each sign glowing on its own.	Tief gefärbte Kacheln unter einer Lampe, auf jeder leuchtet ihr Zeichen.
+Adventure Bag	Abenteuertasche
+Treasures from a long journey, with a thick black line and a little crooked.	Schätze von einer langen Reise, mit dicker schwarzer Linie und ein wenig schief.
+Colored Shadow	Farbige Schatten
+Soft shapes in layers, and each one throws a shadow in its own color.	Weiche Formen in Schichten, und jede wirft einen Schatten in ihrer eigenen Farbe.
+Night Tiles	Nachtkacheln
+White signs that float above dark, slanted tiles and leave their light on them.	Weiße Zeichen schweben über dunklen, schrägen Kacheln und lassen ihr Licht darauf.
+Pastel Corner	Pastellecke
+Small boxes in cream, mint and rose, all seen from the same corner.	Kleine Kästen in Creme, Mint und Rosa, alle von derselben Ecke gesehen.
+Blocks and Thread	Klötze und Faden
+Two or three flat blocks, and one fine thread laid beside them.	Zwei oder drei flache Klötze, und daneben ein feiner Faden.
+One Ribbon	Ein Band
+Every app is one broad band that turns and folds over itself.	Jede App ist ein breites Band, das sich wendet und über sich selbst faltet.
+Chubby	Pummelig
+One fat, soft shape in one cheerful color. The signs are holes.	Eine dicke, weiche Form in einer fröhlichen Farbe. Die Zeichen sind Löcher.
+Gray and Black	Grau und Schwarz
+Gray is the thing, black is the part that does something.	Grau ist das Ding, Schwarz ist der Teil, der etwas tut.
+Small Planets	Kleine Planeten
+Every app is something from space, and something always circles or shines.	Jede App ist etwas aus dem Weltraum, und immer kreist oder leuchtet etwas.
+One Dot of Black	Ein schwarzer Punkt
+Calm, pale gray shapes with one small black thing, where you look first.	Ruhige, hellgraue Formen mit einem kleinen schwarzen Ding, auf das man zuerst schaut.
+Little Movers	Kleine Macher
+Every app is a small person who does it.	Jede App ist ein kleiner Mensch, der es tut.
+Street Party	Straßenfest
+Drums, horns, bunting and paper bits. Something is always playing or flying.	Trommeln, Hörner, Wimpel und Papierschnipsel. Immer spielt oder fliegt etwas.
+Line with a Lamp	Linie mit Lampe
+Fine, airy lines, and a few of the icons have the light on.	Feine, luftige Linien, und bei einigen Symbolen brennt Licht.
+Broken Line	Offene Linie
+One line that opens once or twice, and your eye closes it.	Eine Linie, die sich ein- oder zweimal öffnet, und dein Auge schließt sie.
+A Folder for Each	Jedem seine Mappe
+The same pale blue folder for every app, with its sign cut into the corner.	Dieselbe hellblaue Mappe für jede App, mit ihrem Zeichen in der Ecke.
+Hilltop Watch	Wacht auf dem Hügel
+A watchtower and a small house on green hills, painted with a thick dark line.	Ein Wachturm und ein kleines Haus auf grünen Hügeln, mit dicker dunkler Linie gemalt.
+Satin Dusk	Satin am Abend
+Sheets of satin paper before a low sun, each with a soft shadow of its own color.	Bögen aus Satinpapier vor einer tiefen Sonne, jeder mit einem weichen Schatten in seiner Farbe.
+Pastel Street	Pastellstraße
+A street corner on a stone quay, with small houses, awnings and plants, and still water.	Eine Straßenecke an einem steinernen Kai, mit kleinen Häusern, Markisen, Pflanzen und stillem Wasser.
+Painted wooden blocks stand like a small town, with one thread laid and sewn around them.	Bemalte Holzklötze stehen wie eine kleine Stadt, und ein Faden läuft und näht sich um sie herum.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1424,6 +1467,49 @@ Blue Studio	Studio bleu
 Glossy white and blue things, with a little black and one bright accent.	Des objets brillants, blancs et bleus, avec un peu de noir et une touche de couleur vive.
 Fruit Stand	Étal de fruits
 Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.	Tout se mange : fruits, pain, fromage et chocolat, à la forme de l’app.
+Line and One Blue	Trait et un bleu
+A heavy round line, and in every icon one part filled with blue.	Un trait épais et rond, et dans chaque icône une partie remplie de bleu.
+Color Cards	Cartes de couleur
+One very thick line on a loud card, sometimes too big for it.	Un trait très épais sur une carte vive, parfois trop grand pour elle.
+Lit Tiles	Carreaux éclairés
+Deep colored tiles under one lamp, each sign glowing on its own.	Des carreaux aux couleurs profondes sous une lampe, chacun avec un signe qui luit.
+Adventure Bag	Sac d’aventure
+Treasures from a long journey, with a thick black line and a little crooked.	Les trésors d’un long voyage, cernés d’un épais trait noir et un peu de travers.
+Colored Shadow	Ombres colorées
+Soft shapes in layers, and each one throws a shadow in its own color.	Des formes douces superposées, chacune avec une ombre de sa propre couleur.
+Night Tiles	Carreaux de nuit
+White signs that float above dark, slanted tiles and leave their light on them.	Des signes blancs flottent au-dessus de carreaux sombres et inclinés et y laissent leur lumière.
+Pastel Corner	Coin pastel
+Small boxes in cream, mint and rose, all seen from the same corner.	De petites boîtes crème, menthe et rose, toutes vues du même coin.
+Blocks and Thread	Blocs et fil
+Two or three flat blocks, and one fine thread laid beside them.	Deux ou trois blocs plats, et un fil fin posé à côté.
+One Ribbon	Un seul ruban
+Every app is one broad band that turns and folds over itself.	Chaque appli est un large ruban qui tourne et se replie sur lui-même.
+Chubby	Tout rond
+One fat, soft shape in one cheerful color. The signs are holes.	Une forme dodue et douce, d’une seule couleur gaie. Les signes sont des trous.
+Gray and Black	Gris et noir
+Gray is the thing, black is the part that does something.	Le gris est l’objet, le noir est la partie qui agit.
+Small Planets	Petites planètes
+Every app is something from space, and something always circles or shines.	Chaque appli vient de l’espace, et il y a toujours quelque chose qui tourne ou qui brille.
+One Dot of Black	Un point de noir
+Calm, pale gray shapes with one small black thing, where you look first.	Des formes calmes, gris pâle, avec une petite chose noire que l’on voit d’abord.
+Little Movers	Petits remuants
+Every app is a small person who does it.	Chaque appli est un petit personnage en pleine action.
+Street Party	Fête de rue
+Drums, horns, bunting and paper bits. Something is always playing or flying.	Tambours, cuivres, fanions et confettis. Il y a toujours quelque chose qui joue ou qui vole.
+Line with a Lamp	Trait et lampe
+Fine, airy lines, and a few of the icons have the light on.	Des traits fins et aérés, et quelques icônes ont la lumière allumée.
+Broken Line	Trait ouvert
+One line that opens once or twice, and your eye closes it.	Un trait qui s’ouvre une ou deux fois, et l’œil le referme.
+A Folder for Each	À chacun son dossier
+The same pale blue folder for every app, with its sign cut into the corner.	Le même dossier bleu pâle pour chaque appli, avec son signe découpé dans le coin.
+Hilltop Watch	Vigie sur la colline
+A watchtower and a small house on green hills, painted with a thick dark line.	Une tour de guet et une petite maison sur des collines vertes, peintes d’un épais trait sombre.
+Satin Dusk	Crépuscule satiné
+Sheets of satin paper before a low sun, each with a soft shadow of its own color.	Des feuilles de papier satiné devant un soleil bas, chacune avec une ombre douce de sa couleur.
+Pastel Street	Rue pastel
+A street corner on a stone quay, with small houses, awnings and plants, and still water.	Un coin de rue sur un quai de pierre, avec de petites maisons, des stores, des plantes et une eau calme.
+Painted wooden blocks stand like a small town, with one thread laid and sewn around them.	Des blocs de bois peints, dressés comme une petite ville, avec un fil posé et cousu autour d’eux.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2146,6 +2232,49 @@ Blue Studio	Estudio azul
 Glossy white and blue things, with a little black and one bright accent.	Cosas brillantes en blanco y azul, con un poco de negro y un toque de color vivo.
 Fruit Stand	Puesto de frutas
 Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.	Todo se come: fruta, pan, queso y chocolate, con la forma de la app.
+Line and One Blue	Línea y un azul
+A heavy round line, and in every icon one part filled with blue.	Una línea gruesa y redonda, y en cada icono una parte rellena de azul.
+Color Cards	Tarjetas de color
+One very thick line on a loud card, sometimes too big for it.	Una línea muy gruesa sobre una tarjeta viva, a veces demasiado grande para ella.
+Lit Tiles	Azulejos iluminados
+Deep colored tiles under one lamp, each sign glowing on its own.	Azulejos de color intenso bajo una lámpara, cada uno con su signo que brilla.
+Adventure Bag	Bolsa de aventuras
+Treasures from a long journey, with a thick black line and a little crooked.	Tesoros de un largo viaje, con una gruesa línea negra y un poco torcidos.
+Colored Shadow	Sombras de color
+Soft shapes in layers, and each one throws a shadow in its own color.	Formas suaves en capas, y cada una proyecta una sombra de su propio color.
+Night Tiles	Azulejos de noche
+White signs that float above dark, slanted tiles and leave their light on them.	Signos blancos que flotan sobre azulejos oscuros e inclinados y dejan en ellos su luz.
+Pastel Corner	Rincón pastel
+Small boxes in cream, mint and rose, all seen from the same corner.	Cajitas en crema, menta y rosa, todas vistas desde la misma esquina.
+Blocks and Thread	Bloques e hilo
+Two or three flat blocks, and one fine thread laid beside them.	Dos o tres bloques planos, y un hilo fino puesto a su lado.
+One Ribbon	Una sola cinta
+Every app is one broad band that turns and folds over itself.	Cada app es una cinta ancha que gira y se pliega sobre sí misma.
+Chubby	Regordete
+One fat, soft shape in one cheerful color. The signs are holes.	Una forma gordita y suave de un solo color alegre. Los signos son huecos.
+Gray and Black	Gris y negro
+Gray is the thing, black is the part that does something.	El gris es la cosa, el negro es la parte que hace algo.
+Small Planets	Planetas pequeños
+Every app is something from space, and something always circles or shines.	Cada app es algo del espacio, y siempre hay algo que gira o brilla.
+One Dot of Black	Un punto negro
+Calm, pale gray shapes with one small black thing, where you look first.	Formas tranquilas en gris claro con una pequeña cosa negra, que es lo primero que se ve.
+Little Movers	Pequeños en marcha
+Every app is a small person who does it.	Cada app es una personita que lo hace.
+Street Party	Fiesta en la calle
+Drums, horns, bunting and paper bits. Something is always playing or flying.	Tambores, trompetas, banderines y papelitos. Siempre hay algo que suena o vuela.
+Line with a Lamp	Línea con lámpara
+Fine, airy lines, and a few of the icons have the light on.	Líneas finas y ligeras, y algunos iconos tienen la luz encendida.
+Broken Line	Línea abierta
+One line that opens once or twice, and your eye closes it.	Una línea que se abre una o dos veces, y tu ojo la cierra.
+A Folder for Each	Una carpeta para cada una
+The same pale blue folder for every app, with its sign cut into the corner.	La misma carpeta azul claro para cada app, con su signo recortado en la esquina.
+Hilltop Watch	Vigía en la colina
+A watchtower and a small house on green hills, painted with a thick dark line.	Una torre de vigía y una casita sobre colinas verdes, pintadas con una gruesa línea oscura.
+Satin Dusk	Ocaso de satén
+Sheets of satin paper before a low sun, each with a soft shadow of its own color.	Hojas de papel satinado ante un sol bajo, cada una con una sombra suave de su propio color.
+Pastel Street	Calle pastel
+A street corner on a stone quay, with small houses, awnings and plants, and still water.	Una esquina en un muelle de piedra, con casitas, toldos, plantas y agua en calma.
+Painted wooden blocks stand like a small town, with one thread laid and sewn around them.	Bloques de madera pintados como un pueblecito, con un hilo tendido y cosido a su alrededor.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2885,6 +3014,49 @@ Blue Studio	ブルースタジオ
 Glossy white and blue things, with a little black and one bright accent.	つやのある白と青の品々。黒を少し、鮮やかな色をひとつ添えて。
 Fruit Stand	くだもの屋台
 Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.	ぜんぶ食べもの。果物、パン、チーズ、チョコレートがアプリの形になりました。
+Line and One Blue	線とひとつの青
+A heavy round line, and in every icon one part filled with blue.	太く丸い線。どのアイコンにもひとつだけ青い部分があります。
+Color Cards	カラーカード
+One very thick line on a loud card, sometimes too big for it.	鮮やかなカードにとても太い線。ときどきカードからはみ出します。
+Lit Tiles	灯りのタイル
+Deep colored tiles under one lamp, each sign glowing on its own.	ひとつのランプに照らされた深い色のタイル。それぞれの印が光ります。
+Adventure Bag	冒険のかばん
+Treasures from a long journey, with a thick black line and a little crooked.	長い旅の宝物。太い黒い線で、少しゆがんでいます。
+Colored Shadow	色つきの影
+Soft shapes in layers, and each one throws a shadow in its own color.	やわらかな形の重なり。それぞれが自分の色の影を落とします。
+Night Tiles	夜のタイル
+White signs that float above dark, slanted tiles and leave their light on them.	傾いた暗いタイルの上に白い印が浮かび、光を落とします。
+Pastel Corner	パステルの角
+Small boxes in cream, mint and rose, all seen from the same corner.	クリーム、ミント、ローズの小さな箱。みんな同じ角から見ています。
+Blocks and Thread	積み木と糸
+Two or three flat blocks, and one fine thread laid beside them.	二つか三つの平らな積み木と、そばに置かれた一本の細い糸。
+One Ribbon	一本のリボン
+Every app is one broad band that turns and folds over itself.	どのアプリも一本の幅広いリボン。曲がり、自分に重なります。
+Chubby	ぽっちゃり
+One fat, soft shape in one cheerful color. The signs are holes.	ふっくらやわらかな形を、明るい一色で。印は穴になっています。
+Gray and Black	グレーと黒
+Gray is the thing, black is the part that does something.	グレーは物、黒は動く部分です。
+Small Planets	小さな惑星
+Every app is something from space, and something always circles or shines.	どのアプリも宇宙のもの。いつも何かが回り、光っています。
+One Dot of Black	黒ひとつ
+Calm, pale gray shapes with one small black thing, where you look first.	静かな薄いグレーの形に、最初に目が行く小さな黒がひとつ。
+Little Movers	小さな働き者
+Every app is a small person who does it.	どのアプリも、それをしている小さな人です。
+Street Party	通りのお祭り
+Drums, horns, bunting and paper bits. Something is always playing or flying.	太鼓、ラッパ、旗飾りに紙ふぶき。いつも何かが鳴り、舞っています。
+Line with a Lamp	灯りのともる線
+Fine, airy lines, and a few of the icons have the light on.	細く軽やかな線。いくつかのアイコンには灯りがともっています。
+Broken Line	途切れた線
+One line that opens once or twice, and your eye closes it.	一、二か所だけ途切れた線。目がそれをつなぎます。
+A Folder for Each	それぞれのフォルダー
+The same pale blue folder for every app, with its sign cut into the corner.	どのアプリも同じ水色のフォルダー。角に印が切り抜かれています。
+Hilltop Watch	丘の見張り塔
+A watchtower and a small house on green hills, painted with a thick dark line.	緑の丘に立つ見張り塔と小さな家。太く暗い線で描きました。
+Satin Dusk	サテンの夕暮れ
+Sheets of satin paper before a low sun, each with a soft shadow of its own color.	低い太陽の前に重なるサテン紙。それぞれが自分の色のやわらかな影を落とします。
+Pastel Street	パステルの通り
+A street corner on a stone quay, with small houses, awnings and plants, and still water.	石の岸辺の街角。小さな家と日よけ、植物、そして静かな水。
+Painted wooden blocks stand like a small town, with one thread laid and sewn around them.	小さな町のように並ぶ色塗りの積み木。そのまわりを一本の糸が縫うように巡ります。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3624,3 +3796,46 @@ Blue Studio	블루 스튜디오
 Glossy white and blue things, with a little black and one bright accent.	윤기 나는 흰색과 파란색 소품. 검정을 조금, 선명한 색을 하나 더했습니다.
 Fruit Stand	과일 가게
 Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.	모두 먹을거리입니다. 과일, 빵, 치즈, 초콜릿이 앱 모양이 되었습니다.
+Line and One Blue	선과 파랑 하나
+A heavy round line, and in every icon one part filled with blue.	굵고 둥근 선. 아이콘마다 한 부분만 파랗게 채웠습니다.
+Color Cards	컬러 카드
+One very thick line on a loud card, sometimes too big for it.	선명한 카드 위의 아주 굵은 선. 때로는 카드보다 큽니다.
+Lit Tiles	불 켜진 타일
+Deep colored tiles under one lamp, each sign glowing on its own.	등불 하나 아래 짙은 색 타일. 타일마다 기호가 빛납니다.
+Adventure Bag	모험 가방
+Treasures from a long journey, with a thick black line and a little crooked.	긴 여행에서 가져온 보물. 굵은 검은 선에 조금 삐뚤빼뚤합니다.
+Colored Shadow	색깔 그림자
+Soft shapes in layers, and each one throws a shadow in its own color.	겹겹이 쌓인 부드러운 모양. 저마다 자기 색의 그림자를 드리웁니다.
+Night Tiles	밤의 타일
+White signs that float above dark, slanted tiles and leave their light on them.	기울어진 어두운 타일 위에 흰 기호가 떠서 빛을 남깁니다.
+Pastel Corner	파스텔 모퉁이
+Small boxes in cream, mint and rose, all seen from the same corner.	크림, 민트, 장미색 작은 상자들. 모두 같은 모퉁이에서 본 모습입니다.
+Blocks and Thread	블록과 실
+Two or three flat blocks, and one fine thread laid beside them.	납작한 블록 두세 개, 그리고 그 곁에 놓인 가는 실 한 가닥.
+One Ribbon	리본 하나
+Every app is one broad band that turns and folds over itself.	앱마다 넓은 띠 하나. 돌고 접혀 스스로 겹칩니다.
+Chubby	통통이
+One fat, soft shape in one cheerful color. The signs are holes.	통통하고 부드러운 모양 하나에 밝은 색 하나. 기호는 구멍입니다.
+Gray and Black	회색과 검정
+Gray is the thing, black is the part that does something.	회색은 물건, 검정은 일을 하는 부분입니다.
+Small Planets	작은 행성
+Every app is something from space, and something always circles or shines.	앱마다 우주에서 온 것. 늘 무언가가 돌거나 빛납니다.
+One Dot of Black	검은 점 하나
+Calm, pale gray shapes with one small black thing, where you look first.	차분한 연회색 모양에 가장 먼저 눈이 가는 작은 검정 하나.
+Little Movers	움직이는 꼬마들
+Every app is a small person who does it.	앱마다 그 일을 하는 작은 사람입니다.
+Street Party	거리 축제
+Drums, horns, bunting and paper bits. Something is always playing or flying.	북과 나팔, 깃발 장식과 종이 조각. 늘 무언가가 울리거나 날립니다.
+Line with a Lamp	불 켜진 선
+Fine, airy lines, and a few of the icons have the light on.	가늘고 시원한 선. 몇몇 아이콘에는 불이 켜져 있습니다.
+Broken Line	끊어진 선
+One line that opens once or twice, and your eye closes it.	한두 번 끊어진 선. 나머지는 눈이 이어 줍니다.
+A Folder for Each	저마다의 폴더
+The same pale blue folder for every app, with its sign cut into the corner.	앱마다 똑같은 하늘색 폴더. 모서리에 기호를 오려 냈습니다.
+Hilltop Watch	언덕 위 망루
+A watchtower and a small house on green hills, painted with a thick dark line.	푸른 언덕 위의 망루와 작은 집. 굵고 어두운 선으로 그렸습니다.
+Satin Dusk	새틴 노을
+Sheets of satin paper before a low sun, each with a soft shadow of its own color.	낮은 해 앞에 겹친 새틴 종이. 저마다 자기 색의 부드러운 그림자를 드리웁니다.
+Pastel Street	파스텔 거리
+A street corner on a stone quay, with small houses, awnings and plants, and still water.	돌로 쌓은 물가의 길모퉁이. 작은 집과 차양, 화초, 그리고 잔잔한 물.
+Painted wooden blocks stand like a small town, with one thread laid and sewn around them.	작은 마을처럼 서 있는 색칠한 나무 블록. 그 둘레를 실 한 가닥이 꿰매듯 돕니다.
