@@ -39,7 +39,7 @@ Every set has all of them: phone, messages, mail, camera, photos, maps, calendar
 
 `icons/<set>/<job>.webp` is 432 by 432 on a clear ground. The edge is in the picture and works on every wallpaper. Cut Paper brings its own tile: do not cut it again.
 
-Toy Shelf, Pastel Shelf and Glass Shelf have no edge in the picture. Their `day` and `night` carry a `halo` instead: `width` in units of 108 and how `solid` it is, 0 to 1. The launcher lays it under the picture, light on a dark ground and dark on any other. The soft shadow in the picture is thinner than the thing and gets none. Without the halo many of these icons are hard to see.
+Toy Shelf, Pastel Shelf and Glass Shelf have no edge in the picture. Their `day` and `night` carry a `halo` instead: `width` in units of 108 and how `solid` it is, 0 to 1. The launcher lays it under the picture, light on a dark ground and dark on any other. The soft shadow in the picture is thinner than the thing and gets none. Where the thing itself is, the halo is left out, so glass stays clear. Without the halo many of these icons are hard to see.
 
 ## What the check asks for
 

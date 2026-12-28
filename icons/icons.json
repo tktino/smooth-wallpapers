@@ -3017,13 +3017,13 @@
    "preview": {
     "day": {
      "path": "icons/toy-shelf/preview/day.webp",
-     "bytes": 27100,
-     "sha256": "04aa8070f20c18c793a7636af55f3627647cff4ba0f825c8b7746be9ce2560c8"
+     "bytes": 27276,
+     "sha256": "c7ab167a9aba508ce087865d8dd1a408bca3549e90b8f00a28853826594cf99e"
     },
     "night": {
      "path": "icons/toy-shelf/preview/night.webp",
-     "bytes": 26698,
-     "sha256": "4d682086fcc6b8c09f598ab4ffac44c4cba29ee28ad2d4b754a0ee9187b67687"
+     "bytes": 26810,
+     "sha256": "6c58b862b3f2ea29f0370fb453c03b354c7f388df1f7f7bc3bce9bf860f64dfb"
     }
    },
    "files": {
@@ -3498,13 +3498,13 @@
    "preview": {
     "day": {
      "path": "icons/pastel-shelf/preview/day.webp",
-     "bytes": 21626,
-     "sha256": "07e4d682a86fed4406243ecab012428f26f61c3994ad666a41210752f9e62dd9"
+     "bytes": 21870,
+     "sha256": "79c3875b70b40d53dd03311f4213900d9d36f391f9d3eb04d381a0e3b8a37721"
     },
     "night": {
      "path": "icons/pastel-shelf/preview/night.webp",
-     "bytes": 20710,
-     "sha256": "d3943a827dc1c5fe43cc253994ebe470387d3e9b118955c3f8647ae28d373736"
+     "bytes": 20984,
+     "sha256": "70d578a009ec69935e66af02de0d1655d6673c4027bb77fd69e8fccce813552a"
     }
    },
    "files": {
@@ -3978,13 +3978,13 @@
    "preview": {
     "day": {
      "path": "icons/glass-shelf/preview/day.webp",
-     "bytes": 27568,
-     "sha256": "9d535f9f7959123666cf2a51be63aea48e981bea39e4dfdd7b291e4e3b4bb5c1"
+     "bytes": 27774,
+     "sha256": "d2164c85eaaac4490042868202149891769981e23b777173bc3725dbf4d36065"
     },
     "night": {
      "path": "icons/glass-shelf/preview/night.webp",
-     "bytes": 27306,
-     "sha256": "53dc1fecf404acdb8cb47623d39c8cac2ca12c4fd4310aba30f7ce65a73d94ce"
+     "bytes": 27792,
+     "sha256": "0f99d73c8ec535985d0fed4c265366e333f645b34727224a7204fba5efc9bc8b"
     }
    },
    "files": {
