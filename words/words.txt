@@ -658,6 +658,11 @@ Sticker	Aufkleber
 Cut out with a white border, a little crooked, and many of them smile.	Mit weißem Rand ausgeschnitten, ein wenig schief, und viele lächeln.
 Gradient	Farbverlauf
 Two or three large soft shapes that shine through each other.	Zwei oder drei große weiche Formen, die durcheinander hindurchscheinen.
+Flat	Flach
+Frosted Glass	Milchglas
+Bent tubes of light on dark glass, each in two or three colors.	Gebogene Leuchtröhren auf dunklem Glas, jede Figur in zwei oder drei Farben.
+Cut from plain color and folded once down the middle.	Aus reiner Farbe geschnitten und einmal in der Mitte gefaltet.
+A frosted pane in the shape of the app, with something bright behind it.	Eine Scheibe aus Milchglas in der Form der App, dahinter etwas Leuchtendes.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1321,6 +1326,12 @@ Sticker	Autocollants
 Cut out with a white border, a little crooked, and many of them smile.	Découpés avec un bord blanc, un peu de travers, et beaucoup sourient.
 Gradient	Dégradé
 Two or three large soft shapes that shine through each other.	Deux ou trois grandes formes douces qui transparaissent l’une dans l’autre.
+Neon	Néon
+Flat	À plat
+Frosted Glass	Verre dépoli
+Bent tubes of light on dark glass, each in two or three colors.	Des tubes de lumière courbés sur du verre sombre, chacun en deux ou trois couleurs.
+Cut from plain color and folded once down the middle.	Découpés dans des couleurs unies et pliés une fois au milieu.
+A frosted pane in the shape of the app, with something bright behind it.	Une vitre dépolie à la forme de l’app, avec quelque chose de vif derrière.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -1990,6 +2001,12 @@ Sticker	Pegatinas
 Cut out with a white border, a little crooked, and many of them smile.	Recortadas con un borde blanco, un poco torcidas, y muchas sonríen.
 Gradient	Degradado
 Two or three large soft shapes that shine through each other.	Dos o tres formas grandes y suaves que se transparentan entre sí.
+Neon	Neón
+Flat	Plano
+Frosted Glass	Vidrio esmerilado
+Bent tubes of light on dark glass, each in two or three colors.	Tubos de luz doblados sobre vidrio oscuro, cada uno en dos o tres colores.
+Cut from plain color and folded once down the middle.	Recortados en colores lisos y doblados una vez por la mitad.
+A frosted pane in the shape of the app, with something bright behind it.	Un cristal esmerilado con la forma de la app y algo vivo detrás.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2676,6 +2693,12 @@ Sticker	ステッカー
 Cut out with a white border, a little crooked, and many of them smile.	白いふちで切り抜いて、少しだけ斜め。にっこり笑っているものもたくさん。
 Gradient	グラデーション
 Two or three large soft shapes that shine through each other.	大きくやわらかな形が二つ三つ、重なって透けて見えます。
+Neon	ネオン
+Flat	フラット
+Frosted Glass	すりガラス
+Bent tubes of light on dark glass, each in two or three colors.	暗いガラスの上に曲げた光の管。どれも2色か3色です。
+Cut from plain color and folded once down the middle.	無地の色から切り出し、まん中で一度だけ折りました。
+A frosted pane in the shape of the app, with something bright behind it.	アプリの形をしたすりガラス。その後ろに明るい色がのぞきます。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3362,3 +3385,9 @@ Sticker	스티커
 Cut out with a white border, a little crooked, and many of them smile.	흰 테두리로 오려 살짝 비뚤게 붙인 스티커. 웃는 얼굴도 많아요.
 Gradient	그라데이션
 Two or three large soft shapes that shine through each other.	크고 부드러운 모양 두세 개가 서로 비쳐 보여요.
+Neon	네온
+Flat	플랫
+Frosted Glass	젖빛 유리
+Bent tubes of light on dark glass, each in two or three colors.	어두운 유리 위에 구부린 빛의 관, 저마다 두세 가지 색이에요.
+Cut from plain color and folded once down the middle.	단색을 오려 가운데를 한 번 접었어요.
+A frosted pane in the shape of the app, with something bright behind it.	앱 모양의 젖빛 유리 뒤로 밝은 것이 비쳐요.
