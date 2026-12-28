@@ -1,0 +1,65 @@
+{
+  "id": "plum-theater",
+  "name": "Plum Theater",
+  "kind": "room",
+  "about": "Heavy curtains, low light, first row.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "wallpaper": "plum-theater",
+  "icons": "glass-shelf",
+  "shape": "Circle",
+  "font": "Lora",
+  "corner": 30,
+  "ready": false,
+  "day": {
+    "ink": "#4A1038",
+    "panel": "#FAEBF3",
+    "accent": "#A81C56",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp",
+      "day/plate-4.webp",
+      "day/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFF0F4",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 90,
+      "inset": 17
+    }
+  },
+  "night": {
+    "ink": "#FFEAF3",
+    "panel": "#3A1030",
+    "accent": "#FFB46E",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp",
+      "night/plate-4.webp",
+      "night/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFE9DC",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 90,
+      "inset": 17
+    }
+  }
+}
