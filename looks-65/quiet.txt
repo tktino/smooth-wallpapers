@@ -1,0 +1,22 @@
+20 first looks from themes-65 at 0069c04, day and night, few samples. Hard edges behind the two icon rows, in percent (tools/quiet.py):
+
+bubblegum-organ      day   0.0   0.0   night   0.0   0.0   calm
+cactus-court         day   0.0   0.0   night   0.0   0.0   calm
+copper-moon          day   0.3   0.3   night   0.0   0.0   calm
+coral-ring           day   0.5   0.9   night   0.1   0.7   calm
+gold-leaf            day   5.6   4.4   night   0.6   0.0   calm
+green-onyx           day   0.6   1.7   night   1.0   1.3   calm
+ink-pool             day   2.8  47.7   night   1.5   2.6   TOO BUSY
+lemon-dome           day   0.6   0.0   night   0.3   0.0   calm
+low-sun              day   2.8   2.1   night   1.4   0.0   calm
+oak-wave             day   0.0   0.0   night   0.0   0.0   calm
+papaya-wave          day   0.0   0.0   night   0.0   0.0   calm
+pewter-pears         day   0.0   1.3   night   1.7   0.0   calm
+saffron-tent         day   3.0   0.0   night   1.9   0.0   calm
+salt-rock            day   3.2   0.1   night   1.5   0.0   calm
+smoke-pipes          day   2.3   0.1   night   0.6   0.0   calm
+teal-tunnel          day   2.0   0.6   night   0.3   0.0   calm
+tomato-stair         day   0.7   1.8   night   1.1   2.2   calm
+ultraviolet-hall     day  14.7  24.2   night   4.5  33.7   TOO BUSY
+walnut-discs         day   0.3   0.0   night   0.3   0.0   calm
+white-courtyard      day   2.1   0.0   night   2.2   0.0   calm
