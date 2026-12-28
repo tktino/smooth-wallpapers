@@ -698,6 +698,8 @@ Reed Lake	See im Schilf
 An evening by the water, printed from wooden blocks.	Ein Abend am Wasser, von Holzstöcken gedruckt.
 Golden Fan	Goldener Fächer
 Gold rays laid into lacquer. Green by day, black by night.	Goldene Strahlen in Lack gelegt. Tags Grün, nachts Schwarz.
+Soft Glow	Sanftes Leuchten
+Small painted things with round edges, warm light shining through where they are thin.	Kleine bemalte Dinge mit runden Kanten, durch die warmes Licht scheint, wo sie dünn sind.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1402,6 +1404,8 @@ Reed Lake	Le lac aux roseaux
 An evening by the water, printed from wooden blocks.	Un soir au bord de l’eau, imprimé avec des planches de bois.
 Golden Fan	Éventail d’or
 Gold rays laid into lacquer. Green by day, black by night.	Des rayons d’or posés dans la laque. Verte le jour, noire la nuit.
+Soft Glow	Douce lueur
+Small painted things with round edges, warm light shining through where they are thin.	De petits objets peints aux bords ronds, où une lumière chaude passe là où ils sont fins.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2113,6 +2117,8 @@ Reed Lake	Lago de juncos
 An evening by the water, printed from wooden blocks.	Un atardecer junto al agua, impreso con planchas de madera.
 Golden Fan	Abanico de oro
 Gold rays laid into lacquer. Green by day, black by night.	Rayos de oro sobre laca. Verde de día, negra de noche.
+Soft Glow	Brillo suave
+Small painted things with round edges, warm light shining through where they are thin.	Pequeñas cosas pintadas de bordes redondos, con luz cálida que pasa donde son finas.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2841,6 +2847,8 @@ Reed Lake	葦の湖
 An evening by the water, printed from wooden blocks.	水辺の夕べを、木の版で刷りました。
 Golden Fan	金の扇
 Gold rays laid into lacquer. Green by day, black by night.	漆にはめた金の光線。昼は緑、夜は黒。
+Soft Glow	やわらかな光
+Small painted things with round edges, warm light shining through where they are thin.	角の丸い小さな彩色の品。薄いところから暖かな光が透けます。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3569,3 +3577,5 @@ Reed Lake	갈대 호수
 An evening by the water, printed from wooden blocks.	물가의 저녁을 나무판으로 찍었습니다.
 Golden Fan	금빛 부채
 Gold rays laid into lacquer. Green by day, black by night.	옻칠에 새긴 금빛 햇살. 낮에는 초록, 밤에는 검정.
+Soft Glow	은은한 빛
+Small painted things with round edges, warm light shining through where they are thin.	모서리가 둥근 작은 채색 소품. 얇은 곳으로 따뜻한 빛이 비칩니다.

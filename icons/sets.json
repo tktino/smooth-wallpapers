@@ -947,6 +947,42 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "soft-glow",
+   "name": "Soft Glow",
+   "about": "Small painted things with round edges, warm light shining through where they are thin.",
+   "tags": [
+    "3d",
+    "warm",
+    "round",
+    "colorful",
+    "light and shadow"
+   ],
+   "colors": [
+    "#F0543F",
+    "#F5BE3A",
+    "#2FA596",
+    "#4B8FE0",
+    "#F3E6CB"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

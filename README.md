@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Thirty sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Thirty-one sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -478,6 +478,10 @@ Thirty sets, 61 icons in each. Every app is a thing of its own, not a sign on a 
 **Gold and Black Twenties**: black lacquer and gold rays, as the 1920s loved them.
 
 <img src="docs/icons/gold-and-black.webp" width="760" alt="61 icons, black lacquer with gold rims and rays">
+
+**Soft Glow**: small painted things with round edges, warm light shining through where they are thin.
+
+<img src="docs/icons/soft-glow.webp" width="760" alt="61 small painted things with round, glowing edges">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 
