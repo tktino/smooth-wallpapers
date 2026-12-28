@@ -198,12 +198,16 @@
   },
   {
    "name": "1.58",
-   "title": "Notifications and large letters",
+   "title": "Remove a theme, and quieter alerts",
    "state": "next",
    "items": [
     {
      "t": "Fix: a weather alert you dismissed stays away",
      "s": "now"
+    },
+    {
+     "t": "Remove any theme with one tap, also the one you are wearing",
+     "s": "next"
     },
     {
      "t": "Fixes for the largest letters",
@@ -241,6 +245,18 @@
    "title": "On the list, no date",
    "state": "later",
    "items": [
+    {
+     "t": "120 icon types (19 out)",
+     "s": "now"
+    },
+    {
+     "t": "200 themes, each with its own wallpaper and icons (17 out)",
+     "s": "now"
+    },
+    {
+     "t": "500 wallpapers (280 out)",
+     "s": "now"
+    },
     {
      "t": "Dozens of new types of icons, 60 in all: line, sticker, pixel, neon, clay, linocut and many more",
      "s": "now"
