@@ -283,6 +283,14 @@
    "state": "now",
    "items": [
     {
+     "t": "Find and mend a crash right after unlocking a foldable",
+     "s": "now"
+    },
+    {
+     "t": "A weather alert that was dismissed stays away",
+     "s": "now"
+    },
+    {
      "t": "A sheet slides up from the bottom, and the search field stays where it is",
      "s": "now"
     }
