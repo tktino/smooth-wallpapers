@@ -298,6 +298,11 @@
    "state": "later",
    "items": [
     {
+     "t": "Proof with twenty photos: 14 good, 15 wanted. Three faults are being mended",
+     "s": "now",
+     "who": "nvidia"
+    },
+    {
      "t": "Pick a photo, and wallpaper, icons, dock and clock match it in seconds",
      "s": "next"
     },
@@ -357,16 +362,12 @@
    ]
   },
   {
-   "name": "Later",
-   "title": "On the list, no date",
-   "state": "later",
+   "name": "Themes",
+   "title": "All the time, beside the features",
+   "state": "now",
    "items": [
     {
      "t": "120 icon types (33 out)",
-     "s": "now"
-    },
-    {
-     "t": "22 new icon types in the making, five workers at once",
      "s": "now"
     },
     {
@@ -378,16 +379,40 @@
      "s": "now"
     },
     {
-     "t": "Dozens of new types of icons, 60 in all: line, sticker, pixel, neon, clay, linocut and many more",
-     "s": "now"
+     "t": "Wallpapers of glass and light",
+     "s": "now",
+     "who": "nvidia"
     },
     {
-     "t": "Icons that move when you touch them",
+     "t": "More icon families, each drawn in its own way",
      "s": "next"
     },
     {
-     "t": "65 more themes, 26 of them designed",
-     "s": "now"
+     "t": "More cozy and adventurous worlds",
+     "s": "next"
+    },
+    {
+     "t": "Seven more weather looks",
+     "s": "next"
+    },
+    {
+     "t": "Themes for the 18 newest icon sets",
+     "s": "next"
+    },
+    {
+     "t": "Rooms for eleven more themes",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "Later",
+   "title": "On the list, no date",
+   "state": "later",
+   "items": [
+    {
+     "t": "Icons that move when you touch them",
+     "s": "next"
     },
     {
      "t": "Your own theme from one prompt and one file",
@@ -403,11 +428,6 @@
      "t": "Wallpapers that answer a tap",
      "s": "next",
      "who": "app"
-    },
-    {
-     "t": "Wallpapers of glass and light",
-     "s": "now",
-     "who": "nvidia"
     },
     {
      "t": "Wallpaper names in every language",
@@ -433,18 +453,6 @@
      "t": "A test for every switch, second half",
      "s": "next",
      "who": "app"
-    },
-    {
-     "t": "More icon families, each drawn in its own way",
-     "s": "next"
-    },
-    {
-     "t": "More cozy and adventurous worlds",
-     "s": "next"
-    },
-    {
-     "t": "Seven more weather looks",
-     "s": "next"
     },
     {
      "t": "Move in from more launchers",
