@@ -82,11 +82,11 @@ def check(folder):
         return wrong
     need(o["id"] == folder.name and re.fullmatch(r"[a-z0-9][a-z0-9-]{0,39}", o["id"]), "id is the name of its folder")
     kind = o.get("kind", "craft")
-    need(kind in ("craft", "room"), "kind is craft or room")
+    need(kind in ("craft", "room", "scene"), "kind is craft, room or scene")
     need(0 < len(o["name"]) <= 24 and 0 < len(o["about"]) <= 120, "name or about is too long or missing")
     told = {"place", "craft", "story", "sources"}
-    if kind == "room":
-        need(not told & o.keys(), "a room is invented: it has no place, craft, story or sources")
+    if kind in ("room", "scene"):
+        need(not told & o.keys(), "a room or a scene is invented: it has no place, craft, story or sources")
     elif need(told <= o.keys(), f"missing {sorted(told - o.keys())}"):
         need(0 < len(o["place"]) <= 40 and 0 < len(o["craft"]) <= 60, "place or craft is too long or missing")
         need(len(o["story"]) == 3 and all(0 < len(s) <= 240 for s in o["story"]), "a story is three sentences or short lines, 240 letters each at most")

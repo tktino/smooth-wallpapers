@@ -53,6 +53,8 @@ One light:
 
 **`card`** has a `tile`, a picture that repeats without a seam, 3 pixels for one dp. It may have a `border` in nine parts: a square picture whose corners are `slice` pixels large. The parts between the corners repeat a whole number of times and are stretched a little to fit. `corner` is how round the picture is, in pixels, and the border is made larger or smaller until that is as round as the widget. `inset` is how far words stay from the edge, in dp.
 
+**A scene** (`"kind": "scene"`) is a theme for a wallpaper that is neither a room nor a craft: a street, a coast, a game. It is invented like a room and has none of the fields of a craft. `tools/cards.py` draws what its widgets and dock are made of; the edge belongs to the picture, as the squares of a cab or the stripes of a lighthouse. No two themes wear the same icon set.
+
 ## Icons of apps stay theirs
 
 - An app that brings a one-colored picture (Android 13 and newer) gets it made of the material of the theme.

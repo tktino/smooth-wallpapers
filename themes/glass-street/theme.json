@@ -1,0 +1,71 @@
+{
+  "id": "glass-street",
+  "name": "Glass Street",
+  "kind": "scene",
+  "about": "Everybody can look in, and nobody minds.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "glass-street",
+  "icons": "frosted-glass",
+  "shape": "Smooth",
+  "font": "Inter",
+  "corner": 30,
+  "ready": false,
+  "day": {
+    "ink": "#0F3A4A",
+    "panel": "#E8F7F9",
+    "accent": "#0B6A7D",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#0F3A4A",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 90,
+      "inset": 18
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 18
+    }
+  },
+  "night": {
+    "ink": "#E9FBFF",
+    "panel": "#12303F",
+    "accent": "#7CEBFF",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#E9FBFF",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 90,
+      "inset": 18
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 18
+    }
+  }
+}

@@ -668,6 +668,13 @@ A warm light in a ball of glass, floating over violet dunes.	Ein warmes Licht in
 Glass Street	Glasstraße
 Glass houses by the water, and somebody is home.	Häuser aus Glas am Wasser, und jemand ist zu Hause.
 Drawn dot by dot, 24 by 24, with light from above.	Punkt für Punkt gezeichnet, 24 mal 24, mit Licht von oben.
+Full tank, no plan, and a sun that will not set.	Voller Tank, kein Plan und eine Sonne, die nicht untergehen will.
+Every one of them is taken. Walk, it is a nice evening.	Alle besetzt. Geh zu Fuß, der Abend ist schön.
+Sand in the shoes, and one more set.	Sand in den Schuhen, und noch ein Satz.
+One lighthouse, one boat, and a good wind.	Ein Leuchtturm, ein Boot und guter Wind.
+Press any button. Prefer the donut.	Drück irgendeine Taste. Am besten den Donut.
+The desert keeps the light on for you.	Die Wüste lässt das Licht für dich an.
+Everybody can look in, and nobody minds.	Jeder kann hineinsehen, und keinen stört es.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1342,6 +1349,13 @@ A warm light in a ball of glass, floating over violet dunes.	Une lumière chaude
 Glass Street	Rue de verre
 Glass houses by the water, and somebody is home.	Des maisons de verre au bord de l’eau, et quelqu’un est là.
 Drawn dot by dot, 24 by 24, with light from above.	Dessinés point par point, 24 sur 24, avec la lumière d’en haut.
+Full tank, no plan, and a sun that will not set.	Le plein, aucun plan, et un soleil qui refuse de se coucher.
+Every one of them is taken. Walk, it is a nice evening.	Ils sont tous pris. Marchez, la soirée est belle.
+Sand in the shoes, and one more set.	Du sable dans les chaussures, et encore un set.
+One lighthouse, one boat, and a good wind.	Un phare, un bateau et un bon vent.
+Press any button. Prefer the donut.	Appuyez sur n'importe quel bouton. De préférence le donut.
+The desert keeps the light on for you.	Le désert laisse la lumière allumée pour vous.
+Everybody can look in, and nobody minds.	Tout le monde peut regarder, et personne ne s'en plaint.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2023,6 +2037,13 @@ Glass Street	Calle de cristal
 Glass houses by the water, and somebody is home.	Casas de cristal junto al agua, y hay alguien en casa.
 Pixel	Píxel
 Drawn dot by dot, 24 by 24, with light from above.	Dibujados punto a punto, 24 por 24, con luz desde arriba.
+Full tank, no plan, and a sun that will not set.	Depósito lleno, ningún plan y un sol que no quiere ponerse.
+Every one of them is taken. Walk, it is a nice evening.	Todos van ocupados. Ve a pie, hace una noche bonita.
+Sand in the shoes, and one more set.	Arena en los zapatos y un set más.
+One lighthouse, one boat, and a good wind.	Un faro, un barco y buen viento.
+Press any button. Prefer the donut.	Pulsa cualquier botón. Mejor el dónut.
+The desert keeps the light on for you.	El desierto te deja la luz encendida.
+Everybody can look in, and nobody minds.	Todos pueden mirar dentro y a nadie le importa.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2721,6 +2742,13 @@ Glass Street	ガラスの通り
 Glass houses by the water, and somebody is home.	水辺に立つガラスの家々。だれかが帰っています。
 Pixel	ピクセル
 Drawn dot by dot, 24 by 24, with light from above.	24×24のドットで一つずつ描き、上から光を当てました。
+Full tank, no plan, and a sun that will not set.	満タン、予定なし。沈まない太陽といっしょに。
+Every one of them is taken. Walk, it is a nice evening.	どれも先客あり。歩こう、いい夕暮れだから。
+Sand in the shoes, and one more set.	靴の中は砂だらけ。それでも、もう1セット。
+One lighthouse, one boat, and a good wind.	灯台ひとつ、船ひとつ、そしていい風。
+Press any button. Prefer the donut.	どのボタンでもどうぞ。おすすめはドーナツ。
+The desert keeps the light on for you.	砂漠が、あなたのために明かりをつけています。
+Everybody can look in, and nobody minds.	だれでものぞけて、だれも気にしません。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3419,3 +3447,10 @@ Glass Street	유리 거리
 Glass houses by the water, and somebody is home.	물가에 선 유리 집들, 누군가 집에 있어요.
 Pixel	픽셀
 Drawn dot by dot, 24 by 24, with light from above.	가로세로 24칸에 점 하나하나 찍어 그리고, 위에서 빛을 비췄어요.
+Full tank, no plan, and a sun that will not set.	가득 채운 기름, 없는 계획, 그리고 지지 않는 해.
+Every one of them is taken. Walk, it is a nice evening.	모두 손님이 있어요. 걸어요, 저녁이 참 좋으니까요.
+Sand in the shoes, and one more set.	신발 속엔 모래, 그래도 한 세트 더.
+One lighthouse, one boat, and a good wind.	등대 하나, 배 하나, 그리고 좋은 바람.
+Press any button. Prefer the donut.	아무 버튼이나 누르세요. 도넛이면 더 좋고요.
+The desert keeps the light on for you.	사막이 당신을 위해 불을 켜 두었어요.
+Everybody can look in, and nobody minds.	누구나 들여다볼 수 있고, 아무도 신경 쓰지 않아요.

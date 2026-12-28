@@ -1,0 +1,71 @@
+{
+  "id": "cape",
+  "name": "Cape",
+  "kind": "scene",
+  "about": "One lighthouse, one boat, and a good wind.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "cape",
+  "icons": "flat",
+  "shape": "Soft",
+  "font": "Lora",
+  "corner": 12,
+  "ready": false,
+  "day": {
+    "ink": "#0E2A47",
+    "panel": "#F2F8FC",
+    "accent": "#B4281F",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#0E2A47",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 36,
+      "inset": 19
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 19
+    }
+  },
+  "night": {
+    "ink": "#EAF2FB",
+    "panel": "#14294A",
+    "accent": "#FFC46B",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#EAF2FB",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 36,
+      "inset": 19
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 19
+    }
+  }
+}

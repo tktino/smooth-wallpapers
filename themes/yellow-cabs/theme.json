@@ -1,0 +1,71 @@
+{
+  "id": "yellow-cabs",
+  "name": "Yellow Cabs",
+  "kind": "scene",
+  "about": "Every one of them is taken. Walk, it is a nice evening.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "yellow-cabs",
+  "icons": "filled-outline",
+  "shape": "Smooth",
+  "font": "Inter",
+  "corner": 18,
+  "ready": false,
+  "day": {
+    "ink": "#17161C",
+    "panel": "#FFD23F",
+    "accent": "#8E1F12",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#17161C",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 54,
+      "inset": 21
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 21
+    }
+  },
+  "night": {
+    "ink": "#FFF3CF",
+    "panel": "#26252D",
+    "accent": "#FFCF33",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#FFF3CF",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 54,
+      "inset": 21
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 21
+    }
+  }
+}

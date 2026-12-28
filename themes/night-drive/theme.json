@@ -1,0 +1,71 @@
+{
+  "id": "night-drive",
+  "name": "Night Drive",
+  "kind": "scene",
+  "about": "Full tank, no plan, and a sun that will not set.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "night-drive",
+  "icons": "neon",
+  "shape": "Circle",
+  "font": "Space Grotesk",
+  "corner": 26,
+  "ready": false,
+  "day": {
+    "ink": "#FFF0FA",
+    "panel": "#3A1C66",
+    "accent": "#FF9ACB",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#FFF0FA",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 78,
+      "inset": 19
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 19
+    }
+  },
+  "night": {
+    "ink": "#EAF9FF",
+    "panel": "#160B36",
+    "accent": "#5FE3FF",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#EAF9FF",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 78,
+      "inset": 19
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 19
+    }
+  }
+}
