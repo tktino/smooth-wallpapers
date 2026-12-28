@@ -7,7 +7,7 @@ from icons import blur
 from drawing import Drawings, NIGHT, WHITE
 
 SOURCES = ("lines", "colors", "special")
-WHOLE = {"filled": "filled-outline", "stickers": "sticker", "gradients": "gradient", "pixels": "pixel", "neons": "neon", "flats": "flat", "panes": "frosted-glass", "outlines": "colored-outline"}         # those with all 61
+WHOLE = {"filled": "filled-outline", "stickers": "sticker", "gradients": "gradient", "pixels": "pixel", "neons": "neon", "flats": "flat", "panes": "frosted-glass", "inks": "two-inks", }         # those with all 61
 
 
 def styles():

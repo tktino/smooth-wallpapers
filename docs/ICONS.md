@@ -26,6 +26,7 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | Flat | Plain color, folded once down the middle | `icons/flat/` |
 | Frosted Glass | A frosted pane, something bright behind it | `icons/frosted-glass/` |
 | Pixel | 27 by 27 dots, with a dark line and a light one | `icons/pixel/` |
+| Two Inks | Red and blue from a small press, a little out of place | `icons/two-inks/` |
 
 ## The 61 jobs
 
@@ -48,7 +49,7 @@ Every set has all of them: phone, messages, mail, camera, photos, maps, calendar
 
 Toy Shelf, Pastel Shelf and Glass Shelf have no edge in the picture. Their `day` and `night` carry a `halo` instead: `width` in units of 108 and how `solid` it is, 0 to 1. The launcher lays it under the picture, light on a dark ground and dark on any other. The soft shadow in the picture is thinner than the thing and gets none. Where the thing itself is, the halo is left out, so glass stays clear. Without the halo many of these icons are hard to see.
 
-**Drawn in layers:** Filled Outline, Sticker, Gradient, Neon, Flat and Frosted Glass come from `tools/styles/`. `fit.py` measures how much of its square a thing fills and makes light things a little larger and heavy ones a little smaller. `pack.py` writes the pictures, then `tools/icons.py` checks them.
+**Drawn in layers:** Filled Outline, Sticker, Gradient, Neon, Flat, Frosted Glass and Two Inks come from `tools/styles/`. `fit.py` measures how much of its square a thing fills and makes light things a little larger and heavy ones a little smaller. `pack.py` writes the pictures, then `tools/icons.py` checks them.
 
 **Pixel** has 27 by 27 dots, 16 by 16 each in a picture of 432, and `"dots": 27` says so. A launcher takes the middle of every dot and enlarges by whole numbers, without a filter, so no dot is wider than another. Such a set has no halo: outside of its dark line is a light one, each one dot wide, so it stands out on any ground. `"needs": 2` keeps it from launchers that do not know dots.
 

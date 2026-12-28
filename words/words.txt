@@ -668,6 +668,8 @@ A warm light in a ball of glass, floating over violet dunes.	Ein warmes Licht in
 Glass Street	Glasstraße
 Glass houses by the water, and somebody is home.	Häuser aus Glas am Wasser, und jemand ist zu Hause.
 Drawn dot by dot, 24 by 24, with light from above.	Punkt für Punkt gezeichnet, 24 mal 24, mit Licht von oben.
+Two Inks	Zwei Farben
+Red and blue from a small press, with dots for the shade and one ink a little out of place.	Rot und Blau aus einer kleinen Druckpresse, Punkte als Schatten, und eine Farbe sitzt ein wenig daneben.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1342,6 +1344,8 @@ A warm light in a ball of glass, floating over violet dunes.	Une lumière chaude
 Glass Street	Rue de verre
 Glass houses by the water, and somebody is home.	Des maisons de verre au bord de l’eau, et quelqu’un est là.
 Drawn dot by dot, 24 by 24, with light from above.	Dessinés point par point, 24 sur 24, avec la lumière d’en haut.
+Two Inks	Deux encres
+Red and blue from a small press, with dots for the shade and one ink a little out of place.	Du rouge et du bleu d’une petite presse, des points pour l’ombre et une encre un peu décalée.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2023,6 +2027,8 @@ Glass Street	Calle de cristal
 Glass houses by the water, and somebody is home.	Casas de cristal junto al agua, y hay alguien en casa.
 Pixel	Píxel
 Drawn dot by dot, 24 by 24, with light from above.	Dibujados punto a punto, 24 por 24, con luz desde arriba.
+Two Inks	Dos tintas
+Red and blue from a small press, with dots for the shade and one ink a little out of place.	Rojo y azul de una pequeña prensa, puntos para la sombra y una tinta un poco corrida.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2721,6 +2727,8 @@ Glass Street	ガラスの通り
 Glass houses by the water, and somebody is home.	水辺に立つガラスの家々。だれかが帰っています。
 Pixel	ピクセル
 Drawn dot by dot, 24 by 24, with light from above.	24×24のドットで一つずつ描き、上から光を当てました。
+Two Inks	二色刷り
+Red and blue from a small press, with dots for the shade and one ink a little out of place.	小さな印刷機の赤と青。影は網点で、片方の色が少しずれています。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3419,3 +3427,5 @@ Glass Street	유리 거리
 Glass houses by the water, and somebody is home.	물가에 선 유리 집들, 누군가 집에 있어요.
 Pixel	픽셀
 Drawn dot by dot, 24 by 24, with light from above.	가로세로 24칸에 점 하나하나 찍어 그리고, 위에서 빛을 비췄어요.
+Two Inks	두 가지 잉크
+Red and blue from a small press, with dots for the shade and one ink a little out of place.	작은 인쇄기로 찍은 빨강과 파랑. 그늘은 점으로, 한 색은 살짝 어긋나게.

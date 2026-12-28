@@ -604,6 +604,40 @@
    "night": {
     "drawn": "all"
    }
+  },
+  {
+   "id": "two-inks",
+   "name": "Two Inks",
+   "about": "Red and blue from a small press, with dots for the shade and one ink a little out of place.",
+   "tags": [
+    "print",
+    "two colors",
+    "dots",
+    "paper"
+   ],
+   "colors": [
+    "#FF5A4A",
+    "#2B62C9",
+    "#2A2140",
+    "#FFF9EC"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }
