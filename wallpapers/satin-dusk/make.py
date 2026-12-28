@@ -37,7 +37,7 @@ def paint(name, i, over):
         tone = np.clip(.12 + .62 * np.clip(d / ((78, 100, 140, 150)[j] * (1 if tall else .6)), 0, 1) + .13 * calm * fold + .10 * (x / W) * (1 if j % 2 else -1), 0, 1)
         sheet = three(c["sheet"][j], tone) * (1 + (.052, .050, .040, .036)[j] * satin(x + slope * y, d, 30 + 5 * j))[..., None]; sheet = mix(sheet, lin(c["rim"]) if i == 1 else lin(c["sheet"][j][0]) * 1.7, sheen * calm * (.15 if i == 1 else .30) * np.clip(.65 + .8 * noise(x * .011, y * .007, 60 + j), .15, 1)); m = cover(-d, 1.4 / k)
         # the edge of the paper: a bright lip, then a thin turn into shade
-        sheet = mix(sheet, lin(c["rim"]), np.exp(-((d - .75) / .62) ** 2) * (.58 if i == 1 else .42) * (1, .95, .8, .7)[j]); sheet = sheet * (1 - .13 * np.exp(-((d - 3.0) / 1.5) ** 2))[..., None]; a = mix(a, sheet, m); depth = np.where(d > 0, .30 + .22 * j, depth)
+        sheet = mix(sheet, lin(c["rim"]), np.exp(-((d - .75) / .62) ** 2) * (.58 if i == 1 else .42) * (1, .12, .16, .16)[j]); sheet = sheet * (1 - .13 * np.exp(-((d - 3.0) / 1.5) ** 2))[..., None]; a = mix(a, sheet, m); depth = np.where(d > 0, .30 + .22 * j, depth)
     return np.clip(grain(a, .007), 0, 1), np.zeros(x.shape, F), depth
 
 

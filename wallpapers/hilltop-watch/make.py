@@ -17,9 +17,9 @@ def paint(name, i, over):
     b.a = np.stack([np.interp(t, q, [float(lin(v)[j]) for v in c["sky"]]) for j in range(3)], -1).astype(F); sky = np.ones(x.shape, F)
     b.brush(sky, 5200, 46, 7, 0, .010, .8)
     if i == 3:
-        mx, my, mr = (-96, -92, 17) if tall else (-170, -92, 15); m = cover(np.hypot(x - mx, y - my) - mr, 1.5 / k); b.a = b.a + (lin("#8FA0E8") * .5) * (np.exp(-np.maximum(np.hypot(x - mx, y - my) - mr, 0) / 24) * .5)[..., None]
+        mx, my, mr = (-96, -92, 17) if tall else (-122, -64, 14); m = cover(np.hypot(x - mx, y - my) - mr, 1.5 / k); b.a = b.a + (lin("#8FA0E8") * .5) * (np.exp(-np.maximum(np.hypot(x - mx, y - my) - mr, 0) / 24) * .5)[..., None]
         crater = .82 + .18 * np.clip(noise(x * .16, y * .16, 5) + .6, 0, 1); b.lay(m, lin("#FFEFC2") * crater[..., None]); b.ink(c["ink"], [curve([(mx + mr * math.cos(e), my + mr * math.sin(e)) for e in np.linspace(0, 6.28, 14)[:-1]], True) + [(mx + mr, my)]], .8)
-        for _ in range(46 if tall else 60): u, v = r.uniform(-W, W), r.uniform(-H + 150 if tall else -H + 80, -30); e = r.uniform(.35, .8); b.lay(np.exp(-((x - u) ** 2 + (y - v) ** 2) / e ** 2) * .8, lin("#F4F1FF")) if abs(u - mx) > 26 else None
+        for _ in range(46 if tall else 60): u, v = r.uniform(-W, W), r.uniform(-184 if tall else -82, -30); e = r.uniform(.35, .8); b.lay(np.exp(-((x - u) ** 2 + (y - v) ** 2) / e ** 2) * .8, lin("#F4F1FF")) if abs(u - mx) > 26 else None
 
     def cloud(cx, cy, q, seed):
         """Heaped balls, round on top, flat below."""
@@ -28,7 +28,7 @@ def paint(name, i, over):
         for u, v, e in row: dd = np.hypot(x - u, (y - v)) - e; lift = np.maximum(lift, np.sqrt(np.clip(1 - ((x - u) ** 2 + (y - v) ** 2) / e ** 2, 0, 1)) * np.clip(.55 - ((x - u) * -c["sun"][0] * .6 + (y - v) * .8) / e * .55, 0, 1)); d = np.minimum(d, dd)
         d = np.maximum(d, y - cy - q * 4 - 1.4 * np.sin(x * .16 + seed)); m = cover(d, 1.4 / k); tone = np.clip(lift * 1.25 + .15 - np.clip((y - cy + q * 6) / (q * 16), 0, .5), 0, 1); col = np.where((tone > .5)[..., None], two(c["cloud"][:2], tone * 2 - 1), two(c["cloud"][1:], tone * 2))
         b.lay(cover(d - .7, 1.4 / k) * .55, lin(c["cloud"][2]) * .62); b.lay(m, col); b.brush(m, int(900 * q * q), 9 * q, 3.2 * q, -.3, .012, .8)
-    for v in (((-104, -36, 1.0, 3), (36, -66, .62, 11), (160, -28, .9, 6)) if tall else ((-196, -30, .95, 3), (-54, -62, .62, 11), (62, -34, .8, 6), (258, -44, .9, 9))): cloud(*v)
+    for v in (((-104, -36, 1.0, 3), (36, -66, .62, 11), (160, -28, .9, 6)) if tall else ((-196, -30, .95, 3), (-30, -54, .60, 11), (62, -34, .8, 6), (258, -44, .9, 9))): cloud(*v)
     # ---- Mountains: a bright side, a dark side, snow
     for far, peaks in ((.45, [(-150, -44), (-78, -26), (-8, -52), (64, -24), (128, -40), (190, -22), (-222, -20), (250, -46), (300, -20), (-290, -40)]), (0.12, [(-176, -4), (-116, -26), (-46, -6), (28, -24), (96, -2), (160, -14), (222, -20), (-240, -22), (284, -6), (-300, 0)])):
         tops = np.stack([v * z + .74 * np.abs(x - u) + 0 for u, v in peaks]) + (3.2 * noise(x * .11, y * .02, 20) + 1.6 * noise(x * .33, y * .05, 21)); who = tops.argmin(0); top = tops.min(0); px = np.array([u for u, _ in peaks], F)[who]; py = np.array([v * z for _, v in peaks], F)[who]; deep = y - py
@@ -92,7 +92,7 @@ def paint(name, i, over):
 
     hill(0)
     for u, q in (((-166, .8), (-148, 1.0), (-128, .85), (-34, .62), (-20, .74), (160, .9), (176, 1.1)) if tall else ((-272, .8), (-250, 1.0), (-228, .8), (-120, .6), (-104, .74), (8, .6), (246, .9), (264, 1.1))): pine(u, crest(0, u) + 4, q)
-    tx, hx, q = (100, 32, .87) if tall else (170, 94, .70); tower(tx, crest(0, tx) + 7, q); house(hx, crest(0, hx) + 8, q * .84)
+    tx, hx, q = (100, 32, .87) if tall else (170, 98, .63); tower(tx, crest(0, tx) + 7, q); house(hx, crest(0, hx) + 8, q * .84)
 
     # ---- The path, from the door down over the next hill
     def path(j, pts, wide, narrow):
