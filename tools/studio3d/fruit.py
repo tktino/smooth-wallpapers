@@ -79,10 +79,11 @@ THINGS = {
 """, """
     if (id > 39) { if (id < 40.5) { m = skin(lin(0xFF8410) * (1 + .10 * noise(p * 34)), .45, .10); } else if (id < 41.5) m = skin(lin(0xFFE9BE), .1, .08); else { float r = length(p.xy); float a = atan2(p.y, p.x); m = wet(mix(lin(0xFF9A1E), lin(0xFF7A0A), smoothstep(-.2, .3, noise(float3(r * 5, a * 22, 1)))), .16); } }
 """),
-    # Two cherries on their stalks, like two notes
+    # Two cherries on straight stalks under a beam of chocolate: a pair of notes
     "music": ("""
-    for (int i = 0; i < 2; i++) { float3 c = i ? float3(.48, -.42, .06) : float3(-.46, -.56, -.02); float3 s = p - c; float l = length(s.xz); ADD((length(s * float3(1, 1.04, 1)) - .42 + .10 * exp(-l * l * 40) * smoothstep(.0, .3, s.y)) * .85, 40) float3 A = c + float3(0, .34, 0), B = float3(.16, .86, 0), M = (A + B) * .5 + float3(i ? .20 : -.13, .10, 0); float l1 = 9; float3 o = A; for (int j = 1; j < 7; j++) { float t = j / 6.0; float3 e = A * (1 - t) * (1 - t) + M * 2 * t * (1 - t) + B * t * t; l1 = min(l1, rod(p, o, e, .034)); o = e; } ADD(l1, 14) }
-    ADD(egg(p - float3(.17, .88, 0), float3(.10, .065, .075)), 18) ADD(leaf(p - float3(.18, .84, .04), 1.25, .36, .16) * .8, 14)
+    for (int i = 0; i < 2; i++) { float3 c = i ? float3(.44, -.44, .04) : float3(-.48, -.56, -.02); float3 s = p - c; s = float3(rot(s.xy, -.52), s.z); float l = length(s.xz); ADD((length(s * float3(1, 1.04, 1)) - .42 + .10 * exp(-l * l * 40) * smoothstep(.0, .3, s.y)) * .85, 40) ADD(rod(p, c + float3(.165, .27, 0), float3(c.x + .165, i ? .74 : .62, 0), .046), 14) }
+    { float2 q = p.xy - float2(.145, .72 + .14 * (p.x - .145)); float d = max(abs(q.x) - .56, abs(q.y) - .16) + .04; ADD(push(d, p.z, .12, .06) * .9, 12) }
+    ADD(leaf(p - float3(.60, .90, .04), 1.25, .32, .14) * .8, 14)
 """, "if (id > 39) { m = wet(mix(lin(0xC80F22), lin(0x8E0A1C), smoothstep(-.3, .3, fbm(p * 2.4))), .09); m.coatrough = .06; }\n"),
     # Whipped cream as a cloud, a slice of lemon as the sun, three blueberries
     "weather": ("""
@@ -212,10 +213,12 @@ THINGS = {
     "recorder": ("""
     float d = box2(p.xy, float2(1.0, .68), .12); ADD(push(d, p.z, .16, .07), 12) ADD(push(box2(p.xy - float2(0, .10), float2(.82, .42), .10), p.z - .16, .050, .035), 15) ADD(push(box2(p.xy - float2(0, .44), float2(.70, .040), .03), p.z - .21, .025, .02), 13) ADD(push(box2(p.xy - float2(0, .02), float2(.54, .20), .18), p.z - .205, .040, .03), 23) for (int i = -1; i < 2; i += 2) { float2 s = p.xy - float2(.32 * i, .02); float a = atan2(s.y, s.x); ADD(push(length(s) - .145 + .026 * cos(a * 6), p.z - .25, .040, .03), i < 0 ? 20.0 : 16.0) } ADD(push(max(abs(p.x) - .50 - .30 * (-.44 - p.y), abs(p.y + .55) - .11), p.z - .16, .050, .035), 19) for (int i = -1; i < 2; i += 2) ADD(egg(p - float3(.26 * i, -.54, .22), float3(.055, .055, .03)), 12)
 """, ""),
-    # An ice cream in its cone is a microphone
+    # An ice cream in its cone is the microphone, in a stand of chocolate on a biscuit
     "podcasts": ("""
-    float3 q = float3(rot(p.xy, .55), p.z); { float3 s = q - float3(0, .50, 0); float a = atan2(s.x, s.z); float drip = max(length(s) - .49, -9.0) + .018 * noise(s * 8); ADD(drip, 22) ADD((length(float2(length(s.xz) - .40, s.y + .22 + .055 * sin(a * 6))) - .125) * .75, 22) for (int i = 0; i < 16; i++) { float b = i * 2.39996, k = .25 + .055 * i; float3 c = normalize(float3(cos(b) * k, .85 - .06 * i, sin(b) * k + .25)) * .49; ADD(egg(s - c, float3(.045, .045, .045)), i % 3 == 0 ? 15.0 : (i % 3 == 1 ? 12.0 : 16.0)) } }
-    { float y = q.y; float k = clamp((y + 1.0) / 1.22, 0.0, 1.0); float a = atan2(q.x, q.z); float g = max(smoothstep(.80, .97, sin(a * 8 + y * 13)), smoothstep(.80, .97, sin(a * 8 - y * 13))); ADD((max(length(q.xz) - mix(.05, .39, k), abs(y + .39) - .61) - .045 + .024 * (1 - g) * smoothstep(.02, .30, k)) * .72, 10) ADD((length(float2(length(q.xz) - .40, y - .13)) - .065) * .9, 19) }
+    { float3 q = (p - float3(0, .17, 0)) / .80; { float3 s = q - float3(0, .50, 0); float a = atan2(s.x, s.z); float drip = length(s) - .49 + .018 * noise(s * 8); ADD(drip * .8, 22) ADD((length(float2(length(s.xz) - .40, s.y + .22 + .055 * sin(a * 6))) - .125) * .60, 22) for (int i = 0; i < 16; i++) { float b = i * 2.39996 + .9, k = .25 + .055 * i; float3 c = normalize(float3(cos(b) * k, .85 - .06 * i, sin(b) * k + .25)) * .49; ADD(egg(s - c, float3(.045, .045, .045)) * .8, i % 3 == 0 ? 15.0 : (i % 3 == 1 ? 13.0 : 16.0)) } }
+    float y = q.y; float k = clamp((y + 1.0) / 1.22, 0.0, 1.0); float a = atan2(q.x, q.z); float g = max(smoothstep(.80, .97, sin(a * 8 + y * 13)), smoothstep(.80, .97, sin(a * 8 - y * 13))); ADD((max(length(q.xz) - mix(.05, .39, k), abs(y + .39) - .61) - .045 + .024 * (1 - g) * smoothstep(.02, .30, k)) * .57, 10) ADD((length(float2(length(q.xz) - .40, y - .13)) - .065) * .72, 19) }
+    { float3 q = p - float3(0, -.04, 0); float2 u = float2(length(float2(q.x, min(q.y, 0.0))) - .64, max(q.y - .60, 0.0)); ADD((length(float3(u, q.z)) - .066) * .95, 12) } for (int i = -1; i < 2; i += 2) ADD(egg(p - float3(.64 * i, .57, 0), float3(.115, .115, .115)), 13)
+    ADD(rod(p, float3(0, -.68, 0), float3(0, -.90, 0), .070), 12) ADD(disc(float3(p.x, p.z, p.y + .92), .52, .075, .05) + .008 * noise(p * 8), 19)
 """, ""),
     # A radio of gingerbread: a biscuit with chocolate drops is the speaker
     "radio": ("""
