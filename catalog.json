@@ -833,6 +833,143 @@
    }
   },
   {
+   "id": "curled-garden",
+   "name": "Curled Garden",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A garden of rolled paper on dark plum card, with a round flower below the clock.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "paper",
+    "flowers",
+    "garden",
+    "plum",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#3B293E",
+    "#A24D3C",
+    "#D2907B",
+    "#52838B"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/curled-garden/preview/thumb.webp",
+     "bytes": 6546,
+     "sha256": "655c3ad2d36ae8e1b5605d956e9cf6d43a20773004c84ac2897707eff1ced105",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/curled-garden/preview/tall.webp",
+     "bytes": 28164,
+     "sha256": "d50cd26ee4786de1d4705a0005c78722c3cd4addef0545603d0e7c13a9f551bf",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/curled-garden/preview/wide.webp",
+     "bytes": 26844,
+     "sha256": "cfe8849b57ee1e36caa5e9a0f76ccbc1eee73b547e3bb90027f57f072523fded",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/curled-garden/tall-1.webp",
+      "bytes": 95818,
+      "sha256": "dcac67833edeef29b92f5359a36068460946a79a72708bb3771dfeac0fede9e8",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/curled-garden/wide-1.webp",
+      "bytes": 117338,
+      "sha256": "b57e2bcb36ad48e11d53abf2738f8ba4917027708be4e8cc6ff64e27252eb7c6",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/curled-garden/front-tall-1.webp",
+      "bytes": 129370,
+      "sha256": "50af71d3ad8db88154796bd12a22c8dc98b1196323d15b10478ed48303d4cdf2",
+      "w": 1082,
+      "h": 1228
+     },
+     "frontWide": {
+      "path": "wallpapers/curled-garden/front-wide-1.webp",
+      "bytes": 147716,
+      "sha256": "5cd1573c511ec4a22e08a413664925611573b7b0795b60d1fc7477a6b6dea75c",
+      "w": 2200,
+      "h": 731
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/curled-garden/tall-3.webp",
+      "bytes": 78408,
+      "sha256": "6df4aa523b8de255f2b8d44ea5f39643652dbfab172911d49d73e377f6d9fe8a",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/curled-garden/wide-3.webp",
+      "bytes": 96262,
+      "sha256": "fe89a7629b14b8eb36f79c8cf7f9296a4779c09e5e64f4cef4bde63e7b548d78",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/curled-garden/front-tall-3.webp",
+      "bytes": 113802,
+      "sha256": "68399fa41116c1154292b8e3479d3418cb7ef17edd60d5e0b5465780f58f1bc4",
+      "w": 1082,
+      "h": 1228
+     },
+     "frontWide": {
+      "path": "wallpapers/curled-garden/front-wide-3.webp",
+      "bytes": 132796,
+      "sha256": "ad1d03b521967038e3383cb877f7ba4f10614adc6291f8e4ef6897f4219601a9",
+      "w": 2200,
+      "h": 731
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/curled-garden/depth-tall.webp",
+     "bytes": 1436,
+     "sha256": "dc1c3a8fb3fb1e63fbc770c7ce7ec9d55db9d2a4485767c16cb0e2fd300a7888",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/curled-garden/depth-wide.webp",
+     "bytes": 2004,
+     "sha256": "f1f6930078e961374c8106cfdd60537b49c9cb051f3e88eb8095df0e3c61198e",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2744
+    ],
+    "wide": [
+     0.5,
+     0.2722
+    ]
+   }
+  },
+  {
    "id": "golden-fan",
    "name": "Golden Fan",
    "kind": "scene",
@@ -1112,6 +1249,143 @@
    }
   },
   {
+   "id": "icing",
+   "name": "Icing",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "One cookie as large as the screen: dark chocolate icing, a piped flower and a few sugar pearls.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "cookie",
+    "icing",
+    "chocolate",
+    "flower",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#341D15",
+    "#462F24",
+    "#AD8059",
+    "#ECCBCB"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/icing/preview/thumb.webp",
+     "bytes": 5942,
+     "sha256": "1a7fd030650156070955189c7a267382f19e32e22d6a5aa355bd14f6945c0864",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/icing/preview/tall.webp",
+     "bytes": 24018,
+     "sha256": "7af51bd076e42ba401d955c8ac11ddcef08e0a43ee2e755f0e969fdf29f2679f",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/icing/preview/wide.webp",
+     "bytes": 19994,
+     "sha256": "8d7ff33e19c719777f2a1fd86f7b68a9facdc3ea3438a63097c05d6dce90890d",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/icing/tall-1.webp",
+      "bytes": 91838,
+      "sha256": "1c6d50510fe115de1001deaf0ee3b71aed38e0c6d4b497cf6edda50526ff2c0b",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/icing/wide-1.webp",
+      "bytes": 105534,
+      "sha256": "f21e91b5617931d88d7bd0f368faece71655a49cae775902b46c7dc15363765f",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/icing/front-tall-1.webp",
+      "bytes": 79276,
+      "sha256": "610552703be23578e3e58dc3bd43b0d48ff4b2ee3755ad016c5c2e15998cfd6b",
+      "w": 1082,
+      "h": 1228
+     },
+     "frontWide": {
+      "path": "wallpapers/icing/front-wide-1.webp",
+      "bytes": 81268,
+      "sha256": "be676df6207c518a076fdc24793c33c2548e4fa9b5d56e1de52421931a97b8f3",
+      "w": 2200,
+      "h": 731
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/icing/tall-3.webp",
+      "bytes": 80476,
+      "sha256": "f69d3c6d8d0e7de9866648cae21f5b22b63614e36841fab496f75a6457d8cde0",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/icing/wide-3.webp",
+      "bytes": 92632,
+      "sha256": "a75dc341dd77efa81f533118e708c66dfa2520a9b37c448c756eb01a549a2331",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/icing/front-tall-3.webp",
+      "bytes": 76326,
+      "sha256": "c4228558869cb5de09801fbc89303e95f80f6109e75e287736cf433a0a3e26de",
+      "w": 1082,
+      "h": 1228
+     },
+     "frontWide": {
+      "path": "wallpapers/icing/front-wide-3.webp",
+      "bytes": 76654,
+      "sha256": "ebc388e5be4cb70ec426301dfd1bd2a84f6a53533a1ee62ec361036569ee9a07",
+      "w": 2200,
+      "h": 731
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/icing/depth-tall.webp",
+     "bytes": 894,
+     "sha256": "6fb7ef39699caef4ebcebf845da77a37b6d98969a103436d18e5627718f2e0de",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/icing/depth-wide.webp",
+     "bytes": 1118,
+     "sha256": "f8da2ae191399d5108fbd8d29fc6f720392902278ba94f18bc9d26756d4bef90",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2744
+    ],
+    "wide": [
+     0.5,
+     0.2722
+    ]
+   }
+  },
+  {
    "id": "jean-jacket",
    "name": "Jean Jacket",
    "kind": "scene",
@@ -1245,6 +1519,146 @@
     "wide": [
      0.5,
      0.2667
+    ]
+   }
+  },
+  {
+   "id": "kidney-table",
+   "name": "Kidney Table",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A low table of the fifties with a lamp and one leaf, in muted colors and sprayed grain.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "table",
+    "lamp",
+    "leaf",
+    "fifties",
+    "retro",
+    "grain",
+    "room",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#1A6068",
+    "#4F2732",
+    "#133D47",
+    "#CFA76A"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/kidney-table/preview/thumb.webp",
+     "bytes": 4456,
+     "sha256": "d156edc83febd3642d59cf45041e2b64d01ba99c315eab0f49f65fe9a59d8a3e",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/kidney-table/preview/tall.webp",
+     "bytes": 23644,
+     "sha256": "a833eb05df65f4b65d9c487a1b24d5cfb21174c0596d53eb13b264f539962ce5",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/kidney-table/preview/wide.webp",
+     "bytes": 19422,
+     "sha256": "d9f3d8ae813f77fdf818e7ec6c865fe0ef78a2b336cfc22e73b6626426c8504e",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/kidney-table/tall-1.webp",
+      "bytes": 115756,
+      "sha256": "637a3184d1fd4f5cda7b3b4490577bfc0ead4503963d0bed52bc48a6d9e95fef",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/kidney-table/wide-1.webp",
+      "bytes": 129166,
+      "sha256": "2fdf8d09afb8e41560b843e815d4fb892278c88e45a05c90b3567d5c50bd2c52",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/kidney-table/front-tall-1.webp",
+      "bytes": 107702,
+      "sha256": "e20d5a4a152712b8408a2c79894762b2e8d83f8fa6ff9bede79ebd1e72a2ed67",
+      "w": 1082,
+      "h": 1253
+     },
+     "frontWide": {
+      "path": "wallpapers/kidney-table/front-wide-1.webp",
+      "bytes": 49908,
+      "sha256": "657247c835e0c2ce9b2e99f6dcb8d2ea32388ce79a02237c72e00c314ffb124f",
+      "w": 2200,
+      "h": 819
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/kidney-table/tall-3.webp",
+      "bytes": 95622,
+      "sha256": "058182c1efa59412932815c2e5feda1305831efbbf87933867ffe7a078d35281",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/kidney-table/wide-3.webp",
+      "bytes": 107060,
+      "sha256": "29ca23b320e5f5375b88b1bef76c213d1427568694ed1f67e97f7acc776b409f",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/kidney-table/front-tall-3.webp",
+      "bytes": 103674,
+      "sha256": "3134ee76ac72a6c0966de3de2ebc80fc5aa34c6d443e00c4248dee488a1448c4",
+      "w": 1082,
+      "h": 1253
+     },
+     "frontWide": {
+      "path": "wallpapers/kidney-table/front-wide-3.webp",
+      "bytes": 48592,
+      "sha256": "70ad391da73aca67157a592f7c5e8296a92798d7aa6f73cf28778c830e1f11aa",
+      "w": 2200,
+      "h": 819
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/kidney-table/depth-tall.webp",
+     "bytes": 3240,
+     "sha256": "82bb949318e74a6cc89c358e5e72809d6bc26050e23161d2f06456e8ed63c7fb",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/kidney-table/depth-wide.webp",
+     "bytes": 3338,
+     "sha256": "fa1067b793d910e53331cdeb81eb03ccf4eb49005f6c968482ac3cbbb9aa3815",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.283
+    ],
+    "wide": [
+     0.5,
+     0.335
     ]
    }
   },
@@ -2087,6 +2501,147 @@
    }
   },
   {
+   "id": "quiet-firs",
+   "name": "Quiet Firs",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Firs under the first snow, a calm white slope, and one lit window far away.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "snow",
+    "winter",
+    "forest",
+    "firs",
+    "cabin",
+    "calm",
+    "blue",
+    "cozy",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#4F6475",
+    "#5B7283",
+    "#869AA5",
+    "#29393F"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/quiet-firs/preview/thumb.webp",
+     "bytes": 6320,
+     "sha256": "bce77df57860078e4e142741ed2ba156a8acc4e07e65939a14779f93b0c7407e",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/quiet-firs/preview/tall.webp",
+     "bytes": 30556,
+     "sha256": "3e99869d419cc16741ca84ff1e4c13252902ba91d3f722e39dc3ac0fc2157226",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/quiet-firs/preview/wide.webp",
+     "bytes": 29382,
+     "sha256": "dde82f7f9c89d4886e7326e7fcacfa280a436aca0218193c6801dbf407af1d58",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/quiet-firs/tall-1.webp",
+      "bytes": 153102,
+      "sha256": "d6caaf9afbf8e9da3aab58aa2bf3c91a2650abe22b01a370f778efee428c7671",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/quiet-firs/wide-1.webp",
+      "bytes": 187906,
+      "sha256": "b45da1c24647c3a4ffb1cf1d05b0a891a309be2d0b37a19e44b5ebffa2422e7e",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/quiet-firs/front-tall-1.webp",
+      "bytes": 124484,
+      "sha256": "48bd71f6f8716e49152ef8f7eb9820ece34c46672d940f8aef9f010612179883",
+      "w": 1082,
+      "h": 1212
+     },
+     "frontWide": {
+      "path": "wallpapers/quiet-firs/front-wide-1.webp",
+      "bytes": 139618,
+      "sha256": "592bcf468adafa39590e8b0b0ec2afd8ba5a3bdbc8fc2592413f4a913c3bcd06",
+      "w": 2200,
+      "h": 726
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/quiet-firs/tall-3.webp",
+      "bytes": 136954,
+      "sha256": "8c9daa43f2750cd07d71cd0c0044448d6c666bf701a4c060c3c4791c06db62d9",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/quiet-firs/wide-3.webp",
+      "bytes": 176946,
+      "sha256": "935bf428e8587f312af8755e61de0fd2de5c1c1af221cbff5aaa0c3707a8fdea",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/quiet-firs/front-tall-3.webp",
+      "bytes": 117902,
+      "sha256": "cf056a44eea54b0d65806fd73a3ae076bed1e0c952837512e86097c19362ed28",
+      "w": 1082,
+      "h": 1212
+     },
+     "frontWide": {
+      "path": "wallpapers/quiet-firs/front-wide-3.webp",
+      "bytes": 139962,
+      "sha256": "da342e131852a77ee073a0a5fedae8ea5fffb70e3db181f02e1f0d6275fe3978",
+      "w": 2200,
+      "h": 726
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/quiet-firs/depth-tall.webp",
+     "bytes": 4580,
+     "sha256": "fcf0345277f0937dc99b0dc2f7636f86548851443a6dcb015e427c5e417da5cd",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/quiet-firs/depth-wide.webp",
+     "bytes": 7092,
+     "sha256": "542460e200ec47c5dac1b90f7475381571d66b154c2f0384f26a61ba50355793",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2677
+    ],
+    "wide": [
+     0.5,
+     0.2685
+    ]
+   }
+  },
+  {
    "id": "reed-lake",
    "name": "Reed Lake",
    "kind": "scene",
@@ -2503,6 +3058,147 @@
     "wide": [
      0.5,
      0.2611
+    ]
+   }
+  },
+  {
+   "id": "uncharted-island",
+   "name": "Uncharted Island",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "An engraved sea chart of an island that is on no other map, a small ship, and much empty water.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "map",
+    "sea",
+    "island",
+    "engraving",
+    "ship",
+    "compass",
+    "vintage",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#44626E",
+    "#DBD3BB",
+    "#ADA796",
+    "#7B736A"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/uncharted-island/preview/thumb.webp",
+     "bytes": 5702,
+     "sha256": "1a389c3054243de66c73f206d3ac5e9c862d2d4337fae87504a9df7b470b187f",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/uncharted-island/preview/tall.webp",
+     "bytes": 37544,
+     "sha256": "65bffdc5226819902fb78b5fdcbedb74fb530df2bc3903c5ae1daca31bf19178",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/uncharted-island/preview/wide.webp",
+     "bytes": 31086,
+     "sha256": "e5ddf06a311dcbb70e8d9b6243aad373d91afb3894c222608c92c888cbc0cae2",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/uncharted-island/tall-1.webp",
+      "bytes": 231296,
+      "sha256": "cfdf742c04afbc0128087af94386e89f99412239cd4931e5979afa8c22f5a575",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/uncharted-island/wide-1.webp",
+      "bytes": 267092,
+      "sha256": "dff1c7e698ff64e8354ae0b000e54908c45a26590c45dca94dd59d2257ec1ba7",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/uncharted-island/front-tall-1.webp",
+      "bytes": 138712,
+      "sha256": "d4f7e0184c3048d80c57e1c0af6a2615f89607f08f0c6fcd5de0179cd0c5a084",
+      "w": 1082,
+      "h": 1229
+     },
+     "frontWide": {
+      "path": "wallpapers/uncharted-island/front-wide-1.webp",
+      "bytes": 72144,
+      "sha256": "d3041513fbdfd8fa6853c571e236b005a818080ebd0aac2e8d58511f577080d8",
+      "w": 2200,
+      "h": 774
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/uncharted-island/tall-3.webp",
+      "bytes": 179690,
+      "sha256": "d03f8df8200f414d3a52d960e07269931b3ab8fa43e90eb25f933f6dc3bfd4fe",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/uncharted-island/wide-3.webp",
+      "bytes": 210488,
+      "sha256": "7b9ac0f02c2082fa316b47a5ae583eeedeba3c87a802c205dd01e8a6b5514bde",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/uncharted-island/front-tall-3.webp",
+      "bytes": 108240,
+      "sha256": "349f13b89e1162e98b67dc2ab9d71bcc1e5855c998b839ae78fa9bc03b59d28e",
+      "w": 1082,
+      "h": 1229
+     },
+     "frontWide": {
+      "path": "wallpapers/uncharted-island/front-wide-3.webp",
+      "bytes": 54620,
+      "sha256": "dd80999da9352a0faa727d8ca7e1b039c4244e0b267644d12cc456c64bf43dfb",
+      "w": 2200,
+      "h": 774
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/uncharted-island/depth-tall.webp",
+     "bytes": 2006,
+     "sha256": "5a4b9297363c64a67305931cde309deaef9d552fc755e82b6bf4e75aedb839e2",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/uncharted-island/depth-wide.webp",
+     "bytes": 2400,
+     "sha256": "874d807d73c13fd338e937cf0f3d2dba01bb8289636777f962b935f15ba3772f",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2749
+    ],
+    "wide": [
+     0.5,
+     0.3028
     ]
    }
   },
