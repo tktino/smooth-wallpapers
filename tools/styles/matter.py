@@ -28,7 +28,9 @@ def put(parts, x, y, size=1, turn=0):
     """Parts drawn around 54, 54, laid at x, y."""
     k = dict(turn=turn, size=size, move=(x - 54, y - 54)); out = []
     for p in parts:
-        assert p["kind"] != "rope"
+        if p["kind"] == "rope":
+            a = math.radians(turn); c, w = math.cos(a) * size, math.sin(a) * size; d = "".join("M" + "L".join(f"{x + (u - 54) * c - (v - 54) * w:.2f} {y + (u - 54) * w + (v - 54) * c:.2f}" for u, v in q) + ("Z" if closed else "") for q, closed in trace(p["d"]))
+            out.append(dict(p, d=d, w=p["w"] * size)); continue
         q = dict(p, shapes=[G(p["shapes"], **k)]); q["clip"] = [G(p["clip"], **k)] if p["clip"] else None
         if "r" in q: q["r"] = p["r"] * size
         out.append(q)
