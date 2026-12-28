@@ -199,54 +199,54 @@
   {
    "name": "1.58",
    "title": "Remove a theme, and quieter alerts",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Fix: a weather alert you dismissed stays away",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Remove any theme with one tap, also the one you are wearing",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Fixes for the largest letters",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Fix: letters typed quickly on home stay in order",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Fix: with a screen reader, the page stays at the wallpaper you went to",
-     "s": "now"
+     "s": "done"
     }
    ]
   },
   {
    "name": "1.59",
    "title": "Swipes, folds and folders",
-   "state": "next",
+   "state": "now",
    "items": [
     {
      "t": "Short swipe up for search, full swipe up for all apps",
-     "s": "next"
+     "s": "now"
     },
     {
      "t": "Two actions for every direction, chosen in Settings",
-     "s": "next"
+     "s": "now"
     },
     {
      "t": "Home comes into focus with the hinge as the phone opens",
-     "s": "next"
+     "s": "now"
     },
     {
      "t": "Pull a folder by its corner to make it large, push it together for an icon",
-     "s": "next"
+     "s": "now"
     },
     {
      "t": "Wallpapers that follow the day need less memory",
-     "s": "next"
+     "s": "now"
     }
    ]
   },
@@ -256,16 +256,20 @@
    "state": "next",
    "items": [
     {
+     "t": "Short and full swipe work from the start, with a line that says so once",
+     "s": "now"
+    },
+    {
      "t": "In the dock over other apps, tap All apps to search",
-     "s": "next"
+     "s": "now"
     },
     {
      "t": "Fix: title, icons and names line up in that panel",
-     "s": "next"
+     "s": "now"
     },
     {
      "t": "Fix: the dock handles follow the round corners of the screen",
-     "s": "next"
+     "s": "now"
     }
    ]
   },
