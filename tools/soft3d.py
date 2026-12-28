@@ -66,7 +66,13 @@ def app(name):
     a = Image.open(BIG / f"{name.lower()}-shadow.webp").convert("RGBA")
     a.putalpha(a.getchannel("A").point(lambda v: round(v * .7)))
     a.alpha_composite(Image.open(BIG / f"{name.lower()}.webp").convert("RGBA"))
-    a.resize((432, 432), Image.LANCZOS).save(OUT / f"{name.lower()}.webp", "WEBP", quality=80 if WORLD == "night" else 88, alpha_quality=70 if WORLD == "night" else 100, method=6)
+    f = OUT / f"{name.lower()}.webp"
+    a.resize((432, 432), Image.LANCZOS).save(f, "WEBP", quality=80 if WORLD == "night" else 88, alpha_quality=100, method=6)
+    # Transparency is stored without loss: with fewer levels a soft shadow turns into rings.
+    v = np.asarray(Image.open(f).convert("RGBA"))[..., 3]
+    n = len(np.unique(v[(v > 0) & (v < 128)]))
+    if n < 60:
+        raise SystemExit(f"{f}: only {n} levels in the shadow, it needs 60")
 
 
 def film(a):
