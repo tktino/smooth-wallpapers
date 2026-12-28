@@ -299,15 +299,26 @@
   {
    "name": "1.59.2.1",
    "title": "Calmer weather alerts",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "A weather alert that was dismissed stays away",
+     "s": "done"
+    }
+   ]
+  },
+  {
+   "name": "1.59.2.2",
+   "title": "Search floats and grows into All apps",
+   "state": "now",
+   "items": [
+    {
+     "t": "Search is a floating card that fills the screen as you pull it up",
      "s": "now"
     },
     {
-     "t": "Search follows your finger all the way into All apps",
-     "s": "next"
+     "t": "A message on the screen no longer blocks your swipe",
+     "s": "now"
     },
     {
      "t": "Find and mend a freeze right after unlocking a foldable",
