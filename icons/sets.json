@@ -474,6 +474,142 @@
      "solid": 0.8
     }
    }
+  },
+  {
+   "id": "neon",
+   "name": "Neon",
+   "about": "Bent tubes of light on dark glass, each in two or three colors.",
+   "tags": [
+    "neon",
+    "night",
+    "glow",
+    "colorful"
+   ],
+   "colors": [
+    "#25E4FF",
+    "#FF4FA8",
+    "#FFD23F",
+    "#3DF59A",
+    "#A583FF",
+    "#12122B"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
+  },
+  {
+   "id": "flat",
+   "name": "Flat",
+   "about": "Cut from plain color and folded once down the middle.",
+   "tags": [
+    "flat",
+    "simple",
+    "colorful",
+    "modern"
+   ],
+   "colors": [
+    "#F2503F",
+    "#3D8BFD",
+    "#FFC233",
+    "#35B37A",
+    "#1FA39A",
+    "#33415C"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.75
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.75
+    }
+   }
+  },
+  {
+   "id": "frosted-glass",
+   "name": "Frosted Glass",
+   "about": "A frosted pane in the shape of the app, with something bright behind it.",
+   "tags": [
+    "glass",
+    "frosted",
+    "modern",
+    "colorful"
+   ],
+   "colors": [
+    "#FF6FB1",
+    "#9A6CFF",
+    "#4FA0FF",
+    "#2FD3C4",
+    "#FFD23D",
+    "#FF6B5A"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.7
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.7
+    }
+   }
+  },
+  {
+   "id": "colored-outline",
+   "name": "Colored Outline",
+   "about": "Thick lines in two colors: what a thing is, and what it does.",
+   "tags": [
+    "outline",
+    "line",
+    "two colors",
+    "modern"
+   ],
+   "colors": [
+    "#2B6BF0",
+    "#E23B45",
+    "#0B8A57",
+    "#6A4BE0",
+    "#BF5410",
+    "#D63A90"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.8,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "night",
+    "halo": {
+     "width": 0.8,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

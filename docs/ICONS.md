@@ -22,6 +22,10 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | Filled Outline | Bright things with a thick dark line | `icons/filled-outline/` |
 | Sticker | Cut out with a white border, many with a face | `icons/sticker/` |
 | Gradient | Large soft shapes that shine through each other | `icons/gradient/` |
+| Neon | Bent tubes of light on dark glass | `icons/neon/` |
+| Flat | Plain color, folded once down the middle | `icons/flat/` |
+| Frosted Glass | A frosted pane, something bright behind it | `icons/frosted-glass/` |
+| Colored Outline | Thick lines in two colors | `icons/colored-outline/` |
 
 ## The 61 jobs
 
@@ -44,7 +48,9 @@ Every set has all of them: phone, messages, mail, camera, photos, maps, calendar
 
 Toy Shelf, Pastel Shelf and Glass Shelf have no edge in the picture. Their `day` and `night` carry a `halo` instead: `width` in units of 108 and how `solid` it is, 0 to 1. The launcher lays it under the picture, light on a dark ground and dark on any other. The soft shadow in the picture is thinner than the thing and gets none. Where the thing itself is, the halo is left out, so glass stays clear. Without the halo many of these icons are hard to see.
 
-**Drawn in layers:** Filled Outline, Sticker and Gradient come from `tools/styles/`. `fit.py` measures how much of its square a thing fills and makes light things a little larger and heavy ones a little smaller. `pack.py` writes the pictures, then `tools/icons.py` checks them.
+**Drawn in layers:** Filled Outline, Sticker, Gradient, Neon, Flat, Frosted Glass and Colored Outline come from `tools/styles/`. `fit.py` measures how much of its square a thing fills and makes light things a little larger and heavy ones a little smaller. `pack.py` writes the pictures, then `tools/icons.py` checks them.
+
+**The night may have pictures of its own.** Colored Outline has deep colors by day and light ones at night. In `sets.json` its night is `"drawn": "night"`, and those 61 pictures are in `icons/<set>/night/`. In `icons.json` `day` and `night` name the file of every job, so a launcher only has to follow the names. Both are measured on all three grounds.
 
 ## What the check asks for
 
