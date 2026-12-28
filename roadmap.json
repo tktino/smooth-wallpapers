@@ -127,22 +127,44 @@
   {
    "name": "1.55",
    "title": "What people ask for in All apps",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Put your apps in your own order",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "Hide apps there that are already on home",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "Archive an app from its menu, where Android allows it",
-     "s": "now",
+     "s": "done",
      "who": "app"
+    },
+    {
+     "t": "The welcome ends once and for all",
+     "s": "done"
+    },
+    {
+     "t": "Your phone's own wallpaper stays yours",
+     "s": "done"
+    }
+   ]
+  },
+  {
+   "name": "1.56",
+   "state": "now",
+   "items": [
+    {
+     "t": "Icon studio: make your own icon set",
+     "s": "now"
+    },
+    {
+     "t": "A clear word when themes cannot be reached",
+     "s": "now"
     }
    ]
   },
@@ -187,11 +209,6 @@
     {
      "t": "65 more themes, 26 of them designed",
      "s": "now"
-    },
-    {
-     "t": "Make your own icon set",
-     "s": "next",
-     "who": "amd"
     },
     {
      "t": "Your own theme from one prompt and one file",
