@@ -367,7 +367,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Twenty-six sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Thirty sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -460,6 +460,22 @@ Twenty-six sets, 61 icons in each. Every app is a thing of its own, not a sign o
 **Folded**: cream and oak paper, folded into things. At night a light burns inside.
 
 <img src="docs/icons/folded.webp" width="760" alt="61 icons of folded paper in cream, oak and orange">
+
+**Stained Glass**: panes of colored glass held by lead, with the light behind them.
+
+<img src="docs/icons/stained-glass.webp" width="760" alt="61 icons, colored glass in lead">
+
+**Big and Clear**: three large shapes at most, strong color and a thick edge, for eyes that want it easy.
+
+<img src="docs/icons/big-and-clear.webp" width="760" alt="61 icons, large plain shapes with a thick edge">
+
+**Woodblock**: flat inks that fade by hand under a fine dark line.
+
+<img src="docs/icons/woodblock.webp" width="760" alt="61 icons, printed from wooden blocks">
+
+**Gold and Black Twenties**: black lacquer and gold rays, as the 1920s loved them.
+
+<img src="docs/icons/gold-and-black.webp" width="760" alt="61 icons, black lacquer with gold rims and rays">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

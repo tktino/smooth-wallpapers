@@ -32,6 +32,10 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | Linocut | One dark red ink and cuts of light | `icons/linocut/` |
 | On Foot | Every app has legs, most have a face | `icons/on-foot/` |
 | Folded | Folded paper in cream and oak, lit from inside at night | `icons/folded/` |
+| Stained Glass | Colored panes in lead, light behind them | `icons/stained-glass/` |
+| Big and Clear | Three large shapes at most, strong color, a thick edge | `icons/big-and-clear/` |
+| Woodblock | Flat inks that fade by hand, a fine dark line | `icons/woodblock/` |
+| Gold and Black Twenties | Black lacquer, gold rims, rays and steps | `icons/gold-and-black/` |
 
 ## The 61 jobs
 
@@ -54,7 +58,7 @@ Every set has all of them: phone, messages, mail, camera, photos, maps, calendar
 
 Toy Shelf, Pastel Shelf and Glass Shelf have no edge in the picture. Their `day` and `night` carry a `halo` instead: `width` in units of 108 and how `solid` it is, 0 to 1. The launcher lays it under the picture, light on a dark ground and dark on any other. The soft shadow in the picture is thinner than the thing and gets none. Where the thing itself is, the halo is left out, so glass stays clear. Without the halo many of these icons are hard to see.
 
-**Drawn in layers:** Filled Outline, Sticker, Gradient, Pixel, Neon, Flat, Frosted Glass, Colored Outline, Building Blocks, Two Inks, Linocut, On Foot and Folded come from `tools/styles/`. `fit.py` measures how much of its square a thing fills and makes light things a little larger and heavy ones a little smaller. `pack.py` writes the pictures, then `tools/icons.py` checks them.
+**Drawn in layers:** Filled Outline, Sticker, Gradient, Pixel, Neon, Flat, Frosted Glass, Colored Outline, Building Blocks, Two Inks, Linocut, On Foot, Folded, Stained Glass, Big and Clear, Woodblock and Gold and Black Twenties come from `tools/styles/`. `fit.py` measures how much of its square a thing fills and makes light things a little larger and heavy ones a little smaller. `pack.py` writes the pictures, then `tools/icons.py` checks them.
 
 **Pixel** has 27 by 27 dots, 16 by 16 each in a picture of 432, and `"dots": 27` says so. A launcher takes the middle of every dot and enlarges by whole numbers, without a filter, so no dot is wider than another. Such a set has no halo: outside of its dark line is a light one, each one dot wide, so it stands out on any ground. `"needs": 2` keeps it from launchers that do not know dots.
 

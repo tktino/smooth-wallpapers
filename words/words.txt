@@ -676,6 +676,14 @@ On Foot	Zu Fuß
 Every app has legs and somewhere to be.	Jede App hat Beine und noch etwas vor.
 Folded	Gefaltet
 Cream and oak paper, folded into things. At night a light burns inside.	Papier in Creme und Eiche, zu Dingen gefaltet. Nachts brennt innen ein Licht.
+Stained Glass	Buntglas
+Panes of colored glass held by lead, with the light behind them.	Bunte Glasscheiben, in Blei gefasst, mit Licht dahinter.
+Big and Clear	Groß und klar
+Three large shapes at most, strong color and a thick edge. Easy to see.	Höchstens drei große Formen, kräftige Farbe und ein dicker Rand. Leicht zu erkennen.
+Woodblock	Holzdruck
+Flat inks that fade by hand under a fine dark line.	Flache Farben, von Hand verwischt, unter einer feinen dunklen Linie.
+Gold and Black Twenties	Zwanziger in Gold und Schwarz
+Black lacquer and gold rays, as the 1920s loved them.	Schwarzer Lack und goldene Strahlen, wie die 1920er sie liebten.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1358,6 +1366,14 @@ On Foot	À pied
 Every app has legs and somewhere to be.	Chaque appli a des jambes et un endroit où aller.
 Folded	Plié
 Cream and oak paper, folded into things. At night a light burns inside.	Du papier crème et chêne, plié en objets. La nuit, une lumière brûle à l’intérieur.
+Stained Glass	Vitrail
+Panes of colored glass held by lead, with the light behind them.	Des morceaux de verre coloré sertis de plomb, éclairés par derrière.
+Big and Clear	Grand et clair
+Three large shapes at most, strong color and a thick edge. Easy to see.	Trois grandes formes au plus, des couleurs franches et un bord épais. Facile à voir.
+Woodblock	Gravure sur bois
+Flat inks that fade by hand under a fine dark line.	Des encres à plat, dégradées à la main sous un fin trait sombre.
+Gold and Black Twenties	Années vingt, or et noir
+Black lacquer and gold rays, as the 1920s loved them.	Laque noire et rayons d’or, comme on les aimait dans les années 1920.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2047,6 +2063,14 @@ On Foot	A pie
 Every app has legs and somewhere to be.	Cada app tiene piernas y un sitio adonde ir.
 Folded	Plegado
 Cream and oak paper, folded into things. At night a light burns inside.	Papel crema y roble, doblado en forma de cosas. De noche arde una luz dentro.
+Stained Glass	Vidriera
+Panes of colored glass held by lead, with the light behind them.	Piezas de vidrio de color unidas con plomo y con la luz detrás.
+Big and Clear	Grande y claro
+Three large shapes at most, strong color and a thick edge. Easy to see.	Tres formas grandes como máximo, color intenso y un borde grueso. Fácil de ver.
+Woodblock	Grabado en madera
+Flat inks that fade by hand under a fine dark line.	Tintas planas, difuminadas a mano bajo una fina línea oscura.
+Gold and Black Twenties	Años veinte, oro y negro
+Black lacquer and gold rays, as the 1920s loved them.	Laca negra y rayos de oro, como gustaban en los años veinte.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2753,6 +2777,14 @@ On Foot	おさんぽ
 Every app has legs and somewhere to be.	どのアプリにも足があって、行くところがあります。
 Folded	折り紙
 Cream and oak paper, folded into things. At night a light burns inside.	クリーム色とオーク色の紙を折りました。夜は中に明かりがともります。
+Stained Glass	ステンドグラス
+Panes of colored glass held by lead, with the light behind them.	鉛の線でつないだ色ガラスに、後ろから光がさします。
+Big and Clear	大きくはっきり
+Three large shapes at most, strong color and a thick edge. Easy to see.	大きな形は三つまで。はっきりした色と太いふちで、見やすく。
+Woodblock	木版画
+Flat inks that fade by hand under a fine dark line.	手でぼかした平らな色と、細く濃い線。
+Gold and Black Twenties	金と黒の20年代
+Black lacquer and gold rays, as the 1920s loved them.	1920年代に愛された、黒い漆と金の光線。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3459,3 +3491,11 @@ On Foot	걸어서
 Every app has legs and somewhere to be.	앱마다 다리가 있고, 갈 곳도 있습니다.
 Folded	접은 종이
 Cream and oak paper, folded into things. At night a light burns inside.	크림색과 참나무색 종이를 접어 만든 물건들. 밤에는 안에 불이 켜집니다.
+Stained Glass	스테인드글라스
+Panes of colored glass held by lead, with the light behind them.	납선으로 이은 색유리 뒤에서 빛이 비칩니다.
+Big and Clear	크고 또렷하게
+Three large shapes at most, strong color and a thick edge. Easy to see.	큰 모양은 셋까지, 선명한 색과 두꺼운 테두리. 알아보기 쉽습니다.
+Woodblock	목판화
+Flat inks that fade by hand under a fine dark line.	손으로 바림한 평평한 색과 가늘고 짙은 선.
+Gold and Black Twenties	금빛과 검정의 1920년대
+Black lacquer and gold rays, as the 1920s loved them.	1920년대가 사랑한 검은 옻칠과 금빛 햇살.
