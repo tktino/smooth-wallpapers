@@ -253,26 +253,37 @@
   {
    "name": "1.59.1",
    "title": "A better dock over other apps",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Mend a crash when foldables open and close",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Short and full swipe work from the start, with a line that says so once",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "In the dock over other apps, tap All apps to search",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Fix: title, icons and names line up in that panel",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Fix: the dock handles follow the round corners of the screen",
+     "s": "done"
+    }
+   ]
+  },
+  {
+   "name": "1.59.2",
+   "title": "One sheet for search and all apps",
+   "state": "now",
+   "items": [
+    {
+     "t": "A sheet slides up from the bottom, and the search field stays where it is",
      "s": "now"
     }
    ]
@@ -375,7 +386,7 @@
    "state": "now",
    "items": [
     {
-     "t": "Drawings of our own for the 100 most popular apps of every country (first 193 out)",
+     "t": "Drawings of our own for the 100 most popular apps of every country (first 219 out)",
      "s": "now",
      "who": "lead"
     },
