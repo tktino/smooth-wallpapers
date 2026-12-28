@@ -73,6 +73,33 @@ Every set has all of them: phone, messages, mail, camera, photos, maps, calendar
 
 `tools/drawing.py` draws them the way the launcher does.
 
+## Drawings for single apps
+
+Apps with the same purpose get the same picture, so the most used ones also get a drawing of their own. These are own designs too: what the app does, never its logo, letter, mascot or shape.
+
+`icons/apps.json` holds them, `{"format": 1, "apps": {id: {...}}}`:
+
+- **id** is a kind and a number, like `chat-04`. It never names a brand. An id that has been published is never used again or given another meaning.
+- **name** says what is drawn, 1 to 24 letters.
+- **job** is one of the 61, for the fallback.
+- **colors** and **layers** are those of `drawings.json`. **looks** gives the colors, and on a tile the plate, for the looks `night`, `gloss`, `gold` and `gold-day`, as `jobs` does in a look of `drawings.json`. `python3 tools/apps.py looks` writes `gloss`, `gold` and `gold-day`.
+
+Which app gets which id is a table in the launcher. It is not part of this repository.
+
+**What a launcher does.** It fetches `apps.json` where it fetches `drawings.json`, so all four Drawn sets have these drawings. Picture sets have none yet. Their extras will come later in a few mixed packs. A launcher never fetches single pictures of them, because that would tell the server what kinds of apps a phone has. If a set has no picture for an app, the app gets the set's picture for `job`, but only if no other app on this phone has that picture already; otherwise it keeps its own icon. A person's own choice always wins over the table, and one switch turns all of it off. Apps of a faith keep their own icon: nobody's faith becomes a set of buttons.
+
+`python3 tools/apps.py` checks the drawings (so does `tools/icons.py`), makes sheets, and counts for every country how many of its top apps have a drawing.
+
+## About the icons
+
+The icons here are original drawings for use on a person's own home screen. They change how an icon looks there and nothing in the app itself. Anyone can switch back to the original icons at any time.
+
+They are not logos. They are not made, approved or sponsored by the makers of any app, and this project has no connection with those makers. Names and trademarks belong to their owners and are used only to say which app a drawing is for.
+
+Rights holders can write to support@getprisms.com. We will review the drawing and remove it where that is right.
+
+Contributions: only your own original drawings. No logos, letter marks, mascots, or altered versions of them.
+
 ## Pictures
 
 `icons/<set>/<job>.webp` is 432 by 432 on a clear ground. The edge is in the picture and works on every wallpaper. Cut Paper brings its own tile: do not cut it again.

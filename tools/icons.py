@@ -298,6 +298,8 @@ def main():
         d = Drawings(json.loads((ICONS / "drawings.json").read_text())); wrong, numbers = check(sets, d)
     except (ValueError, KeyError, TypeError) as e:
         sys.exit(f"drawings.json cannot be used: {e!r}")
+    import apps                                             # here, because apps takes from this file
+    wrong += apps.check()
     if "--numbers" in sys.argv:
         for (w, g), v in numbers.items():
             low = sorted(v.items(), key=lambda q: q[1])[:3]

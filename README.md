@@ -603,6 +603,16 @@ The upper quarter of the screen belongs to the time. Keep it calm: one color or 
 
 Games here are made up: own characters, own levels, no names or logos of real ones. Holidays are drawn the way the people who keep them do, so if something is wrong, please open an issue.
 
+## About the icons
+
+The icons here are original drawings for use on a person's own home screen. They change how an icon looks there and nothing in the app itself. Anyone can switch back to the original icons at any time.
+
+They are not logos. They are not made, approved or sponsored by the makers of any app, and this project has no connection with those makers. Names and trademarks belong to their owners and are used only to say which app a drawing is for.
+
+Rights holders can write to support@getprisms.com. We will review the drawing and remove it where that is right.
+
+Contributions: only your own original drawings. No logos, letter marks, mascots, or altered versions of them.
+
 ## License
 
 You may download these wallpapers and use them on your own devices. See [LICENSE](LICENSE) for the rest.
