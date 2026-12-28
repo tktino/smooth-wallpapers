@@ -1,0 +1,70 @@
+{
+  "id": "pastel-street",
+  "name": "Pastel Street",
+  "kind": "scene",
+  "about": "Four shops, one bench, and time for a cake.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "pastel-street",
+  "icons": "pastel-corner",
+  "shape": "Smooth",
+  "font": "Nunito",
+  "corner": 20,
+  "day": {
+    "ink": "#2E2456",
+    "panel": "#F4F0FF",
+    "accent": "#B8324F",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#2E2456",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 60,
+      "inset": 22
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 22
+    }
+  },
+  "night": {
+    "ink": "#F5ECFF",
+    "panel": "#2A2150",
+    "accent": "#FFB0A0",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F5ECFF",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 60,
+      "inset": 22
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 22
+    }
+  }
+}

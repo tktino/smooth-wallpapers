@@ -4,7 +4,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
 from craft import *
 from render import SCENE
 
-DAY = dict(sky=["#2F6FD0", "#3F86DC", "#62A6E8", "#8EC4EE", "#F3C98A", "#F6B36A"], sun="#FFC93A", ray=["#FFDE86", "#FFB648"], hill=["#5B86C8", "#3E9C8C", "#2F8A55", "#1F6B45"], tree=["#2E8B4F", "#1E6E45", "#67A844"], trunk="#7A4A2A",
+DAY = dict(sky=["#1A4896", "#1D4F9F", "#62A6E8", "#8EC4EE", "#F3C98A", "#F6B36A"], sun="#FFC93A", ray=["#FFDE86", "#FFB648"], hill=["#5B86C8", "#3E9C8C", "#2F8A55", "#1F6B45"], tree=["#2E8B4F", "#1E6E45", "#67A844"], trunk="#7A4A2A",
            water=["#2C78B8", "#22649F", "#1A5288", "#154572"], power=1.12, lead="#23262C")
 NIGHT = dict(sky=["#0D1740", "#122052", "#1B2E6C", "#2A4386", "#3E5A9C", "#5470AC"], sun="#FFF0C4", ray=["#8FA6DC", "#6C86C8"], hill=["#22386E", "#1A3F5C", "#143A48", "#0F2C3A"], tree=["#1C4A4A", "#143A40", "#2C5E54"], trunk="#33283A",
              water=["#142C58", "#10244B", "#0D1D3F", "#0A1734"], power=.92, lead="#0B0D12")
@@ -12,7 +12,7 @@ NIGHT = dict(sky=["#0D1740", "#122052", "#1B2E6C", "#2A4386", "#3E5A9C", "#5470A
 
 def paint(name, i, over):
     c = DAY if i == 1 else NIGHT; w, h = SCENE[name]; x, y = grid(w, h, over=over); px = 360 / min(w, h) / over; tall = name == "tall"; H = 390 if tall else 180
-    x0, top, sx, sy, r = (0, 6, 36, -76, 40) if tall else (0, 22, 62, -36, 30)
+    x0, top, sx, sy, r = (0, 12, 36, -46, 35) if tall else (0, 26, 62, -18, 27)
     warp = 1.3 * noise(x * .02, y * .02, 5)
     who, col = np.zeros(x.shape, np.int32), []; n = [0]
 
@@ -24,10 +24,9 @@ def paint(name, i, over):
         k = np.floor(by).astype(np.int32)
         for v in np.unique(k[m]): pane(m & (k == v), colors[int(v) % len(colors)] if isinstance(colors, list) else colors)
     a, d = np.arctan2(x - sx, -(y - sy)), np.hypot(x - sx, y - sy); ones = np.ones(x.shape, bool)
-    # ---- Sky: wide rings around the sun, cut a few times
-    edges = [0, r * 2.3, r * 3.7, r * 5.3, r * 7.4, 9e9]
-    for k in range(5):
-        m = (d + warp >= edges[k]) & (d + warp < edges[k + 1]); cuts = [8, 7, 6, 5, 4][k]; split(m, (a / 2 / math.pi + .5 + .037 * k * k) * cuts, [c["sky"][4 - k], c["sky"][max(0, 3 - k)] if k % 2 else c["sky"][min(5, 5 - k)]])
+    # ---- Sky: one ring close to the sun, and above it large quiet fields in one deep blue: the clock stands on them, so no lead runs through it
+    ring = d + warp < r * 1.98; split(ring, (a / 2 / math.pi + .5) * 10 + .3, [c["sky"][2], c["sky"][3]])
+    split(~ring & (d + warp < r * 8.2), (a / 2 / math.pi + .5) * 2 + .53, [c["sky"][0], c["sky"][1]]); pane(d + warp >= r * 8.2, c["sky"][0])
     rays = (d < r * 1.55); split(rays, (a / 2 / math.pi + .5) * 14, c["ray"]); pane(d < r, c["sun"])
     # ---- Hills, far to near
     s = 1 if tall else 1.25
@@ -62,4 +61,4 @@ def lin_mix(a, b, t):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Leaded Hills", "added": "2026-12-28", "about": "Hills and a lake in stained glass. By night the moon stands behind it.", "tags": ["glass", "stained glass", "hills", "lake", "sun", "moon", "colorful", "day and night"]}, paint, {"tall": (390 - 116) / 780, "wide": (180 - 66) / 360}, over=1.5, jobs=2, lights=(1, 3))
+    scene(__file__, {"name": "Leaded Hills", "added": "2026-12-28", "about": "Hills and a lake in stained glass. By night the moon stands behind it.", "tags": ["glass", "stained glass", "hills", "lake", "sun", "moon", "colorful", "day and night"]}, paint, {"tall": (390 - 46 - 35 * 1.98 - 14) / 780, "wide": (180 - 18 - 27 * 1.98 - 10) / 360}, over=1.5, jobs=2, lights=(1, 3))

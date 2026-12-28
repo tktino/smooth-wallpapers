@@ -1,0 +1,70 @@
+{
+  "id": "reed-lake",
+  "name": "Reed Lake",
+  "kind": "scene",
+  "about": "One boat, and the evening has no hurry.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "reed-lake",
+  "icons": "woodblock",
+  "shape": "Square",
+  "font": "Lora",
+  "corner": 8,
+  "day": {
+    "ink": "#1D3646",
+    "panel": "#F5ECD9",
+    "accent": "#A83A24",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#1D3646",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 24,
+      "inset": 20
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 20
+    }
+  },
+  "night": {
+    "ink": "#F2E9D6",
+    "panel": "#1F3040",
+    "accent": "#F0A070",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F2E9D6",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 24,
+      "inset": 20
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 20
+    }
+  }
+}

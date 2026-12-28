@@ -1,0 +1,70 @@
+{
+  "id": "leaded-hills",
+  "name": "Leaded Hills",
+  "kind": "scene",
+  "about": "A window that has its own weather.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "leaded-hills",
+  "icons": "stained-glass",
+  "shape": "Arch",
+  "font": "Lora",
+  "corner": 14,
+  "day": {
+    "ink": "#1A2440",
+    "panel": "#F6F1E2",
+    "accent": "#9A4A0E",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#1A2440",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 42,
+      "inset": 21
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 21
+    }
+  },
+  "night": {
+    "ink": "#F6EBD0",
+    "panel": "#182040",
+    "accent": "#F7BE5A",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F6EBD0",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 42,
+      "inset": 21
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 21
+    }
+  }
+}

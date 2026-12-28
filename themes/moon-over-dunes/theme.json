@@ -1,0 +1,70 @@
+{
+  "id": "moon-over-dunes",
+  "name": "Moon over Dunes",
+  "kind": "scene",
+  "about": "The desert keeps the light on for you.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "moon-over-dunes",
+  "icons": "gradient",
+  "shape": "Pebble",
+  "font": "Nunito",
+  "corner": 36,
+  "day": {
+    "ink": "#3B1E55",
+    "panel": "#FBEDF3",
+    "accent": "#A33A5E",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#3B1E55",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 108,
+      "inset": 18
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 18
+    }
+  },
+  "night": {
+    "ink": "#FBEAF6",
+    "panel": "#2E1B4F",
+    "accent": "#FFB48A",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#FBEAF6",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 108,
+      "inset": 18
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 18
+    }
+  }
+}

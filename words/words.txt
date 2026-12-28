@@ -752,6 +752,19 @@ Sheets of satin paper before a low sun, each with a soft shadow of its own color
 Pastel Street	Pastellstraße
 A street corner on a stone quay, with small houses, awnings and plants, and still water.	Eine Straßenecke an einem steinernen Kai, mit kleinen Häusern, Markisen, Pflanzen und stillem Wasser.
 Painted wooden blocks stand like a small town, with one thread laid and sewn around them.	Bemalte Holzklötze stehen wie eine kleine Stadt, und ein Faden läuft und näht sich um sie herum.
+Out of the door	Vor der Tür
+Hills, streets, lakes and dunes	Hügel, Straßen, Seen und Dünen
+From up here you can see tomorrow coming.	Von hier oben sieht man den Morgen kommen.
+Four shops, one bench, and time for a cake.	Vier Läden, eine Bank und Zeit für ein Stück Kuchen.
+The hills put on something nice for the evening.	Die Hügel haben sich für den Abend schön gemacht.
+Somebody is always awake here.	Hier ist immer jemand wach.
+The whole evening, cut out of paper.	Der ganze Abend, aus Papier geschnitten.
+Cold air, clear head, nobody else up here.	Kalte Luft, klarer Kopf und sonst niemand hier oben.
+One boat, and the evening has no hurry.	Ein Boot, und der Abend hat es nicht eilig.
+A window that has its own weather.	Ein Fenster mit eigenem Wetter.
+Sit down. The rest can wait.	Setz dich. Der Rest kann warten.
+Everybody can look in, and nobody minds.	Jeder kann hineinsehen, und keinen stört es.
+The desert keeps the light on for you.	Die Wüste lässt das Licht für dich an.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1510,6 +1523,19 @@ Sheets of satin paper before a low sun, each with a soft shadow of its own color
 Pastel Street	Rue pastel
 A street corner on a stone quay, with small houses, awnings and plants, and still water.	Un coin de rue sur un quai de pierre, avec de petites maisons, des stores, des plantes et une eau calme.
 Painted wooden blocks stand like a small town, with one thread laid and sewn around them.	Des blocs de bois peints, dressés comme une petite ville, avec un fil posé et cousu autour d’eux.
+Out of the door	Dehors
+Hills, streets, lakes and dunes	Collines, rues, lacs et dunes
+From up here you can see tomorrow coming.	D'ici, on voit demain arriver.
+Four shops, one bench, and time for a cake.	Quatre boutiques, un banc et le temps d'un gâteau.
+The hills put on something nice for the evening.	Les collines se sont faites belles pour la soirée.
+Somebody is always awake here.	Ici, il y a toujours quelqu'un d'éveillé.
+The whole evening, cut out of paper.	Toute la soirée, découpée dans du papier.
+Cold air, clear head, nobody else up here.	Air froid, tête claire, et personne d'autre là-haut.
+One boat, and the evening has no hurry.	Une barque, et le soir n'est pas pressé.
+A window that has its own weather.	Une fenêtre qui a sa propre météo.
+Sit down. The rest can wait.	Asseyez-vous. Le reste peut attendre.
+Everybody can look in, and nobody minds.	Tout le monde peut regarder, et personne ne s'en plaint.
+The desert keeps the light on for you.	Le désert laisse la lumière allumée pour vous.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2275,6 +2301,19 @@ Sheets of satin paper before a low sun, each with a soft shadow of its own color
 Pastel Street	Calle pastel
 A street corner on a stone quay, with small houses, awnings and plants, and still water.	Una esquina en un muelle de piedra, con casitas, toldos, plantas y agua en calma.
 Painted wooden blocks stand like a small town, with one thread laid and sewn around them.	Bloques de madera pintados como un pueblecito, con un hilo tendido y cosido a su alrededor.
+Out of the door	Puertas afuera
+Hills, streets, lakes and dunes	Colinas, calles, lagos y dunas
+From up here you can see tomorrow coming.	Desde aquí arriba se ve llegar el mañana.
+Four shops, one bench, and time for a cake.	Cuatro tiendas, un banco y tiempo para un pastel.
+The hills put on something nice for the evening.	Las colinas se han puesto guapas para la noche.
+Somebody is always awake here.	Aquí siempre hay alguien despierto.
+The whole evening, cut out of paper.	Toda la tarde, recortada en papel.
+Cold air, clear head, nobody else up here.	Aire frío, mente despejada y nadie más aquí arriba.
+One boat, and the evening has no hurry.	Una barca, y la tarde no tiene prisa.
+A window that has its own weather.	Una ventana con su propio tiempo.
+Sit down. The rest can wait.	Siéntate. Lo demás puede esperar.
+Everybody can look in, and nobody minds.	Todos pueden mirar dentro y a nadie le importa.
+The desert keeps the light on for you.	El desierto te deja la luz encendida.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3057,6 +3096,19 @@ Sheets of satin paper before a low sun, each with a soft shadow of its own color
 Pastel Street	パステルの通り
 A street corner on a stone quay, with small houses, awnings and plants, and still water.	石の岸辺の街角。小さな家と日よけ、植物、そして静かな水。
 Painted wooden blocks stand like a small town, with one thread laid and sewn around them.	小さな町のように並ぶ色塗りの積み木。そのまわりを一本の糸が縫うように巡ります。
+Out of the door	ドアの外へ
+Hills, streets, lakes and dunes	丘、通り、湖、砂丘
+From up here you can see tomorrow coming.	ここからは、明日がやって来るのが見えます。
+Four shops, one bench, and time for a cake.	お店が4軒、ベンチがひとつ、ケーキを食べる時間も。
+The hills put on something nice for the evening.	丘も、夜のためにおしゃれをしました。
+Somebody is always awake here.	ここでは、いつもだれかが起きています。
+The whole evening, cut out of paper.	夕暮れをまるごと、紙から切り抜いて。
+Cold air, clear head, nobody else up here.	冷たい空気、すっきりした頭。ここにはほかにだれもいません。
+One boat, and the evening has no hurry.	小舟がひとつ。夕暮れは急ぎません。
+A window that has its own weather.	自分だけの天気をもつ窓。
+Sit down. The rest can wait.	座って。あとのことは、あとでいい。
+Everybody can look in, and nobody minds.	だれでものぞけて、だれも気にしません。
+The desert keeps the light on for you.	砂漠が、あなたのために明かりをつけています。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3839,3 +3891,16 @@ Sheets of satin paper before a low sun, each with a soft shadow of its own color
 Pastel Street	파스텔 거리
 A street corner on a stone quay, with small houses, awnings and plants, and still water.	돌로 쌓은 물가의 길모퉁이. 작은 집과 차양, 화초, 그리고 잔잔한 물.
 Painted wooden blocks stand like a small town, with one thread laid and sewn around them.	작은 마을처럼 서 있는 색칠한 나무 블록. 그 둘레를 실 한 가닥이 꿰매듯 돕니다.
+Out of the door	문밖으로
+Hills, streets, lakes and dunes	언덕, 거리, 호수, 모래언덕
+From up here you can see tomorrow coming.	이 위에서는 내일이 오는 게 보여요.
+Four shops, one bench, and time for a cake.	가게 넷, 벤치 하나, 그리고 케이크 먹을 시간.
+The hills put on something nice for the evening.	언덕도 저녁을 위해 멋을 냈어요.
+Somebody is always awake here.	여기엔 늘 누군가 깨어 있어요.
+The whole evening, cut out of paper.	저녁 풍경을 통째로 종이에서 오려 냈어요.
+Cold air, clear head, nobody else up here.	차가운 공기, 맑은 머리, 그리고 이 위엔 아무도 없어요.
+One boat, and the evening has no hurry.	배 한 척, 그리고 서두르지 않는 저녁.
+A window that has its own weather.	자기만의 날씨를 가진 창문.
+Sit down. The rest can wait.	앉으세요. 나머지는 기다려도 돼요.
+Everybody can look in, and nobody minds.	누구나 들여다볼 수 있고, 아무도 신경 쓰지 않아요.
+The desert keeps the light on for you.	사막이 당신을 위해 불을 켜 두었어요.

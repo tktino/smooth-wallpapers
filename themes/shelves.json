@@ -7,7 +7,9 @@
    "cobalt-room",
    "lilac-squiggle",
    "quiet-arches",
-   "olive-linen"
+   "olive-linen",
+   "hilltop-watch",
+   "reed-lake"
   ]
  },
  {
@@ -19,7 +21,9 @@
    "cobalt-room",
    "sunset-steps",
    "oxblood",
-   "ombre-drape"
+   "ombre-drape",
+   "wave",
+   "leaded-hills"
   ]
  },
  {
@@ -28,8 +32,17 @@
   "about": "Stone, linen and soft light",
   "themes": [
    "quiet-arches",
-   "olive-linen"
+   "olive-linen",
+   "reed-lake",
+   "ridge",
+   "cloud-chair"
   ]
+ },
+ {
+  "id": "outside",
+  "name": "Out of the door",
+  "about": "Hills, streets, lakes and dunes",
+  "kind": "scene"
  },
  {
   "id": "rooms",
