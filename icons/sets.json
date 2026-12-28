@@ -366,6 +366,150 @@
      "solid": 0.75
     }
    }
+  },
+  {
+   "id": "filled-outline",
+   "name": "Filled Outline",
+   "about": "Bright things with a thick dark line, like in a comic.",
+   "tags": [
+    "outline",
+    "colorful",
+    "bold",
+    "comic"
+   ],
+   "colors": [
+    "#FF5C68",
+    "#4D9BFF",
+    "#FFC933",
+    "#34C97B",
+    "#7B6CFF",
+    "#1A1838"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.75,
+     "solid": 1
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.75,
+     "solid": 1
+    }
+   }
+  },
+  {
+   "id": "sticker",
+   "name": "Sticker",
+   "about": "Cut out with a white border, a little crooked, and many of them smile.",
+   "tags": [
+    "sticker",
+    "cute",
+    "white border",
+    "playful"
+   ],
+   "colors": [
+    "#FF7F8E",
+    "#6DB7FF",
+    "#FFD24A",
+    "#62D29A",
+    "#B08BFF",
+    "#FFFFFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.8
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.8
+    }
+   }
+  },
+  {
+   "id": "gradient",
+   "name": "Gradient",
+   "about": "Two or three large soft shapes that shine through each other.",
+   "tags": [
+    "gradient",
+    "soft",
+    "modern",
+    "colorful"
+   ],
+   "colors": [
+    "#FF7A59",
+    "#E0246E",
+    "#7A2BF5",
+    "#3E7BFF",
+    "#23E08C",
+    "#FFC04A"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.8
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.8
+    }
+   }
+  },
+  {
+   "id": "pixel",
+   "name": "Pixel",
+   "about": "Drawn dot by dot, 24 by 24, with light from above.",
+   "tags": [
+    "pixel",
+    "retro",
+    "colorful",
+    "outline"
+   ],
+   "colors": [
+    "#F2555A",
+    "#4A92FF",
+    "#FFC93C",
+    "#35CF7C",
+    "#8C6CFF",
+    "#1B1A3A"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.75,
+     "solid": 1
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.75,
+     "solid": 1
+    }
+   }
   }
  ]
 }

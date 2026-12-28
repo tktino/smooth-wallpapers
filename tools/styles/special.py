@@ -36,7 +36,7 @@ DOOD = dict(
     settings=doodle(101, [(cog(50, 56, 44, 33, 8, .5, .72), "a"), (ring(50, 56, 14), "w")], [cog(50, 56, 44, 33, 8, .5, .72), ring(50, 56, 14)], [arc(50, 56, 23, 190, 270), "M94 10C100 14 102 20 101 27M95 28L101 28L104 22"]),
     games=doodle(111, [(_pad, "a")], [_pad, "M34 46V64M25 55H43", ring(70, 60, 5.5), ring(83, 49, 5.5)], ["M54 28C52 18 60 18 62 12S70 6 76 8", "M50 46H58"]))
 DOOD_C = dict(phone=("#FF8F7A", "#FFC94F"), messages=("#8CC4FF",), mail=("#FFE19A", "#FF9F9F"), camera=("#C3A9FF", "#8FE0E8"), photos=("#A2E2F5",), maps=("#A9E29A",), calendar=("#FF9FA8",), clock=("#FFD36A", "#FF9A7A"), music=("#F5A3DC", "#C3A9FF"), weather=("#A5D3FF",), settings=("#A9C6D8",), games=("#8FE0C8",))
-DOOD_N = dict(phone=("#C44A3A", "#A9750F"), messages=("#2F6DB8",), mail=("#A07A22", "#B8424A"), camera=("#6D4CC0", "#217F8C"), photos=("#247A98",), maps=("#3D8436",), calendar=("#BA3F50",), clock=("#A4741A", "#B84E2E"), music=("#A33C88", "#6D4CC0"), weather=("#3068A8",), settings=("#42687E",), games=("#21806A",))
+DOOD_N = dict(phone=("#E2574A", "#F09A1A"), messages=("#2F6DB8",), mail=("#F09A1A", "#E2504F"), camera=("#6D4CC0", "#217F8C"), photos=("#247A98",), maps=("#3D8436",), calendar=("#BA3F50",), clock=("#F09A1A", "#E8603A"), music=("#A33C88", "#6D4CC0"), weather=("#3068A8",), settings=("#42687E",), games=("#21806A",))
 
 # ---- Neon: bent tubes on dark glass that is cut round them. The light stays close to the tube.
 def neon(body, *tubes):
@@ -97,8 +97,8 @@ class Dots:
                 if c.isupper():                                   # a body: light on its upper edge, shade on its lower and right one
                     k = .76 if at(y + 1, x) == " " or at(y, x + 1) == " " else 1.42 if at(y - 1, x) == " " or at(y, x - 1) == " " else 1
                 o[y, x] = tone(self.c[c], k)
-        n = max(1, px // 24); im = Image.fromarray(o).resize((24 * n, 24 * n), Image.NEAREST)
-        out = Image.new("RGBA", (px, px)); out.paste(im, ((px - 24 * n) // 2,) * 2); return out
+        n = max(1, px // 27); im = Image.fromarray(o).resize((24 * n, 24 * n), Image.NEAREST); l, t, r, b = Image.fromarray(o).getchannel("A").getbbox()
+        out = Image.new("RGBA", (px, px)); e = (px - 27 * n) // 2; out.paste(im, (e + (27 - l - r) // 2 * n, e + (27 - t - b) // 2 * n)); return out      # always on the same grid
 
 
 W, K = "#FFFFFF", "#1B1A3A"
@@ -118,7 +118,7 @@ PIX = dict(
 
 # ---- Frosted Glass: something bright stands behind a frosted piece. Its shape and the colors behind it belong to the app.
 GLASS = dict(                                                   # behind, the pane, what is on it
-    phone=([C(76, 34, 28, "a"), C(24, 84, 16, "b")], "M18.0 20.2C22.7 8.6 35.4 6.3 41.2 16.7L47.0 29.5C49.4 35.3 47.0 39.9 42.4 43.4C37.8 46.9 37.8 50.4 41.2 55.0C45.9 62.0 50.5 66.6 57.5 70.1C62.1 72.4 64.4 71.2 67.9 66.6C71.4 62.0 76.0 60.8 81.8 64.3L93.4 72.4C102.7 78.2 100.4 91.0 90.0 96.8C80.7 102.6 70.2 102.6 58.6 97.9C33.1 87.5 16.9 66.6 11.1 42.2C8.8 34.1 14.6 28.3 18.0 20.2Z", []),
+    phone=([C(76, 34, 28, "a"), C(24, 84, 16, "b")], "M18.0 20.2C22.7 8.6 35.4 6.3 41.2 16.7L47.0 29.5C49.4 35.3 47.0 39.9 42.4 43.4C37.8 46.9 37.8 50.4 41.2 55.0C45.9 62.0 50.5 66.6 57.5 70.1C62.1 72.4 64.4 71.2 67.9 66.6C71.4 62.0 76.0 60.8 81.8 64.3L93.4 72.4C102.7 78.2 100.4 91.0 90.0 96.8C80.7 102.6 70.2 102.6 58.6 97.9C33.1 87.5 16.9 66.6 11.1 42.2C8.8 34.1 14.6 28.3 18.0 20.2Z", [L("M73 12C88 15 97 25 99 39M70 28C78 30 82 35 84 42", "w", 6.500)]),
     messages=([F("M42 6H82C95 6 104 15 104 28V48C104 61 95 70 82 70H42C29 70 20 61 20 48V28C20 15 29 6 42 6Z")], "M26 34H70C82 34 90 42 90 54V70C90 82 82 90 70 90H44L26 102C23 104 20 102 20 99V89C10 87 4 80 4 70V54C4 42 14 34 26 34Z", [C(28, 62, 5.500, "w"), C(47, 62, 5.500, "w"), C(66, 62, 5.500, "w")]),
     mail=([C(76, 32, 27, "a"), C(24, 78, 21, "b")], "M22 26H86C97 26 104 33 104 44V78C104 89 97 96 86 96H22C11 96 4 89 4 78V44C4 33 11 26 22 26Z", [L("M20 44L46 63C51 67 57 67 62 63L88 44", "w", 6.500)]),
     camera=([R(12, 10, 46, 46, 14, "b"), C(76, 74, 27, "a")], "M38 20H70L78 30H88C98 30 104 36 104 46V80C104 90 98 96 88 96H20C10 96 4 90 4 80V46C4 36 10 30 20 30H30Z", [O(54, 62, 17, "w", 6.500), C(54, 62, 6, "w"), C(88, 45, 4, "w")]),
@@ -130,10 +130,10 @@ GLASS = dict(                                                   # behind, the pa
     weather=([C(70, 38, 33, "a")], "M30 100C15 100 4 90 4 76C4 63 14 54 26 53C30 40 41 32 54 32C69 32 80 42 83 55C96 56 104 65 104 77C104 91 94 100 80 100Z", []),
     settings=([F(cog(44, 44, 42, 31, 8, .5, .72)), C(44, 44, 11, "b")], ring(71, 71, 33, False), [L("M54 62H60M76 62H88M54 80H68M84 80H88", "w", 5), O(68, 62, 6.500, "w", 5), O(76, 80, 6.500, "w", 5)]),
     games=([C(30, 34, 26, "a"), C(82, 72, 24, "b")], "M34 24H74C90 24 98 34 101 50L104 76C106 90 99 98 89 98C81 98 76 93 72 86L69 80H39L36 86C32 93 27 98 19 98C9 98 2 90 4 76L7 50C10 34 18 24 34 24Z", [L("M34 42V62M24 52H44", "w", 7), C(70, 59, 5.500, "w"), C(83, 46, 5.500, "w")]))
-GLASS_C = dict(phone=(("#2FE38B", "#0A9C6C"), ("#C9F24B", "#5BD36A")), messages=(("#FF6FB1", "#F0386B"), ("#FFFFFF",)), mail=(("#FF9A3D", "#F2452F"), ("#FF4F9A", "#B32BE0")), camera=(("#8A5CFF", "#4B26D9"), ("#35C8F5", "#2E7BFF")), photos=(("#3FD0F2", "#2A66F0"), ("#FFFFFF",)), maps=(("#FF6B5A", "#E0244A"), ("#FFFFFF",)), calendar=(("#FF7A45", "#EE3350"), ("#FFC53D", "#FF9A2B")),
+GLASS_C = dict(phone=(("#19C878", "#077A5C"), ("#A8E02E", "#2FB457")), messages=(("#FF6FB1", "#F0386B"), ("#FFFFFF",)), mail=(("#FF9A3D", "#F2452F"), ("#FF4F9A", "#B32BE0")), camera=(("#8A5CFF", "#4B26D9"), ("#35C8F5", "#2E7BFF")), photos=(("#3FD0F2", "#2A66F0"), ("#FFFFFF",)), maps=(("#FF6B5A", "#E0244A"), ("#FFFFFF",)), calendar=(("#FF7A45", "#EE3350"), ("#FFC53D", "#FF9A2B")),
                clock=(("#8C6CFF", "#4C2BE0"), ("#3AD6E8", "#2A8BF5")), music=(("#D64BFF", "#7A2BF0"), ("#FFFFFF",)), weather=(("#FFD23D", "#FF8A1F"), ("#FFFFFF",)), settings=(("#5B8CFF", "#3140D0"), ("#DCE6FF",)), games=(("#FF5FA0", "#E02A5A"), ("#37C6F0", "#3A55F0")))
 
-TINT = dict(weather="#5F93F2", mail="#F0567A", photos="#4C7DF5", games="#9A5BE8", maps="#EE5A78")
+TINT = dict(phone="#0FA868", weather="#5F93F2", mail="#F0567A", photos="#4C7DF5", games="#9A5BE8", maps="#EE5A78")
 
 
 def frosted(job, px, dark):
@@ -151,11 +151,11 @@ def frosted(job, px, dark):
     b = part(back); m = part([F(pane, "w")])[..., 3:]; n = lambda h: np.array([int(h[i:i + 2], 16) for i in (1, 3, 5)], np.float32) / 255
     y, x = np.mgrid[0:px, 0:px].astype(np.float32) / px; g = np.clip((x + y) / 2, 0, 1)
     base = n(GLASS_C[job][0][1]); tint = n(TINT[job]) if job in TINT else base * .6 + n(GLASS_C[job][0][0]) * .4                 # the glass has a little of the color behind it, so it can be seen where nothing is
-    body = over(solid(np.full((px, px), .62, np.float32), tint), soft(b, 6.500) * .95); body = over(body, solid(.30 * (1 - g) + .05, np.ones(3, np.float32)))
-    shade = soft(solid(m[..., 0], n("#141A3C")), 3); shade = down(shade, 2) * .30 * (1 - m)
+    body = over(solid(np.full((px, px), .82, np.float32), tint * .92), soft(b, 6.500) * .97); body = over(body, solid(.20 * (1 - g) + .02, np.ones(3, np.float32)))
+    shade = soft(solid(m[..., 0], n("#141A3C")), 3); shade = down(shade, 2) * .42 * (1 - m)
     out = over(over(b, shade), body * m)
     line = part([L(pane, "w", 3.200)]) * m * (.95 - .62 * np.clip(g * 1.300 - .1, 0, 1))[..., None]
-    drop = down(soft(part(front), 1.200), 1.300) * [0, 0, 0, .28] if front else 0 * b
+    drop = down(soft(part(front), 1.200), 1.300) * [0, 0, 0, .42] if front else 0 * b
     return picture(over(over(over(out, line.astype(np.float32)), drop.astype(np.float32)), part(front) if front else 0 * b))
 
 

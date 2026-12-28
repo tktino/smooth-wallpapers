@@ -19,6 +19,10 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | Toy Shelf | Round things in bright colors, with light and a soft shadow | `icons/toy-shelf/` |
 | Pastel Shelf | The same things in milky pastel | `icons/pastel-shelf/` |
 | Glass Shelf | Things of violet and blue glass with a light inside | `icons/glass-shelf/` |
+| Filled Outline | Bright things with a thick dark line | `icons/filled-outline/` |
+| Sticker | Cut out with a white border, many with a face | `icons/sticker/` |
+| Gradient | Large soft shapes that shine through each other | `icons/gradient/` |
+| Pixel | 24 by 24 dots with a dark line | `icons/pixel/` |
 
 ## The 61 jobs
 
@@ -40,6 +44,10 @@ Every set has all of them: phone, messages, mail, camera, photos, maps, calendar
 `icons/<set>/<job>.webp` is 432 by 432 on a clear ground. The edge is in the picture and works on every wallpaper. Cut Paper brings its own tile: do not cut it again.
 
 Toy Shelf, Pastel Shelf and Glass Shelf have no edge in the picture. Their `day` and `night` carry a `halo` instead: `width` in units of 108 and how `solid` it is, 0 to 1. The launcher lays it under the picture, light on a dark ground and dark on any other. The soft shadow in the picture is thinner than the thing and gets none. Where the thing itself is, the halo is left out, so glass stays clear. Without the halo many of these icons are hard to see.
+
+**Drawn in layers:** Filled Outline, Sticker, Gradient and Pixel come from `tools/styles/`. `fit.py` measures how much of its square a thing fills and makes light things a little larger and heavy ones a little smaller. `pack.py` writes the pictures, then `tools/icons.py` checks them.
+
+**Pixel** has dots of 16 by 16 in a picture of 432, all on one grid of 27 by 27. To keep it pixel art, take the middle of every dot, enlarge that by the largest whole number that fits, without a filter, and put it in the middle. Its halo is a hairline: only `width` .75.
 
 ## What the check asks for
 

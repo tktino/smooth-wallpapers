@@ -1,11 +1,13 @@
 """python3 tools/styles/look.py <picture> <style>...   the twelve icons of some styles, large, on a light and a dark ground, and at 144 pixels"""
-import importlib, sys
+import importlib, json, sys
 from concurrent.futures import ProcessPoolExecutor
 from pen import *
 from PIL import Image, ImageFilter
+from icons import blur
 from drawing import Drawings, NIGHT, WHITE
 
 SOURCES = ("lines", "colors", "special")
+WHOLE = {"filled": "filled-outline", "stickers": "sticker", "gradients": "gradient", "pixels": "pixel"}         # those with all 61
 
 
 def styles():
@@ -13,12 +15,18 @@ def styles():
     for m in SOURCES:
         if (pathlib.Path(__file__).parent / f"{m}.py").exists():
             out |= importlib.import_module(m).STYLES
+    for m, k in WHOLE.items():
+        if (pathlib.Path(__file__).parent / f"{m}.py").exists():
+            out[k] = {**importlib.import_module(m).STYLE, "fit": k}
     return out
+
+
+FIT = json.loads(p.read_text()) if (p := pathlib.Path(__file__).with_name("fit.json")).exists() else {}     # from fit.py: size and place, so that all weigh the same
 
 
 def edge(im, solid, dark, width=1.2):
     """The thin soft edge that the launcher lays under a thing: as edged() in tools/icons.py on icon-sets."""
-    a = im.getchannel("A"); z = np.asarray(a.filter(ImageFilter.GaussianBlur(width * im.width / 108)), np.float32) / 255; b = np.asarray(a, np.float32) / 255
+    a = im.getchannel("A"); b = np.asarray(a, np.float32) / 255; z = blur(np.clip((b - .6) / .3, 0, 1), width * im.width / 108)
     q = np.zeros((*b.shape, 4), np.uint8); q[..., :3] = WHITE if dark else NIGHT; q[..., 3] = np.clip(z * 2, 0, 1) * (1 - np.clip((b - .6) / .2, 0, 1)) * solid * 255
     return Image.alpha_composite(Image.fromarray(q), im)
 
@@ -30,6 +38,8 @@ def icon(s, job, px, dark):
     else:
         c = {**s["colors"], **(s.get("night", {}) if dark else {})}
         q = s["jobs"][job]; q = {**q, "colors": {**q.get("colors", {}), **(q.get("night", {}) if dark else {})}}
+        if s.get("fit") in FIT:
+            z, x, y = FIT[s["fit"]][job]; q = {**q, "layers": [{"group": q["layers"], "size": z, "move": [x, y]}]}
         im = Drawings({"format": 1, "colors": c, "jobs": {job: q}, "looks": {"x": {}}}).icon(job, "x", px)
     if s.get("halo"):                                            # Line and Glyph change their ink, so their edge is the other one
         im = edge(im, s["halo"], (not dark) if "night" in s else dark, s.get("edge", 1.2))

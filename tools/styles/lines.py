@@ -69,8 +69,8 @@ OUT = dict(
     games=[L("M12 74H96V97H12ZM54 74V46", w=w), O(54, 29, 17, "b", w), L("M76 60H84", "b", w + 1)])
 OUT_NIGHT = dict(phone=("#3DD693", "#FFC04A"), messages=("#7DA6FF", "#FF8CCB"), mail=("#FF7B80", "#FFC457"), camera=("#AC97FF", "#4FCDEB"), photos=("#4FD0CC", "#FF9F68"), maps=("#62D494", "#FF7D83"), calendar=("#FF7F92", "#7DA6FF"),
                  clock=("#8FA8FF", "#FFA55C"), music=("#D58BFF", "#FF85B0"), weather=("#6FBEFF", "#5EDCDC"), settings=("#A9B8DC", "#FFA55C"), games=("#94A3FF", "#FF7B80"))
-OUT_COLORS = dict(phone=("#0B8A57", "#D98200"), messages=("#2B6BF0", "#E0439A"), mail=("#E23B45", "#C98000"), camera=("#6A4BE0", "#0C93B8"), photos=("#0C8F8F", "#E8692A"), maps=("#1A8F56", "#E5363F"), calendar=("#D93A52", "#2B6BF0"),
-                  clock=("#3B62E8", "#E0701A"), music=("#A23BD6", "#E5407F"), weather=("#1F86D8", "#1BA3A8"), settings=("#5C6C94", "#E0701A"), games=("#4458D8", "#E23B45"))
+OUT_COLORS = dict(phone=("#0B8A57", "#B45F00"), messages=("#2B6BF0", "#E0439A"), mail=("#E23B45", "#A35F00"), camera=("#6A4BE0", "#0C93B8"), photos=("#0C8F8F", "#C94F12"), maps=("#1A8F56", "#E5363F"), calendar=("#D93A52", "#2B6BF0"),
+                  clock=("#3B62E8", "#BF5410"), music=("#A23BD6", "#E5407F"), weather=("#1F86D8", "#1BA3A8"), settings=("#5C6C94", "#BF5410"), games=("#4458D8", "#E23B45"))
 
 # ---- Filled Outline: like a page of a comic. Ink all round, plain color, one hard shade and one spark of light.
 w = 5.5

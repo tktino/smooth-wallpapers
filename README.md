@@ -367,7 +367,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Thirteen sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Seventeen sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -408,6 +408,22 @@ Thirteen sets, 61 icons in each. Every app is a thing of its own, not a sign on 
 **Glass Shelf**: things of violet and blue glass, with a small warm light inside.
 
 <img src="docs/icons/glass-shelf.webp" width="760" alt="61 icons of violet and blue glass">
+
+**Filled Outline**: bright things with a thick dark line, like in a comic.
+
+<img src="docs/icons/filled-outline.webp" width="760" alt="61 icons with a thick dark line">
+
+**Sticker**: cut out with a white border, and many of them smile.
+
+<img src="docs/icons/sticker.webp" width="760" alt="61 icons as stickers with a white border">
+
+**Gradient**: large soft shapes that shine through each other.
+
+<img src="docs/icons/gradient.webp" width="760" alt="61 icons of soft shapes with color gradients">
+
+**Pixel**: drawn dot by dot, 24 by 24.
+
+<img src="docs/icons/pixel.webp" width="760" alt="61 pixel icons">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

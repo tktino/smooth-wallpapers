@@ -54,7 +54,7 @@ DUAL = dict(
     settings=[F(cog(54, 54, 49, 38, 8, .44, .66) + ring(54, 54, 21), "b"), F(ring(54, 54, 21, False) + ring(54, 54, 9))],
     games=[F("M34 22H74C89 22 97 32 99 47L103 74C104 87 98 95 89 95C82 95 78 91 74 85L69 77H39L34 85C30 91 26 95 19 95C10 95 4 87 5 74L9 47C11 32 19 22 34 22Z", "b"), F("M30 40C30 35 38 35 38 40V46H44C49 46 49 54 44 54H38V60C38 65 30 65 30 60V54H24C19 54 19 46 24 46H30Z"), C(69, 57, 6.5), C(83, 44, 6.5)])
 DUAL_C = dict(phone=("#0B8F5B", "#8FE0B6"), messages=("#2C5FE8", "#A3BFFF"), mail=("#D9304A", "#FFADB3"), camera=("#6B3FE0", "#C6B1FF"), photos=("#0A82A8", "#93DAEE"), maps=("#CF4412", "#FFBE94"), calendar=("#C22C74", "#FFAED2"), clock=("#B06000", "#FFD07A"), music=("#9A2FD0", "#E3AEFF"), weather=("#1B6FD0", "#A2D2FF"), settings=("#4A5A7E", "#B9C6E0"), games=("#0C8482", "#92DEDA"))
-DUAL_N = dict(phone=("#5CEBA8", "#1C7D55"), messages=("#A9C3FF", "#3A62D0"), mail=("#FFB0B5", "#C23A50"), camera=("#CDBAFF", "#6A48CC"), photos=("#A0E4F6", "#1B7A98"), maps=("#FFC6A0", "#BC4E22"), calendar=("#FFB8D8", "#B03A72"), clock=("#FFD98C", "#A5690F"), music=("#EBC0FF", "#8D3BB8"), weather=("#B2DAFF", "#2C6CB8"), settings=("#D3DDF2", "#5B6B90"), games=("#9FE8E4", "#1B7E7C"))
+DUAL_N = dict(phone=("#5CEBA8", "#1C7D55"), messages=("#A9C3FF", "#3A62D0"), mail=("#FFC4C8", "#EE4F68"), camera=("#CDBAFF", "#6A48CC"), photos=("#A0E4F6", "#1B7A98"), maps=("#FFD9BE", "#F2743A"), calendar=("#FFB8D8", "#B03A72"), clock=("#FFEDB0", "#F2A51E"), music=("#EBC0FF", "#8D3BB8"), weather=("#B2DAFF", "#2C6CB8"), settings=("#D3DDF2", "#5B6B90"), games=("#9FE8E4", "#1B7E7C"))
 
 # ---- Sticker: cut out with a white border, a little crooked, and everybody has a face.
 def face(x, y, s=1.0, mood=0, c="k"):
