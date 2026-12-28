@@ -251,6 +251,21 @@
    ]
   },
   {
+   "name": "1.59.1",
+   "title": "Search in the dock's All apps",
+   "state": "next",
+   "items": [
+    {
+     "t": "In the dock over other apps, tap All apps to search",
+     "s": "next"
+    },
+    {
+     "t": "Fix: title, icons and names line up in that panel",
+     "s": "next"
+    }
+   ]
+  },
+  {
    "name": "2.0",
    "title": "Finds the app behind the ads",
    "state": "later",
