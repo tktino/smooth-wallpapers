@@ -650,6 +650,8 @@ Butter walls, a checkered floor, and a very good tower.	Buttergelbe Wände, ein 
 Three painted shapes that wandered into a peach room.	Drei bemalte Formen, die sich in ein pfirsichfarbenes Zimmer verirrt haben.
 A velvet seat that thinks it is a pearl.	Ein Samtsitz, der sich für eine Perle hält.
 A mirror that melted, and liked it.	Ein Spiegel, der geschmolzen ist und es mochte.
+A sunset, kept in cubes.	Ein Sonnenuntergang, in Würfeln aufbewahrt.
+Heavy curtains, low light, first row.	Schwere Vorhänge, gedämpftes Licht, erste Reihe.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1305,6 +1307,8 @@ Butter walls, a checkered floor, and a very good tower.	Des murs jaune beurre, u
 Three painted shapes that wandered into a peach room.	Trois formes peintes qui se sont égarées dans une pièce couleur pêche.
 A velvet seat that thinks it is a pearl.	Un siège de velours qui se prend pour une perle.
 A mirror that melted, and liked it.	Un miroir qui a fondu, et qui a aimé ça.
+A sunset, kept in cubes.	Un coucher de soleil, gardé en cubes.
+Heavy curtains, low light, first row.	Lourds rideaux, lumière tamisée, premier rang.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -1966,6 +1970,8 @@ Butter walls, a checkered floor, and a very good tower.	Paredes de color mantequ
 Three painted shapes that wandered into a peach room.	Tres formas pintadas que se colaron en una habitación color melocotón.
 A velvet seat that thinks it is a pearl.	Un asiento de terciopelo que se cree una perla.
 A mirror that melted, and liked it.	Un espejo que se derritió, y le gustó.
+A sunset, kept in cubes.	Una puesta de sol, guardada en cubos.
+Heavy curtains, low light, first row.	Cortinas pesadas, luz tenue, primera fila.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2644,6 +2650,8 @@ Butter walls, a checkered floor, and a very good tower.	バター色の壁と、
 Three painted shapes that wandered into a peach room.	桃色の部屋に迷い込んだ、色を塗った三つのかたち。
 A velvet seat that thinks it is a pearl.	自分を真珠だと思っている、ベルベットの椅子。
 A mirror that melted, and liked it.	溶けてしまって、それが気に入った鏡。
+A sunset, kept in cubes.	四角いガラスにしまった夕焼け。
+Heavy curtains, low light, first row.	重いカーテン、落とした明かり、最前列。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3322,3 +3330,5 @@ Butter walls, a checkered floor, and a very good tower.	버터색 벽, 체크무
 Three painted shapes that wandered into a peach room.	복숭아색 방에 흘러든, 색칠한 모양 세 개.
 A velvet seat that thinks it is a pearl.	스스로를 진주라고 여기는 벨벳 의자.
 A mirror that melted, and liked it.	녹아내렸는데, 그게 마음에 든 거울.
+A sunset, kept in cubes.	네모난 유리 속에 담아 둔 노을.
+Heavy curtains, low light, first row.	묵직한 커튼, 낮춘 조명, 맨 앞줄.
