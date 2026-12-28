@@ -285,14 +285,14 @@
     "drawn": "all",
     "halo": {
      "width": 1.2,
-     "solid": 0.7
+     "solid": 0.95
     }
    },
    "night": {
     "drawn": "all",
     "halo": {
      "width": 1.2,
-     "solid": 0.7
+     "solid": 0.95
     }
    }
   },
@@ -321,14 +321,14 @@
     "drawn": "all",
     "halo": {
      "width": 1.2,
-     "solid": 0.75
+     "solid": 0.95
     }
    },
    "night": {
     "drawn": "all",
     "halo": {
      "width": 1.2,
-     "solid": 0.75
+     "solid": 0.95
     }
    }
   },
@@ -428,14 +428,14 @@
     "drawn": "all",
     "halo": {
      "width": 1.2,
-     "solid": 0.8
+     "solid": 0.95
     }
    },
    "night": {
     "drawn": "all",
     "halo": {
      "width": 1.2,
-     "solid": 0.8
+     "solid": 0.95
     }
    }
   },
@@ -528,14 +528,14 @@
     "drawn": "all",
     "halo": {
      "width": 1.2,
-     "solid": 0.75
+     "solid": 0.95
     }
    },
    "night": {
     "drawn": "all",
     "halo": {
      "width": 1.2,
-     "solid": 0.75
+     "solid": 0.95
     }
    }
   },

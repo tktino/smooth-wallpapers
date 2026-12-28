@@ -1131,323 +1131,323 @@
    "preview": {
     "day": {
      "path": "icons/little-town/preview/day.webp",
-     "bytes": 40048,
-     "sha256": "a4f443638e45f7105b2c8d7477cb6c8ab5329d5a8e60fc7ff18c856e6bea4549"
+     "bytes": 38564,
+     "sha256": "1b4c9818e12f0a920a6db0b095365180262d2f67e1b5d8cb378b58a5f544ffc1"
     },
     "night": {
      "path": "icons/little-town/preview/night.webp",
-     "bytes": 35224,
-     "sha256": "91376cdbe5779e838fc78460c6a0a893ba1c07eaed1bce9bc131c2b0fe462a72"
+     "bytes": 37832,
+     "sha256": "de2d74acedda661e6edf3585bb4b2628f8e070fd79c351f76b49ae695902f487"
     }
    },
    "files": {
     "assistant.webp": {
      "path": "icons/little-town/assistant.webp",
-     "bytes": 14334,
-     "sha256": "47d38239874797cbc149141b0a9b8c34b56d526eeaf65256299b9748994ab146"
+     "bytes": 16024,
+     "sha256": "454e4245464cc9af1aa6ae617561ad7aa133b2456a01b5ba3e66212fa6eb3923"
     },
     "bank.webp": {
      "path": "icons/little-town/bank.webp",
-     "bytes": 15526,
-     "sha256": "ed01bbb66cccde0b0c51797a29e66269f0a20b8a32dadf6b13c6d29d2984881f"
+     "bytes": 16482,
+     "sha256": "761f6a46522b417e3177bcb6f51fe568312c25da17e0354b6fd0fcd19a6bf483"
     },
     "books.webp": {
      "path": "icons/little-town/books.webp",
-     "bytes": 19732,
-     "sha256": "406b8cb0f8f147509b3fa7ecbc3f9414fb1ab0146510072696c7f3324396c761"
+     "bytes": 22290,
+     "sha256": "3f3f80657a11de3fe430379d7af7ddc96d84016fc8e09e6be3a70399fbdda3bf"
     },
     "browser.webp": {
      "path": "icons/little-town/browser.webp",
-     "bytes": 17976,
-     "sha256": "bc0238bacfa6ffa5d59a56aa3e5e694f04c6e55ffb212ba05c3712045461f63f"
+     "bytes": 19840,
+     "sha256": "446f2b055497beec4eebcc9552477f681a4e0ae771b57a574c509f30e93f52c5"
     },
     "calculator.webp": {
      "path": "icons/little-town/calculator.webp",
-     "bytes": 15822,
-     "sha256": "39a68a341c90fc59dd3adcdf519723e5976a55a85f11ed038028e65fcea838ef"
+     "bytes": 17882,
+     "sha256": "5458e234f509fee14ebd43c5753f25eef0556b52fef9359447f2097167b778c3"
     },
     "calendar.webp": {
      "path": "icons/little-town/calendar.webp",
-     "bytes": 17260,
-     "sha256": "7be45f4542386a13ca3e69fc553e68f4cc4c7c07a402091f02589b0293ebd250"
+     "bytes": 19904,
+     "sha256": "9174623b7c61ee2282fcb8d7b4c7338e914b20ac0a55dcf632ae728ce0f17909"
     },
     "calm.webp": {
      "path": "icons/little-town/calm.webp",
-     "bytes": 16890,
-     "sha256": "4151e5173380986e812d6b802c6778b7a08f80a614c33fce22f0c285feaed094"
+     "bytes": 18968,
+     "sha256": "c80f62701be51684e5148b41be959c36afa6336d9d2b85e0fbb48cf9381d3c8b"
     },
     "camera.webp": {
      "path": "icons/little-town/camera.webp",
-     "bytes": 16944,
-     "sha256": "34823a94b6877e713b2ecd35ac7527b3b7fcece8b7e8bb254135e82e6893aace"
+     "bytes": 19076,
+     "sha256": "dfdc94e187f26f104bf4339834a5f7761dc1b40f59acddeab50d7ef4d64e7ad5"
     },
     "car.webp": {
      "path": "icons/little-town/car.webp",
-     "bytes": 17900,
-     "sha256": "1dd1b50e28252a77d119e3a5d392858813a21c538233455508f5fc5fa734ecfa"
+     "bytes": 20080,
+     "sha256": "4f5c02f0e7240d398edaece3939bd9ff1f544fcd18f54407974caf5c05522266"
     },
     "clock.webp": {
      "path": "icons/little-town/clock.webp",
-     "bytes": 15918,
-     "sha256": "23427a7762d4eddc25dda149bc9f1ba5adf4d2e8cb45dc8b76b58a241ad3d131"
+     "bytes": 17576,
+     "sha256": "1c58efbe36c7bdb86aae8a729835136df17b440590d46186ca7f26d5b24ecb8a"
     },
     "cloud.webp": {
      "path": "icons/little-town/cloud.webp",
-     "bytes": 17518,
-     "sha256": "2448ca67b400f4d0dcc383321e5872e3c3909661cff210f40ae1fda3e40caeef"
+     "bytes": 19540,
+     "sha256": "5b70547342895497200beb93011653eb34e5def175f55aac92a60cfc36f6a798"
     },
     "coffee.webp": {
      "path": "icons/little-town/coffee.webp",
-     "bytes": 16082,
-     "sha256": "3f41794ca7be018457f3a9d954591ba5797c697962804e813bd42934727f0361"
+     "bytes": 17918,
+     "sha256": "98c1f66dff79d4b0d8919c1a68a85792a026000681aec59b1862176d12bce097"
     },
     "compass.webp": {
      "path": "icons/little-town/compass.webp",
-     "bytes": 18094,
-     "sha256": "8d7a5ecc2d96eb5be4b41186a91dd190a763deda21f567dc97c74d3f78bcf60b"
+     "bytes": 20362,
+     "sha256": "2d0633188a29189353d3d9da236af9a4bda301560dd4adb523b2cb3cef87f5ed"
     },
     "contacts.webp": {
      "path": "icons/little-town/contacts.webp",
-     "bytes": 17096,
-     "sha256": "de20bc9620a8e872dfbd1f2305e3d78495b1ec23603335c7e627964efa54a933"
+     "bytes": 18998,
+     "sha256": "7e3666bed0d3436060199ad99c780881606d281c9b0e7471c0bcc055eeb9e531"
     },
     "downloads.webp": {
      "path": "icons/little-town/downloads.webp",
-     "bytes": 15514,
-     "sha256": "ff85042956a2c3b8a89a96935f65dacb5167e50497d8dd43b2b6a1c9a7be4aee"
+     "bytes": 17430,
+     "sha256": "295c26330d3eaff6b84cb95f93210b92b3ad1983eddbef622959d5413fb73244"
     },
     "drawing.webp": {
      "path": "icons/little-town/drawing.webp",
-     "bytes": 15316,
-     "sha256": "aa47368fac3eef6b764b30de0f0f9dd8bf8e585990c26de6931f06c90ea0fce7"
+     "bytes": 17062,
+     "sha256": "8bb35cf89d1a73e07db6bdcc58ae25ea8b9a5fc924d460c9d55d43300bd276a0"
     },
     "files.webp": {
      "path": "icons/little-town/files.webp",
-     "bytes": 16826,
-     "sha256": "85faf4875ce18b9f85a09b8491a553efd0edd1d387b8ab19db4a392ee6be48eb"
+     "bytes": 19040,
+     "sha256": "a3ec6b12cdc73799980694ca9bf2eb3dea011c0ab51a95cb3d542fb76148c983"
     },
     "fitness.webp": {
      "path": "icons/little-town/fitness.webp",
-     "bytes": 16118,
-     "sha256": "64b7a87d4eee56a80647e4aec2945db7519118f473811e99ad6614491fbaa090"
+     "bytes": 17840,
+     "sha256": "b49accead64a19426dacef25a5e808a664a3fa04c9b846a916e49d65a3ca278c"
     },
     "flashlight.webp": {
      "path": "icons/little-town/flashlight.webp",
-     "bytes": 18868,
-     "sha256": "afe7eb470aa98d436ab0ab72bca5a3671fe22ab9aedff00edabe52972d0efc45"
+     "bytes": 20914,
+     "sha256": "ec20946a3b5cf86ff4764bed29acd1fba6843d706a4fde8ac5b5b14929bad71a"
     },
     "flights.webp": {
      "path": "icons/little-town/flights.webp",
-     "bytes": 16780,
-     "sha256": "9f8181da76e75abc925c2fe34e41e80c55d7be2175740bf67e6686394bd5c598"
+     "bytes": 18710,
+     "sha256": "722ba2a3f64663b59317b2b9768ba9ecfacf5211c98d0414869f0be27b97f26e"
     },
     "food.webp": {
      "path": "icons/little-town/food.webp",
-     "bytes": 15920,
-     "sha256": "3b27173f5b9033da7bf455aa84373183af597d01af67ac126771d91be7aa77ae"
+     "bytes": 18210,
+     "sha256": "e8377d13975de966565b543e831092561ed84f1cf988c5f2311a9c663f9e999e"
     },
     "games.webp": {
      "path": "icons/little-town/games.webp",
-     "bytes": 17256,
-     "sha256": "3fd7b87a51414171cf2cd1352e07ef0169a3356cd1e1baf1cfb0cf35f44a7867"
+     "bytes": 18818,
+     "sha256": "4333b3a51235839b91bf292fdaafe2b3a8c23b9100e6f7e792b3a439244699a7"
     },
     "gifts.webp": {
      "path": "icons/little-town/gifts.webp",
-     "bytes": 15646,
-     "sha256": "8d5425f3a23d09fcd016fd069cbf8ed1bb4fc0c077e118ae8c8fccdae91cb9f4"
+     "bytes": 17552,
+     "sha256": "76a52808dae0c7dd514275a04271f50939e67e99ea2dc9a0a08853a487c0c875"
     },
     "health.webp": {
      "path": "icons/little-town/health.webp",
-     "bytes": 18420,
-     "sha256": "b2d50de4578bbcb6e782526a937a134bbfa990035f7cc8cf4a0c44de4afeef52"
+     "bytes": 20744,
+     "sha256": "e1934bd4b3393cfa3c207e121543381b0e0eadca8e11d7737b1cc9be4afab83c"
     },
     "home.webp": {
      "path": "icons/little-town/home.webp",
-     "bytes": 16398,
-     "sha256": "36ec8cf535e4e38a837f3a707fae3dd2bb5a3b6796fac36687609f0429ede1ce"
+     "bytes": 18442,
+     "sha256": "8dda05557e53f3fb768c51e0070bad9a672801eacc69d1651c7ffe0cee226842"
     },
     "mail.webp": {
      "path": "icons/little-town/mail.webp",
-     "bytes": 16764,
-     "sha256": "95465b5d13b81550888f2ff4789c40d83770927f349142fe432422135f05d35c"
+     "bytes": 18784,
+     "sha256": "7530ed4d34de1a75d57a68ab26b2a641ea161a9278995cfd3d5b6942340a93c3"
     },
     "maps.webp": {
      "path": "icons/little-town/maps.webp",
-     "bytes": 17728,
-     "sha256": "ed7e14505dfe6831eadca93aabcf30583c0b47a515ffde47f069e364e6db666a"
+     "bytes": 19094,
+     "sha256": "bbbfdb4c0bd74debc4c73542ce466c241a4fa868db9df4226a993f0b43583c2b"
     },
     "meetings.webp": {
      "path": "icons/little-town/meetings.webp",
-     "bytes": 16390,
-     "sha256": "9aecb369071506fbae170aa1fcefdd8fc096e19b064ec90ee07ec13dd1e50d5f"
+     "bytes": 18878,
+     "sha256": "a9b940afc484a4636b592b416a0ce6c29195d28dcab7c8edbf0c31b71a76bf81"
     },
     "messages.webp": {
      "path": "icons/little-town/messages.webp",
-     "bytes": 17898,
-     "sha256": "fa94aa6a1092469802c1c688e9f918245c186b267900400c63760d777c900241"
+     "bytes": 19932,
+     "sha256": "61f94dc78df9c1763a3d8b1e4e70f57a06ff328889800828089c94e2648a03c5"
     },
     "music.webp": {
      "path": "icons/little-town/music.webp",
-     "bytes": 16570,
-     "sha256": "1c158eb4f29fc4a79395e68385b8aeb6dad256855c576a6e17155866afbf90f9"
+     "bytes": 18356,
+     "sha256": "08803a3e244be77bf75078f7cad1d0794b6b31b1e97ad08c32b6dddee7f7de13"
     },
     "news.webp": {
      "path": "icons/little-town/news.webp",
-     "bytes": 16490,
-     "sha256": "d68b215615f12383eb5bcb7d595e08725498f24d8d08217c2e1f641e1c1817cd"
+     "bytes": 18470,
+     "sha256": "7b70bf7f29c87c86449d095130d6e29ca5000beada4d84ba1b4ee8510b6f4564"
     },
     "notes.webp": {
      "path": "icons/little-town/notes.webp",
-     "bytes": 17084,
-     "sha256": "2dccf3751371a9574c8567871a9199a983cef933cd0422c47b5d440a3fb9e2b6"
+     "bytes": 19368,
+     "sha256": "cffe671e582d3ee437a94a95f5bc3ae2a8c0c1aec1fcdb16869698cebd61786a"
     },
     "passwords.webp": {
      "path": "icons/little-town/passwords.webp",
-     "bytes": 13828,
-     "sha256": "95cd5397715441da1f6d796c3f0850d04c46c53bc5a1edfdf74910ae6fa56782"
+     "bytes": 15692,
+     "sha256": "fe50ca14e5e8f90a52ebdaee9568e5d0430ebc22f065bd77f08b7fea019bb6f6"
     },
     "people.webp": {
      "path": "icons/little-town/people.webp",
-     "bytes": 18140,
-     "sha256": "0999f904f61644f4995eb1d09c2fcdbddf2227bbf9eedc0a8b4bb9bc0108f2d2"
+     "bytes": 20378,
+     "sha256": "56c22c70b4980ab4c60050ce3fc78725abff00bb998f61dde800adc1aa809ad7"
     },
     "pets.webp": {
      "path": "icons/little-town/pets.webp",
-     "bytes": 16774,
-     "sha256": "931c08dd248fd330df00ce069f00411b8a776faf45c0ab1fba26b0e5f8c43a5d"
+     "bytes": 18858,
+     "sha256": "a3b52e42bd89611171653e00262e43258ecce581e3e464bfe4de8f1192262450"
     },
     "phone.webp": {
      "path": "icons/little-town/phone.webp",
-     "bytes": 17504,
-     "sha256": "77d842bd6f3b56791d7dda119544fcf33f87971c96d7a53fcdccf97a212bdfe9"
+     "bytes": 19280,
+     "sha256": "ffddc2ac9c6b789e09dfc1628d32f42fe864010d8a32929f039d1bfa089c3a99"
     },
     "photos.webp": {
      "path": "icons/little-town/photos.webp",
-     "bytes": 15334,
-     "sha256": "a9c4932936bcb71b632b57be589a4f1a8a6d1ee83db108ca9684c094d02e905f"
+     "bytes": 17250,
+     "sha256": "1898a360d61fe534815f3c9e42e6b1d44ab2282e703703d3f02c4a99f26095e9"
     },
     "plants.webp": {
      "path": "icons/little-town/plants.webp",
-     "bytes": 16946,
-     "sha256": "8c9a5777b103395ef0826650f88e841aa754a81fd95b2e98615111490ad86751"
+     "bytes": 18824,
+     "sha256": "58de7f42d9582e1c6624bb8b80a41b54502f4149eef1895d0f8a8230a85ea161"
     },
     "podcasts.webp": {
      "path": "icons/little-town/podcasts.webp",
-     "bytes": 16566,
-     "sha256": "0eb3102ca49ba769c69ef9a0196a65660eb59f49243525a541cd3e0c8c657f60"
+     "bytes": 17962,
+     "sha256": "5ab2d91d18db1042da492c1133b1c47139a24a59a9a1f7e2c970a13d569be477"
     },
     "radio.webp": {
      "path": "icons/little-town/radio.webp",
-     "bytes": 17234,
-     "sha256": "ea8a195a97e90b4892a79bf39ba0cf24f952d491dae30ea9b9bdda75c3473115"
+     "bytes": 19394,
+     "sha256": "9f0a918706c5f93fe2aa14b16ca8d9ea51114689ca517beb1d1beeb0756a0b5f"
     },
     "recipes.webp": {
      "path": "icons/little-town/recipes.webp",
-     "bytes": 15678,
-     "sha256": "5f1d7a752491cd0419e4af4bae4ef29da05d176b7cea3d0f04a3c3d89a1bf199"
+     "bytes": 17756,
+     "sha256": "9b5231337027b1d6f0379ad15ec354e05c508f3b1670f234787f4f124eb281da"
     },
     "recorder.webp": {
      "path": "icons/little-town/recorder.webp",
-     "bytes": 17482,
-     "sha256": "7c28d9ad653223adf2bb07d490cf9c02834295dcb0407ac19c25e3be8c6f72a0"
+     "bytes": 19514,
+     "sha256": "ac701ea122290e0a7ce5450011bdf2658b224f10f5a694d6d681d9dfc924be0e"
     },
     "scanner.webp": {
      "path": "icons/little-town/scanner.webp",
-     "bytes": 17386,
-     "sha256": "a1aa9145b8759724adae485df7aeea90dbcc755d706396a1e69a8ac5c1e3f096"
+     "bytes": 19562,
+     "sha256": "97aa067388d1d99448823057ddb590d01c493dd5c5be85672ae65660bdf4025a"
     },
     "school.webp": {
      "path": "icons/little-town/school.webp",
-     "bytes": 16912,
-     "sha256": "b243d79305d857926a0afac238219a075b0128e749cb005eee2b92c64d5c8d5b"
+     "bytes": 18776,
+     "sha256": "3e923cf098b1fba7546b7555ec78debf515b4422abce266aa778d7a21a270ac6"
     },
     "search.webp": {
      "path": "icons/little-town/search.webp",
-     "bytes": 17078,
-     "sha256": "6ea32ec03d256102f221e561d99de1657c6a9896089d83191d764fa3b4c3719c"
+     "bytes": 19150,
+     "sha256": "e6e216a08e5092e10c751033ce02f69f4d2ac7a76bfbb07368ff8c0ad7b0d395"
     },
     "security.webp": {
      "path": "icons/little-town/security.webp",
-     "bytes": 17186,
-     "sha256": "a6648e49a057dd22e92dd6a2a9c034da40fae8a05f7635b29d809904e4c2ab01"
+     "bytes": 19450,
+     "sha256": "90cd4df40e0f28576717da6444539b232cc7cf69a268ad0bb576672f234e4f7d"
     },
     "settings.webp": {
      "path": "icons/little-town/settings.webp",
-     "bytes": 17172,
-     "sha256": "a2fb95fffa7f103885bbed8afbcb1e7df0c1f6398f1621c25bb982fd4d6cecf8"
+     "bytes": 19144,
+     "sha256": "b9a74a8558b68278a87cc2ad7fe38c0aa2d4c0de90e990986f2040ac3251ef66"
     },
     "shopping.webp": {
      "path": "icons/little-town/shopping.webp",
-     "bytes": 19458,
-     "sha256": "c587dba3bfef0f30a6ee9abf8ce4acf113982446cf2d449bc8ef5ab985af0893"
+     "bytes": 21562,
+     "sha256": "2226df27f6e624cff540775aef7e271dc4d71c5d56d1084d5d656dc20f348965"
     },
     "sleep.webp": {
      "path": "icons/little-town/sleep.webp",
-     "bytes": 16634,
-     "sha256": "fcec01ed22cf890066d7c6562df9414c1ec4efc59cb0629f2c264a2c189f178c"
+     "bytes": 18470,
+     "sha256": "532199adbd2036ee0f34197303562efddf3835e030b5adf48fdb14ff303aa548"
     },
     "sports.webp": {
      "path": "icons/little-town/sports.webp",
-     "bytes": 18868,
-     "sha256": "073780bd5290b823401a5d3f2d6f5d29f5e15b3dc04b78f948d294d76fcc4faa"
+     "bytes": 21520,
+     "sha256": "077488aae6873d607d410d7b97886bbdfdc9ec4648c2e0bb2773f781a40089f0"
     },
     "store.webp": {
      "path": "icons/little-town/store.webp",
-     "bytes": 15228,
-     "sha256": "384bf075d65d88a787761eb7f0cf86c3227b5e7c24016e669a1d77d002281192"
+     "bytes": 17064,
+     "sha256": "66025b23bbcb3630f22c3f95091dd93eb27c4921a1cc9120e3eb346176484e28"
     },
     "tasks.webp": {
      "path": "icons/little-town/tasks.webp",
-     "bytes": 16960,
-     "sha256": "cb9ab181b5e58b2d5421ce64475556eafbad3f14e83844910cb32fa9993dfff0"
+     "bytes": 19134,
+     "sha256": "6636f04ad84bb60217ddbfa7c3e71879384a1157157b66b230d63a9ccff1e6d9"
     },
     "tickets.webp": {
      "path": "icons/little-town/tickets.webp",
-     "bytes": 16014,
-     "sha256": "fb0b38625af6d8d3ee16e12d5ce4a909169b2163aefa44652260a52889033712"
+     "bytes": 17654,
+     "sha256": "368dbf1591da562967f955299fe0b1cf57990883185488dd85873a3e16af08fc"
     },
     "train.webp": {
      "path": "icons/little-town/train.webp",
-     "bytes": 17216,
-     "sha256": "0756332f3b899e5e9a0b2f4a104569ed39a2e01cfc2026a5d00bff2839a2f32a"
+     "bytes": 19614,
+     "sha256": "1ed860055f4343cdd7216c8a3863557f93c8fc68477afe26908e962fd7b5085f"
     },
     "translate.webp": {
      "path": "icons/little-town/translate.webp",
-     "bytes": 17696,
-     "sha256": "d03a0c9992982363766838ae93a62232cfebab3615846545b964b67d72e109ae"
+     "bytes": 19546,
+     "sha256": "9e9586268bda8dff308d98070a189bbde1922eb64b37683bfdd21ca4ab14d48f"
     },
     "travel.webp": {
      "path": "icons/little-town/travel.webp",
-     "bytes": 16270,
-     "sha256": "a17db797eb255a1f8e638da0a36d1aef4cabe4666f761e2a8e0f8f515716ce09"
+     "bytes": 18376,
+     "sha256": "cff0febd04c1f06d1b9c28a4840e5357dcf9bba269daf27791de804adc4dae10"
     },
     "tv.webp": {
      "path": "icons/little-town/tv.webp",
-     "bytes": 17506,
-     "sha256": "fc8b1d7e509f3a98b4de5678b9ca7c8e6655c674b959c4dc22b6de6545778496"
+     "bytes": 19342,
+     "sha256": "b64ee4c04c6078eceb2387710f43ebb3d9b858e848f2850ed152839d9e79332d"
     },
     "video.webp": {
      "path": "icons/little-town/video.webp",
-     "bytes": 15576,
-     "sha256": "10b9e739f4b043906fa004c913c1e9e96437b95cc6c44026b101d0d8fbe93710"
+     "bytes": 17870,
+     "sha256": "ef7bca9668802c3a74da16725f66de3f44989ba42cc5bfce311e49597b46fbb6"
     },
     "wallet.webp": {
      "path": "icons/little-town/wallet.webp",
-     "bytes": 14548,
-     "sha256": "42aba8edcc247cecd3893813dea04342b7f7e530c827db25af23d7f89e62929b"
+     "bytes": 16650,
+     "sha256": "22712bc54e9b4b9b54a3983dfbe656078fbdabffc9e1b7e6e6991c89041253c8"
     },
     "weather.webp": {
      "path": "icons/little-town/weather.webp",
-     "bytes": 16874,
-     "sha256": "acc634a5bdb88aa24f67fd943e094aac6d3f3d5c84b3829f0effbca13e94d0de"
+     "bytes": 18612,
+     "sha256": "d2947d33e5800746158e0181343593687140f0965970a2212622fb650e01b4b6"
     },
     "work.webp": {
      "path": "icons/little-town/work.webp",
-     "bytes": 13952,
-     "sha256": "4051fbd4ee92076d4f338fa3a84a6cfc6ead1026d17ba738481ad69d4dfd0188"
+     "bytes": 15964,
+     "sha256": "723e77e103e4dff8b9ffffb7381293884c7ee90dade179240bafd1f39b910407"
     }
    },
-   "bytes": 1023098,
+   "bytes": 1144952,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -3017,13 +3017,13 @@
    "preview": {
     "day": {
      "path": "icons/toy-shelf/preview/day.webp",
-     "bytes": 27276,
-     "sha256": "c7ab167a9aba508ce087865d8dd1a408bca3549e90b8f00a28853826594cf99e"
+     "bytes": 28722,
+     "sha256": "2c0c645d07dba7439ac30b7f1c58a1b9ca8803653a087713f57f02c7e2e77867"
     },
     "night": {
      "path": "icons/toy-shelf/preview/night.webp",
-     "bytes": 26810,
-     "sha256": "6c58b862b3f2ea29f0370fb453c03b354c7f388df1f7f7bc3bce9bf860f64dfb"
+     "bytes": 28126,
+     "sha256": "1ea9cd44c3889038593d8e7e7a76a34936a4e63371058c249f5f370ca7d2b6c3"
     }
    },
    "files": {
@@ -3400,7 +3400,7 @@
     },
     "halo": {
      "width": 1.2,
-     "solid": 0.7
+     "solid": 0.95
     }
    },
    "night": {
@@ -3469,7 +3469,7 @@
     },
     "halo": {
      "width": 1.2,
-     "solid": 0.7
+     "solid": 0.95
     }
    }
   },
@@ -3498,13 +3498,13 @@
    "preview": {
     "day": {
      "path": "icons/pastel-shelf/preview/day.webp",
-     "bytes": 21870,
-     "sha256": "79c3875b70b40d53dd03311f4213900d9d36f391f9d3eb04d381a0e3b8a37721"
+     "bytes": 23184,
+     "sha256": "930a57d33b30521d9528bb6528bf31e7009b85e6f8e56235526d067dea160d8d"
     },
     "night": {
      "path": "icons/pastel-shelf/preview/night.webp",
-     "bytes": 20984,
-     "sha256": "70d578a009ec69935e66af02de0d1655d6673c4027bb77fd69e8fccce813552a"
+     "bytes": 21592,
+     "sha256": "983914ed21b9d85e67b52d5f2f7e73a76869f3d5b81cc01e3398615daa3e5e0d"
     }
    },
    "files": {
@@ -3881,7 +3881,7 @@
     },
     "halo": {
      "width": 1.2,
-     "solid": 0.75
+     "solid": 0.95
     }
    },
    "night": {
@@ -3950,7 +3950,7 @@
     },
     "halo": {
      "width": 1.2,
-     "solid": 0.75
+     "solid": 0.95
     }
    }
   },
@@ -4940,13 +4940,13 @@
    "preview": {
     "day": {
      "path": "icons/sticker/preview/day.webp",
-     "bytes": 29170,
-     "sha256": "a2d19607f4e3d2027d9f79a2f28180a548ee6942ce0496ac499540ad15775b49"
+     "bytes": 29952,
+     "sha256": "033b6ac120ee30d46d9c6b35fc60d4e022b423b65f46b39ae3a4b66ba9769e7e"
     },
     "night": {
      "path": "icons/sticker/preview/night.webp",
-     "bytes": 27960,
-     "sha256": "ff5307376cd5393e1912db209075afa297b408b9a920fffb759962ab5fb9ecb7"
+     "bytes": 28018,
+     "sha256": "812c08e0ab629579291d9c5d6ee7b9a79af7e93564129891f29ffd384d7e6684"
     }
    },
    "files": {
@@ -5323,7 +5323,7 @@
     },
     "halo": {
      "width": 1.2,
-     "solid": 0.8
+     "solid": 0.95
     }
    },
    "night": {
@@ -5392,7 +5392,7 @@
     },
     "halo": {
      "width": 1.2,
-     "solid": 0.8
+     "solid": 0.95
     }
    }
   },
@@ -6375,13 +6375,13 @@
    "preview": {
     "day": {
      "path": "icons/flat/preview/day.webp",
-     "bytes": 19998,
-     "sha256": "927001a10fe8dbc81ea835089d53d33597f732bf928e1a939841bcda48ca2142"
+     "bytes": 20862,
+     "sha256": "992a5eb1c5ede51ecd855cf19f39b2c9742e64c251fd2908bffe581bc5938ce4"
     },
     "night": {
      "path": "icons/flat/preview/night.webp",
-     "bytes": 20190,
-     "sha256": "400ec118cc15096baedca22eec69870a38001ec658763fad509304383bfb165d"
+     "bytes": 21028,
+     "sha256": "9ea94cce7b0dd1622ef2125af93fd27235c864c7c1b900a92f60ba4a2162a652"
     }
    },
    "files": {
@@ -6758,7 +6758,7 @@
     },
     "halo": {
      "width": 1.2,
-     "solid": 0.75
+     "solid": 0.95
     }
    },
    "night": {
@@ -6827,7 +6827,7 @@
     },
     "halo": {
      "width": 1.2,
-     "solid": 0.75
+     "solid": 0.95
     }
    }
   },
