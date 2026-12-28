@@ -1,8 +1,8 @@
-"""Night Tiles: a dark tile seen at a slant, and above it a sign of thin white line that floats in the same slant and leaves its blurred light on the tile. A second part is gray: inside a sign it floats with it, behind a sign it lies lower."""
+"""Night Tiles: a dark tile seen at a slant, and above it a sign of thin white line that floats in the same slant and leaves its blurred light on the tile. A second part is a shade darker: inside a sign it floats with it, behind a sign it lies lower."""
 from four import *
 
 W = 7.8
-YAW, TILT, SIDE, THICK, HIGH, LOW = 22, .8, 85, 9, 9, 2          # turn and slant of tile and sign, size of the tile, its thickness, how high white and gray float
+YAW, TILT, SIDE, THICK, HIGH, LOW = 22, .82, 86, 8, 7, 2          # turn and slant of tile and sign, size of the tile, its thickness, how high white and gray float
 w = lambda *d: [("hi", L(q, "a", W) if isinstance(q, str) else q) for q in d]
 g = lambda *d: [("lo", L(q, "a", W) if isinstance(q, str) else q) for q in d]
 Q = lambda x, y, r: O(x, y, r, "a", W)
@@ -15,7 +15,7 @@ NIGHTS = dict(
     messages=g("M40 28V20C40 14 44 10 50 10H90C96 10 100 14 100 20V52C100 58 96 62 90 62V74L80 65") + w("M20 36H64C71 36 76 41 76 48V70C76 77 71 82 64 82H42L26 98V82H20C13 82 8 77 8 70V48C8 41 13 36 20 36Z", P(27, 59), P(42, 59), P(57, 59)),
     mail=w(rr(6, 20, 96, 70, 9), "M9 26L48 57C52 60 56 60 60 57L99 26") + v("M12 84L36 62M96 84L72 62"),
     camera=w("M15 28H29L36 14H72L79 28H93C98 28 102 32 102 37V85C102 90 98 94 93 94H15C10 94 6 90 6 85V37C6 32 10 28 15 28Z", Q(54, 60, 21)) + v(P(54, 60, 8), "M85 43H88"),
-    photos=g("M30 8H92C98 8 102 12 102 18V74") + w(rr(6, 24, 80, 76, 9), P(31, 46, 8), "M8 90L34 66L48 78L62 62L84 82"),
+    photos=g("M36 14H84C90 14 94 18 94 24V62") + w(rr(10, 26, 70, 66, 9), P(32, 45, 7.4), "M12 83L35 62L47 73L60 58L78 76"),
     maps=w("M54 88C36 68 24 54 24 36A30 30 0 0 1 84 36C84 54 72 68 54 88Z", P(54, 36, 10)) + g("M28 74C12 78 6 84 6 88C6 97 28 103 54 103S102 97 102 88C102 84 96 78 80 74"),
     calendar=w(rr(8, 18, 92, 82, 10), "M8 42H100", "M32 7V27M76 7V27") + v(P(32, 60, 4.6), P(54, 60, 4.6), P(76, 60, 4.6), P(32, 81, 4.6)) + w(P(54, 81, 7.5)),
     clock=w(Q(54, 54, 46), "M54 26V54L74 66") + v("M54 88V90M18 54H20M88 54H90"),
@@ -41,7 +41,7 @@ def draw(job, px, dark):
     top = slanted(flat([F(rr(54 - SIDE / 2, 54 - SIDE / 2, SIDE, SIDE, 21))]), n, 1, 0, mid); body = top.copy()
     for z in range(1, round(THICK * k)):
         body = np.maximum(body, np.roll(top, z, 0))
-    part = lambda u, z: slanted(flat([G([l for t, l in NIGHTS[job] if t == u])]), n, .67, z, mid + 4) if any(t == u for t, _ in NIGHTS[job]) else top * 0
+    part = lambda u, z: slanted(flat([G([l for t, l in NIGHTS[job] if t == u])]), n, .737, z, mid + 4) if any(t == u for t, _ in NIGHTS[job]) else top * 0
     hi, near, lo = part("hi", HIGH), part("in", HIGH), part("lo", LOW)
     c = np.ones((n, n, 1)) * (hx("#121318") + .05 * np.clip(1 - x * 1.4, 0, 1)[..., None])                        # the side
     face = hx("#17181D") + (hx("#3C3E48") - hx("#17181D")) * np.clip(1.15 - 1.1 * (.45 * x + y), 0, 1)[..., None]; c = over(c, (face, top))
@@ -49,7 +49,7 @@ def draw(job, px, dark):
     c = c + (1 - c) * (line * .55)[..., None]
     for m, z, r, much in ((np.maximum(hi, near * .6), HIGH + 3, 2.4, .85), (lo, LOW + 2, 1.8, .5)):                                               # their light on the tile, straight below
         c = c + (1 - c) * (np.clip(blur(np.roll(m, round(z * k), 0), r * k) * much, 0, .5) * top)[..., None]
-    c = over(c, (hx("#BFC4D2"), lo)); c = over(c, (np.clip(c * .35, 0, 1), np.clip(blur(np.roll(hi, round(1.5 * k), 0), .8 * k), 0, 1) * .5 * (1 - hi))); c = over(over(c, (hx("#BFC4D2"), near)), (hx("#FFFFFF"), hi))
+    c = over(c, (hx("#DDE1EC"), lo)); c = over(c, (np.clip(c * .35, 0, 1), np.clip(blur(np.roll(hi, round(1.5 * k), 0), .8 * k), 0, 1) * .5 * (1 - hi))); c = over(over(c, (hx("#DDE1EC"), near)), (hx("#FFFFFF"), hi))
     a = np.maximum(body, np.maximum(np.maximum(hi, near), lo)); e = around(a, 1.5 * k)
     return done(over(np.ones((n, n, 1)) * hx("#E4E7F0"), (c, a)), e, px)
 

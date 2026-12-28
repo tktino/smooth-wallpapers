@@ -14,10 +14,10 @@ def two(d, c, over="M54 0H108V108H54Z"):
 
 
 def bits(*q):
-    """Paper in the air, six pieces at most and large enough for home: (kind, x, y, color, turn). r a strip, d a round one, t a corner, c a curl."""
+    """Paper in the air, four pieces at most and large enough for home: (kind, x, y, color, turn). r a strip, d a round one, t a corner, c a curl."""
     out = []
     for kind, x, y, c, turn in q:
-        l = {"r": R(x - 6.4, y - 3.8, 12.8, 7.6, 1.2, c), "d": C(x, y, 5, c), "t": F(f"M{x} {y-6.8}L{x+6.8} {y+5}H{x-6.8}Z", c), "c": L(f"M{x-8} {y+4}C{x-7} {y-8} {x} {y-7} {x} {y}S{x+7} {y+8} {x+8} {y-4}", c, 5)}[kind]
+        l = {"r": R(x - 7.4, y - 4.4, 14.8, 8.8, 1.4, c), "d": C(x, y, 5.8, c), "t": F(f"M{x} {y-7.8}L{x+7.8} {y+5.8}H{x-7.8}Z", c), "c": L(f"M{x-8} {y+4}C{x-7} {y-8} {x} {y-7} {x} {y}S{x+7} {y+8} {x+8} {y-4}", c, 5)}[kind]
         out.append(G([l], turn=turn, at=(x, y)))
     return out
 
@@ -51,11 +51,11 @@ PARTY = dict(
               *bits(("r", 74, 92, PI, 30), ("t", 50, 96, GR, 15), ("c", 96, 88, OR, 40), ("d", 10, 92, YE, 0))],
     # a letter that bursts open
     mail=[F("M8 52L54 18L100 52V60H8Z", DEEP[OR]), G([F("M22 34H86V78H22Z", "#FFC2DB"), L("M32 46H76M32 56H64", VI, 4.4)]), F("M8 50V94C8 98 10 100 14 100H94C98 100 100 98 100 94V50L54 80Z", OR), F("M10 99L54 66L98 99C97 100 96 100 94 100H14C12 100 11 100 10 99Z", YE),
-          L("M42 28C32 24 42 16 34 10M66 28C76 24 66 16 74 8", PI, 4.4), *bits(("t", 18, 22, TE, 10), ("r", 92, 14, VI, 40), ("r", 54, 8, GR, 20), ("d", 100, 36, YE, 0))],
+          L("M58 33C62 16 74 32 80 18S96 24 101 9", VI, 6), L("M30 33C22 36 24 22 15 25S8 16 7 9", TE, 6), *bits(("r", 40, 14, PI, 25), ("d", 69, 9, GR, 0), ("d", 101, 36, YE, 0))],
     # the flash goes off in paper
     camera=[R(20, 28, 18, 14, 3, DEEP[TE]), *two("M14 38H94C99 38 102 41 102 46V90C102 95 99 98 94 98H14C9 98 6 95 6 90V46C6 41 9 38 14 38Z", TE, "M0 80H108V108H0Z"), F("M6 54H102V62H6Z", YE), F("M44 38L50 26H70L76 38Z", DEEP[TE]),
             C(56, 68, 24, CR), C(56, 68, 18, VI), C(56, 68, 9, INK), C(49, 61, 4.4, CR), R(80, 43, 14, 7, 2, CR),
-            F("M84 24L88 12L92 22L103 18L96 27L104 35L93 33L88 38L85 32L74 32Z", YE), *bits(("r", 66, 14, PI, 30), ("c", 26, 12, VI, 10), ("d", 48, 12, OR, 0), ("t", 9, 28, GR, 10))],
+            F("M84 24L88 12L92 22L103 18L96 27L104 35L93 33L88 38L85 32L74 32Z", YE), *bits(("r", 62, 13, PI, 30), ("c", 32, 12, VI, 10), ("t", 10, 26, GR, 10))],
     # last night's picture on the string
     photos=[L("M2 14C36 24 72 24 106 12", INK, 3), G([*[F(q, c) for q, c in ((rr(16, 20, 76, 82, 4), CR), ("M16 84H92V98C92 100 90 102 88 102H20C18 102 16 100 16 98Z", DEEP[CR]))], R(24, 28, 60, 52, 2, INK),
             *[L(rays(50, 52, 7, 19, 10, 18 * k), c, 3.4) for k, c in ((0, PI), (1, YE))], C(50, 52, 3.4, CR), L(rays(73, 40, 3.4, 8, 8), GR, 2.6), L(rays(33, 69, 3.4, 8, 8), OR, 2.6), L(rays(72, 68, 3, 7, 7), TE, 2.6)], turn=-5),
@@ -77,7 +77,7 @@ PARTY = dict(
            L("M40 21V6L56 3V18", GR, 4.4), C(36.6, 21, 5, GR), C(52.6, 18, 5, GR), L("M76 22V7C78 12 84 11 85 16", OR, 4.4), C(72.6, 22, 5, OR), *bits(("d", 18, 16, TE, 0), ("r", 97, 13, VI, 30))],
     # it rains paper
     weather=[F(SUNNY, YE), CUT("M66 42H108V0H66Z", DEEP[YE], SUNNY), C(66, 42, 21, OR), *[F(wedge(66, 42, 21, a, a + 30), YE) for a in range(0, 360, 60)], C(66, 42, 6, CR), G([*two(PUFF, CR, "M0 68H108V90H0Z")], move=(0, 6), size=.96),
-             *bits(("r", 22, 97, PI, 60), ("d", 42, 100, GR, 0), ("r", 60, 97, VI, 110), ("t", 80, 99, OR, 0), ("c", 20, 18, TE, 30))],
+             *bits(("r", 24, 96, PI, 60), ("d", 44, 99, GR, 0), ("r", 63, 96, VI, 110), ("t", 84, 97, OR, 0))],
     # the wheel of luck, turning
     settings=[G([F(cog(54, 54, 50, 40, 10, .46, .62), VI), CUT("M54 0H108V108H54Z", DEEP[VI], cog(54, 54, 50, 40, 10, .46, .62)), C(54, 54, 35, CR), *[F(wedge(54, 54, 32, a, a + 45), c) for a, c in zip(range(0, 360, 45), (PI, YE, GR, CR, OR, TE, YE, CR))], *[C(54 + 40 * math.sin(math.radians(a)), 54 - 40 * math.cos(math.radians(a)), 2.6, YE) for a in range(0, 360, 36)], C(54, 54, 12, INK), C(54, 54, 7, YE)], size=.88), *bits(("r", 11, 14, GR, 40), ("t", 97, 12, PI, 20), ("c", 95, 96, OR, 10), ("d", 9, 94, TE, 0))],
     # a stall with its lamps on
@@ -85,7 +85,7 @@ PARTY = dict(
            *[F(f"M{16+15.2*i:.1f} 12H{31.2+15.2*i:.1f}L{23.6+20.2*i:.1f} 38A10 9 0 0 1 {3.4+20.2*i:.1f} 38Z", (GR, CR)[i % 2]) for i in range(5)], L("M54 12V3", INK, 2.6), F("M54 1L68 5L54 10Z", PI), *bits(("d", 26, 5.6, OR, 0), ("r", 88, 6, VI, 20))],
     # a balloon with a beat
     health=[L("M54 88C44 92 62 96 52 106", INK, 3), F("M48 90L54 80L60 90Z", DEEP[PI]), *two(HEART, PI, "M54 82C28 64 12 50 12 31C16 50 36 62 58 62C78 62 92 48 96 26V108H54Z"), L("M24 28C25 21 29 18 34 18", CR, 5), L("M16 44H36L44 30L56 58L64 44H92", CR, 5.4),
-            *bits(("r", 16, 78, VI, 40), ("t", 86, 82, GR, 10), ("c", 76, 99, TE, 10), ("d", 30, 96, YE, 0))],
+            *bits(("r", 16, 78, VI, 40), ("t", 86, 82, GR, 10), ("c", 76, 99, TE, 10))],
     # a bun with a flag
     food=[L("M54 30V4", INK, 3), F("M54 3L78 9L54 17Z", GR), *two("M8 56C8 36 28 26 54 26S100 36 100 56Z", OR, "M0 48H108V60H0Z"), *[G([R(x - 3, y - 1.8, 6, 3.6, 1.8, CR)], turn=t, at=(x, y)) for x, y, t in ((32, 40, -30), (48, 34, 10), (66, 37, 30), (80, 45, 40), (54, 44, -10))],
           F("M4 57H104L96 68L84 62L72 70L58 62L44 70L30 62L16 69Z", GR), R(8, 67, 92, 13, 6, "#7A2E1D"), F("M22 67H70L46 80Z", YE), *two("M8 83H100C100 96 92 102 82 102H26C16 102 8 96 8 83Z", OR, "M0 94H108V104H0Z"), *bits(("r", 16, 18, VI, 30), ("t", 93, 22, PI, 0), ("d", 36, 12, YE, 0))],
