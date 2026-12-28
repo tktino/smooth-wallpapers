@@ -172,34 +172,34 @@
   {
    "name": "1.57",
    "title": "Your own icons back, any time",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Fix: with the largest letters and display size, holding an icon no longer closes Prism",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Default icons: one tap back to your own",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Pixel icons, sharp dot by dot",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Line icons that follow light and dark wallpapers",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Large folders: open the apps in them with one tap",
-     "s": "now"
+     "s": "done"
     }
    ]
   },
   {
    "name": "1.58",
    "title": "Remove a theme, and quieter alerts",
-   "state": "next",
+   "state": "now",
    "items": [
     {
      "t": "Fix: a weather alert you dismissed stays away",
@@ -207,18 +207,18 @@
     },
     {
      "t": "Remove any theme with one tap, also the one you are wearing",
-     "s": "next"
+     "s": "now"
     },
     {
      "t": "Fixes for the largest letters",
-     "s": "next"
+     "s": "now"
     }
    ]
   },
   {
    "name": "1.59",
    "title": "Opens with light, for folding phones",
-   "state": "later",
+   "state": "next",
    "items": [
     {
      "t": "Home comes into focus with the hinge as the phone opens",
@@ -242,6 +242,11 @@
      "who": "chrome"
     },
     {
+     "t": "New store pictures: one day with Prism",
+     "s": "now",
+     "who": "chrome"
+    },
+    {
      "t": "Closed test with a small group",
      "s": "now"
     },
@@ -257,7 +262,7 @@
    "state": "later",
    "items": [
     {
-     "t": "120 icon types (19 out)",
+     "t": "120 icon types (20 out)",
      "s": "now"
     },
     {
