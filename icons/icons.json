@@ -7860,8 +7860,8 @@
     },
     "calm.webp": {
      "path": "icons/colored-outline/calm.webp",
-     "bytes": 7110,
-     "sha256": "4a3a17d7323d0d48e63693e561697630861140f87019240f17bf1d4fe1230ec3"
+     "bytes": 7436,
+     "sha256": "cc6176eca596d008d20239535a7e77020fef27e455cb810588a469994464df74"
     },
     "camera.webp": {
      "path": "icons/colored-outline/camera.webp",
@@ -8000,8 +8000,8 @@
     },
     "pets.webp": {
      "path": "icons/colored-outline/pets.webp",
-     "bytes": 5738,
-     "sha256": "04c65ca31116a2ed6d401d3eb77f913e3b8d2619dbc525b4206081a4bf88b883"
+     "bytes": 9824,
+     "sha256": "40304f682bb466c0e7db34e00b8405b4e72225394b171a949863f8a4f3e25c4c"
     },
     "phone.webp": {
      "path": "icons/colored-outline/phone.webp",
@@ -8100,8 +8100,8 @@
     },
     "translate.webp": {
      "path": "icons/colored-outline/translate.webp",
-     "bytes": 5160,
-     "sha256": "3134a38edc3e757fc8611fc26739e62c498198305e25df28c32ae2ab205c392b"
+     "bytes": 4776,
+     "sha256": "f1668345d60b2608c9af9204a80c569af2f6a3984ef3dbad16f296d94e747ee9"
     },
     "travel.webp": {
      "path": "icons/colored-outline/travel.webp",
@@ -8165,8 +8165,8 @@
     },
     "night/calm.webp": {
      "path": "icons/colored-outline/night/calm.webp",
-     "bytes": 6804,
-     "sha256": "5dee428e840eeca5691b9a3a41f410eb51eeeefaf0a5990774b4df9b60cfc4e0"
+     "bytes": 7052,
+     "sha256": "efa52bb999a9ffb9abaeb98a021b9170a215cd1f670e107b0713c3f758c6afdd"
     },
     "night/camera.webp": {
      "path": "icons/colored-outline/night/camera.webp",
@@ -8305,8 +8305,8 @@
     },
     "night/pets.webp": {
      "path": "icons/colored-outline/night/pets.webp",
-     "bytes": 5654,
-     "sha256": "6406527e9b33e3ed24da2c10b1354847b65701968df0c23b41c22e740b08cded"
+     "bytes": 9810,
+     "sha256": "d7563e5d8dc8b64498225950d259ce63e2f43e3e0bfe47ea765a60e02d0b83f3"
     },
     "night/phone.webp": {
      "path": "icons/colored-outline/night/phone.webp",
@@ -8405,8 +8405,8 @@
     },
     "night/translate.webp": {
      "path": "icons/colored-outline/night/translate.webp",
-     "bytes": 5086,
-     "sha256": "d6c916748627dfc2e9316ed036f361c9214e7349377b3967073e21a34302e0d1"
+     "bytes": 4508,
+     "sha256": "8efd8c9ac70aab2ec8a52e89a04572744ad37c001869c90b8645f5f691257ec7"
     },
     "night/travel.webp": {
      "path": "icons/colored-outline/night/travel.webp",
@@ -8439,7 +8439,7 @@
      "sha256": "e545cd13d639694fdecba7e11d6907f82b85cc644f991c7383e0c4b1809a5f0e"
     }
    },
-   "bytes": 605540,
+   "bytes": 613394,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
