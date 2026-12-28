@@ -16,13 +16,14 @@ static Look stuff(float id, float3 p, float3 n) { Look m; int k = int(id + .5);
     else if (k == 13) { m = steel(lin(0xF2F3F5), .07); m.glow = room(n, .72); }                                                  // chrome
     else if (k == 14) { m.col = lin(0x0A55FF); m.coat = 1; m.coatrough = .05; m.glow = lin(0x0A55FF) * .16 + float3(.10, .17, .30) * gleam(p, n); }  // the blue
     else if (k == 15) { m.col = lin(0xFF9408); m.coat = 1; m.coatrough = .06; m.glow = lin(0xFF9408) * .12; }  // amber
-    else if (k == 16) { float g = grain(p); m.col = float3(.030, .031, .036) * (.72 + .40 * g); m.coat = .6; m.coatrough = .34; m.rough = .8; }  // leather
+    else if (k == 16) { float g = grain(p); m.col = float3(.018, .019, .023) * (.72 + .40 * g); m.coat = .42; m.coatrough = .34; m.rough = .8; }  // leather
     else if (k == 17) { m.col = lin(0xD9DCE2); m.rough = .8; }                                        // thread
     else if (k == 18) { m.col = lin(0xF6F5F1) * (1 + .03 * fbm(p * 30)); m.rough = 1; m.glow = float3(.10); }  // paper
     else if (k == 19) { m.col = float3(.006, .009, .016); m.coat = 1; m.coatrough = .012; m.glow = float3(.004, .010, .026); }  // dark glass
     else if (k == 20) { m.col = lin(0xECEEF2); m.coat = 1; m.coatrough = .07; }                       // white lacquer
     else if (k == 21) { m.col = float3(.028, .029, .033); m.rough = .8; m.coat = .25; m.coatrough = .5; }      // rubber
     else if (k == 22) { m.col = lin(0x2F7BFF) * .3; m.coat = 1; m.coatrough = .02; m.glow = lin(0x2F7BFF) * 1.0; }  // a lit screen
+    if (k == 10 || k == 16) m.coat *= mix(1.0, .22, smoothstep(.25, .85, n.y));      // black stays black where it looks up into the light
     return m; }
 """
 
@@ -147,4 +148,257 @@ THINGS = {
     { float turn = atan2(p.y + .40, p.x); if (d == m_ && p.y > -.36) ADD(max(length(float2(d + .125, p.z - .165)) - .020, -sin(turn * 26)) * .6, 17) }
     { float2 h2 = (p.xy - float2(0, -.55)) / .34; ADD(push(heart2(h2) * .34, p.z - .17, .035, .02), 14) }
 """, ""),
+    # A clapperboard: black lacquer, a striped bar, a blue sign to play
+    "video": ("""
+    { float d = box2(p.xy - float2(0, -.24), float2(.94, .58), .08); ADD(push(d, p.z, .10, .03), 10) ADD(rim(d + .02, p.z - .08), 13) ADD(push(tri2(p.xy, float2(-.20, .06), float2(-.20, -.54), float2(.34, -.24)) - .04, p.z - .12, .045, .025), 14) }
+    { float3 q = float3(rot(p.xy - float2(-.90, .42), .20), p.z); ADD(push(box2(q.xy - float2(.92, .13), float2(.95, .125), .03), q.z, .10, .025), 40) } ADD(disc(p - float3(-.80, .42, .10), .07, .035, .015), 13)
+""", "if (id > 39) { float2 q = rot(p.xy - float2(-.90, .42), .20); bool k = fract((q.x + q.y * .8) / .42) < .5; m = stuff(k ? 20 : 10, p, n); }\n"),
+    # A globe of blue glass with steel lines on a stand
+    "browser": ("""
+    float3 q = p - float3(0, .14, 0); float r = length(q); ADD(r - .70, 14) float3 g = float3(rot(q.xy, .35), q.z);
+    for (int i = 0; i < 3; i++) { float2 a = rot(g.xz, i * 1.0472); ADD(length(float2(length(float2(a.x, g.y)) - .705, a.y)) - .020, 12) } for (int i = -1; i < 2; i++) ADD(length(float2(length(g.xz) - sqrt(.497 - .1296 * i * i), g.y - .36 * i)) - .020, 12)
+    { float t = clamp(atan2(q.x, -q.y), -.9, 1.9); float2 c = float2(sin(t), -cos(t)) * .85; ADD(length(float3(q.xy - c, q.z)) - .050, 13) } ADD(rod(p, float3(0, -.72, 0), float3(0, -.92, 0), .06), 13) ADD(cyl(p + float3(0, .95, 0), .44, .055, .03), 10) ADD(cyl(p + float3(0, .90, 0), .30, .03, .02), 13)
+""", ""),
+    # A folder of blue card with papers in it
+    "files": ("""
+    { float d = min(box2(p.xy - float2(0, -.02), float2(.96, .66), .08), box2(p.xy - float2(-.50, .60), float2(.42, .20), .09)); ADD(push(d, p.z + .13, .035, .015), 10) ADD(rim(d + .012, p.z + .11, .018, .02), 13) }
+    ADD(box(p - float3(.04, .10, -.03), float3(.82, .62, .035), .012), 18) ADD(box(p - float3(-.02, .02, .06), float3(.84, .60, .025), .012), 18)
+    { float3 q = float3(p.x, p.y + .72, p.z - .13); q = float3(q.x, rot(q.yz, -.10)); float d = box2(q.xy - float2(0, .56), float2(.98, .56), .09); ADD(push(d, q.z, .045, .02), 14) ADD(push(box2(q.xy - float2(-.50, .70), float2(.30, .13), .03), q.z - .055, .015, .008), 20) }
+""", ""),
+    # A pad on a steel spiral, written lines, an amber pencil
+    "notes": ("""
+    float3 q = p + float3(.08, .06, 0); float d = box2(q.xy, float2(.76, .88), .06); ADD(push(d, q.z + .05, .07, .02), 10) ADD(push(d + .115, q.z - .04, .035, .01), 18)
+    { float x = clamp(round(q.x / .25), -2.0, 2.0) * .25; ADD(length(float2(length(float2(q.y - .84, q.z - .02)) - .13, q.x - x)) - .028, 13) }
+    for (int i = 0; i < 4; i++) ADD(push(box2(q.xy - float2(i == 3 ? -.20 : 0, .46 - .27 * i), float2(i == 3 ? .34 : .54, .036), .03), q.z - .078, .010, .004), i == 0 ? 14.0 : 11.0)
+    { float3 s = float3(rot(p.xy - float2(.56, -.28), -.62), p.z - .22); float a = s.y; ADD(push(box2(s.xy - float2(0, .14), float2(.095, .60), .03), s.z, .09, .04), 15) ADD(cyl(s - float3(0, .80, 0), .098, .07, .02), 13) ADD(cyl(s - float3(0, .90, 0), .095, .06, .04), 14)
+      ADD(max(length(s.xz) - .10 * clamp((a + .74) / .28, 0.0, 1.0), max(a + .46, -.74 - a)) * .85, a < -.64 ? 10.0 : 18.0) }
+""", ""),
+    # A calculator: a lit display, steel keys, one amber and one blue
+    "calculator": ("""
+    float d = box2(p.xy, float2(.74, .98), .12); ADD(push(d, p.z, .12, .05), 10) ADD(rim(d + .02, p.z - .09), 13) { float e = box2(p.xy - float2(0, .60), float2(.56, .20), .04); ADD(push(e, p.z - .12, .02, .01), 22) ADD(rim(e, p.z - .125, .020, .022), 13) }
+    { float2 g = p.xy - float2(0, -.32); float2 c = float2(clamp(round((g.x - .15) / .30), -2.0, 1.0) * .30 + .15, clamp(round((g.y - .14) / .28), -2.0, 1.0) * .28 + .14); ADD(push(box2(g - c, float2(.115, .100), .035), p.z - .14, .05, .025), c.x > .4 ? (c.y < -.3 ? 15.0 : 14.0) : 12.0) }
+""", ""),
+    # A game controller of black lacquer with two steel sticks
+    "games": ("""
+    float2 a = float2(abs(p.x), p.y); float d = smin(box2(p.xy - float2(0, .16), float2(.66, .34), .30), length((rot(a - float2(.70, -.12), .38)) * float2(1, .62)) - .30, .22); ADD(push(d, p.z, .17, .11), 10) ADD(rim(d, p.z - .02, .030, .05), 13)
+    for (int i = -1; i < 2; i += 2) { float3 s = p - float3(.27 * i, -.10, .17); ADD(disc(s, .165, .03, .015), 13) ADD(disc(s - float3(0, 0, .06), .125, .05, .03), 21) }
+    { float3 s = p - float3(-.58, .24, .18); ADD(min(push(box2(s.xy, float2(.165, .055), .02), s.z, .035, .015), push(box2(s.xy, float2(.055, .165), .02), s.z, .035, .015)), 12) }
+    { float2 s = p.xy - float2(.58, .24); float2 c = abs(s.x) > abs(s.y) ? float2(sign(s.x) * .125, 0) : float2(0, sign(s.y) * .125); ADD(egg(float3(s - c, p.z - .18), float3(.068, .068, .05)), s.y > abs(s.x) ? 15.0 : 14.0) } ADD(push(box2(p.xy - float2(0, .30), float2(.10, .035), .03), p.z - .175, .02, .01), 22)
+""", ""),
+    # An address book in black leather with blue tabs and a steel portrait
+    "contacts": ("""
+    float d = box2(p.xy - float2(-.06, 0), float2(.76, .96), .10); ADD(push(d + .05, p.z + .02, .11, .01), 18) ADD(push(d, p.z - .10, .035, .02), 16) ADD(push(d, p.z + .14, .035, .02), 16) ADD(box(p - float3(-.78, 0, -.02), float3(.06, .94, .155), .05), 16) ADD(rim(d + .015, p.z - .125, .016, .018), 13)
+    for (int i = 0; i < 3; i++) ADD(box(p - float3(.74, .52 - .46 * i, -.02), float3(.14, .16, .035), .03), i == 1 ? 15.0 : 14.0)
+    { float3 s = p - float3(.0, .02, .14); ADD(egg(s - float3(0, .27, 0), float3(.215, .235, .075)), 12) float b = push(both(length((s.xy - float2(0, -.44)) * float2(.82, 1)) - .36, -s.y - .42, .06), s.z, .055, .03); ADD(b, 12) }
+""", ""),
+    # A wallet of stitched leather with a blue card and a note in it
+    "wallet": ("""
+    ADD(box(float3(rot(p.xy - float2(-.12, .34), -.07), p.z + .06), float3(.68, .36, .018), .012), 14) ADD(box(float3(rot(p.xy - float2(.10, .28), .05), p.z + .01), float3(.72, .32, .018), .012), 12)
+    float d = box2(p.xy - float2(0, -.16), float2(.97, .62), .13); ADD(push(d, p.z + .10, .05, .03), 16) ADD(push(max(d, p.y - .34), p.z - .08, .09, .06), 16) ADD(rim(d, p.z + .10, .014, .02), 13)
+    { float t = abs(p.x) > .80 ? p.y : p.x; float line = abs(max(d, p.y - .34) + .075); ADD(max(length(float2(line, p.z - .168)) - .016, .035 - abs(fract(t / .11) - .5) * .11) * .7, 17) }
+    { float3 s = p - float3(.78, -.14, .17); ADD(push(box2(s.xy, float2(.27, .15), .14), s.z, .045, .025), 16) ADD(egg(s - float3(-.10, 0, .05), float3(.085, .085, .05)), 13) }
+""", ""),
+    # A bank: four steel columns under a white gable with a blue disc
+    "bank": ("""
+    ADD(push(tri2(p.xy, float2(-.90, .40), float2(.90, .40), float2(0, .90)) - .05, p.z, .30, .03), 20) ADD(push(tri2(p.xy, float2(-.90, .40), float2(.90, .40), float2(0, .90)) - .02, p.z - .30, .02, .01), 12) ADD(disc(p - float3(0, .57, .31), .145, .035, .02), 14)
+    ADD(box(p - float3(0, .30, 0), float3(.94, .075, .32), .02), 10) { float x = clamp(round((p.x + .24) / .48), -1.0, 2.0) * .48 - .24; float3 c = float3(p.x - x, p.y + .20, p.z - .12); ADD(cyl(c, .115 - .010 * cos(atan2(c.z, c.x) * 12), .44, .01) * .9, 13) ADD(box(c - float3(0, .40, 0), float3(.155, .045, .15), .02), 12) ADD(box(c + float3(0, .40, 0), float3(.155, .045, .15), .02), 12) }
+    ADD(box(p - float3(0, -.20, -.16), float3(.80, .44, .06), .01), 14) ADD(box(p + float3(0, .72, 0), float3(.94, .070, .34), .02), 12) ADD(box(p + float3(0, .87, 0), float3(1.03, .070, .42), .02), 10)
+""", ""),
+    # A cart of steel wire with a blue parcel in it
+    "shopping": ("""
+    { float2 a = p.xy; float d = max(max(a.y - .34, -.30 - a.y), max(-(a.x + .56 + .20 * (a.y - .34)), a.x - .84 - .26 * (a.y - .34))) ; float shell = max(d, abs(p.z) - .30); float gx = abs(fract((a.x - .02 * a.y) / .19) - .5) * .19 - .070, gy = abs(fract((a.y - .02) / .19) - .5) * .19 - .070; float hole = max(gx, gy); (void) hole;
+      float x = clamp(round(a.x / .20), -2.0, 3.0) * .20, y = clamp(round((a.y - .02) / .21), -1.0, 1.0) * .21 + .02; float wire = min(length(float2(a.x - x - .06 * (a.y - .02) * (x + .2), abs(p.z) - .28)) - .022, length(float2(a.y - y, abs(p.z) - .28)) - .022); ADD(max(wire, d - .01) * .8, 12)
+      ADD(max(abs(d) - .032, abs(abs(p.z) - .28) - .035) * .8, 13) (void) shell; }
+    ADD(box(p - float3(.02, .22, 0), float3(.30, .40, .21), .02), 14) ADD(box(p - float3(.02, .22, 0), float3(.055, .405, .215), .01), 20) ADD(box(p - float3(.50, .14, 0), float3(.16, .28, .20), .02), 15)
+    { float3 s = float3(p.xy, abs(p.z) - .28); ADD(rod(s, float3(-.58, .34, 0), float3(-.74, .74, 0), .042), 13) ADD(rod(s, float3(-.44, -.30, 0), float3(-.52, -.56, 0), .036), 13) ADD(rod(s, float3(-.52, -.56, 0), float3(.72, -.56, 0), .036), 13) float x = p.x > .1 ? .56 : -.36; float3 w_ = s - float3(x, -.76, 0); ADD(disc(w_, .150, .055, .03), 21) ADD(disc(w_, .075, .065, .02), 13) } ADD(rod(p, float3(-.76, .76, -.32), float3(-.76, .76, .32), .062), 10)
+""", ""),
+    # A small aeroplane of white lacquer with blue wings
+    "flights": ("""
+    float3 q = float3(rot(p.xy, -.62), p.z); float2 a = float2(abs(q.x), q.y); float body = length(float3(q.x, max(abs(q.y - .02) - .62, 0.0) * .55, q.z)) - .165; ADD(body * .9, 20)
+    { float2 c = a - float2(0, .20); float w = max(max(c.y + .62 * c.x, -(c.y + .36 + .42 * c.x)), c.x - 1.02); ADD(push(w * .85, q.z + .03, .045, .025), 14) } { float2 c = a - float2(0, -.56); float w = max(max(c.y + .62 * c.x, -(c.y + .20 + .36 * c.x)), c.x - .42); ADD(push(w * .85, q.z + .01, .035, .02), 14) }
+    { float2 c = float2(q.y + .52, q.z); float w = max(max(c.x + .55 * c.y, -(c.x + .28 + .25 * c.y)), max(c.y - .46, -c.y)); ADD(push(w * .85, q.x, .032, .02), 12) } for (int i = -1; i < 2; i += 2) ADD(length(float3(q.x - .42 * i, max(abs(q.y - .02) - .11, 0.0), q.z + .10)) - .095, 13) ADD(max(egg(q - float3(0, .60, .03), float3(.150, .20, .165)), abs(q.y - .66) - .055), 19)
+""", ""),
+    # A car seen from the front, blue, with a steel grille
+    "car": ("""
+    for (int i = -1; i < 2; i += 2) ADD(box(p - float3(.66 * i, -.68, .0), float3(.165, .23, .30), .07), 21)
+    { float2 a = float2(abs(p.x), p.y); float cab = max(a.y - .80, a.x - .72 + .36 * (a.y - .10)); cab = max(cab, -a.y); ADD(push(cab * .92 - .02, p.z + .10, .34, .08), 14) float g = max(a.y - .70, a.x - .60 + .36 * (a.y - .10)); g = max(g, .16 - a.y); ADD(push(g * .92 - .01, p.z - .245, .02, .01), 19) }
+    { float d = box2(p.xy - float2(0, -.24), float2(.96, .38), .20); ADD(push(d, p.z, .46, .12), 14) } { float3 s = float3(abs(p.x) - .66, p.y + .12, p.z - .45); ADD(disc(s, .165, .035, .02), 13) ADD(egg(s - float3(0, 0, .03), float3(.125, .125, .06)), 20) }
+    { float d = box2(p.xy - float2(0, -.16), float2(.36, .13), .05); ADD(max(push(d, p.z - .46, .025, .01), .012 - abs(fract(p.y / .075) - .5) * .075), 13) ADD(rim(d, p.z - .46, .018, .03), 13) } ADD(box(p - float3(0, -.52, .46), float3(.84, .062, .05), .04), 12) ADD(box(p - float3(0, -.40, .47), float3(.19, .055, .03), .015), 20) ADD(box(float3(abs(p.x) - .98, p.y - .20, p.z - .10), float3(.10, .065, .06), .04), 10)
+""", ""),
+    # A train of steel seen from the front, a blue band and two amber lamps
+    "train": ("""
+    float2 a = p.xy - float2(0, .10); float d = box2(a, float2(.66, .82), .30); ADD(push(d, p.z, .40, .10), 12) ADD(push(box2(a - float2(0, .30), float2(.50, .28), .12), p.z - .40, .025, .012), 19) ADD(rim(box2(a - float2(0, .30), float2(.50, .28), .12), p.z - .40, .024, .03), 13)
+    ADD(max(push(d - .012, p.z, .425, .10), abs(a.y + .22) - .085), 14) ADD(push(box2(a - float2(0, .69), float2(.24, .055), .03), p.z - .40, .02, .01), 22)
+    { float3 s = float3(abs(p.x) - .42, a.y + .50, p.z - .40); ADD(disc(s, .125, .03, .015), 13) ADD(egg(s - float3(0, 0, .02), float3(.090, .090, .05)), 15) } ADD(box(p - float3(0, -.80, .10), float3(.52, .09, .32), .03), 10)
+    { float2 r_ = float2(abs(p.x) - (.42 - .22 * (p.y + 1.0)), p.y + .97); ADD(box(float3(abs(p.x) - .46, p.y + .96, p.z - .20), float3(.05, .04, .50), .015), 13) (void) r_; } for (int i = 0; i < 3; i++) ADD(box(p - float3(0, -1.02, .60 - .32 * i), float3(.76, .035, .075), .015), 12)
+""", ""),
+    # A trolley case of ribbed steel with a blue label
+    "travel": ("""
+    float3 q = p + float3(0, .20, 0); float d = box2(q.xy, float2(.66, .72), .16); float rib = .016 * smoothstep(-.4, .4, cos(q.x * 6.2832 / .165)) * smoothstep(-.02, -.13, d); ADD(push(d, q.z, .27 + rib, .08) * .75, 12) ADD(max(push(d - .02, q.z, .285, .08), abs(q.z) - .03), 10)
+    ADD(rod(float3(abs(q.x), q.yz), float3(.30, .60, -.10), float3(.30, 1.12, -.10), .036), 13) ADD(rod(q, float3(-.30, 1.14, -.10), float3(.30, 1.14, -.10), .066), 10) { float b = box2(q.xy - float2(0, .74), float2(.20, .09), .06); ADD(push(abs(b) - .028, q.z - .06, .04, .02), 10) }
+    ADD(egg(float3(abs(q.x) - .46, q.y + .78, q.z - .06), float3(.12, .12, .10)), 21) ADD(push(box2(q.xy - float2(.25, .30), float2(.17, .24), .04), q.z - .295, .025, .012), 14) ADD(push(box2(q.xy - float2(.25, .34), float2(.10, .025), .01), q.z - .325, .01, .004), 20) ADD(push(box2(q.xy - float2(.25, .24), float2(.10, .025), .01), q.z - .325, .01, .004), 20)
+    for (int i = -1; i < 2; i += 2) for (int j = -1; j < 2; j += 2) ADD(egg(q - float3(.55 * i, .61 * j, .22), float3(.13, .13, .10)), 10)
+""", ""),
+    # A dumbbell: black plates with a blue ring on a chrome bar
+    "fitness": ("""
+    float3 q = float3(rot(p.xy, -.42), p.z); ADD(length(float3(max(abs(q.x) - 1.0, 0.0), q.yz)) - .080, 13) { float r = length(q.yz); float x = abs(q.x); ADD(push(r - .56, x - .52, .105, .04), 10) ADD(push(r - .42, x - .755, .085, .035), 10) ADD(push(abs(r - .30) - .045, x - .845, .012, .006), 14) ADD(push(r - .19, x - .86, .05, .02), 13)
+      ADD(push(abs(r - .56) - .018, x - .52, .06, .012), 13) ADD(push(abs(r - .42) - .015, x - .755, .045, .012), 13) } ADD(max(length(q.yz) - .098 - .006 * cos(q.x * 90), abs(q.x) - .30) * .7, 11)
+""", ""),
+    # A newspaper folded once, with a blue picture
+    "news": ("""
+    { float3 q = p - float3(.10, .05, -.10); ADD(box(q, float3(.86, .84, .05), .03), 12) } float3 q = p - float3(-.06, -.04, .02); ADD(box(q, float3(.86, .86, .065), .03), 18) ADD(box(q - float3(0, .60, .068), float3(.72, .125, .010), .006), 10)
+    ADD(box(q - float3(-.36, .05, .070), float3(.36, .29, .012), .006), 14) ADD(egg(q - float3(-.20, .17, .082), float3(.075, .075, .02)), 15) for (int i = 0; i < 4; i++) ADD(box(q - float3(.40, .29 - .16 * i, .068), float3(.31, .035, .010), .006), 11) for (int i = 0; i < 3; i++) ADD(box(q - float3(i == 2 ? -.16 : 0, -.40 - .15 * i, .068), float3(i == 2 ? .55 : .71, .035, .010), .006), 11)
+""", ""),
+    # Three books against a steel stop: black, blue, and an amber one that leans
+    "books": ("""
+    { float3 q = p - float3(-.66, -.02, 0); ADD(box(q, float3(.20, .84, .36), .05), 16) ADD(box(q - float3(0, .56, 0), float3(.206, .045, .366), .03), 13) ADD(box(q - float3(0, -.56, 0), float3(.206, .045, .366), .03), 13) ADD(box(q - float3(0, .08, .35), float3(.095, .26, .02), .01), 12) }
+    { float3 q = p - float3(-.22, -.12, 0); ADD(box(q, float3(.215, .74, .36), .05), 14) ADD(box(q - float3(0, .44, 0), float3(.221, .075, .366), .03), 20) ADD(box(q - float3(0, -.52, 0), float3(.221, .030, .366), .03), 20) }
+    { float3 q = float3(rot(p.xy - float2(.36, -.10), .27), p.z); ADD(box(q, float3(.185, .78, .34), .05), 15) ADD(box(q - float3(0, .50, 0), float3(.191, .035, .346), .03), 10) ADD(box(q - float3(0, .38, 0), float3(.191, .035, .346), .03), 10) } ADD(box(p - float3(.0, -.92, 0), float3(1.0, .055, .46), .02), 12)
+""", ""),
+    # A dictation machine: steel, a woven grille, one amber button
+    "recorder": ("""
+    float d = box2(p.xy, float2(.50, 1.0), .14); ADD(push(d, p.z, .16, .05), 12) ADD(rim(d + .015, p.z - .13, .022, .03), 13) { float2 g = p.xy - float2(0, .62); float e = box2(g, float2(.36, .24), .08); float2 c = g - round(g / .085) * .085; ADD(max(push(e, p.z - .155, .02, .01), .026 - length(c)) * .8, 10) ADD(push(e, p.z - .145, .012, .005), 11) }
+    { float e = box2(p.xy - float2(0, .12), float2(.36, .165), .04); ADD(push(e, p.z - .16, .018, .008), 22) ADD(rim(e, p.z - .16, .016, .022), 10) for (int i = -4; i < 5; i++) ADD(push(box2(p.xy - float2(.07 * i, .12), float2(.016, .035 + .065 * abs(sin(i * 1.9 + 1.0))), .012), p.z - .182, .008, .004), 20) }
+    { float3 s = p - float3(0, -.44, .16); ADD(disc(s, .235, .03, .015), 13) ADD(disc(s - float3(0, 0, .03), .175, .045, .025), 15) } for (int i = -1; i < 2; i++) ADD(push(box2(p.xy - float2(.24 * i, -.82), float2(.085, .055), .025), p.z - .165, .03, .012), 10)
+""", ""),
+    # A studio microphone in a steel fork, a blue ring round it
+    "podcasts": ("""
+    float3 q = p - float3(0, .30, 0); float h_ = length(float3(q.x, q.y - clamp(q.y, -.26, .26), q.z)) - .36; float g = max(abs(sin(atan2(q.x, q.z) * 13)), abs(sin(q.y * 26))); ADD((h_ + .012 * smoothstep(.95, .6, g)) * .6, q.y > -.10 ? 13.0 : 10.0) ADD(cyl(q + float3(0, .10, 0), .385, .055, .03), 14)
+    { float2 a = float2(abs(q.x), q.y); float t = a.y > -.05 ? length(float2(a.x - .56, max(a.y - .10, 0.0))) : abs(length(a - float2(0, -.05)) - .56); ADD(length(float2(t, q.z)) - .050, 12) } ADD(rod(p, float3(0, -.32, 0), float3(0, -.82, 0), .055), 13) ADD(cyl(p + float3(0, .90, 0), .46, .06, .035), 10) ADD(cyl(p + float3(0, .835, 0), .24, .03, .02), 13) ADD(egg(float3(abs(q.x) - .56, q.y - .10, q.z), float3(.09, .09, .09)), 10)
+""", ""),
+    # A table radio of black lacquer with a steel grille and a lit scale
+    "radio": ("""
+    float3 q = p + float3(0, .18, 0); float d = box2(q.xy, float2(1.0, .62), .16); ADD(push(d, q.z - .06, .21, .06), 10) ADD(rim(d + .02, q.z - .24), 13) ADD(rod(p, float3(.66, .40, -.12), float3(.24, 1.0, -.12), .036), 12) ADD(egg(p - float3(.22, 1.02, -.12), float3(.055, .055, .055)), 14)
+    { float2 g = q.xy - float2(-.44, -.02); float r = length(g); float2 c = g - round(g / .095) * .095; ADD(max(push(r - .40, q.z - .275, .022, .01), .028 - length(c)) * .8, 12) ADD(push(r - .40, q.z - .262, .010, .004), 10) ADD(rim(r - .41, q.z - .275, .026, .03), 13) }
+    { float e = box2(q.xy - float2(.46, .24), float2(.38, .16), .04); ADD(push(e, q.z - .27, .016, .008), 22) ADD(rim(e, q.z - .272, .018, .022), 13) ADD(push(box2(q.xy - float2(.56, .24), float2(.016, .13), .008), q.z - .292, .010, .004), 15) } for (int i = 0; i < 2; i++) { float3 s = q - float3(.26 + .42 * i, -.26, .29); ADD(disc(s, .135 + .006 * cos(atan2(s.y, s.x) * 20), .06, .02) * .85, 13) ADD(push(box2(s.xy - float2(0, .075), float2(.014, .04), .006), s.z - .062, .008, .004), 14) }
+""", ""),
+    # A flat television on a steel foot, a mountain on it
+    "tv": ("""
+    float2 a = p.xy - float2(0, .14); float d = box2(a, float2(1.04, .66), .05); ADD(push(d, p.z, .055, .02), 10) ADD(rim(d + .012, p.z - .045, .016, .02), 13) ADD(push(d + .07, p.z - .055, .010, .004), 40) ADD(box(p - float3(0, -.64, -.03), float3(.10, .18, .04), .02), 12) ADD(egg(p - float3(0, -.84, .02), float3(.50, .055, .24)), 13)
+""", """if (id > 39) { float2 q = p.xy - float2(0, .14); m.coat = 1; m.coatrough = .02; m.col = mix(lin(0x58A6FF), lin(0x0A3FD0), smoothstep(-.3, .6, q.y)); float a = .20 - abs(q.x + .30) * .72, b = -.02 - abs(q.x - .46) * .55; if (length(q - float2(.52, .28)) < .115) m.col = lin(0xFFA51E); if (q.y < b) m.col = lin(0x2A62D8); if (q.y < a) m.col = lin(0x12245A); if (q.y < a && q.y > a - .15 + .05 * sin(q.x * 30)) m.col = lin(0xEAF2FF); if (q.y < -.38 + .05 * sin(q.x * 4)) m.col = lin(0x0B1636); m.glow = m.col * .75; }
+"""),
+    # Two bubbles: a letter in steel, a sign in white
+    "translate": ("""
+    { float2 a = p.xy - float2(-.34, .34); float d = box2(a, float2(.62, .54), .16); d = min(d, tri2(p.xy, float2(-.74, -.12), float2(-.34, -.16), float2(-.76, -.52)) - .02); ADD(push(d, p.z + .06, .10, .04), 10) ADD(rim(d + .02, p.z - .02, .028, .03), 13)
+      float3 s = p - float3(-.36, .34, .05); float l = min(min(rod(s, float3(-.27, -.31, 0), float3(0, .33, 0), .050), rod(s, float3(.27, -.31, 0), float3(0, .33, 0), .050)), rod(s, float3(-.16, -.09, 0), float3(.16, -.09, 0), .045)); ADD(l, 13) }
+    { float2 a = p.xy - float2(.38, -.34); float d = box2(a, float2(.60, .54), .16); d = min(d, tri2(p.xy, float2(.36, -.82), float2(.76, -.80), float2(.80, -1.06)) - .02); ADD(push(d, p.z - .14, .10, .04), 14) ADD(rim(d + .02, p.z - .22, .024, .028), 13)
+      float3 s = p - float3(.38, -.34, .25); float l = min(min(rod(s, float3(-.03, .38, 0), float3(.04, .28, 0), .042), rod(s, float3(-.36, .17, 0), float3(.36, .17, 0), .042)), min(min(rod(s, float3(.19, .17, 0), float3(.02, -.13, 0), .042), rod(s, float3(.02, -.13, 0), float3(-.34, -.35, 0), .042)), min(rod(s, float3(-.19, .17, 0), float3(-.02, -.13, 0), .042), rod(s, float3(-.02, -.13, 0), float3(.34, -.35, 0), .042)))); ADD(l, 20) }
+""", ""),
+    # The cap of a graduate, black, with a blue tassel
+    "school": ("""
+    float3 q = p - float3(0, .18, 0); { float3 c = q + float3(0, .40, 0); ADD(cyl(c, .54, .27, .06), 16) ADD(cyl(c + float3(0, .20, 0), .555, .055, .03), 14) } { float3 s = float3(q.x, rot(q.yz, .26)); float2 k = rot(s.xz, .785); float b = box(float3(k.x, s.y, k.y), float3(.80, .050, .80), .02); ADD(b, 10) ADD(max(box(float3(k.x, s.y, k.y), float3(.812, .030, .812), .02), -box2(k, float2(.775, .775), 0)), 13)
+      ADD(egg(s - float3(0, .065, 0), float3(.10, .055, .10)), 13) ADD(rod(s, float3(0, .07, 0), float3(.80, .075, .34), .026), 14) } { float3 t = q - float3(.82, -.52, .40); ADD(rod(t, float3(0, .46, -.02), float3(0, .10, 0), .026), 14) ADD(egg(t - float3(0, .08, 0), float3(.075, .06, .075)), 13) ADD(max(length(t.xz) - .060 - .10 * clamp(-t.y, 0.0, .6) - .006 * cos(atan2(t.z, t.x) * 14), max(t.y - .06, -.36 - t.y)) * .8, 14) }
+""", ""),
+    # A steel cup with a pencil, a ruler and a brush
+    "drawing": ("""
+    { float3 c = p + float3(0, .46, 0); ADD(max(cyl(c, .46, .50, .03), -(cyl(c - float3(0, .10, 0), .41, .50, .01))), 12) ADD(ringy(c - float3(0, .49, 0), .44, .036), 13) ADD(cyl(c + float3(0, .10, 0), .468, .10, .02), 14) }
+    { float3 q = float3(rot(p.xy - float2(-.34, .34), .20), p.z - .02); ADD(cyl(q, .115, .52, .03), 14) ADD(max(length(q.xz) - .115 * clamp((.80 - q.y) / .30, 0.0, 1.0), max(.50 - q.y, q.y - .78)) * .85, q.y > .69 ? 10.0 : 18.0) }
+    { float3 q = float3(rot(p.xy - float2(.04, .40), -.02), p.z + .16); ADD(box(q, float3(.125, .62, .028), .012), 13) float y = clamp(round(q.y / .10), 0.0, 5.0) * .10; ADD(box(q - float3(.075, y, .03), float3(.045, .012, .006), .003), 10) }
+    { float3 q = float3(rot(p.xy - float2(.38, .32), -.24), p.z - .04); ADD(cyl(q, .062, .46, .03), 15) ADD(cyl(q - float3(0, .48, 0), .085, .09, .02), 13) ADD(egg(q - float3(0, .68, 0), float3(.115, .20, .085)), 10) }
+""", ""),
+    # A pot of polished steel with black handles
+    "recipes": ("""
+    float3 q = p + float3(0, .20, 0); ADD(cyl(q, .74, .46, .12), 12) ADD(cyl(q + float3(0, .30, 0), .752, .050, .03), 14) ADD(ringy(q - float3(0, .46, 0), .74, .045), 13) { float l = egg(q - float3(0, .47, 0), float3(.72, .30, .72)); ADD(max(l, .47 - q.y), 13) } ADD(rod(q, float3(0, .74, 0), float3(0, .84, 0), .06), 13) ADD(egg(q - float3(0, .92, 0), float3(.16, .10, .16)), 10)
+    { float3 s = float3(abs(q.x) - .76, q.y - .22, q.z); float b = length(float2(box2(s.xz, float2(.20, .20), .10), s.y)) - .055; ADD(max(b, -s.x - .04), 10) } { float3 s = float3(rot(q.xy - float2(.62, 1.02), -.5), q.z + .30); (void) s; }
+""", ""),
+    # A white mug with a blue band, on a steel saucer, and it steams
+    "coffee": ("""
+    float3 q = p + float3(.08, .24, 0); { float c = max(cyl(q, .56, .50, .10), -cyl(q - float3(0, .16, 0), .49, .50, .06)); ADD(c, 20) ADD(max(cyl(q, .568, .50, .10), abs(q.y + .06) - .15), 14) ADD(cyl(q - float3(0, .33, 0), .50, .03, .01), 40) } { float3 h_ = q - float3(.60, .0, 0); ADD(max(length(float2(length(h_.xy * float2(1, .92)) - .25, h_.z)) - .070, -(length(q.xz) - .52)), 20) }
+    ADD(egg(p - float3(-.08, -.80, 0), float3(.96, .075, .78)), 13) for (int i = -1; i < 2; i++) ADD(steam(p - float3(-.08 + .27 * i, .64 + (i == 0 ? .08 : 0.0), 0), .23) , 12)
+""", "if (id > 39) { m.col = lin(0x3B2115); m.coat = 1; m.coatrough = .03; }\n"),
+    # Two tickets: a blue one with a star before a steel one
+    "tickets": ("""
+    for (int i = 0; i < 2; i++) { float3 q = float3(rot(p.xy - (i ? float2(-.03, -.12) : float2(.06, .20)), i ? .14 : -.20), p.z - (i ? .10 : -.06)); float d = box2(q.xy, float2(.98, .46), .07); d = max(d, .14 - length(float2(abs(q.x) - .98, q.y))); ADD(push(d, q.z, .035, .015), i ? 14.0 : 12.0)
+      if (i) { ADD(rim(d + .06, q.z - .036, .012, .010), 20) float y = clamp(round(q.y / .14), -2.0, 2.0) * .14; ADD(push(box2(q.xy - float2(.46, y), float2(.016, .040), .012), q.z - .036, .012, .005), 20) ADD(push(star2(q.xy - float2(-.22, -.02), .27, .45) - .02, q.z - .045, .035, .02), 15) } }
+""", ""),
+    # A torch of black metal with a steel head, its glass lit
+    "flashlight": ("""
+    float3 q = float3(rot(p.xy, -.70), p.z); float y = q.y, r = length(q.xz); ADD(max(r - .215 - .010 * smoothstep(-.2, .2, cos(y * 40)) * smoothstep(.2, .1, abs(y + .36)), max(y - .22, -.92 - y)) * .8, 10) ADD(cyl(q + float3(0, .92, 0), .225, .05, .03), 13) ADD(cyl(q - float3(0, .16, 0), .232, .045, .02), 14)
+    { float k = clamp((y - .22) / .30, 0.0, 1.0); ADD(max(r - mix(.225, .43, k * k * (3 - 2 * k)), max(.20 - y, y - .72)) * .7, 12) ADD(cyl(q - float3(0, .74, 0), .455, .075, .03), 13) ADD(cyl(q - float3(0, .80, 0), .385, .035, .02), 40) } ADD(box(q - float3(0, -.12, .215), float3(.070, .12, .05), .035), 14)
+""", "if (id > 39) { m.col = lin(0xFFD37A); m.coat = 1; m.coatrough = .02; m.glow = lin(0xFFC24A) * 1.4; }\n"),
+    # A compass in a steel case, a white face, a needle half blue
+    "compass": ("""
+    float3 q = p + float3(0, .10, 0); float r = length(q.xy); ADD(disc(q, .86, .13, .05), 12) ADD(hoop(q - float3(0, 0, .12), .78, .075), 13) ADD(disc(q - float3(0, 0, .115), .74, .03, .01), 20) ADD(cyl(p - float3(0, .80, 0), .10, .07, .02), 13) ADD(hoop(p - float3(0, .98, 0), .115, .036), 13)
+    { float a = atan2(q.x, q.y), k = round(a / .3926991) * .3926991; float2 c = rot(q.xy, -k); bool big = abs(sin(2 * k)) < .1; ADD(push(box2(c - float2(0, .60), float2(big ? .030 : .015, big ? .085 : .045), .008), q.z - .147, .012, .005), big ? 10.0 : 11.0) }
+    { float2 c = rot(q.xy, .62); float w = .135 * (1 - abs(c.y) / .52); float d = (abs(c.x) - w) * .93; ADD(max(push(d, q.z - .20, .028, .012), abs(c.y) - .52), c.y > 0 ? 14.0 : 11.0) } ADD(egg(q - float3(0, 0, .235), float3(.080, .080, .05)), 13)
+""", ""),
+    # A sheet that runs through a scanner, a blue line of light across it
+    "scanner": ("""
+    { float3 q = p - float3(0, .34, -.02); ADD(box(q, float3(.60, .62, .022), .010), 18) for (int i = 0; i < 4; i++) ADD(box(q - float3(i == 3 ? -.14 : 0, .40 - .19 * i, .022), float3(i == 3 ? .28 : .42, .034, .008), .004), i == 0 ? 14.0 : 11.0) }
+    ADD(box(p - float3(0, -.46, .0), float3(1.0, .33, .34), .10), 10) ADD(box(p - float3(0, -.20, 0), float3(1.006, .030, .346), .02), 13) ADD(box(p - float3(0, -.125, .06), float3(.72, .030, .14), .02), 22) { float3 q = p - float3(0, -.72, .30); ADD(box(q, float3(.60, .020, .26), .010), 18) } ADD(box(p - float3(0, -.62, .335), float3(.70, .055, .02), .015), 19) ADD(egg(p - float3(.76, -.42, .345), float3(.075, .075, .035)), 14) ADD(egg(p - float3(.54, -.42, .345), float3(.050, .050, .03)), 15) ADD(box(p - float3(0, -.80, 0), float3(.94, .035, .30), .02), 13)
+""", ""),
+    # A steel key with a blue head on a ring
+    "passwords": ("""
+    float3 q = float3(rot(p.xy, .72), p.z); { float r = length(q.xy - float2(0, .52)); ADD(max(push(r - .42, q.z, .10, .05), .15 - length(q.xy - float2(0, .66))), 14) ADD(push(abs(r - .43) - .025, q.z, .06, .02), 13) ADD(push(abs(length(q.xy - float2(0, .66)) - .16) - .025, q.z, .115, .02), 13) }
+    ADD(push(box2(q.xy - float2(0, -.38), float2(.115, .56), .04), q.z, .055, .02), 13) ADD(push(box2(q.xy - float2(0, .06), float2(.19, .070), .03), q.z, .08, .03), 13) ADD(push(box2(q.xy - float2(.20, -.80), float2(.17, .070), .02), q.z, .055, .02), 13) ADD(push(box2(q.xy - float2(.16, -.56), float2(.13, .060), .02), q.z, .055, .02), 13) ADD(push(box2(q.xy - float2(0, -.42), float2(.022, .44), .015), q.z - .055, .008, .004), 11)
+    { float3 s = q - float3(0, .92, 0); ADD(length(float2(length(s.yz) - .24, s.x)) - .035, 12) }
+""", ""),
+    # A shield of black lacquer and blue in a steel frame, with a tick
+    "security": ("""
+    float d = shield(p.xy - float2(0, .06), 1.08); ADD(push(d + .02, p.z, .14, .08), p.x < 0 ? 14.0 : 10.0) ADD(rim(d, p.z - .05, .055, .075), 13) { float3 s = p - float3(0, -.02, .17); ADD(min(rod(s, float3(-.33, .02, 0), float3(-.09, -.24, 0), .080), rod(s, float3(-.09, -.24, 0), float3(.36, .30, 0), .080)), 20) }
+""", ""),
+    # A small helper for the desk: a steel head, a dark glass face with two blue eyes
+    "assistant": ("""
+    float3 q = p - float3(0, .10, 0); ADD(box(q, float3(.78, .60, .46), .30), 12) { float d = box2(q.xy, float2(.62, .42), .22); ADD(push(d, q.z - .44, .055, .03), 19) ADD(rim(d, q.z - .45, .024, .04), 13) } ADD(egg(float3(abs(q.x) - .26, q.y - .06, q.z - .505), float3(.090, .125, .035)), 22) { float t = clamp(atan2(q.x, -(q.y - .02)), -.62, .62); ADD(length(float3(q.xy - float2(0, .02) - float2(sin(t), -cos(t)) * .26, q.z - .505)) - .030, 22) }
+    { float3 s = float3(abs(q.x) - .82, q.y, q.z); ADD(push(length(s.yz) - .22, s.x, .075, .03), 14) ADD(push(length(s.yz) - .11, s.x - .075, .02, .01), 13) } ADD(rod(q, float3(0, .58, 0), float3(0, .82, 0), .035), 13) ADD(egg(q - float3(0, .88, 0), float3(.10, .10, .10)), 15) ADD(cyl(p + float3(0, .62, 0), .26, .10, .02), 11) ADD(cyl(p + float3(0, .80, 0), .56, .095, .06), 10) ADD(cyl(p + float3(0, .72, 0), .50, .02, .01), 13)
+""", ""),
+    # A magnifying glass: a chrome ring, blue glass, a handle in leather
+    "search": ("""
+    float3 q = p - float3(-.20, .22, 0); float r = length(q.xy); ADD(length(float2(r - .60, q.z) * float2(1, .72)) - .085, 13) ADD(egg(q, float3(.565, .565, .10)), 40) { float3 s = float3(rot(p.xy - float2(-.20, .22), .785), p.z); s.y = -s.y; ADD(cyl(s - float3(0, .74, 0), .085, .11, .02), 13) ADD(cyl(s - float3(0, 1.08, 0), .135, .28, .07), 16) ADD(cyl(s - float3(0, .84, 0), .145, .035, .02), 14) ADD(cyl(s - float3(0, 1.35, 0), .125, .05, .03), 13) }
+""", "if (id > 39) { float2 q = p.xy - float2(-.20, .22); m.col = mix(lin(0x8FC2FF), lin(0x1F66F5), smoothstep(-.4, .55, -q.y + .3 * q.x)); m.coat = 1; m.coatrough = .02; m.glow = m.col * .25 + float3(.5, .6, .7) * smoothstep(.02, -.02, abs(length(q) - .42) - .035) * smoothstep(.1, .4, q.y - q.x - .1); }\n"),
+    # A blue arrow that comes down into a tray of steel
+    "downloads": ("""
+    { float d = min(box2(p.xy - float2(0, .46), float2(.20, .42), .05), tri2(p.xy, float2(-.44, .12), float2(.44, .12), float2(0, -.38)) - .05); ADD(push(d, p.z, .13, .05), 14) ADD(rim(d + .01, p.z - .10, .022, .035), 13) }
+    { float2 a = float2(abs(p.x), p.y); float d = min(box2(p.xy - float2(0, -.80), float2(.96, .13), .06), box2(a - float2(.84, -.54), float2(.12, .36), .06)); ADD(push(d, p.z, .30, .05), 12) ADD(rim(d + .01, p.z - .28, .020, .03), 13) } ADD(box(p - float3(.62, -.80, .31), float3(.10, .040, .02), .015), 15)
+""", ""),
+    # A cloud of blue lacquer in a chrome frame
+    "cloud": ("""
+    float2 q = p.xy + float2(0, .10); float d = length(q - float2(-.54, -.10)) - .40; d = smin(d, length(q - float2(-.06, .22)) - .54, .06); d = smin(d, length(q - float2(.56, -.04)) - .43, .06); d = smin(d, box2(q - float2(0, -.30), float2(.92, .20), .19), .04); ADD(push(d + .03, p.z, .17, .10), 14) ADD(rim(d, p.z - .04, .050, .07), 13)
+    { float3 s = p - float3(0, -.16, .19); ADD(min(min(rod(s, float3(0, -.24, 0), float3(0, .28, 0), .062), rod(s, float3(0, .28, 0), float3(-.20, .08, 0), .062)), rod(s, float3(0, .28, 0), float3(.20, .08, 0), .062)), 20) }
+""", ""),
+    # Two busts: a blue one before one of steel
+    "people": ("""
+    { float3 q = (p - float3(.42, .20, -.34)) / .92; ADD(bust(q * float3(1, 1, 1)) * .85, 12) } { float3 q = (p - float3(-.26, -.06, .16)) / 1.10; ADD(bust(q) * 1.0, 14) } { float3 q = p - float3(-.26, -.62, .16); ADD(cyl(q + float3(0, .06, 0), .60, .045, .02) , 13) }
+""", ""),
+    # A plant with glossy leaves in a black pot with a steel rim
+    "plants": ("""
+    { float3 q = p + float3(0, .66, 0); float k = clamp((q.y + .34) / .68, 0.0, 1.0); ADD(max(length(q.xz) - mix(.34, .46, k), abs(q.y) - .34) * .9, 10) ADD(cyl(q - float3(0, .34, 0), .505, .070, .03), 13) ADD(cyl(q + float3(0, .06, 0), .425, .030, .01), 14) }
+    { float3 q = p + float3(0, .36, 0); ADD(leaf(q, 0.0, .66, .24), 40) ADD(leaf(q - float3(-.03, 0, .12), .72, .55, .21), 41) ADD(leaf(q - float3(.03, 0, .12), -.72, .55, .21), 41) ADD(leaf(q - float3(-.04, -.04, .24), 1.30, .42, .17), 40) ADD(leaf(q - float3(.04, -.04, .24), -1.30, .42, .17), 40) }
+""", "if (id > 39) { m.col = lin(id > 40.5 ? 0x2FA36B : 0x1D7F52); m.coat = 1; m.coatrough = .12; m.glow = m.col * .10; }\n"),
+    # A moon of steel with two amber stars
+    "sleep": ("""
+    float2 q = p.xy - float2(-.06, 0); float d = max(length(q) - .94, .80 - length(q - float2(.44, .30))); d = -smin(-(length(q) - .94), length(q - float2(.44, .30)) - .80, .05); ADD(push(d, p.z, .17, .09) * .95, 12) ADD(rim(d, p.z - .06, .028, .05), 13) ADD(push(star2(p.xy - float2(.42, .34), .30, .45) - .03, p.z, .09, .05), 15) ADD(push(star2(p.xy - float2(.80, -.16), .17, .45) - .02, p.z, .07, .04), 14)
+""", ""),
+    # Three polished stones on a blue dish
+    "calm": ("""
+    ADD(egg(p - float3(0, -.42, 0), float3(.76, .28, .54)), 10) ADD(egg(p - float3(.05, .06, 0), float3(.56, .23, .42)), 12) ADD(egg(p - float3(-.03, .44, 0), float3(.37, .18, .30)), 20) ADD(egg(p - float3(0, -.78, 0), float3(1.02, .13, .74)), 14) ADD(ringy(p - float3(0, -.755, 0) , .86, .02) , 13)
+""", ""),
+    # A leather ball, amber, with black seams
+    "sports": ("""
+    ADD(length(p) - .96, 40)
+""", """if (id > 39) { float3 q = p / .96; q = float3(rot(q.xy, .35), q.z); float s = min(min(abs(q.x), abs(q.y)), min(abs(length(q.xy - float2(1.25, 0)) - .88), abs(length(q.xy + float2(1.25, 0)) - .88))); float3 k = cells(p * 30); m = stuff(15, p, n); m.col *= 1 - .28 * smoothstep(.30, .0, k.x); m.coatrough = .20; if (s < .030) m = stuff(10, p, n); m.glow += float3(.10, .07, .04) * smoothstep(.55, .95, dot(n, normalize(float3(-.45, .65, .55)))); }
+"""),
+    # A briefcase of stitched leather with two steel locks
+    "work": ("""
+    float3 q = p + float3(0, .16, 0); float d = box2(q.xy, float2(1.0, .66), .14); ADD(push(d, q.z, .26, .07), 16) ADD(max(push(d - .008, q.z, .27, .07), abs(q.z) - .025), 13) { float b = box2(q.xy - float2(0, .74), float2(.32, .20), .12); ADD(max(push(abs(b) - .050, q.z, .060, .04), .62 - q.y), 10) ADD(box(float3(abs(q.x) - .31, q.y - .67, q.z), float3(.075, .05, .085), .02), 13) }
+    { float e = max(d + .075, .10 - q.y); (void) e; ADD(push(box2(q.xy - float2(0, .11), float2(1.0, .020), .01), q.z - .262, .012, .006), 13) } { float3 s = float3(abs(q.x) - .56, q.y - .11, q.z - .27); ADD(box(s, float3(.115, .145, .03), .02), 12) ADD(box(s - float3(0, -.03, .03), float3(.055, .055, .02), .015), 14) }
+    { float t = abs(q.x) > .86 ? q.y : q.x; ADD(max(length(float2(d + .070, q.z - .262)) - .015, .035 - abs(fract(t / .11) - .5) * .11) * .7, 17) } for (int i = -1; i < 2; i += 2) ADD(egg(q - float3(.90 * i, -.56, .20), float3(.14, .14, .11)), 13)
+""", ""),
+    # A blue box with a white ribbon and a bow
+    "gifts": ("""
+    ADD(box(p - float3(0, -.42, 0), float3(.74, .50, .56), .04), 14) ADD(box(p - float3(0, .12, 0), float3(.84, .15, .65), .04), 14) ADD(box(p - float3(0, -.42, 0), float3(.17, .505, .567), .02), 20) ADD(box(p - float3(0, .12, 0), float3(.18, .157, .657), .02), 20) ADD(box(p - float3(0, .12, 0), float3(.848, .157, .16), .02), 20) ADD(box(p - float3(0, -.035, 0), float3(.848, .018, .658), .01), 13)
+    { float3 q = float3(abs(p.x), p.y - .30, p.z); float2 s = rot(q.xy - float2(.06, .06), -.95); float l = length((s - float2(0, .36)) * float2(1.55, 1)) - .33; ADD(push(abs(l) - .040, q.z, .14, .04) * .8, 20) } ADD(box(p - float3(0, .36, 0), float3(.13, .115, .17), .07), 15)
+""", ""),
+    # A clipboard: leather, a steel clip, two things done
+    "tasks": ("""
+    float3 q = p + float3(0, .06, 0); float d = box2(q.xy, float2(.76, .92), .09); ADD(push(d, q.z + .04, .06, .03), 16) ADD(rim(d + .012, q.z - .0, .018, .025), 13) ADD(box(q - float3(0, -.07, .03), float3(.63, .76, .020), .008), 18) ADD(box(q - float3(0, .80, .07), float3(.36, .125, .055), .04), 13) { float r = length(q.xy - float2(0, .97)); ADD(push(abs(r - .13) - .035, q.z - .06, .035, .02), 13) }
+    for (int i = 0; i < 3; i++) { float y = .38 - .38 * i; float b = box2(q.xy - float2(-.38, y), float2(.115, .115), .03); ADD(push(i < 2 ? b : abs(b) - .018, q.z - .055, .018, .008), i < 2 ? 14.0 : 11.0) if (i < 2) { float3 s = q - float3(-.38, y, .082); ADD(min(rod(s, float3(-.055, .0, 0), float3(-.015, -.045, 0), .022), rod(s, float3(-.015, -.045, 0), float3(.065, .05, 0), .022)), 20) } ADD(box(q - float3(.18, y, .055), float3(.29, .040, .012), .006), 11) }
+""", ""),
+    # A portable computer on which two people are seen
+    "meetings": ("""
+    float2 a = p.xy - float2(0, .22); float d = box2(a, float2(.88, .62), .07); ADD(push(d, p.z + .10, .045, .02), 10) ADD(rim(d + .012, p.z + .065, .018, .022), 13) ADD(push(d + .08, p.z + .052, .010, .004), 40)
+    { float3 q = p - float3(0, -.52, .30); q = float3(q.x, rot(q.yz, -.10)); float w_ = box(q, float3(.98, .045, .42), .03); ADD(w_, 12) float2 k = float2(q.x - clamp(round(q.x / .15), -5.0, 5.0) * .15, q.z + .10 - clamp(round((q.z + .10) / .13), -1.0, 1.0) * .13); ADD(box(float3(k.x, q.y - .047, k.y), float3(.058, .014, .048), .008), 10) ADD(box(q - float3(0, .046, .29), float3(.24, .006, .085), .004), 11) }
+    ADD(egg(p - float3(0, .79, -.05), float3(.025, .025, .015)), 22)
+""", """if (id > 39) { float2 q = p.xy - float2(0, .22); m.coat = 1; m.coatrough = .02; bool left = q.x < 0; float2 s = float2(abs(q.x) - .40, q.y); m.col = left ? lin(0x0A55FF) : lin(0x2B313C); if (length((s - float2(0, .13)) * float2(1, .92)) < .155 || (length((s - float2(0, -.40)) * float2(.80, 1)) < .27)) m.col = lin(left ? 0xF2F6FF : 0xFFA51E); if (abs(q.x) < .014) m.col = float3(.01); m.glow = m.col * .65; }
+"""),
 }
