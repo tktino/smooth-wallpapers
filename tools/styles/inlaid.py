@@ -88,7 +88,7 @@ def fan(x, y, r, n, woods, inner=0, turn=0, burn=1, clip=None, much=.9):
 
 
 FRUIT = "M54 6C66 6 70 16 69 28C68 40 84 44 84 64C84 82 70 90 54 90S24 82 24 64C24 44 40 40 39 28C38 16 42 6 54 6Z"
-vio = lambda d: G([F(d) if isinstance(d, str) else d], turn=38, at=(0, 0), size=.83, move=(52, 48.5))
+vio = lambda d: G([F(d) if isinstance(d, str) else d], turn=38, at=(0, 0), size=.83, move=(53, 45.5))
 IN = lambda d, w, way=0, burn=None, much=1.0, into=None: V(F(d, clip=into), w, way, burn, much)
 ell = lambda x, y, a, b: f"M{f(x - a)} {f(y)}C{f(x - a)} {f(y - b * .5523)} {f(x - a * .5523)} {f(y - b)} {f(x)} {f(y - b)}C{f(x + a * .5523)} {f(y - b)} {f(x + a)} {f(y - b * .5523)} {f(x + a)} {f(y)}C{f(x + a)} {f(y + b * .5523)} {f(x + a * .5523)} {f(y + b)} {f(x)} {f(y + b)}C{f(x - a * .5523)} {f(y + b)} {f(x - a)} {f(y + b * .5523)} {f(x - a)} {f(y)}Z"
 leaf = lambda x, y, a, l, w: put_(f"M0 0C{f(l * .25)} {f(-w)} {f(l * .7)} {f(-w)} {f(l)} 0C{f(l * .7)} {f(w)} {f(l * .25)} {f(w)} 0 0Z", x, y, a)
