@@ -226,34 +226,34 @@
   {
    "name": "1.59",
    "title": "Swipes, folds and folders",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Short swipe up for search, full swipe up for all apps",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Two actions for every direction, chosen in Settings",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Home comes into focus with the hinge as the phone opens",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Pull a folder by its corner to make it large, push it together for an icon",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Wallpapers that follow the day need less memory",
-     "s": "now"
+     "s": "done"
     }
    ]
   },
   {
    "name": "1.59.1",
    "title": "A better dock over other apps",
-   "state": "next",
+   "state": "now",
    "items": [
     {
      "t": "Short and full swipe work from the start, with a line that says so once",
@@ -380,7 +380,7 @@
      "s": "now"
     },
     {
-     "t": "200 themes, each with its own wallpaper and icons (32 out)",
+     "t": "200 themes, each with its own wallpaper and icons (43 out)",
      "s": "now"
     },
     {
@@ -410,7 +410,7 @@
     },
     {
      "t": "Rooms for eleven more themes",
-     "s": "next"
+     "s": "now"
     }
    ]
   },
