@@ -652,6 +652,13 @@ A velvet seat that thinks it is a pearl.	Ein Samtsitz, der sich für eine Perle 
 A mirror that melted, and liked it.	Ein Spiegel, der geschmolzen ist und es mochte.
 A sunset, kept in cubes.	Ein Sonnenuntergang, in Würfeln aufbewahrt.
 Heavy curtains, low light, first row.	Schwere Vorhänge, gedämpftes Licht, erste Reihe.
+Filled Outline	Gefüllte Kontur
+Bright things with a thick dark line, like in a comic.	Bunte Dinge mit dicker, dunkler Linie, wie im Comic.
+Sticker	Aufkleber
+Cut out with a white border, a little crooked, and many of them smile.	Mit weißem Rand ausgeschnitten, ein wenig schief, und viele lächeln.
+Gradient	Farbverlauf
+Two or three large soft shapes that shine through each other.	Zwei oder drei große weiche Formen, die durcheinander hindurchscheinen.
+Drawn dot by dot, 24 by 24, with light from above.	Punkt für Punkt gezeichnet, 24 mal 24, mit Licht von oben.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1309,6 +1316,13 @@ A velvet seat that thinks it is a pearl.	Un siège de velours qui se prend pour 
 A mirror that melted, and liked it.	Un miroir qui a fondu, et qui a aimé ça.
 A sunset, kept in cubes.	Un coucher de soleil, gardé en cubes.
 Heavy curtains, low light, first row.	Lourds rideaux, lumière tamisée, premier rang.
+Filled Outline	Contour rempli
+Bright things with a thick dark line, like in a comic.	Des objets vifs au trait épais et sombre, comme dans une BD.
+Sticker	Autocollants
+Cut out with a white border, a little crooked, and many of them smile.	Découpés avec un bord blanc, un peu de travers, et beaucoup sourient.
+Gradient	Dégradé
+Two or three large soft shapes that shine through each other.	Deux ou trois grandes formes douces qui transparaissent l’une dans l’autre.
+Drawn dot by dot, 24 by 24, with light from above.	Dessinés point par point, 24 sur 24, avec la lumière d’en haut.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -1972,6 +1986,14 @@ A velvet seat that thinks it is a pearl.	Un asiento de terciopelo que se cree un
 A mirror that melted, and liked it.	Un espejo que se derritió, y le gustó.
 A sunset, kept in cubes.	Una puesta de sol, guardada en cubos.
 Heavy curtains, low light, first row.	Cortinas pesadas, luz tenue, primera fila.
+Filled Outline	Contorno relleno
+Bright things with a thick dark line, like in a comic.	Objetos vivos con un trazo grueso y oscuro, como en un cómic.
+Sticker	Pegatinas
+Cut out with a white border, a little crooked, and many of them smile.	Recortadas con un borde blanco, un poco torcidas, y muchas sonríen.
+Gradient	Degradado
+Two or three large soft shapes that shine through each other.	Dos o tres formas grandes y suaves que se transparentan entre sí.
+Pixel	Píxel
+Drawn dot by dot, 24 by 24, with light from above.	Dibujados punto a punto, 24 por 24, con luz desde arriba.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2652,6 +2674,14 @@ A velvet seat that thinks it is a pearl.	自分を真珠だと思っている、
 A mirror that melted, and liked it.	溶けてしまって、それが気に入った鏡。
 A sunset, kept in cubes.	四角いガラスにしまった夕焼け。
 Heavy curtains, low light, first row.	重いカーテン、落とした明かり、最前列。
+Filled Outline	ふちどりカラー
+Bright things with a thick dark line, like in a comic.	太く濃い線でふちどった、まんがのような明るい色のものたち。
+Sticker	ステッカー
+Cut out with a white border, a little crooked, and many of them smile.	白いふちで切り抜いて、少しだけ斜め。にっこり笑っているものもたくさん。
+Gradient	グラデーション
+Two or three large soft shapes that shine through each other.	大きくやわらかな形が二つ三つ、重なって透けて見えます。
+Pixel	ピクセル
+Drawn dot by dot, 24 by 24, with light from above.	24×24のドットで一つずつ描き、上から光を当てました。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3332,3 +3362,11 @@ A velvet seat that thinks it is a pearl.	스스로를 진주라고 여기는 벨
 A mirror that melted, and liked it.	녹아내렸는데, 그게 마음에 든 거울.
 A sunset, kept in cubes.	네모난 유리 속에 담아 둔 노을.
 Heavy curtains, low light, first row.	묵직한 커튼, 낮춘 조명, 맨 앞줄.
+Filled Outline	채운 윤곽선
+Bright things with a thick dark line, like in a comic.	만화처럼 굵고 진한 선을 두른 알록달록한 물건들.
+Sticker	스티커
+Cut out with a white border, a little crooked, and many of them smile.	흰 테두리로 오려 살짝 비뚤게 붙인 스티커. 웃는 얼굴도 많아요.
+Gradient	그라데이션
+Two or three large soft shapes that shine through each other.	크고 부드러운 모양 두세 개가 서로 비쳐 보여요.
+Pixel	픽셀
+Drawn dot by dot, 24 by 24, with light from above.	가로세로 24칸에 점 하나하나 찍어 그리고, 위에서 빛을 비췄어요.
