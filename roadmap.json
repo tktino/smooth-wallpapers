@@ -252,6 +252,29 @@
   },
   {
    "name": "2.0",
+   "title": "Finds the app behind the ads",
+   "state": "later",
+   "items": [
+    {
+     "t": "Ads out of nowhere? Prism shows which app was behind them",
+     "s": "next"
+    },
+    {
+     "t": "Notifications that only advertise wait in one quiet place",
+     "s": "next"
+    },
+    {
+     "t": "Your driver, your bank and your family still come through",
+     "s": "next"
+    },
+    {
+     "t": "First a proof that it works",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "2.1",
    "title": "Your photo, your whole home",
    "state": "later",
    "items": [
@@ -270,7 +293,7 @@
    ]
   },
   {
-   "name": "2.1",
+   "name": "2.2",
    "title": "Set up in one minute",
    "state": "later",
    "items": [
@@ -300,12 +323,12 @@
      "who": "chrome"
     },
     {
-     "t": "New store pictures: one day with Prism",
+     "t": "New store pictures and description, saved as a draft",
      "s": "now",
      "who": "chrome"
     },
     {
-     "t": "Closed test with a small group",
+     "t": "Closed test with a small group: open, 1.57 is with Google for review",
      "s": "now"
     },
     {
@@ -328,7 +351,7 @@
      "s": "now"
     },
     {
-     "t": "200 themes, each with its own wallpaper and icons (17 out)",
+     "t": "200 themes, each with its own wallpaper and icons (21 out)",
      "s": "now"
     },
     {
