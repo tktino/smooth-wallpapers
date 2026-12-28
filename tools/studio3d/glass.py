@@ -22,10 +22,10 @@ GLASS = {
 """, (.22, -.16, .20), .52, {10: ("glass", BLUE), 11: ("glass", TEAL), 12: ("ice", ICE), 13: ("lamp", WARM)}),
     "Camera": ("""
     { float body = push(box2(p.xy + float2(0, .10), float2(1.0, .66), .26), p.z, .32, .19), top = push(box2(p.xy - float2(0, .58), float2(.40, .22), .14), p.z, .24, .13); ADD(blown(smin(body, top, .16)), 10) }
-    ADD(push(box2(p.xy - float2(-.70, .64), float2(.15, .08), .06), p.z, .13, .07), 12)
+    ADD(push(box2(p.xy - float2(-.70, .64), float2(.17, .10), .07), p.z, .15, .08), 15)
     { float3 q = p - float3(0, -.12, .42); ADD(hoop(q, .47, .105), 11) ADD(egg(q + float3(0, 0, .10), float3(.31, .31, .20)), 13) }
     ADD(egg(p - float3(.74, .30, .33), float3(.10, .10, .06)), 12)
-""", (0, -.12, .32), .62, {10: ("glass", BLUE), 11: ("glass", VIOLET), 12: ("ice", ICE), 13: ("lamp", WARM)}),
+""", (0, -.12, .32), .62, {10: ("glass", BLUE), 11: ("glass", VIOLET), 12: ("ice", ICE), 13: ("lamp", WARM), 15: ("ice", 0x5C9CFF)}),
     "Weather": ("""
     { float3 q = p - float3(.34, .34, -.26); ADD(length(q) - .40, 13) float a = atan2(q.y, q.x), k = 6.28319 / 9; float w = round(a / k); a = a - k * w; float r = length(q.xy); float3 c = float3(r * cos(a), r * sin(a), q.z); if (w > -1.5 && w < 4.5) ADD(rod(c, float3(.60, 0, 0), float3(.73, 0, 0), .085), 14) else ADD(length(c - float3(.28, 0, 0)) - .05, 13) }
     { float3 q = p - float3(-.12, -.34, .24); float z = q.z * 1.15; float d = length(float3(q.x + .52, q.y + .06, z)) - .36; d = smin(d, length(float3(q.x + .04, q.y - .20, z)) - .50, .10); d = smin(d, length(float3(q.x - .54, q.y + .03, z)) - .40, .10);
@@ -33,11 +33,143 @@ GLASS = {
 """, (.34, .34, -.1), .62, {10: ("glass", BLUE), 13: ("lamp", WARM), 14: ("lamp", 0xFF8A30)}),
     "Clock": ("""
     float3 q = p - float3(0, -.08, 0);
-    ADD(blown(disc(q, .84, .27, .20)), 10) ADD(disc(q - float3(0, 0, .25), .60, .07, .05), 13)
-    { float3 b = float3(abs(q.x), q.y, q.z); float3 c = b - float3(.53, .70, 0); c = float3(rot(c.xy, -.64), c.z); float bell = max(length(float3(c.x, c.y * 1.1, c.z)) - .33, -c.y - .03); ADD(blown(smin(bell, bell + .02, .05) - .035), 11)
+    float body = disc(q, .86, .27, .20); ADD(blown(body), 10) ADD(disc(q - float3(0, 0, .25), .53, .07, .05), 13)
+    { float3 b = float3(abs(q.x), q.y, q.z); ADD(max(blown(egg(b - float3(.58, .74, -.02), float3(.35, .35, .30))), .012 - body), 11)
       ADD(rod(b, float3(.50, -.76, 0), float3(.66, -.96, 0), .12), 12) }
-    ADD(rod(q, float3(0, 0, .345), float3(0, .40, .345), .06), 14) ADD(rod(q, float3(0, 0, .345), float3(.28, .16, .345), .06), 14)
-""", (0, -.08, .05), .80, {10: ("glass", VIOLET), 11: ("glass", TEAL), 12: ("ice", 0x7FA0FF), 13: ("lamp", 0xFFD9A0), 14: ("ink", 0x1C1650)}),
+    ADD(rod(q, float3(0, 0, .345), float3(0, .35, .345), .055), 14) ADD(rod(q, float3(0, 0, .345), float3(.25, .14, .345), .055), 14)
+""", (0, -.08, .05), .46, {10: ("glass", 0x6A30F0), 11: ("glass", TEAL), 12: ("ice", 0x7FA0FF), 13: ("lamp", 0xFFD9A0), 14: ("ink", 0x1C1650)}),
+    "Phone": ("""
+    float3 q = float3((p.x - p.y) * .7071, -(p.x + p.y) * .7071 - .10, p.z);
+    float3 c = q - float3(0, -.74, 0); float t = clamp(atan2(c.x, c.y), -.80, .80), k = abs(t) / .80; float body = length(c - float3(sin(t) * 1.02, cos(t) * 1.02, 0)) - .195 - .135 * k * k * (3 - 2 * k); ADD(blown(body) * .85, 10)
+    ADD(max(blown(cyl(float3(abs(q.x) - .74, q.y + .345, q.z), .235, .13, .08)), .012 - body) * .85, 11)
+    { float3 a = float3((p.x - p.y) * .7071, (p.x + p.y) * .7071 + .02, p.z); ADD(bow(a, .56, .50, .085), 13) ADD(bow(a, .90, .58, .085), 13) }
+""", (.45, .45, 0), .55, {10: ("glass", BLUE), 11: ("glass", TEAL), 13: ("lamp", WARM)}),
+    "Music": ("""
+    float2 l = float2(-.42, -.56), r = float2(.56, -.36);
+    float a = rod(p, float3(-.17, -.52, 0), float3(-.17, .58, 0), .125), b = rod(p, float3(.81, -.32, 0), float3(.81, .80, 0), .125);
+    float3 q = p - float3(.32, .62, 0); q.y -= .225 * q.x; float beam = box(q, float3(.615, .215, .17), .12) * .95; float frame = smin(min(a, b), beam, .06), heads = 9;
+    for (int i = 0; i < 2; i++) { float2 c = i ? r : l; float3 k = p - float3(c.x + .02, c.y - .06, .02); k = float3(rot(k.xy, .35), k.z); heads = min(heads, egg(k, float3(.38, .29, .27))); ADD(egg(k, float3(.19, .145, .13)), 13) }
+    ADD(blown(heads, .045), 11) ADD(max(blown(frame, .045), .012 - heads), 10)
+""", "(p.x > .07 ? float3(.58, -.42, .02) : float3(-.40, -.62, .02))", .30, {10: ("glass", VIOLET), 11: ("glass", BLUE), 13: ("lamp", WARM)}),
+    "Maps": ("""
+    { float x = p.x; float t = abs(fract((x + .96) / 1.28) - .5) * 2; float zz = (t - .5) * .44; float3 q = float3(x, p.y + .20 - (t - .5) * .10, p.z + .14 - zz);
+      ADD(blown(push(box2(q.xy, float2(.98, .70), .12), q.z, .115, .09), .04) * .80, x < -.32 || x > .32 ? 11 : 10)
+      float road = abs(q.y + .16 + .20 * sin(x * 3.2 + .6)) - .07; ADD(max(push(road * .8, q.z - .12, .035, .03), box2(q.xy, float2(.90, .62), .1)) * .80, 12) }
+    { float3 q = p - float3(.22, .42, .46); ADD(blown(pin(q + float3(0, .86, 0), .05, .41, .86), .045), 14) ADD(length(q) - .20, 13) }
+""", (.22, .42, .46), .36, {10: ("glass", BLUE), 11: ("glass", TEAL), 12: ("ice", ICE), 13: ("lamp", WARM), 14: ("glass", VIOLET)}),
+    "Photos": ("""
+    { float3 q = p - float3(.16, .12, -.30); q = float3(rot(q.xy, -.20), q.z); ADD(blown(push(box2(q.xy, float2(.78, .76), .18), q.z, .13, .10), .04), 14) }
+    { float3 q = p - float3(-.08, -.10, .08); float f = push(box2(q.xy, float2(.86, .82), .22), q.z, .17, .13); ADD(blown(f, .045), 10)
+      float in_ = box2(q.xy - float2(0, .02), float2(.68, .62), .12), m1 = tri2(q.xy, float2(-.56, -.50), float2(-.20, .16), float2(.22, -.50)) - .06, m2 = tri2(q.xy, float2(-.06, -.50), float2(.30, -.04), float2(.58, -.50)) - .06;
+      ADD(push(m1, q.z - .235, .055, .045), 15) ADD(push(m2, q.z - .30, .07, .05), 12) ADD(egg(q - float3(.32, .33, .20), float3(.185, .185, .13)), 13) }
+""", (.24, .23, .28), .50, {10: ("glass", BLUE), 11: ("glass", TEAL), 12: ("ice", 0x9FD8F0), 13: ("lamp", WARM), 14: ("glass", VIOLET), 15: ("ice", 0x2FA9C4)}),
+    "Mail": ("""
+    ADD(blown(push(box2(p.xy + float2(0, .08), float2(1.0, .70), .24), p.z, .21, .16)), 10)
+    { float d = tri2(p.xy + float2(0, .08), float2(-.78, .54), float2(.78, .54), float2(0, -.10)) - .11; ADD(blown(push(d, p.z - .29, .07, .06), .035), 11) }
+    ADD(ball(p - float3(0, .12, .36), .17), 13)
+""", (0, .12, .30), .50, {10: ("glass", BLUE), 11: ("glass", VIOLET), 13: ("lamp", WARM)}),
+    "Calendar": ("""
+    float3 q = p + float3(0, .07, 0); float d = box2(q.xy, float2(.90, .88), .26); ADD(blown(push(d, q.z, .22, .16), .05), q.y > .34 ? 11 : 10)
+    ADD(rod(float3(abs(q.x) - .44, q.y, q.z), float3(0, .76, .14), float3(0, 1.0, .14), .10), 14)
+    { float2 c = float2(clamp(round(q.x / .40), -1.0, 1.0), clamp(round((q.y + .30) / .38), -1.0, 1.0)); bool big = c.x > .5 && c.y < .5 && c.y > -.5; if (!big) ADD(egg(q - float3(c.x * .40, c.y * .38 - .30, .23), float3(.095, .095, .07)), 12) ADD(egg(q - float3(.42, -.32, .23), float3(.21, .21, .16)), 13) }
+""", (.42, -.39, .24), .46, {10: ("glass", BLUE), 11: ("glass", VIOLET), 12: ("ice", ICE), 13: ("lamp", WARM), 14: ("ice", 0x7FA0FF)}),
+    "Video": ("""
+    { float3 q = p + float3(0, .30, 0); ADD(blown(push(box2(q.xy, float2(.98, .60), .20), q.z, .22, .15)), 10) ADD(push(tri2(q.xy, float2(-.17, .25), float2(-.17, -.25), float2(.27, 0)) - .10, q.z - .22, .11, .08), 13) }
+    { float3 q = p - float3(-.92, .36, 0); q = float3(rot(q.xy, .24), q.z) - float3(.95, .17, 0); float s = fract((q.x - .55 * q.y) / .54 + .12); ADD(blown(push(box2(q.xy, float2(.97, .175), .10), q.z, .20, .09), .045), s < .5 ? 11 : 14) }
+""", (0, -.30, .26), .52, {10: ("glass", VIOLET), 11: ("glass", BLUE), 13: ("lamp", WARM), 14: ("glass", 0x5CD8E8)}),
+    "Browser": ("""
+    { float3 q = p; float n = noise(q * 1.55 + float3(3.2, 1.1, 5.4)) + .4 * noise(q * 4.1); ADD(blown(length(q) - .90, .05), n > .10 ? 11 : 10) ADD(length(q) - .26, 13) }
+    { float3 q = float3(rot(p.xy, .36), p.z); q = float3(q.x, rot(q.yz, -.52)); float r = length(q.xz) - 1.13; float d = length(float2(max(abs(r) - .06, 0.0), q.y)) - .085; ADD(d * .95, 14) }
+""", (0, 0, 0), .80, {10: ("glass", BLUE), 11: ("glass", TEAL), 13: ("lamp", WARM), 14: ("glass", VIOLET)}),
+    "Files": ("""
+    { float3 q = p - float3(0, .06, -.24); float d = min(box2(q.xy + float2(0, .10), float2(.92, .66), .18), box2(q.xy - float2(-.48, .52), float2(.44, .28), .16)); ADD(blown(push(d, q.z, .12, .09), .04), 11) }
+    { float3 q = p - float3(.04, .22, .02); q = float3(rot(q.xy, .06), q.z); ADD(push(box2(q.xy, float2(.74, .56), .12), q.z, .05, .04), 12) ADD(rod(q, float3(-.44, .34, .07), float3(.10, .34, .07), .05), 14) }
+    { float3 q = p - float3(0, -.30, .27); q = float3(q.x * (1 - .05 * q.y), rot(q.yz, -.10)); ADD(blown(push(box2(q.xy, float2(1.0, .52), .20), q.z, .15, .12), .045) * .93, 10) ADD(push(box2(q.xy + float2(0, .04), float2(.30, .10), .09), q.z - .15, .07, .06) * .93, 13) }
+""", (0, -.34, .42), .55, {10: ("glass", BLUE), 11: ("glass", VIOLET), 12: ("ice", ICE), 13: ("lamp", WARM), 14: ("ink", 0x4C60D0)}),
+    "Settings": ("""
+    { float a = atan2(p.x, p.y), k = 6.28319 / 8; a -= k * round(a / k); float r = length(p.xy); float2 q = float2(r * sin(a), r * cos(a)); float d = smin(r - .74, box2(q - float2(0, .80), float2(.185 - .10 * (q.y - .8), .20), .09), .10); ADD(blown(push(d * .95, p.z, .24, .14), .05), 10) }
+    ADD(hoop(p - float3(0, 0, .27), .43, .10), 11) ADD(egg(p - float3(0, 0, .22), float3(.27, .27, .20)), 13)
+""", (0, 0, .24), .52, {10: ("glass", BLUE), 11: ("glass", VIOLET), 13: ("lamp", WARM)}),
+    "Store": ("""
+    { float3 q = p + float3(0, .28, 0); q.x *= 1 + .16 * q.y; float d = box2(q.xy, float2(.93, .70), .20); ADD(blown(push(d, q.z, .30, .18)) * .88, q.y < -.36 ? 10 : 11) ADD(push(star2(q.xy, .33, .50) - .07, q.z - .30, .10, .07) * .88, 13) }
+    { float3 q = p - float3(0, .50, 0); float d = q.y > 0 ? hoop(q, .37, .10) : length(float2(abs(q.x) - .37, q.z)) - .10; ADD(max(blown(d, .05), -q.y - .05), 14) }
+""", (0, -.28, .32), .52, {10: ("glass", BLUE), 11: ("glass", TEAL), 13: ("lamp", WARM), 14: ("glass", VIOLET)}),
+    "Notes": ("""
+    { float3 q = p - float3(-.02, -.12, -.24); ADD(blown(push(box2(q.xy, float2(.84, .84), .20), q.z, .11, .08), .04), 11) }
+    { float3 q = p - float3(-.08, .02, .04); ADD(blown(push(box2(q.xy, float2(.84, .86), .20), q.z, .15, .11), .045), 10) for (int i = 0; i < 3; i++) ADD(rod(q, float3(-.52, .44 - .34 * i, .16), float3(i == 0 ? .50 : (i == 1 ? .12 : -.08), .44 - .34 * i, .16), .062), 12) }
+    { float3 a = float3(.90, .66, .38), b = float3(.34, -.42, .38), n = normalize(b - a); float t = dot(p - a, n), r = length(p - a - n * t); float L = length(b - a);
+      ADD(blown(push(r - .155, t - L * .5, L * .5 + .06, .07), .045), 14) ADD(max((r - .150 + (t - L - .07) * .46) * .90, max(L + .07 - t, t - L - .34)), 13) }
+""", (.26, -.58, .38), .42, {10: ("glass", BLUE), 11: ("glass", VIOLET), 12: ("ice", ICE), 13: ("lamp", WARM), 14: ("glass", TEAL)}),
+    "Calculator": ("""
+    ADD(blown(push(box2(p.xy, float2(.78, 1.0), .24), p.z, .24, .17)), 10)
+    ADD(push(box2(p.xy - float2(0, .62), float2(.56, .21), .10), p.z - .24, .06, .05), 13)
+    { float2 c = float2(clamp(round(p.x / .40), -1.0, 1.0), clamp(round((p.y + .24) / .37), -1.0, 1.0)); float3 q = p - float3(c.x * .40, c.y * .37 - .24, .25);
+      if (c.x > .5 && c.y < .5) { float3 w = p - float3(.40, -.425, .25); ADD(push(box2(w.xy, float2(.155, .325), .11), w.z, .09, .07), 14) } else ADD(push(box2(q.xy, float2(.155, .14), .10), q.z, .09, .07), c.x > .5 ? 14 : 12) }
+""", (0, .62, .26), .50, {10: ("glass", BLUE), 12: ("ice", ICE), 13: ("lamp", WARM), 14: ("ice", 0x35B8D8)}),
+    "Games": ("""
+    float body; { float3 q = float3(abs(p.x), p.y, p.z); float d = box2(q.xy - float2(0, .14), float2(.80, .44), .36); float2 g = rot(q.xy - float2(.74, -.32), .26); d = smin(d, box2(g, float2(.23, .42), .22), .26); body = push(d, q.z, .27, .20) * .95; ADD(blown(body), 10) ADD(max(blown(box(q - float3(.50, .58, -.04), float3(.21, .17, .16), .11), .045), .012 - body), 11) }
+    { float2 q = abs(p.xy - float2(-.48, .16)); ADD(push(min(box2(q, float2(.25, .088), .05), box2(q, float2(.088, .25), .05)), p.z - .27, .085, .06), 12) }
+    { float3 q = p - float3(.48, .16, .29); float2 c = abs(q.x) > abs(q.y) ? float2(sign(q.x), 0) : float2(0, sign(q.y)); ADD(egg(q - float3(c * .20, 0), float3(.11, .11, .09)), c.x > .5 ? 13 : (c.y > .5 ? 14 : 12)) }
+""", (.68, .16, .29), .42, {10: ("glass", VIOLET), 11: ("glass", TEAL), 12: ("ice", ICE), 13: ("lamp", WARM), 14: ("ice", 0x35B8D8)}),
+    "Health": ("""
+    ADD(blown(push(heart2(float2(p.x, p.y + .98) / 1.72) * 1.72, p.z, .32, .28)) * .95, 10)
+    { float2 k[6] = {float2(-.62, .02), float2(-.30, .02), float2(-.13, .30), float2(.10, -.30), float2(.26, .02), float2(.62, .02)}; for (int i = 0; i < 5; i++) ADD(rod(p, float3(k[i], .34), float3(k[i + 1], .34), .066), 13) }
+""", (0, 0, .34), .60, {10: ("glass", VIOLET), 13: ("lamp", WARM)}),
+    "Contacts": ("""
+    float body = push(box2(p.xy, float2(.80, .95), .22), p.z, .23, .16); ADD(blown(body), p.x < -.48 ? 11 : 10)
+    { float y = p.y - .52 * clamp(round(p.y / .52), -1.0, 1.0); ADD(max(box(float3(p.x - .86, y, p.z), float3(.14, .18, .13), .08), .012 - body), p.y > .26 ? 13 : (p.y < -.26 ? 15 : 14)) }
+    { float3 q = p - float3(.16, 0, .25); ADD(egg(q - float3(0, .30, 0), float3(.24, .24, .17)), 12) float3 k = q - float3(0, -.46, 0); ADD(max(egg(k, float3(.42, .42, .17)), -k.y - .02) , 12) }
+""", (.86, .52, 0), .42, {10: ("glass", BLUE), 11: ("glass", VIOLET), 12: ("ice", ICE), 13: ("lamp", WARM), 14: ("ice", 0x35B8D8), 15: ("ice", 0x8C6CFF)}),
+    "Wallet": ("""
+    { float3 q = p - float3(-.10, .34, .02); q = float3(rot(q.xy, .12), q.z); ADD(push(box2(q.xy, float2(.70, .46), .12), q.z + .10, .045, .035), 12) q = p - float3(.04, .24, .08); q = float3(rot(q.xy, .05), q.z); ADD(push(box2(q.xy, float2(.74, .46), .12), q.z, .045, .035), 15) }
+    { float3 q = p + float3(0, .20, 0); ADD(blown(push(box2(q.xy, float2(1.0, .66), .22), q.z - .28, .13, .11), .045), 10) ADD(blown(push(box2(q.xy - float2(0, .02), float2(.98, .66), .22), q.z + .24, .11, .09), .04), 14)
+      ADD(blown(push(box2(q.xy - float2(.78, .04), float2(.34, .20), .18), q.z - .49, .08, .07), .035), 11) ADD(egg(q - float3(.64, .04, .56), float3(.12, .12, .09)), 13) }
+""", (.64, -.16, .50), .46, {10: ("glass", BLUE), 11: ("glass", VIOLET), 12: ("ice", 0x35B8D8), 13: ("lamp", WARM), 14: ("glass", VIOLET), 15: ("ice", ICE)}),
+    "Bank": ("""
+    ADD(blown(box(p + float3(0, .80, 0), float3(1.0, .15, .40), .10), .045), 10) ADD(max(blown(box(p + float3(0, .58, 0), float3(.88, .11, .33), .07), .04), -.65 - p.y), 11)
+    { float x = p.x - .46 * clamp(round((p.x + .23) / .46), -1.0, 2.0) + .23; ADD(cyl(float3(x, p.y + .10, p.z - .06), .115, .37, .05), 12) }
+    ADD(blown(push(tri2(p.xy, float2(-.86, .38), float2(.86, .38), float2(0, .90)) - .12, p.z, .38, .12), .05), 10)
+    ADD(egg(p - float3(0, .57, .38), float3(.18, .18, .12)), 13)
+""", (0, .57, .36), .50, {10: ("glass", BLUE), 11: ("glass", VIOLET), 12: ("ice", 0xC8D8FF), 13: ("lamp", WARM)}),
+    "Shopping": ("""
+    { float3 q = p - float3(.20, .04, 0); q.x *= 1 - .22 * q.y; ADD(blown(push(box2(q.xy, float2(.70, .37), .14), q.z, .34, .13), .05) * .85, 10) float x = q.x - .34 * clamp(round(q.x / .34), -1.0, 1.0); ADD(rod(float3(x, q.y, q.z), float3(0, .15, .35), float3(0, -.15, .35), .055) * .85, 12) }
+    { float3 q = p - float3(.02, .50, -.02); q = float3(rot(q.xy, -.10), q.z); ADD(blown(box(q, float3(.24, .36, .20), .07), .04), 11) q = p - float3(.50, .54, .04); q = float3(rot(q.xy, .12), q.z); ADD(box(q, float3(.20, .38, .17), .07), 13) }
+    { float d = rod(p, float3(-.98, .68, 0), float3(-.72, .68, 0), .085); d = min(d, rod(p, float3(-.72, .68, 0), float3(-.40, -.54, 0), .085)); d = min(d, rod(p, float3(-.40, -.54, 0), float3(.72, -.54, 0), .085)); ADD(blown(d, .04), 14) }
+    { float x = abs(p.x - .16) - .44; float3 q = float3(x, p.y + .82, p.z - .10); ADD(blown(disc(q, .19, .12, .08), .04), 11) ADD(egg(q - float3(0, 0, .12), float3(.08, .08, .06)), 12) }
+""", (.50, .50, .06), .55, {10: ("glass", BLUE), 11: ("glass", TEAL), 12: ("ice", ICE), 13: ("lamp", WARM), 14: ("glass", VIOLET)}),
+    "Food": ("""
+    { float3 q = p - float3(0, .20, 0); float d = egg(q, float3(.96, .66, .86)); float k = -q.y; ADD(blown(-smin(-d, -k, .16), .05), 10) }
+    for (int i = 0; i < 6; i++) { float a[6] = {-.95, -.30, .38, -.62, .05, .85}, b[6] = {.62, .72, .62, 1.05, 1.12, 1.0}; float3 n = float3(sin(a[i]) * cos(b[i]), sin(b[i]), cos(a[i]) * cos(b[i])); ADD(egg(p - float3(0, .20, 0) - n * float3(.96, .66, .86), float3(.075, .055, .06)), 12) }
+    { float3 q = p - float3(0, .10, 0); float t = atan2(q.x, q.z); float3 k = float3(q.x, q.y + .045 * sin(9 * t), q.z); ADD(cyl(k, .99, .06, .055) * .75, 15) }
+    { float3 q = p + float3(0, .06, 0); float2 z = rot(q.xz, .785); float dr = max(0.0, abs(z.x) + abs(z.y) - 1.05); ADD(box(float3(z.x, q.y + dr * .45, z.y), float3(.76, .04, .76), .035) * .75, 13) }
+    ADD(blown(cyl(p + float3(0, .26, 0), .93, .14, .11), .045), 11)
+    ADD(blown(cyl(p + float3(0, .60, 0), .92, .19, .17), .05), 10)
+""", (0, -.06, .8), .60, {10: ("glass", BLUE), 11: ("glass", VIOLET), 12: ("ice", ICE), 13: ("lamp", WARM), 15: ("ice", 0x28AFC0)}),
+    "Flights": ("""
+    float3 q = float3(rot(p.xy, .70 * -1), p.z); float v_ = abs(q.x); float body = egg(q, float3(.26, 1.12, .27));
+    ADD(blown(body, .05), 10)
+    ADD(max(blown(push(box2(float2(v_ - .46, q.y + .62 * v_ - .20), float2(.50, .22), .12), q.z, .10, .08), .035), .012 - body) * .80, 11)
+    ADD(max(blown(push(box2(float2(v_ - .20, q.y + .55 * v_ + .74), float2(.28, .14), .09), q.z, .08, .06), .03), .012 - body) * .80, 11)
+    ADD(box(float3(q.x, q.y + .84 , q.z - .22), float3(.05, .16, .20), .045), 14)
+    ADD(blown(rod(float3(v_, q.y, q.z), float3(.48, .06, .12), float3(.48, -.16, .12), .10), .04), 14)
+    { float y = q.y - .24 * clamp(round(q.y / .24), -1.0, 2.0); ADD(egg(float3(q.x, y, q.z - .25), float3(.085, .085, .06)), 13) }
+""", "float3(.62 * clamp((p.x * .64 + p.y * .77), -.3, .5), .77 * clamp((p.x * .64 + p.y * .77), -.3, .5), .25)", .28, {10: ("glass", BLUE), 11: ("glass", TEAL), 13: ("lamp", WARM), 14: ("glass", VIOLET)}),
+    "Car": ("""
+    { float3 q = p - float3(0, .32, -.10); q.x *= 1 + .26 * q.y; float cab = push(box2(q.xy, float2(.72, .44), .22), q.z, .42, .18), low = box(p - float3(0, -.24, .06), float3(1.0, .38, .52), .24); ADD(blown(smin(cab, low, .05), .05) * .88, 10) ADD(push(box2(q.xy - float2(0, .04), float2(.53, .25), .13), q.z - .42, .05, .04) * .88, 12) }
+    { float3 q = float3(abs(p.x) - .66, p.y + .16, p.z - .56); ADD(egg(q, float3(.19, .19, .12)), 13) ADD(blown(box(float3(abs(p.x) - .68, p.y + .74, p.z - .06), float3(.18, .22, .32), .11), .045), 11) }
+    ADD(box(p - float3(0, -.46, .56), float3(.70, .07, .07), .06), 14) ADD(blown(box(float3(abs(p.x) - .93, p.y - .20, p.z - .18), float3(.14, .11, .11), .085), .035), 11)
+""", "float3(p.x > 0 ? .66 : -.66, -.16, .56)", .40, {10: ("glass", BLUE), 11: ("glass", VIOLET), 12: ("ice", 0xA8E4F4), 13: ("lamp", WARM), 14: ("ice", 0x35B8D8)}),
+    "Train": ("""
+    { float3 q = p - float3(0, .12, 0); ADD(blown(push(box2(q.xy, float2(.76, .86), .34), q.z, .40, .20)), q.y < -.30 ? 11 : 10) ADD(push(box2(q.xy - float2(0, .14), float2(.56, .29), .13), q.z - .40, .06, .05), 12) ADD(box(q - float3(0, .62, .40), float3(.27, .07, .06), .055), 14)
+      ADD(egg(float3(abs(q.x) - .46, q.y + .54, q.z - .41), float3(.15, .15, .10)), 13) }
+    { float3 q = float3(abs(p.x), p.y, p.z); float d = min(rod(q, float3(.44, -.80, .12), float3(.70, -1.0, .12), .085), rod(p, float3(-.44, -.86, .12), float3(.44, -.86, .12), .07)); ADD(d, 15) }
+""", "float3(p.x > 0 ? .46 : -.46, -.42, .41)", .38, {10: ("glass", TEAL), 11: ("glass", BLUE), 12: ("ice", 0xBDEBFA), 13: ("lamp", WARM), 14: ("ice", ICE), 15: ("ice", 0x7466F0)}),
+    "Travel": ("""
+    float body; { float3 q = p + float3(0, .10, 0); body = push(box2(q.xy, float2(.78, .70), .24), q.z, .28, .17); ADD(blown(body), 10) float x = q.x - .40 * clamp(round(q.x / .40), -1.0, 1.0); ADD(rod(float3(x, q.y, q.z), float3(0, -.42, .28), float3(0, .42, .28), .055), 14) }
+    { float d = min(rod(float3(abs(p.x), p.y, p.z), float3(.30, .55, -.04), float3(.30, 1.02, -.04), .065), rod(p, float3(-.30, 1.04, -.04), float3(.30, 1.04, -.04), .085)); ADD(max(blown(d, .04), .012 - body), 11) }
+    { float3 q = float3(abs(p.x) - .46, p.y + .90, p.z - .06); ADD(blown(disc(q, .20, .13, .07), .04), 11) ADD(disc(q - float3(0, 0, .12), .08, .05, .03), 12) }
+    ADD(disc(p - float3(.40, -.30, .35), .21, .08, .06), 13)
+""", (.40, -.30, .34), .46, {10: ("glass", TEAL), 11: ("glass", VIOLET), 12: ("ice", ICE), 13: ("lamp", WARM), 14: ("ice", 0x2E86E8)}),
 }
 # What gets out through the glass is the wallpaper: the picture is thin there. DENSE says how much of the glass itself stays.
 DENSE = .84
@@ -53,7 +185,7 @@ def program(text):
     sub("float3 e = around(r.d, u); c += f * (b == 0 ? e : min(e, 12.0)); break; }",
         "float3 e = around(r.d, u); if (b > 0 && thru) { pa = 1 - (1 - %.3f) * min(1.0, max(f.x, max(f.y, f.z))); c += pa * f * e + (1 - pa) * around(float3(0, 0, -1), u); break; } c += f * (b == 0 ? e : min(e, 12.0)); break; }" % DENSE)
     # A lamp keeps its warm color behind blue glass, which would swallow it.
-    sub("c += f * m.glow * min(", "float3 f_ = f; if (all(m.col == 0) && thru && b > 0) f_ = max(f, float3(.62f * max(f.x, max(f.y, f.z)))); c += f_ * m.glow * min(")
+    sub("c += f * m.glow * min(", "float3 f_ = f; if (all(m.col == 0) && thru && b > 0) f_ = float3(.85f * max(f.x, max(f.y, f.z))); c += f_ * m.glow * min(")
     sub("if (m.glass > 0) { float eta", "if (m.glass <= 0) thru = false; if (m.glass > 0) { float eta")
     sub("if (q.f() < F) { r = {p + n * .003, reflect(r.d, n)}; }", "if (q.f() < F) { if (b == 0) thru = false; r = {p + n * .003, reflect(r.d, n)}; }")
     sub("float4(a0, id0 >= 10 ? 1 : 0)", "float4(a0, id0 >= 10 ? pa : 0)")
@@ -61,6 +193,6 @@ def program(text):
 
 
 def look_of(lamp, reach, parts):
-    at = "float3(%s)" % ", ".join(f"{v:.3f}" for v in lamp)
+    at = lamp if isinstance(lamp, str) else "float3(%s)" % ", ".join(f"{v:.3f}" for v in lamp)
     how = {"glass": lambda c: f"clear_(0x{c:06X}, p, n, {at}, {reach}, 0x{WARM:06X})", "lamp": lambda c: f"bulb(0x{c:06X}, n)", "ice": lambda c: f"frost(0x{c:06X})", "ink": lambda c: f"ink(0x{c:06X})"}
     return " else ".join(f"if (id < {i}.5) m = {how[k](c)};" for i, (k, c) in sorted(parts.items()))

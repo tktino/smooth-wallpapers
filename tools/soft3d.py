@@ -66,7 +66,7 @@ def app(name):
     a = Image.open(BIG / f"{name.lower()}-shadow.webp").convert("RGBA")
     a.putalpha(a.getchannel("A").point(lambda v: round(v * .7)))
     a.alpha_composite(Image.open(BIG / f"{name.lower()}.webp").convert("RGBA"))
-    a.resize((432, 432), Image.LANCZOS).save(OUT / f"{name.lower()}.webp", "WEBP", quality=76 if WORLD == "night" else 88, method=6)
+    a.resize((432, 432), Image.LANCZOS).save(OUT / f"{name.lower()}.webp", "WEBP", quality=80 if WORLD == "night" else 88, alpha_quality=70 if WORLD == "night" else 100, method=6)
 
 
 def film(a):
