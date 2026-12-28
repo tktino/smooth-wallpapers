@@ -197,6 +197,21 @@
    ]
   },
   {
+   "name": "1.58",
+   "title": "Notifications and large letters",
+   "state": "next",
+   "items": [
+    {
+     "t": "Fix: a weather alert you dismissed stays away",
+     "s": "now"
+    },
+    {
+     "t": "Fixes for the largest letters",
+     "s": "next"
+    }
+   ]
+  },
+  {
    "name": "Google Play",
    "title": "Open to everybody",
    "state": "now",
