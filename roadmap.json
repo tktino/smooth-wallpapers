@@ -252,49 +252,34 @@
   },
   {
    "name": "2.0",
-   "title": "Home is alive",
+   "title": "Your photo, your whole home",
    "state": "later",
    "items": [
     {
-     "t": "The world on your wallpaper shows what is really happening: your ride, your music, your battery",
+     "t": "Pick a photo, and wallpaper, icons, dock and clock match it in seconds",
      "s": "next"
     },
     {
-     "t": "Happening now: one tile in the dock for rides, deliveries and timers",
+     "t": "Another idea with one tap, every part yours to change",
      "s": "next"
     },
     {
-     "t": "Everything stays on your phone, and it is off until you want it",
+     "t": "Widgets of your own: photos, albums, days until something",
      "s": "next"
     }
    ]
   },
   {
    "name": "2.1",
-   "title": "A home from one photo",
+   "title": "Set up in one minute",
    "state": "later",
    "items": [
     {
-     "t": "Pick a photo, and wallpaper, icons, widgets and clock are made to match",
+     "t": "Your old home comes along, from more launchers",
      "s": "next"
     },
     {
-     "t": "Another idea with one tap, every part yours to change",
-     "s": "next"
-    }
-   ]
-  },
-  {
-   "name": "2.2",
-   "title": "The right home at the right moment",
-   "state": "later",
-   "items": [
-    {
-     "t": "A home of its own for morning, work, driving and evening",
-     "s": "next"
-    },
-    {
-     "t": "Prism offers it, you say yes once",
+     "t": "Or Prism sorts your apps for you, and new ones find their place",
      "s": "next"
     }
    ]
