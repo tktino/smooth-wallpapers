@@ -1,0 +1,64 @@
+{
+  "id": "shell-room",
+  "name": "Shell Room",
+  "kind": "room",
+  "about": "A velvet seat that thinks it is a pearl.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "wallpaper": "shell-room",
+  "icons": "pastel-shelf",
+  "shape": "Flower",
+  "font": "Nunito",
+  "corner": 34,
+  "ready": false,
+  "day": {
+    "ink": "#5E231E",
+    "panel": "#FCEAE4",
+    "accent": "#B0342C",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp",
+      "day/plate-4.webp",
+      "day/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#561C18",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 102,
+      "inset": 17
+    }
+  },
+  "night": {
+    "ink": "#FFEAE2",
+    "panel": "#54231F",
+    "accent": "#FFB49C",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp",
+      "night/plate-4.webp",
+      "night/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFEBE2",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 102,
+      "inset": 17
+    }
+  }
+}
