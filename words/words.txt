@@ -1351,13 +1351,13 @@ Thick lines in two colors: what a thing is, and what it does.	Des traits épais 
 Building Blocks	Jeu de cubes
 Circles, squares and triangles in five colors, put together into things.	Des cercles, des carrés et des triangles de cinq couleurs, assemblés en objets.
 Two Inks	Deux encres
-Red and blue from a small press, with dots for the shade and one ink a little out of place.	Du rouge et du bleu d'une petite presse, des points pour l'ombre et une encre un peu décalée.
+Red and blue from a small press, with dots for the shade and one ink a little out of place.	Du rouge et du bleu d’une petite presse, des points pour l’ombre et une encre un peu décalée.
 Linocut	Linogravure
-One dark red ink, and light where the knife took the block away. At night the other way round.	Une seule encre rouge sombre, et de la lumière là où la gouge est passée. La nuit, c'est l'inverse.
+One dark red ink, and light where the knife took the block away. At night the other way round.	Une seule encre rouge sombre, et de la lumière là où la gouge est passée. La nuit, c’est l’inverse.
 On Foot	À pied
 Every app has legs and somewhere to be.	Chaque appli a des jambes et un endroit où aller.
 Folded	Plié
-Cream and oak paper, folded into things. At night a light burns inside.	Du papier crème et chêne, plié en objets. La nuit, une lumière brûle à l'intérieur.
+Cream and oak paper, folded into things. At night a light burns inside.	Du papier crème et chêne, plié en objets. La nuit, une lumière brûle à l’intérieur.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
