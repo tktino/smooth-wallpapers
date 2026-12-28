@@ -6,7 +6,7 @@ Three pictures are enough to make one for yourself: [MAKE-YOUR-OWN.md](MAKE-YOUR
 
 `tools/themes.py` checks every theme and writes `themes/themes.json`. The previews are pictures of the real home, written by a test of the launcher, or drawn by `tools/preview.py`, which puts everything where the launcher puts it. Both are taken in with `--from`, and a picture of the real home may replace a drawn one at any time. When a color, a picture or an icon of a theme changes, the check asks for new ones. `tools/dress.py` puts one on and draws a home with it, by day and by night. A launcher does the same.
 
-The check also looks behind the clock, where it really stands: white must be 4.5 to 1 there on the bare picture, by day and by night, with at most 5 % hard edges. `python3 tools/preview.py --behind` prints the numbers. Where a wall or a sky is too bright, `python3 tools/deepen.py <wallpaper>` makes it deeper and leaves what stands in front as it is.
+The check also looks behind the clock, where it really stands: white must be 4.5 to 1 there on the bare picture, by day and by night, with at most 5 % hard edges. What stands in front may cover the foot of one or two digits, as a peak does, but never cut all four with a straight edge. `python3 tools/preview.py --behind` prints the numbers. Where a wall or a sky is too bright, `python3 tools/deepen.py <wallpaper>` makes it deeper and leaves what stands in front as it is.
 
 ```
 python3 themes/<id>/make.py           paints the parts

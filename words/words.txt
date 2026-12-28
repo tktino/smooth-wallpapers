@@ -776,6 +776,38 @@ The record is still warm.	Die Schallplatte ist noch warm.
 Sixteen sunrises a day, and all of them yours.	Sechzehn Sonnenaufgänge am Tag, und alle für dich.
 Folded paper, oak, and a light you can sleep beside.	Gefaltetes Papier, Eiche und ein Licht, neben dem man schlafen kann.
 Blown glass with a small fire inside.	Geblasenes Glas mit einem kleinen Feuer darin.
+Little Stones	Kleine Steine
+Every app laid from small stones, with pale mortar in between.	Jede App aus kleinen Steinen gelegt, mit hellem Mörtel dazwischen.
+Sewn On	Aufgenäht
+Embroidered patches with a thick rim, as on a favorite jacket.	Gestickte Aufnäher mit dickem Rand, wie auf der Lieblingsjacke.
+Blue Brushwork	Blauer Pinselstrich
+White glazed things, painted with a few quick strokes of blue.	Weiß glasierte Dinge, mit ein paar schnellen blauen Strichen bemalt.
+Loud Dots	Laute Punkte
+Thick ink, loud colors and printed dots, as in an old comic.	Dicke Tusche, laute Farben und gedruckte Punkte, wie in einem alten Comic.
+Washed Ashore	Angespült
+Driftwood, rope, shells and old enamel, found after high tide.	Treibholz, Seil, Muscheln und altes Email, nach der Flut gefunden.
+Leather and Brass	Leder und Messing
+Out of an old study: leather, brass, dark wood and red sealing wax.	Aus einem alten Arbeitszimmer: Leder, Messing, dunkles Holz und roter Siegellack.
+Pebble Fish	Kieselfisch
+One large fish of river pebbles, laid between still, plain stones.	Ein großer Fisch aus Flusskieseln, zwischen ruhige, schlichte Steine gelegt.
+Jean Jacket	Jeansjacke
+Dark denim from near: one seam, one pocket and a few embroidered patches.	Dunkler Jeansstoff von nah: eine Naht, eine Tasche und ein paar gestickte Aufnäher.
+Blue Cup	Blaue Tasse
+A white cup from near with three strokes of blue, in the shade of a blue room.	Eine weiße Tasse von nah mit drei blauen Strichen, im Schatten eines blauen Zimmers.
+Rooftop Leap	Sprung über die Dächer
+A cat leaps from roof to roof at dusk, in thick ink and printed dots.	Eine Katze springt in der Dämmerung von Dach zu Dach, in dicker Tusche und gedruckten Punkten.
+Low Tide	Ebbe
+Wet gray sand seen from above, a line of foam where the wave stopped, and one scallop shell.	Nasser grauer Sand von oben, eine Linie aus Schaum, wo die Welle endete, und eine Jakobsmuschel.
+Old Spines	Alte Buchrücken
+Worn books in wine-red leather side by side on a shelf, with raised bands and gilt ornaments.	Abgegriffene Bücher in weinrotem Leder nebeneinander im Regal, mit Bünden und Goldverzierung.
+He has been swimming here for years.	Er schwimmt hier schon seit Jahren.
+Every patch has a story. Ask.	Jeder Aufnäher hat eine Geschichte. Frag ruhig.
+The tea is ready, and the morning is blue.	Der Tee ist fertig, und der Morgen ist blau.
+Nobody saw it. It was a perfect jump.	Niemand hat es gesehen. Es war ein perfekter Sprung.
+The sea has gone out and left you something.	Das Meer ist fort und hat dir etwas dagelassen.
+One more chapter, then sleep.	Noch ein Kapitel, dann schlafen.
+From close up	Ganz nah
+One thing, and you can almost touch it	Ein Ding, und fast kann man es anfassen
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1558,6 +1590,38 @@ The record is still warm.	Le disque est encore chaud.
 Sixteen sunrises a day, and all of them yours.	Seize levers de soleil par jour, et tous pour vous.
 Folded paper, oak, and a light you can sleep beside.	Du papier plié, du chêne, et une lumière près de laquelle dormir.
 Blown glass with a small fire inside.	Du verre soufflé avec un petit feu dedans.
+Little Stones	Petites pierres
+Every app laid from small stones, with pale mortar in between.	Chaque appli en petites pierres, avec un mortier pâle entre elles.
+Sewn On	Cousu dessus
+Embroidered patches with a thick rim, as on a favorite jacket.	Des écussons brodés au bord épais, comme sur la veste préférée.
+Blue Brushwork	Coups de pinceau bleus
+White glazed things, painted with a few quick strokes of blue.	Des objets émaillés de blanc, peints en quelques coups de pinceau bleus.
+Loud Dots	Points bruyants
+Thick ink, loud colors and printed dots, as in an old comic.	Encre épaisse, couleurs vives et points imprimés, comme dans une vieille BD.
+Washed Ashore	Rejeté par la mer
+Driftwood, rope, shells and old enamel, found after high tide.	Bois flotté, corde, coquillages et vieil émail, trouvés après la marée.
+Leather and Brass	Cuir et laiton
+Out of an old study: leather, brass, dark wood and red sealing wax.	Sortis d’un vieux bureau : cuir, laiton, bois sombre et cire rouge.
+Pebble Fish	Poisson de galets
+One large fish of river pebbles, laid between still, plain stones.	Un grand poisson de galets, posé entre des pierres calmes et simples.
+Jean Jacket	Veste en jean
+Dark denim from near: one seam, one pocket and a few embroidered patches.	Du denim sombre vu de près : une couture, une poche et quelques écussons brodés.
+Blue Cup	Tasse bleue
+A white cup from near with three strokes of blue, in the shade of a blue room.	Une tasse blanche vue de près, trois traits bleus, dans l’ombre d’une pièce bleue.
+Rooftop Leap	Saut sur les toits
+A cat leaps from roof to roof at dusk, in thick ink and printed dots.	Un chat saute de toit en toit au crépuscule, à l’encre épaisse et aux points imprimés.
+Low Tide	Marée basse
+Wet gray sand seen from above, a line of foam where the wave stopped, and one scallop shell.	Du sable gris mouillé vu d’en haut, une ligne d’écume où la vague s’est arrêtée, et une coquille Saint-Jacques.
+Old Spines	Vieux dos de livres
+Worn books in wine-red leather side by side on a shelf, with raised bands and gilt ornaments.	Des livres usés en cuir lie-de-vin côte à côte sur une étagère, avec nerfs et ornements dorés.
+He has been swimming here for years.	Il nage ici depuis des années.
+Every patch has a story. Ask.	Chaque écusson a son histoire. Demandez.
+The tea is ready, and the morning is blue.	Le thé est prêt, et le matin est bleu.
+Nobody saw it. It was a perfect jump.	Personne ne l’a vu. C’était un saut parfait.
+The sea has gone out and left you something.	La mer s’est retirée et vous a laissé quelque chose.
+One more chapter, then sleep.	Encore un chapitre, et au lit.
+From close up	De tout près
+One thing, and you can almost touch it	Une seule chose, que l’on pourrait presque toucher
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2347,6 +2411,38 @@ The record is still warm.	El disco aún está caliente.
 Sixteen sunrises a day, and all of them yours.	Dieciséis amaneceres al día, y todos tuyos.
 Folded paper, oak, and a light you can sleep beside.	Papel plegado, roble y una luz junto a la que dormir.
 Blown glass with a small fire inside.	Vidrio soplado con un pequeño fuego dentro.
+Little Stones	Piedrecitas
+Every app laid from small stones, with pale mortar in between.	Cada app hecha de piedrecitas, con mortero claro entre ellas.
+Sewn On	Cosido encima
+Embroidered patches with a thick rim, as on a favorite jacket.	Parches bordados de borde grueso, como en tu chaqueta favorita.
+Blue Brushwork	Pinceladas azules
+White glazed things, painted with a few quick strokes of blue.	Cosas de esmalte blanco, pintadas con unas pocas pinceladas azules.
+Loud Dots	Puntos ruidosos
+Thick ink, loud colors and printed dots, as in an old comic.	Tinta gruesa, colores vivos y puntos impresos, como en un cómic antiguo.
+Washed Ashore	Traído por el mar
+Driftwood, rope, shells and old enamel, found after high tide.	Madera de deriva, cuerda, conchas y esmalte viejo, hallados tras la marea.
+Leather and Brass	Cuero y latón
+Out of an old study: leather, brass, dark wood and red sealing wax.	De un viejo despacho: cuero, latón, madera oscura y lacre rojo.
+Pebble Fish	Pez de guijarros
+One large fish of river pebbles, laid between still, plain stones.	Un gran pez de guijarros de río, puesto entre piedras tranquilas y sencillas.
+Jean Jacket	Chaqueta vaquera
+Dark denim from near: one seam, one pocket and a few embroidered patches.	Tela vaquera oscura de cerca: una costura, un bolsillo y unos parches bordados.
+Blue Cup	Taza azul
+A white cup from near with three strokes of blue, in the shade of a blue room.	Una taza blanca de cerca con tres trazos azules, a la sombra de una habitación azul.
+Rooftop Leap	Salto entre tejados
+A cat leaps from roof to roof at dusk, in thick ink and printed dots.	Un gato salta de tejado en tejado al anochecer, en tinta gruesa y puntos impresos.
+Low Tide	Marea baja
+Wet gray sand seen from above, a line of foam where the wave stopped, and one scallop shell.	Arena gris mojada vista desde arriba, una línea de espuma donde paró la ola, y una concha de vieira.
+Old Spines	Lomos antiguos
+Worn books in wine-red leather side by side on a shelf, with raised bands and gilt ornaments.	Libros gastados de cuero color vino, uno junto a otro en un estante, con nervios y adornos dorados.
+He has been swimming here for years.	Lleva años nadando aquí.
+Every patch has a story. Ask.	Cada parche tiene su historia. Pregunta.
+The tea is ready, and the morning is blue.	El té está listo, y la mañana es azul.
+Nobody saw it. It was a perfect jump.	Nadie lo vio. Fue un salto perfecto.
+The sea has gone out and left you something.	El mar se ha retirado y te ha dejado algo.
+One more chapter, then sleep.	Un capítulo más, y a dormir.
+From close up	Muy de cerca
+One thing, and you can almost touch it	Una sola cosa, y casi la puedes tocar
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3153,6 +3249,38 @@ The record is still warm.	レコードはまだ温かい。
 Sixteen sunrises a day, and all of them yours.	一日に十六回の日の出、ぜんぶあなたのもの。
 Folded paper, oak, and a light you can sleep beside.	折り紙とオーク、そばで眠れるあかり。
 Blown glass with a small fire inside.	小さな火を抱いた吹きガラス。
+Little Stones	小さな石
+Every app laid from small stones, with pale mortar in between.	どのアプリも小さな石を並べたもの。すき間は明るい目地です。
+Sewn On	縫いつけ
+Embroidered patches with a thick rim, as on a favorite jacket.	お気に入りのジャケットのような、縁の厚い刺繍ワッペン。
+Blue Brushwork	青い筆づかい
+White glazed things, painted with a few quick strokes of blue.	白い釉薬の品々に、青をさっとひと筆、ふた筆。
+Loud Dots	にぎやかな点
+Thick ink, loud colors and printed dots, as in an old comic.	太いインク、派手な色、印刷の網点。昔のコミックのように。
+Washed Ashore	浜に着いたもの
+Driftwood, rope, shells and old enamel, found after high tide.	流木、ロープ、貝がら、古い琺瑯。満ち潮のあとに見つけたもの。
+Leather and Brass	革と真鍮
+Out of an old study: leather, brass, dark wood and red sealing wax.	古い書斎から。革、真鍮、濃い色の木、そして赤い封ろう。
+Pebble Fish	小石の魚
+One large fish of river pebbles, laid between still, plain stones.	川の小石で作った大きな魚が一匹、静かな無地の石のあいだに。
+Jean Jacket	デニムジャケット
+Dark denim from near: one seam, one pocket and a few embroidered patches.	近くで見た濃いデニム。縫い目とポケット、そして刺繍のワッペンがいくつか。
+Blue Cup	青いカップ
+A white cup from near with three strokes of blue, in the shade of a blue room.	青い部屋の陰に、青い三筆の白いカップ。
+Rooftop Leap	屋根から屋根へ
+A cat leaps from roof to roof at dusk, in thick ink and printed dots.	夕暮れに屋根から屋根へ跳ぶ猫。太いインクと網点で。
+Low Tide	引き潮
+Wet gray sand seen from above, a line of foam where the wave stopped, and one scallop shell.	上から見た濡れた灰色の砂。波が止まった泡の線と、ホタテの貝がらがひとつ。
+Old Spines	古い背表紙
+Worn books in wine-red leather side by side on a shelf, with raised bands and gilt ornaments.	棚に並ぶ、使い込まれたワイン色の革の本。背バンドと金の飾りつき。
+He has been swimming here for years.	もう何年も、ここを泳いでいる。
+Every patch has a story. Ask.	ワッペンには、ひとつずつ話がある。聞いてみて。
+The tea is ready, and the morning is blue.	お茶が入った。朝は青い。
+Nobody saw it. It was a perfect jump.	誰も見ていなかった。完璧な跳躍だった。
+The sea has gone out and left you something.	海は引いて、何かを置いていった。
+One more chapter, then sleep.	あと一章だけ読んで、おやすみ。
+From close up	すぐ近くで
+One thing, and you can almost touch it	ひとつのもの。手が届きそうなほど近くに
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3959,3 +4087,35 @@ The record is still warm.	레코드가 아직 따뜻해요.
 Sixteen sunrises a day, and all of them yours.	하루에 열여섯 번의 해돋이, 모두 당신 거예요.
 Folded paper, oak, and a light you can sleep beside.	접은 종이, 참나무, 곁에 두고 잠들 수 있는 불빛.
 Blown glass with a small fire inside.	작은 불을 품은 유리.
+Little Stones	작은 돌
+Every app laid from small stones, with pale mortar in between.	앱마다 작은 돌을 놓아 만들고, 사이는 밝은 줄눈으로 메웠습니다.
+Sewn On	꿰매 붙인 것
+Embroidered patches with a thick rim, as on a favorite jacket.	아끼는 재킷에 붙인 것처럼, 테두리가 도톰한 자수 패치.
+Blue Brushwork	푸른 붓질
+White glazed things, painted with a few quick strokes of blue.	흰 유약을 입힌 물건에 푸른 붓질 몇 번.
+Loud Dots	시끌벅적 점
+Thick ink, loud colors and printed dots, as in an old comic.	굵은 잉크와 강렬한 색, 인쇄된 망점. 옛날 만화처럼.
+Washed Ashore	떠밀려온 것들
+Driftwood, rope, shells and old enamel, found after high tide.	유목과 밧줄, 조개껍데기와 낡은 법랑. 밀물이 지난 뒤에 주웠습니다.
+Leather and Brass	가죽과 황동
+Out of an old study: leather, brass, dark wood and red sealing wax.	오래된 서재에서. 가죽과 황동, 짙은 나무와 붉은 봉랍.
+Pebble Fish	조약돌 물고기
+One large fish of river pebbles, laid between still, plain stones.	강 조약돌로 만든 큰 물고기 한 마리, 고요하고 수수한 돌 사이에.
+Jean Jacket	청재킷
+Dark denim from near: one seam, one pocket and a few embroidered patches.	가까이서 본 짙은 데님. 솔기 하나, 주머니 하나, 그리고 자수 패치 몇 개.
+Blue Cup	파란 잔
+A white cup from near with three strokes of blue, in the shade of a blue room.	푸른 방 그늘 속, 푸른 붓질 세 번이 있는 흰 잔.
+Rooftop Leap	지붕 위의 도약
+A cat leaps from roof to roof at dusk, in thick ink and printed dots.	해 질 녘 지붕에서 지붕으로 뛰는 고양이. 굵은 잉크와 망점으로.
+Low Tide	썰물
+Wet gray sand seen from above, a line of foam where the wave stopped, and one scallop shell.	위에서 본 젖은 회색 모래. 파도가 멈춘 자리의 거품 선, 그리고 가리비 껍데기 하나.
+Old Spines	오래된 책등
+Worn books in wine-red leather side by side on a shelf, with raised bands and gilt ornaments.	선반에 나란히 선 낡은 와인색 가죽 책들. 도드라진 띠와 금박 장식이 있습니다.
+He has been swimming here for years.	벌써 몇 년째 여기서 헤엄치고 있어요.
+Every patch has a story. Ask.	패치마다 이야기가 있어요. 물어보세요.
+The tea is ready, and the morning is blue.	차가 준비됐고, 아침은 파랗습니다.
+Nobody saw it. It was a perfect jump.	아무도 못 봤지만, 완벽한 점프였어요.
+The sea has gone out and left you something.	바다가 물러가며 무언가를 남겨 두었어요.
+One more chapter, then sleep.	한 장만 더 읽고, 자요.
+From close up	아주 가까이
+One thing, and you can almost touch it	물건 하나, 손에 닿을 듯이

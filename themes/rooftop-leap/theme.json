@@ -1,0 +1,70 @@
+{
+  "id": "rooftop-leap",
+  "name": "Rooftop Leap",
+  "kind": "scene",
+  "about": "Nobody saw it. It was a perfect jump.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "rooftop-leap",
+  "icons": "loud-dots",
+  "shape": "Soft",
+  "font": "Nunito",
+  "corner": 14,
+  "day": {
+    "ink": "#1A1026",
+    "panel": "#FFF6DC",
+    "accent": "#BC1C38",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#1A1026",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 42,
+      "inset": 22
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 22
+    }
+  },
+  "night": {
+    "ink": "#FFF3D0",
+    "panel": "#1E1242",
+    "accent": "#FFC62E",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#FFF3D0",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 42,
+      "inset": 22
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 22
+    }
+  }
+}

@@ -297,12 +297,12 @@ One color, one large shape, and light that moves through the day.
 
 One place, one craft, and the light it was made for.
 
-| **Blocks and Thread** | **Golden Fan** | **Hilltop Watch** | **Leaded Hills** |
+| **Blocks and Thread** | **Blue Cup** | **Golden Fan** | **Hilltop Watch** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/blocks-and-thread/preview/tall.webp" width="200" alt="Blocks and Thread"> | <img src="wallpapers/golden-fan/preview/tall.webp" width="200" alt="Golden Fan"> | <img src="wallpapers/hilltop-watch/preview/tall.webp" width="200" alt="Hilltop Watch"> | <img src="wallpapers/leaded-hills/preview/tall.webp" width="200" alt="Leaded Hills"> |
-| Painted wooden blocks stand like a small town, with one thread laid and sewn around them. | Gold rays laid into lacquer. Green by day, black by night. | A watchtower and a small house on green hills, painted with a thick dark line. | Hills and a lake in stained glass. By night the moon stands behind it. |
+| <img src="wallpapers/blocks-and-thread/preview/tall.webp" width="200" alt="Blocks and Thread"> | <img src="wallpapers/blue-cup/preview/tall.webp" width="200" alt="Blue Cup"> | <img src="wallpapers/golden-fan/preview/tall.webp" width="200" alt="Golden Fan"> | <img src="wallpapers/hilltop-watch/preview/tall.webp" width="200" alt="Hilltop Watch"> |
+| Painted wooden blocks stand like a small town, with one thread laid and sewn around them. | A white cup from near with three strokes of blue, in the shade of a blue room. | Gold rays laid into lacquer. Green by day, black by night. | A watchtower and a small house on green hills, painted with a thick dark line. |
 
-[See all 10](gallery/made-by-hand.md)
+[See all 16](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Fifty-one sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Fifty-seven sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -562,6 +562,30 @@ Fifty-one sets, 61 icons in each. Every app is a thing of its own, not a sign on
 **A Folder for Each**: the same pale blue folder for every app, with its sign cut into the corner.
 
 <img src="docs/icons/folder-for-each.webp" width="760" alt="61 pale blue folders, each with its own sign">
+
+**Little Stones**: every app laid from small stones, with pale mortar in between.
+
+<img src="docs/icons/little-stones.webp" width="760" alt="61 icons laid as small stone mosaics">
+
+**Sewn On**: embroidered patches with a thick rim, as on a favorite jacket.
+
+<img src="docs/icons/sewn-on.webp" width="760" alt="61 embroidered patches with thick rims">
+
+**Blue Brushwork**: white glazed things, painted with a few quick strokes of blue.
+
+<img src="docs/icons/blue-brushwork.webp" width="760" alt="61 white glazed icons with blue brush strokes">
+
+**Loud Dots**: thick ink, loud colors and printed dots, as in an old comic.
+
+<img src="docs/icons/loud-dots.webp" width="760" alt="61 comic icons with thick ink and printed dots">
+
+**Washed Ashore**: driftwood, rope, shells and old enamel, found after high tide.
+
+<img src="docs/icons/washed-ashore.webp" width="760" alt="61 icons of driftwood, rope, shells and enamel">
+
+**Leather and Brass**: out of an old study: leather, brass, dark wood and red sealing wax.
+
+<img src="docs/icons/leather-and-brass.webp" width="760" alt="61 icons of leather, brass, dark wood and paper">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

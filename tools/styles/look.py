@@ -8,7 +8,8 @@ from drawing import Drawings, NIGHT, WHITE
 
 SOURCES = ("lines", "colors", "special")
 WHOLE = {"filled": "filled-outline", "stickers": "sticker", "gradients": "gradient", "pixels": "pixel", "neons": "neon", "flats": "flat", "panes": "frosted-glass", "outlines": "colored-outline", "blocks": "building-blocks", "inks": "two-inks", "lino": "linocut", "foot": "on-foot", "leaded": "stained-glass", "clear": "big-and-clear", "prints": "woodblock", "lacquer": "gold-and-black",
-         "bag": "adventure-bag", "glowshade": "colored-shadow", "corner": "pastel-corner", "thread": "blocks-and-thread", "cards": "color-cards", "lit": "lit-tiles", "ribbon": "one-ribbon", "chubby": "chubby", "grayblack": "gray-and-black", "orbit": "small-planets", "palegray": "one-dot-of-black", "oneblue": "line-and-one-blue", "movers": "little-movers", "party": "street-party", "nighttiles": "night-tiles", "lampline": "line-with-a-lamp", "gapline": "broken-line", "folders": "folder-for-each"}         # those with all 61
+         "bag": "adventure-bag", "glowshade": "colored-shadow", "corner": "pastel-corner", "thread": "blocks-and-thread", "cards": "color-cards", "lit": "lit-tiles", "ribbon": "one-ribbon", "chubby": "chubby", "grayblack": "gray-and-black", "orbit": "small-planets", "palegray": "one-dot-of-black", "oneblue": "line-and-one-blue", "movers": "little-movers", "party": "street-party", "nighttiles": "night-tiles", "lampline": "line-with-a-lamp", "gapline": "broken-line", "folders": "folder-for-each",
+         "mosaic": "little-stones", "patches": "sewn-on", "brushwork": "blue-brushwork", "popdots": "loud-dots", "coast": "washed-ashore", "library": "leather-and-brass"}         # those with all 61
 
 
 def styles():

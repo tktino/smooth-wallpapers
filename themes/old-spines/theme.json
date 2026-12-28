@@ -1,0 +1,70 @@
+{
+  "id": "old-spines",
+  "name": "Old Spines",
+  "kind": "scene",
+  "about": "One more chapter, then sleep.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "old-spines",
+  "icons": "leather-and-brass",
+  "shape": "Soft",
+  "font": "Lora",
+  "corner": 16,
+  "day": {
+    "ink": "#3A1A14",
+    "panel": "#F5EAD0",
+    "accent": "#8C2B2B",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#3A1A14",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 48,
+      "inset": 25
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 25
+    }
+  },
+  "night": {
+    "ink": "#F6E6C4",
+    "panel": "#2A1512",
+    "accent": "#E8B450",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F6E6C4",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 48,
+      "inset": 25
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 25
+    }
+  }
+}

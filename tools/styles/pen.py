@@ -1,7 +1,7 @@
 """What every style draws with: layers as in icons/drawings.json, on 108 by 108 units. Outer lines run clockwise, holes the other way."""
 import itertools, math, pathlib, sys
 import numpy as np
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+sys.path.insert(1, str(pathlib.Path(__file__).resolve().parents[1]))
 from drawing import trace
 
 JOBS = "phone messages mail camera photos maps calendar clock music weather settings games".split()

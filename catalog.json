@@ -693,6 +693,146 @@
    }
   },
   {
+   "id": "blue-cup",
+   "name": "Blue Cup",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A white cup from near with three strokes of blue, in the shade of a blue room.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "cup",
+    "porcelain",
+    "blue",
+    "brush",
+    "tea",
+    "still life",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#3A5487",
+    "#4A659A",
+    "#2F4777",
+    "#C2CCE1"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/blue-cup/preview/thumb.webp",
+     "bytes": 2706,
+     "sha256": "fabfa56bc13af625e43b5ecfcfe495336d16d842a1042c9493e23233ac972224",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/blue-cup/preview/tall.webp",
+     "bytes": 9104,
+     "sha256": "184eea122178334ca6087efd7a360683e2e257a45afdc6affa2b80bcc6d6650f",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/blue-cup/preview/wide.webp",
+     "bytes": 8518,
+     "sha256": "d38bc6f19150525fed76ea6af972940f28e11cf19c85add84bf2789ce40b2f6e",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/blue-cup/tall-1.webp",
+      "bytes": 30652,
+      "sha256": "646ed4c48a8550e5c53939c9f3afd150ea7c9da21a54aef9551c3259b959796a",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/blue-cup/wide-1.webp",
+      "bytes": 37732,
+      "sha256": "447a568c285b562f4c15e7c8ff215f9363330a9344e7b0aa1a94b8b1c25eddbf",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/blue-cup/front-tall-1.webp",
+      "bytes": 40532,
+      "sha256": "fa85493b78f5849f6e7686ca6cc12b7204878ba9653ddcf41218981d59004f55",
+      "w": 1082,
+      "h": 1241
+     },
+     "frontWide": {
+      "path": "wallpapers/blue-cup/front-wide-1.webp",
+      "bytes": 29066,
+      "sha256": "df2feba78dc72166b16efff60d06a7cd831a24da489284641d0846f997feea5d",
+      "w": 2200,
+      "h": 910
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/blue-cup/tall-3.webp",
+      "bytes": 22730,
+      "sha256": "e2e12b8c59245ed30ad2340abf97b415fdf7a5e9c6b8c962895f60257f32213e",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/blue-cup/wide-3.webp",
+      "bytes": 28486,
+      "sha256": "168037eaf026c0790b9caeb3be3ce7af77e01898aa74f470703555bf6f176f99",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/blue-cup/front-tall-3.webp",
+      "bytes": 34024,
+      "sha256": "64256d57d21eeb3368d531b9b951bbef3d5ff330a9441d9094ced1057b38efc3",
+      "w": 1082,
+      "h": 1241
+     },
+     "frontWide": {
+      "path": "wallpapers/blue-cup/front-wide-3.webp",
+      "bytes": 24758,
+      "sha256": "65b545440632b226221a9e04718c5594ff47cf9a6e2dd71f2f57822c56491509",
+      "w": 2200,
+      "h": 910
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/blue-cup/depth-tall.webp",
+     "bytes": 1608,
+     "sha256": "b5bfa8f8db2fc4ab43ead922d36b986cd858410c4c65dbe0a14e263f1b076e66",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/blue-cup/depth-wide.webp",
+     "bytes": 1668,
+     "sha256": "f95782228db4c3c44cf9951683e6c933ee7b7b4f4f468ebd29a8e3d23fb52629",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.28
+    ],
+    "wide": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  {
    "id": "golden-fan",
    "name": "Golden Fan",
    "kind": "scene",
@@ -972,6 +1112,143 @@
    }
   },
   {
+   "id": "jean-jacket",
+   "name": "Jean Jacket",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Dark denim from near: one seam, one pocket and a few embroidered patches.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "denim",
+    "patches",
+    "embroidery",
+    "blue",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#294068",
+    "#464750",
+    "#9D7E74",
+    "#CDC9C4"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/jean-jacket/preview/thumb.webp",
+     "bytes": 6432,
+     "sha256": "03d277b5ce5115951c8b1574bd45f3100131cabc69532eb97dc2a739fdd32994",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/jean-jacket/preview/tall.webp",
+     "bytes": 71320,
+     "sha256": "9025d4f41ddf515950b6e347270f56a711fc9146bae75bc0f02fb16ec295fb1e",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/jean-jacket/preview/wide.webp",
+     "bytes": 58788,
+     "sha256": "cdf4623dffd4d453bb0434a667e97592d2c497f127e744f81d9cb4cca190bde2",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/jean-jacket/tall-1.webp",
+      "bytes": 288186,
+      "sha256": "1cae171d9331503d12ee31ece637bcf1675274364b4462455bcb479e0a9b1921",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/jean-jacket/wide-1.webp",
+      "bytes": 329886,
+      "sha256": "d18188395b8df63650c89f0d19e748b389f84d9d122f1e240acd1d2bf1fe81e3",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/jean-jacket/front-tall-1.webp",
+      "bytes": 2542,
+      "sha256": "1d84a7aa1f83adfff7ba309c2a277dfcd8d1eee644df3018da66e7474e237c24",
+      "w": 1082,
+      "h": 1222
+     },
+     "frontWide": {
+      "path": "wallpapers/jean-jacket/front-wide-1.webp",
+      "bytes": 3058,
+      "sha256": "3a6fb5e26a39f678f3e7ff66af5e0bc5caea5169c4e24cfca36938ce9703ea57",
+      "w": 2200,
+      "h": 723
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/jean-jacket/tall-3.webp",
+      "bytes": 198960,
+      "sha256": "43c666fa97279045525a39a908e37ac7bde00bdcbc658f7e38f55212c1ad97a3",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/jean-jacket/wide-3.webp",
+      "bytes": 243342,
+      "sha256": "417b6667ba9771fa3b82b4f61d25ed0a48fb6e9a4f32f050ade09271921f72b3",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/jean-jacket/front-tall-3.webp",
+      "bytes": 2542,
+      "sha256": "1d84a7aa1f83adfff7ba309c2a277dfcd8d1eee644df3018da66e7474e237c24",
+      "w": 1082,
+      "h": 1222
+     },
+     "frontWide": {
+      "path": "wallpapers/jean-jacket/front-wide-3.webp",
+      "bytes": 3058,
+      "sha256": "3a6fb5e26a39f678f3e7ff66af5e0bc5caea5169c4e24cfca36938ce9703ea57",
+      "w": 2200,
+      "h": 723
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/jean-jacket/depth-tall.webp",
+     "bytes": 298,
+     "sha256": "26d408d7fbeb418eba70694c925085d1272876ca0464030a89a60508c0329128",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/jean-jacket/depth-wide.webp",
+     "bytes": 374,
+     "sha256": "8103e52abcdae29a359db513a45fa699767c39c9aeb5a631e9f9832cd3de7153",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2718
+    ],
+    "wide": [
+     0.5,
+     0.2667
+    ]
+   }
+  },
+  {
    "id": "leaded-hills",
    "name": "Leaded Hills",
    "kind": "scene",
@@ -1108,6 +1385,288 @@
     "wide": [
      0.5,
      0.2737
+    ]
+   }
+  },
+  {
+   "id": "low-tide",
+   "name": "Low Tide",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Wet gray sand seen from above, a line of foam where the wave stopped, and one scallop shell.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "beach",
+    "sand",
+    "sea",
+    "foam",
+    "shell",
+    "calm",
+    "gray",
+    "moon",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#5D6465",
+    "#45565B",
+    "#666D6D",
+    "#C7C2B9"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/low-tide/preview/thumb.webp",
+     "bytes": 5448,
+     "sha256": "7879185f3f67efec66d4956662c66d244c46c7328b6dd4180b5516f8b24f2b27",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/low-tide/preview/tall.webp",
+     "bytes": 30010,
+     "sha256": "48383daba59b8d2631b886a685a93bc532c52ef3f38cfb2946b57958c5a73f60",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/low-tide/preview/wide.webp",
+     "bytes": 27258,
+     "sha256": "1a36f15efc6d73c4165938ce38332be5b89e85e6fd8df7cb6e403fc598ad7391",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/low-tide/tall-1.webp",
+      "bytes": 243206,
+      "sha256": "165b003a8dbf4df76a627555d1a8fc44e2a30406890a1cd96f8e09a235dcd1d7",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/low-tide/wide-1.webp",
+      "bytes": 305020,
+      "sha256": "ce4f713cbb10c942f2712753a752816259e363796f4dcc8251264a5a39446e53",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/low-tide/front-tall-1.webp",
+      "bytes": 3144,
+      "sha256": "2563d378981dd388788568760907bd775aff2f896780f70240e31deb1ec711c3",
+      "w": 1082,
+      "h": 1522
+     },
+     "frontWide": {
+      "path": "wallpapers/low-tide/front-wide-1.webp",
+      "bytes": 4410,
+      "sha256": "7c3837fc595e2a2dd013cad0d48aeffc012ea7fc702df4bf1877ebee4d92c8dc",
+      "w": 2200,
+      "h": 1058
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/low-tide/tall-3.webp",
+      "bytes": 163062,
+      "sha256": "ecd85e3e30ce68d000f4dc5ef702fd18a0b7fe88d8d1495260232c0a85a24a6c",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/low-tide/wide-3.webp",
+      "bytes": 218496,
+      "sha256": "0d3526649e0f2b6eafbb28c5476ac546ad65e345184016a53b98d8f4cfb34c78",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/low-tide/front-tall-3.webp",
+      "bytes": 3144,
+      "sha256": "2563d378981dd388788568760907bd775aff2f896780f70240e31deb1ec711c3",
+      "w": 1082,
+      "h": 1522
+     },
+     "frontWide": {
+      "path": "wallpapers/low-tide/front-wide-3.webp",
+      "bytes": 4410,
+      "sha256": "7c3837fc595e2a2dd013cad0d48aeffc012ea7fc702df4bf1877ebee4d92c8dc",
+      "w": 2200,
+      "h": 1058
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/low-tide/depth-tall.webp",
+     "bytes": 682,
+     "sha256": "4c2989ddfae0e1176a2666bf56c3e0869022029240570131729073c3c7a0be40",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/low-tide/depth-wide.webp",
+     "bytes": 950,
+     "sha256": "3fd7761ccf36f57070af8ca2fa45703bd456af4d1c6066c5427349d9ed405539",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.243
+    ],
+    "wide": [
+     0.5,
+     0.285
+    ]
+   }
+  },
+  {
+   "id": "old-spines",
+   "name": "Old Spines",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Worn books in wine-red leather side by side on a shelf, with raised bands and gilt ornaments.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "books",
+    "leather",
+    "library",
+    "gold",
+    "wine red",
+    "vintage",
+    "candle",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#371B16",
+    "#522723",
+    "#68372D",
+    "#936350"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/old-spines/preview/thumb.webp",
+     "bytes": 5786,
+     "sha256": "11bcccb2ffce2c478002eb12159d76d1e2cc23a63913a5e371fa0c16d0a241c4",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/old-spines/preview/tall.webp",
+     "bytes": 44080,
+     "sha256": "d93f693ee228bcf1f309a0d44f105bd09a8c47af11b8446c80e2c6be02cd0dfa",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/old-spines/preview/wide.webp",
+     "bytes": 37292,
+     "sha256": "c405d10827e6d7719d90bd8ad78116c79739d16f3c72f97134c3f4ee25e0570f",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/old-spines/tall-1.webp",
+      "bytes": 342846,
+      "sha256": "ecec62410aa781cd2b4995bd8aa5d77373a2bea0b88fd50cd47cb53341f61b03",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/old-spines/wide-1.webp",
+      "bytes": 309716,
+      "sha256": "5b217f9634ce43f9a4e3663852ae893b1569635b05ccdc5237c2ecd009857c58",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/old-spines/front-tall-1.webp",
+      "bytes": 2478,
+      "sha256": "d04eb199d8f4a96a3d6382d58f601266bf8ea1fee60c0b9fccbb943002af96a7",
+      "w": 1082,
+      "h": 1198
+     },
+     "frontWide": {
+      "path": "wallpapers/old-spines/front-wide-1.webp",
+      "bytes": 3188,
+      "sha256": "b7cb19818e680f9644aaffac9846ec88860b60ce42c1cdef4c0fd83111884eba",
+      "w": 2200,
+      "h": 754
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/old-spines/tall-3.webp",
+      "bytes": 244836,
+      "sha256": "f5f51feebd96506433480d217da0c0a49f7c759ca616f5a6409124abeac16032",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/old-spines/wide-3.webp",
+      "bytes": 259116,
+      "sha256": "10a230892c3aab2e68c0751c0dc8def41628731a160b6b3539dca353fc70bb43",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/old-spines/front-tall-3.webp",
+      "bytes": 2478,
+      "sha256": "d04eb199d8f4a96a3d6382d58f601266bf8ea1fee60c0b9fccbb943002af96a7",
+      "w": 1082,
+      "h": 1198
+     },
+     "frontWide": {
+      "path": "wallpapers/old-spines/front-wide-3.webp",
+      "bytes": 3188,
+      "sha256": "b7cb19818e680f9644aaffac9846ec88860b60ce42c1cdef4c0fd83111884eba",
+      "w": 2200,
+      "h": 754
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/old-spines/depth-tall.webp",
+     "bytes": 2594,
+     "sha256": "5ec41d923290dfc0b896e9f95ef8cdc81ae7445ddd6c8ab96f3a47e7c75487be",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/old-spines/depth-wide.webp",
+     "bytes": 3312,
+     "sha256": "6c66f92e858c46e1fde565840f063b778dbf730e4f5c30890a95be5b92868c31",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2615
+    ],
+    "wide": [
+     0.5,
+     0.2889
     ]
    }
   },
@@ -1391,6 +1950,143 @@
    }
   },
   {
+   "id": "pebble-fish",
+   "name": "Pebble Fish",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "One large fish of river pebbles, laid between still, plain stones.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "fish",
+    "pebbles",
+    "stones",
+    "water",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#234D58",
+    "#1C424E",
+    "#2F5963",
+    "#C29067"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/pebble-fish/preview/thumb.webp",
+     "bytes": 12130,
+     "sha256": "0476985e844712005ce7875a9852b8537e7fc9119761e5886de4ac217575b4a5",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/pebble-fish/preview/tall.webp",
+     "bytes": 53046,
+     "sha256": "7d4f67d6925e79310fd4d0da1f9fbe07dc73820ec1e58c6451ed36d73348b6dc",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/pebble-fish/preview/wide.webp",
+     "bytes": 42576,
+     "sha256": "7b5e2bad08220efd647a17706543e7e46c338693f84a4de82ecce8a111bd9918",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/pebble-fish/tall-1.webp",
+      "bytes": 181446,
+      "sha256": "b8223734fbb3566bd61045846e68c402179a3ea4c7928a8f05178062dfffff1e",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/pebble-fish/wide-1.webp",
+      "bytes": 196812,
+      "sha256": "946b3d5de7e2bd50ea92bd5b27d3a5427b11621b0e042128a3bcc125c04274e7",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/pebble-fish/front-tall-1.webp",
+      "bytes": 2542,
+      "sha256": "1d84a7aa1f83adfff7ba309c2a277dfcd8d1eee644df3018da66e7474e237c24",
+      "w": 1082,
+      "h": 1222
+     },
+     "frontWide": {
+      "path": "wallpapers/pebble-fish/front-wide-1.webp",
+      "bytes": 2932,
+      "sha256": "870cc26099bfb6f79cd64bfc5776346d206a43d3752a8fb686145cf59287721b",
+      "w": 2200,
+      "h": 700
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/pebble-fish/tall-3.webp",
+      "bytes": 157774,
+      "sha256": "064622b25a039f9046acd1cc3f7ef1dc8aff49a336fa8ec3da6bb5d1634a298b",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/pebble-fish/wide-3.webp",
+      "bytes": 165032,
+      "sha256": "0d5777ec8f871ede33ca0fc228c1bc0eb95a7740b0268ab6cfaac889224764b3",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/pebble-fish/front-tall-3.webp",
+      "bytes": 2542,
+      "sha256": "1d84a7aa1f83adfff7ba309c2a277dfcd8d1eee644df3018da66e7474e237c24",
+      "w": 1082,
+      "h": 1222
+     },
+     "frontWide": {
+      "path": "wallpapers/pebble-fish/front-wide-3.webp",
+      "bytes": 2932,
+      "sha256": "870cc26099bfb6f79cd64bfc5776346d206a43d3752a8fb686145cf59287721b",
+      "w": 2200,
+      "h": 700
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/pebble-fish/depth-tall.webp",
+     "bytes": 802,
+     "sha256": "c8f89d87003e2fff7290aca91d73f7778916221bf105b81072c83390bc905a00",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/pebble-fish/depth-wide.webp",
+     "bytes": 916,
+     "sha256": "a5fbf38bc9c39d5df502ac975ee7b4372f98aba14d8709ff8ebf6d5132964985",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2718
+    ],
+    "wide": [
+     0.5,
+     0.25
+    ]
+   }
+  },
+  {
    "id": "reed-lake",
    "name": "Reed Lake",
    "kind": "scene",
@@ -1527,6 +2223,146 @@
     "wide": [
      0.5,
      0.2444
+    ]
+   }
+  },
+  {
+   "id": "rooftop-leap",
+   "name": "Rooftop Leap",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A cat leaps from roof to roof at dusk, in thick ink and printed dots.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "cat",
+    "roofs",
+    "city",
+    "comic",
+    "dots",
+    "ink",
+    "dusk",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#452687",
+    "#381A61",
+    "#882E8F",
+    "#CB6048"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/rooftop-leap/preview/thumb.webp",
+     "bytes": 8746,
+     "sha256": "b14afb372412906e6e4cad47128bbbcc803101cafb057e2663f95e14d9461f25",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/rooftop-leap/preview/tall.webp",
+     "bytes": 40410,
+     "sha256": "62b756d6eda4a7c33bb7000589f87f8ec6cfddbb32a4eb354aa7e06ab2b5c9a4",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/rooftop-leap/preview/wide.webp",
+     "bytes": 40684,
+     "sha256": "627ed057b6d90d0e02d99e6cb20ee57ffb9b2611bcc0d6b65b3c26805da8f3dd",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/rooftop-leap/tall-1.webp",
+      "bytes": 130722,
+      "sha256": "cc99bf181f7028ab66ba611ce87bbb97ceed9d359681c135577c4d99df7d3209",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/rooftop-leap/wide-1.webp",
+      "bytes": 165812,
+      "sha256": "a275378f52d7c49d2afa4ab6b0132b0a4a9f77d60e6ef939da008a163110600c",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/rooftop-leap/front-tall-1.webp",
+      "bytes": 48246,
+      "sha256": "0551b6bea621fe1b2b58bb00c2fb9cf377a838848e681acbcac3c799b0471d34",
+      "w": 1082,
+      "h": 1335
+     },
+     "frontWide": {
+      "path": "wallpapers/rooftop-leap/front-wide-1.webp",
+      "bytes": 46430,
+      "sha256": "2b7fa5e27fd5a8ec93efe7202593ccf8b4633cd9d6dbd4345cfaad45ca1c3933",
+      "w": 2200,
+      "h": 826
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/rooftop-leap/tall-3.webp",
+      "bytes": 92994,
+      "sha256": "5d73857185864f3e3704cf922c1f7f8744be8e10e89e8c54fad7c7df91d673c1",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/rooftop-leap/wide-3.webp",
+      "bytes": 118502,
+      "sha256": "81275e6a6fcef072a4d87725b9781f054a81c97562398762a2c031537aa4c990",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/rooftop-leap/front-tall-3.webp",
+      "bytes": 42506,
+      "sha256": "24438604a912ee61465a0ab63e998fde7f4475d2c324b1e0eb5f501c4f225bad",
+      "w": 1082,
+      "h": 1335
+     },
+     "frontWide": {
+      "path": "wallpapers/rooftop-leap/front-wide-3.webp",
+      "bytes": 40232,
+      "sha256": "fd1ec7d3fb856fe6bf635d91a5ee52828d137fd26f57f6862a58a87a19620fd3",
+      "w": 2200,
+      "h": 826
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/rooftop-leap/depth-tall.webp",
+     "bytes": 2406,
+     "sha256": "3244e6dc1519c436d514c2d93b93f925b704d805bf01f8b6f127bda57cad77ef",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/rooftop-leap/depth-wide.webp",
+     "bytes": 3912,
+     "sha256": "6c13cb69b6a2ed550c2ae502da091d1a440586736d5b0137df76c78734f8b0a9",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.27
+    ],
+    "wide": [
+     0.5,
+     0.295
     ]
    }
   },
@@ -2674,11 +3510,11 @@
    "peak": {
     "tall": [
      0.5,
-     0.2671
+     0.2431
     ],
     "wide": [
      0.5,
-     0.2847
+     0.2607
     ]
    }
   },
@@ -3807,11 +4643,11 @@
    "peak": {
     "tall": [
      0.5,
-     0.2924
+     0.2684
     ],
     "wide": [
      0.5,
-     0.2894
+     0.2654
     ]
    }
   },
@@ -7466,11 +8302,11 @@
    "peak": {
     "tall": [
      0.5,
-     0.3506
+     0.3266
     ],
     "wide": [
      0.5,
-     0.3829
+     0.3589
     ]
    }
   },
@@ -8278,11 +9114,11 @@
    "peak": {
     "tall": [
      0.5,
-     0.2839
+     0.2599
     ],
     "wide": [
      0.5,
-     0.275
+     0.251
     ]
    }
   },

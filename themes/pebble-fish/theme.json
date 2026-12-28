@@ -1,0 +1,70 @@
+{
+  "id": "pebble-fish",
+  "name": "Pebble Fish",
+  "kind": "scene",
+  "about": "He has been swimming here for years.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "pebble-fish",
+  "icons": "little-stones",
+  "shape": "Soft",
+  "font": "Lora",
+  "corner": 20,
+  "day": {
+    "ink": "#16343A",
+    "panel": "#F4EEDF",
+    "accent": "#A63C1B",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#16343A",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 60,
+      "inset": 23
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 23
+    }
+  },
+  "night": {
+    "ink": "#F3E9D4",
+    "panel": "#122A33",
+    "accent": "#FFA25E",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F3E9D4",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 60,
+      "inset": 23
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 23
+    }
+  }
+}

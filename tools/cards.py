@@ -21,7 +21,7 @@ class Sheet:
         y, x = np.mgrid[0:N, 0:N] + .5
         if dot:
             x, y = (np.floor(x / dot) + .5) * dot, (np.floor(y / dot) + .5) * dot
-        self.x, self.y = x / 3, y / 3; r = corner; q = np.abs(np.stack([self.x, self.y]) - 52) - (52 - r)
+        self.x, self.y = x / 3, y / 3; self.r = r = corner; q = np.abs(np.stack([self.x, self.y]) - 52) - (52 - r)
         self.e = -(np.hypot(*np.maximum(q, 0)) + np.minimum(q.max(0), 0) - r)
         g = np.gradient(self.e); n = np.maximum(np.hypot(*g), 1e-6); self.up, self.left = g[0] / n, g[1] / n      # 1 on the upper edge, on the left edge
         self.c, self.a = np.zeros((N, N, 3)), np.zeros((N, N))
@@ -114,6 +114,14 @@ def puffs(s, night, dock):
 def along(s): return np.where(np.abs(s.up) > np.abs(s.left), s.x, s.y)
 
 
+def around(s, period, deep):
+    """Like along, but in one direction all the way, also through the corners: there it is stretched a little, so that a whole number of periods fits."""
+    r, q = s.r, 104 - s.r; v = np.where(np.abs(s.up) > np.abs(s.left), np.where(s.up > 0, s.x, -s.x), np.where(s.left > 0, -s.y, s.y))
+    for cx, cy, a, v0, v1 in ((r, r, np.pi, -r, r), (q, r, 1.5 * np.pi, q, r), (q, q, 0, q, -q), (r, q, np.pi / 2, -r, -q)):
+        here = ((s.x < r) if cx == r else (s.x > q)) & ((s.y < r) if cy == r else (s.y > q)); t = ((np.arctan2(s.y - cy, s.x - cx) - a) % (2 * np.pi)) / (np.pi / 2); n = np.round(((r - deep) * np.pi / 2 - (v1 - v0)) / period); v = np.where(here, v0 + t * (v1 - v0 + period * n), v)
+    return v
+
+
 def bricks(s, night, dock):
     """A row of glass blocks in white joints, each with light in it."""
     v = (along(s) - 4) % 8 - 4; w = s.e - 3.6; s.lay("#F6EDEA" if not night else "#C9BFD6", soft((7.4 - s.e) * 3)); q = np.maximum(np.abs(v), np.abs(w)) - 3.2; top, low = (rgb("#F9A48C"), rgb("#9CC6EA")) if not night else (rgb("#F0705A"), rgb("#4A6FD0")); k = np.clip(s.y / 104, 0, 1)[..., None]
@@ -183,6 +191,49 @@ def honey(s, night, dock):
     s.lay("#C8660F" if not night else "#B04E08", soft((6.6 - s.e) * 3) * .92); s.lay("#FFC24A", np.exp(-((s.e - 3.6) / 1.5) ** 2) * (.75 if not night else .9)); s.lay("#5A2204", np.exp(-(np.maximum(s.e, 0) / 1.1) ** 1.5) * .75); s.lay("#FFFFFF", np.exp(-((s.e - 2.3) / .45) ** 2) * np.clip(s.up + .2, 0, 1) * .85); s.lay("#7A3408", np.exp(-((s.e - 6.4) / .5) ** 2) * .6)
 
 
+def tesserae(s, night, dock):
+    """Two rows of small stones in pale mortar, no two cut the same."""
+    r = np.random.default_rng(3); v = along(s) - 4; s.lay("#CDBFA6" if not night else "#8E8778", soft((7.6 - s.e) * 3)); c = ("#C8502F", "#E3A53A", "#F3E3C2", "#2F938F", "#D9773F", "#2E6B9E") if not night else ("#A8432C", "#C98A32", "#D8C8A8", "#247874", "#B8602F", "#28578A")
+    for row, (at, w) in enumerate(((2.15, 1.45), (5.45, 1.35))):
+        cut = np.array([0, 3.3, 7.2, 10.4, 14.3, 17.5, 21.1, 24]) + (0 if row == 0 else 1.7)
+        for k in range(7):
+            mid, half = (cut[k] + cut[k + 1]) / 2, (cut[k + 1] - cut[k]) / 2 - .38; u = (v - mid + 12) % 24 - 12; tilt = r.uniform(-.09, .09); f = np.maximum(np.abs(u + tilt * (s.e - at) * 3) - half, np.abs(s.e - at) - w); a = soft(-f * 3); tone = np.clip(rgb(c[(k * 2 + row * 3) % 6]) * r.uniform(.92, 1.08), 0, 1)
+            s.lay(tone, a); s.lay("#FFFFFF", a * np.exp(-((f + .55) / .3) ** 2) * np.clip(s.up * .6 + .4, 0, 1) * .4)
+
+
+def denim(s, night, dock):
+    """The hem of a pair of jeans: dark twill with two rows of orange thread."""
+    s.lay("#2B4478" if not night else "#3A5490", soft((7.8 - s.e) * 3)); s.lay("#FFFFFF", soft((7.8 - s.e) * 3) * np.exp(-(((s.x + s.y) % 1.5 - .75) / .3) ** 2) * .13); s.lay("#0E1838", np.exp(-np.maximum(s.e - 7.8, 0) / 1.1) * (s.e > 7.8) * .35); s.lay("#0E1838", np.exp(-np.maximum(s.e, 0) / .8) * .5); v = along(s)
+    for at, q in ((2.7, 0), (5.4, 1.5)):
+        t = soft((1.12 - np.abs((v - 1 + q) % 3 - 1.5)) * 3); s.lay("#101A3A", soft((.6 - np.abs(s.e - at - .25)) * 3) * t * .6); s.lay("#F0A03C", soft((.48 - np.abs(s.e - at)) * 3) * t)
+
+
+def glaze(s, night, dock):
+    """A white glazed rim with short strokes of blue, each thick where the brush was set down."""
+    v = around(s, 8, 3.9) % 8 - 4; m = soft((7.6 - s.e) * 3); s.lay("#FFFFFF" if not night else "#C9D4F2", m); s.lay("#5C78B8", m * np.exp(-((s.e - 7.6) / .8) ** 2) * .5); s.lay("#5C78B8", np.exp(-np.maximum(s.e, 0) / .7) * .4); t = np.clip((v + 3.3) / 6.6, 0, 1); wide = 1.55 * np.sqrt(t) * np.sqrt(np.clip(1 - np.clip((t - .72) / .28, 0, 1) ** 2, 0, 1)); d = np.abs(s.e - 3.9 - 1.1 * (t - .5)); k = np.clip(t, 0, 1)[..., None]
+    s.lay(rgb("#6F9BF0") * (1 - k) + rgb("#1B45B4") * k, soft((wide - d) * 3) * (np.abs(v) < 3.3) * np.clip(t * 6, 0, 1)); s.lay("#FFFFFF", m * np.exp(-((s.e - 1.3) / .4) ** 2) * np.clip(s.up, 0, 1) * .9)
+
+
+def halftone(s, night, dock):
+    """The frame of a comic: thick ink, and printed dots that get smaller toward the middle."""
+    g = 24 / 8; u, w = (s.x - 40) % g - g / 2, (s.y - 40) % g - g / 2; u2, w2 = (s.x - 40 + g / 2) % g - g / 2, (s.y - 40 + g / 2) % g - g / 2; r = np.clip(1.5 * (1 - (s.e - 1.5) / 10.5), 0, 1.5); a = np.maximum(soft((r - np.hypot(u, w)) * 3), soft((r - np.hypot(u2, w2)) * 3)) * (r > .15); low = s.up < s.left
+    s.lay("#FF4F7B" if not night else "#7A3CF0", a * low * .95); s.lay("#FFC21F" if not night else "#2F8BFF", a * ~low * .95); s.line("#14101C" if not night else "#FFF3D0", 0, 1.9 if not night else 1.3)
+
+
+def rope(s, night, dock):
+    """A ship's rope laid all around, three strands turned into one."""
+    v = around(s, 4, 3.7); w = (s.e - 3.7) / 3.0; m = soft((1 - np.abs(w)) * 9); f = ((v - 4 + 2.2 * w) % 4) / 4; light = np.sin(np.pi * f) ** .7 * np.sqrt(np.clip(1 - w ** 2 * .75, 0, 1)); a, b = (rgb("#6E4E2A"), rgb("#EBCF9C")) if not night else (rgb("#3E3226"), rgb("#B9A078")); s.lay("#101A1E", soft((1.35 - np.hypot(np.maximum(np.abs(w) - .2, 0), 0)) * 4) * .22)
+    s.lay(a * (1 - light[..., None]) + b * light[..., None], m); s.lay(a * .8, m * np.exp(-(((f * 3) % 1 - .5) / .16) ** 2) * light * .22)
+
+
+def gilt(s, night, dock):
+    """The cover of an old book: wine-red leather, two gold lines, and a small diamond between them."""
+    n = np.random.default_rng(5).normal(0, 1, (N, N)); n = sum(np.roll(np.roll(n, i, 0), j, 1) for i in range(-1, 2) for j in range(-1, 2)) / 3; m = soft((8.2 - s.e) * 3); s.lay("#6E2028" if not night else "#7A2A2E", m); s.lay("#FFFFFF", m * np.clip(n, 0, 2) * .035); s.lay("#1E0808", m * np.exp(-np.maximum(s.e, 0) / 1.3) * .55); s.lay("#1E0808", np.exp(-np.maximum(s.e - 8.2, 0) / 1.1) * (s.e > 8.2) * .3)
+    g = np.clip(.6 + .4 * np.sin((s.x + s.y) / 104 * 2 * np.pi + .6), 0, 1)[..., None]; c = rgb("#B07F2A") * (1 - g) + rgb("#F6D88A") * g; v = (along(s) - 4) % 12 - 6
+    for at in (1.5, 6.4): s.lay(c, soft((.35 - np.abs(s.e - at)) * 3))
+    s.lay(c, soft((1.7 - np.abs(v) - np.abs(s.e - 3.95)) * 2.4)); s.lay(c, soft((.42 - np.hypot(np.abs(v) - 3.6, s.e - 3.95)) * 3))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -207,6 +258,12 @@ OF = {
     "orbit": ("neon", air, 0, 32, 19, "Space Grotesk", "Circle", "Orbit", "Sixteen sunrises a day, and all of them yours.", ("#EAF5FF", "#0E1A38", "#7CC8FF"), ("#EAF5FF", "#0A1024", "#7CC8FF")),
     "paper-moon": ("sticker", pleats, 0, 34, 21, "Nunito", "Circle", "Paper Moon", "Folded paper, oak, and a light you can sleep beside.", ("#43301C", "#FAF1E0", "#96561C"), ("#FBEFD9", "#382616", "#FFC477"), "room"),
     "amber-glass": ("one-ribbon", honey, 0, 32, 21, "Lora", "Circle", "Amber Glass", "Blown glass with a small fire inside.", ("#4A2209", "#FAEBD6", "#9C4A0C"), ("#FDEBD0", "#38190A", "#FFB04E"), "room"),
+    "pebble-fish": ("little-stones", tesserae, 0, 20, 23, "Lora", "Soft", "Pebble Fish", "He has been swimming here for years.", ("#16343A", "#F4EEDF", "#A63C1B"), ("#F3E9D4", "#122A33", "#FFA25E")),
+    "jean-jacket": ("sewn-on", denim, 0, 18, 23, "Nunito", "Soft", "Jean Jacket", "Every patch has a story. Ask.", ("#1B2A54", "#F6EEDC", "#B0302A"), ("#F8EFD9", "#141C3A", "#FFC24A")),
+    "blue-cup": ("blue-brushwork", glaze, 0, 32, 23, "Lora", "Circle", "Blue Cup", "The tea is ready, and the morning is blue.", ("#14306F", "#F5F8FF", "#1F4FC4"), ("#EAF0FF", "#0D1738", "#8FB4FF")),
+    "rooftop-leap": ("loud-dots", halftone, 0, 14, 22, "Nunito", "Soft", "Rooftop Leap", "Nobody saw it. It was a perfect jump.", ("#1A1026", "#FFF6DC", "#BC1C38"), ("#FFF3D0", "#1E1242", "#FFC62E")),
+    "low-tide": ("washed-ashore", rope, 0, 28, 23, "Nunito", "Smooth", "Low Tide", "The sea has gone out and left you something.", ("#22333A", "#F1EADB", "#A5432A"), ("#EAF1EF", "#16272E", "#7FD0CC")),
+    "old-spines": ("leather-and-brass", gilt, 0, 16, 25, "Lora", "Soft", "Old Spines", "One more chapter, then sleep.", ("#3A1A14", "#F5EAD0", "#8C2B2B"), ("#F6E6C4", "#2A1512", "#E8B450")),
 }
 
 

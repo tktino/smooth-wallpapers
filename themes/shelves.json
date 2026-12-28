@@ -11,7 +11,9 @@
    "hilltop-watch",
    "reed-lake",
    "islands",
-   "golden-fan"
+   "golden-fan",
+   "rooftop-leap",
+   "jean-jacket"
   ]
  },
  {
@@ -28,7 +30,10 @@
    "leaded-hills",
    "seventies-swirl",
    "glass-block",
-   "orbit"
+   "orbit",
+   "rooftop-leap",
+   "jean-jacket",
+   "pebble-fish"
   ]
  },
  {
@@ -43,14 +48,44 @@
    "cloud-chair",
    "one-sun",
    "paper-moon",
-   "dunes"
+   "dunes",
+   "low-tide",
+   "blue-cup",
+   "old-spines"
   ]
  },
  {
   "id": "outside",
   "name": "Out of the door",
   "about": "Hills, streets, lakes and dunes",
-  "kind": "scene"
+  "themes": [
+   "low-tide",
+   "rooftop-leap",
+   "islands",
+   "canyon",
+   "dunes",
+   "hilltop-watch",
+   "pastel-street",
+   "reed-lake",
+   "ridge",
+   "satin-dusk",
+   "leaded-hills",
+   "moon-over-dunes",
+   "glass-street",
+   "wave",
+   "orbit"
+  ]
+ },
+ {
+  "id": "near",
+  "name": "From close up",
+  "about": "One thing, and you can almost touch it",
+  "themes": [
+   "jean-jacket",
+   "pebble-fish",
+   "blue-cup",
+   "old-spines"
+  ]
  },
  {
   "id": "rooms",

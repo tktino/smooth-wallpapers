@@ -1,0 +1,70 @@
+{
+  "id": "blue-cup",
+  "name": "Blue Cup",
+  "kind": "scene",
+  "about": "The tea is ready, and the morning is blue.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "blue-cup",
+  "icons": "blue-brushwork",
+  "shape": "Circle",
+  "font": "Lora",
+  "corner": 32,
+  "day": {
+    "ink": "#14306F",
+    "panel": "#F5F8FF",
+    "accent": "#1F4FC4",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#14306F",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 23
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 23
+    }
+  },
+  "night": {
+    "ink": "#EAF0FF",
+    "panel": "#0D1738",
+    "accent": "#8FB4FF",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#EAF0FF",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 23
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 23
+    }
+  }
+}
