@@ -1636,6 +1636,220 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "little-stones",
+   "name": "Little Stones",
+   "about": "Every app laid from small stones, with pale mortar in between.",
+   "tags": [
+    "mosaic",
+    "stone",
+    "handmade",
+    "warm",
+    "colorful"
+   ],
+   "colors": [
+    "#C8402F",
+    "#E0A233",
+    "#2E9C98",
+    "#2F6FB8",
+    "#F6EDDC"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "sewn-on",
+   "name": "Sewn On",
+   "about": "Embroidered patches with a thick rim, as on a favorite jacket.",
+   "tags": [
+    "embroidery",
+    "patches",
+    "thread",
+    "colorful",
+    "retro"
+   ],
+   "colors": [
+    "#D8372F",
+    "#F3B32B",
+    "#1F9C94",
+    "#6FB9E6",
+    "#F58FA3"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "blue-brushwork",
+   "name": "Blue Brushwork",
+   "about": "White glazed things, painted with a few quick strokes of blue.",
+   "tags": [
+    "porcelain",
+    "blue",
+    "white",
+    "brush",
+    "glossy"
+   ],
+   "colors": [
+    "#1F4FC4",
+    "#7FA6EE",
+    "#FFFFFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.4,
+     "solid": 1
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.4,
+     "solid": 1
+    }
+   }
+  },
+  {
+   "id": "loud-dots",
+   "name": "Loud Dots",
+   "about": "Thick ink, loud colors and printed dots, as in an old comic.",
+   "tags": [
+    "comic",
+    "dots",
+    "ink",
+    "loud",
+    "colorful"
+   ],
+   "colors": [
+    "#E8283C",
+    "#FFC21F",
+    "#1FA8F0",
+    "#7A3CF0",
+    "#14101C"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "washed-ashore",
+   "name": "Washed Ashore",
+   "about": "Driftwood, rope, shells and old enamel, found after high tide.",
+   "tags": [
+    "beach",
+    "driftwood",
+    "rope",
+    "shells",
+    "sea"
+   ],
+   "colors": [
+    "#1F8F96",
+    "#D8452F",
+    "#B08A5A",
+    "#F1E8D6",
+    "#1F3A5C"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "leather-and-brass",
+   "name": "Leather and Brass",
+   "about": "Out of an old study: leather, brass, dark wood and red sealing wax.",
+   "tags": [
+    "vintage",
+    "leather",
+    "brass",
+    "wood",
+    "library"
+   ],
+   "colors": [
+    "#7A2430",
+    "#C99A3C",
+    "#6B3F22",
+    "#F0E4C8",
+    "#1F5A46"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

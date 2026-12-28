@@ -68,6 +68,14 @@ def behind(o, part):
     g = np.asarray(im.crop(box).convert("L").filter(ImageFilter.BoxBlur(1)), float); e = np.hypot(*np.gradient(g)); return out[0], out[1], float((e[see] > 8).mean() * 100)
 
 
+def feet(o, part):
+    """How much of its foot each digit loses to what stands in front. A peak before one or two digits looks good, a straight edge through all four looks like a cut."""
+    front = wall(o, part)[1]
+    if front is None: return [0.0] * 4
+    c = np.asarray(Image.open(ROOT / f"tools/clock/{o['font'].lower().replace(' ', '-')}-{part}.png"), float) / 255; b = np.where(c.max(1) > .5)[0].max() + 1; ink = c[b - 6:b] > .5
+    hide = np.asarray(front.getchannel("A").resize((540, 1170), Image.LANCZOS), float)[b - 6:b] > 127; return [float(hide[:, i:j][ink[:, i:j]].mean()) if ink[:, i:j].any() else 0.0 for i, j in ((0, 160), (160, 262), (290, 400), (400, 540))]
+
+
 def words(q, x, y, s, color, name, size, weight, anchor="lm"):
     q.text((x, y), s, color, font(name, size * U, weight), anchor)
 

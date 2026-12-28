@@ -6,12 +6,15 @@ from icons import JOBS as ALL
 
 NIGHT_TOO = ("colored-outline", "linocut", "folded", "blocks-and-thread", "gray-and-black", "small-planets", "one-dot-of-black", "line-and-one-blue", "little-movers",
              "line-with-a-lamp", "broken-line")          # these have other colors at night
-FINE = ("stained-glass", "big-and-clear", "woodblock", "gold-and-black")            # long straight edges: without their faintest fringe, so that they are crisp and no check takes it for a shadow
+FINE = ("stained-glass", "big-and-clear", "woodblock", "gold-and-black", "blue-brushwork", "leather-and-brass", "washed-ashore")            # long straight edges: without their faintest fringe, so that they are crisp and no check takes it for a shadow
+TONE = {("little-stones", "notes"): .92, ("washed-ashore", "recorder"): 1.1}      # tone of two that have nearly the color of a ground they may stand on
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "icons"
 
 
 def save(a):
     k, j, dark = a; s = styles()[k]; im = icon({**s, "halo": 0}, j, 432, dark)     # the halo is laid by the launcher, a rim is in the picture
+    if (k, j) in TONE:
+        r, g, b, a = im.split(); im = Image.merge("RGBA", [c.point([min(255, round(v * TONE[k, j])) for v in range(256)]) for c in (r, g, b)] + [a])
     if k in FINE:
         im.putalpha(im.getchannel("A").point([min(255, max(0, round((v - 40) * 255 / 175))) for v in range(256)]))
     p = ROOT / k / ("night" if dark else "") / f"{j}.webp"; p.parent.mkdir(parents=True, exist_ok=True)

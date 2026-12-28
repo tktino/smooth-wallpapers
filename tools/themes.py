@@ -224,7 +224,7 @@ def shelves(l, need):
 
 def clock(folder):
     """Can the clock be read where it stands? See behind() in preview.py."""
-    from preview import behind
+    from preview import behind, feet
     o = json.loads((folder / "theme.json").read_text()); wrong = []
     if "peak" not in json.loads((ROOT / "wallpapers" / o["wallpaper"] / "wallpaper.json").read_text()):
         return [f"{folder.name}: its wallpaper has no peak, so nothing can say what is behind the clock"]
@@ -232,6 +232,7 @@ def clock(folder):
         c, d, e = behind(o, part)
         if c < 4.5: wrong.append(f"{folder.name}: {part}: white is only {c:.1f} to 1 behind the clock, 4.5 is needed")
         if e > 5: wrong.append(f"{folder.name}: {part}: {e:.1f} % hard edges behind the clock, 5 is the most")
+        if min(feet(o, part)) > .9: wrong.append(f"{folder.name}: {part}: a straight edge cuts the feet off all four digits; let the clock stand higher (a smaller peak) or lower what stands in front")
     return wrong
 
 
