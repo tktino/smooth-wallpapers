@@ -39,29 +39,34 @@ THINGS = {
     float d = box2(p.xy, float2(1.0, .70), .14) + .014 * noise(float3(p.xy * 6, 2)); ADD(push(d, p.z, .20, .15) * .9, 10) { float f = tri2(p.xy, float2(-.80, .56), float2(.80, .56), float2(0, -.10)) - .11; float w2 = .010 * sin(f * 60); ADD((push(f, p.z - .20, .085, .070) + w2 * .5) * .75, 10) }
     { float3 s = p - float3(0, -.08, .36); float3 k = cells(s * 9.5); ADD((egg(s, float3(.215, .215, .17)) - .030 * (1 - smoothstep(.0, .55, k.x))) * .60, 40) }
 """, "if (id > 39) m = wet(lin(0xD81E4A) * (1 + .20 * fbm(p * 9)), .10);\n"),
-    # A wedge of cheese: say cheese
+    # A camera of chocolate wafer: a slice of kiwi in a ring of cream is the lens, a red berry the shutter
     "camera": ("""
-    float3 q = p + float3(0, .06, 0); float d = tri2(q.xz * float2(1, 1), float2(-.92, .34), float2(.92, .52), float2(.62, -.60)) - .06; float b = both(-both(-d, -(abs(q.y) - .52), .02) * 1.0, d, .001); b = max(d, abs(q.y) - .54); 
-    float hole = 9; hole = min(hole, length(q - float3(-.10, .06, .50)) - .27); hole = min(hole, length(q - float3(.48, .26, .60)) - .17); hole = min(hole, length(q - float3(.42, -.30, .60)) - .135); hole = min(hole, length(q - float3(-.52, -.24, .44)) - .13); hole = min(hole, length(q - float3(.30, .60, .10)) - .17); hole = min(hole, length(q - float3(-.50, .34, .42)) - .095);
-    ADD(both(b, -hole, .04) * .9, abs(q.y) > .515 || q.x > .90 ? 40.0 : 17.0)
-""", "if (id > 39) m = skin(lin(0xF2A524), .4, .08);\n"),
-    # A slice of toast with a fried egg: a white cloud and a sun
-    "photos": ("""
-    float d = smin(box2(p.xy - float2(0, -.16), float2(.80, .72), .18), box2(p.xy - float2(0, .46), float2(.94, .34), .30), .10); ADD(push(d, p.z, .15, .07), 10) ADD(push(d + .085, p.z - .03, .135, .02) , 40)
-    { float2 q = p.xy - float2(.02, .06); float a = atan2(q.y, q.x); float e = length(q) - .54 - .070 * sin(a * 3 + 1.0) - .040 * sin(a * 5); ADD(push(e, p.z - .20, .055, .05) * .9, 15) ADD(egg(p - float3(.08, .12, .24), float3(.225, .225, .155)), 16) }
-""", "if (id > 39) m = skin(mix(lin(0xE8B566), lin(0xF6DDA6), smoothstep(-.2, .3, fbm(p * 4))) * (1 + .14 * noise(p * 26)), 0, .05);\n"),
-    # A strawberry: a pin that is ripe
-    "maps": ("""
-    float3 q = p + float3(0, .10, 0); float b = pin(q - float3(0, -.78, 0), .10, .62, .84); float3 k = cells(float3(q.x * 6.6, q.y * 5.0, q.z * 6.6)); float s = smoothstep(.22, .06, k.x); ADD((b + .022 * s) * .75, 40)
-    for (int i = 0; i < 7; i++) { float a = i * .8976 + .2; float2 e = float2(cos(a), sin(a)); float3 s2 = q - float3(0, .60, 0); float al = dot(s2.xz, e), ac = dot(s2.xz, float2(-e.y, e.x)); float w2 = .155 * smoothstep(-.05, .16, al) * smoothstep(.60, .26, al); ADD(max(length(float2(max(abs(ac) - w2, 0.0), s2.y - .10 + .62 * al * al - .16 * al)) - .030, max(al - .60, -al - .04)) * .62, 14) } ADD(rod(q, float3(0, .66, 0), float3(.10, 1.0, .02), .050), 14)
+    float3 q = p + float3(0, .10, 0); float d = box2(q.xy, float2(1.0, .64), .10); float g = max(smoothstep(.030, .012, abs(q.x - .25 * round(q.x / .25))), smoothstep(.030, .012, abs(q.y - .25 * round(q.y / .25)))); ADD(push(d, q.z - .17, .075, .03) + .022 * g * step(.2, q.z), 19) ADD(push(d + .035, q.z, .10, .02), 15) ADD(push(d, q.z + .17, .075, .03), 19)
+    ADD(push(box2(q.xy - float2(.12, .70), float2(.34, .16), .07), q.z, .20, .05), 12) ADD(egg(q - float3(-.62, .76, 0), float3(.165, .150, .165)), 13) ADD(rod(q, float3(-.62, .86, 0), float3(-.58, 1.0, 0), .028), 14) ADD(push(box2(q.xy - float2(.76, .40), float2(.12, .09), .05), q.z - .25, .05, .04), 16)
+    { float3 l = q - float3(.12, -.04, .25); float r = length(l.xy), a = atan2(l.y, l.x); ADD((length(float2(r - .47, l.z - .06)) - .105 - .030 * cos(a * 14 + r * 16)) * .7, 15) ADD(disc(l - float3(0, 0, .07), .43, .085, .04), 40) }
 """, """
-    if (id > 39) { float3 q = p + float3(0, .10, 0); float3 k = cells(float3(q.x * 6.6, q.y * 5.0, q.z * 6.6)); m = wet(mix(lin(0xE0182A), lin(0xF4563A), smoothstep(.25, .62, q.y)), .09); m.coat = .8; m.coatrough = .18; if (k.x < .17) { m = skin(lin(0xF4C65A), .3, .1); } }
+    if (id > 39) { float2 l = p.xy + float2(-.12, .14); float r = length(l), a = atan2(l.y, l.x); float ray = noise(float3(cos(a) * 11, sin(a) * 11, r * 2)); m = wet(mix(lin(0x8CC63A), lin(0x5E9E22), smoothstep(-.2, .35, ray)), .12); m.col = mix(m.col, lin(0xF4F3C8), smoothstep(.135, .095, r)); float k = abs(fract(a / 6.28318 * 20) - .5) * 2; float e = length(float2((r - .20) * 1.0, k * .034)); if (e < .032 && k < .62) m.col = lin(0x14100C); }
 """),
-    # A bar of chocolate, twelve pieces, one of them gold with caramel
+    # A slice of toast is the frame; on it a landscape: a yolk as the sun over two green hills
+    "photos": ("""
+    float d = smin(box2(p.xy - float2(0, -.12), float2(.88, .74), .16), box2(p.xy - float2(0, .44), float2(1.0, .34), .28), .10); ADD(push(d, p.z, .15, .07), 10) ADD(push(d + .10, p.z - .03, .135, .02), 15) float in_ = d + .115;
+    { float h1 = max(length((p.xy - float2(-.42, -1.02)) * float2(.84, 1)) - .92, in_), h2 = max(length((p.xy - float2(.52, -1.16)) * float2(.84, 1)) - .90, in_); ADD(push(h1, p.z - .19, .075, .055) + .010 * noise(p * 8), 40) ADD(push(h2, p.z - .24, .075, .055) + .010 * noise(p * 8 + 3), 41) } ADD(egg(p - float3(.40, .34, .17), float3(.225, .225, .165)), 16)
+""", "if (id > 39) { m = wet(id < 40.5 ? lin(0x8FC63C) * (1 + .16 * fbm(p * 7)) : lin(0x4F9A2A) * (1 + .20 * fbm(p * 7)), .10); m.coat = .6; m.coatrough = .25; }\n"),
+    # A folded map of waffle with a road of honey; a ripe strawberry is the pin
+    "maps": ("""
+    { float3 q = p + float3(0, .46, 0); float k = abs(fract((q.x + .99) / .99) - .5) * 2; float s = q.y - .13 * k; float d = box2(float2(q.x, s), float2(.99, .48), .06); float2 c = float2(q.x, s) / .165; float2 e = abs(fract(c) - .5); float pit = smoothstep(.12, .24, .5 - max(e.x, e.y)); ADD((push(d, q.z + .10 * k, .115, .04) + .045 * pit * step(0.0, q.z + .10 * k) * step(d, -.04)) * .62, 10)
+      float r = abs(s - .17 * sin(q.x * 3.2 + .5)) - .062; ADD(push(max(r, d + .05), q.z + .10 * k - .115, .040, .035) * .65, 41) }
+    { float3 q = (p - float3(.10, .24, .22)) / .70; float b = pin(q - float3(0, -.78, 0), .10, .62, .84); float3 k = cells(float3(q.x * 6.6, q.y * 5.0, q.z * 6.6)); float s = smoothstep(.22, .06, k.x); ADD((b + .022 * s) * .75 * .70, 40)
+    for (int i = 0; i < 7; i++) { float a = i * .8976 + .2; float2 e = float2(cos(a), sin(a)); float3 s2 = q - float3(0, .60, 0); float al = dot(s2.xz, e), ac = dot(s2.xz, float2(-e.y, e.x)); float w2 = .155 * smoothstep(-.05, .16, al) * smoothstep(.60, .26, al); ADD(max(length(float2(max(abs(ac) - w2, 0.0), s2.y - .10 + .62 * al * al - .16 * al)) - .030, max(al - .60, -al - .04)) * .62 * .70, 14) } ADD(rod(q, float3(0, .66, 0), float3(.10, 1.0, .02), .050) * .70, 14) }
+""", """
+    if (id > 40.5) m = wet(lin(0xD8892A), .10); else if (id > 39) { float3 q = (p - float3(.10, .24, .22)) / .70; float3 k = cells(float3(q.x * 6.6, q.y * 5.0, q.z * 6.6)); m = wet(mix(lin(0xE0182A), lin(0xF4563A), smoothstep(.25, .62, q.y)), .09); m.coat = .8; m.coatrough = .18; if (k.x < .17) { m = skin(lin(0xF4C65A), .3, .1); } }
+"""),
+    # A biscuit with white icing: a red band above, two rings of licorice, small dots for the days, one of them red
     "calendar": ("""
-    float d = box2(p.xy, float2(.92, .92), .08); ADD(push(d, p.z, .12, .05), 12) { float2 g = p.xy - float2(0, -.13); float2 c = float2(clamp(round((g.x - .22) / .44), -2.0, 1.0) * .44 + .22, clamp(round(g.y / .44), -1.0, 1.0) * .44); float2 s = g - c; float hi = push(box2(s, float2(.185, .185), .04), p.z - .15, .075, .055); ADD(hi, c.x > .1 && c.x < .3 && c.y < -.1 ? 16.0 : 12.0) }
-    ADD(push(box2(p.xy - float2(0, .735), float2(.84, .105), .07), p.z - .15, .065, .055), 15)
-""", ""),
+    float3 q = p + float3(0, .06, 0); float d = box2(q.xy, float2(.92, .88), .16) + .010 * noise(float3(q.xy * 9, 3)); ADD(push(d, q.z, .15, .08) * .9, 19) float e = d + .085; ADD(max(push(e, q.z - .15, .055, .045), q.y - .36) * .9, 15) ADD(max(push(e, q.z - .16, .065, .055), .38 - q.y) * .9, 13)
+    for (int i = -1; i < 2; i += 2) { float3 s = q - float3(.42 * i, .84, .10); ADD(length(float2(length(s.yz * float2(1, .9)) - .19, s.x)) - .062, 40) }
+    { float2 g = q.xy - float2(0, -.22); float2 c = float2(clamp(round((g.x - .19) / .38), -2.0, 1.0) * .38 + .19, clamp(round(g.y / .32), -1.0, 1.0) * .32); ADD(egg(float3(g - c, q.z - .205), float3(.100, .100, .060)), c.x > .1 && c.x < .3 && c.y < -.1 ? 13.0 : 12.0) }
+""", "if (id > 39) { m = wet(float3(.018, .014, .014), 0); m.coatrough = .18; }\n"),
     # A slice of orange; the hands are cinnamon
     "clock": ("""
     float r = length(p.xy); ADD(disc(p, .96, .14, .08), 40) ADD(disc(p - float3(0, 0, .035), .86, .115, .02), 41) { float a = atan2(p.y, p.x) / 6.28318 * 10; float s = abs(fract(a) - .5); float edge = (.5 - s) * r * .628; float seg = max(max(r - .78, .11 - r), .030 - edge); ADD(push(smin(seg, -9.0 + seg * 0 + 9.0 + seg, .001), p.z - .14, .050, .035) * .8, 42) }
@@ -115,5 +120,10 @@ THINGS = {
     "pets": ("""
     { float d = smin(length((p.xy - float2(0, -.34)) * float2(.86, 1)) - .43, length((float2(abs(p.x), p.y) - float2(.30, -.56)) * float2(1, 1.05)) - .28, .16); ADD(push(d - .05, p.z, .26, .24), 10) ADD(push(d + .13, p.z - .235, .075, .065), 12) }
     for (int i = 0; i < 4; i++) { float x = i < 2 ? -1.0 : 1.0; bool out_ = i == 0 || i == 3; float2 c = float2(x * (out_ ? .76 : .29), out_ ? .16 : .56); float2 s = rot(p.xy - c, -x * (out_ ? .40 : .10)); float d = length(s * float2(1.25, 1)) - .24; ADD(push(d * .85 - .055, p.z, .22, .18), 10) ADD(push(d * .85 + .055, p.z - .20, .065, .055), 12) }
+""", ""),
+    # A bar of chocolate with a display of white chocolate; one key is caramel
+    "calculator": ("""
+    float d = box2(p.xy, float2(.92, .92), .08); ADD(push(d, p.z, .12, .05), 12) { float2 g = p.xy - float2(0, -.13); float2 c = float2(clamp(round((g.x - .22) / .44), -2.0, 1.0) * .44 + .22, clamp(round(g.y / .44), -1.0, 1.0) * .44); float2 s = g - c; float hi = push(box2(s, float2(.185, .185), .04), p.z - .15, .075, .055); ADD(hi, c.x > .1 && c.x < .3 && c.y < -.1 ? 16.0 : 12.0) }
+    ADD(push(box2(p.xy - float2(0, .735), float2(.84, .105), .07), p.z - .15, .065, .055), 15)
 """, ""),
 }
