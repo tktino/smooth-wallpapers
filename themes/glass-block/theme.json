@@ -1,0 +1,65 @@
+{
+  "id": "glass-block",
+  "name": "Glass Block",
+  "kind": "room",
+  "about": "A sunset, kept in cubes.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-27",
+  "wallpaper": "glass-block",
+  "icons": "glass-shelf",
+  "shape": "Square",
+  "font": "Space Grotesk",
+  "corner": 22,
+  "ready": false,
+  "day": {
+    "ink": "#16364C",
+    "panel": "#EEF4F6",
+    "accent": "#C23A1A",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp",
+      "day/plate-3.webp",
+      "day/plate-4.webp",
+      "day/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFFFFF",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 66,
+      "inset": 17
+    }
+  },
+  "night": {
+    "ink": "#EEF6FA",
+    "panel": "#142C40",
+    "accent": "#FF9C84",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp",
+      "night/plate-3.webp",
+      "night/plate-4.webp",
+      "night/plate-5.webp"
+    ],
+    "sign": {
+      "color": "#FFF1EA",
+      "edge": 0.12,
+      "shadow": 0.3
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 66,
+      "inset": 17
+    }
+  }
+}
