@@ -3,6 +3,7 @@ Icons stand between y = .4 and the floor before the thing in the middle. So ever
 from interiors import ROOMS, SKY, room, night
 from dresses import BRASS, CHROME, DRESSES, ICONS, bur, clo, dress, lac, mar, pla, ter, tra, vel, woo
 
+wea = lambda h: f"weave(P * .35, lin(0x{h}))"
 ADDED = "2026-12-28"
 OUT = dict(window=None, lights={i: dict(room=c) for i, c in enumerate(((.34, .34, .48), (.36, .44, .58), (.34, .24, .34), (.035, .045, .09)))})   # under the sky
 BASE = "ADD(cyl(p - float3(0, .22, .9), .98, .22, .03), 20)\n"          # a round base, .44 high
@@ -185,14 +186,14 @@ icons("pewter-pears", "enamel")
 # ---- 13 Saffron Tent
 room("saffron-tent", hero=(0, 2.06, 1.1), tall=4.5, wide=2.8, sun=(-.52, .56, .62), shape="""
     ADD(p.z + .5, 1) ADD(p.y, 2)
-    { float o = arch2(p.xy * float2(1, 1) - float2(0, .1), .40 + .34 * smoothstep(1.35, .1, p.y), .95); float c = curtain(p, .95, .075, .21, 3); ADD(max(c, -o * .6), 3) }
+    { float o = arch2(p.xy * float2(1, 1) - float2(0, .1), .40 + .34 * smoothstep(1.35, .1, p.y), .95); float c = curtain(p, .95, .075, .21, 3); c -= .005 * noise(float3(p.x * 20, p.y * 1.1, 2)); ADD(max(c, -o * .6), 3) }
     ADD(cyl(p - float3(0, .20, .35), .84, .20, .05), 20) ADD(ball(p - float3(0, .92, .30), .30), 50) ADD(cyl(p - float3(0, .52, .30), .13, .12, .02), 10)
     """, look="""
-    if (id < 1.5) m = plaster(p, lin(0xC98A54), .8); else if (id < 2.5) { m = cloth(p, lin(0xB4683A)); m.bh = .003; } else if (id < 3.5) { m = cloth(p, mix(lin(0xE8901E), lin(0xF2AE3A), smoothstep(.2, 2.4, p.y))); m.thin = .35; } else if (id < 10.5) m = steel(float3(1.0, .64, .22), .10); else if (id < 21) m = velvet(p, lin(0x9A2E1E)); else m = shine(U3(44));
+    if (id < 1.5) m = plaster(p, lin(0xC98A54), .8); else if (id < 2.5) { m = cloth(p, lin(0xB4683A)); m.bh = .003; } else if (id < 3.5) { m = weave(p, mix(lin(0xE8901E), lin(0xF2AE3A), smoothstep(.2, 2.4, p.y))); m.thin = .35; } else if (id < 10.5) m = steel(float3(1.0, .64, .22), .10); else if (id < 21) m = velvet(p, lin(0x9A2E1E)); else m = shine(U3(44));
     """, lamp=[((0, .92, .30), .30, (.26, .16, .085)), ((-1.2, 2.0, 2.9), .16, (1.0, .70, .42))])
 dress("saffron-tent", "Saffron Tent", "Somebody left the light on for you.", "Long saffron cloth, opened in the middle, with a lamp inside.", ["saffron", "orange", "tent", "cloth", "lamp", "warm"], "Arch", "Lora", 32,
-      ("#4C220A", "#FFF1DC", "#A03812", "#46200A", [clo("F2B14A"), clo("F6C878"), clo("EFA040")], None, None),
-      ("#FFEDD2", "#40200E", "#FFB84C", "#FFEFD4", [clo("85480C"), vel("7A2416"), clo("6C380A")], None, None))
+      ("#4C220A", "#FFF1DC", "#A03812", "#46200A", [wea("F2B14A"), wea("F6C878"), wea("EFA040")], None, None),
+      ("#FFEDD2", "#40200E", "#FFB84C", "#FFEFD4", [wea("85480C"), vel("7A2416"), wea("6C380A")], None, None))
 icons("saffron-tent", "drawn-gold")
 
 # ---- 14 Oak Wave

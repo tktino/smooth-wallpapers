@@ -68,6 +68,9 @@ static Look steel(float3 c, float r = .08) { Look m; m.col = c; m.metal = 1; m.r
 static Look gilt(float3 p, float3 c) { Look m; m.col = c * (1 + .10 * fbm(p * 5)); m.coat = 1; m.coatrough = .22; m.sheen = c * .5; return m; }
 static Look glassy(float3 tint) { Look m; m.glass = 1; m.tint = tint; m.col = 1; return m; }
 static Look cloth(float3 p, float3 c) { Look m; m.col = c * (1 + .10 * fbm(p * 60, 2) + .06 * fbm(p * 2)); m.sheen = c * .35; m.bs = 90; m.bh = .0012; return m; }
+// Cloth with threads: long and thin, down and across, some thicker than others. About three pixels wide in a tall picture, so that they do not flicker
+static Look weave(float3 p, float3 c) { Look m; float s = p.x + .7 * p.z; float v = noise(float3(s * 190, p.y * 5, 1)), h = noise(float3(s * 5, p.y * 190, 7)), k = smoothstep(.40, .80, noise(float3(s * 62, p.y * 2.4, 3))) + smoothstep(.45, .85, noise(float3(s * 2.4, p.y * 62, 9)));
+    m.col = c * (1 + .13 * v + .11 * h + .10 * k + .06 * fbm(p * 2)); m.sheen = c * .30; m.bs = 60; m.bh = .0008; return m; }
 static Look shine(float3 c) { Look m; m.col = 0; m.glow = c; return m; }
 
 static float gem(float3 p, float3 c, float s) { float3 q = abs(p - c); return (q.x + q.y + q.z - s) * .5773; }
