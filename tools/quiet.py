@@ -26,7 +26,9 @@ def main():
     if l and l[0] == "--made":
         found = [ROOT / "wallpapers" / i for i in l[1:]]
     else:
-        found = sorted(p.parent for f in l for p in pathlib.Path(f).glob("*/tall-1.png"))
+        found = sorted({p.parent for f in l for p in pathlib.Path(f).glob("*/tall-1.*")})
+    if not found:
+        sys.exit("no pictures found")
     for d in found:
         day, night = (edges(next(p for p in (d / f"tall-{i}.png", d / f"tall-{i}.webp") if p.exists())) for i in (1, 3))
         print(f"{d.name:20} day {day[0]:5.1f} {day[1]:5.1f}   night {night[0]:5.1f} {night[1]:5.1f}   {'TOO BUSY' if max(day + night) > MOST else 'calm'}")
