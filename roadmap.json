@@ -53,41 +53,26 @@
   {
    "name": "1.53",
    "title": "Weather alerts and a Battery page",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Weather alerts, if you want them",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "Battery measured before every release",
-     "s": "now",
+     "s": "done",
      "who": "amd"
     },
     {
-     "t": "Wallpaper names in every language",
-     "s": "next",
+     "t": "A page that shows what Prism uses of the battery",
+     "s": "done",
      "who": "app"
     },
     {
-     "t": "A test for every switch, first half",
-     "s": "next",
-     "who": "app"
-    },
-    {
-     "t": "Everything moves along to a new phone",
-     "s": "next",
-     "who": "app"
-    },
-    {
-     "t": "Corners that fit into each other everywhere",
-     "s": "next",
-     "who": "app"
-    },
-    {
-     "t": "A test for every switch, second half",
-     "s": "next",
+     "t": "All apps opens more smoothly",
+     "s": "done",
      "who": "app"
     }
    ]
@@ -211,6 +196,31 @@
    "title": "On the list, no date",
    "state": "later",
    "items": [
+    {
+     "t": "Wallpaper names in every language",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "A test for every switch, first half",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "Everything moves along to a new phone",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "Corners that fit into each other everywhere",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "A test for every switch, second half",
+     "s": "next",
+     "who": "app"
+    },
     {
      "t": "More icon families, each drawn in its own way",
      "s": "next"
