@@ -225,7 +225,7 @@
   },
   {
    "name": "1.59",
-   "title": "One swipe, two depths",
+   "title": "Swipes, folds and folders",
    "state": "next",
    "items": [
     {
@@ -235,31 +235,66 @@
     {
      "t": "Two actions for every direction, chosen in Settings",
      "s": "next"
-    }
-   ]
-  },
-  {
-   "name": "1.60",
-   "title": "Opens with light, for folding phones",
-   "state": "later",
-   "items": [
+    },
     {
      "t": "Home comes into focus with the hinge as the phone opens",
      "s": "next"
-    }
-   ]
-  },
-  {
-   "name": "1.61",
-   "title": "Folders by the corner",
-   "state": "later",
-   "items": [
+    },
     {
      "t": "Pull a folder by its corner to make it large, push it together for an icon",
      "s": "next"
     },
     {
      "t": "Wallpapers that follow the day need less memory",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "2.0",
+   "title": "Home is alive",
+   "state": "later",
+   "items": [
+    {
+     "t": "The world on your wallpaper shows what is really happening: your ride, your music, your battery",
+     "s": "next"
+    },
+    {
+     "t": "Happening now: one tile in the dock for rides, deliveries and timers",
+     "s": "next"
+    },
+    {
+     "t": "Everything stays on your phone, and it is off until you want it",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "2.1",
+   "title": "A home from one photo",
+   "state": "later",
+   "items": [
+    {
+     "t": "Pick a photo, and wallpaper, icons, widgets and clock are made to match",
+     "s": "next"
+    },
+    {
+     "t": "Another idea with one tap, every part yours to change",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "2.2",
+   "title": "The right home at the right moment",
+   "state": "later",
+   "items": [
+    {
+     "t": "A home of its own for morning, work, driving and evening",
+     "s": "next"
+    },
+    {
+     "t": "Prism offers it, you say yes once",
      "s": "next"
     }
    ]
