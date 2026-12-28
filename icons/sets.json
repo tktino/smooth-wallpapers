@@ -574,6 +574,36 @@
      "solid": 0.7
     }
    }
+  },
+  {
+   "id": "pixel",
+   "name": "Pixel",
+   "about": "Drawn dot by dot, 24 by 24, with light from above.",
+   "tags": [
+    "pixel",
+    "retro",
+    "colorful",
+    "outline"
+   ],
+   "colors": [
+    "#F2555A",
+    "#4A92FF",
+    "#FFC93C",
+    "#35CF7C",
+    "#8C6CFF",
+    "#1B1A3A"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "dots": 27,
+   "needs": 2,
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
   }
  ]
 }

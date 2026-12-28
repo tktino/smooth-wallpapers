@@ -367,7 +367,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Nineteen sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Twenty sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -432,6 +432,10 @@ Nineteen sets, 61 icons in each. Every app is a thing of its own, not a sign on 
 **Frosted Glass**: a frosted pane in the shape of the app, something bright behind it.
 
 <img src="docs/icons/frosted-glass.webp" width="760" alt="61 icons of frosted glass over bright shapes">
+
+**Pixel**: drawn dot by dot, 24 by 24.
+
+<img src="docs/icons/pixel.webp" width="760" alt="61 pixel icons">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

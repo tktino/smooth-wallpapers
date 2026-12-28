@@ -25,6 +25,7 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | Neon | Bent tubes of light on dark glass | `icons/neon/` |
 | Flat | Plain color, folded once down the middle | `icons/flat/` |
 | Frosted Glass | A frosted pane, something bright behind it | `icons/frosted-glass/` |
+| Pixel | 27 by 27 dots, with a dark line and a light one | `icons/pixel/` |
 
 ## The 61 jobs
 
@@ -49,6 +50,8 @@ Toy Shelf, Pastel Shelf and Glass Shelf have no edge in the picture. Their `day`
 
 **Drawn in layers:** Filled Outline, Sticker, Gradient, Neon, Flat and Frosted Glass come from `tools/styles/`. `fit.py` measures how much of its square a thing fills and makes light things a little larger and heavy ones a little smaller. `pack.py` writes the pictures, then `tools/icons.py` checks them.
 
+**Pixel** has 27 by 27 dots, 16 by 16 each in a picture of 432, and `"dots": 27` says so. A launcher takes the middle of every dot and enlarges by whole numbers, without a filter, so no dot is wider than another. Such a set has no halo: outside of its dark line is a light one, each one dot wide, so it stands out on any ground. `"needs": 2` keeps it from launchers that do not know dots.
+
 ## What the check asks for
 
 - Every set has all 61 jobs, nothing is missing and nothing is left over.
@@ -56,6 +59,7 @@ Toy Shelf, Pastel Shelf and Glass Shelf have no edge in the picture. Their `day`
 - No drawing is cut off at its edge.
 - **Every icon can be seen:** at least 60 percent of its outline stands out 3 to 1 or more, on plain light, middle and dark. On a tile, the drawing is measured against its tile. `python3 tools/icons.py --numbers` says how each set does.
 - **A shadow is smooth:** where more than a hundredth of a picture is faint, it has at least 60 levels of transparency. With fewer a soft shadow turns into rings, so store the transparency without loss.
+- **A set of dots is measured in dots:** the outermost dot or the one behind it has to stand out 3 to 1, on all three grounds. Every dot has to be even, and solid or clear.
 - **A set with a halo is measured with it,** from four dots inside its outline to five outside. On light and on dark it needs 3 to 1 like all others. On middle gray it needs 2 to 1: even black has only 4.5 to 1 there, so an edge that stays soft cannot reach 3. In Toy Shelf the color does the rest. Pastel Shelf is the other way around: without its halo no icon of it passes on light, with it the least on pure white is 90 percent of the outline.
 
 **Written down, not checked:** in Cut Paper the thing in the middle is also meant to stand out from the paper around it. On 16 of 61 less than 60 percent of its outline reaches 3 to 1: calm and maps 22, notes 31, calendar 38, travel 41, car 44, photos 46, music 47, gifts and weather 49, flights 54, contacts, sleep and wallet 55, flashlight 56, people 59. The shadow under each sheet helps them. All of this is measured on plain grounds, not on a busy wallpaper.
