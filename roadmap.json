@@ -280,18 +280,37 @@
   {
    "name": "1.59.2",
    "title": "One sheet for search and all apps",
-   "state": "now",
+   "state": "done",
    "items": [
     {
-     "t": "Find and mend a freeze right after unlocking a foldable",
-     "s": "now"
+     "t": "A sheet slides up from the bottom, and the search field stays where it is",
+     "s": "done"
     },
+    {
+     "t": "A problem report that shows where Prism stood still",
+     "s": "done"
+    },
+    {
+     "t": "A crash after unlocking, when the weather answers late",
+     "s": "done"
+    }
+   ]
+  },
+  {
+   "name": "1.59.2.1",
+   "title": "Calmer weather alerts",
+   "state": "now",
+   "items": [
     {
      "t": "A weather alert that was dismissed stays away",
      "s": "now"
     },
     {
-     "t": "A sheet slides up from the bottom, and the search field stays where it is",
+     "t": "Search follows your finger all the way into All apps",
+     "s": "next"
+    },
+    {
+     "t": "Find and mend a freeze right after unlocking a foldable",
      "s": "now"
     }
    ]
@@ -399,15 +418,15 @@
      "who": "lead"
     },
     {
-     "t": "120 icon types (64 out)",
+     "t": "120 icon types (65 out)",
      "s": "now"
     },
     {
-     "t": "200 themes, each with its own wallpaper and icons (56 out)",
+     "t": "200 themes, each with its own wallpaper and icons (57 out)",
      "s": "now"
     },
     {
-     "t": "500 wallpapers (303 out)",
+     "t": "500 wallpapers (304 out)",
      "s": "now"
     },
     {
