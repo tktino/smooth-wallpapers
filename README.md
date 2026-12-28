@@ -297,12 +297,12 @@ One color, one large shape, and light that moves through the day.
 
 One place, one craft, and the light it was made for.
 
-| **Blocks and Thread** | **Blue Cup** | **Curled Garden** | **Golden Fan** |
+| **Blocks and Thread** | **Blue Cup** | **Curled Garden** | **First Lesson** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/blocks-and-thread/preview/tall.webp" width="200" alt="Blocks and Thread"> | <img src="wallpapers/blue-cup/preview/tall.webp" width="200" alt="Blue Cup"> | <img src="wallpapers/curled-garden/preview/tall.webp" width="200" alt="Curled Garden"> | <img src="wallpapers/golden-fan/preview/tall.webp" width="200" alt="Golden Fan"> |
-| Painted wooden blocks stand like a small town, with one thread laid and sewn around them. | A white cup from near with three strokes of blue, in the shade of a blue room. | A garden of rolled paper on dark plum card, with a round flower below the clock. | Gold rays laid into lacquer. Green by day, black by night. |
+| <img src="wallpapers/blocks-and-thread/preview/tall.webp" width="200" alt="Blocks and Thread"> | <img src="wallpapers/blue-cup/preview/tall.webp" width="200" alt="Blue Cup"> | <img src="wallpapers/curled-garden/preview/tall.webp" width="200" alt="Curled Garden"> | <img src="wallpapers/first-lesson/preview/tall.webp" width="200" alt="First Lesson"> |
+| Painted wooden blocks stand like a small town, with one thread laid and sewn around them. | A white cup from near with three strokes of blue, in the shade of a blue room. | A garden of rolled paper on dark plum card, with a round flower below the clock. | A green board with the sun and its planets in five chalks, half of it wiped away. |
 
-[See all 21](gallery/made-by-hand.md)
+[See all 22](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Sixty-two sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Sixty-three sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -606,6 +606,10 @@ Sixty-two sets, 61 icons in each. Every app is a thing of its own, not a sign on
 **Burin and Ink**: engraved in fine lines that swell in the shade, in blue-black and red.
 
 <img src="docs/icons/burin-and-ink.webp" width="760" alt="61 engraved icons in blue-black and red">
+
+**Five Chalks**: white, yellow, pink, blue and green chalk on a rough board. Blow off the dust.
+
+<img src="docs/icons/five-chalks.webp" width="760" alt="61 icons drawn with five colored chalks">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

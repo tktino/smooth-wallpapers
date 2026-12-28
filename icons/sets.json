@@ -2028,6 +2028,42 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "five-chalks",
+   "name": "Five Chalks",
+   "about": "White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.",
+   "tags": [
+    "chalk",
+    "school",
+    "hand-drawn",
+    "colorful",
+    "playful"
+   ],
+   "colors": [
+    "#F4F1E6",
+    "#F2C230",
+    "#F0709A",
+    "#57AEEA",
+    "#6BD17A"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

@@ -833,6 +833,11 @@ Look, but do not nibble.	Nur gucken, nicht knabbern.
 The record is still playing in the next room.	Nebenan läuft noch die Schallplatte.
 Somebody left the light on for you.	Jemand hat das Licht für dich angelassen.
 X marks something. Nobody knows what.	Das X markiert etwas. Niemand weiß, was.
+Five Chalks	Fünf Kreiden
+White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.	Weiße, gelbe, rosa, blaue und grüne Kreide auf rauer Tafel. Einmal pusten, bitte.
+First Lesson	Erste Stunde
+A green board with the sun and its planets in five chalks, half of it wiped away.	Eine grüne Tafel mit der Sonne und ihren Planeten in fünf Kreiden, halb weggewischt.
+The bell rang, and nobody wanted to go.	Es hat geklingelt, und keiner wollte gehen.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1672,6 +1677,11 @@ Look, but do not nibble.	On regarde, on ne grignote pas.
 The record is still playing in the next room.	Le disque tourne encore dans la pièce d’à côté.
 Somebody left the light on for you.	Quelqu’un vous a laissé la lumière allumée.
 X marks something. Nobody knows what.	Le X marque quelque chose. Personne ne sait quoi.
+Five Chalks	Cinq craies
+White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.	Craie blanche, jaune, rose, bleue et verte sur un tableau rugueux. Soufflez la poussière.
+First Lesson	Première leçon
+A green board with the sun and its planets in five chalks, half of it wiped away.	Un tableau vert avec le soleil et ses planètes en cinq craies, à moitié effacé.
+The bell rang, and nobody wanted to go.	La cloche a sonné, et personne ne voulait partir.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2518,6 +2528,11 @@ Look, but do not nibble.	Se mira, no se muerde.
 The record is still playing in the next room.	El disco sigue sonando en la habitación de al lado.
 Somebody left the light on for you.	Alguien te ha dejado la luz encendida.
 X marks something. Nobody knows what.	La X marca algo. Nadie sabe qué.
+Five Chalks	Cinco tizas
+White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.	Tiza blanca, amarilla, rosa, azul y verde sobre una pizarra áspera. Sopla el polvo.
+First Lesson	Primera lección
+A green board with the sun and its planets in five chalks, half of it wiped away.	Una pizarra verde con el sol y sus planetas en cinco tizas, medio borrada.
+The bell rang, and nobody wanted to go.	Sonó el timbre y nadie quería irse.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3381,6 +3396,11 @@ Look, but do not nibble.	見るだけ。かじらないで。
 The record is still playing in the next room.	隣の部屋で、まだレコードが回っている。
 Somebody left the light on for you.	誰かが、あなたのために灯りを残してくれた。
 X marks something. Nobody knows what.	Xの印に何かがある。何なのかは誰も知らない。
+Five Chalks	五色のチョーク
+White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.	ざらざらの黒板に、白、黄、桃、青、緑のチョーク。粉をふっと吹いて。
+First Lesson	一時間目
+A green board with the sun and its planets in five chalks, half of it wiped away.	五色のチョークで太陽と惑星を描いた緑の黒板。半分はもう消されている。
+The bell rang, and nobody wanted to go.	チャイムが鳴っても、誰も帰りたがらなかった。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4244,3 +4264,8 @@ Look, but do not nibble.	보기만 하고, 깨물지는 마세요.
 The record is still playing in the next room.	옆방에서는 아직 레코드가 돌고 있어요.
 Somebody left the light on for you.	누군가 당신을 위해 불을 켜 두었어요.
 X marks something. Nobody knows what.	X 표시에 무언가 있어요. 무엇인지는 아무도 몰라요.
+Five Chalks	다섯 가지 분필
+White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.	거친 칠판에 흰색, 노랑, 분홍, 파랑, 초록 분필. 가루를 후 불어 보세요.
+First Lesson	첫 수업
+A green board with the sun and its planets in five chalks, half of it wiped away.	다섯 가지 분필로 태양과 행성을 그린 초록 칠판. 절반은 이미 지워졌어요.
+The bell rang, and nobody wanted to go.	종이 울렸지만 아무도 가고 싶어 하지 않았어요.

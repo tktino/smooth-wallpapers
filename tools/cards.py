@@ -271,6 +271,13 @@ def chart(s, night, dock):
     s.lay(ink, soft((.16 - np.abs((v + 3) % 6 - 3)) * 3) * soft((.9 - np.abs(s.e - 5.6)) * 3)); s.lay(red, soft((.62 - np.abs((v + 6) % 12 - 6) - np.abs(s.e - 5.6)) * 3))
 
 
+def slate(s, night, dock):
+    """A school slate: a frame of worn wood, and inside it one line drawn with white chalk by hand."""
+    v = along(s); g = .5 + .5 * np.sin(s.e * 5.2 + .8 * np.sin(v * np.pi / 6) + .4 * np.sin(v * np.pi / 3 + 1)); a, b = (rgb("#C6935A"), rgb("#93602F")) if not night else (rgb("#7C5836"), rgb("#523619")); k = np.clip(np.abs(s.e - 2.4) / 3.0, 0, 1)[..., None]
+    s.lay(np.clip((a * (1 - k) + b * k) * (.88 + .2 * g[..., None]), 0, 1), soft((5 - s.e) * 3)); s.lay("#FFE9C4", soft((.3 - np.abs(s.e - .75)) * 3) * .45 * s.up); s.lay("#07130E", np.exp(-np.maximum(s.e - 5, 0) / 1.1) * (s.e > 5) * .6)
+    w = 8.3 + .32 * np.sin(v * np.pi / 6) + .2 * np.sin(v * np.pi / 3 + 2); r = np.random.default_rng(5).random((N, N)); r[:, 120:192] = r[:, 48:120]; r[120:192] = r[48:120]; s.lay("#F4F1E6" if not night else "#C9CFC4", soft((.62 - np.abs(s.e - w)) * 3) * np.where(r < .24, .25, .92)); s.lay("#F4F1E6", soft((1.5 - np.abs(s.e - w)) * 1.2) * (r > .8) * .3)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -306,6 +313,7 @@ OF = {
     "kidney-table": ("mid-century", atomic, 0, 22, 23, "Space Grotesk", "Soft", "Kidney Table", "The record is still playing in the next room.", ("#2E1E2C", "#F8EED6", "#B93F1C"), ("#F8EACB", "#122B38", "#F0B840")),
     "quiet-firs": ("snowed-in", knitted, 0, 24, 24, "Nunito", "Soft", "Quiet Firs", "Somebody left the light on for you.", ("#1D2C40", "#F6F2E9", "#A8222B"), ("#EDF3FC", "#152238", "#F5B85A")),
     "uncharted-island": ("burin-and-ink", chart, 0, 12, 23, "Lora", "Square", "Uncharted Island", "X marks something. Nobody knows what.", ("#1E2A44", "#F5EBD3", "#B42B24"), ("#F1E5C8", "#18272F", "#F08A78")),
+    "first-lesson": ("five-chalks", slate, 0, 16, 24, "Nunito", "Soft", "First Lesson", "The bell rang, and nobody wanted to go.", ("#FBF8EC", "#2A5545", "#FFD75A"), ("#EEF1E6", "#15251F", "#F5C94E")),
 }
 
 

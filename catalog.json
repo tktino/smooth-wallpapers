@@ -970,6 +970,146 @@
    }
   },
   {
+   "id": "first-lesson",
+   "name": "First Lesson",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A green board with the sun and its planets in five chalks, half of it wiped away.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "chalk",
+    "board",
+    "school",
+    "sun",
+    "planets",
+    "space",
+    "drawing",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#1F483E",
+    "#265144",
+    "#4F7661",
+    "#CED098"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/first-lesson/preview/thumb.webp",
+     "bytes": 6290,
+     "sha256": "45109035a34d86b124e10ff6523a105b1f0fe6f0759d1f1cd5c764e2466dd834",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/first-lesson/preview/tall.webp",
+     "bytes": 31958,
+     "sha256": "2ce155626b205bdb76c6332e0a91c50e7b1769a66676a24b5e98eb2c664fda72",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/first-lesson/preview/wide.webp",
+     "bytes": 29866,
+     "sha256": "afb498f1243edf0ba974e85030f95aaafb319b8acc3fe94a301507fc40c6149e",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/first-lesson/tall-1.webp",
+      "bytes": 124488,
+      "sha256": "6f813c0257a57fb4e1ebf273f2025ab343f652a11da82f85d225dbb61c57a1ea",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/first-lesson/wide-1.webp",
+      "bytes": 150426,
+      "sha256": "428b1db5a83332783f9f7823d48e37776479d3648ab505f6ab2fad98aed35dba",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/first-lesson/front-tall-1.webp",
+      "bytes": 89246,
+      "sha256": "85055139d78ceca2db2566ce1b8c3766471c02a791088f2316ac7aa983897053",
+      "w": 1082,
+      "h": 1208
+     },
+     "frontWide": {
+      "path": "wallpapers/first-lesson/front-wide-1.webp",
+      "bytes": 49844,
+      "sha256": "00baeee8dd3d510bd6b0ae15d679d09a1758f9545fa9d1c90a9bf174cdd5a4d5",
+      "w": 2200,
+      "h": 840
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/first-lesson/tall-3.webp",
+      "bytes": 110022,
+      "sha256": "a56ceff2122815b7682e0c8007722030a1bcf088c58828707e03dc87e927d47f",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/first-lesson/wide-3.webp",
+      "bytes": 130508,
+      "sha256": "f264fe7598f8de1db4136dcf40f1852639f31f00300510a6012765f2778e9e6a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/first-lesson/front-tall-3.webp",
+      "bytes": 87490,
+      "sha256": "ed9def35580fd66b611234fd5d7326c7aacaf287b83207188514fd27bf794b0c",
+      "w": 1082,
+      "h": 1208
+     },
+     "frontWide": {
+      "path": "wallpapers/first-lesson/front-wide-3.webp",
+      "bytes": 48326,
+      "sha256": "9d77f3f84388999f47955934a2edbd158bfc8b48f3043ac023a6df0c44b8dd73",
+      "w": 2200,
+      "h": 840
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/first-lesson/depth-tall.webp",
+     "bytes": 4328,
+     "sha256": "e132454d5bd3d5364df35623d06c5e2d7b46f21022e50f837e469bc4e82ec063",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/first-lesson/depth-wide.webp",
+     "bytes": 5466,
+     "sha256": "df503316969ccd429e3acbf07b5ac617b3b549f54335584f9b023997c2ed5cbe",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.266
+    ],
+    "wide": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
    "id": "golden-fan",
    "name": "Golden Fan",
    "kind": "scene",
