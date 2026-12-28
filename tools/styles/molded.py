@@ -6,6 +6,7 @@ from pen import *
 from bag import disc, egg, box, rgb
 from thread import turned
 from mosaic import edt, soft, step, slope, fill, stroke
+from foil import room as mirrored
 
 M = 864; K = M / 108
 YS, XS = np.mgrid[0:M, 0:M].astype(np.float32) / K
@@ -37,6 +38,9 @@ def shape(p, A, z):
     for q in p.get("cuts", ()):                             # pressed in by the mold: line or field, width, how deep, how soft
         h = h - q[2] * blur(path(q[0], A, q[1]), (q[3] if len(q) > 3 else .9) * z)
     h = np.minimum(h, max(H * 2.2, max([q[4] * 1.35 for q in p.get('domes', ())] + [0])) * np.clip(d / max(w * .8, .5), 0, 1) ** .55); h = np.maximum(h, .6 * step(0, .8, d)) * z
+    if p.get("tube"):                                       # a stick, or the wall of a coin: from here to there, how thick
+        x, y, X, Y, a = p["tube"]; e = A @ np.array([[x, X], [y, Y], [1, 1]]) / K; u = np.array([e[0, 1] - e[0, 0], e[1, 1] - e[1, 0]]); u = u / np.hypot(*u); off = (-(XS - e[0, 0]) * u[1] + (YS - e[1, 0]) * u[0]) / (a * z)
+        t = a * z * np.sqrt(np.clip(1.02 - off ** 2, 0, 1)); h = (t + np.minimum(h - H * z, 0) * .25 if p.get("cuts") else t) * step(0, .4, d)
     return m, blur(h, .45) * (m > .02)
 
 
@@ -85,6 +89,53 @@ def look(p, A, z, floor, g):
     return pic, m, blur(np.maximum(dark, m), .9 * z), beside
 
 
+# what is not clear: how it mirrors a window, how wide and how strong its sheen, how rough it is, how much light goes round inside
+STUFF = dict(licorice=(.34, 7, .34, .004, .05), chocolate=(.10, 9, .30, .006, .12), sugar=(.0, 5, .06, .022, .60), gum=(.0, 6, .07, .018, .40), pearl=(.42, 20, .12, .004, .35), paper=(.0, 3, .02, .014, .50), enamel=(.62, 30, .18, .0, .12), wood=(.0, 6, .06, .02, .3), rock=(.55, 16, .22, .0015, .55), foil=(0, 0, 0, 0, 0))
+
+
+def rough(g, r):
+    a = g.normal(0, 1, (M, M)).astype(np.float32); f = np.fft.rfftfreq(M)[None] ** 2 + np.fft.fftfreq(M)[:, None] ** 2; a = np.fft.irfft2(np.fft.rfft2(a) * np.exp(-2 * (math.pi * r * K * .6) ** 2 * f), (M, M)).astype(np.float32); return a / a.std()
+
+
+def solid(p, A, z, floor, g):
+    """A piece that light does not go through: licorice, chocolate, pressed sugar, gum, paper, foil."""
+    m, h = shape(p, A, z); win_, wide, sheen, grain, inner = STUFF[p["of"]]; c = np.broadcast_to(lin(p["color"]), (M, M, 3)).copy(); wrap = np.zeros((M, M), np.float32) + (p["of"] == "foil")
+    for q in p.get("zones", ()): f = blur(path(q[1], A, q[2] if len(q) > 2 else 0), (q[3] if len(q) > 3 else .35) * z)[..., None]; c = c * (1 - f) + lin(q[0]) * f
+    if p.get("foil"): wrap = path(p["foil"], A); h = h + .7 * z * blur(wrap, .25 * z) * m; c = c * (1 - wrap[..., None]) + lin(p.get("metal", GOLD)) * wrap[..., None]
+    if p.get("pulled"):                                     # rock is pulled by hand: no edge in it is quite straight, no color quite even
+        a, b = rough(g, 5) * .42 + rough(g, 1.6) * .07, rough(g, 5) * .42 + rough(g, 1.6) * .07; c = blur(at(c, XS + a * z, YS + b * z), .22 * z); c = np.clip(c * (1 + .05 * rough(g, 3) + .015 * rough(g, .6))[..., None], 0, 1); c = c + (1 - c) * (step(3.0, 3.8, rough(g, .45)) * .4)[..., None]
+    bump = grain * (rough(g, .16) * .5 + rough(g, .5)) * z * (1 - wrap); crease = (np.maximum(.55 - np.abs(rough(g, 5)), 0) * .42 + rough(g, 3.4) * .10 + np.maximum(.35 - np.abs(rough(g, 2.4)), 0) * .16) * z * wrap * p.get("crease", 1); s = slope(blur(h + bump + crease, .22)) * K; n = np.concatenate([-s, np.ones((M, M, 1))], -1); n = n / np.linalg.norm(n, axis=-1, keepdims=True)
+    d = np.clip(-(n @ SUN), 0, 1) / -SUN[2]; hollow = np.clip(1 + (h - blur(h, 2.2 * z)) / z * .22, .45, 1.08) * np.clip(1 + (h - blur(h, .9 * z)) / z * .30, .5, 1.1); d = d * (1 - inner * .5) + blur(d.astype(np.float32), 2.5 * z) * inner * .5
+    pic = c * ((.24 + inner * .30 + (.72 - inner * .25) * d) * hollow)[..., None]
+    if p.get("dust"): a = step(.1, 1.5, rough(g, 2.6) + .5 * rough(g, .35) + np.clip((blur(h, 1.6 * z) - h) / z, -1, 1) * 1.2) * p["dust"]; pic = pic * (1 - a[..., None]) + lin("#9A5A34") * (.35 + .6 * d)[..., None] * a[..., None]
+    q = 2 * n[..., 2:] * n; e = np.array([-.42, -.55, .72]); e = e / np.linalg.norm(e); shine = np.clip(q[..., 0] * e[0] + q[..., 1] * e[1] + (q[..., 2] - 1) * e[2], 0, 1) ** wide * sheen if wide else 0
+    wx, wy = q[..., 0] + .52, q[..., 1] + .62; win = blur((step(.32, .18, np.abs(wx + .3 * wy)) * step(.32, .18, np.abs(wy - .2 * wx))).astype(np.float32), .35) * win_
+    if p['of'] == 'licorice': shine = shine + .11 * np.clip(1 - n[..., 2], 0, 1) ** 1.3 * step(-.9, .5, -q[..., 1] - .4 * q[..., 0])
+    pic = pic + ((shine + win) * (1 - wrap) * p.get("shine", 1))[..., None] * (.75 + .25 * np.sqrt(c))
+    if wrap.any():
+        v = mirrored(-q[..., 1] * .9 + .12, q[..., 0]) ** 1.5; v = blur(v.astype(np.float32), .15); gold = np.clip(c * (v * 1.32 + .10)[..., None] + (np.clip(v - .66, 0, 1) * 1.5)[..., None] * np.sqrt(c), 0, 1.3) * hollow[..., None]; pic = pic * (1 - wrap[..., None]) + gold * wrap[..., None]
+    if p.get("sugar"): pic = sugared(np.clip(pic, 0, 1), m > .5, edt(m > .5) / K, n, z, g, p["sugar"])
+    dark = np.zeros((M, M), np.float32); top = h.max()
+    for i in range(1, 25): u = top * i / 24; a = u / -SUN[2]; dark = np.maximum(dark, step(.1, 1., at(h, XS - SUN[0] * a, YS - SUN[1] * a) - u))
+    return np.clip(pic, 0, 1.4), m, blur(np.maximum(dark, m), .9 * z), np.zeros((M, M, 3), np.float32)
+
+
+def spun(p, A, z, floor, g):
+    """Cotton candy: thousands of thin threads round a soft body, thin and loose at the rim."""
+    m = path(p["body"][0][0], A); d = blur(edt(m > .5) / K / z, .8); hill = np.zeros((M, M), np.float32)
+    for x, y, r in p["puffs"]: a = A @ np.array([x, y, 1]) / K; hill = np.maximum(hill, r * z * np.sqrt(np.clip(1 - ((XS - a[0]) ** 2 + (YS - a[1]) ** 2) / (r * z) ** 2, 0, 1)).astype(np.float32))
+    hill = blur(hill, 2.4 * z); s = slope(hill + rough(g, 4.5) * .45 * z) * K; n = np.concatenate([-s, np.ones((M, M, 1))], -1); n = n / np.linalg.norm(n, axis=-1, keepdims=True); l = np.clip(-(n @ SUN), 0, 1) / -SUN[2]; l = np.clip(.50 + .44 * l + .035 * rough(g, 1.2), .2, 1.15)
+    t = np.clip((XS * .55 + YS * .85 - 38) / 44 + rough(g, 5) * .16, 0, 1)[..., None]; c = lin(p["color"]) * (1 - t) + lin(p["other"]) * t; c = c * (.55 + .45 * l[..., None]) + (1 - c) * (np.clip(l - .55, 0, 1) * .75)[..., None]; c = np.clip(c * np.clip(l * 1.08, 0, 1.12)[..., None], 0, 1)
+    lay = Image.new("RGBA", (M, M), (244, 196, 226, 0)); pen = ImageDraw.Draw(lay, "RGBA"); body = step(0, 4.2, d + .8 * rough(g, 1.4)) * step(0, .6, d); near = blur(m, 1.2 * z) > .10; ys, xs = np.nonzero(near); wave = rough(g, 9) * .9
+    for i in g.integers(0, len(ys), 26000):
+        x, y = float(xs[i]), float(ys[i]); gx, gy = s[ys[i], xs[i]]; a = math.atan2(gx, -gy) + g.normal(0, .28) + wave[ys[i], xs[i]] * .55; bend = g.normal(0, .045); q = [(x, y)]; f = g.uniform(.80, 1.30) if d[ys[i], xs[i]] > 1 else 1.1; col = np.clip(c[ys[i], xs[i]] * f + max(0, f - 1.02) * .7, 0, 1) ** (1 / 2.05)
+        for _ in range(int(g.integers(8, 20)) if d[ys[i], xs[i]] > 1 else 5): x += math.cos(a) * 3.4; y += math.sin(a) * 3.4; a += bend; q.append((x, y))
+        if d[ys[i], xs[i]] < .5: continue
+        pen.line(q, tuple(int(255 * v) for v in col) + (int(g.uniform(40, 105)),), 1 + (g.random() < .3))
+    q = np.asarray(lay, np.float32) / 255; w = body + q[..., 3] * (1 - body); pic = (c * (body * (1 - q[..., 3]))[..., None] + q[..., :3] ** 2.05 * q[..., 3:]) / np.maximum(w, 1e-3)[..., None]
+    sh = np.zeros((M, M), np.float32); a, b = int(4 * z * K), int(5.2 * z * K); sh[b:, a:] = body[:-b, :-a]; return pic, w, np.maximum(blur(sh, 3 * z) * .6, w), np.zeros((M, M, 3), np.float32)
+
+
 def sugared(pic, on, dd, n, z, g, much):
     """Coarse grains, each a small cube with a light, a middle and a dark face; a few of them sparkle."""
     lay = Image.new("RGBA", (M, M)); pen = ImageDraw.Draw(lay); ys, xs = np.nonzero(dd > .5 * z); area = len(ys) / K / K / z / z; light = np.clip(-(n @ SUN), 0, 1.3); pic = pic * .86 + .10 * light[..., None]
@@ -105,10 +156,13 @@ def made(job):
     P = THINGS[job]; g = np.random.default_rng(sum(map(ord, job)) + 7); q = np.concatenate([np.array([v for s, _ in trace(b[0]) for v in s]) + e * (b[1] / 2 if len(b) > 1 else 0) for p in P for b in p["body"] for e in (-1, 1)]); lo, hi = q.min(0), q.max(0); z = 92 / max(hi - lo); mid = (lo + hi) / 2
     A = np.array([[z * K, 0, (52.4 - mid[0] * z) * K], [0, z * K, (51.6 - mid[1] * z) * K], [0, 0, 1]]); floor = np.full((M, M, 3), .93, np.float32); whole = np.zeros((M, M), np.float32); a_, lit = np.zeros((M, M), np.float32), np.zeros((M, M, 3), np.float32)
     for p in P:
-        pic, m, dark, beside = look(p, A, z, floor, g); fall = (1 - dark)[..., None] + dark[..., None] * .16 + beside * .95
-        floor = np.clip(floor * np.where(whole[..., None] > .5, .35 + .65 * fall, fall), 0, 1.1) * (1 - m[..., None]) + pic * m[..., None]; whole = np.maximum(whole, m); a_ = np.maximum(a_, dark); lit = lit * (1 - dark[..., None] * .5) + beside
+        keep_ = path(p['within'], A) if p.get('within') else None
+        pic, m, dark, beside = (spun if p.get('of') == 'cotton' else solid if p.get('of') else look)(p, A, z, floor, g); m = m if keep_ is None else m * keep_; dark = dark if keep_ is None else dark * keep_; fall = (1 - dark)[..., None] + dark[..., None] * .16 + beside * .95
+        floor = np.clip(floor * np.where(whole[..., None] > .5, .35 + .65 * fall, fall), 0, 1.1) * (1 - m[..., None]) + pic * m[..., None]
+        if p.get('of') == 'cotton': loose = (whole < .02) & (m > 0); floor[loose] = pic[loose]      # thin threads keep their own color, not that of the ground
+        whole = np.maximum(whole, m); a_ = np.maximum(a_, dark); lit = lit * (1 - dark[..., None] * .5) + beside
     body = np.clip(floor * .97, 0, 1) ** (1 / 2.05)
-    room = step(1.4, 6, np.minimum.reduce([XS, YS, 108 - XS, 108 - YS])); peak = lit.max(-1); f = np.clip(a_ * .30 + np.clip(peak, 0, 1.0) * .85, 0, .94) * room; glow = np.clip(lit / np.maximum(peak, .22)[..., None], 0, 1) ** (1 / 1.9) * np.clip(peak * 2.2 + .12, 0, 1)[..., None]
+    room = step(1.4, 6, np.minimum.reduce([XS, YS, 108 - XS, 108 - YS])); peak = lit.max(-1); f = np.clip(a_ * .25 + np.clip(peak, 0, 1.0) * .85, 0, .94) * room; glow = np.clip(lit / np.maximum(peak, .22)[..., None], 0, 1) ** (1 / 1.9) * np.clip(peak * 2.2 + .12, 0, 1)[..., None]
     alpha = whole + f * (1 - whole); inner = body; out = (inner * whole[..., None] + glow * (f * (1 - whole))[..., None]) / np.maximum(alpha, 1e-3)[..., None]
     return Image.fromarray((np.concatenate([np.clip(out, 0, 1), alpha[..., None]], -1) * 255 + .5).astype(np.uint8))
 
@@ -141,10 +195,13 @@ spot = lambda x, y, X, Y, s, t: (54 + X + s * (math.cos(math.radians(t)) * (x - 
 WORM = "M8 66C16 72 24 68 28 56C32 42 34 18 41 18C49 18 50 92 59 92C67 92 68 46 75 46C81 46 81 66 88 66C93 66 97 64 100 60"
 
 
+pale = lambda c: '#' + ''.join(f'{int(255 * (1 - (1 - v) * .74)):02X}' for v in rgb(c))
+
+
 def bear(color, x, y, s=1, t=0, **k):
     """Stands and holds its belly, as every one of them does."""
-    e = [(54, 28, 18, 17, 21), (40, 14, 8, 8, 18), (68, 14, 8, 8, 18), (54, 62, 22, 29, 23), (54, 34, 8.5, 6.6, 28), (39, 57, 6.5, 13, 29, -42), (69, 57, 6.5, 13, 29, 42), (41, 89, 12, 14, 25, 16), (67, 89, 12, 14, 25, -16)]; out = "".join(egg(q[0], q[1], q[2], q[3]) for q in e[:4] + e[7:]) + turned(egg(54, 54, 8, 13), 0).replace("M", "M") * 0
-    return dict(color=color, body=[(move(out, x, y, s, t),)], h=11, slope=7, melt=6, join=2.6, dip=0, domes=[(*spot(q[0], q[1], x, y, s, t), q[2] * s, q[3] * s, q[4] * s, (q[5] if len(q) > 5 else 0) + t) for q in e], cuts=[(move(disc(47.5, 26, 1.7) + disc(60.5, 26, 1.7), x, y, s, t), 0, 5, .4), (move("M50 37Q54 40 58 37", x, y, s, t), 1.3, 3, .4)], **k)
+    e = [(54, 28, 18, 17, 21), (40, 14, 8, 8, 13), (68, 14, 8, 8, 13), (54, 62, 22, 29, 23), (54, 34, 8.5, 6.6, 28), (39, 57, 6.5, 13, 29, -42), (69, 57, 6.5, 13, 29, 42), (41, 89, 12, 14, 19, 16), (67, 89, 12, 14, 19, -16)]; out = "".join(egg(q[0], q[1], q[2], q[3]) for q in e[:4] + e[7:]) + turned(egg(54, 54, 8, 13), 0).replace("M", "M") * 0
+    return dict(color=color, body=[(move(out, x, y, s, t),)], h=11, slope=7, melt=6, join=2.6, zones=[(pale(color), move(''.join(egg(*v) for v in ((40, 13, 9, 9), (68, 13, 9, 9), (41, 90, 13, 14), (67, 90, 13, 14))), x, y, s, t), 0, 4)], dip=0, domes=[(*spot(q[0], q[1], x, y, s, t), q[2] * s, q[3] * s, q[4] * s, (q[5] if len(q) > 5 else 0) + t) for q in e], cuts=[(move(disc(47.5, 26, 1.7) + disc(60.5, 26, 1.7), x, y, s, t), 0, 5, .4), (move("M50 37Q54 40 58 37", x, y, s, t), 1.3, 3, .4)], **k)
 
 
 # a piece: its color, its outline, how high (h), how wide the slope, round parts (domes), what the mold presses in (cuts), other colors (zones), a milky layer below (back) or up to the skin (foam), sugar
@@ -164,4 +221,44 @@ THINGS = dict(
     home=[dict(color=LIME, body=[("M4 88C4 78 12 78 24 78H70C76 78 78 72 78 64V44A11 11 0 0 1 100 44V72C100 90 92 98 78 98H12C6 98 4 94 4 88Z",), ("M84 38L78 18M94 38L99 18", 4.4), (disc(78, 16, 4.2) + disc(99, 16, 4.2),)], h=13, slope=7, cuts=[("M86 58Q92 62 97 57", 1.5, 3, .4), ("M84 92V97", .1, .1)], foam=[("M-4 90H80C90 90 97 86 101 78V108H-4Z",)], air=2), dict(color=GRAPE, body=[(disc(43, 52, 34),)], h=22, slope=24, dip=0, zones=[(ROSE, disc(43, 52, 15), 0, 8)], cuts=[("M" + "L".join(f"{43 + r * math.cos(t):.1f} {52 + r * math.sin(t):.1f}" for t, r in ((t, 3 + 27 * (t / 14.2) ** .9) for t in np.linspace(0, 14.2, 90))), 2.6, 6, .8)], air=3)])
 _f = "".join(wedge(54, 54, 30 * i - 90, 7, 40.5, 3.6) for i in range(12))
 THINGS["clock"] = [dict(color=ORANGE, body=[(disc(54, 54, 50),)], h=14, slope=6, foam=[(disc(54, 54, 44.5),)], air=0), dict(color="#FF9A1C", body=[(_f,)], h=13, slope=5, melt=2.2, dip=.06, air=4), dict(color=BLACK, body=[("M54 54L36 37", 7.4), ("M54 54L76 24", 5.6), (disc(54, 54, 6),)], h=8, slope=3.6, melt=.8, air=0, shine=.8, strong=4)]
+
+GOLD, SILVER, ANIS, PINK, WHITE, DARK, MILKY = "#FFC02E", "#C9CDD6", "#28191F", "#F58AB0", "#FBF1E4", "#5E2C14", "#9A562B"
+_arm = lambda k, a, b, r0, e=0: "M" + "L".join(f"{44 + r * math.cos(t):.2f} {44 + r * math.sin(t):.2f}" for t, r in ((t, r0 + 9.2 * (t - a) / (2 * math.pi) + e) for t in np.linspace(a, b, k)))
+_wheel, _side = _arm(260, -1.2, 6.5 * math.pi, 9.5) + "M47.4 35.1C52 46 38 42 42 52", [_arm(260, -1.2, 6.5 * math.pi, 9.5, e) for e in (-2.1, 2.1)]
+_holes = "".join(f"M{x} {y}V{y + 4.4}H{x + 4.8}V{y}Z" for x in np.arange(47, 100, 9.6).round(1) for y in (76.4, 93.6))
+stick = lambda x, y, w, h, t, at_=(54, 112): "M" + "L".join("{:.2f} {:.2f}".format(at_[0] + math.cos(math.radians(t)) * (a - at_[0]) - math.sin(math.radians(t)) * (b - at_[1]), at_[1] + math.sin(math.radians(t)) * (a - at_[0]) + math.cos(math.radians(t)) * (b - at_[1])) for q, _ in trace(box(x, y, w, h, 2.2)) for a, b in q) + "Z"
+
+
+def coin(y, x=42, a=36, b=12.5, t=11):
+    """One of the stack: the wall with its fine ribs, then the face."""
+    r = np.linspace(-.97, .97, 34); ribs = "".join(f"M{x + a * u:.1f} {y + b * math.sqrt(1 - u * u):.1f}V{y + t + b * math.sqrt(1 - u * u):.1f}" for u in np.sin(r * math.pi / 2))
+    return [dict(of="foil", color=GOLD, body=[(f"M{x - a} {y}A{a} {b} 0 0 0 {x + a} {y}V{y + t}A{a} {b} 0 0 1 {x - a} {y + t}Z",)], h=8, slope=2, dip=0, melt=1, tube=(x, y - 40, x, y + 60, a * 1.01), cuts=[(ribs, .7, 1.6, .3)], crease=.25), dict(of="foil", color=GOLD, body=[(egg(x, y, a, b),)], h=3.2, slope=2.6, dip=0, melt=1, cuts=[(egg(x, y, a * .84, b * .82), 0, 1.5, .5), (egg(x, y, a * .60, b * .58), 0, -1.6, .8), (egg(x, y, a * .50, b * .47), 0, 1.3, .6)], crease=.45)]
+
+
+def ball(x, y, r, c, of="pearl", **k):
+    return dict(of=of, color=c, body=[(disc(x, y, r),)], h=r * .95, slope=r * .98, dip=0, melt=.3, **k)
+
+
+_face = turned(box(-10, 50, 130, 80), 0); _rim = "M" + "L".join(f"{76 + 26.5 * math.cos(t):.1f} {76 + 26.5 * math.sin(t):.1f}" for t in np.linspace(0, 2 * math.pi, 60)); _beads = "".join(disc(76 + 23.2 * math.cos(t), 76 + 23.2 * math.sin(t), 1.1) for t in np.linspace(0, 2 * math.pi, 31)[:-1])
+_torn = "M40 78L46 74L50 79L56 73L61 80L67 76L72 83L78 77L84 81L90 72L96 75L108 66V112H40Z"
+_sky, _slice = disc(40, 64, 27.5), disc(40, 64, 36)
+_pearls = [(c, 24 + 20 * i, 21 + 20.5 * j) for j in range(4) for i, c in enumerate((CHERRY, LEMON, SKY, GRAPE))]; _gone = {(0, 0), (1, 0), (2, 0), (3, 0), (0, 1), (1, 1)}; _t = 7
+_spot = lambda x, y: spot(x, y, 0, 0, 1, _t)
+_sheet = "M12 8" + "H96" + "V94" + "L91 97L86 93L80 98L74 94L68 97L62 92L55 97L48 94L42 98L36 93L30 97L24 94L18 98L12 95Z"
+_balls = [(x, y, c) for (x, y), c in zip(((30, 62), (44, 66), (58, 67), (72, 64), (82, 54), (24, 50), (37, 53), (51, 55), (65, 53), (76, 43), (29, 40), (44, 42), (58, 41), (69, 34)), (CHERRY, LEMON, SKY, LIME, ROSE, GRAPE, LIME, ORANGE, CHERRY, LEMON, SKY, ROSE, GRAPE, ORANGE))]
+_bars = (("#F7F1E4", LEMON, SKY, LIME, ROSE, CHERRY, "#3B4FD8"))
+THINGS.update(
+    video=[dict(of="licorice", color=ANIS, body=[("M30 73H105A2 2 0 0 1 107 75V99A2 2 0 0 1 105 101H44C34 101 28 92 30 73Z" + _holes,)], h=5, slope=2, melt=.9, dip=0, cuts=[("M38 82.6H107M38 91.8H107", .9, 1.4, .4)]), dict(of="licorice", color=ANIS, body=[(_wheel, 8.6)], h=10, slope=3.6, dip=0, melt=.6, cuts=[(_side[0], 1.0, 3.4, .35), (_side[1], 1.0, 3.4, .35)], shine=1.15)],
+    settings=[dict(of="chocolate", color=DARK, body=[(turned("M46 32V78A15.5 15.5 0 1 0 62 78V32A17.5 17.5 0 0 0 66 1V17L54 23L42 17V1A17.5 17.5 0 0 0 46 32ZM54 84A7.6 7.6 0 1 1 54 99.2A7.6 7.6 0 1 1 54 84Z", 42),)], h=12, slope=3.4, dip=0, melt=1.8, cuts=[(turned(box(50.6, 38, 6.8, 34, 3.4), 42), 0, 4.2, .7)], dust=.42), dict(of="chocolate", color=MILKY, body=[("M" + "L".join(f"{25 + 21 * math.cos(math.radians(a)):.1f} {30 + 21 * math.sin(math.radians(a)):.1f}" for a in range(12, 372, 60)) + "Z" + "M" + "L".join(f"{25 + 9.6 * math.cos(math.radians(-a)):.1f} {30 + 9.6 * math.sin(math.radians(-a)):.1f}" for a in range(0, 360, 12)) + "Z",)], h=13, slope=3, dip=0, melt=1.6, cuts=[(disc(25, 30, 14.6), 0, 1.8, .5), (ring(25, 30, 11.6), .9, 2.2, .3)], dust=.30)],
+    bank=[*coin(66, 40), *coin(53, 43), *coin(40, 39), *coin(27, 42), dict(of="chocolate", color=MILKY, body=[(disc(76, 76, 29),)], h=9, slope=3, dip=0, melt=.8, cuts=[(disc(76, 76, 24.8), 0, 2.4, .5), (_beads, 0, -2, .3), ('M' + 'L'.join(f'{76 + r * math.sin(math.pi * i / 5):.1f} {77 - r * math.cos(math.pi * i / 5):.1f}' for i, r in enumerate((17, 7.6) * 5)) + 'Z', 0, -3, .5)], foil=_torn, crease=.9, shine=1.2)],
+    photos=[dict(of="rock", color="#E8305A", body=[("M40 64L82 26", 66)], h=30, slope=30, dip=0, melt=.5, tube=(40, 64, 82, 26, 33), zones=[(WHITE, "M31 32L77 -10M50 78L100 34M39 44L88 0", 3.4, .5)], pulled=1), dict(of="rock", color="#E8305A", body=[(_slice,)], h=9, slope=3.4, dip=.02, melt=.6, zones=[(WHITE, disc(40, 64, 31.5), 0, .5), ("#6FC3F2", _sky, 0, .5), ("#FFF7E8", egg(30, 53, 7.5, 3) + egg(35, 51, 5, 3.4), 0, .5), ("#FFC21A", disc(51, 52, 6.4), 0, .4), ("#3E9A5A", "M12.5 66C20 54 28 54 34 62C42 54 54 56 67.4 68A27.5 27.5 0 0 1 12.6 66Z", 0, .5), ("#8CC63A", "M14 73C26 64 42 70 65 75A27.5 27.5 0 0 1 14 73Z", 0, .5), ("#F6E2A0", "M37 91.3C36 84 46 82 41 73C49 80 43 84 47 90.6Z", 0, .4)], pulled=1)],
+    cloud=[dict(of="wood", color="#E2BE86", body=[("M54 60V106", 5)], h=3, slope=2.4, dip=0, melt=.8, tube=(54, 60, 54, 106, 2.6)), dict(of="cotton", color="#FF94C4", other="#FFBAD7", body=[("M22 80C6 80 -2 66 6 54C0 40 14 28 27 31C32 12 58 4 70 20C88 14 102 28 98 44C110 54 104 76 88 78C78 88 66 84 58 88C46 90 32 88 22 80Z",)], puffs=[(24, 58, 22), (46, 34, 26), (72, 38, 24), (86, 58, 22), (54, 62, 28), (34, 70, 18), (72, 70, 18)])],
+    tasks=[dict(of="paper", color="#A6E3D3", body=[(turned(_sheet, _t),)], h=2.2, slope=1.2, dip=0, melt=.3, zones=[(c, turned(ring(x, y, 5.6), _t), 1.4, .5) for k, (c, x, y) in enumerate(_pearls) if (k % 4, k // 4) in _gone], cuts=[(turned(disc(x, y, 5), _t), 0, 1.0, .5) for k, (c, x, y) in enumerate(_pearls) if (k % 4, k // 4) in _gone]), *[ball(*_spot(x, y), 7.6, c) for k, (c, x, y) in enumerate(_pearls) if (k % 4, k // 4) not in _gone]],
+    downloads=[dict(of="enamel", color="#D3142C", body=[("M31 70H77L88 102A4 4 0 0 1 84 106H24A4 4 0 0 1 20 102Z",)], h=12, slope=5, dip=0, melt=2, cuts=[(box(38, 88, 32, 14, 5), 0, 9, .7)]), dict(of="foil", color=SILVER, body=[(disc(54, 78, 7.6),)], h=9, slope=3, dip=0, melt=.6, crease=0, cuts=[("M54 73V83", 3, -3, .5)]), dict(of="paper", color="#FFF0DA", body=[(disc(54, 38, 33),)], h=1, slope=1, dip=0), *[ball(x, y - 4, 8.2, c, within=disc(54, 38, 33)) for x, y, c in reversed(_balls)], dict(color="#EAF4F8", strong=.25, body=[(disc(54, 38, 36),)], h=11, slope=11, dip=0, melt=.3, air=0, shine=.75), dict(of="enamel", color="#D3142C", body=[("M37 6C40 0 68 0 71 6L74 12H34Z",)], h=8, slope=4, dip=0, melt=1.6), ball(54, 95.5, 6.8, SKY)],
+    files=[*[q for t, c, y in ((-27, SKY, 12), (27, GRAPE, 12), (-14, LIME, 6), (14, ORANGE, 6), (0, "#E8305A", 1)) for q in (dict(of="gum", color="#F6BDB6", body=[(stick(42.5, y, 23, 84, t, (54, 124)),)], h=3.6, slope=1.2, dip=0, melt=.4, cuts=[("".join(stick(45.2 + 3.4 * i, y + 2.2, .9, 9, t, (54, 124)) for i in range(6)), 0, 1.1, .25)], foil=stick(42, y + 13, 24, 90, t, (54, 124)), metal=SILVER, crease=.3), dict(of="paper", color=c, body=[(stick(42.4, y + 17.5, 23.2, 70, t, (54, 124)),)], h=4.4, slope=1.2, dip=0, melt=.3, zones=[(WHITE, stick(42.4, y + 21, 23.2, 2, t, (54, 124)), 0, .1)], shine=3))], dict(of="foil", color=SILVER, body=[("M27 62L32 57L37 63L43 58L48 64L54 58L60 64L65 58L71 63L76 57L81 62V104A3 3 0 0 1 78 107H30A3 3 0 0 1 27 104Z",)], h=8, slope=4, dip=0, melt=.5, crease=.8), dict(of="paper", color="#0E9C86", body=[(box(25.6, 70, 56.8, 37.4, 2.4),)], h=8.8, slope=3.4, dip=0, melt=.5, zones=[(WHITE, "M25 76.5H83M25 101H83", 1.6, .2)], shine=3)],
+    messages=[dict(of="sugar", color="#FFD66B", body=[("M22 6H72A18 18 0 0 1 90 24V48A18 18 0 0 1 72 66H42L20 84V66A18 18 0 0 1 4 48V24A18 18 0 0 1 22 6Z",)], h=13, slope=7, dip=.04, melt=4, cuts=[(disc(26, 34, 5.4) + disc(47, 34, 5.4) + disc(68, 34, 5.4), 0, 5.5, .8)], zones=[("#D8483C", disc(26, 34, 4.4) + disc(47, 34, 4.4) + disc(68, 34, 4.4), 0, .6)]), dict(color=ROSE, body=[(move(HEART, 24, 20, .66, 10),)], h=18, slope=12, melt=5, air=3)],
+    people=[bear(LEMON, 11, -8, .88, 13, air=2), bear(CHERRY, -12, 6, .96, -6, air=3)],
+    tv=[dict(of="licorice", color=ANIS, body=[("M50 32L30 6M58 32L80 4", 3.6), ("M28 98L22 107M80 98L86 107", 7)], h=4, slope=2, dip=0, melt=.5), ball(30, 6, 4, CHERRY), ball(80, 4, 4, CHERRY), dict(color=ORANGE, body=[(box(3, 28, 102, 74, 14),)], h=15, slope=6, melt=3, air=0, foam=[(box(9, 34, 70, 62, 13),)]), dict(color="#EFE6CC", body=[(box(12, 37, 64, 56, 12),)], h=14, slope=9, melt=3, dip=0, air=3, strong=1.6, zones=[(c, f"M{12 + i * 9.14:.2f} 30H{21.14 + i * 9.14:.2f}V100H{12 + i * 9.14:.2f}Z", 0, .35) for i, c in enumerate(_bars)]), dict(of="licorice", color=ANIS, body=[(disc(91, 48, 7),)], h=8, slope=3, dip=0, melt=.4, cuts=[("M91 42.5V48", 1.8, 4, .4)]), dict(of="licorice", color=ANIS, body=[(disc(91, 67, 7),)], h=8, slope=3, dip=0, melt=.4, cuts=[("M91 67L95 71", 1.8, 4, .4)]), ],
+    camera=[dict(of="pearl", color=CHERRY, body=[(box(16, 11, 17, 14, 5),)], h=6, slope=4, dip=0, melt=1), dict(of="licorice", color=ANIS, body=[("M10 21H33L40 9H69L76 21H98A8 8 0 0 1 106 29V87A8 8 0 0 1 98 95H10A8 8 0 0 1 2 87V29A8 8 0 0 1 10 21Z",)], h=13, slope=4.5, dip=0, melt=2), dict(of="sugar", color=PINK, body=[("M2.6 42H105.4V78H2.6Z",)], h=14, slope=3.4, dip=0, melt=.6), dict(of="licorice", color=ANIS, body=[(disc(54, 57, 32),)], h=17, slope=4, dip=0, melt=.6, cuts=[(ring(54, 57, 27.4), 1.6, 5, .5), (disc(54, 57, 23), 0, 7, .6)]), dict(color=SKY, body=[(disc(54, 57, 22),)], h=17, slope=21, dip=0, melt=.5, air=1, zones=[("#0A1E66", disc(54, 57, 9.5), 0, 2.5)], shine=.8), dict(color=LEMON, body=[(box(83, 26, 14, 10, 3),)], h=7, slope=4, melt=.6, air=0)],
+    scanner=[dict(of="sugar", color=WHITE, body=[(box(10, 12, 88, 84, 5),)], h=15, slope=3.4, dip=0, melt=1.4), dict(of="licorice", color=ANIS, body=[("".join(box(x, 12.6, w, 82.8, .8) for x, w in ((17, 5), (25, 2.8), (31, 8), (43, 3), (49.5, 5.5), (58.5, 2.8), (65, 9), (78, 3), (85, 6))),)], h=15.6, slope=1.6, dip=0, melt=.5), dict(color=CHERRY, body=[(box(1, 45, 106, 17, 7),)], h=13, slope=7, melt=2, dip=.05, air=4, strong=.8)])
 STYLE = dict(name="Poured Sweets", has=tuple(THINGS), draw=draw, halo=.95)
