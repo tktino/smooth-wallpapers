@@ -5,6 +5,7 @@ A = lambda d: ("a", F(d))                       # adds
 AL = lambda d, w: ("a", L(d, "a", w))
 X = lambda d: ("x", F(d))                       # takes away
 XL = lambda d, w=6.6: ("x", L(d, "a", w))
+ZL = lambda d, w: ("z", L(d, "a", w))              # takes away a fine line after the rounding, so that it keeps its build
 AT = lambda k, turn, l, at=(54, 54): (k, G(l, turn=turn, at=at))
 heart_ = lambda x, y, s: f"M{f(x)} {f(y+s)}C{f(x-1.5*s)} {f(y)} {f(x-1.25*s)} {f(y-s)} {f(x-.55*s)} {f(y-s)}C{f(x-.2*s)} {f(y-s)} {f(x)} {f(y-.75*s)} {f(x)} {f(y-.5*s)}C{f(x)} {f(y-.75*s)} {f(x+.2*s)} {f(y-s)} {f(x+.55*s)} {f(y-s)}C{f(x+1.25*s)} {f(y-s)} {f(x+1.5*s)} {f(y)} {f(x)} {f(y+s)}Z"
 beans = [("a", G([F("M0 -13C7 -13 10 -5 10 2S6 13 0 13S-10 9 -10 2S-7 -13 0 -13Z")], turn=t, at=(0, 0), move=(x, y))) for x, y, t in ((16, 47, -24), (39, 22, -8), (69, 22, 8), (92, 47, 24))]
@@ -52,7 +53,7 @@ THINGS_.update(
     podcasts=("#A04AE8", [AL("M17 60V50A37 37 0 0 1 91 50V60", 13), XL(rr(5, 56, 31, 46, 14) + rr(72, 56, 31, 46, 14), 9), A(rr(5, 56, 31, 46, 14)), A(rr(72, 56, 31, 46, 14)), XL("M20 71V87M88 71V87", 6.4)]),
     radio=("#E88400", [AL("M26 28L86 7", 10), A(rr(3, 33, 102, 67, 21)), X(disc(34, 66, 18.5)), A(disc(34, 66, 9)), XL("M66 54H88", 9), X(disc(69, 78, 6.4)), X(disc(87, 78, 6.4))]),
     tv=("#00A46F", [AL("M34 8L52 25L72 8", 10), AL("M28 92L22 102M80 92L86 102", 11), A(rr(3, 28, 102, 66, 22)), X(rr(15, 41, 58, 40, 14)), X(disc(88, 51, 5.6)), X(disc(88, 70, 5.6))]),
-    translate=("#3F7DFF", [A(rr(2, 2, 66, 58, 19)), AL("M16 54V72L34 57", 9), XL("M14 45L29 13L44 45M19 35H39", 5), XL(rr(46, 46, 60, 52, 18), 13), A(rr(46, 46, 60, 52, 18)), AL("M90 90V103L76 92", 9), XL("M76 53V60M60 63H92M85 63C82 76 74 84 63 89M67 63C70 76 78 84 89 89", 5)]),
+    translate=("#3F7DFF", [A(rr(2, 2, 58, 52, 18)), AL("M14 48V65L30 52", 9), XL(rr(37, 32, 69, 65, 19), 12), A(rr(37, 32, 69, 65, 19)), AL("M91 90V103L76 92", 9), ZL("M14.500 35L23.500 11L32.500 35M17.500 27.500H29.500", 4.6), ZL("M71.500 40.500V46.500M47 56.500H96M85.500 57C82 73 71 84 50 89.500M57.500 57C61 73 72 84 93 89.500", 5)]),
     school=("#4059E0", [A("M47 11C52 9 56 9 61 11L100 32C108 36 108 43 100 47L61 68C56 70 52 70 47 68L8 47C0 43 0 36 8 32Z"), A("M22 63L45 76C51 79 57 79 63 76L86 63V80C86 101 22 101 22 80Z"), AL("M99 55V76", 9), A(disc(99, 86, 9))]),
     drawing=("#F05FB0", [A("M52 5C84 2 105 24 105 50C105 72 88 72 76 71C65 70 60 78 66 86C73 97 65 104 52 104C22 104 3 82 3 55S24 7 52 5Z"), X(disc(28, 45, 8.4)), X(disc(46, 26, 8.4)), X(disc(71, 27, 8.4)), X(disc(87, 46, 8.4)), X(disc(28, 70, 8.4))]),
     recipes=("#FF5F45", [A("M27 66C8 66 1 50 4 36C8 20 24 16 33 22C39 3 69 3 75 22C84 16 100 20 104 36C107 50 100 66 81 66V72H27Z"), A("M27 79H81V88C81 98 76 102 66 102H42C32 102 27 98 27 88Z"), XL("M44 48V64M64 48V64", 6.6)]),
@@ -85,9 +86,13 @@ def soft(m, r):
 
 def chub(job, px, dark):
     n = 2 * px; color, l = THINGS_[job]; a = np.zeros((n, n), np.float32)
+    cut = lambda a, m: a * (1 - m)
     for k, x in l:
-        m = mask([G([x], size=.93)], n); a = np.maximum(a, m) if k == "a" else a * (1 - m)
-    return done(np.ones((n, n, 3), np.float32) * hx(color), soft(a, 1.7 * n / 108), px)
+        if k != "z": m = mask([G([x], size=.93)], n); a = np.maximum(a, m) if k == "a" else cut(a, m)
+    a = soft(a, 1.7 * n / 108)
+    for k, x in l:
+        if k == "z": a = cut(a, mask([G([x], size=.93)], n))
+    return done(np.ones((n, n, 3), np.float32) * hx(color), a, px)
 
 
 STYLE = dict(name="Chubby", halo=.7, has=tuple(THINGS_), draw=chub)
