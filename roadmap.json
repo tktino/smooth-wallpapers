@@ -56,6 +56,11 @@
    "state": "now",
    "items": [
     {
+     "t": "Weather alerts, if you want them",
+     "s": "now",
+     "who": "app"
+    },
+    {
      "t": "Battery measured before every release",
      "s": "now",
      "who": "amd"
