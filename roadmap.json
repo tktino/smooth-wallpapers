@@ -170,6 +170,29 @@
    ]
   },
   {
+   "name": "1.57",
+   "title": "Your own icons back, any time",
+   "state": "next",
+   "items": [
+    {
+     "t": "Default icons: one tap back to your own",
+     "s": "next"
+    },
+    {
+     "t": "Pixel icons, sharp dot by dot",
+     "s": "next"
+    },
+    {
+     "t": "Line icons that follow light and dark wallpapers",
+     "s": "next"
+    },
+    {
+     "t": "Large folders, if they are ready",
+     "s": "next"
+    }
+   ]
+  },
+  {
    "name": "Google Play",
    "title": "Open to everybody",
    "state": "now",
@@ -200,7 +223,7 @@
    "state": "later",
    "items": [
     {
-     "t": "15 new types of icons: line, glyph, outline, flat, gradient, two-tone, doodle, sticker, pixel, neon, clay, realistic and more",
+     "t": "Dozens of new types of icons, 60 in all: line, sticker, pixel, neon, clay, linocut and many more",
      "s": "now"
     },
     {
