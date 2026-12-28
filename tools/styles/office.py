@@ -1,4 +1,4 @@
-"""Pocket Office, drawn by tools/small3d.py from tools/studio3d/office.py. Here the pictures are only taken from their folder and checked."""
+"""Front Desk, drawn by tools/small3d.py from tools/studio3d/office.py. Here the pictures are only taken from their folder and checked."""
 import pathlib
 from PIL import Image
 
@@ -10,4 +10,4 @@ def draw(job, px, dark):
     return im if px == im.width else im.resize((px, px), Image.LANCZOS)
 
 
-STYLE = dict(name="Pocket Office", has=tuple(sorted(f.stem for f in HOME.glob("*.webp"))), draw=draw, halo=.95)
+STYLE = dict(name="Front Desk", has=tuple(sorted(f.stem for f in HOME.glob("*.webp"))), draw=draw, halo=.95)

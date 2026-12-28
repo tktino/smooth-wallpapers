@@ -1,4 +1,4 @@
-"""Pocket Office: small true objects of work in black lacquer, graphite, steel, stitched leather, glass and paper, with one electric blue and a little amber.
+"""Front Desk: small true objects of work in black lacquer, graphite, steel, stitched leather, glass and paper, with one electric blue and a little amber.
 A thing: (shape, look of its own ids from 40 on). Ids 10 to 25 are the same stuff in every thing."""
 
 STUFF = """
