@@ -102,4 +102,4 @@ ICONS = {"cobalt-room": "drawn-color", "quiet-arches": "drawn-gold", "lilac-squi
          "stripe-pop": "little-town", "pool-house": "watercolor", "onyx-glow": "drawn-night",
          "butter-check": "toy-shelf", "sorbet-cutouts": "toy-shelf", "shell-room": "pastel-shelf", "liquid-chrome": "pastel-shelf",
          "plum-theater": "glass-shelf",
-         "burl-and-black": "gold-and-black", "oxblood": "linocut", "ombre-drape": "blue-studio", "sunset-steps": "building-blocks"}
+         "burl-and-black": "gold-and-black", "oxblood": "soft-glow", "ombre-drape": "blue-studio", "sunset-steps": "building-blocks"}
