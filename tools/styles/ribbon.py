@@ -33,9 +33,8 @@ CATL = "M58 27C50 26 45 27 38 29L25 17C19 11 12 13 12 22V56C12 76 24 90 44 94C62
 CATR = "M50 27C58 26 63 27 70 29L83 17C89 11 96 13 96 22V56C96 76 84 90 64 94C46 98 34 90 34 79C34 70 42 66 49 69"
 AWN = "M12 40L22 15H86L96 40C96 58 68 58 68 40C68 58 40 58 40 40C40 58 12 58 12 40"
 TALK = bend((23, 98), (45, 79, 7), (96, 79), (96, 14), (12, 14), (12, 79, 12), (23, 81, 4), (23, 98), r=15)
-_t = np.radians(np.linspace(0, 360, 181)); _r = 40.5 + 6.5 * np.tanh(1.6 * np.cos(6 * _t)) / np.tanh(1.6)
+_t = np.radians(np.linspace(0, 360, 181)); _r = 41.5 + 5 * np.tanh(1.6 * np.cos(6 * _t)) / np.tanh(1.6)
 COG = "M" + "L".join(f"{54+r*math.sin(t):.2f} {54-r*math.cos(t):.2f}" for r, t in zip(_r, _t))
-_t = np.linspace(28, 510, 160); SPIRAL = "M" + "L".join(f"{54+r*math.sin(t):.2f} {54-r*math.cos(t):.2f}" for r, t in ((14.5 + 21 * max(0, 1 - (a - 28) / 122) ** 1.2, math.radians(a)) for a in _t))
 # hues along the band; then the pieces in the order in which they are laid: (path, from, to) with the place on the band, 0 to 1
 RIB = dict(
     phone=(("#0B9F5C", "#17C97B", "#A2E34B"), [(part(PHONE, .10, .62), .1, .62), (part(PHONE, .60, 1), .6, 1), (part(PHONE, 0, .115), 0, .115)]),
@@ -48,19 +47,19 @@ RIB = dict(
     clock=(("#0B57E3", "#1BA0F2", "#2FE0C8"), [(turn(54, 54, 43, 4, 356), 0, .8), (bend((54, 11), (54, 58), (76, 70), r=6), .8, 1)]),
     music=(("#6A1BFF", "#B02BFF", "#FF3FB4"), [(turn(28, 84, 13, 95, 440), 0, .3), (bend((41, 86), (41, 22), (94, 10), (94, 74), r=10), .3, .75), (turn(81, 74, 13, 90, 270), .75, .87), (turn(81, 74, 13, 266, 440), .87, 1)]),
     weather=(("#1C6BFF", "#1FB6FF", "#39E6C4"), [(turn(72, 36, 22, -70, 130), .7, 1), ("M56 92H28A19 19 0 0 1 27 54A24 24 0 0 1 50 38.5", .5, .7), ("M46 38.800A24 24 0 0 1 73 58A17 17 0 0 1 80 92H50", 0, .5)]),
-    settings=(("#2F3FE0", "#6C4BF2", "#C45BF5"), [(part(SPIRAL, 0, .6), .7, .88), (part(SPIRAL, .58, 1), .88, 1), (part(COG, .05, .55), 0, .35), (part(COG, .53, 1), .35, .68), (part(COG, 0, .07), .68, .7)]),
+    settings=(("#2F3FE0", "#6C4BF2", "#C45BF5"), [(turn(54, 54, 14, 180, 370), .7, .85), (turn(54, 54, 14, 5, 185), .85, 1), (part(COG, .06, 1), 0, .65), (part(COG, 0, .08), .65, .7)]),
     store=(("#0D9E8A", "#1CC98A", "#8FE04A"), [(bend((18, 50), (18, 97), (90, 97), (90, 50), r=13), 1, .6), (part(AWN, .45, 1), .27, .6), (part(AWN, 0, .47), 0, .28)]),
     health=(("#FF2B5E", "#FF4A8A", "#FF86B0"), [("M54 34C50 20 42 13 32 13C18 13 11 24 11 37C11 60 34 78 54 95", 0, .45), ("M54 95C74 78 97 60 97 37C97 24 90 13 76 13C60 13 54 26 54 40V62", .45, 1)]),
     food=(("#FFB52E", "#FF7A4F", "#FF3D8B"), [(bend((26, 60), (54, 104), (82, 60), r=9), 0, .3), ("M84 50C70 46 44 46 32 39", .45, .55), ("M76 32C66 29 50 28 42 21", .7, .78), ("M22 58C40 62 72 60 86 51", .3, .45), ("M29 39C44 44 68 41 78 33", .55, .7), ("M39 22C46 27 62 26 65 19C67 13 61 9 55 9", .78, 1)]),
     home=(("#F2541B", "#FF8A1F", "#FFC93A"), [(bend((20, 46), (20, 95), (43, 95), (43, 66), (65, 66), (65, 95), (88, 95), (88, 46), r=9), 1, .4), (bend((7, 55), (54, 13), (101, 55), r=8), 0, .4)]),
-    pets=(("#7A35E8", "#C13BD6", "#FF6A8E"), [(CATL, .5, 0), (CATR, .5, 1)]))
+    pets=(("#7A35E8", "#C13BD6", "#FF6A8E"), [(CATL, .5, 0), (CATR, .5, 1), ("M39 47V54", .3, .35, 9), ("M69 47V54", .6, .65, 9)]))
 
 
 def ribbon(job, px, dark):
     n = 2 * px; hues, l = RIB[job]; hues = np.array([hx(h) for h in hues]); u = n / 108; c, a = np.zeros((n, n, 3), np.float32), np.zeros((n, n), np.float32); k = n // 4
     y, x = (np.mgrid[:k, :k] + .5) * 108 / k
-    for d, t0, t1 in l:
-        m = mask([G([L(d, "a", W)], size=Z)], n); p = 54 + (spaced(d, 1.6) - 54) * Z; q = ((x[..., None] - p[:, 0]) ** 2 + (y[..., None] - p[:, 1]) ** 2).argmin(-1) / (len(p) - 1)
+    for d, t0, t1, *w in l:
+        m = mask([G([L(d, "a", *(w or [W]))], size=Z)], n); p = 54 + (spaced(d, 1.6) - 54) * Z; q = ((x[..., None] - p[:, 0]) ** 2 + (y[..., None] - p[:, 1]) ** 2).argmin(-1) / (len(p) - 1)
         at = np.asarray(Image.fromarray((t0 + (t1 - t0) * q).astype(np.float32)).resize((n, n), Image.BICUBIC)); h = np.stack([np.interp(at, np.linspace(0, 1, len(hues)), hues[:, i]) for i in range(3)], -1)
         shade = np.clip(blur(m, 4.2 * u) * 1.25, 0, 1) * (1 - m); s = shade[..., None]; c = c * (1 - s) + c ** 1.5 * .60 * s              # darker where the band goes below
         c = over(c, (h, m)); a = np.maximum(a, m)
