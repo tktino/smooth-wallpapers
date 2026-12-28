@@ -5751,29 +5751,29 @@
      "at": 0,
      "tall": {
       "path": "wallpapers/onyx-glow/tall-0.webp",
-      "bytes": 82856,
-      "sha256": "86b22c3f6d00f530be89f34ee55214909d45dbd745e6eb14ff90de7da2f0050c",
+      "bytes": 241704,
+      "sha256": "559043550c73cb5ba0edd825018c3a769a0aa5b0a07a70038f9d54a99d6d56fb",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/onyx-glow/wide-0.webp",
-      "bytes": 83054,
-      "sha256": "0693a29fb74d8cdcf574ebc3202cb1037cd6de6fd211a122651f2037569aa4db",
+      "bytes": 357256,
+      "sha256": "481dfd07b105dda56313c196c81c607af777fbdaea495618fe9fec90e3e4e5b2",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/onyx-glow/front-tall-0.webp",
-      "bytes": 39764,
-      "sha256": "c2960a8c940179a84a4905bb6a47ff65b683771df800e3977a7ae5fcd9d4cb56",
+      "bytes": 54964,
+      "sha256": "c5bd0d2cb887efd571b21512657655e8febce817d69f3d33e8d07379a20d890a",
       "w": 1082,
       "h": 1252
      },
      "frontWide": {
       "path": "wallpapers/onyx-glow/front-wide-0.webp",
-      "bytes": 33174,
-      "sha256": "c0eb49b9fa6988af718b82323c87f680e04e936e23a432e61b6ec639fbc8b812",
+      "bytes": 39682,
+      "sha256": "a35674f656eff89798e79471064cbf0989ba00ea52535e68ab9ce05a9a775af2",
       "w": 2200,
       "h": 737
      }
@@ -5782,29 +5782,29 @@
      "at": 1,
      "tall": {
       "path": "wallpapers/onyx-glow/tall-1.webp",
-      "bytes": 83344,
-      "sha256": "e158ecf13cc0dfbbc09fa1015a0720ce13bab9bead48fbcfb2a8cf3bcf3811af",
+      "bytes": 249850,
+      "sha256": "002937f5f0113519581821e17023db0fc27725e6b44d463db98a889313abe46c",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/onyx-glow/wide-1.webp",
-      "bytes": 85188,
-      "sha256": "1351a5b2203c610d246b1a402b8ca88fe5749c1d3832253e42a68f478e6e5563",
+      "bytes": 395998,
+      "sha256": "c6911ec891be220e75524785b80cbec37114e511c98cddf5c2a8e32ac4d6e25b",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/onyx-glow/front-tall-1.webp",
-      "bytes": 40440,
-      "sha256": "f6ab99ef153ba1e78b3a9b5632a7901c500770bef74f250640a63b595435bbfb",
+      "bytes": 55114,
+      "sha256": "68c6ebe0bc503063ba6f5088c10213ccc078e529d0d46496bbc3d12628c95be3",
       "w": 1082,
       "h": 1252
      },
      "frontWide": {
       "path": "wallpapers/onyx-glow/front-wide-1.webp",
-      "bytes": 32962,
-      "sha256": "fb970480cb54050642ee6dd32b3e38c5b7873bff695da4ea210faa2720e10202",
+      "bytes": 39890,
+      "sha256": "9a8b7f6b1123ac9166a043e713ff6fb45c23f00731dabc6bc35af7778cd79671",
       "w": 2200,
       "h": 737
      }
@@ -5813,29 +5813,29 @@
      "at": 2,
      "tall": {
       "path": "wallpapers/onyx-glow/tall-2.webp",
-      "bytes": 85394,
-      "sha256": "90a54ab662f05d9935f09202ce66911911df7c3ae1d00f35f65d56212c804e53",
+      "bytes": 243676,
+      "sha256": "981ca7fcf9f6cfdf9dbf5584046f54f35e3a9a9f307cfc3910140ef25a066628",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/onyx-glow/wide-2.webp",
-      "bytes": 84386,
-      "sha256": "90c6277f85a6e996fb72214eded2fbabcf75977eaef20a30c02e3d0b9987a731",
+      "bytes": 396064,
+      "sha256": "499380b3d77b5dcc7082fec6b1d87e470a1d4a4d5acffe9e65e226774d531b30",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/onyx-glow/front-tall-2.webp",
-      "bytes": 40214,
-      "sha256": "b02f8cf177475131d635d2fbb08a98cbe6c52928284ecec97aa13657e2e44255",
+      "bytes": 53826,
+      "sha256": "3de67e8bf9bcc8b0271f005f59f22ee208a111e1c9244732712f79e22cd3b1f3",
       "w": 1082,
       "h": 1252
      },
      "frontWide": {
       "path": "wallpapers/onyx-glow/front-wide-2.webp",
-      "bytes": 33086,
-      "sha256": "daf9a23e77d872bed8b04ef40bb0fc2157794a3b0d74563eba73299e1261dc6e",
+      "bytes": 38228,
+      "sha256": "a5005be9277ced03e32107398b312460626f5e25e5c7fa32c50a70b6c73e79d4",
       "w": 2200,
       "h": 737
      }
@@ -5844,29 +5844,29 @@
      "at": 3,
      "tall": {
       "path": "wallpapers/onyx-glow/tall-3.webp",
-      "bytes": 61910,
-      "sha256": "8929688b558db7a55755bdc830ba50eefb24e9f65382cee7b3012cc871d13c50",
+      "bytes": 215780,
+      "sha256": "b26804e4f5eefacb6172c7c144a7e4d0aec7d3f2afd3178053812de35b368dca",
       "w": 1082,
       "h": 2342
      },
      "wide": {
       "path": "wallpapers/onyx-glow/wide-3.webp",
-      "bytes": 56202,
-      "sha256": "f1fffc549a93ce26a2ef893b8be3952d23ba97e61bea73b067e3a83e2fbfb65e",
+      "bytes": 342142,
+      "sha256": "9d76f7352b4c3c435e0cf5c57a032c23a946497dba49b2c1163067d22661e188",
       "w": 2200,
       "h": 1400
      },
      "frontTall": {
       "path": "wallpapers/onyx-glow/front-tall-3.webp",
-      "bytes": 35114,
-      "sha256": "a6b6e722c0eb6f461f56b610551d673c9fe896617d922ad41ad46bec945715e4",
+      "bytes": 46838,
+      "sha256": "b64e9300dd4984aa1f3f421a49b5088adc1bff265ae381eeb414481dc52173a4",
       "w": 1082,
       "h": 1252
      },
      "frontWide": {
       "path": "wallpapers/onyx-glow/front-wide-3.webp",
-      "bytes": 26740,
-      "sha256": "d5503dc22f6a693eca86b598b08099de265bfd1c585d72e8c7d21acd54b55179",
+      "bytes": 33122,
+      "sha256": "c474c61e281d1399a526b0dec35c443a7bdf5b3032b74c245d44803d12ae36a3",
       "w": 2200,
       "h": 737
      }
@@ -5875,15 +5875,15 @@
    "files": {
     "depthTall": {
      "path": "wallpapers/onyx-glow/depth-tall.webp",
-     "bytes": 1602,
-     "sha256": "97dd92d8e01b10b16f63850aa699929f7e057325c85588a21777861ab32d120d",
+     "bytes": 1536,
+     "sha256": "37ab9ffc6a7b7a9d685deeb99235609799f5694d09fca2caec44b8a7f0d7e2c7",
      "w": 207,
      "h": 448
     },
     "depthWide": {
      "path": "wallpapers/onyx-glow/depth-wide.webp",
-     "bytes": 2934,
-     "sha256": "88bda73c31f3955434dcbc1c121ffa7075f7eee821e4125c26b29bc3db248104",
+     "bytes": 2936,
+     "sha256": "9cc287c4a172158059e3995513489162f4ef68341925b2fb9390a07f06610dd1",
      "w": 448,
      "h": 285
     }
