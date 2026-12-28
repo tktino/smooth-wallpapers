@@ -12,6 +12,7 @@ sys.path[:0] = [str(ROOT / "tools"), str(ROOT / "tools/studio3d")]
 from render import SCENE
 from interiors import HEAD, MID, ROOMS, TAIL
 from dresses import DRESSES, ICONS
+import more_rooms                                                 # the rooms after the first 25 add themselves
 
 F = np.float32
 AT = {"tall": 0.29, "wide": 0.285}
@@ -193,7 +194,7 @@ def parts(ident, to):
     from craft import band, cover, keep, lin, mix, noise, seamless
     d = DRESSES[ident]
     plates(ident, to)
-    o = {"id": ident, "name": d["name"], "kind": "room", "about": d["about"], "by": "Smooth Launcher", "license": "LicenseRef-Smooth-Wallpapers", "added": DATE, "wallpaper": ident,
+    o = {"id": ident, "name": d["name"], "kind": "room", "about": d["about"], "by": "Smooth Launcher", "license": "LicenseRef-Smooth-Wallpapers", "added": d.get("added", DATE), "wallpaper": ident,
          **({"icons": ICONS[ident]} if ident in ICONS else {}), "shape": d["shape"], "font": d["font"], "corner": d["corner"], "ready": False}      # until its previews are taken
     for part in ("day", "night"):
         l, night = d[part], part == "night"
@@ -276,7 +277,7 @@ def make(ident, spp=1024, theme=True):
             if i == 1:                                            # near is light, far is dark
                 near, last = np.percentile(far, 1), np.percentile(far, 97)
                 save_depth(np.clip((last - far) / max(last - near, 1e-3), 0, 1), to / f"depth-{name}.webp")
-    o = {"id": ident, "name": d["name"], "kind": "scene", "category": "modern-rooms", "order": list(DRESSES).index(ident) + 1, "about": d["wall"], "added": DATE,
+    o = {"id": ident, "name": d["name"], "kind": "scene", "category": "modern-rooms", "order": list(DRESSES).index(ident) + 1, "about": d["wall"], "added": d.get("added", DATE),
          "tags": d["tags"] + ["modern", "interior", "day and night"],
          "lights": [{"at": i, "tall": f"tall-{i}.webp", "wide": f"wide-{i}.webp", "frontTall": f"front-tall-{i}.webp", "frontWide": f"front-wide-{i}.webp"} for i in range(4)],
          "peak": {k: [0.5, round(v, 4)] for k, v in peak.items()}, "depthTall": "depth-tall.webp", "depthWide": "depth-wide.webp", "by": "Smooth Launcher", "license": "LicenseRef-Smooth-Wallpapers"}
