@@ -188,7 +188,8 @@ SHEETS = {"drawn": ["drawn", "drawn-night", "drawn-color", "drawn-gold"], "ename
           "little-town": ["little-town"], "watercolor": ["watercolor"],
           "white-thread": ["white-thread"],
           "tile-street": ["tile-street"],
-          "toy-shelf": ["toy-shelf"]}
+          "toy-shelf": ["toy-shelf"],
+          "pastel-shelf": ["pastel-shelf"]}
 
 
 def pictures(sets, d, again):

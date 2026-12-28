@@ -295,6 +295,42 @@
      "solid": 0.7
     }
    }
+  },
+  {
+   "id": "pastel-shelf",
+   "name": "Pastel Shelf",
+   "about": "The round things of Toy Shelf in milky pastel, soft and quiet.",
+   "tags": [
+    "round",
+    "pastel",
+    "soft",
+    "light and shadow"
+   ],
+   "colors": [
+    "#F29AA3",
+    "#F6C08F",
+    "#F3E08F",
+    "#86DDB5",
+    "#9DB8F2",
+    "#C6A2EE"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-27",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.75
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.75
+    }
+   }
   }
  ]
 }

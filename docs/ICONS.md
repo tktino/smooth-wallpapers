@@ -17,6 +17,7 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | White Thread | Patches of indigo and linen with stitches of cotton | `icons/white-thread/` |
 | Tile Street | Cobalt, yellow and green on white glaze | `icons/tile-street/` |
 | Toy Shelf | Round things in bright colors, with light and a soft shadow | `icons/toy-shelf/` |
+| Pastel Shelf | The same things in milky pastel | `icons/pastel-shelf/` |
 
 ## The 61 jobs
 
@@ -37,7 +38,7 @@ Every set has all of them: phone, messages, mail, camera, photos, maps, calendar
 
 `icons/<set>/<job>.webp` is 432 by 432 on a clear ground. The edge is in the picture and works on every wallpaper. Cut Paper brings its own tile: do not cut it again.
 
-Toy Shelf has no edge in the picture. Its `day` and `night` carry a `halo` instead: `width` in units of 108 and how `solid` it is, 0 to 1. The launcher lays it under the picture, light on a dark ground and dark on any other. The soft shadow in the picture is thinner than the thing and gets none. Without the halo many of these icons are hard to see.
+Toy Shelf and Pastel Shelf have no edge in the picture. Their `day` and `night` carry a `halo` instead: `width` in units of 108 and how `solid` it is, 0 to 1. The launcher lays it under the picture, light on a dark ground and dark on any other. The soft shadow in the picture is thinner than the thing and gets none. Without the halo many of these icons are hard to see.
 
 ## What the check asks for
 
@@ -45,7 +46,7 @@ Toy Shelf has no edge in the picture. Its `day` and `night` carry a `halo` inste
 - Every file can be read and has the right size. The list has the right bytes and SHA-256.
 - No drawing is cut off at its edge.
 - **Every icon can be seen:** at least 60 percent of its outline stands out 3 to 1 or more, on plain light, middle and dark. On a tile, the drawing is measured against its tile. `python3 tools/icons.py --numbers` says how each set does.
-- **A set with a halo is measured with it,** from four dots inside its outline to five outside. On light and on dark it needs 3 to 1 like all others. On middle gray it needs 2 to 1: even black has only 4.5 to 1 there, so an edge that stays soft cannot reach 3. In Toy Shelf the color does the rest.
+- **A set with a halo is measured with it,** from four dots inside its outline to five outside. On light and on dark it needs 3 to 1 like all others. On middle gray it needs 2 to 1: even black has only 4.5 to 1 there, so an edge that stays soft cannot reach 3. In Toy Shelf the color does the rest. Pastel Shelf is the other way around: without its halo no icon of it passes on light, with it the least on pure white is 90 percent of the outline.
 
 **Written down, not checked:** in Cut Paper the thing in the middle is also meant to stand out from the paper around it. On 16 of 61 less than 60 percent of its outline reaches 3 to 1: calm and maps 22, notes 31, calendar 38, travel 41, car 44, photos 46, music 47, gifts and weather 49, flights 54, contacts, sleep and wallet 55, flashlight 56, people 59. The shadow under each sheet helps them. All of this is measured on plain grounds, not on a busy wallpaper.
 

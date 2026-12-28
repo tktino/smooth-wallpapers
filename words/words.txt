@@ -637,6 +637,8 @@ Patches of indigo and linen, stitched in white cotton, with a cord around each.	
 Painted in cobalt and yellow on white glaze, each cut out like a tile.	In Kobalt und Gelb auf weiße Glasur gemalt, jedes ausgeschnitten wie eine Kachel.
 Toy Shelf	Spielzeugregal
 Round things in bright colors, each with real light and a soft shadow of its own.	Runde Dinge in kräftigen Farben, jedes mit echtem Licht und einem eigenen weichen Schatten.
+Pastel Shelf	Pastellregal
+The round things of Toy Shelf in milky pastel, soft and quiet.	Die runden Dinge aus dem Spielzeugregal in milchigem Pastell, sanft und leise.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1279,6 +1281,8 @@ Patches of indigo and linen, stitched in white cotton, with a cord around each.	
 Painted in cobalt and yellow on white glaze, each cut out like a tile.	Peints en cobalt et jaune sur émail blanc, chacun découpé comme un carreau.
 Toy Shelf	Étagère à jouets
 Round things in bright colors, each with real light and a soft shadow of its own.	Des objets tout ronds aux couleurs vives, chacun avec une vraie lumière et son ombre douce.
+Pastel Shelf	Étagère pastel
+The round things of Toy Shelf in milky pastel, soft and quiet.	Les objets ronds de l’étagère à jouets en pastel laiteux, tout en douceur.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -1927,6 +1931,8 @@ Patches of indigo and linen, stitched in white cotton, with a cord around each.	
 Painted in cobalt and yellow on white glaze, each cut out like a tile.	Pintados en cobalto y amarillo sobre esmalte blanco, cada uno recortado como un azulejo.
 Toy Shelf	Estante de juguetes
 Round things in bright colors, each with real light and a soft shadow of its own.	Objetos redondeados de colores vivos, cada uno con luz real y su propia sombra suave.
+Pastel Shelf	Estante pastel
+The round things of Toy Shelf in milky pastel, soft and quiet.	Los objetos redondeados del estante de juguetes en tonos pastel lechosos, suaves y serenos.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2592,6 +2598,8 @@ Patches of indigo and linen, stitched in white cotton, with a cord around each.	
 Painted in cobalt and yellow on white glaze, each cut out like a tile.	白い釉薬にコバルトと黄色で描き、タイルのように切り抜きました。
 Toy Shelf	おもちゃの棚
 Round things in bright colors, each with real light and a soft shadow of its own.	まるみのある、色あざやかなものたち。ひとつひとつに本物の光とやわらかな影があります。
+Pastel Shelf	パステルの棚
+The round things of Toy Shelf in milky pastel, soft and quiet.	「おもちゃの棚」のまるいものたちを、ミルクのようなパステルカラーで。やさしく、静かに。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3257,3 +3265,5 @@ Patches of indigo and linen, stitched in white cotton, with a cord around each.	
 Painted in cobalt and yellow on white glaze, each cut out like a tile.	흰 유약 위에 코발트색과 노란색으로 그리고, 타일처럼 하나씩 오려 냈어요.
 Toy Shelf	장난감 선반
 Round things in bright colors, each with real light and a soft shadow of its own.	둥글둥글하고 색이 선명한 물건들. 하나하나 진짜 빛과 부드러운 그림자가 있어요.
+Pastel Shelf	파스텔 선반
+The round things of Toy Shelf in milky pastel, soft and quiet.	장난감 선반의 둥근 물건들을 우윳빛 파스텔로. 부드럽고 차분해요.
