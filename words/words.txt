@@ -644,6 +644,10 @@ Green velvet, black lacquer, brass. Dinner is at nine.	Grüner Samt, schwarzer L
 A ball, a cone, a drum. Grown-ups may play too.	Eine Kugel, ein Kegel, eine Trommel. Auch Erwachsene dürfen spielen.
 Pink walls, still water, nobody else around.	Rosa Wände, stilles Wasser, und sonst niemand da.
 Honey stone with a light behind it.	Honigfarbener Stein mit einem Licht dahinter.
+Butter walls, a checkered floor, and a very good tower.	Buttergelbe Wände, ein karierter Boden und ein sehr guter Turm.
+Three painted shapes that wandered into a peach room.	Drei bemalte Formen, die sich in ein pfirsichfarbenes Zimmer verirrt haben.
+A velvet seat that thinks it is a pearl.	Ein Samtsitz, der sich für eine Perle hält.
+A mirror that melted, and liked it.	Ein Spiegel, der geschmolzen ist und es mochte.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1293,6 +1297,10 @@ Green velvet, black lacquer, brass. Dinner is at nine.	Velours vert, laque noire
 A ball, a cone, a drum. Grown-ups may play too.	Une boule, un cône, un tambour. Les grands aussi ont le droit de jouer.
 Pink walls, still water, nobody else around.	Des murs roses, une eau calme, et personne d’autre.
 Honey stone with a light behind it.	Une pierre couleur miel, avec une lumière derrière.
+Butter walls, a checkered floor, and a very good tower.	Des murs jaune beurre, un sol à damier et une très belle tour.
+Three painted shapes that wandered into a peach room.	Trois formes peintes qui se sont égarées dans une pièce couleur pêche.
+A velvet seat that thinks it is a pearl.	Un siège de velours qui se prend pour une perle.
+A mirror that melted, and liked it.	Un miroir qui a fondu, et qui a aimé ça.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -1948,6 +1956,10 @@ Green velvet, black lacquer, brass. Dinner is at nine.	Terciopelo verde, laca ne
 A ball, a cone, a drum. Grown-ups may play too.	Una bola, un cono, un tambor. Los mayores también pueden jugar.
 Pink walls, still water, nobody else around.	Paredes rosas, agua quieta y nadie más alrededor.
 Honey stone with a light behind it.	Piedra color miel, con una luz detrás.
+Butter walls, a checkered floor, and a very good tower.	Paredes de color mantequilla, un suelo de cuadros y una torre muy buena.
+Three painted shapes that wandered into a peach room.	Tres formas pintadas que se colaron en una habitación color melocotón.
+A velvet seat that thinks it is a pearl.	Un asiento de terciopelo que se cree una perla.
+A mirror that melted, and liked it.	Un espejo que se derritió, y le gustó.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2620,6 +2632,10 @@ Green velvet, black lacquer, brass. Dinner is at nine.	緑のベルベット、�
 A ball, a cone, a drum. Grown-ups may play too.	玉と、円すいと、円柱。大人も遊んでいいのです。
 Pink walls, still water, nobody else around.	ピンクの壁と静かな水。ほかには誰もいません。
 Honey stone with a light behind it.	蜂蜜色の石と、その後ろの明かり。
+Butter walls, a checkered floor, and a very good tower.	バター色の壁と、市松模様の床と、とてもよくできた塔。
+Three painted shapes that wandered into a peach room.	桃色の部屋に迷い込んだ、色を塗った三つのかたち。
+A velvet seat that thinks it is a pearl.	自分を真珠だと思っている、ベルベットの椅子。
+A mirror that melted, and liked it.	溶けてしまって、それが気に入った鏡。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3292,3 +3308,7 @@ Green velvet, black lacquer, brass. Dinner is at nine.	초록 벨벳, 검은 래
 A ball, a cone, a drum. Grown-ups may play too.	공 하나, 원뿔 하나, 원기둥 하나. 어른도 놀아도 됩니다.
 Pink walls, still water, nobody else around.	분홍 벽, 잔잔한 물, 그리고 아무도 없습니다.
 Honey stone with a light behind it.	꿀빛 돌, 그리고 그 뒤의 불빛.
+Butter walls, a checkered floor, and a very good tower.	버터색 벽, 체크무늬 바닥, 그리고 아주 잘 쌓은 탑.
+Three painted shapes that wandered into a peach room.	복숭아색 방에 흘러든, 색칠한 모양 세 개.
+A velvet seat that thinks it is a pearl.	스스로를 진주라고 여기는 벨벳 의자.
+A mirror that melted, and liked it.	녹아내렸는데, 그게 마음에 든 거울.
