@@ -105,6 +105,7 @@ Amber Glass	Bernsteinglas
 Amber glass stacked on a brass foot, with a light inside.	Bernsteinfarbenes Glas, gestapelt auf einem Fuß aus Messing, mit einem Licht darin.
 Onyx Glow	Leuchtender Onyx
 A disc of honey onyx, lit from behind.	Eine Scheibe aus honigfarbenem Onyx, von hinten beleuchtet.
+A black desk with a line of blue light under its steel edge.	Ein schwarzer Schreibtisch mit einer Linie aus blauem Licht unter der Stahlkante.
 Cloud Chair	Wolkensessel
 A large soft chair, with a round orange cushion.	Ein großer, weicher Sessel mit einem runden orangefarbenen Kissen.
 Burl and Black	Wurzelholz und Schwarz
@@ -805,6 +806,7 @@ Amber Glass	Verre ambré
 Amber glass stacked on a brass foot, with a light inside.	Du verre ambré empilé sur un pied de laiton, avec une lumière à l’intérieur.
 Onyx Glow	Onyx lumineux
 A disc of honey onyx, lit from behind.	Un disque d’onyx miel, éclairé par derrière.
+A black desk with a line of blue light under its steel edge.	Un bureau noir, avec une ligne de lumière bleue sous son bord d’acier.
 Cloud Chair	Fauteuil nuage
 A large soft chair, with a round orange cushion.	Un grand fauteuil moelleux, avec un coussin rond orange.
 Burl and Black	Loupe et noir
@@ -1513,6 +1515,7 @@ Amber Glass	Vidrio ámbar
 Amber glass stacked on a brass foot, with a light inside.	Vidrio ámbar apilado sobre un pie de latón, con una luz dentro.
 Onyx Glow	Ónix luminoso
 A disc of honey onyx, lit from behind.	Un disco de ónix color miel, iluminado por detrás.
+A black desk with a line of blue light under its steel edge.	Un escritorio negro, con una línea de luz azul bajo su canto de acero.
 Cloud Chair	Sillón nube
 A large soft chair, with a round orange cushion.	Un sillón grande y mullido, con un cojín redondo naranja.
 Burl and Black	Raíz y negro
@@ -2226,6 +2229,7 @@ Amber Glass	琥珀色のガラス
 Amber glass stacked on a brass foot, with a light inside.	真鍮の台に重ねた琥珀色のガラス。中に明かりがあります。
 Onyx Glow	光るオニキス
 A disc of honey onyx, lit from behind.	後ろから照らされた、蜂蜜色のオニキスの円盤。
+A black desk with a line of blue light under its steel edge.	黒い机。鋼の縁の下に、青い光がひとすじ。
 Cloud Chair	雲の椅子
 A large soft chair, with a round orange cushion.	大きくてやわらかな椅子と、丸いオレンジ色のクッション。
 Burl and Black	バールウッドと黒
@@ -2956,6 +2960,7 @@ Amber Glass	호박색 유리
 Amber glass stacked on a brass foot, with a light inside.	황동 받침 위에 쌓은 호박색 유리, 그 안의 불빛.
 Onyx Glow	빛나는 오닉스
 A disc of honey onyx, lit from behind.	뒤에서 비춘 꿀빛 오닉스 원판.
+A black desk with a line of blue light under its steel edge.	강철 모서리 아래로 푸른 빛 한 줄이 흐르는 검은 책상.
 Cloud Chair	구름 의자
 A large soft chair, with a round orange cushion.	크고 푹신한 의자와 둥근 주황색 쿠션.
 Burl and Black	벌우드와 검정

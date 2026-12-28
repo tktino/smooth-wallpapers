@@ -286,12 +286,12 @@ One place that follows the light, from morning to night.
 
 One color, one large shape, and light that moves through the day.
 
-| **Cobalt Room** | **Sorbet Cutouts** | **Rose Marble** | **Emerald Lounge** |
+| **Front Desk** | **Cobalt Room** | **Sorbet Cutouts** | **Rose Marble** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/cobalt-room/preview/tall.webp" width="200" alt="Cobalt Room"> | <img src="wallpapers/sorbet-cutouts/preview/tall.webp" width="200" alt="Sorbet Cutouts"> | <img src="wallpapers/rose-marble/preview/tall.webp" width="200" alt="Rose Marble"> | <img src="wallpapers/emerald-lounge/preview/tall.webp" width="200" alt="Emerald Lounge"> |
-| A room in one blue, with a large orange lamp in its doorway. | Mint, raspberry and blue, cut out large and left standing in the sun. | A kitchen of pink and marble. The red lamp is the only one who is loud. | A lounge that dresses up: velvet, brass and black. |
+| <img src="wallpapers/front-desk/preview/tall.webp" width="200" alt="Front Desk"> | <img src="wallpapers/cobalt-room/preview/tall.webp" width="200" alt="Cobalt Room"> | <img src="wallpapers/sorbet-cutouts/preview/tall.webp" width="200" alt="Sorbet Cutouts"> | <img src="wallpapers/rose-marble/preview/tall.webp" width="200" alt="Rose Marble"> |
+| A black desk with a line of blue light under its steel edge. | A room in one blue, with a large orange lamp in its doorway. | Mint, raspberry and blue, cut out large and left standing in the sun. | A kitchen of pink and marble. The red lamp is the only one who is loud. |
 
-[See all 25](gallery/modern-rooms.md)
+[See all 26](gallery/modern-rooms.md)
 
 ### Made by hand
 
