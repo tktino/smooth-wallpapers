@@ -107,14 +107,14 @@ def look_at(job):
 
 
 def picture_at(job):
-    path, name, halo = job; wrong, out = [], {}
+    path, name, halo = job; wrong, out = [], {}; own = path.parent.relative_to(ICONS).as_posix()
     try:
         with Image.open(path) as im:
             im.load(); kind, size, mode = im.format, im.size, im.mode; im = im.convert("RGBA")
     except Exception as e:
-        return path.parent.name, name, out, [f"{path.name} cannot be read: {e}"]
+        return own, name, out, [f"{path.name} cannot be read: {e}"]
     if kind != "WEBP" or size != (SIDE, SIDE) or mode != "RGBA":
-        return path.parent.name, name, out, [f"{path.name} is {kind} {size} {mode}, it has to be WebP, {SIDE} by {SIDE}, on a clear ground"]
+        return own, name, out, [f"{path.name} is {kind} {size} {mode}, it has to be WebP, {SIDE} by {SIDE}, on a clear ground"]
     if path.stat().st_size > MOST_ONE:
         wrong.append(f"{path.name} is {path.stat().st_size} bytes, {MOST_ONE} at most")
     a = np.asarray(im)[..., 3]
@@ -125,8 +125,8 @@ def picture_at(job):
         wrong.append(f"{path.name} has only {n} levels in its shadow, it needs {LEVELS}: store the transparency without loss")
     small = im.resize((192, 192), Image.LANCZOS)
     if halo:
-        return path.parent.name, name, {g: seen_soft(small, edged(small, halo, g == "dark"), rgb, SOFT_MIDDLE if g == "middle" else LEAST) for g, rgb in GROUNDS.items()}, wrong
-    return path.parent.name, name, {g: seen(*lay(small, rgb)) for g, rgb in GROUNDS.items()}, wrong
+        return own, name, {g: seen_soft(small, edged(small, halo, g == "dark"), rgb, SOFT_MIDDLE if g == "middle" else LEAST) for g, rgb in GROUNDS.items()}, wrong
+    return own, name, {g: seen(*lay(small, rgb)) for g, rgb in GROUNDS.items()}, wrong
 
 
 def check(sets, d):
@@ -152,15 +152,17 @@ def check(sets, d):
                 if need(s["look"] in d.looks, f"{w}: there is no look {s['look']}"):
                     jobs += [("look", s["look"], j) for j in JOBS if j in d.jobs]
             else:
-                files = {p.stem for p in folder.glob("*.webp")}
-                need(s["drawn"] == "all" and files == set(JOBS), f"{w}: missing {sorted(set(JOBS) - files)}, not known {sorted(files - set(JOBS))}")
-                need(sum(p.stat().st_size for p in folder.glob("*.webp")) <= MOST_SET, f"{w}: more than {MOST_SET} bytes")
-                jobs += [("picture", w, j) for j in JOBS if j in files]
+                if not need(s["drawn"] == "all" or part == "night" and s["drawn"] == "night", f"{w}: {part} is drawn all, and only the night may have pictures of its own"):
+                    continue
+                own = folder / "night" if s["drawn"] == "night" else folder; files = {p.stem for p in own.glob("*.webp")}
+                need(files == set(JOBS), f"{w}: {part}: missing {sorted(set(JOBS) - files)}, not known {sorted(files - set(JOBS))}")
+                need(sum(p.stat().st_size for p in own.glob("*.webp")) <= MOST_SET, f"{w}: more than {MOST_SET} bytes")
+                jobs += [("picture", own.relative_to(ICONS).as_posix(), j) for j in JOBS if j in files]
     need(len({o.get("id") for o in sets}) == len(sets), "two sets with one id")
     jobs = list(dict.fromkeys(jobs)); soft = {o.get("id"): o.get("day", {}).get("halo") for o in sets}
     with ProcessPoolExecutor() as pool:
         a = pool.map(look_at, [(d.o, w, j) for k, w, j in jobs if k == "look"], chunksize=8)
-        b = pool.map(picture_at, [(ICONS / w / f"{j}.webp", j, soft.get(w)) for k, w, j in jobs if k == "picture"], chunksize=8)
+        b = pool.map(picture_at, [(ICONS / w / f"{j}.webp", j, soft.get(w.split("/")[0])) for k, w, j in jobs if k == "picture"], chunksize=8)
         for w, name, out, bad in [*a, *b]:
             wrong += [f"{w}: {x}" for x in bad]
             for g, v in out.items():
@@ -170,11 +172,16 @@ def check(sets, d):
 
 
 # ---- Pictures to look at
+def files_of(s):
+    """Each job and its file: the night may have pictures of its own, in the folder night."""
+    return {j: ("night/" if s["drawn"] == "night" else "") + f"{j}.webp" for j in sorted(JOBS)}
+
+
 def icon(o, part, job, px, d):
     s = o[part]
     if "look" in s:
         return d.icon(job, s["look"], px, part == "night")
-    im = Image.open(ICONS / o["id"] / f"{job}.webp").convert("RGBA").resize((px, px), Image.LANCZOS)
+    im = Image.open(ICONS / o["id"] / files_of(s)[job]).convert("RGBA").resize((px, px), Image.LANCZOS)
     return edged(im, s["halo"], part == "night") if "halo" in s else im
 
 
@@ -196,7 +203,8 @@ SHEETS = {"drawn": ["drawn", "drawn-night", "drawn-color", "drawn-gold"], "ename
           "toy-shelf": ["toy-shelf"],
           "pastel-shelf": ["pastel-shelf"],
           "glass-shelf": ["glass-shelf"],
-          "filled-outline": ["filled-outline"], "sticker": ["sticker"], "gradient": ["gradient"], "pixel": ["pixel"]}
+          "filled-outline": ["filled-outline"], "sticker": ["sticker"], "gradient": ["gradient"], "pixel": ["pixel"],
+          "neon": ["neon"], "flat": ["flat"], "frosted-glass": ["frosted-glass"], "colored-outline": ["colored-outline"]}
 
 
 def pictures(sets, d, again):
@@ -228,9 +236,9 @@ def listed(sets):
         folder = ICONS / o["id"]; x = {k: o[k] for k in ("id", "name", "about", "tags", "by", "license", "added", "colors")}
         x["needs"] = 1; x["preview"] = {p: entry(folder / "preview" / f"{p}.webp") for p in ("day", "night")}
         drawn = "drawn" in o["day"]
-        x["files"] = {f"{j}.webp": entry(folder / f"{j}.webp") for j in sorted(JOBS)} if drawn else {}
+        x["files"] = {n: entry(folder / n) for p in ("day", "night") for n in files_of(o[p]).values()} if drawn else {}
         x["bytes"] = sum(f["bytes"] for f in x["files"].values())
-        x["day"], x["night"] = ({**o[p], "drawn": {j: f"{j}.webp" for j in sorted(JOBS)}} if "drawn" in o[p] else o[p] for p in ("day", "night"))
+        x["day"], x["night"] = ({**o[p], "drawn": files_of(o[p])} if "drawn" in o[p] else o[p] for p in ("day", "night"))
         out.append(x)
     return json.dumps({"format": FORMAT, "updated": max(o["added"] for o in sets), "icons": out}, indent=1, ensure_ascii=False) + "\n"
 

@@ -40,7 +40,8 @@ DOOD_N = dict(phone=("#E2574A", "#F09A1A"), messages=("#2F6DB8",), mail=("#F09A1
 
 # ---- Neon: bent tubes on dark glass that is cut round them. The light stays close to the tube.
 def neon(body, *tubes):
-    out = [L(d, "k", 17) for d, _ in tubes] + ([F(body, "k"), L(body, "k", 15)] if body else [])
+    out = [L(d, "e", 20) for d, _ in tubes] + ([L(body, "e", 18)] if body else [])                       # the edge of the glass, so it is seen on a dark home
+    out += [L(d, "k", 17) for d, _ in tubes] + ([F(body, "k"), L(body, "k", 15)] if body else [])
     out += [L(d, c, w, solid=q) for d, c in tubes for w, q in ((12, .16), (8.5, .30))]
     out += [L(d, c, 5) for d, c in tubes] + [L(d, "#FFFFFF", 1.700, solid=.9) for d, _ in tubes]
     return [G(out, size=.93)]
@@ -163,5 +164,5 @@ one = lambda l: {k: [v] for k, v in zip("ab", l)}
 STYLES = {
     "doodle": dict(name="Doodle", colors={"k": ["#23223F"], "w": ["#FFFDF6"]}, night={"k": ["#FFF9EA"], "w": ["#232949"]}, halo=.45, jobs={j: dict(layers=DOOD[j], colors=one(DOOD_C[j]), night=one(DOOD_N[j])) for j in JOBS}),
     "pixel": dict(name="Pixel", halo=0, draw=lambda j, px, dark: PIX[j].draw(j, px, dark)),
-    "neon": dict(name="Neon", colors={"k": ["#12122B"], "c": ["#25E4FF"], "p": ["#FF4FA8"], "y": ["#FFD23F"], "g": ["#3DF59A"], "v": ["#A583FF"], "o": ["#FF8A3D"], "r": ["#FF5263"]}, halo=0, jobs={j: dict(layers=NEON[j]) for j in JOBS}),
+    "neon": dict(name="Neon", colors={"k": ["#12122B"], "e": ["#7076C4"], "c": ["#25E4FF"], "p": ["#FF4FA8"], "y": ["#FFD23F"], "g": ["#3DF59A"], "v": ["#A583FF"], "o": ["#FF8A3D"], "r": ["#FF5263"]}, halo=0, jobs={j: dict(layers=NEON[j]) for j in JOBS}),
     "frosted-glass": dict(name="Frosted Glass", halo=.35, draw=frosted)}
