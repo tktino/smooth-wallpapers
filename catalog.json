@@ -349,6 +349,211 @@
  ],
  "wallpapers": [
   {
+   "id": "front-desk",
+   "name": "Front Desk",
+   "kind": "scene",
+   "category": "modern-rooms",
+   "about": "A black desk with a line of blue light under its steel edge.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "desk",
+    "leather",
+    "steel",
+    "black",
+    "blue",
+    "office",
+    "dark",
+    "calm",
+    "modern",
+    "interior",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#48505E",
+    "#1C1E21",
+    "#3D4047",
+    "#A4AFBA"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/front-desk/preview/thumb.webp",
+     "bytes": 2748,
+     "sha256": "ac05871e07d1a97d4d64d7eef7e64f8027d67f8d2239e007125d71ce472fc002",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/front-desk/preview/tall.webp",
+     "bytes": 17098,
+     "sha256": "6fb887b05d167b6811af2cd3a322cc851fad183fd2605f4dadc2deab4e22f9f2",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/front-desk/preview/wide.webp",
+     "bytes": 10876,
+     "sha256": "ef00bddd56d617541ac321df39bf62faa6625a7f4e9bc68407714494e45a4154",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 0,
+     "tall": {
+      "path": "wallpapers/front-desk/tall-0.webp",
+      "bytes": 211756,
+      "sha256": "f976c37530c722f554d8475457f94d50de438ff745bc56da26b8430cc08e892e",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/front-desk/wide-0.webp",
+      "bytes": 297158,
+      "sha256": "dd53a2d71b8d6e499fcabb82906e9213e668c067111161dad77c64b1086b26f2",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/front-desk/front-tall-0.webp",
+      "bytes": 74492,
+      "sha256": "1cfd8748c4ea8fcffe7250c33f7ddacfc88ffff6333462278e6955a642411e72",
+      "w": 1082,
+      "h": 1852
+     },
+     "frontWide": {
+      "path": "wallpapers/front-desk/front-wide-0.webp",
+      "bytes": 44938,
+      "sha256": "6fc7d8df2bb3ad0f7f60d8fd33c7b8b1eed668f2a6d84b828fcee7fe885807dc",
+      "w": 2200,
+      "h": 1248
+     }
+    },
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/front-desk/tall-1.webp",
+      "bytes": 214870,
+      "sha256": "b795f6ecbc42a39f50cde587afb8a442f24d90d8de80c5fb53db97774fd6b9dd",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/front-desk/wide-1.webp",
+      "bytes": 301418,
+      "sha256": "70fbad176916535c9e2f16239ad5411804d66217afad8791223a1ef5a99e5ccd",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/front-desk/front-tall-1.webp",
+      "bytes": 73328,
+      "sha256": "01c07bbc96b79ef29eb5614549749ae34f37e2838b38225ff202b68681d569c8",
+      "w": 1082,
+      "h": 1852
+     },
+     "frontWide": {
+      "path": "wallpapers/front-desk/front-wide-1.webp",
+      "bytes": 42932,
+      "sha256": "5c7504a3e5f9a9ac432acf6cf092880e60a5875fe0af4530aa001265fb2a61ee",
+      "w": 2200,
+      "h": 1248
+     }
+    },
+    {
+     "at": 2,
+     "tall": {
+      "path": "wallpapers/front-desk/tall-2.webp",
+      "bytes": 216962,
+      "sha256": "45f18132462520f8260f4ed8cec37f0a8d1c9c53828c595b4f3edb0bcba06480",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/front-desk/wide-2.webp",
+      "bytes": 392980,
+      "sha256": "3c1fc016ecb44a14b61f76429cae036925b1c5c0a5ec9c7533133668c97054c4",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/front-desk/front-tall-2.webp",
+      "bytes": 72296,
+      "sha256": "dcb41e5c742d9a05ac38d8b1dd26f51a9b0b8caf532e649e151cb9fba6a1ea75",
+      "w": 1082,
+      "h": 1852
+     },
+     "frontWide": {
+      "path": "wallpapers/front-desk/front-wide-2.webp",
+      "bytes": 45732,
+      "sha256": "91a3b8e31fcdadda31616d5fcb886bf03b7f13fb1830bb3200c48fb3544eefa5",
+      "w": 2200,
+      "h": 1248
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/front-desk/tall-3.webp",
+      "bytes": 226950,
+      "sha256": "83baaf2272004ac0211de43a116adf10bb1b8300386c56503029b238b453547b",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/front-desk/wide-3.webp",
+      "bytes": 383168,
+      "sha256": "08d00bb1eeb9eb564f37b49ae493e6b5f62f0a1a8a93d77f1466482f12962772",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/front-desk/front-tall-3.webp",
+      "bytes": 47930,
+      "sha256": "77a3b950b6a1619a77cdd0e7ad2b3f1a711fa4209128e889ed883ec38cda7358",
+      "w": 1082,
+      "h": 1852
+     },
+     "frontWide": {
+      "path": "wallpapers/front-desk/front-wide-3.webp",
+      "bytes": 42474,
+      "sha256": "3182db7c2436211ab6e2b2d4bd5a16744a2e7449a7107c7b8d39af6aa10a4cf3",
+      "w": 2200,
+      "h": 1248
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/front-desk/depth-tall.webp",
+     "bytes": 1754,
+     "sha256": "8abd22977a1aebb01c5e47686412dda6ba5af3bcd1588817e7071069dbf8408c",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/front-desk/depth-wide.webp",
+     "bytes": 2192,
+     "sha256": "9ca86aa0ad74a135aa83e98aa6b142ca008132daf8cb66780dc50422df33a85c",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.541
+    ],
+    "wide": [
+     0.5,
+     0.6414
+    ]
+   }
+  },
+  {
    "id": "golden-fan",
    "name": "Golden Fan",
    "kind": "scene",
