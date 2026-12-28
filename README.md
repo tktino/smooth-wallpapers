@@ -297,12 +297,12 @@ One color, one large shape, and light that moves through the day.
 
 One place, one craft, and the light it was made for.
 
-| **Blocks and Thread** | **Blue Cup** | **Curled Garden** | **First Lesson** |
+| **Behind the Dial** | **Blocks and Thread** | **Blue Cup** | **Curled Garden** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/blocks-and-thread/preview/tall.webp" width="200" alt="Blocks and Thread"> | <img src="wallpapers/blue-cup/preview/tall.webp" width="200" alt="Blue Cup"> | <img src="wallpapers/curled-garden/preview/tall.webp" width="200" alt="Curled Garden"> | <img src="wallpapers/first-lesson/preview/tall.webp" width="200" alt="First Lesson"> |
-| Painted wooden blocks stand like a small town, with one thread laid and sewn around them. | A white cup from near with three strokes of blue, in the shade of a blue room. | A garden of rolled paper on dark plum card, with a round flower below the clock. | A green board with the sun and its planets in five chalks, half of it wiped away. |
+| <img src="wallpapers/behind-the-dial/preview/tall.webp" width="200" alt="Behind the Dial"> | <img src="wallpapers/blocks-and-thread/preview/tall.webp" width="200" alt="Blocks and Thread"> | <img src="wallpapers/blue-cup/preview/tall.webp" width="200" alt="Blue Cup"> | <img src="wallpapers/curled-garden/preview/tall.webp" width="200" alt="Curled Garden"> |
+| The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow. | Painted wooden blocks stand like a small town, with one thread laid and sewn around them. | A white cup from near with three strokes of blue, in the shade of a blue room. | A garden of rolled paper on dark plum card, with a round flower below the clock. |
 
-[See all 24](gallery/made-by-hand.md)
+[See all 25](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Sixty-five sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Sixty-six sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -618,6 +618,10 @@ Sixty-five sets, 61 icons in each. Every app is a thing of its own, not a sign o
 **Pressed Flowers**: laid from dried leaves, petals, seeds and twigs, as on a page of an old plant book.
 
 <img src="docs/icons/pressed-flowers.webp" width="760" alt="61 icons laid from pressed leaves and flowers">
+
+**Cogs and Springs**: every app is a small machine of brass and steel, and most of them would really run.
+
+<img src="docs/icons/cogs-and-springs.webp" width="760" alt="61 icons built as small machines of brass and steel">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

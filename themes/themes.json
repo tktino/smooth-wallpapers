@@ -21,7 +21,8 @@
     "icing",
     "first-lesson",
     "let-go",
-    "plant-press"
+    "plant-press",
+    "behind-the-dial"
    ]
   },
   {
@@ -109,7 +110,8 @@
     "curled-garden",
     "kidney-table",
     "first-lesson",
-    "plant-press"
+    "plant-press",
+    "behind-the-dial"
    ]
   },
   {
@@ -5949,6 +5951,180 @@
      "slice": 120,
      "corner": 72,
      "inset": 21
+    }
+   }
+  },
+  {
+   "id": "behind-the-dial",
+   "name": "Behind the Dial",
+   "kind": "scene",
+   "about": "It has never been late. You have.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "behind-the-dial",
+   "icons": "cogs-and-springs",
+   "shape": "Circle",
+   "font": "Lora",
+   "corner": 25,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/behind-the-dial/preview/day.webp",
+     "bytes": 81072,
+     "sha256": "33c0de28142cbbdc87d9e2b1d1588801a6152d2af67130396cbdd40e4db5f12e",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/behind-the-dial/preview/night.webp",
+     "bytes": 70908,
+     "sha256": "44cd3432c64d14a68205ac3658f148ddc11d74cd5b670a4d956fc5b5888c7672",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/behind-the-dial/day/border.webp",
+     "bytes": 18728,
+     "sha256": "c1bc68f741eb6325c379d1008bfe762a369ea4c6e4a4b9354ffc5fc070b6c0f4",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/behind-the-dial/day/dock.webp",
+     "bytes": 25954,
+     "sha256": "c864b4948b2e09a41d4c111c54f4629f22a711d7a580e1b5f7f8eb366c55d82a",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/behind-the-dial/day/plate-0.webp",
+     "bytes": 1260,
+     "sha256": "7362ca24ab0bff720d296c20f19ecf79e93706e05a06cf5c100bef757b48c5d9",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/behind-the-dial/day/plate-1.webp",
+     "bytes": 1396,
+     "sha256": "e488082dfc4317a87888dd3ebbc7838f77db092ee9aa70063bf0073ced4b718f",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/behind-the-dial/day/plate-2.webp",
+     "bytes": 1454,
+     "sha256": "1a0921c0e01c159779aa77e7f089b2309c4c08b76b2a490faf394959cff8c99b",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/behind-the-dial/day/tile.webp",
+     "bytes": 44,
+     "sha256": "89b04a7cf77ac6f6e2510a53fd7eb5229f2ccd6db461723cc8e7044574d2ca28",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/behind-the-dial/night/border.webp",
+     "bytes": 17106,
+     "sha256": "b05d6d313975d479069e8a1f56fb08654aa396cb4fa189c5a7920254fa59ad7c",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/behind-the-dial/night/dock.webp",
+     "bytes": 23858,
+     "sha256": "392517314a5fe8606acbab137d77ca4b8be765296abeaf0cc1267cc46056fb5b",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/behind-the-dial/night/plate-0.webp",
+     "bytes": 650,
+     "sha256": "b4bb3b63f681185a24f7f6314c16fbb2dc831ebf66adeab324b32dbc7d8c5fd0",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/behind-the-dial/night/plate-1.webp",
+     "bytes": 708,
+     "sha256": "d6c5cfa1c29f9cd025277eba846a2a8487ad4f8e2bf243ec276cb4942ecb3ea2",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/behind-the-dial/night/plate-2.webp",
+     "bytes": 696,
+     "sha256": "9e7a2f35c361a21629596e10933d9136fe2f9545928edec1fdcee5176f10d68e",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/behind-the-dial/night/tile.webp",
+     "bytes": 44,
+     "sha256": "68550ad3f832ab6b19f911a1cdc4a3417662f6e8fc589301abaf7328ed74857b",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 91898,
+   "day": {
+    "ink": "#33261A",
+    "panel": "#F6EFE0",
+    "accent": "#9E2A22",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#33261A",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 75,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F1E6CF",
+    "panel": "#211C17",
+    "accent": "#E9B95A",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F1E6CF",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 75,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
     }
    }
   },

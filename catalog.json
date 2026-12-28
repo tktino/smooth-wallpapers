@@ -554,6 +554,147 @@
    }
   },
   {
+   "id": "behind-the-dial",
+   "name": "Behind the Dial",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "clockwork",
+    "gears",
+    "clock",
+    "brass",
+    "mechanical",
+    "vintage",
+    "steampunk",
+    "dark",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#2A2217",
+    "#5D4B35",
+    "#4D3E2C",
+    "#C2A47A"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/behind-the-dial/preview/thumb.webp",
+     "bytes": 8566,
+     "sha256": "ef329c89651ca1663c66a907c8e2bab9d64961a1e25d10829f8c80315f28f049",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/behind-the-dial/preview/tall.webp",
+     "bytes": 35408,
+     "sha256": "8f6a11bd956f730a1362c1de2e5922a64b7559421041ba31b80d4a9fbadaf222",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/behind-the-dial/preview/wide.webp",
+     "bytes": 37512,
+     "sha256": "39e7dbd3e18ff2144e60bf00719fdb7e2cc267dae0a01e23cddd861f62e39bcd",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/behind-the-dial/tall-1.webp",
+      "bytes": 181128,
+      "sha256": "ffa1ef47e3a9891a69bf4d6ce15b8018fadcb2d359344b4eecb1ed9e3aaabbb5",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/behind-the-dial/wide-1.webp",
+      "bytes": 243390,
+      "sha256": "a4dd32ead349b7d832ae5788967cf71298e4acefc39aa32c81d3b334324bc56a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/behind-the-dial/front-tall-1.webp",
+      "bytes": 143844,
+      "sha256": "737680224082873b3a2babfbf5b21b75d861fe9b333c338e0e55a4cc7f7557fa",
+      "w": 1082,
+      "h": 1219
+     },
+     "frontWide": {
+      "path": "wallpapers/behind-the-dial/front-wide-1.webp",
+      "bytes": 69110,
+      "sha256": "4334c1011a3f69a4813d7282b22fd795cf3923fa940653129c7206d97ae1ce61",
+      "w": 2200,
+      "h": 742
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/behind-the-dial/tall-3.webp",
+      "bytes": 126528,
+      "sha256": "d23edbf5aa1f316969ed80a805e60d71d22f0bb5f5808bb72db7f355a92ce57d",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/behind-the-dial/wide-3.webp",
+      "bytes": 173226,
+      "sha256": "d9ca874eaf9af313048e765a3aab2e504fc15bc8ef6f744a7696881a50530671",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/behind-the-dial/front-tall-3.webp",
+      "bytes": 126910,
+      "sha256": "3768d2be82187101f6045137fca03f5e777729d7fcdc3899a1c50ee3a8ad4496",
+      "w": 1082,
+      "h": 1219
+     },
+     "frontWide": {
+      "path": "wallpapers/behind-the-dial/front-wide-3.webp",
+      "bytes": 60134,
+      "sha256": "c3b4947edc080fc19d6b6f9c6fcd93497c7e1e9d974f5bb524ad4149874553a0",
+      "w": 2200,
+      "h": 742
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/behind-the-dial/depth-tall.webp",
+     "bytes": 9248,
+     "sha256": "a93f03a10909ba7a18d823eeea8263b6183232e3f78ab6ed420be7922936d3ed",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/behind-the-dial/depth-wide.webp",
+     "bytes": 12060,
+     "sha256": "b10bebf04c337371322d2a8e289b6c2041a37fbdeaba62b2f5c60a9939bc590c",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2703
+    ],
+    "wide": [
+     0.5,
+     0.2803
+    ]
+   }
+  },
+  {
    "id": "blocks-and-thread",
    "name": "Blocks and Thread",
    "kind": "scene",

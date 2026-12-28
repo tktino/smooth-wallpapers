@@ -296,6 +296,13 @@ def vine(s, night, dock):
     z = (v + 8.2) % 24; z = np.where(z > 12, z - 24, z); r = np.hypot(z, w + 1.9); s.lay(np.clip(rgb("#C22A22") * dim, 0, 1), soft((.95 - r) * 3)); s.lay("#FFE2D2", soft((.26 - np.hypot(z + .3, w + 2.2)) * 3) * .85); s.line("#8A6E3E" if not night else "#7F8F6A", .1, .4, .55)
 
 
+def ring(s, night, dock):
+    """The ring wheel of a clock, seen from inside: brushed brass with teeth that point inward, an engraved line and blue screws."""
+    v = around(s, 24, 6.0); z = np.abs(v % 4 - 2); far = 5.0 + 2.9 * np.clip((1.42 - z) / .62, 0, 1); r = np.random.default_rng(11).random((N, N)); r[:, 120:192] = r[:, 48:120]; r[120:192] = r[48:120]; brush = np.where(np.abs(s.up) > np.abs(s.left), r.mean(1, keepdims=True) * 0 + r[:, :1], r[:1, :]); a, b = (rgb("#E3B95C"), rgb("#9A6A20")) if not night else (rgb("#A8823A"), rgb("#5E4014"))
+    s.lay("#120C04", soft((far + 1.2 - s.e) * 1.3) * .38); m = soft((far - s.e) * 3); k = np.clip(.5 - .42 * (s.up + s.left) / 1.4 * np.clip(1.4 - s.e, 0, 1) + .10 * (s.e / 5) + .16 * (brush - .5), 0, 1)[..., None]; s.lay(np.clip(a * (1 - k) + b * k, 0, 1), m); s.lay("#FFF0C0", soft((.24 - np.abs(s.e - .35)) * 3) * np.clip(s.up + .4, 0, 1) * .8); s.lay("#5A3A0C", soft((.32 - np.abs(far - s.e - .1)) * 3) * .75); s.lay("#5A3A0C", soft((.16 - np.abs(s.e - 4.55)) * 3) * .7); s.lay("#FFE9B0", soft((.14 - np.abs(s.e - 4.85)) * 3) * .5)
+    u = v % 24 - 12; q = np.hypot(u, s.e - 2.55); s.lay("#4A300A", soft((1.72 - q) * 3) * .8); s.lay("#2E52B0" if not night else "#24408C", soft((1.42 - q) * 3)); s.lay("#A9C2FF", soft((1.35 - q) * 3) * np.clip(-(u + s.e - 2.55) / 2.6, 0, 1) * .85); s.lay("#0C1638", soft((.24 - np.abs(u * .8 - (s.e - 2.55) * .6)) * 4) * soft((1.25 - q) * 3))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -334,6 +341,7 @@ OF = {
     "first-lesson": ("five-chalks", slate, 0, 16, 24, "Nunito", "Soft", "First Lesson", "The bell rang, and nobody wanted to go.", ("#FBF8EC", "#2A5545", "#FFD75A"), ("#EEF1E6", "#15251F", "#F5C94E")),
     "let-go": ("foil-balloons", blown, 0, 26, 24, "Nunito", "Circle", "Let Go", "The best part of the party was after it.", ("#2A1E4A", "#FBF2F6", "#B3213F"), ("#F6EDF8", "#1A1838", "#FF9DB0")),
     "plant-press": ("pressed-flowers", vine, 0, 25, 24, "Lora", "Leaf", "Plant Press", "Last summer, kept between two pages.", ("#2B3A26", "#F7F0DC", "#A83222"), ("#F0E9D3", "#1A2A21", "#EDB95A")),
+    "behind-the-dial": ("cogs-and-springs", ring, 0, 25, 24, "Lora", "Circle", "Behind the Dial", "It has never been late. You have.", ("#33261A", "#F6EFE0", "#9E2A22"), ("#F1E6CF", "#211C17", "#E9B95A")),
 }
 
 
