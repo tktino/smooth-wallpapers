@@ -653,6 +653,10 @@ A velvet seat that thinks it is a pearl.	Ein Samtsitz, der sich für eine Perle 
 A mirror that melted, and liked it.	Ein Spiegel, der geschmolzen ist und es mochte.
 A sunset, kept in cubes.	Ein Sonnenuntergang, in Würfeln aufbewahrt.
 Heavy curtains, low light, first row.	Schwere Vorhänge, gedämpftes Licht, erste Reihe.
+Wood with a wild grain, and black that keeps it in line.	Holz mit wilder Maserung, und Schwarz, das es in der Reihe hält.
+Red over red, polished until it answers.	Rot auf Rot, poliert, bis es antwortet.
+A curtain that starts as air and ends as ink.	Ein Vorhang, der als Luft beginnt und als Tinte endet.
+Walls the color of late afternoon, and a way up.	Wände in der Farbe des späten Nachmittags, und ein Weg nach oben.
 Filled Outline	Gefüllte Kontur
 Bright things with a thick dark line, like in a comic.	Bunte Dinge mit dicker, dunkler Linie, wie im Comic.
 Sticker	Aufkleber
@@ -1363,6 +1367,10 @@ A velvet seat that thinks it is a pearl.	Un siège de velours qui se prend pour 
 A mirror that melted, and liked it.	Un miroir qui a fondu, et qui a aimé ça.
 A sunset, kept in cubes.	Un coucher de soleil, gardé en cubes.
 Heavy curtains, low light, first row.	Lourds rideaux, lumière tamisée, premier rang.
+Wood with a wild grain, and black that keeps it in line.	Un bois au veinage sauvage, et du noir pour le tenir.
+Red over red, polished until it answers.	Rouge sur rouge, poli jusqu’à ce qu’il réponde.
+A curtain that starts as air and ends as ink.	Un rideau qui commence en air et finit en encre.
+Walls the color of late afternoon, and a way up.	Des murs couleur de fin d’après-midi, et un chemin vers le haut.
 Filled Outline	Contour rempli
 Bright things with a thick dark line, like in a comic.	Des objets vifs au trait épais et sombre, comme dans une BD.
 Sticker	Autocollants
@@ -2080,6 +2088,10 @@ A velvet seat that thinks it is a pearl.	Un asiento de terciopelo que se cree un
 A mirror that melted, and liked it.	Un espejo que se derritió, y le gustó.
 A sunset, kept in cubes.	Una puesta de sol, guardada en cubos.
 Heavy curtains, low light, first row.	Cortinas pesadas, luz tenue, primera fila.
+Wood with a wild grain, and black that keeps it in line.	Madera de veta salvaje, y un negro que la mantiene a raya.
+Red over red, polished until it answers.	Rojo sobre rojo, pulido hasta que responde.
+A curtain that starts as air and ends as ink.	Una cortina que empieza como aire y termina como tinta.
+Walls the color of late afternoon, and a way up.	Paredes del color de la última tarde, y un camino hacia arriba.
 Filled Outline	Contorno relleno
 Bright things with a thick dark line, like in a comic.	Objetos vivos con un trazo grueso y oscuro, como en un cómic.
 Sticker	Pegatinas
@@ -2815,6 +2827,10 @@ A velvet seat that thinks it is a pearl.	自分を真珠だと思っている、
 A mirror that melted, and liked it.	溶けてしまって、それが気に入った鏡。
 A sunset, kept in cubes.	四角いガラスにしまった夕焼け。
 Heavy curtains, low light, first row.	重いカーテン、落とした明かり、最前列。
+Wood with a wild grain, and black that keeps it in line.	奔放な木目と、それを引き締める黒。
+Red over red, polished until it answers.	赤に赤を重ね、応えるまで磨きました。
+A curtain that starts as air and ends as ink.	空気のように始まり、インクのように終わるカーテン。
+Walls the color of late afternoon, and a way up.	夕方近くの色をした壁と、上へ続く道。
 Filled Outline	ふちどりカラー
 Bright things with a thick dark line, like in a comic.	太く濃い線でふちどった、まんがのような明るい色のものたち。
 Sticker	ステッカー
@@ -3550,6 +3566,10 @@ A velvet seat that thinks it is a pearl.	스스로를 진주라고 여기는 벨
 A mirror that melted, and liked it.	녹아내렸는데, 그게 마음에 든 거울.
 A sunset, kept in cubes.	네모난 유리 속에 담아 둔 노을.
 Heavy curtains, low light, first row.	묵직한 커튼, 낮춘 조명, 맨 앞줄.
+Wood with a wild grain, and black that keeps it in line.	거침없는 나뭇결, 그리고 그것을 잡아 주는 검정.
+Red over red, polished until it answers.	빨강 위에 빨강, 대답할 때까지 닦았습니다.
+A curtain that starts as air and ends as ink.	공기로 시작해 잉크로 끝나는 커튼.
+Walls the color of late afternoon, and a way up.	늦은 오후 빛깔의 벽, 그리고 위로 가는 길.
 Filled Outline	채운 윤곽선
 Bright things with a thick dark line, like in a comic.	만화처럼 굵고 진한 선을 두른 알록달록한 물건들.
 Sticker	스티커

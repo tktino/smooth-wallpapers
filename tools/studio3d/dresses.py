@@ -101,4 +101,5 @@ dress("mint-terrazzo", "Mint Terrazzo", "Chips of everything, polished flat.", "
 ICONS = {"cobalt-room": "drawn-color", "quiet-arches": "drawn-gold", "lilac-squiggle": "drawn", "olive-linen": "enamel", "rose-marble": "enamel", "emerald-lounge": "drawn-gold",
          "stripe-pop": "little-town", "pool-house": "watercolor", "onyx-glow": "drawn-night",
          "butter-check": "toy-shelf", "sorbet-cutouts": "toy-shelf", "shell-room": "pastel-shelf", "liquid-chrome": "pastel-shelf",
-         "plum-theater": "glass-shelf"}
+         "plum-theater": "glass-shelf",
+         "burl-and-black": "gold-and-black", "oxblood": "soft-glow", "ombre-drape": "blue-studio", "sunset-steps": "building-blocks"}
