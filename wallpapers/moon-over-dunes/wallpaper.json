@@ -1,0 +1,44 @@
+{
+  "id": "moon-over-dunes",
+  "name": "Moon over Dunes",
+  "kind": "scene",
+  "about": "A lit moon of glass over quiet dunes.",
+  "added": "2026-12-28",
+  "tags": [
+    "glass",
+    "moon",
+    "dunes",
+    "desert",
+    "night",
+    "sand",
+    "blue",
+    "violet",
+    "day and night"
+  ],
+  "lights": [
+    {
+      "at": 0,
+      "tall": "tall-0.webp",
+      "wide": "wide-0.webp"
+    },
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp"
+    },
+    {
+      "at": 2,
+      "tall": "tall-2.webp",
+      "wide": "wide-2.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp"
+    }
+  ],
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

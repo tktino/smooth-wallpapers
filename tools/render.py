@@ -52,6 +52,50 @@ def grain(a, much=0.012, seed=1):
     return a + np.random.RandomState(seed).normal(0, much, a.shape[:2])[..., None]
 
 
+def fine(a, much=2.0, seed=3):
+    """A very fine two-tone grain over the smooth places of a finished picture, a level or two of 255. Without it WebP packs a soft sky into flat blocks of 8 by 8, and a good dark screen shows them as stripes."""
+    def mean(x, r=6):
+        for _ in range(2):
+            c = np.cumsum(np.pad(x, ((r + 1, r), (0, 0)), mode="edge"), 0, dtype=float)
+            x = ((c[2 * r + 1:] - c[:-2 * r - 1]) / (2 * r + 1)).T
+        return x
+    a = np.clip(np.asarray(a, np.float32), 0, 1)
+    g = a @ np.array([.2126, .7152, .0722], np.float32)
+    rough = np.sqrt(np.maximum(mean(g * g) - mean(g) ** 2, 0)) * 255
+    n = np.random.RandomState(seed).normal(size=g.shape)
+    n = np.sign(n - .2 * (np.roll(n, 1, 0) + np.roll(n, -1, 0) + np.roll(n, 1, 1) + np.roll(n, -1, 1)))
+    return (a + (n * np.clip((6 - rough) / 4, 0, 1) * much / 255)[..., None]).astype(np.float32)
+
+
+def pack(a, path, most):
+    """Saves with fine grain and the best quality that stays under most kB. Where the packing still shows in the sky, other strengths of grain are tried and the calmest is kept."""
+    path, best = pathlib.Path(path), None
+    for much in (2.0, 1.85, 2.2, 1.7):
+        im = image(fine(a, much))
+        for q in range(97, 79, -1):
+            im.save(path, "WEBP", quality=q, method=6)
+            if path.stat().st_size <= most * 1000:
+                break
+        trace = blocks(Image.open(path))
+        if best is None or trace < best[0]:
+            best = trace, q, path.read_bytes()
+        if trace < 1.4:
+            break
+    path.write_bytes(best[2])
+    return best[1]
+
+
+def blocks(im):
+    """How much larger the jumps at every eighth column and row of the sky are than all others: 1 is no trace of packing, 3 and more shows."""
+    t = np.asarray(im.convert("RGB"), float)[: im.height // 4, :, 1]
+    out = []
+    for x in (t, t.T):
+        d = np.abs(np.diff(x, axis=1)).mean(0)
+        i = np.arange(1, len(d) + 1) % 8 == 0
+        out.append(float(d[i].mean() / max(d[~i].mean(), 1e-6)))
+    return max(out)
+
+
 def soft(a, r):
     return np.asarray(image(a).filter(ImageFilter.GaussianBlur(r)), np.float32) / 255
 
