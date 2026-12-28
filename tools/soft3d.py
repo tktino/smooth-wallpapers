@@ -1,11 +1,12 @@
 """Icons as small real things, followed by light: tools/studio3d/objects.py says what they are.
 
-  python3 tools/soft3d.py [--fast] [--world=pastel|night] [name...]     writes icons-3d/large/<name>.webp and <name>-shadow.webp, and both in one, 432 by 432, icons-3d/<name>.webp; without names, or with --sheet, also icons-3d/sheet.webp"""
+  python3 tools/soft3d.py [--fast] [--world=pastel|night|real|clay] [name...]     writes icons-3d/large/<name>.webp and <name>-shadow.webp, and both in one, 432 by 432, icons-3d/<name>.webp; without names, or with --sheet, also icons-3d/sheet.webp"""
 import json, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 import studio
 from dress import font, FONTS
+import crafted
 import glass
 from objects import HEAD, MID, OBJECTS, TAIL, look_of
 F, ROOT = np.float32, studio.ROOT
@@ -39,12 +40,15 @@ def numbers(size, at, shadow):
 def shoot(name, jobs):
     to = studio.KEEP / "things"
     to.mkdir(parents=True, exist_ok=True)
-    shape, look = OBJECTS[name]
+    shape, look = crafted.WORLDS[WORLD][1][name] if WORLD in crafted.WORLDS else OBJECTS[name]
     bare = name
     name += "-" + WORLD if WORLD else ""
     jobs_ = [numbers(size, at, sh) for n, spp, size, at, sh in jobs]
     text = (ROOT / "tools/studio3d/studio.metal").read_text()
-    if WORLD == "night" and bare in glass.GLASS:
+    if WORLD in crafted.WORLDS:                                    # shapes of their own, and what they are made of
+        a, b = HEAD.split("static float2 map(", 1)
+        text = text.replace("//ROOM", a + crafted.WORLDS[WORLD][0] + "static float2 map(" + b + shape + MID + look + TAIL)
+    elif WORLD == "night" and bare in glass.GLASS:
         shape, *g = glass.GLASS[bare]
         a, b = HEAD.split("static float2 map(", 1)
         text = glass.program(text).replace("//ROOM", a + glass.HEAD + "static float2 map(" + b + shape + MID + glass.look_of(*g) + TAIL)
@@ -179,10 +183,10 @@ if __name__ == "__main__":
         if a.startswith("--world="):
             world(a[8:])
     fast = "--fast" in sys.argv
-    for n in names or ([] if "--sheet" in sys.argv else OBJECTS):
+    for n in names or ([] if "--sheet" in sys.argv else crafted.WORLDS[WORLD][1] if WORLD in crafted.WORLDS else OBJECTS):
         make(n, *((512, 128) if fast else (1024, 1024)))
         print(n, flush=True)
-    if not names:
+    if not names and WORLD not in crafted.WORLDS:
         for k in range(len(STEPS)):
             sheet(k)
         for n in OBJECTS:
