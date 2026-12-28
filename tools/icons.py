@@ -213,7 +213,7 @@ SHEETS = {"drawn": ["drawn", "drawn-night", "drawn-color", "drawn-gold"], "ename
           "pastel-shelf": ["pastel-shelf"],
           "glass-shelf": ["glass-shelf"],
           "filled-outline": ["filled-outline"], "sticker": ["sticker"], "gradient": ["gradient"],
-          "neon": ["neon"], "flat": ["flat"], "frosted-glass": ["frosted-glass"], "pixel": ["pixel"]}
+          "neon": ["neon"], "flat": ["flat"], "frosted-glass": ["frosted-glass"], "pixel": ["pixel"], "amber": ["amber"]}
 
 
 def pictures(sets, d, again):

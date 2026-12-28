@@ -604,6 +604,41 @@
    "night": {
     "drawn": "all"
    }
+  },
+  {
+   "id": "amber",
+   "name": "Amber",
+   "about": "Things of amber glass, from honey to cognac.",
+   "tags": [
+    "amber",
+    "glass",
+    "warm",
+    "3d"
+   ],
+   "colors": [
+    "#FFD777",
+    "#F0951E",
+    "#C9531D",
+    "#7A230C",
+    "#FFF1D8"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.75
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.75
+    }
+   }
   }
  ]
 }

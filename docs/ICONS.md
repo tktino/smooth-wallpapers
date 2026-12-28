@@ -26,6 +26,7 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | Flat | Plain color, folded once down the middle | `icons/flat/` |
 | Frosted Glass | A frosted pane, something bright behind it | `icons/frosted-glass/` |
 | Pixel | 27 by 27 dots, with a dark line and a light one | `icons/pixel/` |
+| Amber | The things of Glass Shelf in amber, for the theme Amber Glass (`tools/styles/ambers.py`) | `icons/amber/` |
 
 ## The 61 jobs
 
