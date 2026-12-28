@@ -1,0 +1,45 @@
+{
+  "id": "icing",
+  "name": "Icing",
+  "kind": "scene",
+  "category": "made-by-hand",
+  "about": "One cookie as large as the screen: dark chocolate icing, a piped flower and a few sugar pearls.",
+  "added": "2026-12-28",
+  "tags": [
+    "cookie",
+    "icing",
+    "chocolate",
+    "flower",
+    "day and night"
+  ],
+  "lights": [
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp",
+      "frontTall": "front-tall-1.webp",
+      "frontWide": "front-wide-1.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp",
+      "frontTall": "front-tall-3.webp",
+      "frontWide": "front-wide-3.webp"
+    }
+  ],
+  "peak": {
+    "tall": [
+      0.5,
+      0.2744
+    ],
+    "wide": [
+      0.5,
+      0.2722
+    ]
+  },
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}
