@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Thirty-one sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Thirty-two sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -482,6 +482,10 @@ Thirty-one sets, 61 icons in each. Every app is a thing of its own, not a sign o
 **Soft Glow**: small painted things with round edges, warm light shining through where they are thin.
 
 <img src="docs/icons/soft-glow.webp" width="760" alt="61 small painted things with round, glowing edges">
+
+**Blue Studio**: glossy white and blue things, with a little black and one bright accent.
+
+<img src="docs/icons/blue-studio.webp" width="760" alt="61 glossy white and blue things">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 
