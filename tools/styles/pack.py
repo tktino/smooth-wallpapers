@@ -5,11 +5,14 @@ from look import *
 from icons import JOBS as ALL
 
 NIGHT_TOO = ("colored-outline", "linocut", "folded")                               # these have other colors at night
+FINE = ("stained-glass", "big-and-clear", "woodblock", "gold-and-black")            # long straight edges: without their faintest fringe, so that they are crisp and no check takes it for a shadow
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "icons"
 
 
 def save(a):
     k, j, dark = a; s = styles()[k]; im = icon({**s, "halo": 0}, j, 432, dark)     # the halo is laid by the launcher, a rim is in the picture
+    if k in FINE:
+        im.putalpha(im.getchannel("A").point([min(255, max(0, round((v - 40) * 255 / 175))) for v in range(256)]))
     p = ROOT / k / ("night" if dark else "") / f"{j}.webp"; p.parent.mkdir(parents=True, exist_ok=True)
     im.save(p, "WEBP", lossless=k == "pixel", quality=100 if k == "pixel" else 90, alpha_quality=100, method=6, exact=False); return p.stat().st_size
 

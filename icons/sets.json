@@ -815,6 +815,138 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "stained-glass",
+   "name": "Stained Glass",
+   "about": "Panes of colored glass held by lead, with the light behind them.",
+   "tags": [
+    "glass",
+    "lead",
+    "light",
+    "colorful"
+   ],
+   "colors": [
+    "#D8453E",
+    "#F2B632",
+    "#2F9E5B",
+    "#2F74C9",
+    "#7A4FB0",
+    "#2A2C33"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "big-and-clear",
+   "name": "Big and Clear",
+   "about": "Three large shapes at most, strong color and a thick edge. Easy to see.",
+   "tags": [
+    "easy to see",
+    "large",
+    "high contrast",
+    "simple"
+   ],
+   "colors": [
+    "#0B0D12",
+    "#FFFFFF",
+    "#FFC400",
+    "#0A5BD8",
+    "#D62828"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
+  },
+  {
+   "id": "woodblock",
+   "name": "Woodblock",
+   "about": "Flat inks that fade by hand under a fine dark line.",
+   "tags": [
+    "print",
+    "wood",
+    "ink",
+    "calm"
+   ],
+   "colors": [
+    "#234A78",
+    "#D9552F",
+    "#E8AE3C",
+    "#5E8C57",
+    "#F7EBD0"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "gold-and-black",
+   "name": "Gold and Black Twenties",
+   "about": "Black lacquer and gold rays, as the 1920s loved them.",
+   "tags": [
+    "1920s",
+    "gold",
+    "black",
+    "elegant"
+   ],
+   "colors": [
+    "#0D0F16",
+    "#E9BE5C",
+    "#9A6719",
+    "#FFF0B8"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

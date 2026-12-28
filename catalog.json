@@ -349,6 +349,565 @@
  ],
  "wallpapers": [
   {
+   "id": "golden-fan",
+   "name": "Golden Fan",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Gold rays laid into lacquer. Green by day, black by night.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "gold",
+    "black",
+    "green",
+    "1920s",
+    "rays",
+    "lacquer",
+    "elegant",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#295142",
+    "#164034",
+    "#746D45",
+    "#BDB686"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/golden-fan/preview/thumb.webp",
+     "bytes": 8158,
+     "sha256": "2ec6c402499c891707f241115c47397cf2f36243593b7f3f6ac488688a6a2760",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/golden-fan/preview/tall.webp",
+     "bytes": 39872,
+     "sha256": "48b217a6be8b2093504dac5eaf82b239d2833ff174f4cf5783824cd07147501e",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/golden-fan/preview/wide.webp",
+     "bytes": 22288,
+     "sha256": "7b2ecdb4d16b41fce939422a2b9c98034664ac89abaacdfb68e7124de3b92a85",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/golden-fan/tall-1.webp",
+      "bytes": 229376,
+      "sha256": "30e15a6949c71631e1a0d5425497b75ee421d88a00d06a18c4829f15d5c52496",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/golden-fan/wide-1.webp",
+      "bytes": 211730,
+      "sha256": "a36d97295f2452b0105ee5c1743a967ae769a35c2cb65bbd54b284382ef92725",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/golden-fan/front-tall-1.webp",
+      "bytes": 2578,
+      "sha256": "078c50f3838e45027ca61861b9bb10fd493dd19ef35b8858057f8126fc67231f",
+      "w": 1082,
+      "h": 1240
+     },
+     "frontWide": {
+      "path": "wallpapers/golden-fan/front-wide-1.webp",
+      "bytes": 2996,
+      "sha256": "9afafe2eebd4626e5e018937cf73d397503a987f6b4d37bcd53d439f190629c2",
+      "w": 2200,
+      "h": 708
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/golden-fan/tall-3.webp",
+      "bytes": 417294,
+      "sha256": "f2d4ba2cd40e0cc4edfd315e9fa694e966b76e2162d68c2394c2059f4ca9fc07",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/golden-fan/wide-3.webp",
+      "bytes": 469286,
+      "sha256": "515ff80636498e3367751d9401c61df2733d13e5a7d44779ceb738af0c3d4899",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/golden-fan/front-tall-3.webp",
+      "bytes": 2578,
+      "sha256": "078c50f3838e45027ca61861b9bb10fd493dd19ef35b8858057f8126fc67231f",
+      "w": 1082,
+      "h": 1240
+     },
+     "frontWide": {
+      "path": "wallpapers/golden-fan/front-wide-3.webp",
+      "bytes": 2996,
+      "sha256": "9afafe2eebd4626e5e018937cf73d397503a987f6b4d37bcd53d439f190629c2",
+      "w": 2200,
+      "h": 708
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/golden-fan/depth-tall.webp",
+     "bytes": 6874,
+     "sha256": "c5ec8d790821dec52f652f7750d80f6d0f604b6b9ae14c1ee27db6d7be0c395c",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/golden-fan/depth-wide.webp",
+     "bytes": 6470,
+     "sha256": "2bbb30709f6d58bbf414f82ac44e2041fd5770dc425bd1f96cf179391a897279",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2795
+    ],
+    "wide": [
+     0.5,
+     0.2556
+    ]
+   }
+  },
+  {
+   "id": "leaded-hills",
+   "name": "Leaded Hills",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Hills and a lake in stained glass. By night the moon stands behind it.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "glass",
+    "stained glass",
+    "hills",
+    "lake",
+    "sun",
+    "moon",
+    "colorful",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#256076",
+    "#397FC8",
+    "#84BFF3",
+    "#F7D692"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/leaded-hills/preview/thumb.webp",
+     "bytes": 10896,
+     "sha256": "0f94d743308543509f78ac998b9e5fbaa13701bbde617889b4532a7680e3af35",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/leaded-hills/preview/tall.webp",
+     "bytes": 39216,
+     "sha256": "cb17262d6ec1b46fd57a96f55abbd23e921c735deb250f127b8ffb1443c565ff",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/leaded-hills/preview/wide.webp",
+     "bytes": 36212,
+     "sha256": "7093a90b9d7e60fa3313683de1b83677c159ef02e6730faea2c159b86e1998c5",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/leaded-hills/tall-1.webp",
+      "bytes": 122912,
+      "sha256": "875b50f6be4c0e18216f1846c78592be53b3c1253de7b69d2a2b3fad743bf65c",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/leaded-hills/wide-1.webp",
+      "bytes": 148472,
+      "sha256": "ecf28eb66fc8c099b50d90c54c32a15dc683f44b64446dcb75e2b123a4b96539",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/leaded-hills/front-tall-1.webp",
+      "bytes": 2890,
+      "sha256": "a66fef2ead0da5cb54f594afe925befc9fdd4a43b1552b7c28aa3188c20e1a9e",
+      "w": 1082,
+      "h": 1408
+     },
+     "frontWide": {
+      "path": "wallpapers/leaded-hills/front-wide-1.webp",
+      "bytes": 3318,
+      "sha256": "8f14ae29691aaf44688568b52e32332dccf82aaefe946d178100799416bbc1bd",
+      "w": 2200,
+      "h": 793
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/leaded-hills/tall-3.webp",
+      "bytes": 79486,
+      "sha256": "347bb2ece76eb013b30e7407fb59ff1da893326217e950eb496a1a81e18c8d5b",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/leaded-hills/wide-3.webp",
+      "bytes": 93680,
+      "sha256": "4262db8b301260b8c71074df15cd7c1c90ac7112ed35490e43078aa2d244249a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/leaded-hills/front-tall-3.webp",
+      "bytes": 2890,
+      "sha256": "a66fef2ead0da5cb54f594afe925befc9fdd4a43b1552b7c28aa3188c20e1a9e",
+      "w": 1082,
+      "h": 1408
+     },
+     "frontWide": {
+      "path": "wallpapers/leaded-hills/front-wide-3.webp",
+      "bytes": 3318,
+      "sha256": "8f14ae29691aaf44688568b52e32332dccf82aaefe946d178100799416bbc1bd",
+      "w": 2200,
+      "h": 793
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/leaded-hills/depth-tall.webp",
+     "bytes": 530,
+     "sha256": "cf25c622c5011303145dec215616618e016e7bde5b451698410af5825a550ac8",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/leaded-hills/depth-wide.webp",
+     "bytes": 722,
+     "sha256": "fda8211403c3a32d73705e33da761de237ce8af8329d60f8afe37846a34ca1ea",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.3513
+    ],
+    "wide": [
+     0.5,
+     0.3167
+    ]
+   }
+  },
+  {
+   "id": "one-sun",
+   "name": "One Sun",
+   "kind": "scene",
+   "category": "calm",
+   "about": "One yellow ball on black lacquer. Easy to see, easy to rest on.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "high contrast",
+    "yellow",
+    "black",
+    "ball",
+    "simple",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#797066",
+    "#2F2C28",
+    "#6C4A17",
+    "#DAAE2D"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/one-sun/preview/thumb.webp",
+     "bytes": 1910,
+     "sha256": "fdad92966e02e35a2e4ed98f9bb0fc75ad5c20b9cdc118a25496eaf5d7bc2168",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/one-sun/preview/tall.webp",
+     "bytes": 7672,
+     "sha256": "b93bf2ff2d2fb65b6fb8c69e0938490029401a0093bc3e335f8d2d8eb6fa4cd5",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/one-sun/preview/wide.webp",
+     "bytes": 6404,
+     "sha256": "932b57ddedebe78da6491068c1195a2cc2e66776a4001aa68885f731f1024074",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/one-sun/tall-1.webp",
+      "bytes": 174402,
+      "sha256": "e97cc7d9e9d82f39ac334c5f6e31318725ded7efc2c21dac9272c04d855f1985",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/one-sun/wide-1.webp",
+      "bytes": 206286,
+      "sha256": "f058c5a6ed8a14be3c6409a306e75d2d7f8a0627e7ca4fbe3c1a1a95028af161",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/one-sun/front-tall-1.webp",
+      "bytes": 2764,
+      "sha256": "c4a9aa58e75af35730a5fc00d3aca374fbb3c6539fed4e884364f37b61503be3",
+      "w": 1082,
+      "h": 1342
+     },
+     "frontWide": {
+      "path": "wallpapers/one-sun/front-wide-1.webp",
+      "bytes": 2866,
+      "sha256": "eb9b0cc1f30d5eed4ec52176fe15c0bc10d9c0f20db0d63e7913696ab0751639",
+      "w": 2200,
+      "h": 677
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/one-sun/tall-3.webp",
+      "bytes": 157274,
+      "sha256": "2e1492014bf08a5bd174ba78f4bb18b5b9faad6d547afedff9881350f25e4e3c",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/one-sun/wide-3.webp",
+      "bytes": 183690,
+      "sha256": "880a42b1965b617dd06b985b41a229e91d9e2e2d8c0d949c1d84e6902d5d7c06",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/one-sun/front-tall-3.webp",
+      "bytes": 2764,
+      "sha256": "c4a9aa58e75af35730a5fc00d3aca374fbb3c6539fed4e884364f37b61503be3",
+      "w": 1082,
+      "h": 1342
+     },
+     "frontWide": {
+      "path": "wallpapers/one-sun/front-wide-3.webp",
+      "bytes": 2866,
+      "sha256": "eb9b0cc1f30d5eed4ec52176fe15c0bc10d9c0f20db0d63e7913696ab0751639",
+      "w": 2200,
+      "h": 677
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/one-sun/depth-tall.webp",
+     "bytes": 1436,
+     "sha256": "0d2479228ea7467987aec3c146b6bed6092dffb8df06ed0e99359407c22fff31",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/one-sun/depth-wide.webp",
+     "bytes": 1524,
+     "sha256": "6369a3cf3ec330ed8e6661b1677425c6537649502eeaa6c8b764a25eb11a2860",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.3231
+    ],
+    "wide": [
+     0.5,
+     0.2333
+    ]
+   }
+  },
+  {
+   "id": "reed-lake",
+   "name": "Reed Lake",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "An evening by the water, printed from wooden blocks.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "woodblock",
+    "print",
+    "lake",
+    "reeds",
+    "boat",
+    "hills",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#386484",
+    "#D4CFBF",
+    "#A5AFB3",
+    "#7394A8"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/reed-lake/preview/thumb.webp",
+     "bytes": 5596,
+     "sha256": "f7ecbf22f3b58fed39979cb75046f683e345d5cb259a1eddafbbd102d2ba4f4f",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/reed-lake/preview/tall.webp",
+     "bytes": 30526,
+     "sha256": "4d37c7c089ca66df1a6e427bf6af25e43de6fcd9462eb2a728802c0dbbb2af17",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/reed-lake/preview/wide.webp",
+     "bytes": 30094,
+     "sha256": "fefba9957f5be1ba150a10122c9a3f626d5ff1bec19e46ef74c26e6bfa813267",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/reed-lake/tall-1.webp",
+      "bytes": 191158,
+      "sha256": "9a59a28c07ebf04c65dab921c47a1778f8293f040bd9acc81a49952d764daa6d",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/reed-lake/wide-1.webp",
+      "bytes": 230290,
+      "sha256": "a262bde1a6b18a7bf0a6724438721c00f69be139f53c9b0540f21e02fdc9002d",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/reed-lake/front-tall-1.webp",
+      "bytes": 2890,
+      "sha256": "ee0fcbc35e667fdb1248dcd32f064714e13a71291309e6af43cf3feb4a66a42d",
+      "w": 1082,
+      "h": 1402
+     },
+     "frontWide": {
+      "path": "wallpapers/reed-lake/front-wide-1.webp",
+      "bytes": 2932,
+      "sha256": "870cc26099bfb6f79cd64bfc5776346d206a43d3752a8fb686145cf59287721b",
+      "w": 2200,
+      "h": 700
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/reed-lake/tall-3.webp",
+      "bytes": 151270,
+      "sha256": "91f3a507396358cf4e9d230df0882cdd265a579a24a2c0471b75a7c70c1005f6",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/reed-lake/wide-3.webp",
+      "bytes": 182998,
+      "sha256": "a765b2b4e8ccac95da281fbf2e523a95be840c345362b034e04bae8ba5b97d62",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/reed-lake/front-tall-3.webp",
+      "bytes": 2890,
+      "sha256": "ee0fcbc35e667fdb1248dcd32f064714e13a71291309e6af43cf3feb4a66a42d",
+      "w": 1082,
+      "h": 1402
+     },
+     "frontWide": {
+      "path": "wallpapers/reed-lake/front-wide-3.webp",
+      "bytes": 2932,
+      "sha256": "870cc26099bfb6f79cd64bfc5776346d206a43d3752a8fb686145cf59287721b",
+      "w": 2200,
+      "h": 700
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/reed-lake/depth-tall.webp",
+     "bytes": 476,
+     "sha256": "102b34c9cb70233bbc64d07d9d029779727e96977fecd0db6b8c1afb7dc3441c",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/reed-lake/depth-wide.webp",
+     "bytes": 516,
+     "sha256": "4c03d112359cd2bb2a9a706e39adb3a44f4c4ab52f08dc8c6a61aa21a71d0717",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.3487
+    ],
+    "wide": [
+     0.5,
+     0.25
+    ]
+   }
+  },
+  {
    "id": "moon-over-dunes",
    "name": "Moon over Dunes",
    "kind": "scene",

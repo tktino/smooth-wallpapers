@@ -682,6 +682,22 @@ Front Desk	Am Empfang
 Black lacquer, brushed steel and stitched leather, with one bright blue.	Schwarzer Lack, gebürsteter Stahl und genähtes Leder, dazu ein leuchtendes Blau.
 Lamp in the Wave	Lampe in der Welle
 A round lamp rests in a curl of thick glass, and its light runs along the wave.	Eine runde Lampe ruht in einer Welle aus dickem Glas, und ihr Licht läuft daran entlang.
+Stained Glass	Buntglas
+Panes of colored glass held by lead, with the light behind them.	Bunte Glasscheiben, in Blei gefasst, mit Licht dahinter.
+Big and Clear	Groß und klar
+Three large shapes at most, strong color and a thick edge. Easy to see.	Höchstens drei große Formen, kräftige Farbe und ein dicker Rand. Leicht zu erkennen.
+Woodblock	Holzdruck
+Flat inks that fade by hand under a fine dark line.	Flache Farben, von Hand verwischt, unter einer feinen dunklen Linie.
+Gold and Black Twenties	Zwanziger in Gold und Schwarz
+Black lacquer and gold rays, as the 1920s loved them.	Schwarzer Lack und goldene Strahlen, wie die 1920er sie liebten.
+Leaded Hills	Hügel aus Glas
+Hills and a lake in stained glass. By night the moon stands behind it.	Hügel und ein See aus Buntglas. Nachts steht der Mond dahinter.
+One Sun	Eine Sonne
+One yellow ball on black lacquer. Easy to see, easy to rest on.	Eine gelbe Kugel auf schwarzem Lack. Leicht zu sehen, ruhig für die Augen.
+Reed Lake	See im Schilf
+An evening by the water, printed from wooden blocks.	Ein Abend am Wasser, von Holzstöcken gedruckt.
+Golden Fan	Goldener Fächer
+Gold rays laid into lacquer. Green by day, black by night.	Goldene Strahlen in Lack gelegt. Tags Grün, nachts Schwarz.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1370,6 +1386,22 @@ Front Desk	À la réception
 Black lacquer, brushed steel and stitched leather, with one bright blue.	Laque noire, acier brossé et cuir cousu, avec un bleu éclatant.
 Lamp in the Wave	La lampe dans la vague
 A round lamp rests in a curl of thick glass, and its light runs along the wave.	Une lampe ronde repose au creux d’une vague de verre épais, et sa lumière court le long de la vague.
+Stained Glass	Vitrail
+Panes of colored glass held by lead, with the light behind them.	Des morceaux de verre coloré sertis de plomb, éclairés par derrière.
+Big and Clear	Grand et clair
+Three large shapes at most, strong color and a thick edge. Easy to see.	Trois grandes formes au plus, des couleurs franches et un bord épais. Facile à voir.
+Woodblock	Gravure sur bois
+Flat inks that fade by hand under a fine dark line.	Des encres à plat, dégradées à la main sous un fin trait sombre.
+Gold and Black Twenties	Années vingt, or et noir
+Black lacquer and gold rays, as the 1920s loved them.	Laque noire et rayons d’or, comme on les aimait dans les années 1920.
+Leaded Hills	Collines de verre
+Hills and a lake in stained glass. By night the moon stands behind it.	Des collines et un lac en vitrail. La nuit, la lune brille derrière.
+One Sun	Un seul soleil
+One yellow ball on black lacquer. Easy to see, easy to rest on.	Une boule jaune sur de la laque noire. Facile à voir, reposante pour les yeux.
+Reed Lake	Le lac aux roseaux
+An evening by the water, printed from wooden blocks.	Un soir au bord de l’eau, imprimé avec des planches de bois.
+Golden Fan	Éventail d’or
+Gold rays laid into lacquer. Green by day, black by night.	Des rayons d’or posés dans la laque. Verte le jour, noire la nuit.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2065,6 +2097,22 @@ Front Desk	Recepción
 Black lacquer, brushed steel and stitched leather, with one bright blue.	Laca negra, acero cepillado y cuero cosido, con un azul intenso.
 Lamp in the Wave	La lámpara en la ola
 A round lamp rests in a curl of thick glass, and its light runs along the wave.	Una lámpara redonda descansa en una ola de vidrio grueso, y su luz recorre la ola.
+Stained Glass	Vidriera
+Panes of colored glass held by lead, with the light behind them.	Piezas de vidrio de color unidas con plomo y con la luz detrás.
+Big and Clear	Grande y claro
+Three large shapes at most, strong color and a thick edge. Easy to see.	Tres formas grandes como máximo, color intenso y un borde grueso. Fácil de ver.
+Woodblock	Grabado en madera
+Flat inks that fade by hand under a fine dark line.	Tintas planas, difuminadas a mano bajo una fina línea oscura.
+Gold and Black Twenties	Años veinte, oro y negro
+Black lacquer and gold rays, as the 1920s loved them.	Laca negra y rayos de oro, como gustaban en los años veinte.
+Leaded Hills	Colinas de vidrio
+Hills and a lake in stained glass. By night the moon stands behind it.	Colinas y un lago en vidriera. De noche, la luna queda detrás.
+One Sun	Un solo sol
+One yellow ball on black lacquer. Easy to see, easy to rest on.	Una bola amarilla sobre laca negra. Fácil de ver y descanso para los ojos.
+Reed Lake	Lago de juncos
+An evening by the water, printed from wooden blocks.	Un atardecer junto al agua, impreso con planchas de madera.
+Golden Fan	Abanico de oro
+Gold rays laid into lacquer. Green by day, black by night.	Rayos de oro sobre laca. Verde de día, negra de noche.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2777,6 +2825,22 @@ Front Desk	フロントデスク
 Black lacquer, brushed steel and stitched leather, with one bright blue.	黒い漆、磨いた鋼、縫った革に、鮮やかな青をひとつ。
 Lamp in the Wave	波のなかの灯り
 A round lamp rests in a curl of thick glass, and its light runs along the wave.	厚いガラスの波のくぼみに丸い灯り。光が波をつたいます。
+Stained Glass	ステンドグラス
+Panes of colored glass held by lead, with the light behind them.	鉛の線でつないだ色ガラスに、後ろから光がさします。
+Big and Clear	大きくはっきり
+Three large shapes at most, strong color and a thick edge. Easy to see.	大きな形は三つまで。はっきりした色と太いふちで、見やすく。
+Woodblock	木版画
+Flat inks that fade by hand under a fine dark line.	手でぼかした平らな色と、細く濃い線。
+Gold and Black Twenties	金と黒の20年代
+Black lacquer and gold rays, as the 1920s loved them.	1920年代に愛された、黒い漆と金の光線。
+Leaded Hills	ガラスの丘
+Hills and a lake in stained glass. By night the moon stands behind it.	ステンドグラスの丘と湖。夜は後ろに月がのぼります。
+One Sun	ひとつの太陽
+One yellow ball on black lacquer. Easy to see, easy to rest on.	黒い漆の上に黄色い玉がひとつ。見やすく、目が休まります。
+Reed Lake	葦の湖
+An evening by the water, printed from wooden blocks.	水辺の夕べを、木の版で刷りました。
+Golden Fan	金の扇
+Gold rays laid into lacquer. Green by day, black by night.	漆にはめた金の光線。昼は緑、夜は黒。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3489,3 +3553,19 @@ Front Desk	프런트 데스크
 Black lacquer, brushed steel and stitched leather, with one bright blue.	검은 옻칠과 결을 낸 강철, 바느질한 가죽에 선명한 파랑 하나.
 Lamp in the Wave	물결 속 등불
 A round lamp rests in a curl of thick glass, and its light runs along the wave.	두꺼운 유리 물결 안에 둥근 등이 놓이고, 빛이 물결을 따라 흐릅니다.
+Stained Glass	스테인드글라스
+Panes of colored glass held by lead, with the light behind them.	납선으로 이은 색유리 뒤에서 빛이 비칩니다.
+Big and Clear	크고 또렷하게
+Three large shapes at most, strong color and a thick edge. Easy to see.	큰 모양은 셋까지, 선명한 색과 두꺼운 테두리. 알아보기 쉽습니다.
+Woodblock	목판화
+Flat inks that fade by hand under a fine dark line.	손으로 바림한 평평한 색과 가늘고 짙은 선.
+Gold and Black Twenties	금빛과 검정의 1920년대
+Black lacquer and gold rays, as the 1920s loved them.	1920년대가 사랑한 검은 옻칠과 금빛 햇살.
+Leaded Hills	유리 언덕
+Hills and a lake in stained glass. By night the moon stands behind it.	스테인드글라스로 만든 언덕과 호수. 밤에는 뒤에서 달이 비칩니다.
+One Sun	하나의 태양
+One yellow ball on black lacquer. Easy to see, easy to rest on.	검은 옻칠 위의 노란 공 하나. 보기 쉽고 눈이 편안합니다.
+Reed Lake	갈대 호수
+An evening by the water, printed from wooden blocks.	물가의 저녁을 나무판으로 찍었습니다.
+Golden Fan	금빛 부채
+Gold rays laid into lacquer. Green by day, black by night.	옻칠에 새긴 금빛 햇살. 낮에는 초록, 밤에는 검정.

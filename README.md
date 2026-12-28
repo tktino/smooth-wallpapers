@@ -263,13 +263,13 @@ For whoever loves a song, a ride, a map or a good book.
 
 Not much to look at, and hard to stop looking.
 
-| **Slow Tide** | **Pendulum Wave** | **Warm Drops** | **Quarter Turn** |
+| **One Sun** | **Slow Tide** | **Pendulum Wave** | **Warm Drops** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/slow-tide/preview/motion.webp" width="200" alt="Slow Tide"> | <img src="wallpapers/pendulum-wave/preview/motion.webp" width="200" alt="Pendulum Wave"> | <img src="wallpapers/lava-lamp/preview/motion.webp" width="200" alt="Warm Drops"> | <img src="wallpapers/quarter-turn/preview/motion.webp" width="200" alt="Quarter Turn"> |
-| Seven soft colors pass through each other. | Sixteen pendulums fall out of step, and always meet again. | Warm drops go up, cool down and come back. | Bold tiles that turn a quarter, one after another. |
-| <img src="wallpapers/slow-tide/preview/thumb-night.webp" width="100" alt="Slow Tide, night"> | <img src="wallpapers/pendulum-wave/preview/thumb-night.webp" width="100" alt="Pendulum Wave, night"> | <img src="wallpapers/lava-lamp/preview/thumb-day.webp" width="100" alt="Warm Drops, day"> | <img src="wallpapers/quarter-turn/preview/thumb-night.webp" width="100" alt="Quarter Turn, night"> |
+| <img src="wallpapers/one-sun/preview/tall.webp" width="200" alt="One Sun"> | <img src="wallpapers/slow-tide/preview/motion.webp" width="200" alt="Slow Tide"> | <img src="wallpapers/pendulum-wave/preview/motion.webp" width="200" alt="Pendulum Wave"> | <img src="wallpapers/lava-lamp/preview/motion.webp" width="200" alt="Warm Drops"> |
+| One yellow ball on black lacquer. Easy to see, easy to rest on. | Seven soft colors pass through each other. | Sixteen pendulums fall out of step, and always meet again. | Warm drops go up, cool down and come back. |
+|  | <img src="wallpapers/slow-tide/preview/thumb-night.webp" width="100" alt="Slow Tide, night"> | <img src="wallpapers/pendulum-wave/preview/thumb-night.webp" width="100" alt="Pendulum Wave, night"> | <img src="wallpapers/lava-lamp/preview/thumb-day.webp" width="100" alt="Warm Drops, day"> |
 
-[See all 5](gallery/calm.md)
+[See all 6](gallery/calm.md)
 
 ### Day and night
 
@@ -297,10 +297,12 @@ One color, one large shape, and light that moves through the day.
 
 One place, one craft, and the light it was made for.
 
-| **Scrap Light** | **White Thread** | **Tile Street** |
-| :---: | :---: | :---: |
-| <img src="wallpapers/scrap-light/preview/tall.webp" width="200" alt="Scrap Light"> | <img src="wallpapers/white-thread/preview/tall.webp" width="200" alt="White Thread"> | <img src="wallpapers/tile-street/preview/tall.webp" width="200" alt="Tile Street"> |
-| A Korean wrapping cloth, sewn from what was left over, with the sun behind it. | Farmers of Tsugaru sewed their summer clothes warm for the snow, one odd count at a time. | A house front in Lisbon, glazed against rain and sun, and washed by both. |
+| **Golden Fan** | **Leaded Hills** | **Reed Lake** | **Scrap Light** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/golden-fan/preview/tall.webp" width="200" alt="Golden Fan"> | <img src="wallpapers/leaded-hills/preview/tall.webp" width="200" alt="Leaded Hills"> | <img src="wallpapers/reed-lake/preview/tall.webp" width="200" alt="Reed Lake"> | <img src="wallpapers/scrap-light/preview/tall.webp" width="200" alt="Scrap Light"> |
+| Gold rays laid into lacquer. Green by day, black by night. | Hills and a lake in stained glass. By night the moon stands behind it. | An evening by the water, printed from wooden blocks. | A Korean wrapping cloth, sewn from what was left over, with the sun behind it. |
+
+[See all 6](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -367,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Twenty-six sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Thirty sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -460,6 +462,22 @@ Twenty-six sets, 61 icons in each. Every app is a thing of its own, not a sign o
 **Front Desk**: black lacquer, brushed steel and stitched leather, with one bright blue.
 
 <img src="docs/icons/front-desk.webp" width="760" alt="61 small things for a desk in black, steel and blue">
+
+**Stained Glass**: panes of colored glass held by lead, with the light behind them.
+
+<img src="docs/icons/stained-glass.webp" width="760" alt="61 icons, colored glass in lead">
+
+**Big and Clear**: three large shapes at most, strong color and a thick edge, for eyes that want it easy.
+
+<img src="docs/icons/big-and-clear.webp" width="760" alt="61 icons, large plain shapes with a thick edge">
+
+**Woodblock**: flat inks that fade by hand under a fine dark line.
+
+<img src="docs/icons/woodblock.webp" width="760" alt="61 icons, printed from wooden blocks">
+
+**Gold and Black Twenties**: black lacquer and gold rays, as the 1920s loved them.
+
+<img src="docs/icons/gold-and-black.webp" width="760" alt="61 icons, black lacquer with gold rims and rays">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 
