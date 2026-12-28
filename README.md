@@ -367,7 +367,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Twenty-three sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Twenty-five sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -448,6 +448,14 @@ Twenty-three sets, 61 icons in each. Every app is a thing of its own, not a sign
 **On Foot**: every app has legs and somewhere to be.
 
 <img src="docs/icons/on-foot.webp" width="760" alt="61 icons with legs, most of them with a face">
+
+**Colored Outline**: thick lines in two colors, deep by day and light at night.
+
+<img src="docs/icons/colored-outline.webp" width="760" alt="61 icons of thick lines in two colors">
+
+**Linocut**: one dark red ink, and light where the knife went. At night the other way round.
+
+<img src="docs/icons/linocut.webp" width="760" alt="61 linocut icons in dark red">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

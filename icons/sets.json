@@ -710,6 +710,74 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "colored-outline",
+   "name": "Colored Outline",
+   "about": "Thick lines in two colors: what a thing is, and what it does.",
+   "tags": [
+    "outline",
+    "line",
+    "two colors",
+    "modern"
+   ],
+   "colors": [
+    "#2B6BF0",
+    "#E23B45",
+    "#0B8A57",
+    "#6A4BE0",
+    "#BF5410",
+    "#D63A90"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.8,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "night",
+    "halo": {
+     "width": 0.8,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "linocut",
+   "name": "Linocut",
+   "about": "One dark red ink, and light where the knife took the block away. At night the other way round.",
+   "tags": [
+    "print",
+    "linocut",
+    "one color",
+    "handmade"
+   ],
+   "colors": [
+    "#A82A1C",
+    "#F8EBD3"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "night",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

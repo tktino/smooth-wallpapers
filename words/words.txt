@@ -674,6 +674,10 @@ Building Blocks	Bauklötze
 Circles, squares and triangles in five colors, put together into things.	Kreise, Quadrate und Dreiecke in fünf Farben, zu Dingen zusammengesetzt.
 On Foot	Zu Fuß
 Every app has legs and somewhere to be.	Jede App hat Beine und noch etwas vor.
+Colored Outline	Farbige Kontur
+Thick lines in two colors: what a thing is, and what it does.	Dicke Linien in zwei Farben: was etwas ist, und was es tut.
+Linocut	Linolschnitt
+One dark red ink, and light where the knife took the block away. At night the other way round.	Eine dunkelrote Farbe, und Licht, wo das Messer etwas weggenommen hat. Nachts umgekehrt.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1354,6 +1358,10 @@ Building Blocks	Jeu de cubes
 Circles, squares and triangles in five colors, put together into things.	Des cercles, des carrés et des triangles de cinq couleurs, assemblés en objets.
 On Foot	À pied
 Every app has legs and somewhere to be.	Chaque appli a des jambes et un endroit où aller.
+Colored Outline	Contour coloré
+Thick lines in two colors: what a thing is, and what it does.	Des traits épais en deux couleurs : ce que c’est, et ce que ça fait.
+Linocut	Linogravure
+One dark red ink, and light where the knife took the block away. At night the other way round.	Une seule encre rouge sombre, et de la lumière là où la gouge est passée. La nuit, c’est l’inverse.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2041,6 +2049,10 @@ Building Blocks	Bloques
 Circles, squares and triangles in five colors, put together into things.	Círculos, cuadrados y triángulos de cinco colores que forman cosas.
 On Foot	A pie
 Every app has legs and somewhere to be.	Cada app tiene piernas y un sitio adonde ir.
+Colored Outline	Contorno de color
+Thick lines in two colors: what a thing is, and what it does.	Trazos gruesos en dos colores: qué es cada cosa y qué hace.
+Linocut	Linograbado
+One dark red ink, and light where the knife took the block away. At night the other way round.	Una sola tinta rojo oscuro, y luz donde pasó la gubia. De noche, al revés.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2745,6 +2757,10 @@ Building Blocks	つみき
 Circles, squares and triangles in five colors, put together into things.	丸と四角と三角、五つの色を組み合わせて形にしました。
 On Foot	おさんぽ
 Every app has legs and somewhere to be.	どのアプリにも足があって、行くところがあります。
+Colored Outline	カラーライン
+Thick lines in two colors: what a thing is, and what it does.	太い線を2色で。それが何か、そして何をするものか。
+Linocut	リノカット
+One dark red ink, and light where the knife took the block away. At night the other way round.	深い赤のインクひとつ。彫ったところが光になります。夜は逆になります。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -3449,3 +3465,7 @@ Building Blocks	쌓기 블록
 Circles, squares and triangles in five colors, put together into things.	다섯 가지 색의 동그라미, 네모, 세모를 맞춰 만든 물건들.
 On Foot	걸어서
 Every app has legs and somewhere to be.	앱마다 다리가 있고, 갈 곳도 있습니다.
+Colored Outline	컬러 윤곽선
+Thick lines in two colors: what a thing is, and what it does.	굵은 선을 두 가지 색으로, 무엇인지와 무엇을 하는지 보여 줘요.
+Linocut	리노컷
+One dark red ink, and light where the knife took the block away. At night the other way round.	짙은 붉은 잉크 하나, 칼이 지나간 자리는 빛이 됩니다. 밤에는 반대로.

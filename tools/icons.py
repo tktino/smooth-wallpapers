@@ -252,7 +252,7 @@ def grid(o, part, jobs, wide, px, gap, d):
 
 FIRST = "phone messages mail camera photos maps calendar clock music weather files settings store notes games health".split()
 SHEETS = {"drawn": ["drawn", "drawn-night", "drawn-color", "drawn-gold"], **{x: [x] for x in (
-    "enamel", "cut-paper", "little-town", "watercolor", "white-thread", "tile-street", "toy-shelf", "pastel-shelf", "glass-shelf", "filled-outline", "sticker", "gradient", "neon", "flat", "frosted-glass", "pixel", "two-inks", "building-blocks", "on-foot")}}
+    "enamel", "cut-paper", "little-town", "watercolor", "white-thread", "tile-street", "toy-shelf", "pastel-shelf", "glass-shelf", "filled-outline", "sticker", "gradient", "neon", "flat", "frosted-glass", "pixel", "two-inks", "building-blocks", "on-foot", "colored-outline", "linocut")}}
 
 
 def pictures(sets, d, again):
