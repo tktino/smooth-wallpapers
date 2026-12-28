@@ -160,7 +160,7 @@ def press(l1, l2, half, px, dark, sheet=None):
     r = .20 + .26 * np.clip((y - 15) / 80, 0, 1); dots = np.clip((r - np.hypot(u - np.round(u), v - np.round(v))) * n / 40 + .5, 0, 1) * d
     k = max(1, n // 54); b, dots = np.roll(b, (k, -k), (0, 1)), np.roll(dots, (k, -k), (0, 1)); b = np.maximum(b, dots)
     g = np.random.default_rng(4); grain = lambda: 1 - .22 * np.clip(blur(g.random((n, n)).astype(np.float32), .9 * n / 432) * 5 - 2.6, 0, 1)
-    paper = np.clip(blur(np.maximum(a, b), n / 60) * 3, 0, 1)
+    paper = np.clip((blur(np.maximum(a, b), n / 60) - .16) * n / 40 + .5, 0, 1)      # cut clean, so the soft edge of the launcher starts right there
     if sheet:
         paper = np.maximum(paper, mask(sheet, n))
     c = rgb("#FFF9EC") * (1 - (a * grain())[..., None] * (1 - rgb("#FF5A4A"))) * (1 - (b * grain())[..., None] * (1 - rgb("#2B62C9")))

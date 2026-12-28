@@ -220,7 +220,8 @@ SHEETS = {"drawn": ["drawn", "drawn-night", "drawn-color", "drawn-gold"], "ename
           "pastel-shelf": ["pastel-shelf"],
           "glass-shelf": ["glass-shelf"],
           "filled-outline": ["filled-outline"], "sticker": ["sticker"], "gradient": ["gradient"], "pixel": ["pixel"],
-          "neon": ["neon"], "flat": ["flat"], "frosted-glass": ["frosted-glass"], "colored-outline": ["colored-outline"]}
+          "neon": ["neon"], "flat": ["flat"], "frosted-glass": ["frosted-glass"], "colored-outline": ["colored-outline"],
+          **{x: [x] for x in ("building-blocks", "two-inks", "linocut", "on-foot")}}
 
 
 def pictures(sets, d, again):
