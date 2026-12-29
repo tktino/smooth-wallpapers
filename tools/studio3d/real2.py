@@ -112,23 +112,23 @@ REAL = {
     "Food": ("""
     float3 q = tip(p, .80);
     { float r = length(q.xz); float y = .055 * smoothstep(.36, .46, r) + .035 * smoothstep(.44, .66, r); float d = max((abs(q.y - y) - .020) * .85, r - .665); ADD(smin(d, length(float2(r - .655, q.y - .088)) - .022, .02), 10) ADD(abs(length(float2(r - .36, q.y + .03))) - .025, 10) }
-    { float3 f = q - float3(-.86, .03, 0); float bend = .05 * smoothstep(.0, -.55, f.z) - .04 * smoothstep(-.35, -.65, f.z); f.y = f.y - bend; float shaft = push(box2(float2(f.x, f.z - .28), float2(.030 + .030 * smoothstep(.1, .55, f.z), .42), .03), f.y, .018, .012);
+    { float3 f = (q - float3(-.87, .03, 0)) / float3(1.30, 1.4, 1.12); float bend = .05 * smoothstep(.0, -.55, f.z) - .04 * smoothstep(-.35, -.65, f.z); f.y = f.y - bend; float shaft = push(box2(float2(f.x, f.z - .28), float2(.030 + .030 * smoothstep(.1, .55, f.z), .42), .03), f.y, .018, .012);
       float head = push(box2(float2(f.x, f.z + .27), float2(.112, .130), .07), f.y, .016, .010); float x = clamp(round((f.x + .087) / .058), 0.0, 3.0) * .058 - .087; float tine = push(box2(float2(f.x - x, f.z + .50), float2(.017, .170), .012), f.y, .014, .008); ADD(min(smin(shaft, head, .06), tine) * .85, 11) }
-    { float3 k = q - float3(.86, .03, 0); float grip = push(box2(float2(k.x, k.z - .38), float2(.050, .33), .045), k.y, .028, .020); float blade = both(box2(float2(k.x, k.z + .32), float2(.085, .40), .02), length(float2(k.x + .55, k.z + .12)) - .640, .05); ADD(min(push(blade, k.y, .011, .006), smin(grip, cyl((k - float3(0, 0, .06)).xzy, .035, .04, .01), .03)) * .9, 11) }
+    { float3 k = (q - float3(.87, .03, 0)) / float3(1.30, 1.4, 1.12); float grip = push(box2(float2(k.x, k.z - .38), float2(.050, .33), .045), k.y, .028, .020); float blade = both(box2(float2(k.x, k.z + .32), float2(.085, .40), .02), length(float2(k.x + .55, k.z + .12)) - .640, .05); ADD(min(push(blade, k.y, .011, .006), smin(grip, cyl((k - float3(0, 0, .06)).xzy, .035, .04, .01), .03)) * .9, 11) }
 """, """
     if (id < 10.5) { float r = length(tip(p, .80).xz); m = lacquer(float3(.66, .66, .65), .03); if (abs(r - .600) < .017 || abs(r - .565) < .005) m.col = lin(0x0E3F8C); } else m = steel(lin(0xE4E4E2), .10);
 """),
     # An airliner of polished aluminum on its stand, the tail red
     "Flights": ("""
-    float3 q = p - float3(0, .16, 0); q = float3(rot(q.xy, .16), q.z);
+    float3 q = p - float3(0, .16, 0); q = tip(float3(rot(q.xy, .16), q.z), .42);
     { float x = clamp(q.x, -.98, .84); float r = .165 * sqrt(clamp(1 - pow(max(.0, (x - .40) / .50), 2.4), .0, 1.0)) * (1 - .80 * smoothstep(-.25, -1.05, x)); float up = .10 * smoothstep(-.3, -1.0, x); ADD((length(float3(q.x - x, q.y - up, q.z)) - r - .012) * .62, 10) }
     { float3 e = float3(q.x, q.y + .055 - .16 * abs(q.z), abs(q.z)); float2 a = rot(float2(e.x - .02, e.z), .56); ADD(push(box2(a - float2(.0, .50), float2(.165 - .10 * clamp(a.y, 0.0, 1.0), .52), .03), e.y, .022, .014) * .7, 10)
       ADD(cyl((e - float3(.12, -.085, .36)).yxz, .068, .125, .025), 11) ADD(cyl((e - float3(.215, -.085, .36)).yxz, .052, .035, .01), 12) }
     { float3 e = float3(q.x + .86, q.y - .10, abs(q.z)); float2 a = rot(float2(e.x, e.z), .52); ADD(push(box2(a - float2(0, .18), float2(.080, .20), .02), e.y, .013, .008) * .85, 10) float2 b = rot(float2(q.x + .82, q.y - .12), .50); ADD(push(box2(b - float2(0, .22), float2(.120 - .10 * clamp(b.y, 0.0, .5), .26), .025), q.z, .016, .010) * .8, 13) }
     ADD(rod(p, float3(0, .10, 0), float3(0, -.74, 0), .026), 14) ADD(cyl(p - float3(0, -.79, 0), .34, .045, .03), 12) ADD(cyl(p - float3(0, -.735, 0), .055, .02, .01), 14)
 """, """
-    float3 q = p - float3(0, .16, 0); q = float3(rot(q.xy, .16), q.z);
-    if (id < 10.5) { m = steel(lin(0xD4D8DE), .13); m.glow = float3(.06, .07, .08) * smoothstep(-.2, .8, n.y); if (abs(q.z) > .10 && abs(q.y - .045) < .020 && q.x > -.62 && q.x < .52 && abs(fract(q.x * 15) - .5) < .24) { m = black(.02); } if (q.x > .665 && q.x < .75 && q.y > .045 && q.y < .095) m = black(.02); if (abs(q.z) > .12 && abs(q.y + .015) < .013 && q.x < .75) { m = lacquer(lin(0xB3150E), .06); } }
+    float3 q = p - float3(0, .16, 0); q = tip(float3(rot(q.xy, .16), q.z), .42);
+    if (id < 10.5) { m = steel(lin(0xD4D8DE), .13); m.glow = float3(.06, .07, .08) * smoothstep(-.2, .8, n.y); if (abs(q.z) > .10 && abs(q.z) < .19 && q.y > -.02 && abs(q.y - .045) < .020 && q.x > -.62 && q.x < .52 && abs(fract(q.x * 15) - .5) < .24) { m = black(.02); } if (q.x > .665 && q.x < .75 && q.y > .045 && q.y < .095) m = black(.02); if (abs(q.z) > .12 && abs(q.z) < .19 && abs(q.y + .015) < .013 && q.x < .75) { m = lacquer(lin(0xB3150E), .06); } }
     else if (id < 11.5) m = steel(lin(0xE2E2E0), .09); else if (id < 12.5) m = lacquer(float3(.014, .015, .020), .05); else if (id < 13.5) m = lacquer(lin(0xB3150E), .05); else m = steel(lin(0xDDB25C), .10);
 """),
     # A trolley case of ribbed aluminum, its handle pulled out, a yellow tag

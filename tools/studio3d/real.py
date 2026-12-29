@@ -125,7 +125,7 @@ REAL = {
     { float3 q = p - float3(0, 0, .235); float g = gear2(rot(q.xy, .15), .330, .085, 10); ADD(push(g, q.z, .065, .018) * .9, 11) ADD(disc(q - float3(0, 0, .05), .19, .045, .015), 11)
       float2 b = abs(rot(q.xy, .2)); float hex = max(b.x * .866 + b.y * .5, b.y) - .105; ADD(push(hex, q.z - .125, .055, .015), 12) ADD(disc(q - float3(0, 0, .175), .050, .030, .012), 12) }
 """, """
-    if (id < 10.5) { m = spun(p, float3(0), 0xC9CCD0, .22); float r = length(p.xy); m.glow = float3(.10, .11, .13) * smoothstep(.2, .9, n.z); if (r < .75 && n.z > .9) { m.col = m.col * (r > .36 ? .75 : .85); m.rough = .60; m.glow += float3(.03, .034, .04); } } else if (id < 11.5) { m = spun(p, float3(0), 0xD9A03C, .16); m.glow = lin(0xD9A03C) * .10 * smoothstep(.2, .9, n.z); } else m = steel(lin(0xE8E8E6), .09);
+    if (id < 10.5) { m = spun(p, float3(0), 0xC9CCD0, .22); float r = length(p.xy); m.glow = float3(.10, .11, .13) * smoothstep(.2, .9, n.z); if (r < .75 && n.z > .85 && p.z > .05) { m.col = lin(0x747A84) * (.88 + .24 * noise(float3(r * 210, atan2(p.y, p.x) * 1.5, 3))); m.metal = 0; m.rough = .7; m.coat = .12; m.coatrough = .5; m.glow = 0; } } else if (id < 11.5) { m = spun(p, float3(0), 0xD9A03C, .16); m.glow = lin(0xD9A03C) * .10 * smoothstep(.2, .9, n.z); } else m = steel(lin(0xE8E8E6), .09);
 """),
     # A market stall: a striped cloth roof, a wooden counter, three heaps of fruit
     "Store": ("""

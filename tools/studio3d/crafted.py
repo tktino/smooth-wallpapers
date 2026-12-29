@@ -5,6 +5,9 @@ A thing: (shape, look). The same view and light as objects.py: x and y from abou
 
 import real
 import real2
+import real3
+import real4
+import real5
 
 REAL_HEAD = """
 // brushed: fine scratches along x, or round the axis z. The scratches part the light, so the metal is never a mirror
@@ -154,4 +157,4 @@ CLAY = {
 """),
 }
 
-WORLDS = {"real": (REAL_HEAD + real.HEAD + real2.HEAD, {**REAL, **real.REAL, **real2.REAL}), "clay": (CLAY_HEAD, CLAY)}
+WORLDS = {"real": (REAL_HEAD + real.HEAD + real2.HEAD + real3.HEAD + real4.HEAD + real5.HEAD, {**REAL, **real.REAL, **real2.REAL, **real3.REAL, **real4.REAL, **real5.REAL}), "clay": (CLAY_HEAD, CLAY)}
