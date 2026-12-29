@@ -1,0 +1,72 @@
+{
+ "log": [
+  {
+   "at": "2026-12-29T07:16:46Z",
+   "what": "Filmed the swipe picture by picture and found six faults. Now the frame times"
+  },
+  {
+   "at": "2026-12-29T05:14:00Z",
+   "what": "Starting the mended version by hand on a folding phone, folded and unfolded"
+  },
+  {
+   "at": "2026-12-29T05:06:16Z",
+   "what": "Trying photos on the home screen by hand"
+  },
+  {
+   "at": "2026-12-29T05:04:20Z",
+   "what": "The new report finds a freeze right after unlocking. Now testing the dock on a folding phone"
+  },
+  {
+   "at": "2026-12-29T04:16:43Z",
+   "what": "The new problem report finds all four planted faults. Measuring its battery use"
+  },
+  {
+   "at": "2026-12-29T03:16:50Z",
+   "what": "Trying the new dock and two apps side by side by hand"
+  },
+  {
+   "at": "2026-12-29T02:55:45Z",
+   "what": "Snow and water passed the battery check. Next: alerts after a restart"
+  },
+  {
+   "at": "2026-12-29T02:36:19Z",
+   "what": "Last short battery check of snow and water, now with the usual amount of snow"
+  },
+  {
+   "at": "2026-12-29T02:04:19Z",
+   "what": "Heavy snow used too much battery in the test. Now measuring the mended version"
+  },
+  {
+   "at": "2026-12-29T01:12:55Z",
+   "what": "Clean on small, keyboard and tablet screens. Now measuring the battery in heavy snow"
+  },
+  {
+   "at": "2026-12-29T00:16:46Z",
+   "what": "Weather alerts and the floating card checked by hand. Now swipes right after waking"
+  },
+  {
+   "at": "2026-12-28T20:48:50Z",
+   "what": "Rain on icons is ruled out as the freeze on the big foldable. Now measuring notifications after an unlock"
+  },
+  {
+   "at": "2026-12-28T20:41:32Z",
+   "what": "Likely cause of the freeze found: rain on icons could run for ever. Proving it on an emulated foldable"
+  },
+  {
+   "at": "2026-12-28T20:30:02Z",
+   "what": "Found and explained one crash after unlocking. Now looking for the freeze"
+  },
+  {
+   "at": "2026-12-28T20:26:58Z",
+   "what": "Watching for freezes after unlocking on an emulated foldable"
+  }
+ ],
+ "job": "1.59",
+ "name": "AMD worker",
+ "state": "working",
+ "at": "2026-12-29T07:16:46Z",
+ "active": "2026-12-29T16:34:05Z",
+ "beat": "2026-12-29T16:34:05Z",
+ "pictureSays": "Ten new themes, by day and at night",
+ "picture": "now.webp"
+}
