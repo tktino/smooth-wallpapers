@@ -1,0 +1,49 @@
+{
+  "id": "shingle-bay",
+  "name": "Shingle Bay",
+  "kind": "scene",
+  "category": "made-by-hand",
+  "about": "A little town on a bay, with a lighthouse, sails and smoke from the chimneys.",
+  "added": "2026-12-28",
+  "tags": [
+    "town",
+    "village",
+    "harbor",
+    "sea",
+    "lighthouse",
+    "boats",
+    "meadow",
+    "miniature",
+    "day and night"
+  ],
+  "lights": [
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp",
+      "frontTall": "front-tall-1.webp",
+      "frontWide": "front-wide-1.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp",
+      "frontTall": "front-tall-3.webp",
+      "frontWide": "front-wide-3.webp"
+    }
+  ],
+  "peak": {
+    "tall": [
+      0.5,
+      0.267
+    ],
+    "wide": [
+      0.5,
+      0.307
+    ]
+  },
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

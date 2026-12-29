@@ -60,7 +60,7 @@ def paint(b):
 
 
 # ---- Plain houses for the lanes, so that not every roof is an app
-def house(wall, roof, w=17, d=13, h=21, up=15, door="#2C6A74", along="x", floors=1, chimney=1, side=0):
+def house(wall, roof, w=17, d=13, h=21, up=15, door="#2C6A74", along="x", floors=1, chimney=1, side=0, pot=None):
     b = Building(); y = -d; b.box(-w - 1.2, w + 1.2, y - 1.2, d + 1.2, 0, 3, stone(STONE, "#A3937A", 8, 4)); H = h * floors; b.box(-w, w, y, d, 3, 3 + H, wall); b.gable(-w, w, y, d, 3 + H, up, roof, wall, along=along, over=2.6)
     for f in range(floors):
         z = 8 + f * h
@@ -68,7 +68,7 @@ def house(wall, roof, w=17, d=13, h=21, up=15, door="#2C6A74", along="x", floors
         b.window("left", -w, side, z + 1, 6.4, 8.6, 0, bars=(2, 2))
     if along == "y": b.window("front", y, 0, H + 6, 5, 6.4, 1., bars=(2, 2))
     b.door("front", y, 0, 3, 6.8, 12.6, .5, wood(door, 3)); b.ball((2.2, y - 1.4, 8.6), .6, GOLD)
-    if chimney: x = w * .5 * chimney; q = 3 + H + up * (.55 if along == "x" else .2); b.box(x - 2.6, x + 2.6, 1, 6, q, 3 + H + up + 7, brick("#B4513A")); b.box(x - 3.3, x + 3.3, .3, 6.7, 3 + H + up + 6, 3 + H + up + 8, trim)
+    if chimney: x = w * .5 * chimney; q = 3 + H + up * (.55 if along == "x" else .2); b.box(x - 2.6, x + 2.6, 1, 6, q, 3 + H + up + 7, pot or brick("#B4513A")); b.box(x - 3.3, x + 3.3, .3, 6.7, 3 + H + up + 6, 3 + H + up + 8, trim)
     return b
 
 
@@ -103,9 +103,34 @@ def lighthouse():
     b = town.flashlight(); b.pieces = [p for p in b.pieces if p.shade or not (len(p.cells) == 1 and abs(p.cells[0][2][0] @ EYE - 1) < 1e-6)]; return b      # its beam is painted into the air
 
 
-BRICK, CREAMY, PINK, BLUE_, GREEN_, YELLOW = brick(), plaster("#F1E2C4"), plaster("#E9A08E"), plaster("#7FA9C4"), plaster("#9DBB8A"), plaster("#EDBE62"); RED = TILE; TEAL_ = shingle("#3F8F86", "#2F716C"); PLUM = shingle("#8A5A7C", "#6E4564"); BLUE = shingle("#4A78B8", "#3A629C"); GREENR = shingle("#4F8A5C", "#3D6F4A"); MOSS = shingle("#C08A4A", "#A3703A")
+def walker(coat="#C23B2C", legs="#33415C", hair="#5A3A24", skin="#D9A07A", hat=None, x=0., s=1., b=None):
+    b = b or Building(); m = plain(coat, .04, .05); at = lambda p: (x + p[0] * s, p[1] * s, p[2] * s)
+    for g, k in ((-1.1, 1.2), (1.1, -1.2)): b.bar(at((g, k, 0)), at((g, 0, 5)), .95 * s, plain(legs, .04, .05), m=10)
+    b.turn(x, 0, [(2.9 * s, 3.8 * s), (2.5 * s, 7 * s), (1.9 * s, 10.6 * s), (.6 * s, 11.6 * s)], m, m=24)
+    for g, k in ((-1, -1.6), (1, 1.2)): b.bar(at((g * 2, 0, 10.2)), at((g * 3.1, k, 5.6)), .8 * s, m, m=10); b.ball(at((g * 3.1, k, 5.2)), .85 * s, plain(skin, .02, .03))
+    b.ball(at((0, 0, 13.6)), 2.3 * s, plain(skin, .02, .03)); b.ball(at((.3, .5, 14.2)), 2.35 * s, plain(hair, .04, .1), .9)
+    if hat: b.turn(x, 0, [(3.7 * s, 14.9 * s), (3.7 * s, 15.3 * s), (2.1 * s, 15.5 * s), (1.7 * s, 17.4 * s), (.05, 17.6 * s)], plain(hat, .04, .06), m=24)
+    return b
+
+
+def pair(): return walker("#F0B23C", "#5A3A24", "#8A4A2A", "#E8B790", x=4.6, s=.68, b=walker("#2C6A74", "#33415C", "#2E2320", "#B97F58", "#EDE0C4", x=-3))
+
+
+def cart():
+    b = Building(); w = wood("#B4703C", 3)
+    for y in (6.4, -6.4):
+        if y < 0: b.box(-10, 10, -5.4, 5.4, 6, 11, w); [b.ball((x, k, 11.6), 3., q, .8) for x, k, q in ((-6.4, 2, plain("#E9883A", .2, .05)), (-1, 2.4, grass("#6FA04A")), (5, 2, plain("#C23B2C", .2, .05)), (-4, -2, grass("#5C9A48")), (1.6, -2, plain("#F0B23C", .2, .05)), (6.6, -2, plain("#E9883A", .2, .05)))]
+        t = np.linspace(0, math.tau, 25); [b.bar((1 + 5.2 * math.cos(i), y, 5.4 + 5.2 * math.sin(i)), (1 + 5.2 * math.cos(j), y, 5.4 + 5.2 * math.sin(j)), .75, wood(OAK), m=8, ends=False) for i, j in zip(t, t[1:])]; [b.bar((1 - 5 * math.cos(i), y, 5.4 - 5 * math.sin(i)), (1 + 5 * math.cos(i), y, 5.4 + 5 * math.sin(i)), .5, wood(OAK), m=8) for i in (0, math.pi / 3, 2 * math.pi / 3)]
+    b.bar((-10, -4, 8), (-21, -4, 9.6), .6, w, m=8); return walker("#C23B2C", "#33415C", "#5A3A24", "#D9A07A", "#EDE0C4", x=-23, b=b)
+
+
+BRICK, CREAMY, PINK, BLUE_, GREEN_, YELLOW, SAGE, WHITISH, CREAMSTONE = brick(), plaster("#F1E2C4"), plaster("#E9A08E"), plaster("#7FA9C4"), plaster("#9DBB8A"), plaster("#EDBE62"), plaster("#C9CFA0"), plaster("#F4EFE4"), stone("#E3D3B0", "#A3937A", 5, 3); RED = TILE; TEAL_ = shingle("#3F8F86", "#2F716C"); PLUM = shingle("#8A5A7C", "#6E4564"); BLUE = shingle("#4A78B8", "#3A629C"); GREENR = shingle("#4F8A5C", "#3D6F4A"); MOSS = shingle("#C08A4A", "#A3703A")
 OWN = dict(lighthouse=lighthouse, lamp=lamp, boat=boat, boat2=lambda: boat("#EDBE62", "#2F6FA8"), tree0=lambda: tree(), tree1=lambda: tree("#6FA04A", .9, 1), tree2=lambda: tree("#4E8A4C", 1.1, 2), bush0=lambda: bush(), bush1=lambda: bush("#6FA04A", 1), pine=lambda: tree("#3F7A52", 1., 9),
     h0=lambda: house(BRICK, SLATE), h1=lambda: house(CREAMY, RED, 15, 12, 20, 15, "#C23B2C", "y"), h2=lambda: house(BLUE_, RED, 16, 13, 19, 14, "#F0B23C"), h3=lambda: house(YELLOW, TEAL_, 13, 12, 19, 15, "#2F7350", "y", 2), h4=lambda: house(BRICK, BLUE, 14, 12, 19, 14, "#2F7350", "y", 2, -1),
-    h5=lambda: house(GREEN_, MOSS, 18, 12, 20, 14, "#8A5A34"), h6=lambda: house(PINK, SLATE, 17, 13, 19, 14, "#2C6A74", "x", 2), h7=lambda: house(CREAMY, GREENR, 19, 13, 20, 15, "#C23B2C"), h8=lambda: house(CREAMY, PLUM, 13, 12, 20, 16, "#2C6A74", "y"))
-POT = dict(h0=(8.5, 47), h1=(7.5, 46), h2=(8, 44), h3=(6.5, 64), h4=(-7, 63), h5=(9, 45), h6=(8.5, 63), h7=(9.5, 46), h8=(6.5, 47))      # where the smoke comes out: x and height
+    h5=lambda: house(GREEN_, MOSS, 18, 12, 20, 14, "#8A5A34"), h6=lambda: house(PINK, SLATE, 17, 13, 19, 14, "#2C6A74", "x", 2), h7=lambda: house(CREAMY, GREENR, 19, 13, 20, 15, "#C23B2C"), h8=lambda: house(CREAMY, PLUM, 13, 12, 20, 16, "#2C6A74", "y", pot=CREAMSTONE),
+    h9=lambda: house(BLUE_, SLATE, 15, 13, 21, 16, "#C23B2C", "y", 1, -1, pot=CREAMSTONE), h10=lambda: house(SAGE, RED, 19, 12, 20, 14, "#F0B23C", "x", 1, -1), h11=lambda: house(YELLOW, PLUM, 17, 13, 20, 15, "#2C6A74", "x", 1, 0), h12=lambda: house(BLUE_, MOSS, 14, 12, 19, 14, "#C23B2C", "y", 2, 1, pot=CREAMSTONE),
+    h13=lambda: house(PINK, TEAL_, 16, 12, 20, 15, "#8A5A34", "x", 1, -1, pot=CREAMSTONE), h14=lambda: house(WHITISH, BLUE, 18, 13, 19, 14, "#2F7350", "x", 2, -1), h15=lambda: house(BRICK, MOSS, 16, 12, 21, 15, "#EDE0C4", "y", 1, 0), h16=lambda: house(PINK, GREENR, 15, 12, 20, 16, "#2C6A74", "y", 1, -1, pot=CREAMSTONE),
+    h17=lambda: house(YELLOW, RED, 17, 13, 20, 14, "#2C6A74", "x", 1, 1, pot=CREAMSTONE),
+    walker=walker, walker1=lambda: walker("#6E4A86", "#2E2320", "#2E2320", "#8A5A3C"), walker2=lambda: walker("#3F8F5C", "#6A4A30", "#C9833A", "#EBC09A", "#C23B2C"), pair=pair, cart=cart)
+POT = dict(home=(10.6, 58.7), h1=(7.5, 46), h2=(8, 44), h5=(9, 45), h6=(8.5, 63), h7=(9.5, 46), h9=(-7.5, 48), h10=(-9.5, 45), h12=(7, 63), h14=(-9, 63))      # where the smoke comes out: x and height; for the cottage right and up on the picture
 make = lambda name: (OWN.get(name) or town.THINGS[name])()
