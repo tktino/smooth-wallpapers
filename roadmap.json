@@ -483,6 +483,11 @@
      "t": "One switch shows every setting at once",
      "s": "next",
      "who": "app"
+    },
+    {
+     "t": "A contact widget keeps its place on your other devices, with a tap to choose who",
+     "s": "next",
+     "who": "app"
     }
    ]
   },
