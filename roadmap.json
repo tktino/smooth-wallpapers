@@ -489,46 +489,46 @@
   {
    "name": "1.60.1",
    "title": "Settings made simple",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Settings in five named sections, with more space between them",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "You only see settings that do something on your phone",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "A short page for everybody, and every setting one step behind",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "One switch shows every setting at once",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "A contact widget keeps its place on your other devices, with a tap to choose who",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "Your newest downloads, set up in the welcome",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "Home and Recents close an open dock",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "On phones with real keys, the keyboard no longer comes back by itself",
-     "s": "now"
+     "s": "done"
     }
    ]
   },
