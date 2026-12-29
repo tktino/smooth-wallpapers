@@ -17,6 +17,14 @@ lin = lambda h: rgb(h) ** 2.2
 SUN = np.array([-.50, -.60, .625], F); SUN = SUN / np.sqrt((SUN * SUN).sum())
 
 
+def cells(x, y, size, no):
+    """A field of cells: how far each spot is from the border between two, and a number for each cell with the distance from its middle."""
+    i, j = np.floor(x / size), np.floor(y / size); one, two, who = np.full(x.shape, 9e9, F), np.full(x.shape, 9e9, F), np.zeros(x.shape, F); r = lambda a, b, n: np.modf(np.abs(np.sin(a * 127.1 + b * 311.7 + n * 74.7 + no * 17.3)) * 4375.85)[0]
+    for a in (-1, 0, 1):
+        for b in (-1, 0, 1): u, v = i + a, j + b; d = np.hypot(x - (u + .1 + .8 * r(u, v, 1)) * size, y - (v + .1 + .8 * r(u, v, 2)) * size).astype(F); near = d < one; two = np.where(near, one, np.minimum(two, d)); who = np.where(near, r(u, v, 3), who); one = np.where(near, d, one)
+    return two - one, who, one
+
+
 def crack(line, much=.75, no=1):
     """How a break runs: nearly straight stretches with small sudden turns, never a smooth curve."""
     p = even(path(line), 1.); n = len(p); r = np.random.default_rng(no); t = np.gradient(p, axis=0); t /= np.maximum(np.hypot(*t.T), 1e-6)[:, None]; q = [0.]
@@ -72,21 +80,25 @@ class Ware(Sheet):
 
     def ware(s, pts, glaze, flat=60., holes=(), uneven=.28, lean=(0, 0), keep=False, cast=.50, thin=1., gloss=1., foot=0., grooves=()):
         """flat: how high the body may swell at most: 40 and more is thrown and round, 14 and less pressed in a mold, with a rounded edge and a nearly level face. foot: so far above its lowest point the glaze stops and the clay is bare. grooves: (line, width, depth), pressed into the clay; there the glaze pools."""
-        p, a, b, sl, on, d, x, y, gx, gy = s.form(pts, flat, holes, uneven, lean, grooves); n = s.look(gx, gy); f = n @ SUN; one, two, deep = map(lin, glaze); no = s.no * 7; top, size = p.min(0), np.ptp(p, axis=0); big = float(min(size.max() / 60, 1)); clay = lin("#E2C49C") * .55 + one * .45
+        p, a, b, sl, on, d, x, y, gx, gy = s.form(pts, flat, holes, uneven, lean, grooves); n = s.look(gx, gy); f = n @ SUN; one, two, deep = map(lin, glaze); no = s.no * 7; top, size = p.min(0), np.ptp(p, axis=0); big = float(min(size.max() / 60, 1)); dark = glaze is DARK; clay = lin("#D8AC80") * .72 + one * .28 if dark else lin("#E6C79E") * .66 + one * .34
         # how thick the glaze lies: thin on edges and ridges, thicker in hollows and further down, never quite even
         T = .88 + big * (.34 * ((y - top[1]) / size[1] - .5) + .26 * cloudy(x, y, 24, no + 2) + .10 * cloudy(x, y, 7, no + 3)) + .035 * cloudy(x, y, 1.2, no + 4) - .36 * np.clip(s.ridge, 0, 1.5) + .75 * np.clip(-s.ridge, 0, 1.5) + .30 * big * np.clip(.8 + .8 * cloudy(x, y, 15, no + 10), 0, 1.6) * np.exp(-((d - 5.2) / 2.4) ** 2)
-        edge = np.clip(d, 0, 99) / ((1.15 + .45 * cloudy(x, y, 6, no + 5)) * (.45 + .55 * big)); T = T * (1 - thin * .92 * np.exp(-np.maximum(edge, 0) ** 1.5)); bare = np.zeros_like(d)
+        edge = np.clip(d, 0, 99) / ((1.75 if dark else 1.25) * (1 + .40 * cloudy(x, y, 6, no + 5)) * (.45 + .55 * big)); T = T * (1 - thin * .92 * np.exp(-np.maximum(edge, 0) ** 1.5)); bare = np.zeros_like(d)
         if foot: line = p[:, 1].max() - foot + .5 * cloudy(x, y, 9, no + 6) + .25 * cloudy(x, y, 3, no + 7); bare = step(-.10, .10, y - line); T = T + .75 * np.exp(-((line - y - 1.) / 1.5) ** 2) * (y < line)
         C = np.stack([np.interp(T, [.02, .34, .92, 1.75], [clay[i], one[i] * .80 + two[i] * .20, two[i], deep[i] * .80 + two[i] * .20]) for i in range(3)], -1).astype(F)
+        if big > .3: far, who, mid = cells(x + .8 * cloudy(x, y, 5, no + 11), y + .8 * cloudy(x, y, 5, no + 12), 8.5, no); C = C * (1 - .13 * np.exp(-(far / .16) ** 2) * step(.35, .9, T) * (.5 + .5 * who))[..., None]; _, who, mid = cells(x, y, 6.5, no + 1); C = C * (1 - .30 * (who > .72) * np.exp(-(mid / (.17 + .12 * who)) ** 2))[..., None]        # a fine net of cracks in the glaze, and a few pits
         lit = .34 + 1.06 * np.clip(f, 0, 1) ** 1.05; C = C * lit[..., None] * (np.array([1., 1., 1.], F) + np.clip(f - .62, -.5, .4)[..., None] * np.array([.10, .02, -.10], F))
         # one window, mirrored once in each body, and the bright room, softly
         rx, ry, rz = 2 * n[..., 2] * n[..., 0], 2 * n[..., 2] * n[..., 1], 2 * n[..., 2] ** 2 - 1; u, v = (rx * .80 + ry * -.60 + .06) / .24, (rx * .60 + ry * .80 + .74) / .17; w = np.exp(-(np.abs(u) ** 2.6 + np.abs(v) ** 2.6)) * step(-.25, .1, rz) * step(.3, 1.1, d) * on; q = s.dim(w, 1.6) * (1 - .35 * ((x - top[0]) / size[0] + (y - top[1]) / size[1])); j = np.unravel_index(int(np.argmax(q)), q.shape); at = np.hypot(x - x[j], y - y[j]) / (4. + .13 * size.max()); w = s.dim(w * np.exp(-at ** 4), .34 if flat > 14 else .55); w = w * min(1 / max(float(w.max()), 1e-3), 3.)
         if flat <= 14:                                            # on a level piece the window lies along the edge that turns toward it
             q = np.exp(-(np.abs(d - 3.5) / 1.35) ** 3) * on; j = np.unravel_index(int(np.argmax(q * np.clip(gx * .6 + gy * .8, 0, 1) * np.exp(-(((x - top[0]) / size[0] - .20) ** 2 + ((y - top[1]) / size[1] - .10) ** 2) / .05))), q.shape); w = s.dim(q * np.exp(-(np.hypot(x - x[j], y - y[j]) / (2.5 + .13 * size.max())) ** 4) * np.clip(gx * 2 + gy * 2.6 + .35, 0, 1), .34); w = 1.1 * big * w / max(float(w.max()), 1e-3)
         face = np.exp(-(((x - top[0]) / size[0] * .7 + (y - top[1]) / size[1] * .7 - .34) / .16) ** 2) * step(3, 9, d) * (flat <= 14) * big
+        s.win = np.zeros((s.H, s.W), F); s.win[sl] = w * on; w = w * (gloss >= 1)
         wide = np.exp(-((rx + .45) ** 2 + (ry + .55) ** 2) / .34); far = np.clip(1 - n[..., 2], 0, 1) ** 2.4; C = C + (gloss * (.50 * w + .055 * wide + .045 * face))[..., None] * lin("#FFF8EC") + (gloss * far * .10 * step(-.2, .8, -ry))[..., None] * lin("#DCE6F4") + (gloss * .10 * far * step(.35, .95, ry))[..., None] * lin("#FFD9A8")
         if foot: B = lin("#C99C70") * (.36 + 1.0 * np.clip(f, 0, 1))[..., None] * (1 + .12 * cloudy(x, y, .55, no + 8) + .10 * cloudy(x, y, 4, no + 9))[..., None]; B = B * (1 - .35 * np.exp(-((y - line) / .5) ** 2))[..., None] + (.10 * np.exp(-((y - line - .5) / .9) ** 2))[..., None] * lin("#B4511E"); C = C * (1 - bare)[..., None] + B * bare[..., None]
         return s.lay(sl, on, C, np.stack([gx, gy], -1), keep, cast)
+
+    def glint(s, much=1.): s.C = s.C + (.50 * much * s.win)[..., None] * lin("#FFF8EC"); return s
 
     def bare(s, pts, flat=6., holes=(), clay=CLAY, **q):
         """Clay without glaze: matt, a little sandy."""
