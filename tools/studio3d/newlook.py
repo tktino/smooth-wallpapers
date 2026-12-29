@@ -15,7 +15,7 @@ static Look stuff(float id, float3 p, float3 n) { Look m; int k = int(id + .5);
         float sky = smoothstep(.30, .42, r.y) * (1 - .55 * smoothstep(.70, .95, r.y)); float side = smoothstep(.06, .0, abs(r.x + .62) - .08) + .7 * smoothstep(.05, .0, abs(r.x - .70) - .05);
         m.glow = float3(.92, .95, 1.0) * (.52 * sky + .40 * side + .12 * smoothstep(-.35, -.75, r.y)); }
     else if (k == 13) { float3 g = cells(p * 70); m.col = float3(.030, .026, .025) * (.55 + .9 * smoothstep(.0, .35, g.y - g.x)); m.rough = .95; }   // woven cloth
-    else if (k == 14) { m.col = lin(0x9C6F45); m.rough = .8; }                                                                            // thread
+    else if (k == 14) { m.col = lin(0x6E4526); m.rough = .8; }                                                                            // thread
     else if (k == 15) { m.col = lin(0x34150A); m.coat = .4; m.coatrough = .34; m.rough = .7; }                                            // piping of the seam
     return m; }
 """
