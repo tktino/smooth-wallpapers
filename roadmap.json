@@ -395,6 +395,45 @@
    ]
   },
   {
+   "name": "1.59.7",
+   "title": "Only a swipe opens the dock",
+   "state": "now",
+   "items": [
+    {
+     "t": "A tap near the edge goes to the app, a swipe brings the dock",
+     "s": "now",
+     "who": "amd"
+    },
+    {
+     "t": "Panels stay whole when the phone is turned",
+     "s": "now",
+     "who": "amd"
+    },
+    {
+     "t": "Search answers the finger sooner",
+     "s": "now",
+     "who": "amd"
+    }
+   ]
+  },
+  {
+   "name": "1.59.8",
+   "title": "One place for wallpapers",
+   "state": "next",
+   "items": [
+    {
+     "t": "One gallery for all wallpapers, with your own photo first",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "While a theme or icon set arrives, you see what is coming",
+     "s": "next",
+     "who": "app"
+    }
+   ]
+  },
+  {
    "name": "1.60",
    "title": "One smooth swipe",
    "state": "now",
@@ -418,6 +457,28 @@
      "t": "Typing \"30 min a day\" with an app sets the limit, and three smaller mends",
      "s": "now",
      "who": "app"
+    }
+   ]
+  },
+  {
+   "name": "1.61",
+   "title": "Every app matches",
+   "state": "next",
+   "items": [
+    {
+     "t": "Apps an icon set has no picture for get its look too, made on your phone",
+     "s": "next",
+     "who": "nvidia"
+    },
+    {
+     "t": "The first 101 pictures for single apps",
+     "s": "next",
+     "who": "nvidia"
+    },
+    {
+     "t": "Any app can keep its own icon, and one tap brings all back",
+     "s": "next",
+     "who": "nvidia"
     }
    ]
   },
