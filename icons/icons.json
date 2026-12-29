@@ -46347,6 +46347,490 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "paper-and-steel",
+   "name": "Paper and Steel",
+   "about": "Things from a desk, many with a small tool across them: a letter and its opener, a map and a red pencil, a brass bell.",
+   "tags": [
+    "desk",
+    "realistic",
+    "paper",
+    "metal",
+    "wood",
+    "retro"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "colors": [
+    "#F4F2EA",
+    "#C3CAD0",
+    "#2B74CC",
+    "#C52B1E",
+    "#E3B84C",
+    "#8A4C24",
+    "#23282D"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/paper-and-steel/preview/day.webp",
+     "bytes": 29362,
+     "sha256": "900aa18e827c03d5fa5f38ad00cb2058c98038990c1c69b9cac0744edaf73da2"
+    },
+    "night": {
+     "path": "icons/paper-and-steel/preview/night.webp",
+     "bytes": 28594,
+     "sha256": "c33081546ab20490c89628c80fc4014cf0e4a75af83e6c169443029df5bd7ead"
+    }
+   },
+   "files": {
+    "assistant.webp": {
+     "path": "icons/paper-and-steel/assistant.webp",
+     "bytes": 14320,
+     "sha256": "d33f810d5570eeea01505322acc63a626f71bd9ff73c972743feca8b2acfa51f"
+    },
+    "bank.webp": {
+     "path": "icons/paper-and-steel/bank.webp",
+     "bytes": 11082,
+     "sha256": "cc2daef4019546ca20c19ec19674ad92672dec0e574ef3898f7bfe99b5949684"
+    },
+    "books.webp": {
+     "path": "icons/paper-and-steel/books.webp",
+     "bytes": 26750,
+     "sha256": "c86ced19371b0f760fdc0339767672d29f1f8c75502eec1b90f91252b2f868e2"
+    },
+    "browser.webp": {
+     "path": "icons/paper-and-steel/browser.webp",
+     "bytes": 30404,
+     "sha256": "818b5ab5341c20155de761a7fb8ee6deccd32d7686c6cae22d01ef40fc333765"
+    },
+    "calculator.webp": {
+     "path": "icons/paper-and-steel/calculator.webp",
+     "bytes": 12150,
+     "sha256": "4d7acaf181ed368757b0a4ef09d957685c826d10cb1242404924f081c7017848"
+    },
+    "calendar.webp": {
+     "path": "icons/paper-and-steel/calendar.webp",
+     "bytes": 25864,
+     "sha256": "38849ddc99a0cc88f71befb9e4eda718d553068843b2d6e1dd9735bb1dda2d6b"
+    },
+    "calm.webp": {
+     "path": "icons/paper-and-steel/calm.webp",
+     "bytes": 21092,
+     "sha256": "c392d77fbdb98a6562cd44ae577194114ca8f61fc838ab6afb5004e99237325d"
+    },
+    "camera.webp": {
+     "path": "icons/paper-and-steel/camera.webp",
+     "bytes": 20292,
+     "sha256": "936dc949627aaf59700394236e6b7685ead4d94f37e34e21064aa0e80b6fb646"
+    },
+    "car.webp": {
+     "path": "icons/paper-and-steel/car.webp",
+     "bytes": 23636,
+     "sha256": "ecf755bfef9f386bcbcc5ec6590ac0a2a669e56addcbc6cb8f626ada569776e3"
+    },
+    "clock.webp": {
+     "path": "icons/paper-and-steel/clock.webp",
+     "bytes": 21906,
+     "sha256": "ae58070d0cb4d2b025268c0bb194eaa6bb9c7c505d36685bbd7010506a0b24c0"
+    },
+    "cloud.webp": {
+     "path": "icons/paper-and-steel/cloud.webp",
+     "bytes": 24194,
+     "sha256": "dd3f24575ef2f6297f7c5130fb2273908bdd9bacc61ec5389f2f3185d4a01689"
+    },
+    "coffee.webp": {
+     "path": "icons/paper-and-steel/coffee.webp",
+     "bytes": 25286,
+     "sha256": "c678ebef8a83fe1c6d132aa10db332e119e728aceaeb830a46f059503a6f5b31"
+    },
+    "compass.webp": {
+     "path": "icons/paper-and-steel/compass.webp",
+     "bytes": 24328,
+     "sha256": "d97fc1a14b988e4cb49c36f018b19780fa7b502b101eda33ad3977b2925fb488"
+    },
+    "contacts.webp": {
+     "path": "icons/paper-and-steel/contacts.webp",
+     "bytes": 29318,
+     "sha256": "7e21549c85f0b2947e7b34ca7ba2bc888a68b420310f16a9de7dc9bbfdbbaee0"
+    },
+    "downloads.webp": {
+     "path": "icons/paper-and-steel/downloads.webp",
+     "bytes": 11680,
+     "sha256": "1a00eac3196feb4f0467e3091607e3c914198addaa23648c7d032f9e19fa8a42"
+    },
+    "drawing.webp": {
+     "path": "icons/paper-and-steel/drawing.webp",
+     "bytes": 24980,
+     "sha256": "a685326d33dcab569dcb3677f81c5d452106edce7f4761c56c316ad27197345e"
+    },
+    "files.webp": {
+     "path": "icons/paper-and-steel/files.webp",
+     "bytes": 10356,
+     "sha256": "1562e5d746efacde8f2cbae072dd1bd59480a320b12a9b7dd771c81a172fcd5f"
+    },
+    "fitness.webp": {
+     "path": "icons/paper-and-steel/fitness.webp",
+     "bytes": 28886,
+     "sha256": "7c28c0a1a42f7ef923b225bf61702f0b36b78b76811dd32bb0d18d467c75d11b"
+    },
+    "flashlight.webp": {
+     "path": "icons/paper-and-steel/flashlight.webp",
+     "bytes": 17006,
+     "sha256": "393f05d7e81b722d3d39daf8a81d87d898b78cf38e543730bb098ed7d9e865e5"
+    },
+    "flights.webp": {
+     "path": "icons/paper-and-steel/flights.webp",
+     "bytes": 24362,
+     "sha256": "09e27188833b4781f2c817fd2a19ce061e3de543fe982f9dbec281a565d663df"
+    },
+    "food.webp": {
+     "path": "icons/paper-and-steel/food.webp",
+     "bytes": 28884,
+     "sha256": "2e3c468e75bac5223d01932ed0ffd947e14d23cf9e9fe3ec9ea50dbed3ff9ec7"
+    },
+    "games.webp": {
+     "path": "icons/paper-and-steel/games.webp",
+     "bytes": 19842,
+     "sha256": "082eac96cad07ed3314605909178f2d010261c589633a1dd091cbb9de7a07c87"
+    },
+    "gifts.webp": {
+     "path": "icons/paper-and-steel/gifts.webp",
+     "bytes": 24276,
+     "sha256": "a06db01dcd736390a73f81be5d083b4fe9077d3197ac651cb7cef535b4bad241"
+    },
+    "health.webp": {
+     "path": "icons/paper-and-steel/health.webp",
+     "bytes": 21586,
+     "sha256": "1b500ee7203eb48906e18004f931dea374877efbfaadae7b275b3e44f76776f3"
+    },
+    "home.webp": {
+     "path": "icons/paper-and-steel/home.webp",
+     "bytes": 22952,
+     "sha256": "49ed642a93017b74f26ae104210a9609e6e4061dea334dc3dc5f3b1341d44b2d"
+    },
+    "mail.webp": {
+     "path": "icons/paper-and-steel/mail.webp",
+     "bytes": 22544,
+     "sha256": "e571e6a56a6610cb7e92a12ec457207def16c06623c6f1d5ff9fbda83c6f2c53"
+    },
+    "maps.webp": {
+     "path": "icons/paper-and-steel/maps.webp",
+     "bytes": 24612,
+     "sha256": "337e39577af67fbb323acac964bc1a6b6985f2ff7bf4d507349189c624ff9675"
+    },
+    "meetings.webp": {
+     "path": "icons/paper-and-steel/meetings.webp",
+     "bytes": 28322,
+     "sha256": "881b5c90843e6639108128a9ee9e28d9ab5bbc3c80cfbb7870049451469182a0"
+    },
+    "messages.webp": {
+     "path": "icons/paper-and-steel/messages.webp",
+     "bytes": 19702,
+     "sha256": "6f4d96f8d3206abd6a13463ff811a9a3dced25ac17dfbec689907defd4dd3977"
+    },
+    "music.webp": {
+     "path": "icons/paper-and-steel/music.webp",
+     "bytes": 21652,
+     "sha256": "5802b1d63d5bf8b01d21a0baf6b43edf67d65055474ae3dc9881d85f1d2cd10b"
+    },
+    "news.webp": {
+     "path": "icons/paper-and-steel/news.webp",
+     "bytes": 30554,
+     "sha256": "418702cd23793f89a58912d71232e3def55dd7c7a42e63c1f424d635f448e024"
+    },
+    "notes.webp": {
+     "path": "icons/paper-and-steel/notes.webp",
+     "bytes": 31254,
+     "sha256": "dcffe6b7954ad069b73b3c66778862637e8f0e02f17c16fe6311b49dea6203af"
+    },
+    "passwords.webp": {
+     "path": "icons/paper-and-steel/passwords.webp",
+     "bytes": 27138,
+     "sha256": "f4d813ae85162f51dfb0c0473db06bb80ba8d0e0c1667d7a587ecaee246fe22d"
+    },
+    "people.webp": {
+     "path": "icons/paper-and-steel/people.webp",
+     "bytes": 19540,
+     "sha256": "2d00db78ebeb8ced18b4292581c96f2556d90e4f8be32668518b1533f0e9d38f"
+    },
+    "pets.webp": {
+     "path": "icons/paper-and-steel/pets.webp",
+     "bytes": 29988,
+     "sha256": "b756b58c492dc1c8626747e4a0992ac78c7ab80f0fb864133bbebc6994fda862"
+    },
+    "phone.webp": {
+     "path": "icons/paper-and-steel/phone.webp",
+     "bytes": 24318,
+     "sha256": "46374ac54c8a6d2e4943c6f61376f4cde7db8c18f0ecaf197a5f270dc333d5fd"
+    },
+    "photos.webp": {
+     "path": "icons/paper-and-steel/photos.webp",
+     "bytes": 24152,
+     "sha256": "25b3420672d42bda4a55a3723671fc19341937d8257aa6b383651bbd9baaff9a"
+    },
+    "plants.webp": {
+     "path": "icons/paper-and-steel/plants.webp",
+     "bytes": 26846,
+     "sha256": "0b7ea156a998e7ed1de99bebdc30994c552352f46f4909144f0685437e4b2777"
+    },
+    "podcasts.webp": {
+     "path": "icons/paper-and-steel/podcasts.webp",
+     "bytes": 22104,
+     "sha256": "6ab9e80292b9c7a0aab4a2b60462997e36c7577460b083b128644bcaf22fcabd"
+    },
+    "radio.webp": {
+     "path": "icons/paper-and-steel/radio.webp",
+     "bytes": 18714,
+     "sha256": "57ef8a195e87e10fed737ac93ef2d3bee03138d379550c5646b1b7b9e02da03c"
+    },
+    "recipes.webp": {
+     "path": "icons/paper-and-steel/recipes.webp",
+     "bytes": 25608,
+     "sha256": "2ed1be078e7ea9688cfd14a94e58da410edaaa2387d36e23e7bc64f987240cfe"
+    },
+    "recorder.webp": {
+     "path": "icons/paper-and-steel/recorder.webp",
+     "bytes": 24974,
+     "sha256": "a34de1d1e93eae56f62d3eb2292b84abbe9cfe295032f4edafe5dea696c3a53a"
+    },
+    "scanner.webp": {
+     "path": "icons/paper-and-steel/scanner.webp",
+     "bytes": 26310,
+     "sha256": "c86e0acb99d7692bc6c8c298e6a862333281bc7ef84901d0baa41dffce9f8b5f"
+    },
+    "school.webp": {
+     "path": "icons/paper-and-steel/school.webp",
+     "bytes": 26426,
+     "sha256": "356d94ded17f9dbefd28fca7ca33cf868fd06e3b912ec69283126fc96635a2f5"
+    },
+    "search.webp": {
+     "path": "icons/paper-and-steel/search.webp",
+     "bytes": 25424,
+     "sha256": "106acca4a3778c358a06040cc2b9c301c13752a3c232bc156d6cb4f3e88910fc"
+    },
+    "security.webp": {
+     "path": "icons/paper-and-steel/security.webp",
+     "bytes": 12726,
+     "sha256": "e24e98b78f87a1e7cdca53080175d7422e6eeae0e2424d6baaf5aa9d9082547b"
+    },
+    "settings.webp": {
+     "path": "icons/paper-and-steel/settings.webp",
+     "bytes": 14440,
+     "sha256": "68e4e57044479158cf6c68ea7545082fd221aa5c05ca1b18e85dd17f9f95f148"
+    },
+    "shopping.webp": {
+     "path": "icons/paper-and-steel/shopping.webp",
+     "bytes": 16684,
+     "sha256": "795b553d80cf384f3dd4fbfd1ef0882a2132c486e6e058e429d220f9e3bead0a"
+    },
+    "sleep.webp": {
+     "path": "icons/paper-and-steel/sleep.webp",
+     "bytes": 22660,
+     "sha256": "f7b8b10a015ad81a71bd44dc9b3083a95a0a3dc1468c188c659c3ff4ce58912b"
+    },
+    "sports.webp": {
+     "path": "icons/paper-and-steel/sports.webp",
+     "bytes": 59278,
+     "sha256": "393e5e143f538eb49c182b02145620dacba64067bc1dc17ce651a3b48721cbc7"
+    },
+    "store.webp": {
+     "path": "icons/paper-and-steel/store.webp",
+     "bytes": 18634,
+     "sha256": "54b2cf1584d919dc142e87e0097e6879e280fdebdd1cb7c5a05d5426e9ff4406"
+    },
+    "tasks.webp": {
+     "path": "icons/paper-and-steel/tasks.webp",
+     "bytes": 27812,
+     "sha256": "25bdf250e5b9900a3a2189d30cedf9c3548239711f8ae621ad4fe66a33d21cd9"
+    },
+    "tickets.webp": {
+     "path": "icons/paper-and-steel/tickets.webp",
+     "bytes": 28124,
+     "sha256": "c9b06e2d6c70139864fdebc06e0087d000919f3a1db261d78218711e8b014921"
+    },
+    "train.webp": {
+     "path": "icons/paper-and-steel/train.webp",
+     "bytes": 11908,
+     "sha256": "1c3bc210921ff4f53f6b0b535a0eb6f48e64fdd05e95a954fe491a5c327abb55"
+    },
+    "translate.webp": {
+     "path": "icons/paper-and-steel/translate.webp",
+     "bytes": 30342,
+     "sha256": "1218a156fff021b67c3e30bdd6958403eb1fdc6c805ea5441ecbdb24c7c8af0a"
+    },
+    "travel.webp": {
+     "path": "icons/paper-and-steel/travel.webp",
+     "bytes": 30900,
+     "sha256": "5d35af7fbcc185f6eb47d0a1d3564eb2c14b356ff97796b039a08d74b3439270"
+    },
+    "tv.webp": {
+     "path": "icons/paper-and-steel/tv.webp",
+     "bytes": 10428,
+     "sha256": "5113b5447cf8aef92a69da89a88c9d5591a11df974896b7cc39abb12c468c508"
+    },
+    "video.webp": {
+     "path": "icons/paper-and-steel/video.webp",
+     "bytes": 23572,
+     "sha256": "1994a3b61e678e489bca929153597c7fa5288dd56f392df2534642435c38c1e2"
+    },
+    "wallet.webp": {
+     "path": "icons/paper-and-steel/wallet.webp",
+     "bytes": 27368,
+     "sha256": "d9c5c790a05b71cba87f274a28342567b1efab3447c88b5ba277d0e1055c83ac"
+    },
+    "weather.webp": {
+     "path": "icons/paper-and-steel/weather.webp",
+     "bytes": 24566,
+     "sha256": "8500467d9e5121a4f6570ae8efabd344864d220f5abab942406913351abfcad9"
+    },
+    "work.webp": {
+     "path": "icons/paper-and-steel/work.webp",
+     "bytes": 25842,
+     "sha256": "af03f901ccc88c054b56e03689d4210f11135e5ca690c1c582f7b677b7e88b3d"
+    }
+   },
+   "bytes": 1430898,
+   "day": {
+    "drawn": {
+     "assistant": "assistant.webp",
+     "bank": "bank.webp",
+     "books": "books.webp",
+     "browser": "browser.webp",
+     "calculator": "calculator.webp",
+     "calendar": "calendar.webp",
+     "calm": "calm.webp",
+     "camera": "camera.webp",
+     "car": "car.webp",
+     "clock": "clock.webp",
+     "cloud": "cloud.webp",
+     "coffee": "coffee.webp",
+     "compass": "compass.webp",
+     "contacts": "contacts.webp",
+     "downloads": "downloads.webp",
+     "drawing": "drawing.webp",
+     "files": "files.webp",
+     "fitness": "fitness.webp",
+     "flashlight": "flashlight.webp",
+     "flights": "flights.webp",
+     "food": "food.webp",
+     "games": "games.webp",
+     "gifts": "gifts.webp",
+     "health": "health.webp",
+     "home": "home.webp",
+     "mail": "mail.webp",
+     "maps": "maps.webp",
+     "meetings": "meetings.webp",
+     "messages": "messages.webp",
+     "music": "music.webp",
+     "news": "news.webp",
+     "notes": "notes.webp",
+     "passwords": "passwords.webp",
+     "people": "people.webp",
+     "pets": "pets.webp",
+     "phone": "phone.webp",
+     "photos": "photos.webp",
+     "plants": "plants.webp",
+     "podcasts": "podcasts.webp",
+     "radio": "radio.webp",
+     "recipes": "recipes.webp",
+     "recorder": "recorder.webp",
+     "scanner": "scanner.webp",
+     "school": "school.webp",
+     "search": "search.webp",
+     "security": "security.webp",
+     "settings": "settings.webp",
+     "shopping": "shopping.webp",
+     "sleep": "sleep.webp",
+     "sports": "sports.webp",
+     "store": "store.webp",
+     "tasks": "tasks.webp",
+     "tickets": "tickets.webp",
+     "train": "train.webp",
+     "translate": "translate.webp",
+     "travel": "travel.webp",
+     "tv": "tv.webp",
+     "video": "video.webp",
+     "wallet": "wallet.webp",
+     "weather": "weather.webp",
+     "work": "work.webp"
+    },
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": {
+     "assistant": "assistant.webp",
+     "bank": "bank.webp",
+     "books": "books.webp",
+     "browser": "browser.webp",
+     "calculator": "calculator.webp",
+     "calendar": "calendar.webp",
+     "calm": "calm.webp",
+     "camera": "camera.webp",
+     "car": "car.webp",
+     "clock": "clock.webp",
+     "cloud": "cloud.webp",
+     "coffee": "coffee.webp",
+     "compass": "compass.webp",
+     "contacts": "contacts.webp",
+     "downloads": "downloads.webp",
+     "drawing": "drawing.webp",
+     "files": "files.webp",
+     "fitness": "fitness.webp",
+     "flashlight": "flashlight.webp",
+     "flights": "flights.webp",
+     "food": "food.webp",
+     "games": "games.webp",
+     "gifts": "gifts.webp",
+     "health": "health.webp",
+     "home": "home.webp",
+     "mail": "mail.webp",
+     "maps": "maps.webp",
+     "meetings": "meetings.webp",
+     "messages": "messages.webp",
+     "music": "music.webp",
+     "news": "news.webp",
+     "notes": "notes.webp",
+     "passwords": "passwords.webp",
+     "people": "people.webp",
+     "pets": "pets.webp",
+     "phone": "phone.webp",
+     "photos": "photos.webp",
+     "plants": "plants.webp",
+     "podcasts": "podcasts.webp",
+     "radio": "radio.webp",
+     "recipes": "recipes.webp",
+     "recorder": "recorder.webp",
+     "scanner": "scanner.webp",
+     "school": "school.webp",
+     "search": "search.webp",
+     "security": "security.webp",
+     "settings": "settings.webp",
+     "shopping": "shopping.webp",
+     "sleep": "sleep.webp",
+     "sports": "sports.webp",
+     "store": "store.webp",
+     "tasks": "tasks.webp",
+     "tickets": "tickets.webp",
+     "train": "train.webp",
+     "translate": "translate.webp",
+     "travel": "travel.webp",
+     "tv": "tv.webp",
+     "video": "video.webp",
+     "wallet": "wallet.webp",
+     "weather": "weather.webp",
+     "work": "work.webp"
+    },
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

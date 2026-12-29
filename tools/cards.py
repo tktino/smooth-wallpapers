@@ -603,6 +603,15 @@ def riveted(s, night, dock):
 
 
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
+def clear(s, night, dock):
+    """Clear plastic with light from above. The card is calm: a thin dark rim and one bright line inside. The dock is thick: a bright field in the upper part, and light that gathers at the foot."""
+    up, low = np.clip(s.up, 0, 1), np.clip(-s.up, 0, 1); s.lay("#FFFFFF", soft((1.7 - np.abs(s.e - 1.7)) * 1.8) * (.20 + .8 * up) * (.30 if night else .95))
+    if dock:
+        s.lay("#33424F" if not night else "#000000", np.exp(-np.maximum(s.e, 0) / 2.4) * soft(s.e * 3) * (.30 if not night else .45) * (.45 + .55 * up)); s.lay("#FFFFFF" if not night else "#9FB4D0", np.exp(-(np.maximum(s.e, 0) / 6.5) ** 1.5) * low * (.85 if not night else .22))
+        s.lay("#FFFFFF", soft((s.e - 2.4) * 3) * soft((25 - s.y) * 1.2) * np.clip(1 - (s.y - 3) / 34, 0, 1) * (.17 if night else .90))
+    s.line("#3B4752" if not night else "#C6D3E4", 0, .55, .55 if not night else .38)
+
+
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
     "pastel-street": ("pastel-corner", awning, 0, 20, 22, "Nunito", "Smooth", "Pastel Street", "Four shops, one bench, and time for a cake.", ("#2E2456", "#F4F0FF", "#B8324F"), ("#F5ECFF", "#2A2150", "#FFB0A0")),
@@ -658,6 +667,7 @@ OF = {
     "one-quiet-lily": ("pocket-gloss", plain, 0, 22, 20, "Inter", "Soft", "One Quiet Lily", "Clear water, one flower, and nothing in the way.", ("#12323A", "#F3F8F7", "#B02E66"), ("#EAF2F3", "#13232F", "#F7A3C4")),
     "stay-a-little-longer": ("whittled-wood", whittled, 0, 24, 24, "Nunito", "Soft", "Stay a Little Longer", "A pocket knife, a piece of wood, and nowhere else to be.", ("#33241A", "#FAEFD9", "#A8321F"), ("#F6ECDD", "#1A2830", "#F2B84B")),
     "into-the-wind": ("hammered-copper", riveted, 0, 24, 24, "Lora", "Soft", "Into the Wind", "Beaten copper, green with weather, above the evening clouds.", ("#2A1A18", "#FAEFE2", "#A5421B"), ("#F6ECDD", "#17223F", "#F0A070")),
+    "clear-desk": ("paper-and-steel", clear, 0, 20, 20, "Inter", "Soft", "Clear Desk", "Everything is put away, and the sun is still out.", ("#1E2A36", "#E9ECEE", "#941C12"), ("#EEF2F7", "#1B2129", "#FFB86B")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),
@@ -688,6 +698,13 @@ def mixed(color, k, night):
     a[1, 1:-1] = a[1:-1, 1] = (255, 255, 255) if not night else (102, 153, 255); a[0] = a[:, 0] = (134, 134, 134); a[-1] = a[:, -1] = 0; return Image.fromarray(a).resize((432, 432), 0)
 
 
+def button(color, k, night):
+    """A plate as a clear button: the upper half bright, its lower end a soft bow, light at the foot."""
+    y, x = np.mgrid[0:432, 0:432] / 431; c = np.zeros((432, 432, 3)) + rgb(color) * (.93 + .035 * k); lay = lambda a, to: c * (1 - a[..., None]) + rgb(to) * a[..., None]
+    c = c * (.90 + .10 * np.clip((y - .5) / .3, 0, 1))[..., None]; c = lay(np.clip((y - .55) / .45, 0, 1) ** 2 * (.75 if not night else .10), "#FFFFFF"); top = .50 - .07 * (2 * x - 1) ** 2; c = lay(np.clip((top - y) * 60 + .5, 0, 1) * (1 - .62 * y / .5) * (.92 if not night else .15), "#FFFFFF")
+    return Image.fromarray(np.uint8(np.clip(c, 0, 1) * 255 + .5))
+
+
 def rgb8(h): return tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
 
 
@@ -704,6 +721,8 @@ def make(ident):
                 pressed(panel, k, part == "night").save(d / f"plate-{k}.webp", "WEBP", lossless=True)
             elif edge is stepped:
                 mixed(panel, k, part == "night").save(d / f"plate-{k}.webp", "WEBP", lossless=True)
+            elif edge is clear:
+                button(panel, k, part == "night").save(d / f"plate-{k}.webp", "WEBP", quality=94, method=6)
             else:
                 plate(panel, k).save(d / f"plate-{k}.webp", "WEBP", quality=90, method=6)
         w = lambda f, r: {"tile": f"{part}/tile.webp", "border": f"{part}/{f}.webp", "slice": 120, "corner": r * 3, "inset": inset}

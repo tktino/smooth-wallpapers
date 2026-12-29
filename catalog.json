@@ -492,6 +492,148 @@
    }
   },
   {
+   "id": "clear-desk",
+   "name": "Clear Desk",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "desk",
+    "wood",
+    "paper",
+    "steel",
+    "pencil",
+    "window",
+    "light",
+    "calm",
+    "realistic",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#8F887C",
+    "#73523C",
+    "#EDD9B8",
+    "#4D3627"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/clear-desk/preview/thumb.webp",
+     "bytes": 4716,
+     "sha256": "c1f9fcc081e47f7ffb548956bb858ae7e03a32204a3043e1b732666e96753bf9",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/clear-desk/preview/tall.webp",
+     "bytes": 18612,
+     "sha256": "9ac0642e700729d427c1d29b91d5d889cb622ac25f2144de5fe146bc736cf23e",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/clear-desk/preview/wide.webp",
+     "bytes": 23138,
+     "sha256": "533e61d9f49ed3b6fdb11582fde5e824d071102810ef95a4aed561b8026a7eaa",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/clear-desk/tall-1.webp",
+      "bytes": 85020,
+      "sha256": "d0e59d25d6faf271156f6b948b1fc7e9dcdea43289df8f457c71419106614284",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/clear-desk/wide-1.webp",
+      "bytes": 142586,
+      "sha256": "ca21dc5d0879ba427e89bc4151c0583831c128ed34b2ee37b64ea02064d459bd",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/clear-desk/front-tall-1.webp",
+      "bytes": 12300,
+      "sha256": "e7bef44253e5a7f87a5d23a1c8da8e77a71e820c6173800057421e494c02aec5",
+      "w": 1082,
+      "h": 1161
+     },
+     "frontWide": {
+      "path": "wallpapers/clear-desk/front-wide-1.webp",
+      "bytes": 9920,
+      "sha256": "188a10a9e5ffbe5aa9cbc8f629e66a934e85ed374a44cf9114cbb51e8ed37711",
+      "w": 2200,
+      "h": 741
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/clear-desk/tall-3.webp",
+      "bytes": 63164,
+      "sha256": "79d339c5da79c86db9195d5bf00f74b65484f74fb63d47fe6cf28ad37fb841ec",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/clear-desk/wide-3.webp",
+      "bytes": 97648,
+      "sha256": "1af51829c813759ae363ff2445d0f147b4bebdf8fa410f477fd09fc35d7b4352",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/clear-desk/front-tall-3.webp",
+      "bytes": 12224,
+      "sha256": "a50114ed7eed86ec8398ef2f41d7d69c6bd24ce7e144ce620d715e1484ed9634",
+      "w": 1082,
+      "h": 1161
+     },
+     "frontWide": {
+      "path": "wallpapers/clear-desk/front-wide-3.webp",
+      "bytes": 9972,
+      "sha256": "3ccadc53a4d9833d3ca8cb123d8a0b9efd792031364b12855236b868ff649e1f",
+      "w": 2200,
+      "h": 741
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/clear-desk/depth-tall.webp",
+     "bytes": 1094,
+     "sha256": "f0eeb8187bc8133e82649b585a4a94cabcafe9c6b5c8e6e8dd21167cba0759bc",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/clear-desk/depth-wide.webp",
+     "bytes": 1212,
+     "sha256": "5123f150ee110c006c60d24df1b4cbf6ab4a20d1ef01223a1dfa0aae3e28c10b",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2459
+    ],
+    "wide": [
+     0.5,
+     0.2793
+    ]
+   }
+  },
+  {
    "id": "drawbridge-down",
    "name": "Drawbridge Down",
    "kind": "scene",

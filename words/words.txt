@@ -979,6 +979,11 @@ Small things beaten by hand from copper, some bright, some gone green, with a li
 Into the Wind	Gegen den Wind
 A weather vane high above the evening clouds: a wild goose of green copper. At night a thin moon lights its wings.	Eine Wetterfahne hoch über den Abendwolken: eine Wildgans aus grünem Kupfer. Nachts beleuchtet ein schmaler Mond ihre Flügel.
 Beaten copper, green with weather, above the evening clouds.	Getriebenes Kupfer, vom Wetter grün, über den Abendwolken.
+Paper and Steel	Papier und Stahl
+Things from a desk, many with a small tool across them: a letter and its opener, a map and a red pencil, a brass bell.	Dinge vom Schreibtisch, oft mit einem kleinen Werkzeug quer darüber: ein Brief und sein Öffner, eine Karte und ein roter Stift, eine Messingglocke.
+Clear Desk	Aufgeräumter Schreibtisch
+A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.	Ein Stift, ein Blatt Papier, und die Sonne quer über dem Tisch. Nachts scheint der Mond herein, und eine Lampe brennt.
+Everything is put away, and the sun is still out.	Alles ist aufgeräumt, und draußen scheint noch die Sonne.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1964,6 +1969,11 @@ Small things beaten by hand from copper, some bright, some gone green, with a li
 Into the Wind	Face au vent
 A weather vane high above the evening clouds: a wild goose of green copper. At night a thin moon lights its wings.	Une girouette bien au-dessus des nuages du soir : une oie sauvage en cuivre vert. La nuit, un mince croissant de lune éclaire ses ailes.
 Beaten copper, green with weather, above the evening clouds.	Du cuivre martelé, verdi par le temps, au-dessus des nuages du soir.
+Paper and Steel	Papier et acier
+Things from a desk, many with a small tool across them: a letter and its opener, a map and a red pencil, a brass bell.	Des objets de bureau, souvent avec un petit outil posé en travers : une lettre et son coupe-papier, une carte et un crayon rouge, une cloche en laiton.
+Clear Desk	Bureau rangé
+A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.	Un crayon, une feuille de papier, et le soleil en travers du bureau. La nuit, la lune entre et une lampe est allumée.
+Everything is put away, and the sun is still out.	Tout est rangé, et il fait encore soleil.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2957,6 +2967,11 @@ Small things beaten by hand from copper, some bright, some gone green, with a li
 Into the Wind	Cara al viento
 A weather vane high above the evening clouds: a wild goose of green copper. At night a thin moon lights its wings.	Una veleta muy por encima de las nubes del atardecer: un ganso salvaje de cobre verde. De noche, una luna fina ilumina sus alas.
 Beaten copper, green with weather, above the evening clouds.	Cobre martillado, verde por la intemperie, sobre las nubes del atardecer.
+Paper and Steel	Papel y acero
+Things from a desk, many with a small tool across them: a letter and its opener, a map and a red pencil, a brass bell.	Cosas de un escritorio, muchas con una pequeña herramienta encima: una carta y su abrecartas, un mapa y un lápiz rojo, una campana de latón.
+Clear Desk	Escritorio despejado
+A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.	Un lápiz, una hoja de papel y el sol sobre el escritorio. De noche entra la luna, y hay una lámpara encendida.
+Everything is put away, and the sun is still out.	Todo está recogido, y aún hace sol.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3968,6 +3983,11 @@ Small things beaten by hand from copper, some bright, some gone green, with a li
 Into the Wind	風に向かって
 A weather vane high above the evening clouds: a wild goose of green copper. At night a thin moon lights its wings.	夕暮れの雲のはるか上に立つ風見。緑青をまとった銅の雁です。夜は細い月が翼を照らします。
 Beaten copper, green with weather, above the evening clouds.	風雨に緑青をまとった槌目の銅、夕暮れの雲の上。
+Paper and Steel	紙とスチール
+Things from a desk, many with a small tool across them: a letter and its opener, a map and a red pencil, a brass bell.	机の上のものたち。小さな道具がそっと添えてあります。手紙とペーパーナイフ、地図と赤えんぴつ、真ちゅうのベル。
+Clear Desk	片づいた机
+A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.	ペンが一本、紙が一枚、机に差しこむ日の光。夜は月明かりが入り、ランプがともります。
+Everything is put away, and the sun is still out.	すっかり片づいて、外はまだいい天気。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4979,3 +4999,8 @@ Small things beaten by hand from copper, some bright, some gone green, with a li
 Into the Wind	바람을 마주하고
 A weather vane high above the evening clouds: a wild goose of green copper. At night a thin moon lights its wings.	저녁 구름 위로 높이 솟은 풍향계. 푸른 녹이 든 구리 기러기예요. 밤이면 가느다란 달이 날개를 비춥니다.
 Beaten copper, green with weather, above the evening clouds.	비바람에 푸르게 물든 두드린 구리, 저녁 구름 위에서.
+Paper and Steel	종이와 강철
+Things from a desk, many with a small tool across them: a letter and its opener, a map and a red pencil, a brass bell.	책상 위의 물건들. 작은 도구가 하나씩 곁들여져 있어요. 편지와 편지칼, 지도와 빨간 연필, 놋쇠 종.
+Clear Desk	말끔한 책상
+A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.	연필 한 자루, 종이 한 장, 책상을 가로지르는 햇빛. 밤에는 달빛이 들고 램프가 켜져요.
+Everything is put away, and the sun is still out.	모두 치웠는데, 아직 해가 떠 있어요.
