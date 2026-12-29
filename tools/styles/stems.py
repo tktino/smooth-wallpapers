@@ -229,8 +229,11 @@ def games(s):                                                # a joystick, from 
     at = (54, 84, 0); k = dict(tilt=25); s.coil([(41, -8), (43, 2), (43, 12)], 5.6, "blue", at=at, seam=0, **k); s.face(at, -9, 40, 5, "blue", **k); s.face(at, -12, 14, 4.6, "yellow", **k); m = frame(0, 25) @ V(0, -14, 0) + V(*at); s.twist([(54, m[1] + 1), (54, 26)], 4.4, ("yellow", "orange"), z=m[2] + 2); s.wood(54, 18, 17, "red", z=20, hole=False); s.button(82, 77, 8, "lime", z=22, sy=.46)
 
 
-def health(s):                                               # a heart of bows, a small cross
-    s.nest(heart_(54, 56, 50), 6, "red", 5, up=5); s.stem([(54, 32, 13), (54, 68, 13)], 6.4, "white"); s.stem([(36, 50, 13), (72, 50, 13)], 6.4, "white")
+def health(s):                                               # a heart that has been looked after: a plaster on it
+    s.nest(heart_(54, 56, 50), 6, "red", 5, up=5); t = lambda q, z: np.c_[tilted(q, -32, (54, 52)), np.full(len(q), float(z))]
+    for v, a, z in ((-8.6, 27, 13), (8.6, 27, 13), (0, 30, 14)): s.stem(t([(54 - a, 52 + v), (54 + a, 52 + v)], z), 5.6, "#EDB184")
+    for u in (-7.5, 0, 7.5): s.stem(t([(54 + u, 43), (54 + u, 61)], 19), 4.8, "#FBE3C8")
+    [s.wood(*t([(54 + u, 52 + v)], 0)[0][:2], 1.9, "brown", z=20, hole=False) for u in (-21, 21) for v in (-5, 5)]
 
 
 def contacts(s):                                             # three hand in hand
@@ -286,9 +289,10 @@ def fitness(s):                                              # a dumbbell from t
     for x, h, c in ((26, 31, "blue"), (15, 25, "blue"), (4, 16, "teal")): [s.stem(t([(54 + z * (54 - x), 54 - h), (54 + z * (54 - x), 54 + h)], 6), 6.4, c) for z in (-1, 1)]
 
 
-def news(s):                                                 # a rolled paper, its end turned to us
-    at = (54, 54, 0); k = dict(turn=50, tilt=20); M = frame(50, 20); s.coil([(18, -56), (18, 56)], 4.8, lambda j, P: "red" if j in (7, 8) else "blue" if j == 0 or j > 13 else "white", at=at, curve=False, seam=-math.pi / 2, **k); s.face(at, -57, 18, 3.8, lambda v: "sky" if int(v * 2) % 2 else "white", **k)
-    for a, u, v in ((-34, -44, -14), (0, -44, -8), (34, -44, -20), (-34, 18, 46), (0, 18, 40), (34, 18, 50)): t = math.radians(90 + a); s.stem([M @ V(21.5 * math.cos(t), y, 21.5 * math.sin(t)) + V(*at) for y in (u, v)], 2.3, "black")
+def news(s):                                                 # a folded front page, a second sheet behind it
+    s.fill(tilted(cushion(16, 4, 100, 96, 3), 9, (54, 54)), 5.2, "#A9DDF7", z=-8, lean=9, edge="sky", er=5); s.fill(cushion(6, 10, 94, 104, 4), 5.4, "white", z=0, edge="blue", er=5)
+    s.stem([(19, 26, 9), (81, 26, 9)], 6, "black"); s.stem([(19, 39, 9), (62, 39, 9)], 4, "black"); s.fill(cushion(16, 50, 50, 78, 2), 4.6, "orange", z=8, inset=3); s.ring(33, 64, 6.4, 3.6, "yellow", z=13); s.stem([(32.6, 64, 13), (33.4, 64, 13)], 4, "yellow")
+    [s.stem([(x, 54, 9), (x, 90, 9)], 2.5, "black") for x in (60, 70, 80)]; s.stem([(19, 89, 9), (48, 89, 9)], 2.5, "black")
 
 
 def books(s):                                                # three backs on a board
@@ -437,9 +441,12 @@ def tasks(s):                                                # done, done, done
     for y, c in ((18, "orange"), (54, "purple"), (90, "pink")): s.fill(cushion(0, y - 16, 33, y + 16, 5), 4.4, "white", z=0, edge="blue", er=4, inset=5.5); s.stem([(9, y - 1, 10), (16, y + 7, 10), (36, y - 13, 10)], 4.6, "green"); s.stem([(50, y, 0), (102, y, 0)], 7, c)
 
 
-def meetings(s):                                             # a round table and four stools, from above
-    for x, y in ((9, 9), (99, 9), (99, 99), (9, 99)): s.rolls(x, y, 17, 5, "red", z=-6)
-    s.rolls(54, 54, 33, 5.4, "teal", z=2); s.ring(54, 54, 34, 6.2, "yellow", z=4); s.button(54, 54, 11, "white", z=9)
+def meetings(s):                                             # a round table and four chairs, seen from a little above
+    def chair(x, y, z, c, near):                             # y: its seat; near: it turns its back to us
+        s.rolls(x, y, 14, 4.6, c, z=z, sy=.52); [s.stem([(x + u, y + 4, z - 6), (x + u, y + 17, z - 6)], 3.6, "brown") for u in (-9, 9)]; b = y + (6 if near else -5); s.bend([(x - 12, b), (x - 12, b - 18), (x - 8, b - 25), (x + 8, b - 25), (x + 12, b - 18), (x + 12, b)], 4.8, c, z=z + (12 if near else -5)); [s.stem([(x + u, b - 1, z + (10 if near else -6)), (x + u, b - 24, z + (10 if near else -6))], 4, c) for u in (-4, 4)]
+    for x in (18, 90): chair(x, 31, -16, "red", False)
+    s.stem([(54, 62, -12), (54, 90, -12)], 6, "purple"); s.rolls(54, 92, 19, 4.6, "purple", z=-14, sy=.5); s.rolls(54, 53, 33, 5.2, "teal", z=2, sy=.52); s.ring(54, 53, 34, 5.8, "yellow", z=3, sy=.52); s.button(54, 53, 8, "white", z=9, sy=.52)
+    for x in (18, 90): chair(x, 84, 14, "red", True)
 
 
 def heart_(x, y, r): a = np.linspace(0, 2 * math.pi, 90); return np.c_[x + r * np.sin(a) ** 3, y - r * (13 * np.cos(a) - 5 * np.cos(2 * a) - 2 * np.cos(3 * a) - np.cos(4 * a)) / 16]
