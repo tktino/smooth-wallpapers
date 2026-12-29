@@ -19,7 +19,7 @@ static float3 picture_(int which, float2 q) { float3 c = lin(0xF3EBD8);
 static float3 view_(int which, float2 q) {
     if (which == 0) { float3 c = mix(lin(0xF7C9A0), lin(0x5C8FD0), smoothstep(-.2, .8, q.y)); if (q.y < .30 - abs(q.x + .25) * .95) c = lin(0x2F4A66); if (q.y < .12 - abs(q.x - .45) * .8) c = lin(0x20364E); if (q.y < .30 - abs(q.x + .25) * .95 && q.y > .10 - abs(q.x + .25) * .3) c = lin(0xEFF2F6); if (q.y < -.45) c = lin(0x24583A); return c; }
     if (which == 1) { float3 c = q.y < -.15 ? mix(lin(0x0B4C6E), lin(0x2A93B5), smoothstep(-1.0, -.15, q.y)) : mix(lin(0xFFD9A0), lin(0x7FB8E8), smoothstep(-.1, .8, q.y)); if (q.y >= -.15 && length(q - float2(.25, .12)) < .30) c = lin(0xFF8A2A); if (q.y < -.15 && abs(q.x - .25) < .22 && fract(q.y * 6) < .35) c = lin(0xFFC27A); return c; }
-    float3 c = lin(0x2E6B34) * (.8 + .5 * noise(float3(q * 6, 1))); float a = atan2(q.y, q.x); if (length(q) < .48 + .20 * abs(cos(a * 3))) c = lin(0xE0527A); if (length(q) < .17) c = lin(0xFFD23A); return c; }
+    float3 c = mix(lin(0x1F5228), lin(0x4F9A48), smoothstep(-1.0, 1.0, q.y)); float a = atan2(q.y, q.x); if (length(q) < .48 + .20 * abs(cos(a * 3))) c = lin(0xE0527A); if (length(q) < .17) c = lin(0xFFD23A); return c; }
 static Look stuff(float id, float3 p, float3 n) { Look m; int k = int(id + .5);
     if (k == 10) m = dull(p, 0xD8CBA8);                          // card and print paper
     else if (k == 11) m = timber(p, 0x4A2410);                   // walnut
@@ -32,7 +32,7 @@ static Look stuff(float id, float3 p, float3 n) { Look m; int k = int(id + .5);
     else if (k == 18) m = timber(p, 0xA8743A);                   // pale wood
     else if (k == 19) m = shiny(0x4A0A52);                       // plum
     else if (k == 20) { m.col = lin(0x10202E); m.coat = 1; m.coatrough = .01; m.glow = float3(.05, .09, .16) * smoothstep(-.2, .5, p.y) + float3(.5) * smoothstep(.05, .0, abs(fract((p.x + p.y) * 1.3) - .5) - .06) * .5; }
-    else if (k == 21) { m = dull(p, 0x2A1206); m.col *= .55 + .9 * noise(float3(p.x * 55, p.y * 9, p.z * 9)); m.coat = .35; }   // hair
+    else if (k == 21) { m = dull(p, 0x70360C); m.col *= .80 + .4 * noise(float3(p.x * 80, p.y * 14, p.z * 14)); m.coat = .5; m.coatrough = .2; }   // hair
     else if (k == 22) m = shiny(0xB0274F, .16);                  // strawberry icing
     else if (k == 23) m = dull(p * 2, 0xC99A55);                 // sponge
     else if (k == 24) { m = shiny(0xFFB21A); m.glow = lin(0xFF9A10) * 1.6 + float3(.5, .35, .05) * smoothstep(.0, .06, p.z); }   // flame
@@ -48,6 +48,9 @@ static Look stuff(float id, float3 p, float3 n) { Look m; int k = int(id + .5);
     else if (k == 34) m = shiny(0xC2376A, .15);                  // pink parcel
     else if (k == 35) m = dull(p, 0xB9A77E);                     // twine
     else if (k == 36) { m = steel(lin(0xB8BCC4), .20); m.glow = room(n, .22) + float3(.10) * smoothstep(.6, 1.0, sin(p.y * 70)); }   // tin
+    else if (k == 37) m = shiny(0x8E0D0C, .06);                  // red lacquer
+    else if (k == 38) m = dull(p, 0x6A4804);                     // inside of the sweater
+    else if (k == 39) { float a = atan2(p.x, p.y - .34); m = dull(p, 0xB07A06); m.col *= .72 + .42 * smoothstep(.0, .5, abs(fract(a * 7.0028) - .5)); }   // collar rib
     m.glow += float3(.13, .17, .25) * pow(1 - clamp(abs(n.z), 0.0, 1.0), 2.5);
     return m; }
 """
@@ -56,12 +59,12 @@ THINGS = {
     # Flash cards on a brass ring, fanned out, a small painted picture on each
     "cards": ("""
     float2 o = p.xy - float2(-.52, .64);
-    for (int i = 0; i < 3; i++) { float a = .52 - .36 * float(i); float2 q = rot(o, a) - float2(.44, -.66); float z = p.z - .085 * float(i) + .08;
-      float card = both(box2(q, float2(.47, .62), .09), -(length(q - float2(-.34, .50)) - .045), .01); ADD(push(card, z, .030, .012), 10)
+    for (int i = 0; i < 3; i++) { float a = .52 - .36 * float(i); float2 q = rot(o, a) - float2(.36, -.48); float z = p.z - .085 * float(i) + .08;
+      float card = both(box2(q, float2(.47, .62), .09), -(length(q - float2(-.36, .48)) - .055), .01); ADD(push(card, z, .030, .012), 10)
       ADD(push(box2(q - float2(.0, -.07), float2(.36, .42), .03), z - .030, .006, .003), 40 + i) }
-    ADD(hoop(p - float3(-.55, .68, .02), .17, .030), 13) ADD(hoop(p - float3(-.52, .64, .13), .052, .016), 13)
+    { float2 d = float2(-.7071, .7071); float3 r = p - float3(-.52 - .13, .64 + .13, .0); float along = dot(r.xy, d); float t = dot(r.xy, float2(d.y, -d.x)); float up = .55 * t + .835 * r.z; float off = .835 * t - .55 * r.z; ADD(length(float2(length(float2(along, up)) - .184, off)) - .036, 13) }
 """, """
-    if (id > 39) { int i = int(id - 39.5); float2 q = rot(p.xy - float2(-.52, .64), .52 - .36 * float(i)) - float2(.44, -.66) - float2(0, -.07); m.col = picture_(i == 2 ? 0 : (i == 1 ? 1 : 2), q / .40); m.rough = .8; m.coat = .5; m.coatrough = .2; }
+    if (id > 39) { int i = int(id - 39.5); float2 q = rot(p.xy - float2(-.52, .64), .52 - .36 * float(i)) - float2(.36, -.48) - float2(0, -.07); m.col = picture_(i == 2 ? 0 : (i == 1 ? 1 : 2), q / .40); m.rough = .8; m.coat = .5; m.coatrough = .2; }
 """),
     # A tin-can telephone, the red string hanging between in one loop
     "cans": ("""
@@ -76,10 +79,10 @@ THINGS = {
     # An old telegraph key: a brass lever with a black knob on a walnut base
     "key": ("""
     float3 q = p; { float2 a = rot(q.yz, .42); q = float3(q.x, a.x, a.y); a = rot(q.xz, -.30); q = float3(a.x, q.y, a.y); }
-    ADD(box(q - float3(0, -.42, 0), float3(.98, .13, .52), .07), 11) ADD(box(q - float3(0, -.57, 0), float3(1.04, .05, .57), .04), 11)
+    ADD(box(q - float3(0, -.42, 0), float3(.98, .13, .52), .07), 37) ADD(box(q - float3(0, -.57, 0), float3(1.04, .05, .57), .04), 14)
     { float3 s = float3(q.x + .10, q.y + .16, abs(q.z) - .17); ADD(box(s, float3(.09, .16, .035), .025), 13) ADD(disc(s - float3(0, .06, .05), .055, .025, .012), 12) }
     ADD(box(q - float3(-.05, .02, 0), float3(.80, .065, .085), .045), 13)
-    ADD(cyl(q - float3(.66, .14, 0), .062, .10, .02), 13) ADD(cyl(q - float3(.66, .25, 0), .245, .050, .045), 14) ADD(egg(q - float3(.66, .30, 0), float3(.175, .085, .175)), 14)
+    ADD(cyl(q - float3(.66, .14, 0), .062, .10, .02), 13) ADD(cyl(q - float3(.66, .27, 0), .33, .065, .055), 14) ADD(egg(q - float3(.66, .33, 0), float3(.24, .12, .24)), 14)
     ADD(cyl(q - float3(.66, -.23, 0), .085, .075, .02), 13)
     for (int i = 0; i < 4; i++) { ADD(ringy(q - float3(-.55, -.25 + .065 * float(i), 0), .095, .022), 12) }
     ADD(cyl(q - float3(-.55, .07, 0), .050, .05, .02), 13)
@@ -95,17 +98,17 @@ THINGS = {
     ADD(disc(s - float3(.81, .33, .07), .032, .014, .008), 13)
     { float nose = smin(egg(p - float3(0, .04, .16), float3(.15, .26, .17)), egg(p - float3(0, -.10, .22), float3(.21, .17, .19)), .10); ADD(nose * .9, 17) }
     { float hair = bar_(s, float3(.0, -.30, .22), float3(.22, -.36, .24), .115, .165); hair = smin(hair, bar_(s, float3(.22, -.36, .24), float3(.50, -.45, .18), .165, .11), .03); hair = smin(hair, bar_(s, float3(.50, -.45, .18), float3(.72, -.41, .12), .11, .065), .03);
-      hair = smin(hair, bar_(s, float3(.72, -.41, .12), float3(.83, -.28, .10), .065, .022), .02); ADD((hair + .010 * sin(s.x * 62 + s.y * 40)) * .8, 21) }
+      hair = smin(hair, bar_(s, float3(.72, -.41, .12), float3(.83, -.28, .10), .065, .022), .02); ADD((hair + .004 * sin(s.x * 130 + s.y * 85)) * .8, 21) }
 """, ""),
     # Three photo prints hung from a cord with wooden pegs
     "prints": ("""
     { float x = clamp(p.x, -1.02, 1.02); float y = .50 + .20 * x * x; ADD((length(float3(p.y - y, p.z, p.x - x)) - .024) * .85, 35) ADD(length(float3(abs(p.x) - 1.02, p.y - .708, p.z)) - .058, 35) }
-    for (int i = 0; i < 3; i++) { float at = .62 * float(i - 1); float a = i == 0 ? -.13 : (i == 1 ? .06 : .15); float deep = i == 1 ? .09 : -.02; float top = .50 + .20 * at * at;
-      float2 q = rot(p.xy - float2(at, top), a) - float2(0, -.47);
-      ADD(push(box2(q, float2(.35, .46), .025), p.z - deep, .024, .010), 10) ADD(push(box2(q - float2(0, .055), float2(.29, .32), .01), p.z - deep - .024, .005, .002), 40 + i)
-      float3 peg = float3(q.x, q.y - .47, p.z - deep - .045); ADD(box(peg, float3(.062, .145, .052), .022), 18) ADD(box(peg - float3(0, .0, .050), float3(.070, .018, .012), .007), 12) }
+    for (int i = 0; i < 2; i++) { float at = i == 0 ? -.47 : .47; float a = i == 0 ? -.10 : .11; float deep = i == 0 ? .06 : -.02; float top = .50 + .20 * at * at;
+      float2 q = rot(p.xy - float2(at, top), a) - float2(0, -.60);
+      ADD(push(box2(q, float2(.46, .60), .03), p.z - deep, .024, .010), 10) ADD(push(box2(q - float2(0, .070), float2(.39, .43), .01), p.z - deep - .024, .005, .002), 40 + i)
+      float3 peg = float3(q.x, q.y - .61, p.z - deep - .045); ADD(box(peg, float3(.080, .175, .055), .025), 18) ADD(box(peg - float3(0, .0, .050), float3(.090, .022, .012), .007), 12) }
 """, """
-    if (id > 39) { int i = int(id - 39.5); float at = .62 * float(i - 1); float a = i == 0 ? -.13 : (i == 1 ? .06 : .15); float2 q = rot(p.xy - float2(at, .50 + .20 * at * at), a) - float2(0, -.47) - float2(0, .055); m.col = view_(i, q / float2(.29, .32)); m.rough = .8; m.coat = .8; m.coatrough = .06; }
+    if (id > 39) { int i = int(id - 39.5); float at = i == 0 ? -.47 : .47; float a = i == 0 ? -.10 : .11; float2 q = rot(p.xy - float2(at, .50 + .20 * at * at), a) - float2(0, -.60) - float2(0, .070); m.col = view_(i, q / float2(.39, .43)); m.rough = .8; m.coat = .8; m.coatrough = .06; }
 """),
     # A birthday cake with strawberry icing and three candles
     "cake": ("""
@@ -135,9 +138,10 @@ THINGS = {
     body = smin(body, tri2(a, float2(0, .34), float2(.62, .06), float2(0, -.20)) - .04, .06);
     float arm = line2(a, float2(.50, .04), float2(.78, -.54)) - .165; float d = smin(body, arm, .03); d = both(d, -(length((p.xy - float2(0, .34)) * float2(1, 1.25)) - .22), .03);
     ADD(push(d, p.z, .15, .12) * .85, 27)
+    ADD(push(length(p.xy - float2(0, .28)) - .23, p.z + .085, .035, .012), 38)
     ADD(push(box2(p.xy - float2(0, -.76), float2(.47, .085), .04), p.z, .165, .07), 28)
     { float2 c = rot(a - float2(.785, -.555), -.45); ADD(push(box2(c, float2(.165, .075), .04), p.z, .165, .07), 28) }
-    ADD(push(abs(length((p.xy - float2(0, .34)) * float2(1, 1.25)) - .24) - .042, p.z - .10, .070, .04) * .8, 28)
+    ADD(push(abs(length((p.xy - float2(0, .34)) * float2(1, 1.25)) - .24) - .042, p.z - .10, .070, .04) * .8, 39)
     ADD(push(max(line2(p.xy, float2(.02, .26), float2(.25, -.05)) - .008, -1.0), p.z - .150, .006, .002), 28)
     ADD(bar_(float3(a, p.z), float3(0, .50, -.02), float3(.62, .23, -.02), .075, .055), 18)
     ADD(bar_(p, float3(0, .52, 0), float3(0, .66, 0), .028, .028), 12)
@@ -163,7 +167,7 @@ THINGS = {
     "lamp": ("""
     ADD(egg(p - float3(-.06, -.20, 0), float3(.58, .31, .42)), 13)
     ADD(cyl(p - float3(-.06, -.52, 0), .17, .08, .02), 13) ADD(cyl(p - float3(-.06, -.64, 0), .38, .055, .045), 13) ADD(ringy(p - float3(-.06, -.58, 0), .26, .040), 13)
-    { float spout = bar_(p, float3(.28, -.22, 0), float3(.66, -.14, 0), .19, .12); spout = smin(spout, bar_(p, float3(.66, -.14, 0), float3(.90, .06, 0), .12, .075), .05); spout = smin(spout, bar_(p, float3(.90, .06, 0), float3(1.03, .25, 0), .075, .095), .04);
+    { float spout = bar_(p, float3(.28, -.22, 0), float3(.66, -.14, 0), .19, .12); spout = smin(spout, bar_(p, float3(.66, -.14, 0), float3(.90, .06, 0), .12, .075), .15); spout = smin(spout, bar_(p, float3(.90, .06, 0), float3(1.03, .25, 0), .075, .095), .09);
       ADD(both(spout, -(length(p - float3(1.07, .32, 0)) - .075), .02), 13) }
     ADD((length(float2(length((p.xy - float2(-.66, -.08)) * float2(1, .85)) - .24, p.z)) - .058) * .9, 13)
     ADD(egg(p - float3(-.06, .09, 0), float3(.30, .13, .24)), 13) ADD(ringy(p - float3(-.06, .085, 0), .285, .030), 13) ADD(egg(p - float3(-.06, .235, 0), float3(.11, .075, .10)), 13) ADD(length(p - float3(-.06, .34, 0)) - .062, 31)
