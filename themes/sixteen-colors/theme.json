@@ -12,8 +12,8 @@
   "font": "Space Grotesk",
   "corner": 8,
   "day": {
-    "ink": "#10102A",
-    "panel": "#E9ECEA",
+    "ink": "#000000",
+    "panel": "#C0C0C0",
     "accent": "#000080",
     "plates": [
       "day/plate-0.webp",
@@ -21,7 +21,7 @@
       "day/plate-2.webp"
     ],
     "sign": {
-      "color": "#10102A",
+      "color": "#000000",
       "edge": 0.12
     },
     "card": {
@@ -40,16 +40,16 @@
     }
   },
   "night": {
-    "ink": "#F2F4FF",
-    "panel": "#0C0C38",
-    "accent": "#FFE14A",
+    "ink": "#FFFFFF",
+    "panel": "#000080",
+    "accent": "#FFFF00",
     "plates": [
       "night/plate-0.webp",
       "night/plate-1.webp",
       "night/plate-2.webp"
     ],
     "sign": {
-      "color": "#F2F4FF",
+      "color": "#FFFFFF",
       "edge": 0.12
     },
     "card": {

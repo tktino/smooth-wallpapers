@@ -661,7 +661,7 @@ Seventy-seven sets, 61 icons in each. Every app is a thing of its own, not a sig
 
 **Sixteen Colors**: sixteen loud colors and not one more, 32 dots wide.
 
-<img src="docs/icons/sixteen-colors.webp" width="760" alt="61 boxy pixel pictures in sixteen colors: a modem under a globe, a pager, a mailbox on a post, a phone with an aerial">
+<img src="docs/icons/sixteen-colors.webp" width="760" alt="61 pixel pictures in sixteen colors: a telephone with its handset lifted, a filing cabinet, a red alarm clock, a globe on its foot">
 
 **Office Blue**: cool blues, cream and silver, 32 dots wide, with a dotted shadow.
 

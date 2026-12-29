@@ -391,17 +391,17 @@ def shells(s, night, dock):
     s.lay(np.clip(y * (.84 + .14 * np.sin((w + e) * 4.2) + .12 * np.clip(-d, 0, 1))[..., None], 0, 1), q)
 
 
-def netted(s, night, dock):
-    """A black line, a light one, and a band of two colors mixed in a net of square dots."""
-    k = np.floor(s.e / 2); net = (np.floor(s.x / 2) + np.floor(s.y / 2)) % 2 == 0; a, b = ("#007C7C", "#00B0B0") if not night else ("#2A2AB8", "#00007A")
-    s.lay("#000000", k == 0); s.lay("#FFFFFF" if not night else "#8C8CE8", k == 1); s.lay(a, (k == 2) | (k == 3)); s.lay(b, ((k == 2) | (k == 3)) & net); s.lay("#000000", k == 4)
-
-
 def glints(s, night, dock):
     """A dark blue line, a light one, and along the edge the short strokes of light that lie on calm water."""
     k = np.floor(s.e / 2); v = np.floor(np.where(np.abs(s.up) > np.abs(s.left), s.x, s.y) / 2) + 4
     s.lay("#2B4A80" if not night else "#0A1430", k == 0); s.lay("#FFFFFF" if not night else "#5D7DB8", k == 1); s.lay("#9DB6D8" if not night else "#2A4478", (k >= 2) & (k <= 4))
     s.lay("#FFFFFF" if not night else "#7C9BD0", ((k == 2) & (v % 12 < 4)) | ((k == 4) & ((v + 5) % 12 < 3))); s.lay("#5F86BE" if not night else "#16294F", ((k == 3) & ((v + 8) % 12 < 4)) | ((k == 2) & ((v + 5) % 12 < 2)))
+
+
+def raised(s, night, dock):
+    """A raised piece of plain plastic: light at the top and left, black at the right and foot, and a pressed line within."""
+    k = np.floor(s.e / 2); lit = s.x + s.y < 104; a = ("#FFFFFF", "#C0C0C0", "#808080", "#000000") if not night else ("#C0C0C0", "#0000FF", "#000000", "#000000"); face = "#C0C0C0" if not night else "#000080"
+    s.lay(a[0], (k == 0) & lit); s.lay(a[3], (k == 0) & ~lit); s.lay(a[1], (k == 1) & lit); s.lay(a[2], (k == 1) & ~lit); s.lay(face, (k == 2) | (k == 3)); s.lay(a[2], (k == 4) & lit); s.lay(a[0] if not night else a[1], (k == 4) & ~lit)
 
 
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
@@ -452,7 +452,7 @@ OF = {
     "paper-fleet": ("folded-paper", pennants, 0, 25, 24, "Nunito", "Soft", "Paper Fleet", "The captain says it will not rain.", ("#14304A", "#FBF4E2", "#C42A30"), ("#F6EDD8", "#0F2A48", "#F5C750")),
     "red-rowboat": ("watercolor", wash, 0, 25, 24, "Lora", "Soft", "Red Rowboat", "The paint is still wet. So is the river.", ("#17343A", "#FBF6EA", "#B23A2C"), ("#F3EBD9", "#142440", "#F2B25E")),
     "ripple-pond": ("crochet", shells, 0, 25, 24, "Nunito", "Soft", "Ripple Pond", "Somebody made this pond on a rainy weekend.", ("#17363C", "#FBF4E4", "#B53A2A"), ("#F4EAD4", "#122A44", "#F0B24C")),
-    "sixteen-colors": ("sixteen-colors", netted, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#10102A", "#E9ECEA", "#000080"), ("#F2F4FF", "#0C0C38", "#FFE14A")),
+    "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "office-blue": ("office-blue", glints, 6, 16, 20, "Inter", "Soft", "Office Blue", "The meeting is over. The sea is still there.", ("#16294F", "#F1F5FA", "#1F4F9C"), ("#EAF1FC", "#13224A", "#FFD98A")),
 }
 
@@ -461,6 +461,15 @@ WALL = {"sixteen-colors": "quiet-weave", "office-blue": "far-light"}          # 
 
 def plate(color, k):
     y, x = np.mgrid[0:432, 0:432] / 431; c = rgb(color) * (.90 + .05 * k); return Image.fromarray(np.uint8(np.clip(c * (1.05 - .12 * (x * .3 + y * .7))[..., None], 0, 1) * 255 + .5))
+
+
+def pressed(color, k, night):
+    """A flat plate of dots with the edge of `raised`."""
+    a = np.zeros((36, 36, 3), np.uint8); a[:] = rgb8(color); light, dark = ((255, 255, 255), (128, 128, 128)) if not night else ((192, 192, 192), (0, 0, 0))
+    a[-1], a[:, -1], a[-2, 1:-1], a[1:-1, -2] = (0, 0, 0), (0, 0, 0), dark, dark; a[0, :-1] = a[:-1, 0] = light; return Image.fromarray(a).resize((432, 432), 0)
+
+
+def rgb8(h): return tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
 
 
 def make(ident):
@@ -472,7 +481,10 @@ def make(ident):
         for f, r in (("border", corner), ("dock", 32)):               # the dock is always as round as 32, so it has an edge of its own
             s = Sheet(r, dot); edge(s, part == "night", f == "dock"); s.save(d / f"{f}.webp")
         for k in range(3):
-            plate(panel, k).save(d / f"plate-{k}.webp", "WEBP", quality=90, method=6)
+            if edge is raised:
+                pressed(panel, k, part == "night").save(d / f"plate-{k}.webp", "WEBP", lossless=True)
+            else:
+                plate(panel, k).save(d / f"plate-{k}.webp", "WEBP", quality=90, method=6)
         w = lambda f, r: {"tile": f"{part}/tile.webp", "border": f"{part}/{f}.webp", "slice": 120, "corner": r * 3, "inset": inset}
         o[part] = {"ink": ink, "panel": panel, "accent": accent, "plates": [f"{part}/plate-{k}.webp" for k in range(3)], "sign": {"color": ink, "edge": .12}, "card": w("border", corner), "dock": w("dock", 32)}
     (to / "theme.json").write_text(json.dumps(o, indent=2, ensure_ascii=False) + "\n")

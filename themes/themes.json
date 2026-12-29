@@ -10526,15 +10526,15 @@
    "preview": {
     "day": {
      "path": "themes/sixteen-colors/preview/day.webp",
-     "bytes": 68826,
-     "sha256": "e9a5f3bd0214e63bdcaafa6ff165ecef4d3cb2d3fc42d02555bb4e7a2a9d08f6",
+     "bytes": 58220,
+     "sha256": "9b01e522c9fd9c03d52d39fdc8665b9845bf2eb48f0f0376af1b6af719801d61",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/sixteen-colors/preview/night.webp",
-     "bytes": 52666,
-     "sha256": "38633dc434d27769c79476dd7aeef7a4c99cbe7f578e7ddef8a6bff9c423c982",
+     "bytes": 44232,
+     "sha256": "1e84087bbd1b578daa706c6da5cb22ff5e41d669436a3b8d147dffaf4fafe5b9",
      "w": 540,
      "h": 1170
     }
@@ -10542,93 +10542,93 @@
    "files": {
     "day/border.webp": {
      "path": "themes/sixteen-colors/day/border.webp",
-     "bytes": 202,
-     "sha256": "1417d9011344f7e3ecd2c8d4223790b05def65a046dd9e00e163f92e4043468b",
+     "bytes": 150,
+     "sha256": "7c804e454477fa138a052dd2c50d975f287f15cc6048e60dd3140fd491ff7da9",
      "w": 312,
      "h": 312
     },
     "day/dock.webp": {
      "path": "themes/sixteen-colors/day/dock.webp",
-     "bytes": 332,
-     "sha256": "766a16571b2f768c88fca04c3c73c4f2ff0fdad8ee1a5ac32f453658d71d27af",
+     "bytes": 298,
+     "sha256": "9e5f0d5390db3562c25a7099dfa0273ebf532385194acad2f5c48d554c2b2d65",
      "w": 312,
      "h": 312
     },
     "day/plate-0.webp": {
      "path": "themes/sixteen-colors/day/plate-0.webp",
-     "bytes": 1408,
-     "sha256": "95eecd2c5e9d269629f826e08f97d915de1c34eb59d9bd17a5fb7f40d87d20d0",
+     "bytes": 98,
+     "sha256": "b7b8647704e2af13bf886a28f5d5e1370d408576e75551cfa950be24c2e24ea8",
      "w": 432,
      "h": 432
     },
     "day/plate-1.webp": {
      "path": "themes/sixteen-colors/day/plate-1.webp",
-     "bytes": 1352,
-     "sha256": "d967e6baffe367aa937253e45564892026fbed22506415067c3e3a02fd92fe6e",
+     "bytes": 98,
+     "sha256": "b7b8647704e2af13bf886a28f5d5e1370d408576e75551cfa950be24c2e24ea8",
      "w": 432,
      "h": 432
     },
     "day/plate-2.webp": {
      "path": "themes/sixteen-colors/day/plate-2.webp",
-     "bytes": 1278,
-     "sha256": "fdf1d8b5ca25002d5c220c9543c0d11e823ed257e15602040ace9655504d6fd7",
+     "bytes": 98,
+     "sha256": "b7b8647704e2af13bf886a28f5d5e1370d408576e75551cfa950be24c2e24ea8",
      "w": 432,
      "h": 432
     },
     "day/tile.webp": {
      "path": "themes/sixteen-colors/day/tile.webp",
      "bytes": 44,
-     "sha256": "976ef1df90dadbbfddda19f810448c37596cab3df662277e72c66c24c869383c",
+     "sha256": "6e57de7bd91037f98e1a4d9194c8bcb5bc3a1e1d45a61e01559040c25ef832ac",
      "w": 48,
      "h": 48
     },
     "night/border.webp": {
      "path": "themes/sixteen-colors/night/border.webp",
-     "bytes": 206,
-     "sha256": "dd272300f6b4fdcef88560fca82eec24e0d1c135d67dda719a47417413030f58",
+     "bytes": 134,
+     "sha256": "2e97bb62ce6cab2b0f593ed6e13e3062ce6c7e4a880a1afcde29369190d59d0d",
      "w": 312,
      "h": 312
     },
     "night/dock.webp": {
      "path": "themes/sixteen-colors/night/dock.webp",
-     "bytes": 336,
-     "sha256": "05777ee27ad97c3747bf8cbfcb4dfbb2aa4c1dabf2d37dc57ee7c1e8419fc898",
+     "bytes": 282,
+     "sha256": "c227024bfa619a57eff185edfc0ef9e01e3a2e71ae7f395b3a7d92389078da51",
      "w": 312,
      "h": 312
     },
     "night/plate-0.webp": {
      "path": "themes/sixteen-colors/night/plate-0.webp",
-     "bytes": 540,
-     "sha256": "0c574406b8c0630c666fb80c6c55efe12cd4d112699cdb04851181d8e51bfd43",
+     "bytes": 86,
+     "sha256": "d14ca2a030d744c1f4cd20eec3a4f84d21345a40beff42e94bb84bf10c98a6d5",
      "w": 432,
      "h": 432
     },
     "night/plate-1.webp": {
      "path": "themes/sixteen-colors/night/plate-1.webp",
-     "bytes": 608,
-     "sha256": "6a08fbf9dc6deae756168e198e194210eb749835a28d04317b6e530667082872",
+     "bytes": 86,
+     "sha256": "d14ca2a030d744c1f4cd20eec3a4f84d21345a40beff42e94bb84bf10c98a6d5",
      "w": 432,
      "h": 432
     },
     "night/plate-2.webp": {
      "path": "themes/sixteen-colors/night/plate-2.webp",
-     "bytes": 580,
-     "sha256": "ac3b36bba0f2712f1ad1863fa38d62378b8d06ea70779ac573ab012d54ec4937",
+     "bytes": 86,
+     "sha256": "d14ca2a030d744c1f4cd20eec3a4f84d21345a40beff42e94bb84bf10c98a6d5",
      "w": 432,
      "h": 432
     },
     "night/tile.webp": {
      "path": "themes/sixteen-colors/night/tile.webp",
-     "bytes": 44,
-     "sha256": "7ae78cb497fe19b874e49be9a4fd7c760f494525ae63e72be1e4643bf07bf2e7",
+     "bytes": 42,
+     "sha256": "c12912141baf8620ce236369218fe1197fa7f9e259f7e16197475c7f638d3d50",
      "w": 48,
      "h": 48
     }
    },
-   "bytes": 6930,
+   "bytes": 1502,
    "day": {
-    "ink": "#10102A",
-    "panel": "#E9ECEA",
+    "ink": "#000000",
+    "panel": "#C0C0C0",
     "accent": "#000080",
     "plates": [
      "day/plate-0.webp",
@@ -10636,7 +10636,7 @@
      "day/plate-2.webp"
     ],
     "sign": {
-     "color": "#10102A",
+     "color": "#000000",
      "edge": 0.12
     },
     "card": {
@@ -10655,16 +10655,16 @@
     }
    },
    "night": {
-    "ink": "#F2F4FF",
-    "panel": "#0C0C38",
-    "accent": "#FFE14A",
+    "ink": "#FFFFFF",
+    "panel": "#000080",
+    "accent": "#FFFF00",
     "plates": [
      "night/plate-0.webp",
      "night/plate-1.webp",
      "night/plate-2.webp"
     ],
     "sign": {
-     "color": "#F2F4FF",
+     "color": "#FFFFFF",
      "edge": 0.12
     },
     "card": {
