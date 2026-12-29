@@ -911,6 +911,8 @@ Threaded from glass beads on silver wire, row by row: a camera, a goldfish in it
 Wire Wings	Flügel aus Draht
 A dragonfly of glass beads on a window sill, colored light at its feet. At night the moon shines through its wing.	Eine Libelle aus Glasperlen auf der Fensterbank, buntes Licht zu ihren Füßen. Nachts scheint der Mond durch ihren Flügel.
 Somebody had patience, wire and a jar of glass beads.	Jemand hatte Geduld, Draht und ein Glas voller Perlen.
+Passing Lights	Lichter unterwegs
+Small lights run through the joints of a tiled floor. They turn at every corner, and now and then two of them meet.	Kleine Lichter laufen durch die Fugen eines Fliesenbodens. An jeder Ecke biegen sie ab, und ab und zu begegnen sich zwei.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1828,6 +1830,8 @@ Threaded from glass beads on silver wire, row by row: a camera, a goldfish in it
 Wire Wings	Ailes de fil
 A dragonfly of glass beads on a window sill, colored light at its feet. At night the moon shines through its wing.	Une libellule en perles de verre sur le rebord de la fenêtre, une lumière colorée à ses pieds. La nuit, la lune brille à travers son aile.
 Somebody had patience, wire and a jar of glass beads.	Quelqu’un avait de la patience, du fil et un bocal de perles de verre.
+Passing Lights	Lumières de passage
+Small lights run through the joints of a tiled floor. They turn at every corner, and now and then two of them meet.	De petites lumières filent dans les joints d’un sol carrelé. Elles tournent à chaque angle, et parfois deux d’entre elles se croisent.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2752,6 +2756,8 @@ Threaded from glass beads on silver wire, row by row: a camera, a goldfish in it
 Wire Wings	Alas de alambre
 A dragonfly of glass beads on a window sill, colored light at its feet. At night the moon shines through its wing.	Una libélula de cuentas de vidrio en el alféizar, con luz de colores a sus pies. De noche, la luna brilla a través de su ala.
 Somebody had patience, wire and a jar of glass beads.	Alguien tenía paciencia, alambre y un tarro de cuentas de vidrio.
+Passing Lights	Luces de paso
+Small lights run through the joints of a tiled floor. They turn at every corner, and now and then two of them meet.	Pequeñas luces corren por las juntas de un suelo de baldosas. Giran en cada esquina y, de vez en cuando, dos se encuentran.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3693,6 +3699,8 @@ Threaded from glass beads on silver wire, row by row: a camera, a goldfish in it
 Wire Wings	ワイヤーの羽
 A dragonfly of glass beads on a window sill, colored light at its feet. At night the moon shines through its wing.	窓辺にとまる、ガラスビーズのトンボ。足もとには色とりどりの光。夜は羽ごしに月が輝きます。
 Somebody had patience, wire and a jar of glass beads.	根気とワイヤーと、ガラスビーズの瓶がひとつ。
+Passing Lights	すれちがう光
+Small lights run through the joints of a tiled floor. They turn at every corner, and now and then two of them meet.	タイルの床の目地を、小さな光が走ります。角ごとに曲がり、ときどき二つが出会います。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4634,3 +4642,5 @@ Threaded from glass beads on silver wire, row by row: a camera, a goldfish in it
 Wire Wings	철사 날개
 A dragonfly of glass beads on a window sill, colored light at its feet. At night the moon shines through its wing.	창가에 앉은 유리구슬 잠자리, 발치에는 알록달록한 빛. 밤이면 날개 너머로 달이 빛나요.
 Somebody had patience, wire and a jar of glass beads.	누군가에게 끈기와 철사, 그리고 유리구슬 한 병이 있었어요.
+Passing Lights	스쳐 가는 빛
+Small lights run through the joints of a tiled floor. They turn at every corner, and now and then two of them meet.	타일 바닥의 줄눈을 따라 작은 빛들이 달려요. 모퉁이마다 방향을 틀고, 가끔은 둘이 만나요.
