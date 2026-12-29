@@ -13,11 +13,11 @@ def soft(p, n=5): t = even(p, 1., True); return sum(np.roll(t, i, 0) for i in ra
 
 # ---- cobalt
 def phone(s):
-    s.ink = COBALT; q = lambda p: (turned(p, -135, (59, 52)) - 59) * .94 + 59
-    for x in (19, 99):
-        s.part(q(f"M{x - 15} 44C{x - 21} 52 {x - 25} 60 {x - 25} 68C{x - 25} 77 {x + 25} 77 {x + 25} 68C{x + 25} 60 {x + 21} 52 {x + 15} 44C{x + 9} 37 {x - 9} 37 {x - 15} 44Z"), COBALT, wall=5., much=.55, bubbles=1, size=(.09, .30), at=(-.5, -.5))
-        s.part(q(disc(x, 69, 24.5, 6.4)), CLEAR, holes=[q(disc(x + a, 69 + b, 2.4, 1.15)) for a, b in ((-11, 0), (0, -2.4), (0, 2.4), (11, 0))], flat=5., much=1., shine=.4, uneven=.15, glow=.3)
-    s.part(q(drawn("M19 52C21 34 38 29 59 29C80 29 97 34 99 52", 23, 28, 26, 28, 23)), COBALT, wall=6., much=.75, bubbles=3, size=(.08, .55), at=(-.45, -.62), fuse=.3)
+    s.ink = COBALT; q = lambda p: (turned(p, -135, (59, 50)) - 59) * .93 + 59
+    for x in (18, 100):
+        s.part(q(rr(x - 17, 34, x + 17, 66, 13)), COBALT, wall=5., much=.6, bubbles=1, size=(.09, .30), at=(-.5, -.5))
+        s.part(q(rr(x - 19, 59, x + 19, 73, 6.5)), CLEAR, flat=7., much=1., cloud=(COBALT, lambda x_, y_: .34 + 0 * x_), shine=.6, uneven=.15, glow=.5, size=(.09, .5))
+    s.part(q(drawn("M18 48C19 32 36 27 59 27C82 27 99 32 100 48", 27, 27, 25, 27, 27)), COBALT, wall=6., much=.75, bubbles=3, size=(.08, .55), at=(-.45, -.62), fuse=.3)
 
 
 def flights(s):
@@ -203,7 +203,9 @@ def food(s):
 
 
 def video(s):
-    s.ink = RUBY; [s.part(disc(x, 27, r), CLEAR, wall=4.6, much=1., bubbles=2) for x, r in ((28, 23), (70, 19))]; [s.part(disc(x, 27, 5.5), RUBY, much=1.) for x in (28, 70)]; s.part(soft([(80, 74), (112, 54), (117, 58), (117, 104), (112, 108), (80, 88)], 3), CLEAR, wall=4., much=1.2); slab(s, rr(2, 49, 90, 113, 15), RUBY, 6., much=.8, bubbles=4); s.milk(soft([(36, 66), (62, 81), (36, 96)], 2))
+    s.ink = RUBY
+    for x, r, a in ((28, 24, -90), (71, 19, -30)): s.part(disc(x, 27, r), RUBY, wall=4.6, much=.85, bubbles=1, uneven=.08, holes=[disc(*polar((x, 27), r * .55, a + 120 * i), r * .21) for i in range(3)]); s.part(disc(x, 27, r * .17), CLEAR, much=1.)
+    s.part(soft([(80, 74), (112, 54), (117, 58), (117, 104), (112, 108), (80, 88)], 3), CLEAR, wall=4., much=1.2); slab(s, rr(2, 49, 90, 113, 15), RUBY, 6., much=.8, bubbles=4)
 
 
 def gifts(s):
