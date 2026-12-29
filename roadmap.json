@@ -510,6 +510,23 @@
    ]
   },
   {
+   "name": "1.63",
+   "title": "Photo, notes and to-dos on home",
+   "state": "later",
+   "items": [
+    {
+     "t": "Three new widgets you can use right on home",
+     "s": "later",
+     "who": "signs"
+    },
+    {
+     "t": "What you write stays on your device",
+     "s": "later",
+     "who": "app"
+    }
+   ]
+  },
+  {
    "name": "2.0",
    "title": "Your photo, your whole home",
    "state": "next",
