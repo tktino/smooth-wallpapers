@@ -371,9 +371,9 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 Seventy-seven sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
-**Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
+**Drawn**, in three looks: loose, on color, and in gold.
 
-<img src="docs/icons/drawn.webp" width="760" alt="61 drawn icons in four looks: without a plate, on dark tiles, on tiles in color, and in gold">
+<img src="docs/icons/drawn.webp" width="760" alt="61 drawn icons in three looks: without a plate, on tiles in color, and in gold">
 
 **Enamel**: things of white and colored kitchen enamel, with blue rims and a chip where they were once knocked.
 
@@ -666,6 +666,10 @@ Seventy-seven sets, 61 icons in each. Every app is a thing of its own, not a sig
 **Office Blue**: cool blues, cream and silver, 32 dots wide, with a dotted shadow.
 
 <img src="docs/icons/office-blue.webp" width="760" alt="61 pixel pictures in blue, cream and silver: a paper plane, an open letter, ring binders, a wristwatch, a brass bell">
+
+**Drawn, on Dark**: colored chalk on broken slate, drawn by lamplight. The light is chalk, the shadow is left to the stone.
+
+<img src="docs/icons/drawn-night.webp" width="760" alt="61 things in colored chalk on pieces of broken slate">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

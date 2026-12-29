@@ -269,12 +269,12 @@ def grid(o, part, jobs, wide, px, gap, d):
 
 
 FIRST = "phone messages mail camera photos maps calendar clock music weather files settings store notes games health".split()
-SHEETS = {"drawn": ["drawn", "drawn-night", "drawn-color", "drawn-gold"], **{x: [x] for x in (
+SHEETS = {"drawn": ["drawn", "drawn-color", "drawn-gold"], **{x: [x] for x in (
     "enamel", "cut-paper", "little-town", "watercolor", "white-thread", "tile-street", "toy-shelf", "pastel-shelf", "glass-shelf", "filled-outline", "sticker", "gradient", "neon", "flat", "frosted-glass", "pixel", "two-inks", "building-blocks", "on-foot", "colored-outline", "linocut", "front-desk", "stained-glass", "big-and-clear", "woodblock", "gold-and-black", "soft-glow", "blue-studio", "fruit-stand",
     "line-and-one-blue", "color-cards", "lit-tiles", "adventure-bag", "colored-shadow", "night-tiles", "pastel-corner", "blocks-and-thread", "one-ribbon", "chubby", "gray-and-black", "small-planets", "one-dot-of-black", "little-movers", "street-party", "line-with-a-lamp", "broken-line", "folder-for-each",
     "little-stones", "sewn-on", "blue-brushwork", "loud-dots", "washed-ashore", "leather-and-brass",
     "rolled-paper", "iced-cookies", "mid-century", "snowed-in", "burin-and-ink", "five-chalks",
-    "foil-balloons", "pressed-flowers", "cogs-and-springs", "inlaid-wood", "poured-sweets", "tin-toys", "felt", "modeling-clay", "folded-paper", "realistic", "crochet", "beige-desktop", "sixteen-colors", "office-blue")}}
+    "foil-balloons", "pressed-flowers", "cogs-and-springs", "inlaid-wood", "poured-sweets", "tin-toys", "felt", "modeling-clay", "folded-paper", "realistic", "crochet", "beige-desktop", "sixteen-colors", "office-blue", "drawn-night")}}
 
 
 def pictures(sets, d, again):
@@ -288,7 +288,7 @@ def pictures(sets, d, again):
         p = ROOT / "docs" / "icons" / f"{name}.webp"
         if again or not p.exists():
             p.parent.mkdir(parents=True, exist_ok=True)
-            all_ = [grid(by[i], "night" if i in ("drawn-night", "drawn-gold") else "day", JOBS, 16, 84, 16, d) for i in ids]
+            all_ = [grid(by[i], "night" if i == "drawn-gold" else "day", JOBS, 16, 84, 16, d) for i in ids]
             im = Image.new("RGB", (all_[0].width, sum(q.height for q in all_))); y = 0
             for q in all_:
                 im.paste(q, (0, y)); y += q.height
