@@ -38630,323 +38630,323 @@
    "preview": {
     "day": {
      "path": "icons/office-blue/preview/day.webp",
-     "bytes": 40650,
-     "sha256": "20743d60535d9e2a4d0bb92904ad61780daa4da14642dd2341f02d97f72df8d5"
+     "bytes": 41762,
+     "sha256": "59cf557c86b1ed09e725c7c762c08892cc1dbbc84a57925312ec5f3e98512a1e"
     },
     "night": {
      "path": "icons/office-blue/preview/night.webp",
-     "bytes": 36282,
-     "sha256": "93c66c74fd543f8362562417ec411bf8150023fec0d273f4d58c777a6f44fe41"
+     "bytes": 38416,
+     "sha256": "1de14547ec12c58e7a2c4e4593e0a59cc1a5083a6282a68c930a5c36f8441a7d"
     }
    },
    "files": {
     "assistant.webp": {
      "path": "icons/office-blue/assistant.webp",
-     "bytes": 714,
-     "sha256": "cf1bb9bedd5dd5b4c723915d62fc7ebc1819cf9ea86f74000c525c1aafc24fd6"
+     "bytes": 618,
+     "sha256": "8f17a75814a005bb4e58df6e0996f57062b5b7e6ec6689e2b589a59a5dc1ed35"
     },
     "bank.webp": {
      "path": "icons/office-blue/bank.webp",
-     "bytes": 818,
-     "sha256": "f698e438e10002018c1226c1a6ad85ee47acb7105993028f4fb44650b6ac9a3b"
+     "bytes": 390,
+     "sha256": "b6ec4f90f93e157421d55323dd3436fb98fbcce5e093c393b0ae593a388c2de9"
     },
     "books.webp": {
      "path": "icons/office-blue/books.webp",
-     "bytes": 650,
-     "sha256": "69ad4dbb2f351d96ddf283ef1fd6b4cba3a5247b98bbf8774b23fe486ea1b12a"
+     "bytes": 716,
+     "sha256": "af579357ef9d3280bb075e13f0ae15aa99d10b3208eeeeff6a7aa0ca9b7fd60b"
     },
     "browser.webp": {
      "path": "icons/office-blue/browser.webp",
-     "bytes": 754,
-     "sha256": "568f1145b226f96d107481a64cede9e170861e84f878a34cf1801676d593a0ed"
+     "bytes": 640,
+     "sha256": "f424481d02dd38411a4aad16ebc8ba5e344edb50977ee50ca14db26eedd78f30"
     },
     "calculator.webp": {
      "path": "icons/office-blue/calculator.webp",
-     "bytes": 642,
-     "sha256": "d5e4409f04ae0016e69ba82fbb10fbbce84f80289bf71edbcbe841b050e47b6e"
+     "bytes": 556,
+     "sha256": "f0b735a5976b468934a010fe6ccb9ca755a5aa4cb902c3c71961f94f09f733d5"
     },
     "calendar.webp": {
      "path": "icons/office-blue/calendar.webp",
-     "bytes": 636,
-     "sha256": "4cb606895fc76ae330951376bedc620bab4897feae20477859061a640555498a"
+     "bytes": 454,
+     "sha256": "50e874ad1470d6d905929a6ba80be74c9a3c2b5bbf1db89f799b78b200a25e4c"
     },
     "calm.webp": {
      "path": "icons/office-blue/calm.webp",
-     "bytes": 688,
-     "sha256": "08c4fdfe78a3b916c4d709cda7e3a104efda43737acffd802f7ac2ad492987b4"
+     "bytes": 620,
+     "sha256": "00be6d7a29310d0db9c8a59e6c33e4e34f6c8eceffdbe9972f5070a9ae7e6c07"
     },
     "camera.webp": {
      "path": "icons/office-blue/camera.webp",
-     "bytes": 818,
-     "sha256": "3f6ed6910d4490bfd1b94f5ade166df97bfc50d10efa06692a19e57a5393fd91"
+     "bytes": 626,
+     "sha256": "01ef21d28a9107bb2ada54140d4cbfed8828f542da2c554807f9253209b83f76"
     },
     "car.webp": {
      "path": "icons/office-blue/car.webp",
-     "bytes": 634,
-     "sha256": "983ff6c3aecb5b20299c4b03016a17b82e27bda009495728acc8304a5c704e47"
+     "bytes": 618,
+     "sha256": "36ceab596772443607edb0a446822f14df5030b96d2fd03b0bb9ca9973d7845e"
     },
     "clock.webp": {
      "path": "icons/office-blue/clock.webp",
-     "bytes": 756,
-     "sha256": "71c4054fc72eead659b347a9aeb9c011e9c362451fc9a098440faf54c0b29a16"
+     "bytes": 610,
+     "sha256": "916c9663ccca83143c6351339d69ea56d0f760115e554eb0754a277305b02510"
     },
     "cloud.webp": {
      "path": "icons/office-blue/cloud.webp",
-     "bytes": 630,
-     "sha256": "5bd20e70b250fe62de7379f3981185894ac86c6f3ccbdee3eec71237528d389e"
+     "bytes": 626,
+     "sha256": "3fd8681ac5f4e0f16a022327994131f1cdbbf6a9b799294f64bc1a8ea29234d9"
     },
     "coffee.webp": {
      "path": "icons/office-blue/coffee.webp",
-     "bytes": 740,
-     "sha256": "66253f825c57b58d69d762c15883d0fafddb615114af87a4a7d5deb02adc8138"
+     "bytes": 576,
+     "sha256": "d8446f61002c8d69781c2ea0421f31e6ac07ed18dff812ba5a4ce736578e80e8"
     },
     "compass.webp": {
      "path": "icons/office-blue/compass.webp",
-     "bytes": 870,
-     "sha256": "9b73622f81208d0baea3485a67a16a5191e2ad93e9a116551fb6234a43d0a466"
+     "bytes": 686,
+     "sha256": "47aafaec217d45fcd45a10f01c03ea186282a370f5450d26e9479bf58ffd6d06"
     },
     "contacts.webp": {
      "path": "icons/office-blue/contacts.webp",
-     "bytes": 672,
-     "sha256": "5103b861fa2277d9d322a134fa5ff6362ba137530f76936d1edbd31a3e7ee2e7"
+     "bytes": 626,
+     "sha256": "6b5023ce47845eca711fbe9410c5e2871aec8ea296bac3577591b879ccf64008"
     },
     "downloads.webp": {
      "path": "icons/office-blue/downloads.webp",
-     "bytes": 756,
-     "sha256": "2019cde5346fd6e5fe6972c0e91b27e8773abaf12fdffe2813731a9c8feffcae"
+     "bytes": 586,
+     "sha256": "c6705acae3a8c6667618cd8a47e9dd348a04cde7f2a21ff321e0d63693547a3f"
     },
     "drawing.webp": {
      "path": "icons/office-blue/drawing.webp",
-     "bytes": 642,
-     "sha256": "aaa9fdf780393606b778d97fa554bebc2bb5f49eebfae4b93920cf00bdcbb582"
+     "bytes": 672,
+     "sha256": "89c89ad9796f4c51661214610d43d8b0c437691dcff19dab0c12bf275f5e3779"
     },
     "files.webp": {
      "path": "icons/office-blue/files.webp",
-     "bytes": 810,
-     "sha256": "467099cc4ff0ad36a26f22665036f7451130a24f049e9cdb35ff8b46359d6ba8"
+     "bytes": 666,
+     "sha256": "db1b26808684bffe7e458fec37bfa7bab7d3cae3b7b0314385e8a7c3c126a84d"
     },
     "fitness.webp": {
      "path": "icons/office-blue/fitness.webp",
-     "bytes": 574,
-     "sha256": "4c98420785e0a8c2f68212e684e5f53a4c9d25ff110894cba20043df49b8f989"
+     "bytes": 682,
+     "sha256": "17a15e1be9dbe06aed54031591184dee236a14615501e99015b4140fa029058b"
     },
     "flashlight.webp": {
      "path": "icons/office-blue/flashlight.webp",
-     "bytes": 660,
-     "sha256": "46b911d742075d767803be95037487dcdcbd8fd3b553baebc2640b52d6fd8b4e"
+     "bytes": 594,
+     "sha256": "df39fbdb98f76c3e0d202dbed660b402b5c1fe48f619546c7f4d2af6486a2ab5"
     },
     "flights.webp": {
      "path": "icons/office-blue/flights.webp",
-     "bytes": 490,
-     "sha256": "434518069b85fa3343a33178c32342cdb90d00065477490e294777d40208e4f7"
+     "bytes": 540,
+     "sha256": "bea93c5dbe7bfb5e98c39ebba6b3757960cd8b6aba1dd34a44dd43b9edc03966"
     },
     "food.webp": {
      "path": "icons/office-blue/food.webp",
-     "bytes": 656,
-     "sha256": "11fb8c21eb343943105e566f29d33125982ca4839a3add29132976c075b78a74"
+     "bytes": 654,
+     "sha256": "ed952d818dc7c1efad3f309c45a283984bf218218cf0c349ccfa477a369892b4"
     },
     "games.webp": {
      "path": "icons/office-blue/games.webp",
-     "bytes": 830,
-     "sha256": "cbf7301e140dc8935ab7024c3e63e51b2c0a42870e879fb1651e9eb9de8dacf6"
+     "bytes": 484,
+     "sha256": "1442762a8f3c3e970e88d2141a8101e6142fa4deb739a99f269e2d7da7442e8f"
     },
     "gifts.webp": {
      "path": "icons/office-blue/gifts.webp",
-     "bytes": 796,
-     "sha256": "54f1c52d8a112a33eb3e21bb24402e315c0e4aa7fc3f92f7ffb51604a6dc5463"
+     "bytes": 538,
+     "sha256": "842820136ea1ba14baa4b9aa9f73c28708fe229e8a3b6edd9f437618f0b00553"
     },
     "health.webp": {
      "path": "icons/office-blue/health.webp",
-     "bytes": 784,
-     "sha256": "a97a7ab9a8642d946fb5fb27ad36a1cacc774f095a8180ffb46172124c17597e"
+     "bytes": 440,
+     "sha256": "0eb09ffa1c4458e4f34019c58990d96f3dbfd105172280195563489cb65ae5f3"
     },
     "home.webp": {
      "path": "icons/office-blue/home.webp",
-     "bytes": 790,
-     "sha256": "7b4756692330da3274a8c905a2e52642e65c7f6388f1c42ffa19c553cd7ee644"
+     "bytes": 644,
+     "sha256": "f1925009b3bc5bcb2101c68dd0a0c797853df59db1db7149820a010cda1e56e8"
     },
     "mail.webp": {
      "path": "icons/office-blue/mail.webp",
-     "bytes": 698,
-     "sha256": "c1d509547feacc1f29a15cde062f26aa8755e738c60de322063168cb84d9944f"
+     "bytes": 452,
+     "sha256": "1b1f5bad9164a7335a34226a86fe3b7fa361280c5c3ab072a21fc45507c3492f"
     },
     "maps.webp": {
      "path": "icons/office-blue/maps.webp",
-     "bytes": 710,
-     "sha256": "13ca208dc0f491ee025c1fe7c9cba70d725dd3c57586ed49772f429c6df9585b"
+     "bytes": 590,
+     "sha256": "5d98583e1c30160178b199c5fcba131bbfe766a8ace0ce99c7619df361bdb9db"
     },
     "meetings.webp": {
      "path": "icons/office-blue/meetings.webp",
-     "bytes": 724,
-     "sha256": "2f64a2cd7a127af50626841ffa42d852d2190af585084ae4f8fcaf015ea116fa"
+     "bytes": 646,
+     "sha256": "55ae4da7ca78e92a3be82dbe89842f05a0bf0c06e2888945cbb67faaa97791a7"
     },
     "messages.webp": {
      "path": "icons/office-blue/messages.webp",
-     "bytes": 652,
-     "sha256": "0b20ff8ddf11e6a3ba3abc24155db25071bf6037fd94b03fb43012f64129395f"
+     "bytes": 598,
+     "sha256": "1660c7c6e27da514e449e4e2b84320b47ab980dace80bcb0d58a2ee1f6b92215"
     },
     "music.webp": {
      "path": "icons/office-blue/music.webp",
-     "bytes": 670,
-     "sha256": "1b4351517cfa8b22eb80df544ca62153727b9d1bad37958f1f71d22258d42fc3"
+     "bytes": 676,
+     "sha256": "4a1db04aedd3aabacd93c7279733182558b6dce9f65648f4215b7a3f6e71f388"
     },
     "news.webp": {
      "path": "icons/office-blue/news.webp",
-     "bytes": 756,
-     "sha256": "7b8cbd021e7416d012342b8010ca0f7c2498ffe8b8635434465195f2b890b9d2"
+     "bytes": 504,
+     "sha256": "6486c570091e428039e982ad98fceaf1ba18a754bd268e636c63e8cdf93f1a31"
     },
     "notes.webp": {
      "path": "icons/office-blue/notes.webp",
-     "bytes": 762,
-     "sha256": "9e8f7cac194152ca8c3ceeac7bfbfee15b2a503d0e8c571c41f13714f8f35e97"
+     "bytes": 556,
+     "sha256": "a28193066320c1ca990897f874dff4092b62cfb1ffc5e6f0d2f55ebbc89f3974"
     },
     "passwords.webp": {
      "path": "icons/office-blue/passwords.webp",
-     "bytes": 732,
-     "sha256": "8320c60b53e984bf56bd4084efa37869a38869ae680f0aab5827a2b8ccc03761"
+     "bytes": 498,
+     "sha256": "c724d2ccb0cceb416a6723137a19732a64d4d8184491150f8df2963b5415f786"
     },
     "people.webp": {
      "path": "icons/office-blue/people.webp",
-     "bytes": 868,
-     "sha256": "28d2c7bfb27057d8a0da7853bf2d592466ed13cc6feedffc889dc8576fd38986"
+     "bytes": 680,
+     "sha256": "4b6a03be9f917439e9ef2ca83b0f579001daf7a9c4fcfb9f54f63353884684af"
     },
     "pets.webp": {
      "path": "icons/office-blue/pets.webp",
-     "bytes": 710,
-     "sha256": "aafe800ed442b9b0a3ae05dbd201b175408b70dd020d15c7c46f663f06f96bbe"
+     "bytes": 720,
+     "sha256": "afb0c838e82b443c26b8a79d54b02fbef037e085e4e721d9a9e27c56f6f3a37c"
     },
     "phone.webp": {
      "path": "icons/office-blue/phone.webp",
-     "bytes": 612,
-     "sha256": "dc2b758da264e837fe6db12a3b7dfeb37d9c360234cbe2fb5bbb37aa9a106418"
+     "bytes": 488,
+     "sha256": "7e1ef0aebc0ee4acb8a3a676bc2b5520541e67d6b35fb116d943749b8e1eb759"
     },
     "photos.webp": {
      "path": "icons/office-blue/photos.webp",
-     "bytes": 704,
-     "sha256": "8de0e28b866bd52d33ac45f8bbdbfc5e231471b107ed9ab0376e421dcca3ff1d"
+     "bytes": 692,
+     "sha256": "7a950151d7f61eee8111ea7a8292a3c8202eda931c98f827a88349b0056c0eee"
     },
     "plants.webp": {
      "path": "icons/office-blue/plants.webp",
-     "bytes": 754,
-     "sha256": "fd77d0c6fceb79139ec389ce0f60eaf51b430492ea56911f58dfe0316b94e58c"
+     "bytes": 652,
+     "sha256": "c62aa26745f0f2c442228eb865dd6c3ca7c59483c488f3fa80602833de31bebd"
     },
     "podcasts.webp": {
      "path": "icons/office-blue/podcasts.webp",
-     "bytes": 746,
-     "sha256": "e5cfb00b1a6feb8c1bca0ae5c3e1564e1fe3a7af67c1426f3394d9a935cdcb98"
+     "bytes": 586,
+     "sha256": "4d22dd672029bf20a89767c306fadf3c3b483bd5ef2425f7e726c460951adeb7"
     },
     "radio.webp": {
      "path": "icons/office-blue/radio.webp",
-     "bytes": 786,
-     "sha256": "128d442fe1664fa727d3e49ed6fc50fa85aa426e7c44e23328f6f4e6f801a8a7"
+     "bytes": 522,
+     "sha256": "00e88427becbb762a25ed96fe75daa4137cf6a7daa2b58c5b515e20e9f7c3ed2"
     },
     "recipes.webp": {
      "path": "icons/office-blue/recipes.webp",
-     "bytes": 562,
-     "sha256": "5275edf536385102ccf53dd9f0308fe4629e6c9eecc6af09edd5f65918e46cba"
+     "bytes": 674,
+     "sha256": "2dd9dbe232c0b3a8d013491a33e8b7c611e7e31f7746230d9aba86b60e7c385e"
     },
     "recorder.webp": {
      "path": "icons/office-blue/recorder.webp",
-     "bytes": 704,
-     "sha256": "ef548247ab962bee0ddf56d65312ee4d31123e39ffc5e7c9e0000461899831af"
+     "bytes": 648,
+     "sha256": "8abb6aca30168751569f490b4086dd727e4e2fa928c88be7170d9f0e64631251"
     },
     "scanner.webp": {
      "path": "icons/office-blue/scanner.webp",
-     "bytes": 638,
-     "sha256": "cc8f6cdad297fdc091509702185ca415acce0b548693bef96727dbddaa8b93a0"
+     "bytes": 546,
+     "sha256": "5e07690ef8eea545e6b2fa7268439dbcc8f0542edf39fd975d803e8fbcbc12c2"
     },
     "school.webp": {
      "path": "icons/office-blue/school.webp",
-     "bytes": 814,
-     "sha256": "81c31893666112710486a7360977daedbb2cff20db9d60f2ac7e785cba9d6135"
+     "bytes": 638,
+     "sha256": "9fcdcf0da698e0763fe7bf925d19077af8213520afdab07bb96ef8183e950f1c"
     },
     "search.webp": {
      "path": "icons/office-blue/search.webp",
-     "bytes": 656,
-     "sha256": "ec8575e611d134d13096b056f7a72b82d66fb2a45af47c403010f9cb433c4ae8"
+     "bytes": 512,
+     "sha256": "4607ab4f137e7c87df85b539cf9c50c2519fe24a9494b4eb4828b6e9bb2ca3cb"
     },
     "security.webp": {
      "path": "icons/office-blue/security.webp",
-     "bytes": 678,
-     "sha256": "1d0760fbec5969cf4bb06f0f5298cf6570a134dfa0cf35a89790f008c83a012d"
+     "bytes": 666,
+     "sha256": "edb292b355cf27ccf3a09cd30ebd6789c9daedffb0f00e523b7db8e7fbee0a46"
     },
     "settings.webp": {
      "path": "icons/office-blue/settings.webp",
-     "bytes": 734,
-     "sha256": "a1e128dc883bf97c5c2bb0bcf059fe5071f7d1015a869be61c71b4d9dab1b06c"
+     "bytes": 656,
+     "sha256": "e192b077933fa2b8c196e365fee7b59bd1689a00eb30278515a4c18f92161980"
     },
     "shopping.webp": {
      "path": "icons/office-blue/shopping.webp",
-     "bytes": 660,
-     "sha256": "b8bb0f9b0c73163a6812403858515e849c5611a8692b57447b065e7b2c174d00"
+     "bytes": 538,
+     "sha256": "0d0b9b25ef40a1bd5ef6b16484e04b279443c15f3f5f31b56f85df28d224811d"
     },
     "sleep.webp": {
      "path": "icons/office-blue/sleep.webp",
-     "bytes": 602,
-     "sha256": "d1d517ab95827591bbd65a67bb9f55fc97f1b276c49fd3c5b5b405da5e72503c"
+     "bytes": 420,
+     "sha256": "01de5776b6b3c764d592ddb64a89e7d4e7cc915ccbf97e37f1cd7252ccfe2735"
     },
     "sports.webp": {
      "path": "icons/office-blue/sports.webp",
-     "bytes": 670,
-     "sha256": "faf16c6d339d2259623a9e4145195c009e6422940cd6d685f3a83fcc70fcec4b"
+     "bytes": 558,
+     "sha256": "953cd9b7a0f06593e511f4e6d88a3e838704e5d9a308870e32027fac45e33c01"
     },
     "store.webp": {
      "path": "icons/office-blue/store.webp",
-     "bytes": 664,
-     "sha256": "3dbb93c21cb63d3093a7c3fa20886038e2997c5aced98dfec3b8a1685a25aecd"
+     "bytes": 466,
+     "sha256": "0f8465f1905d528010aad4e7dbf1e0cbe02fbffd1da634b41922a389d414fed0"
     },
     "tasks.webp": {
      "path": "icons/office-blue/tasks.webp",
-     "bytes": 594,
-     "sha256": "5bd070950d6e64a90374a01eb3ed991ed4a4ad5a2f7935ca540652dc689cc980"
+     "bytes": 652,
+     "sha256": "23110a906285e243d0e36910b24810232389851a62372e614e06d3a857e7f1c1"
     },
     "tickets.webp": {
      "path": "icons/office-blue/tickets.webp",
-     "bytes": 626,
-     "sha256": "0f00751092d642f75d6b4725492333d67ac469de2efcf1b8ba9e9570be822d5b"
+     "bytes": 404,
+     "sha256": "4fe43ed684683ee271c48f3ecc462188567fa42f2884ff506b4946cf63e07ea0"
     },
     "train.webp": {
      "path": "icons/office-blue/train.webp",
-     "bytes": 622,
-     "sha256": "3e62903ac9707b5a2f1f7160952b44e0f37776f8b38a4e57b9aa0ae232ff4c57"
+     "bytes": 620,
+     "sha256": "1689aa55b15454f0f41517585f8c651c6d4bc7d0ee882d8c60ec6a332966e1c2"
     },
     "translate.webp": {
      "path": "icons/office-blue/translate.webp",
-     "bytes": 634,
-     "sha256": "389c0d7309953b36db9467b0bb6b0ed661fb8b50c135440ffdb76bcb0e236a78"
+     "bytes": 538,
+     "sha256": "a6aa7a179a783a75dad9bb0047d11a7d3338decf16426c1b11d7192b5ac0c8dc"
     },
     "travel.webp": {
      "path": "icons/office-blue/travel.webp",
-     "bytes": 602,
-     "sha256": "3d8fb6f11b7767f94ab251e38f708e2dd90a8c49ed7e4624b013425670164b1e"
+     "bytes": 606,
+     "sha256": "2e9b0aaa12115c5d3a9e1c99cedaab08fbf70a1e3f8fc16f6e4a2ea384b122d4"
     },
     "tv.webp": {
      "path": "icons/office-blue/tv.webp",
-     "bytes": 686,
-     "sha256": "e1a832ce56d31774266bb331abdf513de0aa9690b2b2ca444683b401aa45ba50"
+     "bytes": 612,
+     "sha256": "da80f5f262e567699043782154e3f5f47e2a7c9c8e8b321519726705199fa236"
     },
     "video.webp": {
      "path": "icons/office-blue/video.webp",
-     "bytes": 772,
-     "sha256": "34c60a9e22607a538dd00ea08c66080f14fe59c771717cf28a3ce760f0f1205f"
+     "bytes": 476,
+     "sha256": "25b2b163513511ae40104ffd528c3e245bc3599910f40f8cd6969747aab0dc3a"
     },
     "wallet.webp": {
      "path": "icons/office-blue/wallet.webp",
-     "bytes": 642,
-     "sha256": "152b7484d747dec4a8ff860788e5ecbeca3eaea05f1c4eed6ba3b5c72c6a62fe"
+     "bytes": 502,
+     "sha256": "9f11992b4dc1734701e1e283511fcd85405cc42378dc0d43036d31137ea383cc"
     },
     "weather.webp": {
      "path": "icons/office-blue/weather.webp",
-     "bytes": 810,
-     "sha256": "9829152bb6fa4dead659c1ba3a370cf60a1210e33fb9e38cf541de614388a78f"
+     "bytes": 430,
+     "sha256": "dbd309eafb5d33377135e1b8da1e66f17e7ee191fa114969d4167df23b014519"
     },
     "work.webp": {
      "path": "icons/office-blue/work.webp",
-     "bytes": 686,
-     "sha256": "8d150abe8de275dea4897f16d04773416543f8b9daef70737147f9aa18be4d4a"
+     "bytes": 454,
+     "sha256": "1b18d60d9a2b9d129c26f95d48bf51a3f62362e0ad1ce52df459d62922aa91a0"
     }
    },
-   "bytes": 42750,
+   "bytes": 35338,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",

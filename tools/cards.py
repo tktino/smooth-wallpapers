@@ -391,13 +391,6 @@ def shells(s, night, dock):
     s.lay(np.clip(y * (.84 + .14 * np.sin((w + e) * 4.2) + .12 * np.clip(-d, 0, 1))[..., None], 0, 1), q)
 
 
-def glints(s, night, dock):
-    """A dark blue line, a light one, and along the edge the short strokes of light that lie on calm water."""
-    k = np.floor(s.e / 2); v = np.floor(np.where(np.abs(s.up) > np.abs(s.left), s.x, s.y) / 2) + 4
-    s.lay("#2B4A80" if not night else "#0A1430", k == 0); s.lay("#FFFFFF" if not night else "#5D7DB8", k == 1); s.lay("#9DB6D8" if not night else "#2A4478", (k >= 2) & (k <= 4))
-    s.lay("#FFFFFF" if not night else "#7C9BD0", ((k == 2) & (v % 12 < 4)) | ((k == 4) & ((v + 5) % 12 < 3))); s.lay("#5F86BE" if not night else "#16294F", ((k == 3) & ((v + 8) % 12 < 4)) | ((k == 2) & ((v + 5) % 12 < 2)))
-
-
 def raised(s, night, dock):
     """A raised piece of plain plastic: light at the top and left, black at the right and foot, and a pressed line within."""
     k = np.floor(s.e / 2); lit = s.x + s.y < 104; a = ("#FFFFFF", "#C0C0C0", "#808080", "#000000") if not night else ("#C0C0C0", "#0000FF", "#000000", "#000000"); face = "#C0C0C0" if not night else "#000080"
@@ -506,6 +499,17 @@ def board(s, night, dock):
     s.lay(np.clip(rgb("#E3BC84") * k * (1 - .10 * (s.up + s.left))[..., None], 0, 1), on); s.lay("#FFEBC6", inside * (soft((.22 - np.abs(s.e - .42)) * 5) + soft((.18 - np.abs(s.e - w + .1)) * 5)) * .55 * k)
 
 
+def stepped(s, night, dock):
+    """Blue in steps, mixed by fine dots, between a line that is gray at the top and left and black at the right and foot, and a pressed line within."""
+    k = np.floor(s.e / 2); lit = s.x + s.y < 104; X, Y = np.floor(s.x / 2).astype(int), np.floor(s.y / 2).astype(int); ramp = ("#CCECFF", "#99CCFF", "#6699FF", "#3366FF") if not night else ("#3366FF", "#0033CC", "#003399", "#000066")
+    v = np.clip((s.x + s.y) / 208, 0, 1) * 3 + BAYER[Y % 4, X % 4]; n = np.clip(np.floor(v), 0, 3)
+    for i, c in enumerate(ramp): s.lay(c, (k >= 1) & (k <= 4) & (n == i))
+    s.lay("#868686" if not night else "#6699FF", (k == 0) & lit); s.lay("#000000", (k == 0) & ~lit); s.lay("#FFFFFF" if not night else "#99CCFF", (k == 1) & lit); s.lay("#003399" if not night else "#000033", (k == 5) & lit); s.lay("#FFFFFF" if not night else "#6699FF", (k == 5) & ~lit)
+
+
+BAYER = np.array([[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]) / 16 + 1 / 32
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -562,7 +566,7 @@ OF = {
     "the-way-over": ("clay-and-paper", snips, 0, 24, 24, "Lora", "Pebble", "The Way Over", "A few sheets of warm paper, one brush, no hurry.", ("#33251D", "#F6EBD3", "#A6401F"), ("#F3E8D2", "#2A2023", "#E9A05F")),
     "hive-hour": ("woven-willow", plait, 0, 24, 24, "Nunito", "Circle", "Hive Hour", "An orchard, a basket of apples, and the bees on their way home.", ("#33221A", "#FBF1D9", "#1F569E"), ("#F6ECD4", "#17251F", "#EDB24A")),
     "drawbridge-down": ("cardboard", board, 0, 24, 24, "Nunito", "Soft", "Drawbridge Down", "The best toy of the year came in the box around it.", ("#2E2018", "#FBF0DA", "#B52A1E"), ("#F8EDD6", "#1A2138", "#F2C04A")),
-    "office-blue": ("office-blue", glints, 6, 16, 20, "Inter", "Soft", "Office Blue", "The meeting is over. The sea is still there.", ("#16294F", "#F1F5FA", "#1F4F9C"), ("#EAF1FC", "#13224A", "#FFD98A")),
+    "office-blue": ("office-blue", stepped, 6, 8, 20, "Inter", "Soft", "Office Blue", "The meeting is over. The sea is still there.", ("#16294F", "#F1F5FA", "#1F4F9C"), ("#EAF1FC", "#13224A", "#FFD98A")),
 }
 
 WALL = {"sixteen-colors": "quiet-weave", "office-blue": "far-light"}          # where the wallpaper has a name of its own
@@ -576,6 +580,12 @@ def pressed(color, k, night):
     """A flat plate of dots with the edge of `raised`."""
     a = np.zeros((36, 36, 3), np.uint8); a[:] = rgb8(color); light, dark = ((255, 255, 255), (128, 128, 128)) if not night else ((192, 192, 192), (0, 0, 0))
     a[-1], a[:, -1], a[-2, 1:-1], a[1:-1, -2] = (0, 0, 0), (0, 0, 0), dark, dark; a[0, :-1] = a[:-1, 0] = light; return Image.fromarray(a).resize((432, 432), 0)
+
+
+def mixed(color, k, night):
+    """A plate of dots whose shade runs to the foot in fine dots, with the edge of `stepped`."""
+    y, x = np.mgrid[0:36, 0:36]; to = (204, 226, 255) if not night else (0, 0, 51); on = (x + y) / 70 * (.55 + .2 * k) > BAYER[y % 4, x % 4]; a = np.zeros((36, 36, 3), np.uint8); a[:] = rgb8(color); a[on] = to
+    a[1, 1:-1] = a[1:-1, 1] = (255, 255, 255) if not night else (102, 153, 255); a[0] = a[:, 0] = (134, 134, 134); a[-1] = a[:, -1] = 0; return Image.fromarray(a).resize((432, 432), 0)
 
 
 def rgb8(h): return tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
@@ -592,6 +602,8 @@ def make(ident):
         for k in range(3):
             if edge is raised:
                 pressed(panel, k, part == "night").save(d / f"plate-{k}.webp", "WEBP", lossless=True)
+            elif edge is stepped:
+                mixed(panel, k, part == "night").save(d / f"plate-{k}.webp", "WEBP", lossless=True)
             else:
                 plate(panel, k).save(d / f"plate-{k}.webp", "WEBP", quality=90, method=6)
         w = lambda f, r: {"tile": f"{part}/tile.webp", "border": f"{part}/{f}.webp", "slice": 120, "corner": r * 3, "inset": inset}

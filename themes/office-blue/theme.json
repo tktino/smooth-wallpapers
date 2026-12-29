@@ -10,7 +10,7 @@
   "icons": "office-blue",
   "shape": "Soft",
   "font": "Inter",
-  "corner": 16,
+  "corner": 8,
   "day": {
     "ink": "#16294F",
     "panel": "#F1F5FA",
@@ -28,7 +28,7 @@
       "tile": "day/tile.webp",
       "border": "day/border.webp",
       "slice": 120,
-      "corner": 48,
+      "corner": 24,
       "inset": 20
     },
     "dock": {
@@ -56,7 +56,7 @@
       "tile": "night/tile.webp",
       "border": "night/border.webp",
       "slice": 120,
-      "corner": 48,
+      "corner": 24,
       "inset": 20
     },
     "dock": {
