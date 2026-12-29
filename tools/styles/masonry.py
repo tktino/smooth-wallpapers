@@ -190,6 +190,18 @@ class Building:
         """A round roof over a hall that runs back."""
         high = high or r; t = np.linspace(0, math.pi, m + 1); a = [(x + r * math.cos(q), z + high * math.sin(q)) for q in t]; n = [unit((math.cos(q) / r, 0, math.sin(q) / high)) for q in t]; s.skin([[(p[0], y0, p[1]), (p[0], y1, p[1])] for p in a], [[q, q] for q in n], [[(q * r, 0), (q * r, y1 - y0)] for q in t], mat, **k)
 
+    def lean(s, i, j, k, z0=0.):
+        """All pieces since i (and shadows since j) lean to the side by k for each step up."""
+        def f(p): p = np.array(p, float); p[..., 0] += k * np.maximum(p[..., 2] - z0, 0); return p
+        for q in s.pieces[i:]: q.cells = [(f(a), u, np.stack([unit((n[0], n[1], n[2] - k * n[0])) for n in m])) for a, u, m in q.cells]
+        s.stops[j:] = [f(q) for q in s.stops[j:]]
+
+    def slab(s, side, k, pts, out, mat, rim=None, **g):
+        """A flat shape (along, up) that stands out from a wall."""
+        s.solid([s.on(side, k, a, z) for a, z in pts], s.on(side, 0, 0, 0, out), mat, side=rim, end=mat, **g)
+
+    def disc(s, side, k, c, z, r, out, mat, r2=None, m=48, **g): s.bar(s.on(side, k, c, z), s.on(side, k, c, z, out), r, mat, r2=r2, m=m, **g)
+
     # -- openings
     def on(s, side, k, a, z, out=0.): return (a, k - out, z) if side == "front" else (k - out, a, z)
 
@@ -259,7 +271,7 @@ class Building:
             sp = np.clip(b @ HALF, 0, 1) ** 38 * sun * .9 + step(.55, .95, b @ unit([-.35, -.25, .9])) * .16; c = c + (sp * gloss)[:, None] * np.array([1, .96, .88], F)
             if p.edge: k = np.clip((.93 - soft[on]) * 2.0, 0, 1) * .17 * p.edge; c = c * (1 + k * (sun * .8 + .2))[:, None] + k[:, None] * .05 * sun[:, None]
             sl = (slice(a0[1], a1[1]), slice(a0[0], a1[0]))
-            if p.clear < 1: c = C[sl][on] * (1 - p.clear) + c * p.clear
+            if p.clear < 1: k = np.where(full[sl][on], p.clear, 1.)[:, None]; c = C[sl][on] * (1 - k) + c * k
             C[sl][on] = c; full[sl] |= on
         C = np.clip(C, 0, None); C = np.where(C > .8, .8 + .2 * np.tanh((C - .8) / .2), C); g = C.mean(-1, keepdims=True); C = np.clip(g + (C - g) * 1.10, 0, 1)
         a = full.astype(F)[..., None]; r = N // 432; C, a = ((C * a).reshape(432, r, 432, r, 3).mean((1, 3)), a.reshape(432, r, 432, r, 1).mean((1, 3))); out = np.dstack([C / np.maximum(a, 1e-4), a]); im = Image.fromarray((np.clip(out, 0, 1) * 255 + .5).astype(np.uint8), "RGBA"); return im if px == 432 else im.resize((px, px), Image.LANCZOS)
