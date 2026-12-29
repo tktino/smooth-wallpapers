@@ -302,7 +302,7 @@ One place, one craft, and the light it was made for.
 | <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/clear-desk/preview/tall.webp" width="200" alt="Clear Desk"> | <img src="wallpapers/drawbridge-down/preview/tall.webp" width="200" alt="Drawbridge Down"> | <img src="wallpapers/eiderdown-hills/preview/tall.webp" width="200" alt="Eiderdown Hills"> |
 | A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on. | A castle built from old boxes, and a dragon looking over its wall. At night a flashlight shines out of every window. | Hills and fields sewn into one soft quilt, with a small house on it. At night its windows are lit, and a button is the moon. |
 
-[See all 49](gallery/made-by-hand.md)
+[See all 50](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Ninety-three sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Ninety-four sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in two looks: loose and in gold.
 
@@ -738,6 +738,10 @@ Ninety-three sets, 61 icons in each. Every app is a thing of its own, not a sign
 **Paper and Steel**: things from a desk, many with a small tool across them: a letter and its opener, a map and a red pencil, a brass bell.
 
 <img src="docs/icons/paper-and-steel.webp" width="760" alt="61 things from a desk, drawn close to a photograph, without a plate">
+
+**Dial-Up Tunes**: raised gray buttons, each with a flat sign in large dots: a red telephone, a floppy, a cassette, a joystick.
+
+<img src="docs/icons/dial-up-tunes.webp" width="760" alt="61 raised gray buttons with signs drawn in dots">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

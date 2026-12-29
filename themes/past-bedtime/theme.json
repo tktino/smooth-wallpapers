@@ -1,0 +1,70 @@
+{
+  "id": "past-bedtime",
+  "name": "Past Bedtime",
+  "kind": "scene",
+  "about": "The house is asleep, and one song is still on its way.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "past-bedtime",
+  "icons": "dial-up-tunes",
+  "shape": "Square",
+  "font": "Inter",
+  "corner": 4,
+  "day": {
+    "ink": "#000000",
+    "panel": "#FFFFFF",
+    "accent": "#000080",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#000000",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 12,
+      "inset": 21
+    },
+    "dock": {
+      "tile": "day/dock-tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 21
+    }
+  },
+  "night": {
+    "ink": "#F4F4F0",
+    "panel": "#14141C",
+    "accent": "#FFD800",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F4F4F0",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 12,
+      "inset": 21
+    },
+    "dock": {
+      "tile": "night/dock-tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 21
+    }
+  }
+}

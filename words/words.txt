@@ -984,6 +984,11 @@ Things from a desk, many with a small tool across them: a letter and its opener,
 Clear Desk	Aufgeräumter Schreibtisch
 A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.	Ein Stift, ein Blatt Papier, und die Sonne quer über dem Tisch. Nachts scheint der Mond herein, und eine Lampe brennt.
 Everything is put away, and the sun is still out.	Alles ist aufgeräumt, und draußen scheint noch die Sonne.
+Dial-Up Tunes	Lieder per Modem
+Raised gray buttons, each with a flat sign in large dots: a red telephone, a floppy, a cassette, a joystick.	Erhabene graue Knöpfe, jeder mit einem flachen Bild aus groben Punkten: ein rotes Telefon, eine Diskette, eine Kassette, ein Joystick.
+Past Bedtime	Längst Schlafenszeit
+A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.	Ein Schreibtisch aus Punkten: ein Röhrenbildschirm, ein Stapel CDs, Stifte im Becher. Tagsüber fällt die Sonne durch die Jalousie, nachts leuchtet nur der Bildschirm.
+The house is asleep, and one song is still on its way.	Das Haus schläft, und ein Lied ist noch unterwegs.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1974,6 +1979,11 @@ Things from a desk, many with a small tool across them: a letter and its opener,
 Clear Desk	Bureau rangé
 A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.	Un crayon, une feuille de papier, et le soleil en travers du bureau. La nuit, la lune entre et une lampe est allumée.
 Everything is put away, and the sun is still out.	Tout est rangé, et il fait encore soleil.
+Dial-Up Tunes	Chansons par modem
+Raised gray buttons, each with a flat sign in large dots: a red telephone, a floppy, a cassette, a joystick.	Des boutons gris en relief, chacun avec un dessin plat en gros points : un téléphone rouge, une disquette, une cassette, un joystick.
+Past Bedtime	Bien après l’heure du coucher
+A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.	Un bureau en points : un écran à tube, une pile de CD, des stylos dans une tasse. Le jour, le soleil passe par les stores ; la nuit, seul l’écran est allumé.
+The house is asleep, and one song is still on its way.	La maison dort, et une chanson est encore en route.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2972,6 +2982,11 @@ Things from a desk, many with a small tool across them: a letter and its opener,
 Clear Desk	Escritorio despejado
 A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.	Un lápiz, una hoja de papel y el sol sobre el escritorio. De noche entra la luna, y hay una lámpara encendida.
 Everything is put away, and the sun is still out.	Todo está recogido, y aún hace sol.
+Dial-Up Tunes	Canciones por módem
+Raised gray buttons, each with a flat sign in large dots: a red telephone, a floppy, a cassette, a joystick.	Botones grises en relieve, cada uno con un dibujo plano de puntos grandes: un teléfono rojo, un disquete, un casete, un joystick.
+Past Bedtime	Ya es tarde para estar despierto
+A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.	Un escritorio hecho de puntos: una pantalla de tubo, una pila de discos, bolígrafos en una taza. De día entra el sol por la persiana; de noche solo brilla la pantalla.
+The house is asleep, and one song is still on its way.	La casa duerme, y una canción aún está en camino.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3988,6 +4003,11 @@ Things from a desk, many with a small tool across them: a letter and its opener,
 Clear Desk	片づいた机
 A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.	ペンが一本、紙が一枚、机に差しこむ日の光。夜は月明かりが入り、ランプがともります。
 Everything is put away, and the sun is still out.	すっかり片づいて、外はまだいい天気。
+Dial-Up Tunes	ダイヤルアップの歌
+Raised gray buttons, each with a flat sign in large dots: a red telephone, a floppy, a cassette, a joystick.	盛り上がったグレーのボタンに、大きなドットの平らな絵。赤い電話、フロッピー、カセット、ジョイスティック。
+Past Bedtime	寝る時間はとっくに過ぎて
+A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.	ドットで描いた机。ブラウン管の画面、積み重ねたディスク、マグカップのペン。昼はブラインドから日が差し、夜は画面だけが光ります。
+The house is asleep, and one song is still on its way.	家はもう眠っていて、一曲だけがまだ届く途中。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5004,3 +5024,8 @@ Things from a desk, many with a small tool across them: a letter and its opener,
 Clear Desk	말끔한 책상
 A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.	연필 한 자루, 종이 한 장, 책상을 가로지르는 햇빛. 밤에는 달빛이 들고 램프가 켜져요.
 Everything is put away, and the sun is still out.	모두 치웠는데, 아직 해가 떠 있어요.
+Dial-Up Tunes	전화선 너머의 노래
+Raised gray buttons, each with a flat sign in large dots: a red telephone, a floppy, a cassette, a joystick.	볼록한 회색 단추마다 큰 점으로 그린 납작한 그림. 빨간 전화기, 플로피 디스크, 카세트, 조이스틱.
+Past Bedtime	잘 시간이 지났는데
+A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.	점으로 그린 책상. 브라운관 화면, 쌓아 둔 디스크, 머그잔에 꽂힌 펜. 낮에는 블라인드 사이로 해가 들고, 밤에는 화면만 빛나요.
+The house is asleep, and one song is still on its way.	집은 잠들었고, 노래 한 곡이 아직 오는 중이에요.
