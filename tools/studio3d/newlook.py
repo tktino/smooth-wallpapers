@@ -7,11 +7,11 @@ static float grain(float3 p) { float3 k = cells(p * 46 + .35 * noise(p * 9)); re
 // about the distance to an ellipse with half axes r
 static float oval(float2 p, float2 r) { return (length(p / r) - 1) * min(r.x, r.y); }
 static Look stuff(float id, float3 p, float3 n) { Look m; int k = int(id + .5);
-    if (k == 10) { m.col = lin(0x1F6F5C); m.coat = 1; m.coatrough = .05; m.glow = lin(0x1F6F5C) * .05; }                               // green enamel
-    else if (k == 11) { float g = grain(p); m.col = lin(0xB0692F) * (.82 + .24 * g); m.coat = .30; m.coatrough = .36; m.rough = .8; }    // tan leather
-    else if (k == 12) { m = steel(lin(0xD8DBE0), .22); m.glow = room(n, .50); }                                                          // steel
+    if (k == 10) { m.col = lin(0x093C30); m.coat = 1; m.coatrough = .04; }                               // green enamel
+    else if (k == 11) { float g = grain(p * 1.7); m.col = lin(0x5C2A12) * (.95 + .07 * g); m.coat = .45; m.coatrough = .27; m.rough = .7; }    // tan leather
+    else if (k == 12) { m = steel(lin(0xB4B8C0), .15); m.glow = room(n, .16); }                                                          // steel
     else if (k == 13) { m.col = float3(.020, .019, .020) * (.8 + .4 * grain(p * 2)); m.rough = .9; }                                     // cloth over the driver
-    else if (k == 14) { m.col = lin(0xE9D2AE); m.rough = .8; }                                                                           // thread
+    else if (k == 14) { m.col = lin(0xB98F63); m.rough = .8; }                                                                           // thread
     return m; }
 """
 
@@ -33,8 +33,8 @@ THINGS = {
     // the band
     float e = oval(p.xy - float2(0, .09), float2(.70, .80));
     ADD(max(push(abs(e) - .024, p.z, .075, .016), .09 - p.y) * .9, 12)
-    { float cut = .46 - p.y; float pad = length(float2(e, p.z * .72)) - .093; ADD(-smin(-pad, cut, .09) * .85, 11)
-      ADD(max(length(float2(e + .001, abs(p.z) - .083)) - .105, max(.53 - p.y, abs(abs(p.z) - .060) - .006)) * .8, 14) }
+    { float cut = .46 - p.y; float pad = length(float2(e, p.z * .68)) - .078; ADD(-smin(-pad, -cut, .09) * .85, 11)
+      ADD(max(pad - .004, max(.53 - p.y, abs(abs(p.z) - .074) - .004)) * .8, 14) }
     ADD(box(float3(s.x - .575, s.y - .535, s.z), float3(.075, .075, .105), .055), 12)
 """, ""),
 }
