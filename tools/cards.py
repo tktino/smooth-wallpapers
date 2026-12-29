@@ -447,6 +447,19 @@ def cane(s, night, dock):
     s.lay("#1A0E08", soft((1.3 - w) * 2) * soft((2.4 - np.abs(e - 2.1)) * 2) * inside * .35); s.lay(np.clip(red * (.70 + .45 * side * (.72 + .28 * np.cos(w * 9.2)))[..., None], 0, 1), tie)
 
 
+def strand(s, night, dock):
+    """Glass beads on silver wire: a long one and a small golden one in turns, each with its own light and the color that glows on its far side."""
+    v = around(s, 12, 3.4) % 12; o = 3.4 - s.e; inside = soft(s.e * 3)
+    s.lay("#4A5668", soft((.62 - np.abs(o)) * 3) * inside); s.lay("#F2F6FA" if not night else "#A9B6CC", soft((.28 - np.abs(o - .15)) * 4) * inside)
+    for at, a, b, power, c, glow in ((4, 3.55, 2.75, 3.2, "#0E8F92", "#7FE6DC"), (10, 1.95, 2.0, 2.2, "#D9941E", "#FFE08A")):
+        u = (v - at + 6) % 12 - 6; p = (np.abs(u / a) ** power + np.abs(o / b) ** 2.2) ** (1 / 2.2); d = (1 - p) * b; on = soft(d * 3) * inside
+        dx, dy = u * s.up - o * s.left, -u * s.left - o * s.up                     # on the screen, away from the middle of the bead
+        s.lay("#0C1420", np.exp(-(np.maximum(-d - .1, 0) / .8) ** 1.5) * inside * .30)
+        lit = np.clip(.92 - .20 * (dx + dy) / b - .42 * np.clip(p, 0, 1) ** 5, 0, 1.2) * (1 if not night else .74); s.lay(np.clip(rgb(c) * lit[..., None], 0, 1), on)
+        s.lay(glow, on * np.exp(-(((dx - .30 * b) ** 2 + (dy - .42 * b) ** 2) / (.50 * b) ** 2)) * (.80 if not night else .55))
+        s.lay("#FFFFFF", on * soft((.21 * b - np.hypot(dx + .34 * b, dy + .42 * b)) * 4) * (.95 if not night else .70))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -497,6 +510,7 @@ OF = {
     "ripple-pond": ("crochet", shells, 0, 25, 24, "Nunito", "Soft", "Ripple Pond", "Somebody made this pond on a rainy weekend.", ("#17363C", "#FBF4E4", "#B53A2A"), ("#F4EAD4", "#122A44", "#F0B24C")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),
+    "wire-wings": ("strung-beads", strand, 0, 24, 24, "Lora", "Circle", "Wire Wings", "Somebody had patience, wire and a jar of glass beads.", ("#12323A", "#FBF3E0", "#0B6A6E"), ("#EAF1FA", "#152040", "#F2C14E")),
     "sixteen-colors": ("sixteen-colors", netted, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#10102A", "#E9ECEA", "#000080"), ("#F2F4FF", "#0C0C38", "#FFE14A")),
     "office-blue": ("office-blue", glints, 6, 16, 20, "Inter", "Soft", "Office Blue", "The meeting is over. The sea is still there.", ("#16294F", "#F1F5FA", "#1F4F9C"), ("#EAF1FC", "#13224A", "#FFD98A")),
 }

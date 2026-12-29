@@ -302,7 +302,7 @@ One place, one craft, and the light it was made for.
 | <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/lamplit-landing/preview/tall.webp" width="200" alt="Lamplit Landing"> | <img src="wallpapers/red-rowboat/preview/tall.webp" width="200" alt="Red Rowboat"> | <img src="wallpapers/ripple-pond/preview/tall.webp" width="200" alt="Ripple Pond"> |
 | A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | Paper lanterns set down on a wooden landing, and the lake holds their light. At night they are all that shines. | A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be. | A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry. |
 
-[See all 36](gallery/made-by-hand.md)
+[See all 37](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Seventy-nine sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Eighty sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in two looks: loose and in gold.
 
@@ -682,6 +682,10 @@ Seventy-nine sets, 61 icons in each. Every app is a thing of its own, not a sign
 **Paper Lanterns**: hand-built lanterns of wire and colored paper, each with a flame inside: a telephone, a cat, a steam engine.
 
 <img src="docs/icons/paper-lanterns.webp" width="760" alt="61 lanterns of wire and colored paper, lit from inside">
+
+**Strung Beads**: threaded from glass beads on silver wire, row by row: a camera, a goldfish in its bowl, a jellyfish.
+
+<img src="docs/icons/strung-beads.webp" width="760" alt="61 small things threaded from glass beads on silver wire">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 
