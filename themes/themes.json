@@ -57,7 +57,8 @@
     "boots-by-the-door",
     "down-to-the-bay",
     "an-evening-in",
-    "one-gold-seam"
+    "one-gold-seam",
+    "what-the-stone-kept"
    ]
   },
   {
@@ -109,7 +110,8 @@
     "light-left-on",
     "boots-by-the-door",
     "an-evening-in",
-    "one-gold-seam"
+    "one-gold-seam",
+    "what-the-stone-kept"
    ]
   },
   {
@@ -215,7 +217,8 @@
     "light-left-on",
     "boots-by-the-door",
     "an-evening-in",
-    "one-gold-seam"
+    "one-gold-seam",
+    "what-the-stone-kept"
    ]
   },
   {
@@ -15450,6 +15453,180 @@
     ],
     "sign": {
      "color": "#F6EEE4",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   }
+  },
+  {
+   "id": "what-the-stone-kept",
+   "name": "What the Stone Kept",
+   "kind": "scene",
+   "about": "Plain on the outside, full of light within.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "what-the-stone-kept",
+   "icons": "cut-gems",
+   "shape": "Soft",
+   "font": "Nunito",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/what-the-stone-kept/preview/day.webp",
+     "bytes": 60916,
+     "sha256": "1ffe67d7a450dee435561d9ae1791b6ada0852130a9cf3c59e85a23d57906ed6",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/what-the-stone-kept/preview/night.webp",
+     "bytes": 50876,
+     "sha256": "ac86dbe4151faf5be41e992000b43c618896abb72ce40df758c55f1167f83aa3",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/what-the-stone-kept/day/border.webp",
+     "bytes": 10918,
+     "sha256": "e26da2131cec544045df1ac34b3f5d5b91ef489aba2873a1469e8dc995ef3057",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/what-the-stone-kept/day/dock.webp",
+     "bytes": 14972,
+     "sha256": "d612e1437499f669d9e20d27d56b7a71d1363aa90dafb685561e414a031a0c2d",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/what-the-stone-kept/day/plate-0.webp",
+     "bytes": 1276,
+     "sha256": "127d19e9f17c10dd82608c3b4f06453dce2c447f6601a27f029d72c9c081cd3f",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/what-the-stone-kept/day/plate-1.webp",
+     "bytes": 1328,
+     "sha256": "3c8f469378343dc2ac77bbff1707001434736b67f08f8d2643a22d982fe8dd63",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/what-the-stone-kept/day/plate-2.webp",
+     "bytes": 1346,
+     "sha256": "4e5746d38b11613bcfd6e1c7cb0450a5cd2ce01905cf9d22418bbfd649be22be",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/what-the-stone-kept/day/tile.webp",
+     "bytes": 44,
+     "sha256": "8968f05415669c674419e1d0d3f7ec7dd69dbd6d08f9a5a0931ed2fe37925583",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/what-the-stone-kept/night/border.webp",
+     "bytes": 10524,
+     "sha256": "187562173f651cbc5433ab3b93562f5547f8ebd22d06237ad356766a677e2490",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/what-the-stone-kept/night/dock.webp",
+     "bytes": 15844,
+     "sha256": "912924600211d2d6935bf8ad38c526c4517bd06f2513c061d0cb4e9a695ae46f",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/what-the-stone-kept/night/plate-0.webp",
+     "bytes": 628,
+     "sha256": "ca795c0f75ce8a85828a91c462f4d3ccbddee823b74afeffcaedae713cdc0574",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/what-the-stone-kept/night/plate-1.webp",
+     "bytes": 642,
+     "sha256": "dfd07e912a8e33415ff5cd51e496734807b27dd3f021f9a5c4df144a4653d634",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/what-the-stone-kept/night/plate-2.webp",
+     "bytes": 612,
+     "sha256": "b2872961cecc9774e037995d0bf8b4871bb1482bcfce974be4b6217d4f94a31b",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/what-the-stone-kept/night/tile.webp",
+     "bytes": 44,
+     "sha256": "66bf6cacb361b0b1a2d8fdc8629c40e2fe55b302b6859f51c199811556888fd9",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 58178,
+   "day": {
+    "ink": "#1E1830",
+    "panel": "#F3EEFA",
+    "accent": "#6A2FC0",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#1E1830",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F1ECFB",
+    "panel": "#16172B",
+    "accent": "#B78CF6",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F1ECFB",
      "edge": 0.12
     },
     "card": {

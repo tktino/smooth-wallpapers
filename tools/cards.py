@@ -681,6 +681,17 @@ def goldseam(s, night, dock):
     s.lay(np.where(tone < .5, dark + (gold - dark) * tone * 2, gold + (pale - gold) * (tone * 2 - 1)), inside * soft((thick - d) * 3))
 
 
+def facet(s, night, dock):
+    """The rim of one large cut stone in a fine gold setting. Each side is one plane and each corner is three, so the light from the upper left meets every one of them differently."""
+    inside = soft(s.e * 3); turn = np.arctan2(s.up, s.left); step = np.pi / 6; plane = np.round(turn / step) * step; lit = np.cos(plane - np.pi / 4)
+    low, mid, high = (rgb("#24114C"), rgb("#54299A"), rgb("#A98AE0")) if night else (rgb("#7A48C4"), rgb("#B794EA"), rgb("#F7F0FF"))
+    def shade(v): v = np.clip(v, 0, 1)[..., None]; return np.where(v < .5, low + (mid - low) * v * 2, mid + (high - mid) * (v * 2 - 1))
+    s.lay("#000000" if night else "#3A2260", np.exp(-(np.maximum(s.e - 6.2, 0) / 1.2) ** 1.2) * inside * (.45 if night else .20))
+    s.lay(shade(.50 + .40 * lit), inside * soft((6.2 - s.e) * 3)); s.lay(shade(.52 - .34 * lit), soft((s.e - 3.9) * 3) * soft((6.2 - s.e) * 3))
+    s.lay("#FFFFFF", np.exp(-((s.e - 3.9) / .32) ** 2) * inside * np.clip(.30 + .45 * lit, .08, .8)); s.lay("#FFFFFF", np.exp(-((s.e - 6.1) / .28) ** 2) * (.16 if night else .55))
+    gold = np.clip(.5 + .42 * lit, 0, 1)[..., None]; s.lay(rgb("#8A5410") + (rgb("#FFD978") - rgb("#8A5410")) * gold, inside * soft((1.15 - s.e) * 3))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 def window(s, night, dock):
     """A plain gray window: light above and left, black below and right, a navy bar at the top, and a sunken white list. The dock is the same gray plate without the bar and the list."""
@@ -772,6 +783,7 @@ OF = {
     "down-to-the-bay": ("soft-plastic", molded, 0, 26, 21, "Nunito", "Smooth", "Down to the Bay", "Shoes in one hand, and nobody here yet.", ("#2A313B", "#F6F6F3", "#B04A08"), ("#F1F3F6", "#262C35", "#FFA65C")),
     "an-evening-in": ("candlelight", waxen, 0, 24, 24, "Lora", "Soft", "An Evening In", "Glowing wax, and a candle by a rainy window.", ("#1B2A4A", "#FBF1DD", "#B4470E"), ("#F8EBD2", "#131C3A", "#FFB04A")),
     "one-gold-seam": ("mended-in-gold", goldseam, 0, 24, 24, "Lora", "Soft", "One Gold Seam", "What broke is whole again, and the gold shows where.", ("#2A1C16", "#FAF3E4", "#A8401A"), ("#F6EBD6", "#1A2140", "#F0B54A")),
+    "what-the-stone-kept": ("cut-gems", facet, 0, 24, 24, "Nunito", "Soft", "What the Stone Kept", "Plain on the outside, full of light within.", ("#1E1830", "#F3EEFA", "#6A2FC0"), ("#F1ECFB", "#16172B", "#B78CF6")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

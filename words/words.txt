@@ -1024,6 +1024,11 @@ Glazed porcelain that broke once and was joined again with gold, after the Japan
 One Gold Seam	Eine goldene Naht
 A blue bowl that once broke. Someone put it together again, and the mend is the brightest thing in the room.	Eine blaue Schale, die einmal zerbrach. Jemand hat sie wieder gefügt, und die Naht leuchtet am hellsten.
 What broke is whole again, and the gold shows where.	Was zerbrach, ist wieder ganz, und das Gold zeigt, wo.
+Cut Gems	Geschliffene Steine
+Every icon is cut from a few large, clear stones. Light enters at the upper left and leaves warmer below.	Aus wenigen großen, klaren Steinen geschliffen. Licht fällt links oben ein und tritt unten wärmer aus.
+What the Stone Kept	Was der Stein bewahrte
+A plain gray stone, broken open, is full of violet crystals. By day the sun falls in. By night it glows by itself.	Ein grauer Stein, aufgebrochen, voller violetter Kristalle. Tags fällt die Sonne hinein, nachts leuchtet er selbst.
+Plain on the outside, full of light within.	Außen schlicht, innen voller Licht.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -2054,6 +2059,11 @@ Glazed porcelain that broke once and was joined again with gold, after the Japan
 One Gold Seam	Une couture d'or
 A blue bowl that once broke. Someone put it together again, and the mend is the brightest thing in the room.	Un bol bleu qui s'est brisé un jour. Quelqu'un l'a réparé, et la couture est ce qui brille le plus.
 What broke is whole again, and the gold shows where.	Ce qui s'est brisé est de nouveau entier, et l'or montre où.
+Cut Gems	Pierres taillées
+Every icon is cut from a few large, clear stones. Light enters at the upper left and leaves warmer below.	Taillées dans quelques grandes pierres claires : la lumière entre en haut à gauche et ressort plus chaude en bas.
+What the Stone Kept	Ce que la pierre gardait
+A plain gray stone, broken open, is full of violet crystals. By day the sun falls in. By night it glows by itself.	Une pierre grise, ouverte, pleine de cristaux violets. Le jour, le soleil y entre. La nuit, elle luit d'elle-même.
+Plain on the outside, full of light within.	Simple au-dehors, plein de lumière au-dedans.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3092,6 +3102,11 @@ Glazed porcelain that broke once and was joined again with gold, after the Japan
 One Gold Seam	Una costura de oro
 A blue bowl that once broke. Someone put it together again, and the mend is the brightest thing in the room.	Un cuenco azul que una vez se rompió. Alguien lo reparó, y la costura es lo que más brilla.
 What broke is whole again, and the gold shows where.	Lo que se rompió vuelve a estar entero, y el oro muestra dónde.
+Cut Gems	Gemas talladas
+Every icon is cut from a few large, clear stones. Light enters at the upper left and leaves warmer below.	Tallados en unas pocas piedras grandes y claras: la luz entra arriba a la izquierda y sale más cálida abajo.
+What the Stone Kept	Lo que guardaba la piedra
+A plain gray stone, broken open, is full of violet crystals. By day the sun falls in. By night it glows by itself.	Una piedra gris, abierta, llena de cristales violetas. De día entra el sol. De noche brilla suavemente por sí sola.
+Plain on the outside, full of light within.	Sencilla por fuera, llena de luz por dentro.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4148,6 +4163,11 @@ Glazed porcelain that broke once and was joined again with gold, after the Japan
 One Gold Seam	金のひとすじ
 A blue bowl that once broke. Someone put it together again, and the mend is the brightest thing in the room.	一度割れた青い鉢。誰かがつなぎ直し、その継ぎ目が部屋でいちばん明るく光ります。
 What broke is whole again, and the gold shows where.	割れたものが、またひとつに。その跡を金が教えてくれます。
+Cut Gems	カットした宝石
+Every icon is cut from a few large, clear stones. Light enters at the upper left and leaves warmer below.	どのアイコンも、大きく澄んだ数個の石から切り出しました。光は左上から入り、右下から少しあたたかい色で出ていきます。
+What the Stone Kept	石がしまっていたもの
+A plain gray stone, broken open, is full of violet crystals. By day the sun falls in. By night it glows by itself.	割れた灰色の石の中に、紫の結晶がぎっしり。昼は日の光がさしこみ、夜はひとりでにやわらかく光ります。
+Plain on the outside, full of light within.	外は素朴に、中は光でいっぱい。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5204,3 +5224,8 @@ Glazed porcelain that broke once and was joined again with gold, after the Japan
 One Gold Seam	금빛 이음새 하나
 A blue bowl that once broke. Someone put it together again, and the mend is the brightest thing in the room.	한때 깨졌던 파란 그릇. 누군가 다시 이었고, 그 이음새가 방에서 가장 환하게 빛나요.
 What broke is whole again, and the gold shows where.	깨진 것이 다시 하나가 되고, 금이 그 자리를 보여 줘요.
+Cut Gems	깎은 보석
+Every icon is cut from a few large, clear stones. Light enters at the upper left and leaves warmer below.	아이콘마다 크고 맑은 보석 몇 개를 깎아 만들었어요. 빛은 왼쪽 위로 들어와 오른쪽 아래로 더 따뜻하게 나가요.
+What the Stone Kept	돌이 간직한 것
+A plain gray stone, broken open, is full of violet crystals. By day the sun falls in. By night it glows by itself.	평범한 회색 돌이 갈라지니 속에 보라색 수정이 가득해요. 낮에는 햇빛이 들고, 밤에는 스스로 은은하게 빛나요.
+Plain on the outside, full of light within.	겉은 수수하고, 속은 빛으로 가득.

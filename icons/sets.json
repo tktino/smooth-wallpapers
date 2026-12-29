@@ -3587,6 +3587,48 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "cut-gems",
+   "name": "Cut Gems",
+   "about": "Every icon is cut from a few large, clear stones. Light enters at the upper left and leaves warmer below.",
+   "tags": [
+    "gem",
+    "crystal",
+    "facets",
+    "clear",
+    "jewel",
+    "gold",
+    "light",
+    "colorful",
+    "shiny"
+   ],
+   "colors": [
+    "#2A55D6",
+    "#D92F45",
+    "#1E9A5B",
+    "#F0A91E",
+    "#8A3FD0",
+    "#2BB0BF",
+    "#B9CBDD"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.3,
+     "solid": 0.3
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.3,
+     "solid": 0.3
+    }
+   }
   }
  ]
 }

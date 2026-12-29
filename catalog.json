@@ -4488,6 +4488,146 @@
    }
   },
   {
+   "id": "what-the-stone-kept",
+   "name": "What the Stone Kept",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A plain gray stone, broken open, is full of violet crystals. By day the sun falls in. By night it glows by itself.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "stone",
+    "geode",
+    "amethyst",
+    "crystal",
+    "slate",
+    "light",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#333532",
+    "#585655",
+    "#816E8F",
+    "#11141B"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/what-the-stone-kept/preview/thumb.webp",
+     "bytes": 3754,
+     "sha256": "634b6d623902f8f7c072bf8934ba07e047a5907f860ebba8573c8b5af6c9b212",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/what-the-stone-kept/preview/tall.webp",
+     "bytes": 20886,
+     "sha256": "14dd2d8333f91b2a83bb9c1e9bf5601d8a3aa1c67fb86d5511c4c3d21596c051",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/what-the-stone-kept/preview/wide.webp",
+     "bytes": 17874,
+     "sha256": "31a15e6a1ba110096d2994d23129ec96027d919ac8489ae064ef29e6a2167bcd",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/what-the-stone-kept/tall-1.webp",
+      "bytes": 109868,
+      "sha256": "26e17e6e982465760d26b9440741a154a09dbfffe4e4374c8d7751f68809ccda",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/what-the-stone-kept/wide-1.webp",
+      "bytes": 132562,
+      "sha256": "3abc2fa2ac4eaae1d8181140c01d9397745e459553b90991cbef887d2ca5c673",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/what-the-stone-kept/front-tall-1.webp",
+      "bytes": 47382,
+      "sha256": "4520cdadfd4a6adc6eb2ec4a04e30391e3330cb9f39a6d40216ed796bdea60d5",
+      "w": 1082,
+      "h": 1156
+     },
+     "frontWide": {
+      "path": "wallpapers/what-the-stone-kept/front-wide-1.webp",
+      "bytes": 47274,
+      "sha256": "d8050829460eb470bfe3c4a25657cbf07d5a9939b10b1329f112ed8723eca1a4",
+      "w": 2200,
+      "h": 743
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/what-the-stone-kept/tall-3.webp",
+      "bytes": 52824,
+      "sha256": "2e437b5e244dbba2a9e34ad21a7da22fbf4830b2c26125d4f5f0064415e1a03c",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/what-the-stone-kept/wide-3.webp",
+      "bytes": 61848,
+      "sha256": "d7855738630d6ce314ebdf25f62a707c87bb9fb624f9db9ac92dce9688c78468",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/what-the-stone-kept/front-tall-3.webp",
+      "bytes": 31826,
+      "sha256": "9c14864b1b5407e46bca8ce7cdec981377d200989e89f49f6c48fd8e67fb513a",
+      "w": 1082,
+      "h": 1156
+     },
+     "frontWide": {
+      "path": "wallpapers/what-the-stone-kept/front-wide-3.webp",
+      "bytes": 31680,
+      "sha256": "144bda6bdc680d480f9dacd64f3fbf98721753a2cbd86da590145f42fa898cec",
+      "w": 2200,
+      "h": 743
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/what-the-stone-kept/depth-tall.webp",
+     "bytes": 1192,
+     "sha256": "536d2ece86e94adc31840857fd702aefd5d450fd78d87c99219fc98350894694",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/what-the-stone-kept/depth-wide.webp",
+     "bytes": 1250,
+     "sha256": "e65372f4c61d47b1602c101598db128705d14d162e26d1d6513124cd8d340123",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.224
+    ],
+    "wide": [
+     0.5,
+     0.261
+    ]
+   }
+  },
+  {
    "id": "wire-wings",
    "name": "Wire Wings",
    "kind": "scene",
