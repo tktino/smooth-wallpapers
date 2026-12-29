@@ -1,0 +1,191 @@
+"""Still Turning, a sketch: a wall, one chair, a paper pinwheel, wet stones. python3 make.py [scale] -> wheel-day.png, wheel-night.png
+Units are meters: x to the right, y up, z toward us. The wall is z=0."""
+import sys,math,numpy as np
+from PIL import Image, ImageDraw
+from concurrent.futures import ProcessPoolExecutor
+import pathlib; S=str(pathlib.Path(__file__).resolve().parent)+"/"; W,H=1082,2342; F4=np.float32; K=float(sys.argv[1]) if len(sys.argv)>1 else 1.; A3=lambda *p: np.array(p if len(p)>1 else p[0],F4)
+ease=lambda t:(lambda q:q*q*(3-2*q))(np.clip(t,0,1)); hx=lambda c:np.array([int(c[i:i+2],16) for i in (1,3,5)],F4)/255
+lin=lambda c:np.where(c<=.04045,c/12.92,((c+.055)/1.055)**2.4).astype(F4); srgb=lambda v:np.where(v<=.0031308,v*12.92,1.055*np.clip(v,1e-6,None)**(1/2.4)-.055); L=lambda c:lin(hx(c)); unit=lambda v:v/(np.linalg.norm(v,axis=-1,keepdims=True)+1e-9)
+def blur(a,s): f=lambda n:np.fft.fftfreq(n); h,w=a.shape; return np.fft.irfft2(np.fft.rfft2(a)*np.exp(-2*(math.pi*s)**2*(f(h)[:,None]**2+np.fft.rfftfreq(w)[None]**2)),s=(h,w)).astype(F4)
+def nz(h,w,s,seed): a=blur(np.random.default_rng(seed).normal(0,1,(h,w)).astype(F4),s); return a/a.std()
+# ---- camera: upright lines stay upright
+EYE=A3(0,1.52,5.3); F=1500.; HOR=600.                                                                  # dots for one meter at one meter; the row of the horizon
+def rays(x,y): return unit(np.stack([(x-541)/F,-(y-HOR)/F,-np.ones_like(x)],-1).astype(F4))
+def spot(p): p=np.asarray(p,float); d=EYE[2]-p[2]; return 541+F*(p[0]-EYE[0])/d,HOR-F*(p[1]-EYE[1])/d
+# ---- things: each has its box of round, a way to be met, a color
+PINK,ORANGE,VIOLET,GREEN="#E8357F","#F47A24","#7A4BD0","#22985A"; PAPER=(PINK,ORANGE,VIOLET,GREEN)
+T=[]
+HUB=(-.13,1.165,.45)
+def wheel(hub,R,turn,n=6,m=9):
+    """Six sails of paper. Each is a triangle whose free corner is bent round to the middle: a curved patch of the second degree."""
+    f=unit(A3(-.10,.03,1.)); X=unit(np.cross(A3(0,1,0),f)); Y=np.cross(f,X); at=lambda a,q,z: hub+q*(math.cos(a)*X+math.sin(a)*Y)+z*f; w=2*math.pi/n
+    for k in range(n):
+        a=turn+k*w; O_,P_,Q_=at(0,0,0),at(a,R,.004),at(0,0,.070); op,oq,pq=at(a,R*.5,.0),at(a+w*1.02,R*1.02,.035),at(a+w*.86,R*1.16,.085); V_,N_=[],[]; ix={}
+        for i in range(m+1):
+            for j in range(m+1-i):
+                p,q=i/m,j/m; o=1-p-q; ix[i,j]=len(V_); V_.append(o*o*O_+p*p*P_+q*q*Q_+2*o*p*op+2*o*q*oq+2*p*q*pq); dp=2*(-o*O_+p*P_+(o-p)*op-q*oq+q*pq); dq=2*(-o*O_+q*Q_+(o-q)*oq-p*op+p*pq); v=np.cross(dp,dq); N_.append(unit(v+1e-7*f))
+        tr=[(ix[i,j],ix[i+1,j],ix[i,j+1]) for i in range(m) for j in range(m-i)]+[(ix[i+1,j],ix[i+1,j+1],ix[i,j+1]) for i in range(m) for j in range(m-i-1)]; V_=np.array(V_,F4); c=(V_.min(0)+V_.max(0))/2; add("mesh",(PINK,ORANGE,VIOLET)[k%3],c,np.linalg.norm(V_-c,axis=1).max()+1e-3,v=V_,n=np.array(N_,F4),t=tr)
+def sheets_(t,O,D):
+    """Every triangle of a sail: how far, where on it."""
+    for a,b,c in t["t"]:
+        A,e1,e2=t["v"][a],t["v"][b]-t["v"][a],t["v"][c]-t["v"][a]; n=np.cross(e1,e2); q=O-A; den=-(D@n); den=np.where(np.abs(den)<1e-10,1e-10,den); m=np.cross(q,D); s=(q@n)/den; u=(m@e2)/den; v=-(m@e1)/den; yield (a,b,c),s,u,v,(s>1e-3)&(u>=0)&(v>=0)&(u+v<=1)
+def add(kind,mat,mid,rad,**k): T.append(dict(kind=kind,mat=mat,mid=A3(mid),rad=float(rad),**k))
+def rod(a,b,r,mat,r2=None): a,b=A3(a),A3(b); add("rod",mat,(a+b)/2,np.linalg.norm(b-a)/2+max(r,r2 or r),a=a,b=b,r=r)
+def line(P,r,mat): [rod(P[i],P[i+1],r,mat) for i in range(len(P)-1)]
+def curve(P,n=8):
+    P=np.asarray(P,float); out=[]
+    for i in range(len(P)-1): a,b,c,d=(P[min(max(i+j,0),len(P)-1)] for j in (-1,0,1,2)); t=np.linspace(0,1,n,endpoint=False)[:,None]; out.append(.5*(2*b+(c-a)*t+(2*a-5*b+4*c-d)*t**2+(3*b-a-3*c+d)*t**3))
+    return np.vstack(out+[P[-1:]])
+WOOD,IRON,CORD,GLASS="wood","iron","cord","glass"
+def chair(o,turn):
+    c,s_=math.cos(turn),math.sin(turn); Q=.96; at=lambda x,y,z: (o[0]+(x*c+z*s_)*Q,y*Q,o[2]+(-x*s_+z*c)*Q); w,d,h=.205,.20,.455                     # front is +z
+    for x in (-1,1):
+        rod(at(x*w,.0,d+.02),at(x*w*.92,h,d-.02),.0155,WOOD); line(curve([at(x*w*1.02,0,-d-.07),at(x*w*.95,.25,-d-.005),at(x*w*.95,h,-d),at(x*w*.98,.70,-d-.035),at(x*w*.93,.885,-d-.085)],5),.0155,WOOD); rod(at(x*w,.16,d),at(x*w,.18,-d-.02),.0095,WOOD); rod(at(x*w,.29,d-.01),at(x*w*.97,.30,-d-.01),.0095,WOOD)
+    rod(at(-w,.23,d),at(w,.23,d),.0105,WOOD); rod(at(-w,.245,-d-.01),at(w,.245,-d-.01),.0095,WOOD); line(curve([at(-w*.93,.885,-d-.085),at(-w*.5,.925,-d-.108),at(0,.935,-d-.116),at(w*.5,.925,-d-.108),at(w*.93,.885,-d-.085)],4),.021,WOOD); line(curve([at(-w*.97,.63,-d-.025),at(0,.645,-d-.05),at(w*.97,.63,-d-.025)],4),.0125,WOOD)
+    for x in (-.55,-.185,.185,.55): rod(at(x*w,.64,-d-.042),at(x*w,.915,-d-.105),.0072,WOOD)
+    add("slab",WOOD,at(0,h+.004,0),.33,o=A3(at(0,h+.004,0)),ax=A3(c,0,-s_),az=A3(s_,0,c),e=A3(w+.022,.0155,d+.028)*F4(Q),rnd=.03)
+    top=curve([at(-w*1.02,.80,-d-.045),at(-w*.86,.915,-d-.118),at(-w*.42,.80,-d-.066),at(0,.755,-d-.052),at(w*.42,.80,-d-.066),at(w*.86,.915,-d-.118),at(w*1.02,.80,-d-.045)],24); return at,top
+def garland(P,r,step):
+    """A chain of paper rings along a line, every other one turned."""
+    q=np.r_[0,np.cumsum(np.linalg.norm(np.diff(P,axis=0),axis=1))]
+    for i,t in enumerate(np.arange(r,q[-1]-r*.5,step)):
+        p=A3([np.interp(t,q,P[:,j]) for j in range(3)]); p2=A3([np.interp(t+.01,q,P[:,j]) for j in range(3)]); way=unit(p2-p); side=unit(np.cross(way,A3(0,.15,1))); up=np.cross(side,way); n=side if i%2 else up; n=unit(n+.25*way*(1 if i%3 else -1)); add("ring",PAPER[(i*3+i//4)%4],p+A3(0,-.004*(i%2),.006*(i%2)),r*1.35,n=A3(n),r=r,w=r*.40)
+def scene():
+    T.clear(); g=np.random.default_rng(5)
+    lamp=A3(-1.0,1.0,.26); wheel(A3(HUB),.345,.30); at_=A3(.095,.42,.30); line(curve([(.222,.30,.285),(.214,.50,.278),(.196,.68,.262),(.10,.90,.31),(-.02,1.05,.375),A3(HUB)-A3(0,0,.035)],8),.0085,WOOD); rod(A3(HUB)-A3(0,0,.05),A3(HUB)+A3(0,0,.082),.0035,IRON); add("ball",IRON,A3(HUB)+A3(0,0,.086),.013,r=.013)
+    for y_,x_ in ((.52,.214),(.67,.200)):
+        for e_ in (-.011,0,.011): rod((x_-.012,y_+e_,.288),(x_+.050,y_+e_+.004,.262),.0065,ORANGE)
+    # the lamp: an arm of iron, a globe of milk glass
+    X_,Y_,Z_=lamp; line(curve([(X_,Y_-.24,.0),(X_,Y_-.245,.30),(X_,Y_-.20,Z_-.03),(X_,Y_-.10,Z_)],6),.012,IRON); add("ball",GLASS,lamp,.10,r=.10); rod((X_,Y_-.11,Z_),(X_,Y_-.095,Z_),.043,IRON); rod((X_,Y_+.10,Z_),(X_,Y_+.113,Z_),.016,IRON); rod((X_,Y_-.30,.0),(X_,Y_-.18,.0),.028,IRON)
+    at,top=chair((.33,0,.50),-.40); garland(top,.036,.047)
+    return lamp
+def meet(t,O,D):
+    """Distance along the rays and the normal there; inf where the thing is not met."""
+    k=t["kind"]; far=np.full(len(D),np.inf,F4); N=np.zeros_like(D)
+    if k=="rod":
+        a,b,r=t["a"],t["b"],t["r"]; ba=b-a; oa=O-a; bb=ba@ba; bd=D@ba; bo=oa@ba; rd=(D*oa).sum(-1); oo=(oa*oa).sum(-1); A=bb-bd*bd; B=bb*rd-bo*bd; C=bb*oo-bo*bo-r*r*bb; h=B*B-A*C; ok=h>0; s=np.where(ok,(-B-np.sqrt(np.clip(h,0,None)))/np.where(np.abs(A)<1e-9,1e-9,A),np.inf); y=bo+s*bd; body=ok&(y>0)&(y<bb)&(s>1e-3); far=np.where(body,s,np.inf)
+        for c in (a,b): oc=O-c; e=(D*oc).sum(-1); f=e*e-(oc*oc).sum(-1)+r*r; z=np.where(f>0,-e-np.sqrt(np.clip(f,0,None)),np.inf); far=np.minimum(far,np.where((z>1e-3)&~body,z,np.inf))
+        hit=np.isfinite(far); p=O[hit]+far[hit,None]*D[hit]; u=np.clip((p-a)@ba/bb,0,1)[:,None]; N[hit]=unit(p-a-u*ba)
+    elif k=="ball": oc=O-t["mid"]; e=(D*oc).sum(-1); f=e*e-(oc*oc).sum(-1)+t["r"]**2; far=np.where(f>0,-e-np.sqrt(np.clip(f,0,None)),np.inf); far=np.where(far>1e-3,far,np.inf); hit=np.isfinite(far); N[hit]=unit(O[hit]+far[hit,None]*D[hit]-t["mid"])
+    elif k=="skin":                                                                          # round above, longer below
+        for low in (0,1):
+            q=A3(1,1/(LOW if low else 1.),1); oc=(O-t["c"])*q; d_=D*q; A=(d_*d_).sum(-1); B=(oc*d_).sum(-1); C=(oc*oc).sum(-1)-t["r"]**2; h=B*B-A*C; sq=np.sqrt(np.clip(h,0,None))
+            for z in ((-B-sq)/A,(-B+sq)/A):
+                y_=oc[:,1]+z*d_[:,1]; on=(h>0)&(z>1e-3)&(z<far)&((y_<0) if low else (y_>=0)); far=np.where(on,z,far); m_=unit((oc+z[:,None]*d_)*q); N[on]=m_[on]
+    elif k=="mesh":
+        for (a,b,c),s,u,v,on in sheets_(t,O,D): on=on&(s<far); far=np.where(on,s,far); n=t["n"]; N[on]=(n[a]*(1-u-v)[on,None]+n[b]*u[on,None]+n[c]*v[on,None])
+        N=unit(N); N=np.where(((D*N).sum(-1)>0)[:,None],-N,N)
+    elif k=="tri":
+        a,b,c=t["p"]; e1,e2=b-a,c-a; n=np.cross(e1,e2); q=O-a; den=-(D@n); m=np.cross(q,D); s=(q@n)/np.where(np.abs(den)<1e-9,1e-9,den); u=(m@e2)/np.where(np.abs(den)<1e-9,1e-9,den); v=-(m@e1)/np.where(np.abs(den)<1e-9,1e-9,den); hit=(s>1e-3)&(u>=0)&(v>=0)&(u+v<=1); far=np.where(hit,s,np.inf); N[:]=unit(n); N=np.where(((D@n)>0)[:,None],-N,N)
+    elif k=="ring":
+        c,n,r,w=t["mid"],t["n"],t["r"],t["w"]; q=O-c; dn,qn=D@n,q@n; d2,q2=D-dn[:,None]*n,q-qn[:,None]*n; A=(d2*d2).sum(-1)+1e-9; B=(d2*q2).sum(-1); C=(q2*q2).sum(-1)-r*r; h=B*B-A*C; sq=np.sqrt(np.clip(h,0,None))
+        for z in ((-B+sq)/A,(-B-sq)/A): far=np.where((h>0)&(z>1e-3)&(np.abs(qn+z*dn)<w),z,far)
+        hit=np.isfinite(far); v=q2[hit]+far[hit,None]*d2[hit]; n_=unit(v); N[hit]=np.where(((n_*D[hit]).sum(-1)>0)[:,None],-n_,n_)
+    elif k=="slab":
+        o,X,Z,e=t["o"],t["ax"],t["az"],t["e"]; M=np.stack([X,A3(0,1,0),Z]); o_=(O-o)@M.T; d_=D@M.T; d_=np.where(np.abs(d_)<1e-9,1e-9,d_); t1,t2=(-e-o_)/d_,(e-o_)/d_; lo=np.minimum(t1,t2); hi=np.maximum(t1,t2); n_=lo.max(-1); f_=hi.min(-1); hit=(n_<f_)&(n_>1e-3); far=np.where(hit,n_,np.inf); p=o_+np.where(hit,n_,0)[:,None]*d_; ax=lo.argmax(-1); q=np.zeros_like(D); q[np.arange(len(D)),ax]=-np.sign(d_[np.arange(len(D)),ax]); soft=np.clip((np.abs(p)/e-.86)/.14,0,1)**2*np.sign(p)*.9; soft[:,1]*=.4; N=unit(q+soft)@M
+    return far.astype(F4),N.astype(F4)
+def near_(t,O,D): oc=t["mid"]-O; s=(oc*D).sum(-1); return ((oc*oc).sum(-1)-s*s<t["rad"]**2)&(s>-t["rad"])
+def cast(O,D):
+    """The first thing on each ray: distance, normal, number of the thing (-1 the wall, -2 the ground)."""
+    n=len(D); far=np.full(n,np.inf,F4); N=np.zeros((n,3),F4); who=np.full(n,-9,np.int16)
+    z=np.where(D[:,2]<-1e-6,-O[:,2]/np.where(D[:,2]<-1e-6,D[:,2],-1),np.inf); y=np.where(D[:,1]<-1e-6,-O[:,1]/np.where(D[:,1]<-1e-6,D[:,1],-1),np.inf); far=np.minimum(z,y).astype(F4); w=z<y; who[w]=-1; N[w]=(0,0,1); who[~w]=-2; N[~w]=(0,1,0); who[~np.isfinite(far)]=-9
+    for i,t in enumerate(T):
+        k=np.nonzero(near_(t,O,D))[0]
+        if len(k): f,m=meet(t,O[k],D[k]); b=f<far[k]; far[k[b]]=f[b]; N[k[b]]=m[b]; who[k[b]]=i
+    return far,N,who
+def shade_(P,D,most):
+    """How much light comes through along D: paper lets some color pass."""
+    out=np.ones((len(P),3),F4)
+    for t in T:
+        if t["mat"]==GLASS: continue
+        k=np.nonzero(near_(t,P,D))[0]
+        if len(k) and t["kind"]=="mesh":
+            c=np.zeros(len(k)); lim=most[k] if np.ndim(most) else most
+            for _,f,u,v,on in sheets_(t,P[k],D[k]): c+=on&(f<lim)
+            out[k]*=(1.05*L(t["mat"])**.72+.01)**c[:,None]; continue
+        if len(k): f,nn=meet(t,P[k],D[k]); on=f<(most[k] if np.ndim(most) else most); b=k[on]
+        if len(k) and t["mat"]=="skin": co=np.abs((nn[on]*D[b]).sum(-1)); out[b]*=(.90*SKIN**(.20/np.clip(co,.16,1))[:,None])*(.45+.55*ease(co/.45))[:,None]; continue
+        if len(k): out[b]*=(L(t["mat"])*.42 if t["mat"][0]=="#" else 0.)
+    return out
+# ---- the ground: rounded stones in rows, their wet joints, puddles, paper bits
+GX,GZ,GS=(-2.6,2.6),(0.,5.2),330
+def ground():
+    w,h=round((GX[1]-GX[0])*GS),round((GZ[1]-GZ[0])*GS); g=np.random.default_rng(3); y,x=(np.mgrid[0:h,0:w]/GS).astype(F4); x=x+GX[0]; a,b=.092,.076; bow=.10*np.sin(x*1.15+.4)+.012*nz(h,w,60,1); r=(y+bow)/b; row=np.floor(r); rs=g.uniform(0,1,400); cx=x/a*(1)+rs[row.astype(int)%400]+.22*np.sin(x*3.1+row*1.7); col=np.floor(cx); u,v=cx-col-.5,r-row-.5; idn=((row*131+col*71)%997).astype(int); jx,jy,hh,tn=(g.uniform(-1,1,997)[idn] for _ in range(4)); u=u+.035*nz(h,w,9,2)+.03*jx; v=v+.035*nz(h,w,9,4)+.03*jy
+    q=(np.abs(u/.47)**3.2+np.abs(v/.455)**3.2)**(1/3.2); top=np.clip(1-q,0,1); stone=.0125*(1-np.exp(-top*5.2))+.0030*hh*ease(top/.2)+.0009*nz(h,w,3.2,7)+.0011*nz(h,w,11,8)+.0022*(jx*u+jy*v)*ease(top/.2); pool=nz(h,w,95,24)*.7+nz(h,w,38,12)*.32; pool=pool+1.9*np.exp(-(((x-.15)/.62)**2+((y-.40)/.17)**2))+1.5*np.exp(-(((x+1.05)/.42)**2+((y-.62)/.16)**2))+1.3*np.exp(-(((x+.35)/.55)**2+((y-1.95)/.24)**2))-.35; lev=.0055+.0088*np.clip(pool,-1,1.6); depth=np.clip((lev-stone)/.0032,0,1); top_=np.maximum(stone,lev); gy,gx=np.gradient(top_*GS); f=ease(depth); gx=np.where(f>.99,0,gx); gy=np.where(f>.99,0,gy)
+    tint=np.stack([1+.10*tn+.05*jx,1+.08*tn+.01*jx,1+.06*tn-.05*jx],-1)*(1+.07*nz(h,w,2.2,9)+.06*nz(h,w,6,10))[...,None]*(.42+.58*ease(top/.30))[...,None]
+    im=Image.new("RGBA",(w,h)); d=ImageDraw.Draw(im); n=560
+    for _ in range(n):                                                                    # paper bits, thick by the chair and the wall, thin toward us
+        if g.uniform()<.62: px,pz=g.normal(.30,.62),abs(g.normal(.55,.42))+.03
+        else: px,pz=g.uniform(-2.3,2.3),g.uniform(.05,2.3)
+        c=tuple(round(255*v) for v in hx(PAPER[g.integers(4)])); s=g.uniform(.012,.023)*GS; X,Y=(px-GX[0])*GS,pz*GS; t=g.uniform(0,6.28); m=g.integers(3)
+        if m==0: d.ellipse((X-s*.8,Y-s*.8,X+s*.8,Y+s*.8),fill=c+(255,))
+        else: q_=[(X+math.cos(t+o)*s*(1.15 if m==1 else 1),Y+math.sin(t+o)*s*(1.15 if m==1 else 1)) for o in ((.42,2.72,3.56,5.86) if m==1 else (0,2.1,4.2))]; d.polygon(q_,fill=c+(255,))
+    e=np.asarray(im,F4)/255; bits=e[...,3]; return dict(gx=gx,gy=gy,f=f,tint=tint.astype(F4),top=top,bits=bits,col=lin(e[...,:3]))
+def wallmap():
+    h,w=900,1300; a=nz(h,w,46,41)*.5+nz(h,w,15,42)*.35; fine=nz(h,w,1.6,43)*.6+nz(h,w,4.5,44)*.5; gy,gx=np.gradient(fine+1.4*nz(h,w,24,46)); return dict(a=a,gx=gx,gy=gy,fine=fine)
+def pick(M,k,X,Y):
+    a=M[k]; h,w=a.shape[:2]; X=np.clip(X,0,w-1.01); Y=np.clip(Y,0,h-1.01); i,j=X.astype(int),Y.astype(int); f,g=(X-i),(Y-j)
+    if a.ndim==3: f,g=f[:,None],g[:,None]
+    return (a[j,i]*(1-f)+a[j,i+1]*f)*(1-g)+(a[j+1,i]*(1-f)+a[j+1,i+1]*f)*g
+SUN=unit(A3(-.62,.40,.68)); SUNC=A3(1.,.64,.30)*4.1
+MOOD=dict(day=dict(amb=A3(.42,.66,.86)*.66,wall="#93A0A2",stone="#5C6A74",sky=A3(.44,.64,.84)*.55,lamp=0.),night=dict(amb=A3(.20,.36,.74)*.22,wall="#73879A",stone="#4C5868",sky=A3(.10,.16,.36)*.22,lamp=1.))
+LAMPC=A3(1.,.56,.20)
+def gobo(P):
+    """The early sun comes between two houses: one slanting patch, soft at its edges."""
+    s=P[:,2]/SUN[2]; x=P[:,0]-SUN[0]*s; y=P[:,1]-SUN[1]*s; u=x-.36*y; blurx=.10+.02*np.abs(y); return ease((u+.80)/blurx*.5+.5)*(1-ease((u-1.36)/blurx*.5+.5))*(1-ease((y-1.40-.03*x)/.20))
+def light(P,N,name,lamp,seed,soft=6,flat=False):
+    m=MOOD[name]; g=np.random.default_rng(seed); up=N[:,1]*.5+.5; front=np.clip(N[:,2],0,1); occ=np.where(P[:,1]<.30,.72+.28*ease(P[:,2]/.30),1.)*np.where(P[:,2]<.02,.62+.38*ease(P[:,1]/.42),1.); C=m["amb"]*((.45+.55*up+.25*front)*occ)[:,None]
+    if name=="day":
+        nl=np.clip(N@SUN,0,1); go=gobo(P); k=np.nonzero(nl*go>.004)[0]
+        if len(k): s=sum(shade_(P[k]+N[k]*.002,np.broadcast_to(unit(SUN+g.normal(0,.013,3).astype(F4)),(len(k),3)).astype(F4),9.) for _ in range(soft))/soft; C[k]+=SUNC*s*(nl[k]*go[k])[:,None]
+        C+=A3(1.,.66,.40)*(.17*np.exp(-((P[:,0]-.1)/1.2)**2)*np.where(P[:,1]<.02,1.,.0)*np.exp(-P[:,2]/1.1))[:,None]          # what the bright wall sends back to the stones
+    else:
+        v=lamp-P; d2=(v*v).sum(-1); d=np.sqrt(d2); v=v/d[:,None]; nl=np.clip((N*v).sum(-1),0,1); k=np.nonzero(nl/d2>.01)[0]
+        if len(k):
+            s=np.zeros((len(k),3),F4)
+            for _ in range(soft): q=lamp+g.normal(0,.045,3).astype(F4)-P[k]; dq=np.linalg.norm(q,axis=-1); s+=shade_(P[k]+N[k]*.002,q/dq[:,None],dq-.11)
+            C[k]+=LAMPC*(1.75*nl[k]/(d2[k]+.24)*(1-.75*ease((P[k,1]-1.36)/.30)))[:,None]*s/soft
+        C+=LAMPC*(.020*np.exp(-d/1.3))[:,None]
+    return C
+def color(P,N,D,who,name,lamp,W_,G_,seed,deep):
+    m=MOOD[name]; n=len(P); out=np.zeros((n,3),F4); out[:]=m["sky"]
+    k=np.nonzero(who==-1)[0]
+    if len(k):
+        p=P[k]; X,Y=(p[:,0]+2.6)*250,(p[:,1])*250+4; a=pick(W_,"a",X,np.clip(Y,0,890)); q=unit(np.stack([-pick(W_,"gx",X,Y)*.10,-pick(W_,"gy",X,Y)*.10,np.ones(len(k))],-1).astype(F4)); base=L(m["wall"])*(1+.085*a+.035*pick(W_,"fine",X,Y))[:,None]; damp=ease((.30+.07*np.sin(p[:,0]*4.1)+.05*np.sin(p[:,0]*9.7+1)-p[:,1])/.22); base=base*(1-.34*damp)[:,None]; plinth=ease((.115-p[:,1])/.006); base=base*(1-.40*plinth)[:,None]; high=1-.50*ease((p[:,1]-1.40)/.60); out[k]=base*light(p,q,name,lamp,seed,(6 if name=='day' else 16) if deep else 2)*(high)[:,None]
+    for i,t in enumerate(T):
+        k=np.nonzero(who==i)[0]
+        if not len(k): continue
+        p,q,d=P[k],N[k],D[k]; mat=t["mat"]
+        if mat=="skin":                                                                      # what is behind, seen through it; its own light from both sides; two small mirrors
+            co=np.clip(-(q*d).sum(-1),.05,1); o=p+d*.70; fb,nb,wb=cast(o,d); pb=o+np.where(np.isfinite(fb),fb,0)[:,None]*d; bk=color(pb,nb,d,wb,name,lamp,W_,G_,seed,False); see=SKIN**(.42/co)[:,None]; l_=SUN if name=="day" else unit(lamp-p); face=np.clip((q*l_).sum(-1),0,1); thru=np.clip(-(q*l_).sum(-1),0,1); own=m["amb"]*(.5+.5*q[:,1:2]*.5+.2); LC=SUNC*gobo(p)[:,None]*.62 if name=="day" else LAMPC*(1.5/(((lamp-p)**2).sum(-1)+.24))[:,None]*1.35
+            body=SKIN*(own*1.1+LC*(.30*face**.8+.05+.42*thru**1.3)[:,None]); out[k]=bk*see*(.62*co**.5)[:,None]+body*(1.12-.55*co)[:,None]; h=unit(l_-d); sp=np.clip((q*h).sum(-1),0,1); out[k]+=(A3(1.,.93,.84)*(.95 if name=="day" else .8))*(sp**420)[:,None]+A3(1.,.72,.62)*.10*(sp**22)[:,None]+m["sky"]*(.03+.6*(1-co)**4)[:,None]; continue
+        if mat==GLASS:
+            f=np.clip(-(q*d).sum(-1),0,1); out[k]=(L("#D9DEE0")*light(p,q,name,lamp,seed,2)*.9+.05*(1-f)[:,None]) if name=="day" else LAMPC*(1.05+1.9*f**.7)[:,None]+A3(.25,.25,.22)*f[:,None]**3; continue
+        c=light(p,q,name,lamp,seed,(6 if name=='day' else 10) if deep else 2)
+        if mat[0]=="#":
+            b=light(p-q*.003,-q,name,lamp,seed+1,(6 if name=='day' else 10) if deep else 2); gr=1+.05*np.sin(p[:,0]*310+p[:,1]*170)*np.sin(p[:,1]*290); out[k]=(L(mat)*(c*.92)+L(mat)**1.05*b*((1.25 if name=='day' else 1.9) if t['kind']=='mesh' else .80))*gr[:,None]; continue
+        if mat==WOOD: g_=1+.09*np.sin(p[:,0]*46+3*np.sin(p[:,2]*8+p[:,1]*5))+.05*np.sin(p[:,0]*170+p[:,2]*30); out[k]=L("#B9A183")*c*g_[:,None]
+        else: out[k]=L("#2A2E36" if mat==IRON else "#B0184F" if mat=="knot" else "#D8CDB8")*c
+        l=SUN if name=="day" else unit(lamp-p); h=unit(l-d); out[k]+=((SUNC*.05*gobo(p)[:,None]) if name=="day" else LAMPC*.10)*(np.clip((q*h).sum(-1),0,1)**38)[:,None]
+    k=np.nonzero(who==-2)[0]
+    if len(k):
+        p,d=P[k],D[k]; X,Y=(p[:,0]-GX[0])*GS,p[:,2]*GS; f=pick(G_,"f",X,Y); gx,gy=pick(G_,"gx",X,Y),pick(G_,"gy",X,Y); far=np.linalg.norm(p-EYE,axis=-1); calm=1/(1+(far/4.2)**2); gx=gx*calm*1.25; gy=gy*calm*1.25; q=unit(np.stack([-gx,np.ones(len(k)),-gy],-1).astype(F4)); bits=pick(G_,"bits",X,Y); base=L(m["stone"])*pick(G_,"tint",X,Y)*.62*(1-.55*f)[:,None]; base=base*(1-bits[:,None])+pick(G_,"col",X,Y)*bits[:,None]*(1-.25*f)[:,None]; c=light(p,q,name,lamp,seed,6 if deep else 2); front=1-.80*ease((p[:,2]-.7)/1.9); out[k]=base*c*front[:,None]
+        if deep:                                                                                  # the wet: a mirror for what stands above it
+            gr=np.random.default_rng(9); acc=np.zeros((len(k),3),F4); M_=12
+            for z in range(M_):                                                              # a wet stone is a mirror that blurs, most of all up and down
+                ro=(1-f)*.055+.006; mir=unit(np.stack([-gx*.55+gr.normal(0,.35,len(k))*ro,np.ones(len(k)),-gy*.45+gr.normal(0,1.,len(k))*ro],-1).astype(F4)); r_=d-2*(d*mir).sum(-1,keepdims=True)*mir; r_[:,1]=np.abs(r_[:,1])+.01; r_=unit(r_); o=p+A3(0,.004,0); fr,nr,wr=cast(o,r_); pr=o+np.where(np.isfinite(fr),fr,0)[:,None]*r_; cr=color(pr,nr,r_,wr,name,lamp,W_,G_,seed+7,False); co=np.clip(-(d*mir).sum(-1),0,1); fz=.035+.965*(1-co)**5; wet=np.clip((fz*2.3+.05+.20*f)*(1-.55*bits*(1-f)),0,.85); acc+=np.minimum(cr*np.where((wr>=0)&(cr.max(-1)>.95)&(name=='night'),3.2,1.)[:,None],6.)*wet[:,None]/M_
+            out[k]+=acc*(.42+.58*front)[:,None]
+    return out
+def strip(a):
+    name,y0,y1=a; lamp=scene(); global GG,WW
+    if "GG" not in globals(): GG,WW=ground(),wallmap()
+    ys,xs=(np.arange(round(y0*K),round(y1*K))+.5)/K,(np.arange(round(W*K))+.5)/K; Y,X=np.meshgrid(ys,xs,indexing="ij"); D=rays(X.ravel(),Y.ravel()); O=np.broadcast_to(EYE,D.shape).astype(F4); f,N,w=cast(O,D); C=color(O+f[:,None]*D,N,D,w,name,lamp,WW,GG,5,True); return C.reshape(len(ys),len(xs),3)
+def finish(name,C):
+    h,w=C.shape[:2]; y=(np.arange(h)+.5)/K; s=4; sm=np.stack([np.asarray(Image.fromarray((C[...,i]*np.clip((C@A3(.2126,.7152,.0722)-.62)/.5,0,1))).resize((w//s,h//s),Image.BOX)) for i in range(3)],-1); pad=np.pad(sm,((60,60),(60,60),(0,0))); bl=sum(np.stack([blur(pad[...,i],q*K/s) for i in range(3)],-1)*m for q,m in ((9,.35),(38,.30)))[60:-60,60:-60]; bl=np.stack([np.asarray(Image.fromarray(bl[...,i]).resize((w,h),Image.BICUBIC)) for i in range(3)],-1); C=C+bl*ease((y-540)/90)[:,None,None]
+    f=lambda v: np.where(v>.6,.6+.4*(1-np.exp(-(v-.6)/.55)),v); m=C.max(-1,keepdims=True); return .45*f(C)+.55*C*f(m)/np.maximum(m,1e-6)
+if __name__=="__main__":
+    names=[n for n in ("day","night") if n in sys.argv] or ["day","night"]; J=[(n,y,min(H,y+60)) for n in names for y in range(0,H,60)]
+    with ProcessPoolExecutor(4) as q: R=list(q.map(strip,J,chunksize=1))
+    for n in names:
+        C=finish(n,np.vstack([r for j,r in zip(J,R) if j[0]==n])); np.save(S+f"wheel-{n}.npy",C.astype(np.float16)); o=np.stack([np.asarray(Image.fromarray(np.clip(C[...,i],0,1).astype(F4)).resize((W,H),Image.LANCZOS)) for i in range(3)],-1); o=srgb(np.clip(o,0,1))*255+np.random.default_rng(2).normal(0,1.6,(H,W,1)); im=Image.fromarray(np.uint8(np.clip(o,0,255)+.5)); im.save(S+f"wheel-{n}.png"); v=lin(np.asarray(im,F4)/255)@np.array([.2126,.7152,.0722]); c=1.05/(v+.05); print(n,"clock %.2f names %.2f icons L %.3f"%(np.percentile(c[60:562,90:990],1),np.percentile(c[1600:1960],1),v[1440:1960].mean()))
+    a=[Image.open(S+f"wheel-{n}.png") for n in names]; o=Image.new("RGB",(549*len(a),1172)); [o.paste(q.resize((541,1171),1),(i*549,0)) for i,q in enumerate(a)]; o.save(S+"wheel.png"); o=Image.new("RGB",(1300,650*len(a))); [o.paste(q.crop((0,575,1082,1116)).resize((1300,650),1),(0,i*650)) for i,q in enumerate(a)]; o.save(S+"wheel-near.png")
