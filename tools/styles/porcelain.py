@@ -80,9 +80,9 @@ class Ware(Sheet):
 
     def ware(s, pts, glaze, flat=60., holes=(), uneven=.28, lean=(0, 0), keep=False, cast=.50, thin=1., gloss=1., foot=0., grooves=()):
         """flat: how high the body may swell at most: 40 and more is thrown and round, 14 and less pressed in a mold, with a rounded edge and a nearly level face. foot: so far above its lowest point the glaze stops and the clay is bare. grooves: (line, width, depth), pressed into the clay; there the glaze pools."""
-        p, a, b, sl, on, d, x, y, gx, gy = s.form(pts, flat, holes, uneven, lean, grooves); n = s.look(gx, gy); f = n @ SUN; one, two, deep = map(lin, glaze); no = s.no * 7; top, size = p.min(0), np.ptp(p, axis=0); big = float(min(size.max() / 60, 1)); dark = glaze is DARK; clay = lin("#D8AC80") * .72 + one * .28 if dark else lin("#E6C79E") * .66 + one * .34
+        p, a, b, sl, on, d, x, y, gx, gy = s.form(pts, flat, holes, uneven, lean, grooves); n = s.look(gx, gy); f = n @ SUN; one, two, deep = map(lin, glaze); no = s.no * 7; top, size = p.min(0), np.maximum(np.ptp(p, axis=0), 1.); big = float(min(size.max() / 60, 1)); dark = glaze is DARK; clay = lin("#D8AC80") * .72 + one * .28 if dark else lin("#E6C79E") * .66 + one * .34
         # how thick the glaze lies: thin on edges and ridges, thicker in hollows and further down, never quite even
-        T = .88 + big * (.34 * ((y - top[1]) / size[1] - .5) + .26 * cloudy(x, y, 24, no + 2) + .10 * cloudy(x, y, 7, no + 3)) + .035 * cloudy(x, y, 1.2, no + 4) - .36 * np.clip(s.ridge, 0, 1.5) + .75 * np.clip(-s.ridge, 0, 1.5) + .30 * big * np.clip(.8 + .8 * cloudy(x, y, 15, no + 10), 0, 1.6) * np.exp(-((d - 5.2) / 2.4) ** 2)
+        T = .88 + big * (.34 * (np.clip((y - top[1]) / size[1], 0, 1) - .5) + .26 * cloudy(x, y, 24, no + 2) + .10 * cloudy(x, y, 7, no + 3)) + .035 * cloudy(x, y, 1.2, no + 4) - .36 * np.clip(s.ridge, 0, 1.5) + .75 * np.clip(-s.ridge, 0, 1.5) + .30 * big * np.clip(.8 + .8 * cloudy(x, y, 15, no + 10), 0, 1.6) * np.exp(-((d - 5.2) / 2.4) ** 2)
         edge = np.clip(d, 0, 99) / ((1.75 if dark else 1.25) * (1 + .40 * cloudy(x, y, 6, no + 5)) * (.45 + .55 * big)); T = T * (1 - thin * .92 * np.exp(-np.maximum(edge, 0) ** 1.5)); bare = np.zeros_like(d)
         if foot: line = p[:, 1].max() - foot + .5 * cloudy(x, y, 9, no + 6) + .25 * cloudy(x, y, 3, no + 7); bare = step(-.10, .10, y - line); T = T + .75 * np.exp(-((line - y - 1.) / 1.5) ** 2) * (y < line)
         C = np.stack([np.interp(T, [.02, .34, .92, 1.75], [clay[i], one[i] * .80 + two[i] * .20, two[i], deep[i] * .80 + two[i] * .20]) for i in range(3)], -1).astype(F)
@@ -97,6 +97,8 @@ class Ware(Sheet):
         wide = np.exp(-((rx + .45) ** 2 + (ry + .55) ** 2) / .34); far = np.clip(1 - n[..., 2], 0, 1) ** 2.4; C = C + (gloss * (.50 * w + .055 * wide + .045 * face))[..., None] * lin("#FFF8EC") + (gloss * far * .10 * step(-.2, .8, -ry))[..., None] * lin("#DCE6F4") + (gloss * .10 * far * step(.35, .95, ry))[..., None] * lin("#FFD9A8")
         if foot: B = lin("#C99C70") * (.36 + 1.0 * np.clip(f, 0, 1))[..., None] * (1 + .12 * cloudy(x, y, .55, no + 8) + .10 * cloudy(x, y, 4, no + 9))[..., None]; B = B * (1 - .35 * np.exp(-((y - line) / .5) ** 2))[..., None] + (.10 * np.exp(-((y - line - .5) / .9) ** 2))[..., None] * lin("#B4511E"); C = C * (1 - bare)[..., None] + B * bare[..., None]
         return s.lay(sl, on, C, np.stack([gx, gy], -1), keep, cast)
+
+    def part(s, *a, **q): return s.ware(*a, **{"gloss": .5, **q})                                    # a smaller part of a thing: only the largest mirrors the window
 
     def glint(s, much=1.): s.C = s.C + (.50 * much * s.win)[..., None] * lin("#FFF8EC"); return s
 
