@@ -12,10 +12,10 @@ REAL = {
     float3 q = p + float3(0, .10, 0); float r = length(q.xz);
     ADD(cyl(q + float3(0, .74, 0), .86, .065, .03), 10) ADD(cyl(q + float3(0, .65, 0), .79, .035, .02), 10)
     { float y = max(q.y - .14, 0.0); float shell = abs(length(float3(q.x, y, q.z)) - .735) - .006; ADD(max(shell, -q.y - .62), 20) } ADD(length(q - float3(0, .91, 0)) - .062, 20) ADD(length(float2(r - .740, q.y + .60)) - .022, 11)
-    { float3 c = q - float3(0, .16, 0); ADD((puff(c / 1.72) * 1.72 - .016 * fbm(c * 9)) * .8, 12) } ADD(rod(q, float3(0, -.62, 0), float3(0, .0, 0), .014), 11)
+    { float3 c = q - float3(0, .16, 0); ADD((puff(c / 1.72) * 1.72 - .012 * fbm(c * 6)) * .8, 12) } ADD(rod(q, float3(0, -.62, 0), float3(0, .0, 0), .014), 11)
     for (int i = 0; i < 5; i++) { float t = float(i) - 2; ADD(egg(q - float3(.19 * t, -.27 - .13 * fmod(t + 4, 2) , .06 * sin(t * 2)), float3(.046, .074, .046)), 13) }
 """, """
-    if (id > 19.5) m = glassy(float3(.52, .80, 1)); else if (id < 10.5) m = lacquer(lin(0xB8842A), .07); else if (id < 11.5) m = steel(lin(0xE2B45C), .12); else if (id < 12.5) { m.col = float3(.93, .94, .95) * (1 + .05 * fbm(p * 14)); m.glow = float3(.55, .56, .57); m.rough = 1; m.sheen = float3(.16); m.bs = 46; m.bh = .006; } else { m = lacquer(lin(0x1E78C8), .03); }
+    if (id > 19.5) m = glassy(float3(.52, .80, 1)); else if (id < 10.5) m = lacquer(lin(0xB8842A), .07); else if (id < 11.5) m = steel(lin(0xE2B45C), .12); else if (id < 12.5) { float low = smoothstep(.40, -.90, n.y) * .38 + smoothstep(.24, -.20, p.y) * .72; low = clamp(low, 0.0, 1.0); m.col = mix(float3(.93, .94, .95), float3(.20, .31, .47), low) * (1 + .05 * fbm(p * 14)); m.glow = mix(float3(.55, .56, .57), float3(.045, .075, .125), low); m.rough = 1; m.sheen = float3(.16); m.bs = 46; m.bh = .006; } else { m = lacquer(lin(0x1E78C8), .03); }
 """),
     # A narrow brick house from the corner, slate roof, lit windows
     "Home": ("""

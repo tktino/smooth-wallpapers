@@ -111,8 +111,11 @@ def make(name, n=1024, spp=1024):
     back = c[:4, :4, :3].mean((0, 1))                               # what is seen where nothing stands; it is taken out of the edges
     col = np.where(k > .004, (c[..., :3] - (1 - k) * back) / np.maximum(k, .004), 0)
     rgb = film(np.maximum(col, 0)) ** (1 / 2.2)
-    if clear:
-        k = k * np.clip(thin, 0, 1)
+    if clear:                                                       # the edge away from the light is darker, so that the glass can be seen on white too
+        wide = np.asarray(Image.fromarray((k[..., 0] * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(n / 80)), F)[..., None] / 255
+        gy, gx = np.mgrid[:n, :n] / n - .5; away = np.clip(.45 + 1.1 * gx + .5 * gy, 0, 1)[..., None]
+        dim = np.clip((1 - wide) * 2.6, 0, 1) * away * (1 - bare); rgb = rgb * (1 - dim) + np.array([.20, .32, .45], F) * dim
+        k = k * np.clip(np.maximum(thin, dim), 0, 1)
     im = Image.fromarray((np.concatenate([rgb, k], -1) * 255 + .5).astype(np.uint8), "RGBA")
     l = s[..., :3].mean(-1)
     l = np.asarray(Image.fromarray((np.clip(l / np.percentile(l, 98), 0, 1) * 255 + .5).astype(np.uint8)).filter(ImageFilter.GaussianBlur(n / 90)), F) / 255
