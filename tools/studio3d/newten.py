@@ -68,7 +68,7 @@ THINGS = {
 """),
     # A tin-can telephone, the red string hanging between in one loop
     "cans": ("""
-    for (int i = 0; i < 2; i++) { float side = i == 0 ? -1.0 : 1.0; float3 q = p - float3(.56 * side, .12, 0); q.xy = rot(q.xy, .30 * side); float2 t = rot(q.yz, .42); q = float3(q.x, t.x, t.y);
+    for (int i = 0; i < 2; i++) { float side = i == 0 ? -1.0 : 1.0; float3 q = p - float3(.56 * side, .12, 0); float2 t = rot(q.yz, .42); q = float3(q.x, t.x, t.y);
       float can = cyl(q, .34, .44, .025); can = both(can, -cyl(q - float3(0, .12, 0), .305, .40, .01), .012); ADD(can, 36)
       ADD(ringy(q - float3(0, .44, 0), .325, .030), 36) ADD(ringy(q + float3(0, .44, 0), .335, .032), 36)
       ADD(both(cyl(q + float3(0, .03, 0), .352, .25, .008), -(length(q.xz) - .33), .006), 17)

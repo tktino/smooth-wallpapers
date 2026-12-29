@@ -94,7 +94,7 @@ THINGS = {
     "darkroom": (TILT % (".62", ".12") + """
     q.z += .20;
     { float3 s = q - float3(0, -.40, 0); float outer = box(s, float3(.92, .17, .68), .08); float inner = box(s - float3(0, .12, 0), float3(.82, .17, .58), .06); ADD(max(outer, -inner), 71) ADD(box(s - float3(0, -.06, 0), float3(.82, .045, .58), .02), 88) }
-    { float3 s = q - float3(.10, .14, .06); s.xy = rot(s.xy, .22); float bend = .08 * s.x * s.x; ADD(box(float3(s.x, s.y, s.z + bend), float3(.45, .36, .014), .008) * .8, 89) }
+    { float3 s = q - float3(.10, .14, .06); float bend = .08 * s.x * s.x; ADD(box(float3(s.x, s.y, s.z + bend), float3(.45, .36, .014), .008) * .8, 89) }
     { float3 tip = float3(.46, .42, .14), end_ = float3(1.06, .96, .22); ADD(bar_(q, tip + float3(0, 0, .05), end_, .040, .048), 86) ADD(bar_(q, tip + float3(0, -.02, -.08), end_, .040, .048), 86) ADD(length(q - end_) - .085, 14) ADD(length(q - tip - float3(0, 0, .05)) - .062, 14) }
 """, ""),
     "cupcake": (TILT % (".30", "0.0") + """
@@ -164,7 +164,7 @@ THINGS = {
     "signpost": (TILT % (".08", "0.0") + """
     q.z += .20;
     ADD(bar_(q, float3(0, -.86, -.10), float3(0, .90, -.10), .085, .075), 11) ADD(length(q - float3(0, .96, -.10)) - .11, 13)
-    for (int i = 0; i < 3; i++) { float y = .62 - .42 * float(i); float side = i == 1 ? -1.0 : 1.0; float3 s = q - float3(side * .30, y, 0); s.xy = rot(s.xy, i == 2 ? .08 : -.05); float x = s.x * side;
+    for (int i = 0; i < 3; i++) { float y = .62 - .42 * float(i); float side = i == 1 ? -1.0 : 1.0; float3 s = q - float3(side * .30, y, 0); float x = s.x * side;
       float d = max(box2(float2(x, s.y), float2(.56, .16), .03), (x - .34) * .59 + abs(s.y) * .81 - .13 * .81); if (i == 1) { ADD(push(d, s.z, .050, .018), 71) } else { ADD(push(d, s.z, .050, .018), 87) }
       ADD(push(box2(float2(x + .08, s.y), float2(.30, .022), .02), s.z - .055, .008, .004), i == 1 ? 87 : 71) }
     ADD(egg(q - float3(0, -.90, -.05), float3(.56, .13, .42)), 82) ADD(length(q - float3(-.30, -.82, .20)) - .09, 36) ADD(length(q - float3(.34, -.84, .14)) - .07, 36)
@@ -173,7 +173,7 @@ THINGS = {
     { float t = clamp((q.y + .78) / .80, 0.0, 1.0); float r = mix(.60, .84, t); float weave = .022 * sin(atan2(q.x, q.z) * 26 + 3.1416 * floor(q.y * 11)) * abs(sin(q.y * 34.56)); float d = max(length(q.xz * float2(1.0, 1.30)) - r - weave, abs(q.y + .38) - .40) * .55; float inside = max(length(q.xz * float2(1.0, 1.30)) - r + .09, -(q.y + .60)); ADD(max(d, -inside), 80) }
     ADD(ringy(float3(q.x, q.y - .03, q.z * 1.30), .84, .070) * .75, 80)
     ADD(both(abs(length(q.xy - float2(0, .02)) - .72) - .055, abs(q.z) - .065, .03) + max(-(q.y - .02), 0.0), 18)
-    { float3 s = q - float3(.28, .16, -.04); s.xy = rot(s.xy, -.70); float slash = max(abs(fract((s.x + s.z * .5) * 3.4) - .5) * .29 - .022, .10 - s.y); ADD(max(egg(s, float3(.52, .18, .20)), -slash) * .7, 23) }
+    { float3 s = q - float3(.28, .16, -.04); float slash = max(abs(fract((s.x + s.z * .5) * 3.4) - .5) * .29 - .022, .10 - s.y); ADD(max(egg(s, float3(.52, .18, .20)), -slash) * .7, 23) }
     for (int i = 0; i < 2; i++) { float3 c = i == 0 ? float3(-.38, .10, .14) : float3(-.04, .02, .30); float r = i == 0 ? .23 : .19; ADD(max(length(q - c) - r, -(length(q - c - float3(0, r + .04, 0)) - .09)) * .9, 84) ADD(bar_(q, c + float3(0, r - .07, 0), c + float3(.04, r + .09, 0), .022, .018), 11) ADD(egg(q - c - float3(.11, r + .04, 0), float3(.10, .040, .06)), 82) }
 """, ""),
     "crate": (TILT % (".28", ".34") + """

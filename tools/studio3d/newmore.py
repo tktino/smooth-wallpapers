@@ -30,16 +30,16 @@ STUFF = BASE.replace("static Look stuff(", MORE + "static Look stuff(", 1).repla
 THINGS = {
     # A message in a bottle: thick green glass, a cork, a rolled paper inside
     "bottle": ("""
-    float3 q = p; q.xy = rot(q.xy, .62);
+    float3 q = p; { float2 turn = rot(float2(q.x, q.y), .62); q = float3(turn.x, turn.y, q.z); } 
     { float round_ = length(q.yz); float body = both(round_ - .44, abs(q.x + .30) - .56, .16); float neck = both(round_ - .165, abs(q.x - .52) - .32, .03); float glass_ = smin(body, neck, .22);
       float inside = smin(both(round_ - .385, abs(q.x + .30) - .505, .13), both(round_ - .115, abs(q.x - .56) - .36, .02), .18); ADD(max(glass_, -inside) * .8, 67) }
     ADD(ringy(float3(q.y, q.x - .82, q.z), .175, .040), 67)
     ADD(both(length(q.yz) - .125 - .02 * (q.x - .9), abs(q.x - .93) - .13, .025), 68)
-    { float3 s = q - float3(-.32, -.04, 0); s.xy = rot(s.xy, .08); ADD(both(length(s.yz) - .226, abs(s.x) - .47, .02), 10) ADD(both(length(s.yz) - .240, abs(s.x - .02) - .062, .012), 16) }
+    { float3 s = q - float3(-.32, -.04, 0); { float2 turn = rot(float2(s.x, s.y), .08); s = float3(turn.x, turn.y, s.z); } ADD(both(length(s.yz) - .226, abs(s.x) - .47, .02), 10) ADD(both(length(s.yz) - .240, abs(s.x - .02) - .062, .012), 16) }
 """, ""),
     # A hand megaphone, white enamel with dark teal
     "megaphone": ("""
-    float3 q = p; { float2 a = rot(q.xz, .50); q = float3(a.x, q.y, a.y); q.xy = rot(q.xy, .24); }
+    float3 q = p; { float2 a = rot(q.xz, .50); q = float3(a.x, q.y, a.y); }
     { float t = clamp((q.x + .52) / 1.20, 0.0, 1.0); float r = .17 + .42 * t * t * .5 + .42 * t * .5; float round_ = length(q.yz); ADD(both(abs(round_ - r) - .032, abs(q.x - .08) - .60, .012) * .8, 15)
       ADD(ringy(float3(q.y, q.x - .68, q.z), .59, .055) * .9, 53) ADD(ringy(float3(q.y, q.x - .26, q.z), .395, .030) * .9, 53) }
     ADD(both(length(q.yz) - .195, abs(q.x + .70) - .19, .05), 53) ADD(both(length(q.yz) - .10, abs(q.x + .94) - .08, .02), 14) ADD(ringy(float3(q.y, q.x + 1.02, q.z), .115, .032), 57)
@@ -70,7 +70,7 @@ THINGS = {
 """, ""),
     # Two theatre masks, one glad and one sad, with ribbons
     "masks": ("""
-    for (int i = 0; i < 2; i++) { float3 q = p - (i == 0 ? float3(-.36, .24, -.20) : float3(.34, -.18, .14)); q.xy = rot(q.xy, i == 0 ? -.22 : .18);
+    for (int i = 0; i < 2; i++) { float3 q = p - (i == 0 ? float3(-.36, .24, -.20) : float3(.34, -.18, .14)); 
       int clay = i == 0 ? 56 : 55;
       float wid = .50 * (.56 + .44 * smoothstep(-.62, .22, q.y)); float d2 = (length(float2(q.x / wid, q.y / .64)) - 1) * min(wid, .60);
       float zz = q.z - .20 * max(1 - (q.x * q.x) / .28 - (q.y * q.y) / .70, 0.0);
@@ -118,7 +118,7 @@ THINGS = {
     # A spyglass on three legs, white and black
     "spyglass": ("""
     float3 q = p; { float2 a = rot(q.xz, -.35); q = float3(a.x, q.y, a.y); }
-    { float3 s = q - float3(0, .24, 0); s.xy = rot(s.xy, .34); s /= 1.30; float round_ = length(s.yz);
+    { float3 s = q - float3(0, .24, 0); { float2 turn = rot(float2(s.x, s.y), .34); s = float3(turn.x, turn.y, s.z); } s /= 1.30; float round_ = length(s.yz);
       ADD(1.3 * both(round_ - .215, abs(s.x - .34) - .46, .025), 15) ADD(1.3 * both(round_ - .175, abs(s.x + .36) - .30, .025), 15) ADD(1.3 * both(round_ - .12, abs(s.x + .78) - .16, .02), 14)
       ADD(1.3 * both(round_ - .265, abs(s.x - .84) - .11, .03), 14) ADD(1.3 * both(round_ - .235, abs(s.x + .08) - .050, .012), 13) ADD(1.3 * both(round_ - .195, abs(s.x + .64) - .035, .01), 13) ADD(1.3 * both(round_ - .25, abs(s.x - .60) - .025, .008), 13)
       ADD(1.3 * both(round_ - .20, abs(s.x - .955) - .012, .006), 20) ADD(1.3 * both(round_ - .145, abs(s.x + .95) - .045, .015), 14) }
