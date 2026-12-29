@@ -4,23 +4,23 @@ from newten import STUFF as BASE
 
 MORE = """
 static Look more_(int k, float3 p, float3 n) { Look m = shiny(0x808080);
-    if (k == 50) { m = glassy(float3(.30, .78, .45)); m.coatrough = .02; }                       // bottle glass
-    else if (k == 51) { float3 g = cells(p * 24); m = dull(p, 0x9A6A32); m.col *= .65 + .7 * smoothstep(.0, .5, g.y - g.x); }   // cork
-    else if (k == 52) m = shiny(0x0A1650, .08);                  // navy
+    if (k == 67) { m = glassy(float3(.30, .78, .45)); m.coatrough = .02; }                       // bottle glass
+    else if (k == 68) { float3 g = cells(p * 24); m = dull(p, 0x9A6A32); m.col *= .65 + .7 * smoothstep(.0, .5, g.y - g.x); }   // cork
+    else if (k == 69) m = shiny(0x0A1650, .08);                  // navy
     else if (k == 53) m = shiny(0x04383C, .08);                  // dark teal
     else if (k == 54) m = dull(p * 2, 0x1140A8);                 // blue ribbon
     else if (k == 55) m = shiny(0xD9CDB2, .12);                  // ivory porcelain
     else if (k == 56) m = shiny(0x0C2478, .10);                  // blue porcelain
     else if (k == 57) { m = steel(lin(0xC9CDD6), .07); m.glow = room(n, .34); }   // silver
-    else if (k == 58) { m = shiny(0x05703A, .02); m.glow = lin(0x0A8A4A) * (.30 + .35 * smoothstep(.45, .18, p.y)); }   // emerald shade, lit from inside
+    else if (k == 58) { m = shiny(0x02301C, .02); m.glow = lin(0x0A8A4A) * .06 + lin(0x7FE0A0) * .55 * smoothstep(.36, .24, p.y); }   // emerald shade, lit from inside
     else if (k == 59) { m = shiny(0x2E7FC8, .10); }              // sky blue
-    else if (k == 60) { float f = fract((p.x + 1.2) / .30); m = shiny(0x241208, .10); bool hole = abs(abs(p.z) - .185) < .030 && fract(p.x / .10) < .55; bool frame = abs(p.z) < .130 && f > .10 && f < .90; if (frame) { m.col = lin(0x2A6FA8); m.glow = lin(0x6FB6E6) * .25; } if (hole) { m.col = lin(0xE8E2D4); m.glow = float3(.25); } }   // film
+    else if (k == 60) { float f = fract((p.x + 1.2) / .30); m = shiny(0x241208, .10); bool hole = abs(abs(p.z) - .185) < .030 && fract(p.x / .10) < .55; bool frame = abs(p.z) < .130 && f > .10 && f < .90; if (frame) { float warm = fract(p.x / .60 + .35); m.col = lin(warm < .5 ? 0xC8641A : 0xE9C46A); m.glow = m.col * .30; } if (hole) { m.col = lin(0xE8E2D4); m.glow = float3(.25); } }   // film
     else if (k == 61) m = dull(p, 0x2C5E8C);                     // cover of the book
     else if (k == 62) { float a = step(.5, fract((p.x + p.y) * 9)), b = step(.5, fract((p.x - p.y) * 9)); m = dull(p * 3, 0x0E6C70); m.col = mix(m.col, lin(0xB7DCD6), .5 * abs(a - b)); }   // cloth swatch
     else if (k == 63) m = dull(p * 3, 0x5A2E96);                 // pressed petals
     else if (k == 64) m = dull(p * 3, 0x3E6A2A);                 // stem
     else if (k == 65) { float r = length(p - float3(0, -.16, 0)); float3 d = (p - float3(0, -.16, 0)) / max(r, .001); float lat = asin(clamp(d.y, -1.0, 1.0)); float row = floor(lat * 6.6); float col = floor(atan2(d.x, d.z) * max(3.0, floor(15 * cos((row + .5) / 6.6)))/ 3.14159);
-        float c = noise(float3(col * 1.7 + 31, row * 2.3, 5)); m = steel(lin(0xC9CDD8), .03); m.glow = room(n, .20) + float3(.55, .56, .62) * smoothstep(.62, .80, c) + float3(.10, .08, .22) * smoothstep(.40, .30, c); }   // mirror tiles
+        float c = h1(float3(col + 41, row + 17, 3)); float low = .30 + .70 * smoothstep(-.75, .35, d.y); m = steel(lin(c < .22 ? 0x2A2E38 : 0xC9CDD8) * low, .03); m.glow = (room(n, .16) + (c > .80 ? float3(.75, .77, .82) : (c > .72 ? float3(.55, .30, .10) : (c > .66 ? float3(.16, .20, .48) : float3(0))))) * low; }   // mirror tiles
     else if (k == 66) m = dull(p, 0x141418);                     // matte black
     return m; }
 """
@@ -32,9 +32,9 @@ THINGS = {
     "bottle": ("""
     float3 q = p; q.xy = rot(q.xy, .62);
     { float round_ = length(q.yz); float body = both(round_ - .44, abs(q.x + .30) - .56, .16); float neck = both(round_ - .165, abs(q.x - .52) - .32, .03); float glass_ = smin(body, neck, .22);
-      float inside = smin(both(round_ - .385, abs(q.x + .30) - .505, .13), both(round_ - .115, abs(q.x - .56) - .36, .02), .18); ADD(max(glass_, -inside) * .8, 50) }
-    ADD(ringy(float3(q.y, q.x - .82, q.z), .175, .040), 50)
-    ADD(both(length(q.yz) - .125 - .02 * (q.x - .9), abs(q.x - .93) - .13, .025), 51)
+      float inside = smin(both(round_ - .385, abs(q.x + .30) - .505, .13), both(round_ - .115, abs(q.x - .56) - .36, .02), .18); ADD(max(glass_, -inside) * .8, 67) }
+    ADD(ringy(float3(q.y, q.x - .82, q.z), .175, .040), 67)
+    ADD(both(length(q.yz) - .125 - .02 * (q.x - .9), abs(q.x - .93) - .13, .025), 68)
     { float3 s = q - float3(-.34, -.05, 0); s.xy = rot(s.xy, .09); ADD(both(length(s.yz) - .17, abs(s.x) - .42, .02), 10) ADD(both(length(s.yz) - .182, abs(s.x - .02) - .050, .012), 16) }
 """, ""),
     # A hand megaphone, white enamel with dark teal
@@ -49,9 +49,9 @@ THINGS = {
     # A shop counter bell, silver on a navy base
     "bell": ("""
     float3 q = p; { float2 a = rot(q.yz, .34); q = float3(q.x, a.x, a.y); }
-    ADD(cyl(q - float3(0, -.58, 0), .94, .11, .07), 52) ADD(ringy(q - float3(0, -.47, 0), .84, .030), 57)
+    ADD(cyl(q - float3(0, -.58, 0), .94, .11, .07), 69) ADD(ringy(q - float3(0, -.47, 0), .84, .030), 57)
     { float3 s = q - float3(0, -.36, 0); ADD(both(egg(s, float3(.76, .66, .76)), -s.y, .02), 57) ADD(ringy(s, .755, .045), 57) }
-    ADD(cyl(q - float3(0, .34, 0), .075, .10, .015), 57) ADD(both(egg(q - float3(0, .43, 0), float3(.21, .17, .21)), .43 - q.y, .02), 52) ADD(ringy(q - float3(0, .435, 0), .19, .026), 57)
+    ADD(cyl(q - float3(0, .34, 0), .075, .10, .015), 57) ADD(both(egg(q - float3(0, .43, 0), float3(.21, .17, .21)), .43 - q.y, .02), 69) ADD(ringy(q - float3(0, .435, 0), .19, .026), 57)
 """, ""),
     # An open scrapbook: a pressed flower, a cloth swatch, a ribbon
     "scrapbook": ("""
@@ -75,19 +75,19 @@ THINGS = {
       float2 e = float2(abs(q.x) - .185, q.y - .14); e = rot(e, i == 0 ? .35 : -.30); face = both(face, -(length(e * float2(1, 1.9)) - .125), .02);
       float curve = i == 0 ? -1.0 : 1.0; float2 mo = float2(q.x, q.y + .26); float bend = mo.y - curve * (-1.35) * (mo.x * mo.x - .045); float mouth = max(abs(mo.x) - .25, abs(bend) - .080 * clamp(1 - mo.x * mo.x * 12, 0.0, 1.0) - .012); face = both(face, -mouth, .02);
       ADD(face * .8, i == 0 ? 56 : 55)
-      ADD((length(float2(e.y + .9 * e.x * e.x - .125, q.z - sqrt(max(1 - e.x * e.x * 4 - .18, 0.0)) * .29)) - .030) * .7 + max(abs(e.x) - .14, 0.0), i == 0 ? 57 : 13)
-      { float side = i == 0 ? -1.0 : 1.0; float x = q.x - side * .47 - side * .09 * sin(q.y * 9); ADD(max(length(float2(x * .55, q.z)) - .035, abs(q.y + .42) - .44) * .7, i == 0 ? 54 : 54) } }
+      { float2 b = float2(abs(q.x) - .19, q.y - .30); float lift = i == 0 ? b.y + 2.2 * b.x * b.x : b.y + .38 * b.x; ADD(max(length(float2(lift, q.z - sqrt(max(1 - (b.x + .19) * (b.x + .19) * 4 - .21, 0.0)) * .30)) - .026, abs(b.x) - .12) * .7, i == 0 ? 57 : 13) }
+      { float side = i == 0 ? -1.0 : 1.0; float x = q.x - side * .47 - .075 * sin(q.y * 15) * smoothstep(.10, -.30, q.y); ADD(max(length(float2(x, q.z + .14)) - .026, abs(q.y + .34) - .40) * .6, 54) } }
 """, ""),
     # A fountain pen leaning on a bottle of ink
     "pen": ("""
     { float3 b = p - float3(-.36, -.38, -.10); { float2 a = rot(b.xz, .30); b = float3(a.x, b.y, a.y); }
-      ADD(box(b, float3(.48, .40, .30), .15), 52) ADD(box(b - float3(0, -.02, .295), float3(.30, .20, .014), .012), 10) ADD(box(b - float3(0, -.02, .312), float3(.19, .020, .004), .004), 52)
+      ADD(box(b, float3(.48, .40, .30), .15), 69) ADD(box(b - float3(0, -.02, .295), float3(.30, .20, .014), .012), 10) ADD(box(b - float3(0, -.02, .312), float3(.19, .020, .004), .004), 69)
       ADD(cyl(b - float3(0, .47, 0), .20, .09, .02), 57) ADD(cyl(b - float3(0, .60, 0), .25, .075, .03), 57) }
     { float3 tip = float3(-.20, -.80, .42); float3 d = normalize(float3(.66, .80, -.10)); float3 r = p - tip; float t = dot(r, d); float3 off = r - d * t;
       float nib = max(length(off * float3(1, 1, 2.6)) - .105 * clamp(t / .30, 0.0, 1.0) - .004, abs(t - .17) - .17); nib = max(nib, -max(length(off.xy) - .006 - .02 * step(t, .02), t - .22)); ADD(nib * .6, 57)
       ADD(max(length(off) - .095 - .015 * clamp((t - .3) / .2, 0.0, 1.0), abs(t - .45) - .14) * .9, 14)
       ADD(max(length(off) - .130, abs(t - .62) - .035) * .9, 57)
-      ADD(both(length(off) - .145, abs(t - 1.18) - .54, .11) * .9, 52)
+      ADD(both(length(off) - .145, abs(t - 1.18) - .54, .11) * .9, 69)
       ADD(max(length(off) - .150, abs(t - 1.42) - .028) * .9, 57) ADD(length(r - d * 1.74) - .105, 57)
       ADD(bar_(p, tip + d * 1.48 + float3(0, 0, .17), tip + d * 1.05 + float3(0, 0, .17), .028, .022), 57) }
 """, ""),
