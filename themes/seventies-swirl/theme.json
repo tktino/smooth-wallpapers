@@ -1,0 +1,70 @@
+{
+  "id": "seventies-swirl",
+  "name": "Seventies Swirl",
+  "kind": "room",
+  "about": "The record is still warm.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "seventies-swirl",
+  "icons": "flat",
+  "shape": "Smooth",
+  "font": "Nunito",
+  "corner": 30,
+  "day": {
+    "ink": "#42190A",
+    "panel": "#FFF3DC",
+    "accent": "#B0420F",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#42190A",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 90,
+      "inset": 23
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 23
+    }
+  },
+  "night": {
+    "ink": "#FFEBCB",
+    "panel": "#34170C",
+    "accent": "#FFAE4E",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#FFEBCB",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 90,
+      "inset": 23
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 23
+    }
+  }
+}

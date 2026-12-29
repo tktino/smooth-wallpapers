@@ -1,0 +1,70 @@
+{
+  "id": "dunes",
+  "name": "Dunes",
+  "kind": "scene",
+  "about": "The wind draws it new every night.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "dunes",
+  "icons": "linocut",
+  "shape": "Pebble",
+  "font": "Lora",
+  "corner": 20,
+  "day": {
+    "ink": "#48260F",
+    "panel": "#FFF5E2",
+    "accent": "#A8361C",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#48260F",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 60,
+      "inset": 21
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 21
+    }
+  },
+  "night": {
+    "ink": "#F6E9D4",
+    "panel": "#23234A",
+    "accent": "#FFB48A",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F6E9D4",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 60,
+      "inset": 21
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 21
+    }
+  }
+}

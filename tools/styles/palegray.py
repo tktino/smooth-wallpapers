@@ -1,4 +1,4 @@
-"""Pale Gray, One Dot of Black: a calm full silhouette in light gray, and one small black thing on it, where one looks first. Never two. At night the silhouette is dark and the dot is white."""
+"""One Dot of Black: a calm full silhouette in light gray, and one small black thing on it, where one looks first. Never two. At night the silhouette is dark and the dot is white."""
 from grayblack import *
 
 cut = lambda d, w=4: x(l_(d, w))
@@ -67,4 +67,4 @@ PALE_.update(
     tasks=[g(rr(8, 5, 92, 99, 21)), x(disc(30, 54, 6)), x(disc(30, 80, 6)), x(l_("M56 29H80M48 54H80M48 80H70", 6.6)), k(tick(32, 28, .78, 9), 0)],
     meetings=[g(rr(2, 20, 73, 70, 22)), g(LENS), x(disc(38.5, 44, 9.6)), x(buste(38.5, 64, .56)), k(disc(60, 34, 5.6), 0)])
 PALE_TONES = (("#B4B9C4", "#0A0B0F"), ("#3C3F48", "#FFFFFF"))
-STYLE = dict(name="Pale Gray, One Dot of Black", halo=.95, has=tuple(PALE_), draw=lambda job, px, dark: inked(PALE_[job], PALE_TONES[bool(dark)], px))
+STYLE = dict(name="One Dot of Black", halo=.95, has=tuple(PALE_), draw=lambda job, px, dark: inked(PALE_[job], PALE_TONES[bool(dark)], px))

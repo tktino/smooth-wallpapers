@@ -86,9 +86,8 @@ def paint(name, i, over):
     for q in range(n):
         a0, a1 = (q - .5) * 360 / n + 4, (q + .5) * 360 / n + 4.05; g.put([(mx, my), spot(mx, my, far, a0), spot(mx, my, far, a1)], "a", (a0 + a1) / 2, None, tone=(.425, .46)[q % 2], dark=(.170, .190)[q % 2], zoom=1.7, joint=.38, **sky)
     if night:
-        # ---- The moon: maple within a string of holly, its seas laid in two tones of harewood, and rays about it
-        for q in range(48):
-            a = q * 7.5 + 3.75; big = q % 2 == 0; o = R + (19 if big else 11); g.put([spot(mx, my, R - 2, a - 3.75), spot(mx, my, o, a), spot(mx, my, R - 2, a + 3.75)], "sl"[q % 2] if big else "l", a, (a,), .5, dark=.42 if big else .34, front=True, depth=.2, joint=.7)
+        # ---- The moon: maple within a string of holly, its seas laid in two tones of harewood; no rays, those are the sun's
+        g.n += 48                                                    # as many pieces as the sun has rays: the grain of all that follows stays as it is
         g.put(disc(mx, my, R + 3.4), "w", 0, None, dark=.3, front=True, depth=.25); g.put(disc(mx, my, R + 1.2), "h", 0, None, dark="#C9BE9C", front=True, depth=.25); moon = disc(mx, my, R - .6); g.put(moon, "m", -24, (60,), .55, dark="#D6CBAE", zoom=1.25, calm=.8, front=True, depth=.25, joint=.7)
         for a in range(0, 360, 30): g.put(M([spot(2, 47, 5, a - 40), spot(2, 47, (30, 17, 23)[a // 30 % 3], a + 6), spot(2, 47, 5, a + 40)]), "h", a, None, dark="#E4DAC0", front=True, depth=.25, joint=.25, clip=[moon])
         for pts, dk, a in SEAS: g.put(smooth(M(pts)), "s", a, (60,), .45, dark=dk, zoom=1.3, calm=.8, front=True, depth=.25, joint=.5, clip=[moon])

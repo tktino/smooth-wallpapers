@@ -1,0 +1,48 @@
+{
+  "id": "leaded-hills",
+  "name": "Leaded Hills",
+  "kind": "scene",
+  "category": "made-by-hand",
+  "about": "Hills and a lake in stained glass. By night the moon stands behind it.",
+  "added": "2026-12-28",
+  "tags": [
+    "glass",
+    "stained glass",
+    "hills",
+    "lake",
+    "sun",
+    "moon",
+    "colorful",
+    "day and night"
+  ],
+  "lights": [
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp",
+      "frontTall": "front-tall-1.webp",
+      "frontWide": "front-wide-1.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp",
+      "frontTall": "front-tall-3.webp",
+      "frontWide": "front-wide-3.webp"
+    }
+  ],
+  "peak": {
+    "tall": [
+      0.5,
+      0.3342
+    ],
+    "wide": [
+      0.5,
+      0.2737
+    ]
+  },
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

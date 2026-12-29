@@ -1,0 +1,70 @@
+{
+  "id": "paper-moon",
+  "name": "Paper Moon",
+  "kind": "room",
+  "about": "Folded paper, oak, and a light you can sleep beside.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "paper-moon",
+  "icons": "sticker",
+  "shape": "Circle",
+  "font": "Nunito",
+  "corner": 34,
+  "day": {
+    "ink": "#43301C",
+    "panel": "#FAF1E0",
+    "accent": "#96561C",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#43301C",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 102,
+      "inset": 21
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 21
+    }
+  },
+  "night": {
+    "ink": "#FBEFD9",
+    "panel": "#382616",
+    "accent": "#FFC477",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#FBEFD9",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 102,
+      "inset": 21
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 21
+    }
+  }
+}

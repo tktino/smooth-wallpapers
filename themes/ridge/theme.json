@@ -1,0 +1,70 @@
+{
+  "id": "ridge",
+  "name": "Ridge",
+  "kind": "scene",
+  "about": "Cold air, clear head, nobody else up here.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "ridge",
+  "icons": "line-and-one-blue",
+  "shape": "Smooth",
+  "font": "Nunito",
+  "corner": 24,
+  "day": {
+    "ink": "#12304F",
+    "panel": "#EEF6FD",
+    "accent": "#1660B8",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#12304F",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 20
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 20
+    }
+  },
+  "night": {
+    "ink": "#EAF3FF",
+    "panel": "#142444",
+    "accent": "#8CC4FF",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#EAF3FF",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 20
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 20
+    }
+  }
+}

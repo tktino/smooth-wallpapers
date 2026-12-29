@@ -177,3 +177,5 @@ PEAK = {k: (EAVE[k] + 2.2) / 360 / SCENE[k][1] * min(SCENE[k]) + 0.5 for k in SC
 if __name__ == "__main__":
     scene(__file__, {"name": "Tile Street", "order": 3, "about": "A house front in Lisbon, glazed against rain and sun, and washed by both.",
                      "tags": ["portugal", "lisbon", "azulejo", "tiles", "house", "street", "windows", "balcony", "blue", "craft", "city", "day and night"]}, paint, PEAK, quality=80)
+    from deepen import deepen
+    deepen(pathlib.Path(__file__).resolve().parent.name)                 # the sky behind the clock

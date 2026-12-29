@@ -1,0 +1,70 @@
+{
+  "id": "hilltop-watch",
+  "name": "Hilltop Watch",
+  "kind": "scene",
+  "about": "From up here you can see tomorrow coming.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "hilltop-watch",
+  "icons": "adventure-bag",
+  "shape": "Soft",
+  "font": "Nunito",
+  "corner": 22,
+  "day": {
+    "ink": "#3A2314",
+    "panel": "#F7E9C8",
+    "accent": "#A23A1C",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#3A2314",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 66,
+      "inset": 20
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 20
+    }
+  },
+  "night": {
+    "ink": "#FBEBCB",
+    "panel": "#2A2336",
+    "accent": "#FFC05A",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#FBEBCB",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 66,
+      "inset": 20
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 20
+    }
+  }
+}

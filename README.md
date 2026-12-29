@@ -263,44 +263,46 @@ For whoever loves a song, a ride, a map or a good book.
 
 Not much to look at, and hard to stop looking.
 
-| **Slow Tide** | **Pendulum Wave** | **Warm Drops** | **Quarter Turn** |
+| **One Sun** | **Slow Tide** | **Pendulum Wave** | **Warm Drops** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/slow-tide/preview/motion.webp" width="200" alt="Slow Tide"> | <img src="wallpapers/pendulum-wave/preview/motion.webp" width="200" alt="Pendulum Wave"> | <img src="wallpapers/lava-lamp/preview/motion.webp" width="200" alt="Warm Drops"> | <img src="wallpapers/quarter-turn/preview/motion.webp" width="200" alt="Quarter Turn"> |
-| Seven soft colors pass through each other. | Sixteen pendulums fall out of step, and always meet again. | Warm drops go up, cool down and come back. | Bold tiles that turn a quarter, one after another. |
-| <img src="wallpapers/slow-tide/preview/thumb-night.webp" width="100" alt="Slow Tide, night"> | <img src="wallpapers/pendulum-wave/preview/thumb-night.webp" width="100" alt="Pendulum Wave, night"> | <img src="wallpapers/lava-lamp/preview/thumb-day.webp" width="100" alt="Warm Drops, day"> | <img src="wallpapers/quarter-turn/preview/thumb-night.webp" width="100" alt="Quarter Turn, night"> |
+| <img src="wallpapers/one-sun/preview/tall.webp" width="200" alt="One Sun"> | <img src="wallpapers/slow-tide/preview/motion.webp" width="200" alt="Slow Tide"> | <img src="wallpapers/pendulum-wave/preview/motion.webp" width="200" alt="Pendulum Wave"> | <img src="wallpapers/lava-lamp/preview/motion.webp" width="200" alt="Warm Drops"> |
+| One yellow ball on black lacquer. Easy to see, easy to rest on. | Seven soft colors pass through each other. | Sixteen pendulums fall out of step, and always meet again. | Warm drops go up, cool down and come back. |
+|  | <img src="wallpapers/slow-tide/preview/thumb-night.webp" width="100" alt="Slow Tide, night"> | <img src="wallpapers/pendulum-wave/preview/thumb-night.webp" width="100" alt="Pendulum Wave, night"> | <img src="wallpapers/lava-lamp/preview/thumb-day.webp" width="100" alt="Warm Drops, day"> |
 
-[See all 5](gallery/calm.md)
+[See all 6](gallery/calm.md)
 
 ### Day and night
 
 One place that follows the light, from morning to night.
 
-| **Ridge** | **Wave** | **Orbit** | **Dunes** |
+| **Moon over Dunes** | **Glass Street** | **Lamp in the Wave** | **Ridge** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/ridge/preview/tall.webp" width="200" alt="Ridge"> | <img src="wallpapers/wave/preview/tall.webp" width="200" alt="Wave"> | <img src="wallpapers/orbit/preview/tall.webp" width="200" alt="Orbit"> | <img src="wallpapers/dunes/preview/tall.webp" width="200" alt="Dunes"> |
-| A mountain by a lake, from first light to a night of stars. | One long wave of color, by day and by night. | The edge of a planet, by day and by night. | A star dune, from first light to a night of stars. |
+| <img src="wallpapers/moon-over-dunes/preview/tall.webp" width="200" alt="Moon over Dunes"> | <img src="wallpapers/glass-street/preview/tall.webp" width="200" alt="Glass Street"> | <img src="wallpapers/lamp-in-the-wave/preview/tall.webp" width="200" alt="Lamp in the Wave"> | <img src="wallpapers/ridge/preview/tall.webp" width="200" alt="Ridge"> |
+| A warm light in a ball of glass, floating over violet dunes. | Glass houses by the water, and somebody is home. | A round lamp rests in a curl of thick glass, and its light runs along the wave. | A mountain by a lake, from first light to a night of stars. |
 
-[See all 7](gallery/day-and-night.md)
+[See all 10](gallery/day-and-night.md)
 
 ### Modern rooms
 
 One color, one large shape, and light that moves through the day.
 
-| **Cobalt Room** | **Sorbet Cutouts** | **Rose Marble** | **Emerald Lounge** |
+| **Front Desk** | **Cobalt Room** | **Sorbet Cutouts** | **Rose Marble** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/cobalt-room/preview/tall.webp" width="200" alt="Cobalt Room"> | <img src="wallpapers/sorbet-cutouts/preview/tall.webp" width="200" alt="Sorbet Cutouts"> | <img src="wallpapers/rose-marble/preview/tall.webp" width="200" alt="Rose Marble"> | <img src="wallpapers/emerald-lounge/preview/tall.webp" width="200" alt="Emerald Lounge"> |
-| A room in one blue, with a large orange lamp in its doorway. | Mint, raspberry and blue, cut out large and left standing in the sun. | A kitchen of pink and marble. The red lamp is the only one who is loud. | A lounge that dresses up: velvet, brass and black. |
+| <img src="wallpapers/front-desk/preview/tall.webp" width="200" alt="Front Desk"> | <img src="wallpapers/cobalt-room/preview/tall.webp" width="200" alt="Cobalt Room"> | <img src="wallpapers/sorbet-cutouts/preview/tall.webp" width="200" alt="Sorbet Cutouts"> | <img src="wallpapers/rose-marble/preview/tall.webp" width="200" alt="Rose Marble"> |
+| A black desk with a line of blue light under its steel edge. | A room in one blue, with a large orange lamp in its doorway. | Mint, raspberry and blue, cut out large and left standing in the sun. | A kitchen of pink and marble. The red lamp is the only one who is loud. |
 
-[See all 25](gallery/modern-rooms.md)
+[See all 26](gallery/modern-rooms.md)
 
 ### Made by hand
 
 One place, one craft, and the light it was made for.
 
-| **Scrap Light** | **White Thread** | **Tile Street** |
-| :---: | :---: | :---: |
-| <img src="wallpapers/scrap-light/preview/tall.webp" width="200" alt="Scrap Light"> | <img src="wallpapers/white-thread/preview/tall.webp" width="200" alt="White Thread"> | <img src="wallpapers/tile-street/preview/tall.webp" width="200" alt="Tile Street"> |
-| A Korean wrapping cloth, sewn from what was left over, with the sun behind it. | Farmers of Tsugaru sewed their summer clothes warm for the snow, one odd count at a time. | A house front in Lisbon, glazed against rain and sun, and washed by both. |
+| **Behind the Dial** | **Blocks and Thread** | **Blue Cup** | **Curled Garden** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/behind-the-dial/preview/tall.webp" width="200" alt="Behind the Dial"> | <img src="wallpapers/blocks-and-thread/preview/tall.webp" width="200" alt="Blocks and Thread"> | <img src="wallpapers/blue-cup/preview/tall.webp" width="200" alt="Blue Cup"> | <img src="wallpapers/curled-garden/preview/tall.webp" width="200" alt="Curled Garden"> |
+| The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow. | Painted wooden blocks stand like a small town, with one thread laid and sewn around them. | A white cup from near with three strokes of blue, in the shade of a blue room. | A garden of rolled paper on dark plum card, with a round flower below the clock. |
+
+[See all 29](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -367,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Twenty-six sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Seventy sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -421,10 +423,6 @@ Twenty-six sets, 61 icons in each. Every app is a thing of its own, not a sign o
 
 <img src="docs/icons/gradient.webp" width="760" alt="61 icons of soft shapes with color gradients">
 
-**Pixel**: drawn dot by dot, 24 by 24.
-
-<img src="docs/icons/pixel.webp" width="760" alt="61 pixel icons">
-
 **Neon**: bent tubes of light on dark glass.
 
 <img src="docs/icons/neon.webp" width="760" alt="61 icons of neon tubes in two or three colors">
@@ -437,29 +435,209 @@ Twenty-six sets, 61 icons in each. Every app is a thing of its own, not a sign o
 
 <img src="docs/icons/frosted-glass.webp" width="760" alt="61 icons of frosted glass over bright shapes">
 
-**Colored Outline**: thick lines in two colors, deep by day and light at night.
+**Pixel**: drawn dot by dot, 24 by 24.
 
-<img src="docs/icons/colored-outline.webp" width="760" alt="61 icons of thick lines in two colors">
-
-**Building Blocks**: circles, squares and triangles in five colors.
-
-<img src="docs/icons/building-blocks.webp" width="760" alt="61 icons put together from circles, squares and triangles">
+<img src="docs/icons/pixel.webp" width="760" alt="61 pixel icons">
 
 **Two Inks**: red and blue from a small press, one of them a little out of place.
 
 <img src="docs/icons/two-inks.webp" width="760" alt="61 icons printed in red and blue with dots">
 
-**Linocut**: one dark red ink, and light where the knife went. At night the other way round.
+**Building Blocks**: circles, squares and triangles in five colors.
 
-<img src="docs/icons/linocut.webp" width="760" alt="61 linocut icons in dark red">
+<img src="docs/icons/building-blocks.webp" width="760" alt="61 icons put together from circles, squares and triangles">
 
 **On Foot**: every app has legs and somewhere to be.
 
 <img src="docs/icons/on-foot.webp" width="760" alt="61 icons with legs, most of them with a face">
 
-**Folded**: cream and oak paper, folded into things. At night a light burns inside.
+**Colored Outline**: thick lines in two colors, deep by day and light at night.
 
-<img src="docs/icons/folded.webp" width="760" alt="61 icons of folded paper in cream, oak and orange">
+<img src="docs/icons/colored-outline.webp" width="760" alt="61 icons of thick lines in two colors">
+
+**Linocut**: one dark red ink, and light where the knife went. At night the other way round.
+
+<img src="docs/icons/linocut.webp" width="760" alt="61 linocut icons in dark red">
+
+**Front Desk**: black lacquer, brushed steel and stitched leather, with one bright blue.
+
+<img src="docs/icons/front-desk.webp" width="760" alt="61 small things for a desk in black, steel and blue">
+
+**Stained Glass**: panes of colored glass held by lead, with the light behind them.
+
+<img src="docs/icons/stained-glass.webp" width="760" alt="61 icons, colored glass in lead">
+
+**Big and Clear**: three large shapes at most, strong color and a thick edge, for eyes that want it easy.
+
+<img src="docs/icons/big-and-clear.webp" width="760" alt="61 icons, large plain shapes with a thick edge">
+
+**Woodblock**: flat inks that fade by hand under a fine dark line.
+
+<img src="docs/icons/woodblock.webp" width="760" alt="61 icons, printed from wooden blocks">
+
+**Gold and Black Twenties**: black lacquer and gold rays, as the 1920s loved them.
+
+<img src="docs/icons/gold-and-black.webp" width="760" alt="61 icons, black lacquer with gold rims and rays">
+
+**Soft Glow**: small painted things with round edges, warm light shining through where they are thin.
+
+<img src="docs/icons/soft-glow.webp" width="760" alt="61 small painted things with round, glowing edges">
+
+**Blue Studio**: glossy white and blue things, with a little black and one bright accent.
+
+<img src="docs/icons/blue-studio.webp" width="760" alt="61 glossy white and blue things">
+
+**Fruit Stand**: everything is something to eat, and still looks like its app: fruit, bread, cheese and chocolate.
+
+<img src="docs/icons/fruit-stand.webp" width="760" alt="61 things made of fruit, bread, cheese and chocolate">
+
+**Line and One Blue**: a heavy round line, and in every icon one part filled with blue.
+
+<img src="docs/icons/line-and-one-blue.webp" width="760" alt="61 thick line icons, each with one blue part">
+
+**Color Cards**: one very thick line on a loud card, sometimes too big for it.
+
+<img src="docs/icons/color-cards.webp" width="760" alt="61 icons of a thick line on cards in loud colors">
+
+**Lit Tiles**: deep colored tiles under one lamp, each sign glowing on its own.
+
+<img src="docs/icons/lit-tiles.webp" width="760" alt="61 raised signs that glow on deep colored tiles">
+
+**Adventure Bag**: treasures from a long journey, with a thick black line and a little crooked.
+
+<img src="docs/icons/adventure-bag.webp" width="760" alt="61 chunky treasures with a thick black outline">
+
+**Colored Shadow**: soft shapes in layers, and each one throws a shadow in its own color.
+
+<img src="docs/icons/colored-shadow.webp" width="760" alt="61 soft layered icons with colored shadows">
+
+**Night Tiles**: white signs that float above dark, slanted tiles and leave their light on them.
+
+<img src="docs/icons/night-tiles.webp" width="760" alt="61 white signs floating above dark slanted tiles">
+
+**Pastel Corner**: small boxes in cream, mint and rose, all seen from the same corner.
+
+<img src="docs/icons/pastel-corner.webp" width="760" alt="61 small pastel things seen from one corner">
+
+**Blocks and Thread**: two or three flat blocks, and one fine thread laid beside them.
+
+<img src="docs/icons/blocks-and-thread.webp" width="760" alt="61 icons of flat blocks and one fine line">
+
+**One Ribbon**: every app is one broad band that turns and folds over itself.
+
+<img src="docs/icons/one-ribbon.webp" width="760" alt="61 icons, each one folded ribbon">
+
+**Chubby**: one fat, soft shape in one cheerful color. The signs are holes.
+
+<img src="docs/icons/chubby.webp" width="760" alt="61 fat soft icons, each in one color">
+
+**Gray and Black**: gray is the thing, black is the part that does something.
+
+<img src="docs/icons/gray-and-black.webp" width="760" alt="61 solid icons in gray and black">
+
+**Small Planets**: every app is something from space, and something always circles or shines.
+
+<img src="docs/icons/small-planets.webp" width="760" alt="61 things from space in black and gray">
+
+**One Dot of Black**: calm, pale gray shapes with one small black thing, where you look first.
+
+<img src="docs/icons/one-dot-of-black.webp" width="760" alt="61 pale gray icons with one black detail each">
+
+**Little Movers**: every app is a small person who does it.
+
+<img src="docs/icons/little-movers.webp" width="760" alt="61 small line people in motion">
+
+**Street Party**: drums, horns, bunting and paper bits. Something is always playing or flying.
+
+<img src="docs/icons/street-party.webp" width="760" alt="61 festive icons with drums, bunting and paper bits">
+
+**Line with a Lamp**: fine, airy lines, and a few of the icons have the light on.
+
+<img src="docs/icons/line-with-a-lamp.webp" width="760" alt="61 fine line icons, some of them lit in violet">
+
+**Broken Line**: one line that opens once or twice, and your eye closes it.
+
+<img src="docs/icons/broken-line.webp" width="760" alt="61 line icons with small gaps">
+
+**A Folder for Each**: the same pale blue folder for every app, with its sign cut into the corner.
+
+<img src="docs/icons/folder-for-each.webp" width="760" alt="61 pale blue folders, each with its own sign">
+
+**Little Stones**: every app laid from small stones, with pale mortar in between.
+
+<img src="docs/icons/little-stones.webp" width="760" alt="61 icons laid as small stone mosaics">
+
+**Sewn On**: embroidered patches with a thick rim, as on a favorite jacket.
+
+<img src="docs/icons/sewn-on.webp" width="760" alt="61 embroidered patches with thick rims">
+
+**Blue Brushwork**: white glazed things, painted with a few quick strokes of blue.
+
+<img src="docs/icons/blue-brushwork.webp" width="760" alt="61 white glazed icons with blue brush strokes">
+
+**Loud Dots**: thick ink, loud colors and printed dots, as in an old comic.
+
+<img src="docs/icons/loud-dots.webp" width="760" alt="61 comic icons with thick ink and printed dots">
+
+**Washed Ashore**: driftwood, rope, shells and old enamel, found after high tide.
+
+<img src="docs/icons/washed-ashore.webp" width="760" alt="61 icons of driftwood, rope, shells and enamel">
+
+**Leather and Brass**: out of an old study: leather, brass, dark wood and red sealing wax.
+
+<img src="docs/icons/leather-and-brass.webp" width="760" alt="61 icons of leather, brass, dark wood and paper">
+
+**Rolled Paper**: strips of colored paper, rolled up and stood on edge, seen from above.
+
+<img src="docs/icons/rolled-paper.webp" width="760" alt="61 icons made of rolled paper strips">
+
+**Iced Cookies**: baked, iced and decorated with sugar pearls. Please do not eat the phone.
+
+<img src="docs/icons/iced-cookies.webp" width="760" alt="61 iced cookies in the shape of apps">
+
+**Mid-Century**: things of the fifties in mustard, teal and rust, with sprayed grain.
+
+<img src="docs/icons/mid-century.webp" width="760" alt="61 icons of the fifties in muted colors">
+
+**Snowed In**: wood, wool and brass, and fresh snow on everything that looks up.
+
+<img src="docs/icons/snowed-in.webp" width="760" alt="61 icons of wood and wool under snow">
+
+**Burin and Ink**: engraved in fine lines that swell in the shade, in blue-black and red.
+
+<img src="docs/icons/burin-and-ink.webp" width="760" alt="61 engraved icons in blue-black and red">
+
+**Five Chalks**: white, yellow, pink, blue and green chalk on a rough board. Blow off the dust.
+
+<img src="docs/icons/five-chalks.webp" width="760" alt="61 icons drawn with five colored chalks">
+
+**Foil Balloons**: blown up from shiny foil, with a flat seam and small creases all around.
+
+<img src="docs/icons/foil-balloons.webp" width="760" alt="61 icons blown up like foil balloons">
+
+**Pressed Flowers**: laid from dried leaves, petals, seeds and twigs, as on a page of an old plant book.
+
+<img src="docs/icons/pressed-flowers.webp" width="760" alt="61 icons laid from pressed leaves and flowers">
+
+**Cogs and Springs**: every app is a small machine of brass and steel, and most of them would really run.
+
+<img src="docs/icons/cogs-and-springs.webp" width="760" alt="61 icons built as small machines of brass and steel">
+
+**Inlaid Wood**: every app is a small wooden thing, sawn, fitted and polished from many kinds of wood.
+
+<img src="docs/icons/inlaid-wood.webp" width="760" alt="61 icons inlaid from light and dark woods">
+
+**Poured Sweets**: every app is a sweet of jelly, licorice, chocolate or sugar, and the light shines right through.
+
+<img src="docs/icons/poured-sweets.webp" width="760" alt="61 icons as sweets of jelly, licorice and chocolate">
+
+**Tin Toys**: every app is an old toy of printed tin, with bent tabs, rivets and a little paint worn off.
+
+<img src="docs/icons/tin-toys.webp" width="760" alt="61 icons as old toys of printed tin">
+
+**Felt**: every app is sewn of thick wool felt, stuffed, stitched round the edge and closed with a button.
+
+<img src="docs/icons/felt.webp" width="760" alt="61 icons sewn of thick wool felt">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 
@@ -500,6 +678,16 @@ The upper quarter of the screen belongs to the time. Keep it calm: one color or 
 ### Retro games, holidays and places
 
 Games here are made up: own characters, own levels, no names or logos of real ones. Holidays are drawn the way the people who keep them do, so if something is wrong, please open an issue.
+
+## About the icons
+
+The icons here are original drawings for use on a person's own home screen. They change how an icon looks there and nothing in the app itself. Anyone can switch back to the original icons at any time.
+
+They are not logos. They are not made, approved or sponsored by the makers of any app, and this project has no connection with those makers. Names and trademarks belong to their owners and are used only to say which app a drawing is for.
+
+Rights holders can write to support@getprisms.com. We will review the drawing and remove it where that is right.
+
+Contributions: only your own original drawings. No logos, letter marks, mascots, or altered versions of them.
 
 ## License
 

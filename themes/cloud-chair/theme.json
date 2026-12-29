@@ -1,0 +1,70 @@
+{
+  "id": "cloud-chair",
+  "name": "Cloud Chair",
+  "kind": "room",
+  "about": "Sit down. The rest can wait.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "cloud-chair",
+  "icons": "chubby",
+  "shape": "Circle",
+  "font": "Nunito",
+  "corner": 38,
+  "day": {
+    "ink": "#43291C",
+    "panel": "#FAF1E6",
+    "accent": "#B0431C",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#43291C",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 114,
+      "inset": 21
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 21
+    }
+  },
+  "night": {
+    "ink": "#FBEDE0",
+    "panel": "#3A2820",
+    "accent": "#FFA477",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#FBEDE0",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 114,
+      "inset": 21
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 21
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "islands",
+  "name": "Islands",
+  "kind": "scene",
+  "about": "No ferry before Monday. What a pity.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "islands",
+  "icons": "filled-outline",
+  "shape": "Smooth",
+  "font": "Nunito",
+  "corner": 28,
+  "day": {
+    "ink": "#0E3A48",
+    "panel": "#EFFBFA",
+    "accent": "#0B6E86",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#0E3A48",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 20
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 20
+    }
+  },
+  "night": {
+    "ink": "#E4F8FA",
+    "panel": "#10293E",
+    "accent": "#7FDCE8",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#E4F8FA",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 84,
+      "inset": 20
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 20
+    }
+  }
+}

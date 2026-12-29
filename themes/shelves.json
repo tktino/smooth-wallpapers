@@ -7,7 +7,23 @@
    "cobalt-room",
    "lilac-squiggle",
    "quiet-arches",
-   "olive-linen"
+   "olive-linen",
+   "hilltop-watch",
+   "reed-lake",
+   "islands",
+   "golden-fan",
+   "rooftop-leap",
+   "jean-jacket",
+   "quiet-firs",
+   "icing",
+   "first-lesson",
+   "let-go",
+   "plant-press",
+   "behind-the-dial",
+   "inlaid-sky",
+   "spilled-sweets",
+   "tin-fairground",
+   "felt-garden"
   ]
  },
  {
@@ -16,7 +32,26 @@
   "about": "One strong color",
   "themes": [
    "lilac-squiggle",
-   "cobalt-room"
+   "cobalt-room",
+   "sunset-steps",
+   "oxblood",
+   "ombre-drape",
+   "wave",
+   "leaded-hills",
+   "seventies-swirl",
+   "glass-block",
+   "orbit",
+   "rooftop-leap",
+   "jean-jacket",
+   "pebble-fish",
+   "curled-garden",
+   "icing",
+   "kidney-table",
+   "first-lesson",
+   "let-go",
+   "spilled-sweets",
+   "tin-fairground",
+   "felt-garden"
   ]
  },
  {
@@ -25,7 +60,66 @@
   "about": "Stone, linen and soft light",
   "themes": [
    "quiet-arches",
-   "olive-linen"
+   "olive-linen",
+   "reed-lake",
+   "ridge",
+   "cloud-chair",
+   "one-sun",
+   "paper-moon",
+   "dunes",
+   "low-tide",
+   "blue-cup",
+   "old-spines",
+   "quiet-firs",
+   "uncharted-island",
+   "let-go",
+   "plant-press"
+  ]
+ },
+ {
+  "id": "outside",
+  "name": "Out of the door",
+  "about": "Hills, streets, lakes and dunes",
+  "themes": [
+   "quiet-firs",
+   "uncharted-island",
+   "low-tide",
+   "rooftop-leap",
+   "islands",
+   "canyon",
+   "dunes",
+   "hilltop-watch",
+   "pastel-street",
+   "reed-lake",
+   "ridge",
+   "satin-dusk",
+   "leaded-hills",
+   "moon-over-dunes",
+   "glass-street",
+   "wave",
+   "orbit",
+   "let-go",
+   "inlaid-sky",
+   "tin-fairground",
+   "felt-garden"
+  ]
+ },
+ {
+  "id": "near",
+  "name": "From close up",
+  "about": "One thing, and you can almost touch it",
+  "themes": [
+   "jean-jacket",
+   "pebble-fish",
+   "blue-cup",
+   "old-spines",
+   "icing",
+   "curled-garden",
+   "kidney-table",
+   "first-lesson",
+   "plant-press",
+   "behind-the-dial",
+   "spilled-sweets"
   ]
  },
  {

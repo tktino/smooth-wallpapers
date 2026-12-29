@@ -26,6 +26,12 @@ def film(a, white=1.0):
     return np.clip(out + (top - top * k) * 0.22, 0, 1) * white
 
 
+def grain(a, much=0.007, seed=1):
+    """Fine grain over the finished picture, so that wide soft shades do not break into rings when the file is made small."""
+    r = np.random.default_rng(seed).normal(0, much, a.shape[:2]).astype(F)
+    return np.clip(np.clip(a, 0, 1) ** (1 / 2.2) + r[..., None], 0, 1) ** 2.2
+
+
 def mix(a, b, t):
     t = np.clip(t, 0, 1)
     return a + (b - a) * (t[..., None] if np.ndim(t) and np.ndim(t) < max(np.ndim(a), np.ndim(b)) or np.ndim(a) == 1 and np.ndim(t) else t)
@@ -255,9 +261,9 @@ def finish(job):
         save_depth(depth, here / f"depth-{name}.webp")
 
 
-def scene(file, about, paint, peak, over=1.5, jobs=4, quality=88):
+def scene(file, about, paint, peak, over=1.5, jobs=4, quality=88, lights=(0, 1, 2, 3)):
     """paint(name, light, over) gives the picture in linear light, what of it stands before the clock, and how near things
-    are, 0 to 1. peak: where the top of the subject is, for tall and wide. "quick <folder> [tall|wide] [0-3]" only looks."""
+    are, 0 to 1. lights: day is 1 and night is 3, two are enough. peak: where the top of the subject is, for tall and wide. "quick <folder> [tall|wide] [0-3]" only looks."""
     import json, pathlib, sys
     from concurrent.futures import ProcessPoolExecutor
     here = pathlib.Path(file).parent
@@ -268,10 +274,10 @@ def scene(file, about, paint, peak, over=1.5, jobs=4, quality=88):
             show(paint(name, i, 1.0)[0]).save(out / f"{here.name}-{name}-{i}.png")
         return
     o = {"id": here.name, "kind": "scene", "category": "made-by-hand", "added": "2026-12-27", **about}
-    o["lights"] = [{"at": i, "tall": f"tall-{i}.webp", "wide": f"wide-{i}.webp", "frontTall": f"front-tall-{i}.webp", "frontWide": f"front-wide-{i}.webp"} for i in range(4)]
+    o["lights"] = [{"at": i, "tall": f"tall-{i}.webp", "wide": f"wide-{i}.webp", "frontTall": f"front-tall-{i}.webp", "frontWide": f"front-wide-{i}.webp"} for i in lights]
     o.update({"peak": {k: [0.5, round(v, 4)] for k, v in peak.items()}, "depthTall": "depth-tall.webp", "depthWide": "depth-wide.webp", "by": "Smooth Launcher", "license": "LicenseRef-Smooth-Wallpapers"})
     with ProcessPoolExecutor(jobs) as pool:                       # each needs about a gigabyte
-        list(pool.map(finish, [(here, paint, n, i, peak[n], over, quality) for n in ("tall", "wide") for i in range(4)]))
+        list(pool.map(finish, [(here, paint, n, i, peak[n], over, quality) for n in ("tall", "wide") for i in lights]))
     first = ("id", "name", "kind", "category", "order", "about", "added", "tags")
     (here / "wallpaper.json").write_text(json.dumps({k: o[k] for k in (*first, *(k for k in o if k not in first)) if k in o}, indent=2) + "\n")
     print(here.name, o["peak"])

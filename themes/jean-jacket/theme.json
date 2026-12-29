@@ -1,0 +1,70 @@
+{
+  "id": "jean-jacket",
+  "name": "Jean Jacket",
+  "kind": "scene",
+  "about": "Every patch has a story. Ask.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "jean-jacket",
+  "icons": "sewn-on",
+  "shape": "Soft",
+  "font": "Nunito",
+  "corner": 18,
+  "day": {
+    "ink": "#1B2A54",
+    "panel": "#F6EEDC",
+    "accent": "#B0302A",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#1B2A54",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 54,
+      "inset": 23
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 23
+    }
+  },
+  "night": {
+    "ink": "#F8EFD9",
+    "panel": "#141C3A",
+    "accent": "#FFC24A",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F8EFD9",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 54,
+      "inset": 23
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 23
+    }
+  }
+}

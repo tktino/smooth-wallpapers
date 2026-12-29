@@ -1,4 +1,4 @@
-"""Orbit: every app is a thing of space, or moves like one. Solid black leads, short gray strokes follow: something always circles, flies or shines. At night white leads."""
+"""Small Planets: every app is a thing of space, or moves like one. Solid black leads, short gray strokes follow: something always circles, flies or shines. At night white leads."""
 from grayblack import *
 
 
@@ -77,4 +77,4 @@ ORB.update(
     meetings=[k(rr(2, 20, 73, 70, 22)), k(LENS), x(disc(38.5, 45, 15)), k(VISOR(38.5, 45.5, .5), 0), x(buste(38.5, 69, .4)), o_("M30 9H47M62 11L68 6M15 11L9 6", 6)])
 ORB_TONES = TONES
 ROUND = {j: dict(r=r) for r, l in ((1.8, "passwords notes car podcasts school tickets"), (2.1, "flashlight books calm sports")) for j in l.split()}      # these have corners that need to be a little rounder
-STYLE = dict(name="Orbit", halo=.95, has=tuple(ORB), draw=lambda job, px, dark: inked(ORB[job], ORB_TONES[bool(dark)], px, **ROUND.get(job, {})))
+STYLE = dict(name="Small Planets", halo=.95, has=tuple(ORB), draw=lambda job, px, dark: inked(ORB[job], ORB_TONES[bool(dark)], px, **ROUND.get(job, {})))

@@ -5,7 +5,7 @@
   python3 tools/themes.py --check          change nothing, fail when something is wrong
   python3 tools/themes.py --from <folder>  take the previews from there first: <theme>-day and <theme>-night, .png or .webp, 1080 by 2340
 
-A preview is a picture of the real home of the launcher, which its own test writes. Nothing here draws one. themes/previews.json
+A preview is a picture of the real home of the launcher, which its own test writes, or one drawn by tools/preview.py at the same places. themes/previews.json
 remembers what each theme looked like then: once a color, a picture or an icon of it is another one, the check asks for a new preview.
 """
 import hashlib, json, pathlib, re, sys
@@ -82,11 +82,11 @@ def check(folder):
         return wrong
     need(o["id"] == folder.name and re.fullmatch(r"[a-z0-9][a-z0-9-]{0,39}", o["id"]), "id is the name of its folder")
     kind = o.get("kind", "craft")
-    need(kind in ("craft", "room"), "kind is craft or room")
+    need(kind in ("craft", "room", "scene"), "kind is craft, room or scene")
     need(0 < len(o["name"]) <= 24 and 0 < len(o["about"]) <= 120, "name or about is too long or missing")
     told = {"place", "craft", "story", "sources"}
-    if kind == "room":
-        need(not told & o.keys(), "a room is invented: it has no place, craft, story or sources")
+    if kind in ("room", "scene"):
+        need(not told & o.keys(), "a room or a scene is invented: it has no place, craft, story or sources")
     elif need(told <= o.keys(), f"missing {sorted(told - o.keys())}"):
         need(0 < len(o["place"]) <= 40 and 0 < len(o["craft"]) <= 60, "place or craft is too long or missing")
         need(len(o["story"]) == 3 and all(0 < len(s) <= 240 for s in o["story"]), "a story is three sentences or short lines, 240 letters each at most")
@@ -222,11 +222,26 @@ def shelves(l, need):
     return out
 
 
+def clock(folder):
+    """Can the clock be read where it stands? See behind() in preview.py."""
+    from preview import behind, feet
+    o = json.loads((folder / "theme.json").read_text()); wrong = []
+    if "peak" not in json.loads((ROOT / "wallpapers" / o["wallpaper"] / "wallpaper.json").read_text()):
+        return [f"{folder.name}: its wallpaper has no peak, so nothing can say what is behind the clock"]
+    for part in ("day", "night"):
+        c, d, e = behind(o, part)
+        if c < 4.5: wrong.append(f"{folder.name}: {part}: white is only {c:.1f} to 1 behind the clock, 4.5 is needed")
+        if e > 5: wrong.append(f"{folder.name}: {part}: {e:.1f} % hard edges behind the clock, 5 is the most")
+        if min(feet(o, part)) > .9: wrong.append(f"{folder.name}: {part}: a straight edge cuts the feet off all four digits; let the clock stand higher (a smaller peak) or lower what stands in front")
+    return wrong
+
+
 def main():
     only = "--check" in sys.argv
     folders = sorted(p.parent for p in ROOT.glob("themes/*/theme.json"))
     with ProcessPoolExecutor(4) as pool:
         wrong = [w for l in pool.map(check, folders) for w in l]
+        wrong += [w for l in pool.map(clock, folders) for w in l]
     if not wrong and "--from" in sys.argv:
         wrong += take(folders, pathlib.Path(sys.argv[sys.argv.index("--from") + 1]))
     if not wrong:                                                 # one that is not ready may still wait for its previews

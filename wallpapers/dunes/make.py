@@ -32,3 +32,5 @@ lights = [
     {"sky": [(0, "#3A3470"), (0.4, "#94487E"), (0.75, "#EE7A58"), (1, "#FFC070")], "from": -66, "high": 11, "light": "#FF9A58", "power": 1.35, "shade": "#6A4A80", "spot": (0.16, 0.86, 0.045, "#FFC070", 1.0), "clouds": (0.05, "#F58A70"), "haze": 0.9},
     {"sky": [(0, "#0A1130"), (0.6, "#1A2A5A"), (1, "#3C4A82")], "from": 50, "high": 30, "light": "#B8C8FF", "power": 0.55, "shade": "#2A3262", "spot": (0.80, 0.30, 0.035, "#DCE4FF", 0.35), "stars": 1500, "haze": 0.8}]
 peak(__file__, land(__file__, height, paint, lights, 0.95, {"tall": (0.5, 0.285), "wide": (0.31, 0.28)}, {"tall": 0.45, "wide": 0.50}, (Z0, 13.0)))
+import subprocess
+subprocess.run([sys.executable, str(pathlib.Path(__file__).resolve().parents[2] / "tools/deepen.py"), pathlib.Path(__file__).resolve().parent.name], check=True)                 # the sky behind the clock

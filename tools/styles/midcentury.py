@@ -1,4 +1,4 @@
-"""Mid-Century: things of the nineteen fifties in swinging, kidney and boomerang shapes, printed in five muted colors with sprayed grain; the thin ink line lies a little beside its color.
+"""The way of Mid-Century; the icons themselves now come from fifties.py, which draws with what is here. Things of the nineteen fifties in swinging, kidney and boomerang shapes, printed in five muted colors with sprayed grain; the thin ink line lies a little beside its color.
   P(shape, color, way, much)  a printed area with grain that thickens toward `way` (degrees, 90 is down); its line is laid beside it
   N(shape, color, way, much)  the same without a line
   K(line, color, width)       a line of its own

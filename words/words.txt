@@ -105,6 +105,7 @@ Amber Glass	Bernsteinglas
 Amber glass stacked on a brass foot, with a light inside.	Bernsteinfarbenes Glas, gestapelt auf einem Fuß aus Messing, mit einem Licht darin.
 Onyx Glow	Leuchtender Onyx
 A disc of honey onyx, lit from behind.	Eine Scheibe aus honigfarbenem Onyx, von hinten beleuchtet.
+A black desk with a line of blue light under its steel edge.	Ein schwarzer Schreibtisch mit einer Linie aus blauem Licht unter der Stahlkante.
 Cloud Chair	Wolkensessel
 A large soft chair, with a round orange cushion.	Ein großer, weicher Sessel mit einem runden orangefarbenen Kissen.
 Burl and Black	Wurzelholz und Schwarz
@@ -652,30 +653,226 @@ A velvet seat that thinks it is a pearl.	Ein Samtsitz, der sich für eine Perle 
 A mirror that melted, and liked it.	Ein Spiegel, der geschmolzen ist und es mochte.
 A sunset, kept in cubes.	Ein Sonnenuntergang, in Würfeln aufbewahrt.
 Heavy curtains, low light, first row.	Schwere Vorhänge, gedämpftes Licht, erste Reihe.
+Wood with a wild grain, and black that keeps it in line.	Holz mit wilder Maserung, und Schwarz, das es in der Reihe hält.
+Red over red, polished until it answers.	Rot auf Rot, poliert, bis es antwortet.
+A curtain that starts as air and ends as ink.	Ein Vorhang, der als Luft beginnt und als Tinte endet.
+Walls the color of late afternoon, and a way up.	Wände in der Farbe des späten Nachmittags, und ein Weg nach oben.
 Filled Outline	Gefüllte Kontur
 Bright things with a thick dark line, like in a comic.	Bunte Dinge mit dicker, dunkler Linie, wie im Comic.
 Sticker	Aufkleber
 Cut out with a white border, a little crooked, and many of them smile.	Mit weißem Rand ausgeschnitten, ein wenig schief, und viele lächeln.
 Gradient	Farbverlauf
 Two or three large soft shapes that shine through each other.	Zwei oder drei große weiche Formen, die durcheinander hindurchscheinen.
-Drawn dot by dot, 24 by 24, with light from above.	Punkt für Punkt gezeichnet, 24 mal 24, mit Licht von oben.
 Flat	Flach
 Frosted Glass	Milchglas
-Colored Outline	Farbige Kontur
 Bent tubes of light on dark glass, each in two or three colors.	Gebogene Leuchtröhren auf dunklem Glas, jede Figur in zwei oder drei Farben.
 Cut from plain color and folded once down the middle.	Aus reiner Farbe geschnitten und einmal in der Mitte gefaltet.
 A frosted pane in the shape of the app, with something bright behind it.	Eine Scheibe aus Milchglas in der Form der App, dahinter etwas Leuchtendes.
-Thick lines in two colors: what a thing is, and what it does.	Dicke Linien in zwei Farben: was etwas ist, und was es tut.
-Building Blocks	Bauklötze
-Circles, squares and triangles in five colors, put together into things.	Kreise, Quadrate und Dreiecke in fünf Farben, zu Dingen zusammengesetzt.
+Moon over Dunes	Mond über den Dünen
+A warm light in a ball of glass, floating over violet dunes.	Ein warmes Licht in einer Kugel aus Glas, die über violetten Dünen schwebt.
+Glass Street	Glasstraße
+Glass houses by the water, and somebody is home.	Häuser aus Glas am Wasser, und jemand ist zu Hause.
+Drawn dot by dot, 24 by 24, with light from above.	Punkt für Punkt gezeichnet, 24 mal 24, mit Licht von oben.
 Two Inks	Zwei Farben
 Red and blue from a small press, with dots for the shade and one ink a little out of place.	Rot und Blau aus einer kleinen Druckpresse, Punkte als Schatten, und eine Farbe sitzt ein wenig daneben.
-Linocut	Linolschnitt
-One dark red ink, and light where the knife took the block away. At night the other way round.	Eine dunkelrote Farbe, und Licht, wo das Messer etwas weggenommen hat. Nachts umgekehrt.
+Building Blocks	Bauklötze
+Circles, squares and triangles in five colors, put together into things.	Kreise, Quadrate und Dreiecke in fünf Farben, zu Dingen zusammengesetzt.
 On Foot	Zu Fuß
 Every app has legs and somewhere to be.	Jede App hat Beine und noch etwas vor.
-Folded	Gefaltet
-Cream and oak paper, folded into things. At night a light burns inside.	Papier in Creme und Eiche, zu Dingen gefaltet. Nachts brennt innen ein Licht.
+Colored Outline	Farbige Kontur
+Thick lines in two colors: what a thing is, and what it does.	Dicke Linien in zwei Farben: was etwas ist, und was es tut.
+Linocut	Linolschnitt
+One dark red ink, and light where the knife took the block away. At night the other way round.	Eine dunkelrote Farbe, und Licht, wo das Messer etwas weggenommen hat. Nachts umgekehrt.
+Front Desk	Am Empfang
+Black lacquer, brushed steel and stitched leather, with one bright blue.	Schwarzer Lack, gebürsteter Stahl und genähtes Leder, dazu ein leuchtendes Blau.
+Lamp in the Wave	Lampe in der Welle
+A round lamp rests in a curl of thick glass, and its light runs along the wave.	Eine runde Lampe ruht in einer Welle aus dickem Glas, und ihr Licht läuft daran entlang.
+Stained Glass	Buntglas
+Panes of colored glass held by lead, with the light behind them.	Bunte Glasscheiben, in Blei gefasst, mit Licht dahinter.
+Big and Clear	Groß und klar
+Three large shapes at most, strong color and a thick edge. Easy to see.	Höchstens drei große Formen, kräftige Farbe und ein dicker Rand. Leicht zu erkennen.
+Woodblock	Holzdruck
+Flat inks that fade by hand under a fine dark line.	Flache Farben, von Hand verwischt, unter einer feinen dunklen Linie.
+Gold and Black Twenties	Zwanziger in Gold und Schwarz
+Black lacquer and gold rays, as the 1920s loved them.	Schwarzer Lack und goldene Strahlen, wie die 1920er sie liebten.
+Leaded Hills	Hügel aus Glas
+Hills and a lake in stained glass. By night the moon stands behind it.	Hügel und ein See aus Buntglas. Nachts steht der Mond dahinter.
+One Sun	Eine Sonne
+One yellow ball on black lacquer. Easy to see, easy to rest on.	Eine gelbe Kugel auf schwarzem Lack. Leicht zu sehen, ruhig für die Augen.
+Reed Lake	See im Schilf
+An evening by the water, printed from wooden blocks.	Ein Abend am Wasser, von Holzstöcken gedruckt.
+Golden Fan	Goldener Fächer
+Gold rays laid into lacquer. Green by day, black by night.	Goldene Strahlen in Lack gelegt. Tags Grün, nachts Schwarz.
+Soft Glow	Sanftes Leuchten
+Small painted things with round edges, warm light shining through where they are thin.	Kleine bemalte Dinge mit runden Kanten, durch die warmes Licht scheint, wo sie dünn sind.
+Blue Studio	Blaues Studio
+Glossy white and blue things, with a little black and one bright accent.	Glänzende Dinge in Weiß und Blau, mit etwas Schwarz und einem kräftigen Farbtupfer.
+Fruit Stand	Obststand
+Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.	Alles ist etwas zu essen: Obst, Brot, Käse und Schokolade, in der Form der App.
+Line and One Blue	Linie und ein Blau
+A heavy round line, and in every icon one part filled with blue.	Eine kräftige runde Linie, und in jedem Symbol ist ein Teil blau gefüllt.
+Color Cards	Farbkarten
+One very thick line on a loud card, sometimes too big for it.	Eine sehr dicke Linie auf einer knalligen Karte, manchmal zu groß für sie.
+Lit Tiles	Beleuchtete Kacheln
+Deep colored tiles under one lamp, each sign glowing on its own.	Tief gefärbte Kacheln unter einer Lampe, auf jeder leuchtet ihr Zeichen.
+Adventure Bag	Abenteuertasche
+Treasures from a long journey, with a thick black line and a little crooked.	Schätze von einer langen Reise, mit dicker schwarzer Linie und ein wenig schief.
+Colored Shadow	Farbige Schatten
+Soft shapes in layers, and each one throws a shadow in its own color.	Weiche Formen in Schichten, und jede wirft einen Schatten in ihrer eigenen Farbe.
+Night Tiles	Nachtkacheln
+White signs that float above dark, slanted tiles and leave their light on them.	Weiße Zeichen schweben über dunklen, schrägen Kacheln und lassen ihr Licht darauf.
+Pastel Corner	Pastellecke
+Small boxes in cream, mint and rose, all seen from the same corner.	Kleine Kästen in Creme, Mint und Rosa, alle von derselben Ecke gesehen.
+Blocks and Thread	Klötze und Faden
+Two or three flat blocks, and one fine thread laid beside them.	Zwei oder drei flache Klötze, und daneben ein feiner Faden.
+One Ribbon	Ein Band
+Every app is one broad band that turns and folds over itself.	Jede App ist ein breites Band, das sich wendet und über sich selbst faltet.
+Chubby	Pummelig
+One fat, soft shape in one cheerful color. The signs are holes.	Eine dicke, weiche Form in einer fröhlichen Farbe. Die Zeichen sind Löcher.
+Gray and Black	Grau und Schwarz
+Gray is the thing, black is the part that does something.	Grau ist das Ding, Schwarz ist der Teil, der etwas tut.
+Small Planets	Kleine Planeten
+Every app is something from space, and something always circles or shines.	Jede App ist etwas aus dem Weltraum, und immer kreist oder leuchtet etwas.
+One Dot of Black	Ein schwarzer Punkt
+Calm, pale gray shapes with one small black thing, where you look first.	Ruhige, hellgraue Formen mit einem kleinen schwarzen Ding, auf das man zuerst schaut.
+Little Movers	Kleine Macher
+Every app is a small person who does it.	Jede App ist ein kleiner Mensch, der es tut.
+Street Party	Straßenfest
+Drums, horns, bunting and paper bits. Something is always playing or flying.	Trommeln, Hörner, Wimpel und Papierschnipsel. Immer spielt oder fliegt etwas.
+Line with a Lamp	Linie mit Lampe
+Fine, airy lines, and a few of the icons have the light on.	Feine, luftige Linien, und bei einigen Symbolen brennt Licht.
+Broken Line	Offene Linie
+One line that opens once or twice, and your eye closes it.	Eine Linie, die sich ein- oder zweimal öffnet, und dein Auge schließt sie.
+A Folder for Each	Jedem seine Mappe
+The same pale blue folder for every app, with its sign cut into the corner.	Dieselbe hellblaue Mappe für jede App, mit ihrem Zeichen in der Ecke.
+Hilltop Watch	Wacht auf dem Hügel
+A watchtower and a small house on green hills, painted with a thick dark line.	Ein Wachturm und ein kleines Haus auf grünen Hügeln, mit dicker dunkler Linie gemalt.
+Satin Dusk	Satin am Abend
+Sheets of satin paper before a low sun, each with a soft shadow of its own color.	Bögen aus Satinpapier vor einer tiefen Sonne, jeder mit einem weichen Schatten in seiner Farbe.
+Pastel Street	Pastellstraße
+A street corner on a stone quay, with small houses, awnings and plants, and still water.	Eine Straßenecke an einem steinernen Kai, mit kleinen Häusern, Markisen, Pflanzen und stillem Wasser.
+Painted wooden blocks stand like a small town, with one thread laid and sewn around them.	Bemalte Holzklötze stehen wie eine kleine Stadt, und ein Faden läuft und näht sich um sie herum.
+Out of the door	Vor der Tür
+Hills, streets, lakes and dunes	Hügel, Straßen, Seen und Dünen
+From up here you can see tomorrow coming.	Von hier oben sieht man den Morgen kommen.
+Four shops, one bench, and time for a cake.	Vier Läden, eine Bank und Zeit für ein Stück Kuchen.
+The hills put on something nice for the evening.	Die Hügel haben sich für den Abend schön gemacht.
+Somebody is always awake here.	Hier ist immer jemand wach.
+The whole evening, cut out of paper.	Der ganze Abend, aus Papier geschnitten.
+Cold air, clear head, nobody else up here.	Kalte Luft, klarer Kopf und sonst niemand hier oben.
+One boat, and the evening has no hurry.	Ein Boot, und der Abend hat es nicht eilig.
+A window that has its own weather.	Ein Fenster mit eigenem Wetter.
+Sit down. The rest can wait.	Setz dich. Der Rest kann warten.
+Everybody can look in, and nobody minds.	Jeder kann hineinsehen, und keinen stört es.
+The desert keeps the light on for you.	Die Wüste lässt das Licht für dich an.
+The evening sun, in many small windows.	Die Abendsonne, in vielen kleinen Fenstern.
+One orange juice, please, with everything.	Einen Orangensaft, bitte, mit allem.
+The river took its time. So can you.	Der Fluss hat sich Zeit gelassen. Du kannst das auch.
+No ferry before Monday. What a pity.	Keine Fähre vor Montag. Wie schade.
+The wind draws it new every night.	Der Wind zeichnet sie jede Nacht neu.
+One yellow thing, and nothing else.	Ein gelbes Ding, und sonst nichts.
+Doors open at eight. Wear something green.	Einlass ab acht. Zieh etwas Grünes an.
+The record is still warm.	Die Schallplatte ist noch warm.
+Sixteen sunrises a day, and all of them yours.	Sechzehn Sonnenaufgänge am Tag, und alle für dich.
+Folded paper, oak, and a light you can sleep beside.	Gefaltetes Papier, Eiche und ein Licht, neben dem man schlafen kann.
+Blown glass with a small fire inside.	Geblasenes Glas mit einem kleinen Feuer darin.
+Little Stones	Kleine Steine
+Every app laid from small stones, with pale mortar in between.	Jede App aus kleinen Steinen gelegt, mit hellem Mörtel dazwischen.
+Sewn On	Aufgenäht
+Embroidered patches with a thick rim, as on a favorite jacket.	Gestickte Aufnäher mit dickem Rand, wie auf der Lieblingsjacke.
+Blue Brushwork	Blauer Pinselstrich
+White glazed things, painted with a few quick strokes of blue.	Weiß glasierte Dinge, mit ein paar schnellen blauen Strichen bemalt.
+Loud Dots	Laute Punkte
+Thick ink, loud colors and printed dots, as in an old comic.	Dicke Tusche, laute Farben und gedruckte Punkte, wie in einem alten Comic.
+Washed Ashore	Angespült
+Driftwood, rope, shells and old enamel, found after high tide.	Treibholz, Seil, Muscheln und altes Email, nach der Flut gefunden.
+Leather and Brass	Leder und Messing
+Out of an old study: leather, brass, dark wood and red sealing wax.	Aus einem alten Arbeitszimmer: Leder, Messing, dunkles Holz und roter Siegellack.
+Pebble Fish	Kieselfisch
+One large fish of river pebbles, laid between still, plain stones.	Ein großer Fisch aus Flusskieseln, zwischen ruhige, schlichte Steine gelegt.
+Jean Jacket	Jeansjacke
+Dark denim from near: one seam, one pocket and a few embroidered patches.	Dunkler Jeansstoff von nah: eine Naht, eine Tasche und ein paar gestickte Aufnäher.
+Blue Cup	Blaue Tasse
+A white cup from near with three strokes of blue, in the shade of a blue room.	Eine weiße Tasse von nah mit drei blauen Strichen, im Schatten eines blauen Zimmers.
+Rooftop Leap	Sprung über die Dächer
+A cat leaps from roof to roof at dusk, in thick ink and printed dots.	Eine Katze springt in der Dämmerung von Dach zu Dach, in dicker Tusche und gedruckten Punkten.
+Low Tide	Ebbe
+Wet gray sand seen from above, a line of foam where the wave stopped, and one scallop shell.	Nasser grauer Sand von oben, eine Linie aus Schaum, wo die Welle endete, und eine Jakobsmuschel.
+Old Spines	Alte Buchrücken
+Worn books in wine-red leather side by side on a shelf, with raised bands and gilt ornaments.	Abgegriffene Bücher in weinrotem Leder nebeneinander im Regal, mit Bünden und Goldverzierung.
+He has been swimming here for years.	Er schwimmt hier schon seit Jahren.
+Every patch has a story. Ask.	Jeder Aufnäher hat eine Geschichte. Frag ruhig.
+The tea is ready, and the morning is blue.	Der Tee ist fertig, und der Morgen ist blau.
+Nobody saw it. It was a perfect jump.	Niemand hat es gesehen. Es war ein perfekter Sprung.
+The sea has gone out and left you something.	Das Meer ist fort und hat dir etwas dagelassen.
+One more chapter, then sleep.	Noch ein Kapitel, dann schlafen.
+From close up	Ganz nah
+One thing, and you can almost touch it	Ein Ding, und fast kann man es anfassen
+Rolled Paper	Gerolltes Papier
+Strips of colored paper, rolled up and stood on edge, seen from above.	Streifen aus buntem Papier, gerollt und hochkant gestellt, von oben gesehen.
+Iced Cookies	Verzierte Kekse
+Baked, iced and decorated with sugar pearls. Please do not eat the phone.	Gebacken, glasiert und mit Zuckerperlen verziert. Das Telefon bitte nicht essen.
+Mid-Century	Fünfzigerjahre
+Things of the fifties in mustard, teal and rust, with sprayed grain.	Dinge der Fünfziger in Senf, Petrol und Rost, mit gespritztem Korn.
+Snowed In	Eingeschneit
+Wood, wool and brass, and fresh snow on everything that looks up.	Holz, Wolle und Messing, und frischer Schnee auf allem, was nach oben schaut.
+Burin and Ink	Stichel und Tinte
+Engraved in fine lines that swell in the shade, in blue-black and red.	In feinen Linien gestochen, die im Schatten dicker werden, in Blauschwarz und Rot.
+Curled Garden	Garten aus Papier
+A garden of rolled paper on dark plum card, with a round flower below the clock.	Ein Garten aus gerolltem Papier auf dunkel pflaumenfarbenem Karton, mit einer runden Blüte unter der Uhr.
+Icing	Zuckerguss
+One cookie as large as the screen: dark chocolate icing, a piped flower and a few sugar pearls.	Ein Keks, so groß wie der Bildschirm: dunkler Schokoladenguss, eine gespritzte Blüte und ein paar Zuckerperlen.
+Kidney Table	Nierentisch
+A low table of the fifties with a lamp and one leaf, in muted colors and sprayed grain.	Ein niedriger Tisch der Fünfziger mit Lampe und einem Blatt, in gedämpften Farben und gespritztem Korn.
+Quiet Firs	Stille Tannen
+Firs under the first snow, a calm white slope, and one lit window far away.	Tannen im ersten Schnee, ein ruhiger weißer Hang und weit weg ein erleuchtetes Fenster.
+Uncharted Island	Unbekannte Insel
+An engraved sea chart of an island that is on no other map, a small ship, and much empty water.	Eine gestochene Seekarte einer Insel, die auf keiner anderen Karte steht, ein kleines Schiff und viel leeres Wasser.
+It grows without water.	Er wächst ganz ohne Wasser.
+Look, but do not nibble.	Nur gucken, nicht knabbern.
+The record is still playing in the next room.	Nebenan läuft noch die Schallplatte.
+Somebody left the light on for you.	Jemand hat das Licht für dich angelassen.
+X marks something. Nobody knows what.	Das X markiert etwas. Niemand weiß, was.
+Five Chalks	Fünf Kreiden
+White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.	Weiße, gelbe, rosa, blaue und grüne Kreide auf rauer Tafel. Einmal pusten, bitte.
+First Lesson	Erste Stunde
+A green board with the sun and its planets in five chalks, half of it wiped away.	Eine grüne Tafel mit der Sonne und ihren Planeten in fünf Kreiden, halb weggewischt.
+The bell rang, and nobody wanted to go.	Es hat geklingelt, und keiner wollte gehen.
+Foil Balloons	Folienballons
+Blown up from shiny foil, with a flat seam and small creases all around.	Aus glänzender Folie aufgeblasen, mit flacher Naht und kleinen Falten ringsum.
+Let Go	Losgelassen
+Three foil balloons drift up into a calm evening sky, over the lights of a small town.	Drei Folienballons steigen in einen ruhigen Abendhimmel, über den Lichtern einer kleinen Stadt.
+The best part of the party was after it.	Das Schönste an der Feier kam danach.
+Pressed Flowers	Gepresste Blumen
+Laid from dried leaves, petals, seeds and twigs, as on a page of an old plant book.	Aus getrockneten Blättern, Blüten, Samen und Zweigen gelegt, wie in einem alten Herbarium.
+Plant Press	Pflanzenpresse
+A large fern, a daisy and a cosmos, pressed flat on deep green card and held by strips of paper.	Ein großer gepresster Farn und zwei Blumen auf tiefgrünem Karton, mit Papierstreifen gehalten.
+Last summer, kept between two pages.	Der letzte Sommer, zwischen zwei Seiten bewahrt.
+Cogs and Springs	Räder und Federn
+Every app is a small machine of brass and steel, and most of them would really run.	Jede App ist eine kleine Maschine aus Messing und Stahl, und die meisten würden wirklich laufen.
+Behind the Dial	Hinter dem Zifferblatt
+The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow.	Das Werk einer großen alten Uhr: Messingräder, eine Unruh und blaue Schrauben, halb im Schatten.
+It has never been late. You have.	Sie ging nie nach. Du schon.
+Inlaid Wood	Holzintarsien
+Every app is a small wooden thing, sawn, fitted and polished from many kinds of wood.	Jede App ist ein kleines Ding aus vielen Hölzern, gesägt, eingepasst und poliert.
+Inlaid Sky	Himmel aus Holz
+Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.	Tags die Sonne, nachts der Mond über stillen Hügeln, gelegt aus Ahorn, Eiche, Olive und Maser.
+Somebody cut out the sun with a very small saw.	Jemand hat die Sonne mit einer sehr kleinen Säge ausgeschnitten.
+Poured Sweets	Gegossene Süßigkeiten
+Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shines right through.	Jede App ist etwas Süßes aus Gelee, Lakritz, Schokolade oder Zucker, und das Licht scheint hindurch.
+Spilled Sweets	Verschüttete Süßigkeiten
+A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.	Ein paar große Süßigkeiten auf blauem Zuckerpapier; das Licht fällt farbig durch das Gelee.
+Nobody saw anything. Least of all the bear.	Niemand hat etwas gesehen. Der Bär schon gar nicht.
+Tin Toys	Blechspielzeug
+Every app is an old toy of printed tin, with bent tabs, rivets and a little paint worn off.	Jede App ist ein altes Spielzeug aus bedrucktem Blech, mit Laschen, Nieten und etwas abgeriebener Farbe.
+Tin Fairground	Jahrmarkt aus Blech
+A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.	Ein Jahrmarkt aus Blech auf grünem Hügel: Riesenrad, Zelt, Karussell. Nachts brennen die Lampen.
+One more ride. The tent can wait.	Noch eine Runde. Das Zelt kann warten.
+Felt	Filz
+Every app is sewn of thick wool felt, stuffed, stitched round the edge and closed with a button.	Jede App ist aus dickem Wollfilz genäht, gestopft, am Rand umstochen und mit einem Knopf geschlossen.
+Felt Garden	Garten aus Filz
+Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.	Gestopfte Blumen, Fliegenpilze und ein Igel als Nadelkissen, aus dickem Wollfilz genäht, bei Tag und bei Nacht.
+The hedgehog looks after the pins.	Der Igel passt auf die Nadeln auf.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -781,6 +978,7 @@ Amber Glass	Verre ambré
 Amber glass stacked on a brass foot, with a light inside.	Du verre ambré empilé sur un pied de laiton, avec une lumière à l’intérieur.
 Onyx Glow	Onyx lumineux
 A disc of honey onyx, lit from behind.	Un disque d’onyx miel, éclairé par derrière.
+A black desk with a line of blue light under its steel edge.	Un bureau noir, avec une ligne de lumière bleue sous son bord d’acier.
 Cloud Chair	Fauteuil nuage
 A large soft chair, with a round orange cushion.	Un grand fauteuil moelleux, avec un coussin rond orange.
 Burl and Black	Loupe et noir
@@ -1333,31 +1531,227 @@ A velvet seat that thinks it is a pearl.	Un siège de velours qui se prend pour 
 A mirror that melted, and liked it.	Un miroir qui a fondu, et qui a aimé ça.
 A sunset, kept in cubes.	Un coucher de soleil, gardé en cubes.
 Heavy curtains, low light, first row.	Lourds rideaux, lumière tamisée, premier rang.
+Wood with a wild grain, and black that keeps it in line.	Un bois au veinage sauvage, et du noir pour le tenir.
+Red over red, polished until it answers.	Rouge sur rouge, poli jusqu’à ce qu’il réponde.
+A curtain that starts as air and ends as ink.	Un rideau qui commence en air et finit en encre.
+Walls the color of late afternoon, and a way up.	Des murs couleur de fin d’après-midi, et un chemin vers le haut.
 Filled Outline	Contour rempli
 Bright things with a thick dark line, like in a comic.	Des objets vifs au trait épais et sombre, comme dans une BD.
 Sticker	Autocollants
 Cut out with a white border, a little crooked, and many of them smile.	Découpés avec un bord blanc, un peu de travers, et beaucoup sourient.
 Gradient	Dégradé
 Two or three large soft shapes that shine through each other.	Deux ou trois grandes formes douces qui transparaissent l’une dans l’autre.
-Drawn dot by dot, 24 by 24, with light from above.	Dessinés point par point, 24 sur 24, avec la lumière d’en haut.
 Neon	Néon
 Flat	À plat
 Frosted Glass	Verre dépoli
-Colored Outline	Contour coloré
 Bent tubes of light on dark glass, each in two or three colors.	Des tubes de lumière courbés sur du verre sombre, chacun en deux ou trois couleurs.
 Cut from plain color and folded once down the middle.	Découpés dans des couleurs unies et pliés une fois au milieu.
 A frosted pane in the shape of the app, with something bright behind it.	Une vitre dépolie à la forme de l’app, avec quelque chose de vif derrière.
-Thick lines in two colors: what a thing is, and what it does.	Des traits épais en deux couleurs : ce que c’est, et ce que ça fait.
-Building Blocks	Jeu de cubes
-Circles, squares and triangles in five colors, put together into things.	Des cercles, des carrés et des triangles de cinq couleurs, assemblés en objets.
+Moon over Dunes	Lune sur les dunes
+A warm light in a ball of glass, floating over violet dunes.	Une lumière chaude dans une boule de verre, qui flotte au-dessus de dunes violettes.
+Glass Street	Rue de verre
+Glass houses by the water, and somebody is home.	Des maisons de verre au bord de l’eau, et quelqu’un est là.
+Drawn dot by dot, 24 by 24, with light from above.	Dessinés point par point, 24 sur 24, avec la lumière d’en haut.
 Two Inks	Deux encres
 Red and blue from a small press, with dots for the shade and one ink a little out of place.	Du rouge et du bleu d’une petite presse, des points pour l’ombre et une encre un peu décalée.
-Linocut	Linogravure
-One dark red ink, and light where the knife took the block away. At night the other way round.	Une seule encre rouge sombre, et de la lumière là où la gouge est passée. La nuit, c’est l’inverse.
+Building Blocks	Jeu de cubes
+Circles, squares and triangles in five colors, put together into things.	Des cercles, des carrés et des triangles de cinq couleurs, assemblés en objets.
 On Foot	À pied
 Every app has legs and somewhere to be.	Chaque appli a des jambes et un endroit où aller.
-Folded	Plié
-Cream and oak paper, folded into things. At night a light burns inside.	Du papier crème et chêne, plié en objets. La nuit, une lumière brûle à l’intérieur.
+Colored Outline	Contour coloré
+Thick lines in two colors: what a thing is, and what it does.	Des traits épais en deux couleurs : ce que c’est, et ce que ça fait.
+Linocut	Linogravure
+One dark red ink, and light where the knife took the block away. At night the other way round.	Une seule encre rouge sombre, et de la lumière là où la gouge est passée. La nuit, c’est l’inverse.
+Front Desk	À la réception
+Black lacquer, brushed steel and stitched leather, with one bright blue.	Laque noire, acier brossé et cuir cousu, avec un bleu éclatant.
+Lamp in the Wave	La lampe dans la vague
+A round lamp rests in a curl of thick glass, and its light runs along the wave.	Une lampe ronde repose au creux d’une vague de verre épais, et sa lumière court le long de la vague.
+Stained Glass	Vitrail
+Panes of colored glass held by lead, with the light behind them.	Des morceaux de verre coloré sertis de plomb, éclairés par derrière.
+Big and Clear	Grand et clair
+Three large shapes at most, strong color and a thick edge. Easy to see.	Trois grandes formes au plus, des couleurs franches et un bord épais. Facile à voir.
+Woodblock	Gravure sur bois
+Flat inks that fade by hand under a fine dark line.	Des encres à plat, dégradées à la main sous un fin trait sombre.
+Gold and Black Twenties	Années vingt, or et noir
+Black lacquer and gold rays, as the 1920s loved them.	Laque noire et rayons d’or, comme on les aimait dans les années 1920.
+Leaded Hills	Collines de verre
+Hills and a lake in stained glass. By night the moon stands behind it.	Des collines et un lac en vitrail. La nuit, la lune brille derrière.
+One Sun	Un seul soleil
+One yellow ball on black lacquer. Easy to see, easy to rest on.	Une boule jaune sur de la laque noire. Facile à voir, reposante pour les yeux.
+Reed Lake	Le lac aux roseaux
+An evening by the water, printed from wooden blocks.	Un soir au bord de l’eau, imprimé avec des planches de bois.
+Golden Fan	Éventail d’or
+Gold rays laid into lacquer. Green by day, black by night.	Des rayons d’or posés dans la laque. Verte le jour, noire la nuit.
+Soft Glow	Douce lueur
+Small painted things with round edges, warm light shining through where they are thin.	De petits objets peints aux bords ronds, où une lumière chaude passe là où ils sont fins.
+Blue Studio	Studio bleu
+Glossy white and blue things, with a little black and one bright accent.	Des objets brillants, blancs et bleus, avec un peu de noir et une touche de couleur vive.
+Fruit Stand	Étal de fruits
+Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.	Tout se mange : fruits, pain, fromage et chocolat, à la forme de l’app.
+Line and One Blue	Trait et un bleu
+A heavy round line, and in every icon one part filled with blue.	Un trait épais et rond, et dans chaque icône une partie remplie de bleu.
+Color Cards	Cartes de couleur
+One very thick line on a loud card, sometimes too big for it.	Un trait très épais sur une carte vive, parfois trop grand pour elle.
+Lit Tiles	Carreaux éclairés
+Deep colored tiles under one lamp, each sign glowing on its own.	Des carreaux aux couleurs profondes sous une lampe, chacun avec un signe qui luit.
+Adventure Bag	Sac d’aventure
+Treasures from a long journey, with a thick black line and a little crooked.	Les trésors d’un long voyage, cernés d’un épais trait noir et un peu de travers.
+Colored Shadow	Ombres colorées
+Soft shapes in layers, and each one throws a shadow in its own color.	Des formes douces superposées, chacune avec une ombre de sa propre couleur.
+Night Tiles	Carreaux de nuit
+White signs that float above dark, slanted tiles and leave their light on them.	Des signes blancs flottent au-dessus de carreaux sombres et inclinés et y laissent leur lumière.
+Pastel Corner	Coin pastel
+Small boxes in cream, mint and rose, all seen from the same corner.	De petites boîtes crème, menthe et rose, toutes vues du même coin.
+Blocks and Thread	Blocs et fil
+Two or three flat blocks, and one fine thread laid beside them.	Deux ou trois blocs plats, et un fil fin posé à côté.
+One Ribbon	Un seul ruban
+Every app is one broad band that turns and folds over itself.	Chaque appli est un large ruban qui tourne et se replie sur lui-même.
+Chubby	Tout rond
+One fat, soft shape in one cheerful color. The signs are holes.	Une forme dodue et douce, d’une seule couleur gaie. Les signes sont des trous.
+Gray and Black	Gris et noir
+Gray is the thing, black is the part that does something.	Le gris est l’objet, le noir est la partie qui agit.
+Small Planets	Petites planètes
+Every app is something from space, and something always circles or shines.	Chaque appli vient de l’espace, et il y a toujours quelque chose qui tourne ou qui brille.
+One Dot of Black	Un point de noir
+Calm, pale gray shapes with one small black thing, where you look first.	Des formes calmes, gris pâle, avec une petite chose noire que l’on voit d’abord.
+Little Movers	Petits remuants
+Every app is a small person who does it.	Chaque appli est un petit personnage en pleine action.
+Street Party	Fête de rue
+Drums, horns, bunting and paper bits. Something is always playing or flying.	Tambours, cuivres, fanions et confettis. Il y a toujours quelque chose qui joue ou qui vole.
+Line with a Lamp	Trait et lampe
+Fine, airy lines, and a few of the icons have the light on.	Des traits fins et aérés, et quelques icônes ont la lumière allumée.
+Broken Line	Trait ouvert
+One line that opens once or twice, and your eye closes it.	Un trait qui s’ouvre une ou deux fois, et l’œil le referme.
+A Folder for Each	À chacun son dossier
+The same pale blue folder for every app, with its sign cut into the corner.	Le même dossier bleu pâle pour chaque appli, avec son signe découpé dans le coin.
+Hilltop Watch	Vigie sur la colline
+A watchtower and a small house on green hills, painted with a thick dark line.	Une tour de guet et une petite maison sur des collines vertes, peintes d’un épais trait sombre.
+Satin Dusk	Crépuscule satiné
+Sheets of satin paper before a low sun, each with a soft shadow of its own color.	Des feuilles de papier satiné devant un soleil bas, chacune avec une ombre douce de sa couleur.
+Pastel Street	Rue pastel
+A street corner on a stone quay, with small houses, awnings and plants, and still water.	Un coin de rue sur un quai de pierre, avec de petites maisons, des stores, des plantes et une eau calme.
+Painted wooden blocks stand like a small town, with one thread laid and sewn around them.	Des blocs de bois peints, dressés comme une petite ville, avec un fil posé et cousu autour d’eux.
+Out of the door	Dehors
+Hills, streets, lakes and dunes	Collines, rues, lacs et dunes
+From up here you can see tomorrow coming.	D'ici, on voit demain arriver.
+Four shops, one bench, and time for a cake.	Quatre boutiques, un banc et le temps d'un gâteau.
+The hills put on something nice for the evening.	Les collines se sont faites belles pour la soirée.
+Somebody is always awake here.	Ici, il y a toujours quelqu'un d'éveillé.
+The whole evening, cut out of paper.	Toute la soirée, découpée dans du papier.
+Cold air, clear head, nobody else up here.	Air froid, tête claire, et personne d'autre là-haut.
+One boat, and the evening has no hurry.	Une barque, et le soir n'est pas pressé.
+A window that has its own weather.	Une fenêtre qui a sa propre météo.
+Sit down. The rest can wait.	Asseyez-vous. Le reste peut attendre.
+Everybody can look in, and nobody minds.	Tout le monde peut regarder, et personne ne s'en plaint.
+The desert keeps the light on for you.	Le désert laisse la lumière allumée pour vous.
+The evening sun, in many small windows.	Le soleil du soir, dans plein de petites fenêtres.
+One orange juice, please, with everything.	Un jus d'orange, s'il vous plaît, avec tout.
+The river took its time. So can you.	La rivière a pris son temps. Vous aussi, vous pouvez.
+No ferry before Monday. What a pity.	Pas de ferry avant lundi. Quel dommage.
+The wind draws it new every night.	Le vent les redessine chaque nuit.
+One yellow thing, and nothing else.	Une chose jaune, et rien d'autre.
+Doors open at eight. Wear something green.	Ouverture à huit heures. Portez du vert.
+The record is still warm.	Le disque est encore chaud.
+Sixteen sunrises a day, and all of them yours.	Seize levers de soleil par jour, et tous pour vous.
+Folded paper, oak, and a light you can sleep beside.	Du papier plié, du chêne, et une lumière près de laquelle dormir.
+Blown glass with a small fire inside.	Du verre soufflé avec un petit feu dedans.
+Little Stones	Petites pierres
+Every app laid from small stones, with pale mortar in between.	Chaque appli en petites pierres, avec un mortier pâle entre elles.
+Sewn On	Cousu dessus
+Embroidered patches with a thick rim, as on a favorite jacket.	Des écussons brodés au bord épais, comme sur la veste préférée.
+Blue Brushwork	Coups de pinceau bleus
+White glazed things, painted with a few quick strokes of blue.	Des objets émaillés de blanc, peints en quelques coups de pinceau bleus.
+Loud Dots	Points bruyants
+Thick ink, loud colors and printed dots, as in an old comic.	Encre épaisse, couleurs vives et points imprimés, comme dans une vieille BD.
+Washed Ashore	Rejeté par la mer
+Driftwood, rope, shells and old enamel, found after high tide.	Bois flotté, corde, coquillages et vieil émail, trouvés après la marée.
+Leather and Brass	Cuir et laiton
+Out of an old study: leather, brass, dark wood and red sealing wax.	Sortis d’un vieux bureau : cuir, laiton, bois sombre et cire rouge.
+Pebble Fish	Poisson de galets
+One large fish of river pebbles, laid between still, plain stones.	Un grand poisson de galets, posé entre des pierres calmes et simples.
+Jean Jacket	Veste en jean
+Dark denim from near: one seam, one pocket and a few embroidered patches.	Du denim sombre vu de près : une couture, une poche et quelques écussons brodés.
+Blue Cup	Tasse bleue
+A white cup from near with three strokes of blue, in the shade of a blue room.	Une tasse blanche vue de près, trois traits bleus, dans l’ombre d’une pièce bleue.
+Rooftop Leap	Saut sur les toits
+A cat leaps from roof to roof at dusk, in thick ink and printed dots.	Un chat saute de toit en toit au crépuscule, à l’encre épaisse et aux points imprimés.
+Low Tide	Marée basse
+Wet gray sand seen from above, a line of foam where the wave stopped, and one scallop shell.	Du sable gris mouillé vu d’en haut, une ligne d’écume où la vague s’est arrêtée, et une coquille Saint-Jacques.
+Old Spines	Vieux dos de livres
+Worn books in wine-red leather side by side on a shelf, with raised bands and gilt ornaments.	Des livres usés en cuir lie-de-vin côte à côte sur une étagère, avec nerfs et ornements dorés.
+He has been swimming here for years.	Il nage ici depuis des années.
+Every patch has a story. Ask.	Chaque écusson a son histoire. Demandez.
+The tea is ready, and the morning is blue.	Le thé est prêt, et le matin est bleu.
+Nobody saw it. It was a perfect jump.	Personne ne l’a vu. C’était un saut parfait.
+The sea has gone out and left you something.	La mer s’est retirée et vous a laissé quelque chose.
+One more chapter, then sleep.	Encore un chapitre, et au lit.
+From close up	De tout près
+One thing, and you can almost touch it	Une seule chose, que l’on pourrait presque toucher
+Rolled Paper	Papier roulé
+Strips of colored paper, rolled up and stood on edge, seen from above.	Des bandes de papier coloré, roulées et posées sur la tranche, vues d’en haut.
+Iced Cookies	Biscuits glacés
+Baked, iced and decorated with sugar pearls. Please do not eat the phone.	Cuits, glacés et décorés de perles de sucre. Prière de ne pas manger le téléphone.
+Mid-Century	Années cinquante
+Things of the fifties in mustard, teal and rust, with sprayed grain.	Des objets des années cinquante en moutarde, canard et rouille, au grain vaporisé.
+Snowed In	Sous la neige
+Wood, wool and brass, and fresh snow on everything that looks up.	Bois, laine et laiton, et de la neige fraîche sur tout ce qui regarde le ciel.
+Burin and Ink	Burin et encre
+Engraved in fine lines that swell in the shade, in blue-black and red.	Gravé en traits fins qui s’épaississent dans l’ombre, en bleu-noir et rouge.
+Curled Garden	Jardin de papier
+A garden of rolled paper on dark plum card, with a round flower below the clock.	Un jardin de papier roulé sur un carton prune sombre, avec une fleur ronde sous l’horloge.
+Icing	Glaçage
+One cookie as large as the screen: dark chocolate icing, a piped flower and a few sugar pearls.	Un biscuit grand comme l’écran : glaçage au chocolat noir, une fleur à la poche et quelques perles de sucre.
+Kidney Table	Table haricot
+A low table of the fifties with a lamp and one leaf, in muted colors and sprayed grain.	Une table basse des années cinquante, une lampe et une feuille, en couleurs sourdes au grain vaporisé.
+Quiet Firs	Sapins silencieux
+Firs under the first snow, a calm white slope, and one lit window far away.	Des sapins sous la première neige, une pente blanche et calme, et une fenêtre allumée au loin.
+Uncharted Island	Île inconnue
+An engraved sea chart of an island that is on no other map, a small ship, and much empty water.	Une carte marine gravée d’une île absente de toutes les autres, un petit navire et beaucoup d’eau vide.
+It grows without water.	Il pousse sans eau.
+Look, but do not nibble.	On regarde, on ne grignote pas.
+The record is still playing in the next room.	Le disque tourne encore dans la pièce d’à côté.
+Somebody left the light on for you.	Quelqu’un vous a laissé la lumière allumée.
+X marks something. Nobody knows what.	Le X marque quelque chose. Personne ne sait quoi.
+Five Chalks	Cinq craies
+White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.	Craie blanche, jaune, rose, bleue et verte sur un tableau rugueux. Soufflez la poussière.
+First Lesson	Première leçon
+A green board with the sun and its planets in five chalks, half of it wiped away.	Un tableau vert avec le soleil et ses planètes en cinq craies, à moitié effacé.
+The bell rang, and nobody wanted to go.	La cloche a sonné, et personne ne voulait partir.
+Foil Balloons	Ballons métallisés
+Blown up from shiny foil, with a flat seam and small creases all around.	Gonflés dans un film brillant, avec une soudure plate et de petits plis tout autour.
+Let Go	Lâcher prise
+Three foil balloons drift up into a calm evening sky, over the lights of a small town.	Trois ballons métallisés montent dans un ciel du soir paisible, au-dessus des lumières d’une petite ville.
+The best part of the party was after it.	Le meilleur moment de la fête, c’était après.
+Pressed Flowers	Fleurs pressées
+Laid from dried leaves, petals, seeds and twigs, as on a page of an old plant book.	Feuilles, pétales, graines et brindilles séchés, posés comme dans un vieil herbier.
+Plant Press	Presse à plantes
+A large fern, a daisy and a cosmos, pressed flat on deep green card and held by strips of paper.	Une grande fougère pressée et deux fleurs sur un carton vert profond, tenues par des bandes de papier.
+Last summer, kept between two pages.	L’été dernier, gardé entre deux pages.
+Cogs and Springs	Rouages et ressorts
+Every app is a small machine of brass and steel, and most of them would really run.	Chaque appli est une petite machine de laiton et d’acier, et la plupart marcheraient vraiment.
+Behind the Dial	Derrière le cadran
+The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow.	Le mouvement d’une grande horloge ancienne : roues de laiton, balancier et vis bleues, à demi dans l’ombre.
+It has never been late. You have.	Elle n’a jamais été en retard. Vous, si.
+Inlaid Wood	Marqueterie de bois
+Every app is a small wooden thing, sawn, fitted and polished from many kinds of wood.	Chaque appli est un petit objet de bois variés, scié, ajusté et poli.
+Inlaid Sky	Ciel en marqueterie
+Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.	Le soleil le jour, la lune la nuit, sur des collines calmes en érable, chêne, olivier et loupe.
+Somebody cut out the sun with a very small saw.	Quelqu’un a découpé le soleil avec une toute petite scie.
+Poured Sweets	Bonbons coulés
+Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shines right through.	Chaque appli est une friandise en gelée, réglisse, chocolat ou sucre, et la lumière passe à travers.
+Spilled Sweets	Bonbons renversés
+A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.	Quelques grosses friandises sur du papier à sucre bleu ; la lumière traverse la gelée et colore le papier.
+Nobody saw anything. Least of all the bear.	Personne n’a rien vu. L’ours encore moins.
+Tin Toys	Jouets en tôle
+Every app is an old toy of printed tin, with bent tabs, rivets and a little paint worn off.	Chaque appli est un vieux jouet de tôle imprimée, avec pattes, rivets et peinture un peu usée.
+Tin Fairground	Fête foraine en tôle
+A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.	Une fête foraine en tôle sur une colline verte : grande roue, chapiteau, manège. La nuit, tout s’allume.
+One more ride. The tent can wait.	Encore un tour. Le chapiteau attendra.
+Felt	Feutrine
+Every app is sewn of thick wool felt, stuffed, stitched round the edge and closed with a button.	Chaque appli est cousue en épaisse feutrine de laine, rembourrée, brodée au bord et fermée d’un bouton.
+Felt Garden	Jardin de feutrine
+Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.	Fleurs rembourrées, amanites et un hérisson pique-aiguilles, cousus en épaisse feutrine, de jour et de nuit.
+The hedgehog looks after the pins.	Le hérisson veille sur les épingles.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -1465,6 +1859,7 @@ Amber Glass	Vidrio ámbar
 Amber glass stacked on a brass foot, with a light inside.	Vidrio ámbar apilado sobre un pie de latón, con una luz dentro.
 Onyx Glow	Ónix luminoso
 A disc of honey onyx, lit from behind.	Un disco de ónix color miel, iluminado por detrás.
+A black desk with a line of blue light under its steel edge.	Un escritorio negro, con una línea de luz azul bajo su canto de acero.
 Cloud Chair	Sillón nube
 A large soft chair, with a round orange cushion.	Un sillón grande y mullido, con un cojín redondo naranja.
 Burl and Black	Raíz y negro
@@ -2021,32 +2416,228 @@ A velvet seat that thinks it is a pearl.	Un asiento de terciopelo que se cree un
 A mirror that melted, and liked it.	Un espejo que se derritió, y le gustó.
 A sunset, kept in cubes.	Una puesta de sol, guardada en cubos.
 Heavy curtains, low light, first row.	Cortinas pesadas, luz tenue, primera fila.
+Wood with a wild grain, and black that keeps it in line.	Madera de veta salvaje, y un negro que la mantiene a raya.
+Red over red, polished until it answers.	Rojo sobre rojo, pulido hasta que responde.
+A curtain that starts as air and ends as ink.	Una cortina que empieza como aire y termina como tinta.
+Walls the color of late afternoon, and a way up.	Paredes del color de la última tarde, y un camino hacia arriba.
 Filled Outline	Contorno relleno
 Bright things with a thick dark line, like in a comic.	Objetos vivos con un trazo grueso y oscuro, como en un cómic.
 Sticker	Pegatinas
 Cut out with a white border, a little crooked, and many of them smile.	Recortadas con un borde blanco, un poco torcidas, y muchas sonríen.
 Gradient	Degradado
 Two or three large soft shapes that shine through each other.	Dos o tres formas grandes y suaves que se transparentan entre sí.
-Pixel	Píxel
-Drawn dot by dot, 24 by 24, with light from above.	Dibujados punto a punto, 24 por 24, con luz desde arriba.
 Neon	Neón
 Flat	Plano
 Frosted Glass	Vidrio esmerilado
-Colored Outline	Contorno de color
 Bent tubes of light on dark glass, each in two or three colors.	Tubos de luz doblados sobre vidrio oscuro, cada uno en dos o tres colores.
 Cut from plain color and folded once down the middle.	Recortados en colores lisos y doblados una vez por la mitad.
 A frosted pane in the shape of the app, with something bright behind it.	Un cristal esmerilado con la forma de la app y algo vivo detrás.
-Thick lines in two colors: what a thing is, and what it does.	Trazos gruesos en dos colores: qué es cada cosa y qué hace.
-Building Blocks	Bloques
-Circles, squares and triangles in five colors, put together into things.	Círculos, cuadrados y triángulos de cinco colores que forman cosas.
+Moon over Dunes	Luna sobre las dunas
+A warm light in a ball of glass, floating over violet dunes.	Una luz cálida en una bola de cristal que flota sobre dunas violetas.
+Glass Street	Calle de cristal
+Glass houses by the water, and somebody is home.	Casas de cristal junto al agua, y hay alguien en casa.
+Pixel	Píxel
+Drawn dot by dot, 24 by 24, with light from above.	Dibujados punto a punto, 24 por 24, con luz desde arriba.
 Two Inks	Dos tintas
 Red and blue from a small press, with dots for the shade and one ink a little out of place.	Rojo y azul de una pequeña prensa, puntos para la sombra y una tinta un poco corrida.
-Linocut	Linograbado
-One dark red ink, and light where the knife took the block away. At night the other way round.	Una sola tinta rojo oscuro, y luz donde pasó la gubia. De noche, al revés.
+Building Blocks	Bloques
+Circles, squares and triangles in five colors, put together into things.	Círculos, cuadrados y triángulos de cinco colores que forman cosas.
 On Foot	A pie
 Every app has legs and somewhere to be.	Cada app tiene piernas y un sitio adonde ir.
-Folded	Plegado
-Cream and oak paper, folded into things. At night a light burns inside.	Papel crema y roble, doblado en forma de cosas. De noche arde una luz dentro.
+Colored Outline	Contorno de color
+Thick lines in two colors: what a thing is, and what it does.	Trazos gruesos en dos colores: qué es cada cosa y qué hace.
+Linocut	Linograbado
+One dark red ink, and light where the knife took the block away. At night the other way round.	Una sola tinta rojo oscuro, y luz donde pasó la gubia. De noche, al revés.
+Front Desk	Recepción
+Black lacquer, brushed steel and stitched leather, with one bright blue.	Laca negra, acero cepillado y cuero cosido, con un azul intenso.
+Lamp in the Wave	La lámpara en la ola
+A round lamp rests in a curl of thick glass, and its light runs along the wave.	Una lámpara redonda descansa en una ola de vidrio grueso, y su luz recorre la ola.
+Stained Glass	Vidriera
+Panes of colored glass held by lead, with the light behind them.	Piezas de vidrio de color unidas con plomo y con la luz detrás.
+Big and Clear	Grande y claro
+Three large shapes at most, strong color and a thick edge. Easy to see.	Tres formas grandes como máximo, color intenso y un borde grueso. Fácil de ver.
+Woodblock	Grabado en madera
+Flat inks that fade by hand under a fine dark line.	Tintas planas, difuminadas a mano bajo una fina línea oscura.
+Gold and Black Twenties	Años veinte, oro y negro
+Black lacquer and gold rays, as the 1920s loved them.	Laca negra y rayos de oro, como gustaban en los años veinte.
+Leaded Hills	Colinas de vidrio
+Hills and a lake in stained glass. By night the moon stands behind it.	Colinas y un lago en vidriera. De noche, la luna queda detrás.
+One Sun	Un solo sol
+One yellow ball on black lacquer. Easy to see, easy to rest on.	Una bola amarilla sobre laca negra. Fácil de ver y descanso para los ojos.
+Reed Lake	Lago de juncos
+An evening by the water, printed from wooden blocks.	Un atardecer junto al agua, impreso con planchas de madera.
+Golden Fan	Abanico de oro
+Gold rays laid into lacquer. Green by day, black by night.	Rayos de oro sobre laca. Verde de día, negra de noche.
+Soft Glow	Brillo suave
+Small painted things with round edges, warm light shining through where they are thin.	Pequeñas cosas pintadas de bordes redondos, con luz cálida que pasa donde son finas.
+Blue Studio	Estudio azul
+Glossy white and blue things, with a little black and one bright accent.	Cosas brillantes en blanco y azul, con un poco de negro y un toque de color vivo.
+Fruit Stand	Puesto de frutas
+Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.	Todo se come: fruta, pan, queso y chocolate, con la forma de la app.
+Line and One Blue	Línea y un azul
+A heavy round line, and in every icon one part filled with blue.	Una línea gruesa y redonda, y en cada icono una parte rellena de azul.
+Color Cards	Tarjetas de color
+One very thick line on a loud card, sometimes too big for it.	Una línea muy gruesa sobre una tarjeta viva, a veces demasiado grande para ella.
+Lit Tiles	Azulejos iluminados
+Deep colored tiles under one lamp, each sign glowing on its own.	Azulejos de color intenso bajo una lámpara, cada uno con su signo que brilla.
+Adventure Bag	Bolsa de aventuras
+Treasures from a long journey, with a thick black line and a little crooked.	Tesoros de un largo viaje, con una gruesa línea negra y un poco torcidos.
+Colored Shadow	Sombras de color
+Soft shapes in layers, and each one throws a shadow in its own color.	Formas suaves en capas, y cada una proyecta una sombra de su propio color.
+Night Tiles	Azulejos de noche
+White signs that float above dark, slanted tiles and leave their light on them.	Signos blancos que flotan sobre azulejos oscuros e inclinados y dejan en ellos su luz.
+Pastel Corner	Rincón pastel
+Small boxes in cream, mint and rose, all seen from the same corner.	Cajitas en crema, menta y rosa, todas vistas desde la misma esquina.
+Blocks and Thread	Bloques e hilo
+Two or three flat blocks, and one fine thread laid beside them.	Dos o tres bloques planos, y un hilo fino puesto a su lado.
+One Ribbon	Una sola cinta
+Every app is one broad band that turns and folds over itself.	Cada app es una cinta ancha que gira y se pliega sobre sí misma.
+Chubby	Regordete
+One fat, soft shape in one cheerful color. The signs are holes.	Una forma gordita y suave de un solo color alegre. Los signos son huecos.
+Gray and Black	Gris y negro
+Gray is the thing, black is the part that does something.	El gris es la cosa, el negro es la parte que hace algo.
+Small Planets	Planetas pequeños
+Every app is something from space, and something always circles or shines.	Cada app es algo del espacio, y siempre hay algo que gira o brilla.
+One Dot of Black	Un punto negro
+Calm, pale gray shapes with one small black thing, where you look first.	Formas tranquilas en gris claro con una pequeña cosa negra, que es lo primero que se ve.
+Little Movers	Pequeños en marcha
+Every app is a small person who does it.	Cada app es una personita que lo hace.
+Street Party	Fiesta en la calle
+Drums, horns, bunting and paper bits. Something is always playing or flying.	Tambores, trompetas, banderines y papelitos. Siempre hay algo que suena o vuela.
+Line with a Lamp	Línea con lámpara
+Fine, airy lines, and a few of the icons have the light on.	Líneas finas y ligeras, y algunos iconos tienen la luz encendida.
+Broken Line	Línea abierta
+One line that opens once or twice, and your eye closes it.	Una línea que se abre una o dos veces, y tu ojo la cierra.
+A Folder for Each	Una carpeta para cada una
+The same pale blue folder for every app, with its sign cut into the corner.	La misma carpeta azul claro para cada app, con su signo recortado en la esquina.
+Hilltop Watch	Vigía en la colina
+A watchtower and a small house on green hills, painted with a thick dark line.	Una torre de vigía y una casita sobre colinas verdes, pintadas con una gruesa línea oscura.
+Satin Dusk	Ocaso de satén
+Sheets of satin paper before a low sun, each with a soft shadow of its own color.	Hojas de papel satinado ante un sol bajo, cada una con una sombra suave de su propio color.
+Pastel Street	Calle pastel
+A street corner on a stone quay, with small houses, awnings and plants, and still water.	Una esquina en un muelle de piedra, con casitas, toldos, plantas y agua en calma.
+Painted wooden blocks stand like a small town, with one thread laid and sewn around them.	Bloques de madera pintados como un pueblecito, con un hilo tendido y cosido a su alrededor.
+Out of the door	Puertas afuera
+Hills, streets, lakes and dunes	Colinas, calles, lagos y dunas
+From up here you can see tomorrow coming.	Desde aquí arriba se ve llegar el mañana.
+Four shops, one bench, and time for a cake.	Cuatro tiendas, un banco y tiempo para un pastel.
+The hills put on something nice for the evening.	Las colinas se han puesto guapas para la noche.
+Somebody is always awake here.	Aquí siempre hay alguien despierto.
+The whole evening, cut out of paper.	Toda la tarde, recortada en papel.
+Cold air, clear head, nobody else up here.	Aire frío, mente despejada y nadie más aquí arriba.
+One boat, and the evening has no hurry.	Una barca, y la tarde no tiene prisa.
+A window that has its own weather.	Una ventana con su propio tiempo.
+Sit down. The rest can wait.	Siéntate. Lo demás puede esperar.
+Everybody can look in, and nobody minds.	Todos pueden mirar dentro y a nadie le importa.
+The desert keeps the light on for you.	El desierto te deja la luz encendida.
+The evening sun, in many small windows.	El sol de la tarde, en muchas ventanitas.
+One orange juice, please, with everything.	Un zumo de naranja, por favor, con todo.
+The river took its time. So can you.	El río se tomó su tiempo. Tú también puedes.
+No ferry before Monday. What a pity.	No hay ferry hasta el lunes. Qué pena.
+The wind draws it new every night.	El viento las dibuja de nuevo cada noche.
+One yellow thing, and nothing else.	Una cosa amarilla, y nada más.
+Doors open at eight. Wear something green.	Abrimos a las ocho. Ponte algo verde.
+The record is still warm.	El disco aún está caliente.
+Sixteen sunrises a day, and all of them yours.	Dieciséis amaneceres al día, y todos tuyos.
+Folded paper, oak, and a light you can sleep beside.	Papel plegado, roble y una luz junto a la que dormir.
+Blown glass with a small fire inside.	Vidrio soplado con un pequeño fuego dentro.
+Little Stones	Piedrecitas
+Every app laid from small stones, with pale mortar in between.	Cada app hecha de piedrecitas, con mortero claro entre ellas.
+Sewn On	Cosido encima
+Embroidered patches with a thick rim, as on a favorite jacket.	Parches bordados de borde grueso, como en tu chaqueta favorita.
+Blue Brushwork	Pinceladas azules
+White glazed things, painted with a few quick strokes of blue.	Cosas de esmalte blanco, pintadas con unas pocas pinceladas azules.
+Loud Dots	Puntos ruidosos
+Thick ink, loud colors and printed dots, as in an old comic.	Tinta gruesa, colores vivos y puntos impresos, como en un cómic antiguo.
+Washed Ashore	Traído por el mar
+Driftwood, rope, shells and old enamel, found after high tide.	Madera de deriva, cuerda, conchas y esmalte viejo, hallados tras la marea.
+Leather and Brass	Cuero y latón
+Out of an old study: leather, brass, dark wood and red sealing wax.	De un viejo despacho: cuero, latón, madera oscura y lacre rojo.
+Pebble Fish	Pez de guijarros
+One large fish of river pebbles, laid between still, plain stones.	Un gran pez de guijarros de río, puesto entre piedras tranquilas y sencillas.
+Jean Jacket	Chaqueta vaquera
+Dark denim from near: one seam, one pocket and a few embroidered patches.	Tela vaquera oscura de cerca: una costura, un bolsillo y unos parches bordados.
+Blue Cup	Taza azul
+A white cup from near with three strokes of blue, in the shade of a blue room.	Una taza blanca de cerca con tres trazos azules, a la sombra de una habitación azul.
+Rooftop Leap	Salto entre tejados
+A cat leaps from roof to roof at dusk, in thick ink and printed dots.	Un gato salta de tejado en tejado al anochecer, en tinta gruesa y puntos impresos.
+Low Tide	Marea baja
+Wet gray sand seen from above, a line of foam where the wave stopped, and one scallop shell.	Arena gris mojada vista desde arriba, una línea de espuma donde paró la ola, y una concha de vieira.
+Old Spines	Lomos antiguos
+Worn books in wine-red leather side by side on a shelf, with raised bands and gilt ornaments.	Libros gastados de cuero color vino, uno junto a otro en un estante, con nervios y adornos dorados.
+He has been swimming here for years.	Lleva años nadando aquí.
+Every patch has a story. Ask.	Cada parche tiene su historia. Pregunta.
+The tea is ready, and the morning is blue.	El té está listo, y la mañana es azul.
+Nobody saw it. It was a perfect jump.	Nadie lo vio. Fue un salto perfecto.
+The sea has gone out and left you something.	El mar se ha retirado y te ha dejado algo.
+One more chapter, then sleep.	Un capítulo más, y a dormir.
+From close up	Muy de cerca
+One thing, and you can almost touch it	Una sola cosa, y casi la puedes tocar
+Rolled Paper	Papel enrollado
+Strips of colored paper, rolled up and stood on edge, seen from above.	Tiras de papel de color, enrolladas y puestas de canto, vistas desde arriba.
+Iced Cookies	Galletas glaseadas
+Baked, iced and decorated with sugar pearls. Please do not eat the phone.	Horneadas, glaseadas y decoradas con perlas de azúcar. No te comas el teléfono.
+Mid-Century	Años cincuenta
+Things of the fifties in mustard, teal and rust, with sprayed grain.	Cosas de los cincuenta en mostaza, verde azulado y óxido, con grano pulverizado.
+Snowed In	Bajo la nieve
+Wood, wool and brass, and fresh snow on everything that looks up.	Madera, lana y latón, y nieve fresca en todo lo que mira hacia arriba.
+Burin and Ink	Buril y tinta
+Engraved in fine lines that swell in the shade, in blue-black and red.	Grabado en líneas finas que engordan en la sombra, en azul negro y rojo.
+Curled Garden	Jardín de papel
+A garden of rolled paper on dark plum card, with a round flower below the clock.	Un jardín de papel enrollado sobre cartulina ciruela oscura, con una flor redonda bajo el reloj.
+Icing	Glaseado
+One cookie as large as the screen: dark chocolate icing, a piped flower and a few sugar pearls.	Una galleta tan grande como la pantalla: glaseado de chocolate negro, una flor de manga y unas perlas de azúcar.
+Kidney Table	Mesa riñón
+A low table of the fifties with a lamp and one leaf, in muted colors and sprayed grain.	Una mesa baja de los cincuenta con una lámpara y una hoja, en colores apagados y grano pulverizado.
+Quiet Firs	Abetos en silencio
+Firs under the first snow, a calm white slope, and one lit window far away.	Abetos bajo la primera nieve, una ladera blanca en calma y una ventana encendida a lo lejos.
+Uncharted Island	Isla sin mapa
+An engraved sea chart of an island that is on no other map, a small ship, and much empty water.	Una carta náutica grabada de una isla que no está en ningún otro mapa, un barquito y mucha agua vacía.
+It grows without water.	Crece sin agua.
+Look, but do not nibble.	Se mira, no se muerde.
+The record is still playing in the next room.	El disco sigue sonando en la habitación de al lado.
+Somebody left the light on for you.	Alguien te ha dejado la luz encendida.
+X marks something. Nobody knows what.	La X marca algo. Nadie sabe qué.
+Five Chalks	Cinco tizas
+White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.	Tiza blanca, amarilla, rosa, azul y verde sobre una pizarra áspera. Sopla el polvo.
+First Lesson	Primera lección
+A green board with the sun and its planets in five chalks, half of it wiped away.	Una pizarra verde con el sol y sus planetas en cinco tizas, medio borrada.
+The bell rang, and nobody wanted to go.	Sonó el timbre y nadie quería irse.
+Foil Balloons	Globos metalizados
+Blown up from shiny foil, with a flat seam and small creases all around.	Inflados con lámina brillante, con una costura plana y pequeños pliegues alrededor.
+Let Go	Suelta
+Three foil balloons drift up into a calm evening sky, over the lights of a small town.	Tres globos metalizados suben a un cielo tranquilo de atardecer, sobre las luces de un pueblo.
+The best part of the party was after it.	Lo mejor de la fiesta vino después.
+Pressed Flowers	Flores prensadas
+Laid from dried leaves, petals, seeds and twigs, as on a page of an old plant book.	Hojas, pétalos, semillas y ramitas secas, dispuestas como en un viejo herbario.
+Plant Press	Prensa de plantas
+A large fern, a daisy and a cosmos, pressed flat on deep green card and held by strips of paper.	Un gran helecho prensado y dos flores sobre cartulina verde oscuro, sujetos con tiras de papel.
+Last summer, kept between two pages.	El verano pasado, guardado entre dos páginas.
+Cogs and Springs	Engranajes y muelles
+Every app is a small machine of brass and steel, and most of them would really run.	Cada app es una pequeña máquina de latón y acero, y casi todas funcionarían de verdad.
+Behind the Dial	Detrás de la esfera
+The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow.	La maquinaria de un gran reloj antiguo: ruedas de latón, un volante y tornillos azules, medio en sombra.
+It has never been late. You have.	Nunca ha llegado tarde. Tú sí.
+Inlaid Wood	Madera taraceada
+Every app is a small wooden thing, sawn, fitted and polished from many kinds of wood.	Cada app es un pequeño objeto de muchas maderas, serrado, encajado y pulido.
+Inlaid Sky	Cielo de taracea
+Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.	Sol de día y luna de noche sobre colinas tranquilas, en arce, roble, olivo y raíz.
+Somebody cut out the sun with a very small saw.	Alguien recortó el sol con una sierra muy pequeña.
+Poured Sweets	Dulces de molde
+Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shines right through.	Cada app es un dulce de gelatina, regaliz, chocolate o azúcar, y la luz lo atraviesa.
+Spilled Sweets	Dulces derramados
+A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.	Unos dulces grandes sobre papel de azúcar azul; la luz atraviesa la gelatina y tiñe el papel.
+Nobody saw anything. Least of all the bear.	Nadie ha visto nada. Y el oso, menos.
+Tin Toys	Juguetes de hojalata
+Every app is an old toy of printed tin, with bent tabs, rivets and a little paint worn off.	Cada app es un viejo juguete de hojalata impresa, con pestañas, remaches y algo de pintura gastada.
+Tin Fairground	Feria de hojalata
+A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.	Una feria de hojalata en una colina verde: noria, carpa, tiovivo. De noche se encienden las luces.
+One more ride. The tent can wait.	Una vuelta más. La carpa puede esperar.
+Felt	Fieltro
+Every app is sewn of thick wool felt, stuffed, stitched round the edge and closed with a button.	Cada app está cosida en fieltro grueso de lana, rellena, con puntadas en el borde y un botón.
+Felt Garden	Jardín de fieltro
+Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.	Flores rellenas, setas y un erizo alfiletero, cosidos en fieltro grueso de lana, de día y de noche.
+The hedgehog looks after the pins.	El erizo cuida de los alfileres.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -2154,6 +2745,7 @@ Amber Glass	琥珀色のガラス
 Amber glass stacked on a brass foot, with a light inside.	真鍮の台に重ねた琥珀色のガラス。中に明かりがあります。
 Onyx Glow	光るオニキス
 A disc of honey onyx, lit from behind.	後ろから照らされた、蜂蜜色のオニキスの円盤。
+A black desk with a line of blue light under its steel edge.	黒い机。鋼の縁の下に、青い光がひとすじ。
 Cloud Chair	雲の椅子
 A large soft chair, with a round orange cushion.	大きくてやわらかな椅子と、丸いオレンジ色のクッション。
 Burl and Black	バールウッドと黒
@@ -2727,32 +3319,228 @@ A velvet seat that thinks it is a pearl.	自分を真珠だと思っている、
 A mirror that melted, and liked it.	溶けてしまって、それが気に入った鏡。
 A sunset, kept in cubes.	四角いガラスにしまった夕焼け。
 Heavy curtains, low light, first row.	重いカーテン、落とした明かり、最前列。
+Wood with a wild grain, and black that keeps it in line.	奔放な木目と、それを引き締める黒。
+Red over red, polished until it answers.	赤に赤を重ね、応えるまで磨きました。
+A curtain that starts as air and ends as ink.	空気のように始まり、インクのように終わるカーテン。
+Walls the color of late afternoon, and a way up.	夕方近くの色をした壁と、上へ続く道。
 Filled Outline	ふちどりカラー
 Bright things with a thick dark line, like in a comic.	太く濃い線でふちどった、まんがのような明るい色のものたち。
 Sticker	ステッカー
 Cut out with a white border, a little crooked, and many of them smile.	白いふちで切り抜いて、少しだけ斜め。にっこり笑っているものもたくさん。
 Gradient	グラデーション
 Two or three large soft shapes that shine through each other.	大きくやわらかな形が二つ三つ、重なって透けて見えます。
-Pixel	ピクセル
-Drawn dot by dot, 24 by 24, with light from above.	24×24のドットで一つずつ描き、上から光を当てました。
 Neon	ネオン
 Flat	フラット
 Frosted Glass	すりガラス
-Colored Outline	カラーライン
 Bent tubes of light on dark glass, each in two or three colors.	暗いガラスの上に曲げた光の管。どれも2色か3色です。
 Cut from plain color and folded once down the middle.	無地の色から切り出し、まん中で一度だけ折りました。
 A frosted pane in the shape of the app, with something bright behind it.	アプリの形をしたすりガラス。その後ろに明るい色がのぞきます。
-Thick lines in two colors: what a thing is, and what it does.	太い線を2色で。それが何か、そして何をするものか。
-Building Blocks	つみき
-Circles, squares and triangles in five colors, put together into things.	丸と四角と三角、五つの色を組み合わせて形にしました。
+Moon over Dunes	砂丘の月
+A warm light in a ball of glass, floating over violet dunes.	ガラスの玉の中のあたたかい明かりが、紫の砂丘の上に浮かんでいます。
+Glass Street	ガラスの通り
+Glass houses by the water, and somebody is home.	水辺に立つガラスの家々。だれかが帰っています。
+Pixel	ピクセル
+Drawn dot by dot, 24 by 24, with light from above.	24×24のドットで一つずつ描き、上から光を当てました。
 Two Inks	二色刷り
 Red and blue from a small press, with dots for the shade and one ink a little out of place.	小さな印刷機の赤と青。影は網点で、片方の色が少しずれています。
-Linocut	リノカット
-One dark red ink, and light where the knife took the block away. At night the other way round.	深い赤のインクひとつ。彫ったところが光になります。夜は逆になります。
+Building Blocks	つみき
+Circles, squares and triangles in five colors, put together into things.	丸と四角と三角、五つの色を組み合わせて形にしました。
 On Foot	おさんぽ
 Every app has legs and somewhere to be.	どのアプリにも足があって、行くところがあります。
-Folded	折り紙
-Cream and oak paper, folded into things. At night a light burns inside.	クリーム色とオーク色の紙を折りました。夜は中に明かりがともります。
+Colored Outline	カラーライン
+Thick lines in two colors: what a thing is, and what it does.	太い線を2色で。それが何か、そして何をするものか。
+Linocut	リノカット
+One dark red ink, and light where the knife took the block away. At night the other way round.	深い赤のインクひとつ。彫ったところが光になります。夜は逆になります。
+Front Desk	フロントデスク
+Black lacquer, brushed steel and stitched leather, with one bright blue.	黒い漆、磨いた鋼、縫った革に、鮮やかな青をひとつ。
+Lamp in the Wave	波のなかの灯り
+A round lamp rests in a curl of thick glass, and its light runs along the wave.	厚いガラスの波のくぼみに丸い灯り。光が波をつたいます。
+Stained Glass	ステンドグラス
+Panes of colored glass held by lead, with the light behind them.	鉛の線でつないだ色ガラスに、後ろから光がさします。
+Big and Clear	大きくはっきり
+Three large shapes at most, strong color and a thick edge. Easy to see.	大きな形は三つまで。はっきりした色と太いふちで、見やすく。
+Woodblock	木版画
+Flat inks that fade by hand under a fine dark line.	手でぼかした平らな色と、細く濃い線。
+Gold and Black Twenties	金と黒の20年代
+Black lacquer and gold rays, as the 1920s loved them.	1920年代に愛された、黒い漆と金の光線。
+Leaded Hills	ガラスの丘
+Hills and a lake in stained glass. By night the moon stands behind it.	ステンドグラスの丘と湖。夜は後ろに月がのぼります。
+One Sun	ひとつの太陽
+One yellow ball on black lacquer. Easy to see, easy to rest on.	黒い漆の上に黄色い玉がひとつ。見やすく、目が休まります。
+Reed Lake	葦の湖
+An evening by the water, printed from wooden blocks.	水辺の夕べを、木の版で刷りました。
+Golden Fan	金の扇
+Gold rays laid into lacquer. Green by day, black by night.	漆にはめた金の光線。昼は緑、夜は黒。
+Soft Glow	やわらかな光
+Small painted things with round edges, warm light shining through where they are thin.	角の丸い小さな彩色の品。薄いところから暖かな光が透けます。
+Blue Studio	ブルースタジオ
+Glossy white and blue things, with a little black and one bright accent.	つやのある白と青の品々。黒を少し、鮮やかな色をひとつ添えて。
+Fruit Stand	くだもの屋台
+Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.	ぜんぶ食べもの。果物、パン、チーズ、チョコレートがアプリの形になりました。
+Line and One Blue	線とひとつの青
+A heavy round line, and in every icon one part filled with blue.	太く丸い線。どのアイコンにもひとつだけ青い部分があります。
+Color Cards	カラーカード
+One very thick line on a loud card, sometimes too big for it.	鮮やかなカードにとても太い線。ときどきカードからはみ出します。
+Lit Tiles	灯りのタイル
+Deep colored tiles under one lamp, each sign glowing on its own.	ひとつのランプに照らされた深い色のタイル。それぞれの印が光ります。
+Adventure Bag	冒険のかばん
+Treasures from a long journey, with a thick black line and a little crooked.	長い旅の宝物。太い黒い線で、少しゆがんでいます。
+Colored Shadow	色つきの影
+Soft shapes in layers, and each one throws a shadow in its own color.	やわらかな形の重なり。それぞれが自分の色の影を落とします。
+Night Tiles	夜のタイル
+White signs that float above dark, slanted tiles and leave their light on them.	傾いた暗いタイルの上に白い印が浮かび、光を落とします。
+Pastel Corner	パステルの角
+Small boxes in cream, mint and rose, all seen from the same corner.	クリーム、ミント、ローズの小さな箱。みんな同じ角から見ています。
+Blocks and Thread	積み木と糸
+Two or three flat blocks, and one fine thread laid beside them.	二つか三つの平らな積み木と、そばに置かれた一本の細い糸。
+One Ribbon	一本のリボン
+Every app is one broad band that turns and folds over itself.	どのアプリも一本の幅広いリボン。曲がり、自分に重なります。
+Chubby	ぽっちゃり
+One fat, soft shape in one cheerful color. The signs are holes.	ふっくらやわらかな形を、明るい一色で。印は穴になっています。
+Gray and Black	グレーと黒
+Gray is the thing, black is the part that does something.	グレーは物、黒は動く部分です。
+Small Planets	小さな惑星
+Every app is something from space, and something always circles or shines.	どのアプリも宇宙のもの。いつも何かが回り、光っています。
+One Dot of Black	黒ひとつ
+Calm, pale gray shapes with one small black thing, where you look first.	静かな薄いグレーの形に、最初に目が行く小さな黒がひとつ。
+Little Movers	小さな働き者
+Every app is a small person who does it.	どのアプリも、それをしている小さな人です。
+Street Party	通りのお祭り
+Drums, horns, bunting and paper bits. Something is always playing or flying.	太鼓、ラッパ、旗飾りに紙ふぶき。いつも何かが鳴り、舞っています。
+Line with a Lamp	灯りのともる線
+Fine, airy lines, and a few of the icons have the light on.	細く軽やかな線。いくつかのアイコンには灯りがともっています。
+Broken Line	途切れた線
+One line that opens once or twice, and your eye closes it.	一、二か所だけ途切れた線。目がそれをつなぎます。
+A Folder for Each	それぞれのフォルダー
+The same pale blue folder for every app, with its sign cut into the corner.	どのアプリも同じ水色のフォルダー。角に印が切り抜かれています。
+Hilltop Watch	丘の見張り塔
+A watchtower and a small house on green hills, painted with a thick dark line.	緑の丘に立つ見張り塔と小さな家。太く暗い線で描きました。
+Satin Dusk	サテンの夕暮れ
+Sheets of satin paper before a low sun, each with a soft shadow of its own color.	低い太陽の前に重なるサテン紙。それぞれが自分の色のやわらかな影を落とします。
+Pastel Street	パステルの通り
+A street corner on a stone quay, with small houses, awnings and plants, and still water.	石の岸辺の街角。小さな家と日よけ、植物、そして静かな水。
+Painted wooden blocks stand like a small town, with one thread laid and sewn around them.	小さな町のように並ぶ色塗りの積み木。そのまわりを一本の糸が縫うように巡ります。
+Out of the door	ドアの外へ
+Hills, streets, lakes and dunes	丘、通り、湖、砂丘
+From up here you can see tomorrow coming.	ここからは、明日がやって来るのが見えます。
+Four shops, one bench, and time for a cake.	お店が4軒、ベンチがひとつ、ケーキを食べる時間も。
+The hills put on something nice for the evening.	丘も、夜のためにおしゃれをしました。
+Somebody is always awake here.	ここでは、いつもだれかが起きています。
+The whole evening, cut out of paper.	夕暮れをまるごと、紙から切り抜いて。
+Cold air, clear head, nobody else up here.	冷たい空気、すっきりした頭。ここにはほかにだれもいません。
+One boat, and the evening has no hurry.	小舟がひとつ。夕暮れは急ぎません。
+A window that has its own weather.	自分だけの天気をもつ窓。
+Sit down. The rest can wait.	座って。あとのことは、あとでいい。
+Everybody can look in, and nobody minds.	だれでものぞけて、だれも気にしません。
+The desert keeps the light on for you.	砂漠が、あなたのために明かりをつけています。
+The evening sun, in many small windows.	夕日を、たくさんの小さな窓に。
+One orange juice, please, with everything.	オレンジジュースをひとつ、全部のせで。
+The river took its time. So can you.	川はゆっくり時間をかけた。あなたもどうぞ。
+No ferry before Monday. What a pity.	月曜まで船はない。それは残念。
+The wind draws it new every night.	風が毎晩、描きなおす。
+One yellow thing, and nothing else.	黄色いものがひとつ、ほかには何もない。
+Doors open at eight. Wear something green.	開場は八時。緑のものを身につけて。
+The record is still warm.	レコードはまだ温かい。
+Sixteen sunrises a day, and all of them yours.	一日に十六回の日の出、ぜんぶあなたのもの。
+Folded paper, oak, and a light you can sleep beside.	折り紙とオーク、そばで眠れるあかり。
+Blown glass with a small fire inside.	小さな火を抱いた吹きガラス。
+Little Stones	小さな石
+Every app laid from small stones, with pale mortar in between.	どのアプリも小さな石を並べたもの。すき間は明るい目地です。
+Sewn On	縫いつけ
+Embroidered patches with a thick rim, as on a favorite jacket.	お気に入りのジャケットのような、縁の厚い刺繍ワッペン。
+Blue Brushwork	青い筆づかい
+White glazed things, painted with a few quick strokes of blue.	白い釉薬の品々に、青をさっとひと筆、ふた筆。
+Loud Dots	にぎやかな点
+Thick ink, loud colors and printed dots, as in an old comic.	太いインク、派手な色、印刷の網点。昔のコミックのように。
+Washed Ashore	浜に着いたもの
+Driftwood, rope, shells and old enamel, found after high tide.	流木、ロープ、貝がら、古い琺瑯。満ち潮のあとに見つけたもの。
+Leather and Brass	革と真鍮
+Out of an old study: leather, brass, dark wood and red sealing wax.	古い書斎から。革、真鍮、濃い色の木、そして赤い封ろう。
+Pebble Fish	小石の魚
+One large fish of river pebbles, laid between still, plain stones.	川の小石で作った大きな魚が一匹、静かな無地の石のあいだに。
+Jean Jacket	デニムジャケット
+Dark denim from near: one seam, one pocket and a few embroidered patches.	近くで見た濃いデニム。縫い目とポケット、そして刺繍のワッペンがいくつか。
+Blue Cup	青いカップ
+A white cup from near with three strokes of blue, in the shade of a blue room.	青い部屋の陰に、青い三筆の白いカップ。
+Rooftop Leap	屋根から屋根へ
+A cat leaps from roof to roof at dusk, in thick ink and printed dots.	夕暮れに屋根から屋根へ跳ぶ猫。太いインクと網点で。
+Low Tide	引き潮
+Wet gray sand seen from above, a line of foam where the wave stopped, and one scallop shell.	上から見た濡れた灰色の砂。波が止まった泡の線と、ホタテの貝がらがひとつ。
+Old Spines	古い背表紙
+Worn books in wine-red leather side by side on a shelf, with raised bands and gilt ornaments.	棚に並ぶ、使い込まれたワイン色の革の本。背バンドと金の飾りつき。
+He has been swimming here for years.	もう何年も、ここを泳いでいる。
+Every patch has a story. Ask.	ワッペンには、ひとつずつ話がある。聞いてみて。
+The tea is ready, and the morning is blue.	お茶が入った。朝は青い。
+Nobody saw it. It was a perfect jump.	誰も見ていなかった。完璧な跳躍だった。
+The sea has gone out and left you something.	海は引いて、何かを置いていった。
+One more chapter, then sleep.	あと一章だけ読んで、おやすみ。
+From close up	すぐ近くで
+One thing, and you can almost touch it	ひとつのもの。手が届きそうなほど近くに
+Rolled Paper	巻いた紙
+Strips of colored paper, rolled up and stood on edge, seen from above.	色紙の帯を巻いて立て、上から見たもの。
+Iced Cookies	アイシングクッキー
+Baked, iced and decorated with sugar pearls. Please do not eat the phone.	焼いて、アイシングをかけ、砂糖の粒で飾りました。電話は食べないでください。
+Mid-Century	1950年代
+Things of the fifties in mustard, teal and rust, with sprayed grain.	からし色、青緑、さび色の1950年代の品々。吹きつけたような粒つき。
+Snowed In	雪ごもり
+Wood, wool and brass, and fresh snow on everything that looks up.	木と毛糸と真鍮。上を向いたところには、みな新しい雪。
+Burin and Ink	ビュランとインク
+Engraved in fine lines that swell in the shade, in blue-black and red.	影で太くなる細い線で彫った版画。青黒と赤の二色。
+Curled Garden	紙の庭
+A garden of rolled paper on dark plum card, with a round flower below the clock.	濃いプラム色の台紙に、巻いた紙の庭。時計の下に丸い花がひとつ。
+Icing	アイシング
+One cookie as large as the screen: dark chocolate icing, a piped flower and a few sugar pearls.	画面いっぱいの一枚のクッキー。ダークチョコのアイシングに、絞った花と砂糖の粒。
+Kidney Table	ビーンズ形のテーブル
+A low table of the fifties with a lamp and one leaf, in muted colors and sprayed grain.	1950年代の低いテーブルに、ランプと一枚の葉。落ち着いた色と吹きつけの粒。
+Quiet Firs	静かなもみの木
+Firs under the first snow, a calm white slope, and one lit window far away.	初雪のもみの木、静かな白い斜面、そして遠くに灯る窓がひとつ。
+Uncharted Island	地図にない島
+An engraved sea chart of an island that is on no other map, a small ship, and much empty water.	ほかのどの地図にもない島の、銅版の海図。小さな船と、広い空っぽの海。
+It grows without water.	水がなくても育つ庭。
+Look, but do not nibble.	見るだけ。かじらないで。
+The record is still playing in the next room.	隣の部屋で、まだレコードが回っている。
+Somebody left the light on for you.	誰かが、あなたのために灯りを残してくれた。
+X marks something. Nobody knows what.	Xの印に何かがある。何なのかは誰も知らない。
+Five Chalks	五色のチョーク
+White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.	ざらざらの黒板に、白、黄、桃、青、緑のチョーク。粉をふっと吹いて。
+First Lesson	一時間目
+A green board with the sun and its planets in five chalks, half of it wiped away.	五色のチョークで太陽と惑星を描いた緑の黒板。半分はもう消されている。
+The bell rang, and nobody wanted to go.	チャイムが鳴っても、誰も帰りたがらなかった。
+Foil Balloons	アルミ風船
+Blown up from shiny foil, with a flat seam and small creases all around.	きらきらのアルミをふくらませて。平らな継ぎ目と、まわりの小さなしわ。
+Let Go	手をはなして
+Three foil balloons drift up into a calm evening sky, over the lights of a small town.	小さな町の灯りの上、静かな夕空へ三つのアルミ風船がのぼっていく。
+The best part of the party was after it.	パーティーでいちばんよかったのは、終わったあと。
+Pressed Flowers	押し花
+Laid from dried leaves, petals, seeds and twigs, as on a page of an old plant book.	乾いた葉や花びら、種、小枝を並べて。古い植物標本帳の一ページのように。
+Plant Press	植物標本
+A large fern, a daisy and a cosmos, pressed flat on deep green card and held by strips of paper.	深い緑の台紙に、大きな押し葉のシダと二輪の花。細い紙でとめてある。
+Last summer, kept between two pages.	二枚のページのあいだに、去年の夏。
+Cogs and Springs	歯車とぜんまい
+Every app is a small machine of brass and steel, and most of them would really run.	どのアプリも真鍮と鋼の小さな機械。ほとんどは本当に動くはず。
+Behind the Dial	文字盤の裏側
+The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow.	大きな古時計の内側。真鍮の歯車、てんぷ、青いねじが、半ば影の中に。
+It has never been late. You have.	この時計が遅れたことはない。遅れたのは、あなた。
+Inlaid Wood	木象嵌
+Every app is a small wooden thing, sawn, fitted and polished from many kinds of wood.	どのアプリも、いろいろな木を挽いて、はめて、磨いた小さな品。
+Inlaid Sky	木象嵌の空
+Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.	昼は太陽、夜は月。静かな丘を楓、オーク、オリーブ、瘤杢ではめ込みました。
+Somebody cut out the sun with a very small saw.	だれかが、とても小さなのこぎりで太陽を切り抜きました。
+Poured Sweets	型流しのお菓子
+Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shines right through.	どのアプリもゼリー、リコリス、チョコ、砂糖のお菓子。光が透けて見えます。
+Spilled Sweets	こぼれたお菓子
+A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.	青い砂糖紙の上に大きなお菓子がいくつか。光がゼリーを通り、紙に色を落とします。
+Nobody saw anything. Least of all the bear.	だれも何も見ていません。くまは、なおさら。
+Tin Toys	ブリキのおもちゃ
+Every app is an old toy of printed tin, with bent tabs, rivets and a little paint worn off.	どのアプリも古いブリキのおもちゃ。折り曲げたつめ、びょう、少しはげた塗装まで。
+Tin Fairground	ブリキの遊園地
+A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.	緑の丘のブリキの遊園地。観覧車、しま模様のテント、メリーゴーランド。夜は明かりがともります。
+One more ride. The tent can wait.	もう一回だけ乗ろう。テントはあとで。
+Felt	フェルト
+Every app is sewn of thick wool felt, stuffed, stitched round the edge and closed with a button.	どのアプリも厚いウールフェルト。綿を詰め、ふちをかがり、ボタンでとめました。
+Felt Garden	フェルトの庭
+Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.	綿入りの花ときのこ、針山のハリネズミ。厚いウールフェルトで縫った庭の昼と夜。
+The hedgehog looks after the pins.	針の番はハリネズミにおまかせ。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -2860,6 +3648,7 @@ Amber Glass	호박색 유리
 Amber glass stacked on a brass foot, with a light inside.	황동 받침 위에 쌓은 호박색 유리, 그 안의 불빛.
 Onyx Glow	빛나는 오닉스
 A disc of honey onyx, lit from behind.	뒤에서 비춘 꿀빛 오닉스 원판.
+A black desk with a line of blue light under its steel edge.	강철 모서리 아래로 푸른 빛 한 줄이 흐르는 검은 책상.
 Cloud Chair	구름 의자
 A large soft chair, with a round orange cushion.	크고 푹신한 의자와 둥근 주황색 쿠션.
 Burl and Black	벌우드와 검정
@@ -3433,29 +4222,225 @@ A velvet seat that thinks it is a pearl.	스스로를 진주라고 여기는 벨
 A mirror that melted, and liked it.	녹아내렸는데, 그게 마음에 든 거울.
 A sunset, kept in cubes.	네모난 유리 속에 담아 둔 노을.
 Heavy curtains, low light, first row.	묵직한 커튼, 낮춘 조명, 맨 앞줄.
+Wood with a wild grain, and black that keeps it in line.	거침없는 나뭇결, 그리고 그것을 잡아 주는 검정.
+Red over red, polished until it answers.	빨강 위에 빨강, 대답할 때까지 닦았습니다.
+A curtain that starts as air and ends as ink.	공기로 시작해 잉크로 끝나는 커튼.
+Walls the color of late afternoon, and a way up.	늦은 오후 빛깔의 벽, 그리고 위로 가는 길.
 Filled Outline	채운 윤곽선
 Bright things with a thick dark line, like in a comic.	만화처럼 굵고 진한 선을 두른 알록달록한 물건들.
 Sticker	스티커
 Cut out with a white border, a little crooked, and many of them smile.	흰 테두리로 오려 살짝 비뚤게 붙인 스티커. 웃는 얼굴도 많아요.
 Gradient	그라데이션
 Two or three large soft shapes that shine through each other.	크고 부드러운 모양 두세 개가 서로 비쳐 보여요.
-Pixel	픽셀
-Drawn dot by dot, 24 by 24, with light from above.	가로세로 24칸에 점 하나하나 찍어 그리고, 위에서 빛을 비췄어요.
 Neon	네온
 Flat	플랫
 Frosted Glass	젖빛 유리
-Colored Outline	컬러 윤곽선
 Bent tubes of light on dark glass, each in two or three colors.	어두운 유리 위에 구부린 빛의 관, 저마다 두세 가지 색이에요.
 Cut from plain color and folded once down the middle.	단색을 오려 가운데를 한 번 접었어요.
 A frosted pane in the shape of the app, with something bright behind it.	앱 모양의 젖빛 유리 뒤로 밝은 것이 비쳐요.
-Thick lines in two colors: what a thing is, and what it does.	굵은 선을 두 가지 색으로, 무엇인지와 무엇을 하는지 보여 줘요.
-Building Blocks	쌓기 블록
-Circles, squares and triangles in five colors, put together into things.	다섯 가지 색의 동그라미, 네모, 세모를 맞춰 만든 물건들.
+Moon over Dunes	모래언덕 위의 달
+A warm light in a ball of glass, floating over violet dunes.	유리구슬 속 따뜻한 불빛이 보랏빛 모래언덕 위에 떠 있어요.
+Glass Street	유리 거리
+Glass houses by the water, and somebody is home.	물가에 선 유리 집들, 누군가 집에 있어요.
+Pixel	픽셀
+Drawn dot by dot, 24 by 24, with light from above.	가로세로 24칸에 점 하나하나 찍어 그리고, 위에서 빛을 비췄어요.
 Two Inks	두 가지 잉크
 Red and blue from a small press, with dots for the shade and one ink a little out of place.	작은 인쇄기로 찍은 빨강과 파랑. 그늘은 점으로, 한 색은 살짝 어긋나게.
-Linocut	리노컷
-One dark red ink, and light where the knife took the block away. At night the other way round.	짙은 붉은 잉크 하나, 칼이 지나간 자리는 빛이 됩니다. 밤에는 반대로.
+Building Blocks	쌓기 블록
+Circles, squares and triangles in five colors, put together into things.	다섯 가지 색의 동그라미, 네모, 세모를 맞춰 만든 물건들.
 On Foot	걸어서
 Every app has legs and somewhere to be.	앱마다 다리가 있고, 갈 곳도 있습니다.
-Folded	접은 종이
-Cream and oak paper, folded into things. At night a light burns inside.	크림색과 참나무색 종이를 접어 만든 물건들. 밤에는 안에 불이 켜집니다.
+Colored Outline	컬러 윤곽선
+Thick lines in two colors: what a thing is, and what it does.	굵은 선을 두 가지 색으로, 무엇인지와 무엇을 하는지 보여 줘요.
+Linocut	리노컷
+One dark red ink, and light where the knife took the block away. At night the other way round.	짙은 붉은 잉크 하나, 칼이 지나간 자리는 빛이 됩니다. 밤에는 반대로.
+Front Desk	프런트 데스크
+Black lacquer, brushed steel and stitched leather, with one bright blue.	검은 옻칠과 결을 낸 강철, 바느질한 가죽에 선명한 파랑 하나.
+Lamp in the Wave	물결 속 등불
+A round lamp rests in a curl of thick glass, and its light runs along the wave.	두꺼운 유리 물결 안에 둥근 등이 놓이고, 빛이 물결을 따라 흐릅니다.
+Stained Glass	스테인드글라스
+Panes of colored glass held by lead, with the light behind them.	납선으로 이은 색유리 뒤에서 빛이 비칩니다.
+Big and Clear	크고 또렷하게
+Three large shapes at most, strong color and a thick edge. Easy to see.	큰 모양은 셋까지, 선명한 색과 두꺼운 테두리. 알아보기 쉽습니다.
+Woodblock	목판화
+Flat inks that fade by hand under a fine dark line.	손으로 바림한 평평한 색과 가늘고 짙은 선.
+Gold and Black Twenties	금빛과 검정의 1920년대
+Black lacquer and gold rays, as the 1920s loved them.	1920년대가 사랑한 검은 옻칠과 금빛 햇살.
+Leaded Hills	유리 언덕
+Hills and a lake in stained glass. By night the moon stands behind it.	스테인드글라스로 만든 언덕과 호수. 밤에는 뒤에서 달이 비칩니다.
+One Sun	하나의 태양
+One yellow ball on black lacquer. Easy to see, easy to rest on.	검은 옻칠 위의 노란 공 하나. 보기 쉽고 눈이 편안합니다.
+Reed Lake	갈대 호수
+An evening by the water, printed from wooden blocks.	물가의 저녁을 나무판으로 찍었습니다.
+Golden Fan	금빛 부채
+Gold rays laid into lacquer. Green by day, black by night.	옻칠에 새긴 금빛 햇살. 낮에는 초록, 밤에는 검정.
+Soft Glow	은은한 빛
+Small painted things with round edges, warm light shining through where they are thin.	모서리가 둥근 작은 채색 소품. 얇은 곳으로 따뜻한 빛이 비칩니다.
+Blue Studio	블루 스튜디오
+Glossy white and blue things, with a little black and one bright accent.	윤기 나는 흰색과 파란색 소품. 검정을 조금, 선명한 색을 하나 더했습니다.
+Fruit Stand	과일 가게
+Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.	모두 먹을거리입니다. 과일, 빵, 치즈, 초콜릿이 앱 모양이 되었습니다.
+Line and One Blue	선과 파랑 하나
+A heavy round line, and in every icon one part filled with blue.	굵고 둥근 선. 아이콘마다 한 부분만 파랗게 채웠습니다.
+Color Cards	컬러 카드
+One very thick line on a loud card, sometimes too big for it.	선명한 카드 위의 아주 굵은 선. 때로는 카드보다 큽니다.
+Lit Tiles	불 켜진 타일
+Deep colored tiles under one lamp, each sign glowing on its own.	등불 하나 아래 짙은 색 타일. 타일마다 기호가 빛납니다.
+Adventure Bag	모험 가방
+Treasures from a long journey, with a thick black line and a little crooked.	긴 여행에서 가져온 보물. 굵은 검은 선에 조금 삐뚤빼뚤합니다.
+Colored Shadow	색깔 그림자
+Soft shapes in layers, and each one throws a shadow in its own color.	겹겹이 쌓인 부드러운 모양. 저마다 자기 색의 그림자를 드리웁니다.
+Night Tiles	밤의 타일
+White signs that float above dark, slanted tiles and leave their light on them.	기울어진 어두운 타일 위에 흰 기호가 떠서 빛을 남깁니다.
+Pastel Corner	파스텔 모퉁이
+Small boxes in cream, mint and rose, all seen from the same corner.	크림, 민트, 장미색 작은 상자들. 모두 같은 모퉁이에서 본 모습입니다.
+Blocks and Thread	블록과 실
+Two or three flat blocks, and one fine thread laid beside them.	납작한 블록 두세 개, 그리고 그 곁에 놓인 가는 실 한 가닥.
+One Ribbon	리본 하나
+Every app is one broad band that turns and folds over itself.	앱마다 넓은 띠 하나. 돌고 접혀 스스로 겹칩니다.
+Chubby	통통이
+One fat, soft shape in one cheerful color. The signs are holes.	통통하고 부드러운 모양 하나에 밝은 색 하나. 기호는 구멍입니다.
+Gray and Black	회색과 검정
+Gray is the thing, black is the part that does something.	회색은 물건, 검정은 일을 하는 부분입니다.
+Small Planets	작은 행성
+Every app is something from space, and something always circles or shines.	앱마다 우주에서 온 것. 늘 무언가가 돌거나 빛납니다.
+One Dot of Black	검은 점 하나
+Calm, pale gray shapes with one small black thing, where you look first.	차분한 연회색 모양에 가장 먼저 눈이 가는 작은 검정 하나.
+Little Movers	움직이는 꼬마들
+Every app is a small person who does it.	앱마다 그 일을 하는 작은 사람입니다.
+Street Party	거리 축제
+Drums, horns, bunting and paper bits. Something is always playing or flying.	북과 나팔, 깃발 장식과 종이 조각. 늘 무언가가 울리거나 날립니다.
+Line with a Lamp	불 켜진 선
+Fine, airy lines, and a few of the icons have the light on.	가늘고 시원한 선. 몇몇 아이콘에는 불이 켜져 있습니다.
+Broken Line	끊어진 선
+One line that opens once or twice, and your eye closes it.	한두 번 끊어진 선. 나머지는 눈이 이어 줍니다.
+A Folder for Each	저마다의 폴더
+The same pale blue folder for every app, with its sign cut into the corner.	앱마다 똑같은 하늘색 폴더. 모서리에 기호를 오려 냈습니다.
+Hilltop Watch	언덕 위 망루
+A watchtower and a small house on green hills, painted with a thick dark line.	푸른 언덕 위의 망루와 작은 집. 굵고 어두운 선으로 그렸습니다.
+Satin Dusk	새틴 노을
+Sheets of satin paper before a low sun, each with a soft shadow of its own color.	낮은 해 앞에 겹친 새틴 종이. 저마다 자기 색의 부드러운 그림자를 드리웁니다.
+Pastel Street	파스텔 거리
+A street corner on a stone quay, with small houses, awnings and plants, and still water.	돌로 쌓은 물가의 길모퉁이. 작은 집과 차양, 화초, 그리고 잔잔한 물.
+Painted wooden blocks stand like a small town, with one thread laid and sewn around them.	작은 마을처럼 서 있는 색칠한 나무 블록. 그 둘레를 실 한 가닥이 꿰매듯 돕니다.
+Out of the door	문밖으로
+Hills, streets, lakes and dunes	언덕, 거리, 호수, 모래언덕
+From up here you can see tomorrow coming.	이 위에서는 내일이 오는 게 보여요.
+Four shops, one bench, and time for a cake.	가게 넷, 벤치 하나, 그리고 케이크 먹을 시간.
+The hills put on something nice for the evening.	언덕도 저녁을 위해 멋을 냈어요.
+Somebody is always awake here.	여기엔 늘 누군가 깨어 있어요.
+The whole evening, cut out of paper.	저녁 풍경을 통째로 종이에서 오려 냈어요.
+Cold air, clear head, nobody else up here.	차가운 공기, 맑은 머리, 그리고 이 위엔 아무도 없어요.
+One boat, and the evening has no hurry.	배 한 척, 그리고 서두르지 않는 저녁.
+A window that has its own weather.	자기만의 날씨를 가진 창문.
+Sit down. The rest can wait.	앉으세요. 나머지는 기다려도 돼요.
+Everybody can look in, and nobody minds.	누구나 들여다볼 수 있고, 아무도 신경 쓰지 않아요.
+The desert keeps the light on for you.	사막이 당신을 위해 불을 켜 두었어요.
+The evening sun, in many small windows.	작은 창마다 담긴 저녁 해.
+One orange juice, please, with everything.	오렌지 주스 한 잔, 다 넣어서요.
+The river took its time. So can you.	강은 서두르지 않았어요. 당신도 그래도 돼요.
+No ferry before Monday. What a pity.	월요일까지 배가 없대요. 아쉬워라.
+The wind draws it new every night.	바람이 밤마다 새로 그려요.
+One yellow thing, and nothing else.	노란 것 하나, 그것뿐.
+Doors open at eight. Wear something green.	여덟 시에 문을 열어요. 초록색을 입고 오세요.
+The record is still warm.	레코드가 아직 따뜻해요.
+Sixteen sunrises a day, and all of them yours.	하루에 열여섯 번의 해돋이, 모두 당신 거예요.
+Folded paper, oak, and a light you can sleep beside.	접은 종이, 참나무, 곁에 두고 잠들 수 있는 불빛.
+Blown glass with a small fire inside.	작은 불을 품은 유리.
+Little Stones	작은 돌
+Every app laid from small stones, with pale mortar in between.	앱마다 작은 돌을 놓아 만들고, 사이는 밝은 줄눈으로 메웠습니다.
+Sewn On	꿰매 붙인 것
+Embroidered patches with a thick rim, as on a favorite jacket.	아끼는 재킷에 붙인 것처럼, 테두리가 도톰한 자수 패치.
+Blue Brushwork	푸른 붓질
+White glazed things, painted with a few quick strokes of blue.	흰 유약을 입힌 물건에 푸른 붓질 몇 번.
+Loud Dots	시끌벅적 점
+Thick ink, loud colors and printed dots, as in an old comic.	굵은 잉크와 강렬한 색, 인쇄된 망점. 옛날 만화처럼.
+Washed Ashore	떠밀려온 것들
+Driftwood, rope, shells and old enamel, found after high tide.	유목과 밧줄, 조개껍데기와 낡은 법랑. 밀물이 지난 뒤에 주웠습니다.
+Leather and Brass	가죽과 황동
+Out of an old study: leather, brass, dark wood and red sealing wax.	오래된 서재에서. 가죽과 황동, 짙은 나무와 붉은 봉랍.
+Pebble Fish	조약돌 물고기
+One large fish of river pebbles, laid between still, plain stones.	강 조약돌로 만든 큰 물고기 한 마리, 고요하고 수수한 돌 사이에.
+Jean Jacket	청재킷
+Dark denim from near: one seam, one pocket and a few embroidered patches.	가까이서 본 짙은 데님. 솔기 하나, 주머니 하나, 그리고 자수 패치 몇 개.
+Blue Cup	파란 잔
+A white cup from near with three strokes of blue, in the shade of a blue room.	푸른 방 그늘 속, 푸른 붓질 세 번이 있는 흰 잔.
+Rooftop Leap	지붕 위의 도약
+A cat leaps from roof to roof at dusk, in thick ink and printed dots.	해 질 녘 지붕에서 지붕으로 뛰는 고양이. 굵은 잉크와 망점으로.
+Low Tide	썰물
+Wet gray sand seen from above, a line of foam where the wave stopped, and one scallop shell.	위에서 본 젖은 회색 모래. 파도가 멈춘 자리의 거품 선, 그리고 가리비 껍데기 하나.
+Old Spines	오래된 책등
+Worn books in wine-red leather side by side on a shelf, with raised bands and gilt ornaments.	선반에 나란히 선 낡은 와인색 가죽 책들. 도드라진 띠와 금박 장식이 있습니다.
+He has been swimming here for years.	벌써 몇 년째 여기서 헤엄치고 있어요.
+Every patch has a story. Ask.	패치마다 이야기가 있어요. 물어보세요.
+The tea is ready, and the morning is blue.	차가 준비됐고, 아침은 파랗습니다.
+Nobody saw it. It was a perfect jump.	아무도 못 봤지만, 완벽한 점프였어요.
+The sea has gone out and left you something.	바다가 물러가며 무언가를 남겨 두었어요.
+One more chapter, then sleep.	한 장만 더 읽고, 자요.
+From close up	아주 가까이
+One thing, and you can almost touch it	물건 하나, 손에 닿을 듯이
+Rolled Paper	돌돌 만 종이
+Strips of colored paper, rolled up and stood on edge, seen from above.	색종이 띠를 말아 세우고 위에서 본 모습.
+Iced Cookies	아이싱 쿠키
+Baked, iced and decorated with sugar pearls. Please do not eat the phone.	굽고, 아이싱을 입히고, 설탕 구슬로 꾸몄습니다. 전화기는 먹지 마세요.
+Mid-Century	50년대
+Things of the fifties in mustard, teal and rust, with sprayed grain.	겨자색, 청록색, 적갈색의 50년대 물건들. 뿌린 듯한 알갱이가 있습니다.
+Snowed In	눈에 갇힌 날
+Wood, wool and brass, and fresh snow on everything that looks up.	나무와 털실과 황동, 위를 향한 곳마다 갓 내린 눈.
+Burin and Ink	뷰린과 잉크
+Engraved in fine lines that swell in the shade, in blue-black and red.	그늘에서 굵어지는 가는 선으로 새겼습니다. 검푸른색과 빨간색으로.
+Curled Garden	종이 정원
+A garden of rolled paper on dark plum card, with a round flower below the clock.	짙은 자두색 판지 위의 종이 정원. 시계 아래 둥근 꽃 한 송이.
+Icing	아이싱
+One cookie as large as the screen: dark chocolate icing, a piped flower and a few sugar pearls.	화면만 한 쿠키 하나. 다크 초콜릿 아이싱에 짜서 그린 꽃과 설탕 구슬 몇 알.
+Kidney Table	콩팥 모양 탁자
+A low table of the fifties with a lamp and one leaf, in muted colors and sprayed grain.	램프와 잎 하나가 놓인 50년대의 낮은 탁자. 차분한 색과 뿌린 듯한 알갱이.
+Quiet Firs	고요한 전나무
+Firs under the first snow, a calm white slope, and one lit window far away.	첫눈 쌓인 전나무, 고요한 흰 비탈, 그리고 멀리 불 켜진 창 하나.
+Uncharted Island	지도에 없는 섬
+An engraved sea chart of an island that is on no other map, a small ship, and much empty water.	다른 지도에는 없는 섬을 새긴 해도. 작은 배 한 척과 넓은 빈 바다.
+It grows without water.	물 없이도 자라요.
+Look, but do not nibble.	보기만 하고, 깨물지는 마세요.
+The record is still playing in the next room.	옆방에서는 아직 레코드가 돌고 있어요.
+Somebody left the light on for you.	누군가 당신을 위해 불을 켜 두었어요.
+X marks something. Nobody knows what.	X 표시에 무언가 있어요. 무엇인지는 아무도 몰라요.
+Five Chalks	다섯 가지 분필
+White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.	거친 칠판에 흰색, 노랑, 분홍, 파랑, 초록 분필. 가루를 후 불어 보세요.
+First Lesson	첫 수업
+A green board with the sun and its planets in five chalks, half of it wiped away.	다섯 가지 분필로 태양과 행성을 그린 초록 칠판. 절반은 이미 지워졌어요.
+The bell rang, and nobody wanted to go.	종이 울렸지만 아무도 가고 싶어 하지 않았어요.
+Foil Balloons	은박 풍선
+Blown up from shiny foil, with a flat seam and small creases all around.	반짝이는 은박을 부풀렸어요. 납작한 이음매와 둘레의 잔주름까지.
+Let Go	놓아주기
+Three foil balloons drift up into a calm evening sky, over the lights of a small town.	작은 마을의 불빛 위, 고요한 저녁 하늘로 은박 풍선 세 개가 떠올라요.
+The best part of the party was after it.	파티에서 가장 좋았던 건 끝난 뒤였어요.
+Pressed Flowers	누름꽃
+Laid from dried leaves, petals, seeds and twigs, as on a page of an old plant book.	마른 잎과 꽃잎, 씨앗, 잔가지를 오래된 식물 표본책처럼 놓았어요.
+Plant Press	식물 표본
+A large fern, a daisy and a cosmos, pressed flat on deep green card and held by strips of paper.	짙은 초록 판지 위에 커다란 고사리와 꽃 두 송이. 가는 종이띠로 붙였어요.
+Last summer, kept between two pages.	두 쪽 사이에 간직한 지난여름.
+Cogs and Springs	톱니와 태엽
+Every app is a small machine of brass and steel, and most of them would really run.	앱마다 황동과 강철로 된 작은 기계. 대부분은 정말로 움직일 거예요.
+Behind the Dial	시계판 뒤에서
+The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow.	커다란 옛 시계의 속. 황동 톱니바퀴와 밸런스, 푸른 나사가 반쯤 그늘에 있어요.
+It has never been late. You have.	이 시계는 늦은 적이 없어요. 늦은 건 당신이죠.
+Inlaid Wood	나무 상감
+Every app is a small wooden thing, sawn, fitted and polished from many kinds of wood.	앱마다 여러 나무를 켜고 맞추고 윤을 낸 작은 물건이에요.
+Inlaid Sky	나무 상감 하늘
+Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.	낮에는 해, 밤에는 달. 고요한 언덕을 단풍나무, 참나무, 올리브나무와 옹이 무늬로 맞췄어요.
+Somebody cut out the sun with a very small saw.	누군가 아주 작은 톱으로 해를 오려 냈어요.
+Poured Sweets	틀에 부은 사탕
+Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shines right through.	앱마다 젤리, 감초, 초콜릿, 설탕으로 만든 과자. 빛이 그대로 비쳐요.
+Spilled Sweets	쏟아진 사탕
+A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.	푸른 설탕 종이 위의 커다란 사탕 몇 개. 빛이 젤리를 지나 종이에 색을 드리워요.
+Nobody saw anything. Least of all the bear.	아무도 아무것도 못 봤어요. 곰은 더더욱요.
+Tin Toys	양철 장난감
+Every app is an old toy of printed tin, with bent tabs, rivets and a little paint worn off.	앱마다 오래된 양철 장난감. 접힌 이음새와 리벳, 살짝 벗겨진 칠까지.
+Tin Fairground	양철 놀이공원
+A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.	푸른 언덕 위의 양철 놀이공원. 대관람차와 줄무늬 천막, 회전목마. 밤에는 등이 켜져요.
+One more ride. The tent can wait.	한 번만 더 타요. 천막은 기다려 줄 거예요.
+Felt	펠트
+Every app is sewn of thick wool felt, stuffed, stitched round the edge and closed with a button.	앱마다 두툼한 양모 펠트로 꿰맸어요. 솜을 채우고 가장자리를 감친 뒤 단추로 여몄죠.
+Felt Garden	펠트 정원
+Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.	솜을 채운 꽃과 버섯, 바늘꽂이 고슴도치. 두툼한 양모 펠트로 꿰맨 정원의 낮과 밤.
+The hedgehog looks after the pins.	바늘은 고슴도치가 맡아 둘게요.

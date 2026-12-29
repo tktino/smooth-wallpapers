@@ -1,0 +1,64 @@
+{
+  "id": "moon-over-dunes",
+  "name": "Moon over Dunes",
+  "kind": "scene",
+  "category": "day-and-night",
+  "order": 171,
+  "about": "A warm light in a ball of glass, floating over violet dunes.",
+  "added": "2026-12-28",
+  "tags": [
+    "glass",
+    "moon",
+    "dunes",
+    "desert",
+    "night",
+    "sand",
+    "blue",
+    "violet",
+    "day and night"
+  ],
+  "lights": [
+    {
+      "at": 0,
+      "tall": "tall-0.webp",
+      "wide": "wide-0.webp",
+      "frontTall": "front-tall-0.webp",
+      "frontWide": "front-wide-0.webp"
+    },
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp",
+      "frontTall": "front-tall-1.webp",
+      "frontWide": "front-wide-1.webp"
+    },
+    {
+      "at": 2,
+      "tall": "tall-2.webp",
+      "wide": "wide-2.webp",
+      "frontTall": "front-tall-2.webp",
+      "frontWide": "front-wide-2.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp",
+      "frontTall": "front-tall-3.webp",
+      "frontWide": "front-wide-3.webp"
+    }
+  ],
+  "peak": {
+    "tall": [
+      0.5083,
+      0.2837
+    ],
+    "wide": [
+      0.5027,
+      0.2825
+    ]
+  },
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

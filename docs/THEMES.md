@@ -1,16 +1,19 @@
 # Themes, version 1
 
-A theme dresses a whole home at once: the wallpaper, the icons, the widgets and the dock. There are two kinds. A `room` is a modern interior that we invented: one color, one large shape, real materials and light. A `craft` comes from one place and one craft, and it says which. A theme is data: pictures, colors and a few numbers. There is no code in it.
+A theme dresses a whole home at once: the wallpaper, the icons, the widgets and the dock. There are three kinds. A `room` is a modern interior that we invented: one color, one large shape, real materials and light. A `craft` comes from one place and one craft, and it says which. A `scene` is a place we made up: a hill, a street, a lake. A theme is data: pictures, colors and a few numbers. There is no code in it.
 
 Three pictures are enough to make one for yourself: [MAKE-YOUR-OWN.md](MAKE-YOUR-OWN.md).
 
-`tools/themes.py` checks every theme and writes `themes/themes.json`. The previews are pictures of the real home, written by a test of the launcher and taken in with `--from`. When a color, a picture or an icon of a theme changes, the check asks for new ones. `tools/dress.py` puts one on and draws a home with it, by day and by night. A launcher does the same.
+`tools/themes.py` checks every theme and writes `themes/themes.json`. The previews are pictures of the real home, written by a test of the launcher, or drawn by `tools/preview.py`, which puts everything where the launcher puts it. Both are taken in with `--from`, and a picture of the real home may replace a drawn one at any time. When a color, a picture or an icon of a theme changes, the check asks for new ones. `tools/dress.py` puts one on and draws a home with it, by day and by night. A launcher does the same.
+
+The check also looks behind the clock, where it really stands: white must be 4.5 to 1 there on the bare picture, by day and by night, with at most 5 % hard edges. What stands in front may cover the foot of one or two digits, as a peak does, but never cut all four with a straight edge. `python3 tools/preview.py --behind` prints the numbers. Where a wall or a sky is too bright, `python3 tools/deepen.py <wallpaper>` makes it deeper and leaves what stands in front as it is.
 
 ```
 python3 themes/<id>/make.py           paints the parts
 python3 tools/dress.py <id> <folder>  a whole home, to look at
+python3 tools/preview.py <id>         draws its previews, day and night
 python3 tools/themes.py               check, list
-python3 tools/themes.py --from <folder>  new previews from the real home, then check and list
+python3 tools/themes.py --from <folder>  new previews from a folder, then check and list
 python3 tools/themes.py --check       change nothing, fail when something is wrong
 ```
 
@@ -23,7 +26,7 @@ python3 tools/themes.py --check       change nothing, fail when something is wro
 | Field | What it says |
 | --- | --- |
 | `id` | Its folder. Never changes. |
-| `kind` | `room` or `craft`. Left out, it is `craft`. The list always says it. |
+| `kind` | `room`, `scene` or `craft`. Left out, it is `craft`. The list always says it. |
 | `name`, `about` | For people |
 | `place`, `craft` | Only for a craft, and needed there |
 | `story` | Only for a craft. Three short pieces: where this comes from. Everything in it stands in a source. |
@@ -52,6 +55,8 @@ One light:
 **`sign`** has a `color`, and may have `image` (a material, stretched over the whole icon and seen only where the sign is), `grid` (`[across, down]`: the sign is set on a grid first, as in embroidery), `edge` (light on its upper edge, below 0 for one that is pressed in), `shadow` (how dark, 0 to 1) and `dark` (its color), and `rim` (`color` and `width`: a line around it).
 
 **`card`** has a `tile`, a picture that repeats without a seam, 3 pixels for one dp. It may have a `border` in nine parts: a square picture whose corners are `slice` pixels large. The parts between the corners repeat a whole number of times and are stretched a little to fit. `corner` is how round the picture is, in pixels, and the border is made larger or smaller until that is as round as the widget. `inset` is how far words stay from the edge, in dp.
+
+**A scene** (`"kind": "scene"`) is a theme for a wallpaper that is neither a room nor a craft: a street, a coast, a game. It is invented like a room and has none of the fields of a craft. `tools/cards.py` draws what its widgets and dock are made of; the edge belongs to the picture, as the squares of a cab or the awning of a shop. No two themes wear the same icon set.
 
 ## Icons of apps stay theirs
 

@@ -22,16 +22,60 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | Filled Outline | Bright things with a thick dark line | `icons/filled-outline/` |
 | Sticker | Cut out with a white border, many with a face | `icons/sticker/` |
 | Gradient | Large soft shapes that shine through each other | `icons/gradient/` |
-| Pixel | 24 by 24 dots with a dark line | `icons/pixel/` |
 | Neon | Bent tubes of light on dark glass | `icons/neon/` |
 | Flat | Plain color, folded once down the middle | `icons/flat/` |
 | Frosted Glass | A frosted pane, something bright behind it | `icons/frosted-glass/` |
-| Colored Outline | Thick lines in two colors | `icons/colored-outline/` |
-| Building Blocks | Circles, squares and triangles in five colors | `icons/building-blocks/` |
+| Pixel | 27 by 27 dots, with a dark line and a light one | `icons/pixel/` |
 | Two Inks | Red and blue from a small press, a little out of place | `icons/two-inks/` |
-| Linocut | One dark red ink and cuts of light | `icons/linocut/` |
+| Building Blocks | Circles, squares and triangles in five colors | `icons/building-blocks/` |
 | On Foot | Every app has legs, most have a face | `icons/on-foot/` |
-| Folded | Folded paper in cream and oak, lit from inside at night | `icons/folded/` |
+| Colored Outline | Thick lines in two colors | `icons/colored-outline/` |
+| Linocut | One dark red ink and cuts of light | `icons/linocut/` |
+| Front Desk | Small things of black lacquer, steel and leather, with one blue | `icons/front-desk/` |
+| Stained Glass | Colored panes in lead, light behind them | `icons/stained-glass/` |
+| Big and Clear | Three large shapes at most, strong color, a thick edge | `icons/big-and-clear/` |
+| Woodblock | Flat inks that fade by hand, a fine dark line | `icons/woodblock/` |
+| Gold and Black Twenties | Black lacquer, gold rims, rays and steps | `icons/gold-and-black/` |
+| Soft Glow | Small painted things with round edges, light shining through | `icons/soft-glow/` |
+| Blue Studio | Glossy white and blue things, a little black, one bright accent | `icons/blue-studio/` |
+| Fruit Stand | Things to eat in the shape of the usual sign | `icons/fruit-stand/` |
+| Line and One Blue | A heavy even outline, exactly one part filled with blue | `icons/line-and-one-blue/` |
+| Color Cards | One very thick round line on a bright card | `icons/color-cards/` |
+| Lit Tiles | Tiles of one deep color, a raised sign and its glow | `icons/lit-tiles/` |
+| Adventure Bag | Chunky treasures, a thick black line, flat steps of shade | `icons/adventure-bag/` |
+| Colored Shadow | Soft stacked shapes, each with a shadow in its own color | `icons/colored-shadow/` |
+| Night Tiles | A thin white sign that floats above a dark slanted tile | `icons/night-tiles/` |
+| Pastel Corner | Small pastel boxes, all seen from the same corner | `icons/pastel-corner/` |
+| Blocks and Thread | Flat squares, circles and quarters with one fine line | `icons/blocks-and-thread/` |
+| One Ribbon | One broad band that folds over itself | `icons/one-ribbon/` |
+| Chubby | One fat soft shape in one color, signs are holes | `icons/chubby/` |
+| Gray and Black | Two solid parts, gray and black; at night dark gray and white | `icons/gray-and-black/` |
+| Small Planets | Things from space in black, with short gray strokes | `icons/small-planets/` |
+| One Dot of Black | A pale gray shape with one small black thing | `icons/one-dot-of-black/` |
+| Little Movers | A small person in one thick line who does what the app does | `icons/little-movers/` |
+| Street Party | Drums, horns, bunting and paper bits, flat and round | `icons/street-party/` |
+| Line with a Lamp | A fine open line, a few of them lit in violet | `icons/line-with-a-lamp/` |
+| Broken Line | One outline with one or two gaps | `icons/broken-line/` |
+| A Folder for Each | One pale blue folder, the sign cut into its corner | `icons/folder-for-each/` |
+| Little Stones | Small cut stones in pale mortar, laid along the shape | `icons/little-stones/` |
+| Sewn On | Embroidered patches with a thick rim in the shape of the thing | `icons/sewn-on/` |
+| Blue Brushwork | White glaze with quick strokes of blue | `icons/blue-brushwork/` |
+| Loud Dots | Thick black ink, loud colors, printed dots in the shade | `icons/loud-dots/` |
+| Washed Ashore | Things of driftwood, rope, shell and enamel, a little sandy | `icons/washed-ashore/` |
+| Leather and Brass | Things of an old study in leather, brass, wood and paper | `icons/leather-and-brass/` |
+| Rolled Paper | Strips of colored paper, rolled and standing on edge | `icons/rolled-paper/` |
+| Iced Cookies | Baked cookies with smooth icing, piped lines and sugar pearls | `icons/iced-cookies/` |
+| Mid-Century | Things of the fifties with sprayed grain and a line set slightly beside | `icons/mid-century/` |
+| Snowed In | Things of wood, knitted wool and brass with snow on top | `icons/snowed-in/` |
+| Burin and Ink | Engraved lines that swell and cross in the shade, in two inks | `icons/burin-and-ink/` |
+| Five Chalks | Dusty strokes and hatching in five chalks | `icons/five-chalks/` |
+| Foil Balloons | Shiny foil blown up, with a welded seam and creases | `icons/foil-balloons/` |
+| Pressed Flowers | Dried leaves, petals, seeds and twigs, laid by hand | `icons/pressed-flowers/` |
+| Cogs and Springs | Bare works of brass and steel with blue screws and red stones | `icons/cogs-and-springs/` |
+| Inlaid Wood | Things of many woods, fitted together piece by piece | `icons/inlaid-wood/` |
+| Poured Sweets | Clear jelly, licorice, chocolate and sugar, poured into molds | `icons/poured-sweets/` |
+| Tin Toys | Old toys of printed tin with bent tabs and worn paint | `icons/tin-toys/` |
+| Felt | Things of thick wool felt, stuffed and sewn by hand | `icons/felt/` |
 
 ## The 61 jobs
 
@@ -48,17 +92,45 @@ Every set has all of them: phone, messages, mail, camera, photos, maps, calendar
 
 `tools/drawing.py` draws them the way the launcher does.
 
+## Drawings for single apps
+
+Apps with the same purpose get the same picture, so the most used ones also get a drawing of their own. These are own designs too: what the app does, never its logo, letter, mascot or shape.
+
+`icons/apps.json` holds them, `{"format": 1, "apps": {id: {...}}}`:
+
+- **id** is a kind and a number, like `chat-04`. It never names a brand. An id that has been published is never used again or given another meaning.
+- **name** says what is drawn, 1 to 24 letters.
+- **job** is one of the 61, for the fallback.
+- **colors** and **layers** are those of `drawings.json`. **looks** gives the colors, and on a tile the plate, for the looks `night`, `gloss`, `gold` and `gold-day`, as `jobs` does in a look of `drawings.json`. `python3 tools/apps.py looks` writes `gloss`, `gold` and `gold-day`.
+
+Which app gets which id is a table in the launcher. It is not part of this repository.
+
+**What a launcher does.** It fetches `apps.json` where it fetches `drawings.json`, so all four Drawn sets have these drawings. Picture sets have none yet. Their extras will come later in a few mixed packs. A launcher never fetches single pictures of them, because that would tell the server what kinds of apps a phone has. If a set has no picture for an app, the app gets the set's picture for `job`, but only if no other app on this phone has that picture already; otherwise it keeps its own icon. A person's own choice always wins over the table, and one switch turns all of it off. Apps of a faith keep their own icon: nobody's faith becomes a set of buttons.
+
+`python3 tools/apps.py` checks the drawings (so does `tools/icons.py`), makes sheets, and counts for every country how many of its top apps have a drawing.
+
+## About the icons
+
+The icons here are original drawings for use on a person's own home screen. They change how an icon looks there and nothing in the app itself. Anyone can switch back to the original icons at any time.
+
+They are not logos. They are not made, approved or sponsored by the makers of any app, and this project has no connection with those makers. Names and trademarks belong to their owners and are used only to say which app a drawing is for.
+
+Rights holders can write to support@getprisms.com. We will review the drawing and remove it where that is right.
+
+Contributions: only your own original drawings. No logos, letter marks, mascots, or altered versions of them.
+
 ## Pictures
 
 `icons/<set>/<job>.webp` is 432 by 432 on a clear ground. The edge is in the picture and works on every wallpaper. Cut Paper brings its own tile: do not cut it again.
 
-Toy Shelf, Pastel Shelf and Glass Shelf have no edge in the picture. Their `day` and `night` carry a `halo` instead: `width` in units of 108 and how `solid` it is, 0 to 1. The launcher lays it under the picture, light on a dark ground and dark on any other. The soft shadow in the picture is thinner than the thing and gets none. Where the thing itself is, the halo is left out, so glass stays clear. Without the halo many of these icons are hard to see.
+Toy Shelf, Pastel Shelf, Glass Shelf, Front Desk, Soft Glow, Blue Studio, Fruit Stand, Color Cards, Lit Tiles, Adventure Bag, Pastel Corner, Blocks and Thread, One Ribbon, Chubby, Gray and Black, Small Planets, One Dot of Black, Street Party, A Folder for Each, Little Stones, Sewn On, Blue Brushwork, Loud Dots, Washed Ashore, Leather and Brass, Rolled Paper, Iced Cookies, Mid-Century, Snowed In, Burin and Ink, Five Chalks, Foil Balloons, Pressed Flowers, Cogs and Springs, Inlaid Wood, Poured Sweets, Tin Toys and Felt have no edge in the picture. Their `day` and `night` carry a `halo` instead: `width` in units of 108 and how `solid` it is, 0 to 1. The launcher lays it under the picture, light on a dark ground and dark on any other. The soft shadow in the picture is thinner than the thing and gets none. Where the thing itself is, the halo is left out, so glass stays clear. Without the halo many of these icons are hard to see.
 
-**Drawn in layers:** Filled Outline, Sticker, Gradient, Pixel, Neon, Flat, Frosted Glass, Colored Outline, Building Blocks, Two Inks, Linocut, On Foot and Folded come from `tools/styles/`. `fit.py` measures how much of its square a thing fills and makes light things a little larger and heavy ones a little smaller. `pack.py` writes the pictures, then `tools/icons.py` checks them.
+**Drawn in layers:** Filled Outline, Sticker, Gradient, Neon, Flat, Frosted Glass, Two Inks, Building Blocks, On Foot, Colored Outline, Linocut, Stained Glass, Big and Clear, Woodblock, Gold and Black Twenties, Line and One Blue, Color Cards, Lit Tiles, Adventure Bag, Colored Shadow, Night Tiles, Pastel Corner, Blocks and Thread, One Ribbon, Chubby, Gray and Black, Small Planets, One Dot of Black, Little Movers, Street Party, Line with a Lamp, Broken Line, A Folder for Each, Little Stones, Sewn On, Blue Brushwork, Loud Dots, Washed Ashore, Leather and Brass, Rolled Paper, Iced Cookies, Mid-Century, Snowed In, Burin and Ink, Five Chalks, Foil Balloons, Pressed Flowers, Cogs and Springs, Inlaid Wood, Poured Sweets, Tin Toys and Felt come from `tools/styles/`. `fit.py` measures how much of its square a thing fills and makes light things a little larger and heavy ones a little smaller. `pack.py` writes the pictures, then `tools/icons.py` checks them.
+
+**Rendered:** Front Desk is `tools/studio3d/office.py`, Soft Glow is `tools/studio3d/glow.py`, Blue Studio is `tools/studio3d/blue.py` and Fruit Stand is `tools/studio3d/fruit.py`, a small scene for every thing. `tools/small3d.py` follows the light in it and writes the pictures. It needs `tools/studio.py` and a graphics card.
 
 **Pixel** has 27 by 27 dots, 16 by 16 each in a picture of 432, and `"dots": 27` says so. A launcher takes the middle of every dot and enlarges by whole numbers, without a filter, so no dot is wider than another. Such a set has no halo: outside of its dark line is a light one, each one dot wide, so it stands out on any ground. `"needs": 2` keeps it from launchers that do not know dots.
-
-**The night may have pictures of its own.** Colored Outline has deep colors by day and light ones at night, Linocut changes its ink and its paper, and Folded has a light inside. In `sets.json` its night is `"drawn": "night"`, and those 61 pictures are in `icons/<set>/night/`. In `icons.json` `day` and `night` name the file of every job, so a launcher only has to follow the names. Both are measured on all three grounds.
+**The night may have pictures of its own.** Colored Outline has deep colors by day and light ones at night, and Linocut changes its ink and its paper. Line and One Blue, Blocks and Thread, Gray and Black, Small Planets, One Dot of Black, Little Movers, Line with a Lamp and Broken Line turn their dark parts light. In `sets.json` their night is `"drawn": "night"`, and those 61 pictures are in `icons/<set>/night/`. In `icons.json` `day` and `night` name the file of every job, so a launcher only has to follow the names. Both are measured on all three grounds.
 
 ## What the check asks for
 

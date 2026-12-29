@@ -476,36 +476,6 @@
    }
   },
   {
-   "id": "pixel",
-   "name": "Pixel",
-   "about": "Drawn dot by dot, 24 by 24, with light from above.",
-   "tags": [
-    "pixel",
-    "retro",
-    "colorful",
-    "outline"
-   ],
-   "colors": [
-    "#F2555A",
-    "#4A92FF",
-    "#FFC93C",
-    "#35CF7C",
-    "#8C6CFF",
-    "#1B1A3A"
-   ],
-   "by": "Smooth Launcher",
-   "license": "LicenseRef-Smooth-Wallpapers",
-   "added": "2026-12-28",
-   "dots": 27,
-   "needs": 2,
-   "day": {
-    "drawn": "all"
-   },
-   "night": {
-    "drawn": "all"
-   }
-  },
-  {
    "id": "neon",
    "name": "Neon",
    "about": "Bent tubes of light on dark glass, each in two or three colors.",
@@ -606,75 +576,33 @@
    }
   },
   {
-   "id": "colored-outline",
-   "name": "Colored Outline",
-   "about": "Thick lines in two colors: what a thing is, and what it does.",
+   "id": "pixel",
+   "name": "Pixel",
+   "about": "Drawn dot by dot, 24 by 24, with light from above.",
    "tags": [
-    "outline",
-    "line",
-    "two colors",
-    "modern"
-   ],
-   "colors": [
-    "#2B6BF0",
-    "#E23B45",
-    "#0B8A57",
-    "#6A4BE0",
-    "#BF5410",
-    "#D63A90"
-   ],
-   "by": "Smooth Launcher",
-   "license": "LicenseRef-Smooth-Wallpapers",
-   "added": "2026-12-28",
-   "day": {
-    "drawn": "all",
-    "halo": {
-     "width": 0.8,
-     "solid": 0.95
-    }
-   },
-   "night": {
-    "drawn": "night",
-    "halo": {
-     "width": 0.8,
-     "solid": 0.95
-    }
-   }
-  },
-  {
-   "id": "building-blocks",
-   "name": "Building Blocks",
-   "about": "Circles, squares and triangles in five colors, put together into things.",
-   "tags": [
-    "shapes",
-    "geometric",
+    "pixel",
+    "retro",
     "colorful",
-    "modern"
+    "outline"
    ],
    "colors": [
-    "#F2452D",
-    "#FFC21A",
-    "#2356F6",
-    "#12A56B",
-    "#FFA0C4",
-    "#15172B"
+    "#F2555A",
+    "#4A92FF",
+    "#FFC93C",
+    "#35CF7C",
+    "#8C6CFF",
+    "#1B1A3A"
    ],
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-28",
+   "dots": 27,
+   "needs": 2,
    "day": {
-    "drawn": "all",
-    "halo": {
-     "width": 1.2,
-     "solid": 0.95
-    }
+    "drawn": "all"
    },
    "night": {
-    "drawn": "all",
-    "halo": {
-     "width": 1.2,
-     "solid": 0.95
-    }
+    "drawn": "all"
    }
   },
   {
@@ -712,18 +640,22 @@
    }
   },
   {
-   "id": "linocut",
-   "name": "Linocut",
-   "about": "One dark red ink, and light where the knife took the block away. At night the other way round.",
+   "id": "building-blocks",
+   "name": "Building Blocks",
+   "about": "Circles, squares and triangles in five colors, put together into things.",
    "tags": [
-    "print",
-    "linocut",
-    "one color",
-    "handmade"
+    "shapes",
+    "geometric",
+    "colorful",
+    "modern"
    ],
    "colors": [
-    "#A82A1C",
-    "#F8EBD3"
+    "#F2452D",
+    "#FFC21A",
+    "#2356F6",
+    "#12A56B",
+    "#FFA0C4",
+    "#15172B"
    ],
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -736,7 +668,7 @@
     }
    },
    "night": {
-    "drawn": "night",
+    "drawn": "all",
     "halo": {
      "width": 1.2,
      "solid": 0.95
@@ -780,20 +712,54 @@
    }
   },
   {
-   "id": "folded",
-   "name": "Folded",
-   "about": "Cream and oak paper, folded into things. At night a light burns inside.",
+   "id": "colored-outline",
+   "name": "Colored Outline",
+   "about": "Thick lines in two colors: what a thing is, and what it does.",
    "tags": [
-    "paper",
-    "folded",
-    "origami",
-    "warm"
+    "outline",
+    "line",
+    "two colors",
+    "modern"
    ],
    "colors": [
-    "#FFF3DC",
-    "#C8925A",
-    "#6A4124",
-    "#EA7429"
+    "#2B6BF0",
+    "#E23B45",
+    "#0B8A57",
+    "#6A4BE0",
+    "#BF5410",
+    "#D63A90"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.8,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "night",
+    "halo": {
+     "width": 0.8,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "linocut",
+   "name": "Linocut",
+   "about": "One dark red ink, and light where the knife took the block away. At night the other way round.",
+   "tags": [
+    "print",
+    "linocut",
+    "one color",
+    "handmade"
+   ],
+   "colors": [
+    "#A82A1C",
+    "#F8EBD3"
    ],
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -802,14 +768,1552 @@
     "drawn": "all",
     "halo": {
      "width": 1.2,
-     "solid": 0.85
+     "solid": 0.95
     }
    },
    "night": {
     "drawn": "night",
     "halo": {
      "width": 1.2,
-     "solid": 0.85
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "front-desk",
+   "name": "Front Desk",
+   "about": "Black lacquer, brushed steel and stitched leather, with one bright blue.",
+   "tags": [
+    "3d",
+    "office",
+    "steel",
+    "leather",
+    "blue",
+    "light and shadow"
+   ],
+   "colors": [
+    "#15161A",
+    "#C9CCD2",
+    "#0A55FF",
+    "#FF9408",
+    "#F2F0EC"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "stained-glass",
+   "name": "Stained Glass",
+   "about": "Panes of colored glass held by lead, with the light behind them.",
+   "tags": [
+    "glass",
+    "lead",
+    "light",
+    "colorful"
+   ],
+   "colors": [
+    "#D8453E",
+    "#F2B632",
+    "#2F9E5B",
+    "#2F74C9",
+    "#7A4FB0",
+    "#2A2C33"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "big-and-clear",
+   "name": "Big and Clear",
+   "about": "Three large shapes at most, strong color and a thick edge. Easy to see.",
+   "tags": [
+    "easy to see",
+    "large",
+    "high contrast",
+    "simple"
+   ],
+   "colors": [
+    "#0B0D12",
+    "#FFFFFF",
+    "#FFC400",
+    "#0A5BD8",
+    "#D62828"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
+  },
+  {
+   "id": "woodblock",
+   "name": "Woodblock",
+   "about": "Flat inks that fade by hand under a fine dark line.",
+   "tags": [
+    "print",
+    "wood",
+    "ink",
+    "calm"
+   ],
+   "colors": [
+    "#234A78",
+    "#D9552F",
+    "#E8AE3C",
+    "#5E8C57",
+    "#F7EBD0"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "gold-and-black",
+   "name": "Gold and Black Twenties",
+   "about": "Black lacquer and gold rays, as the 1920s loved them.",
+   "tags": [
+    "1920s",
+    "gold",
+    "black",
+    "elegant"
+   ],
+   "colors": [
+    "#0D0F16",
+    "#E9BE5C",
+    "#9A6719",
+    "#FFF0B8"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "soft-glow",
+   "name": "Soft Glow",
+   "about": "Small painted things with round edges, warm light shining through where they are thin.",
+   "tags": [
+    "3d",
+    "warm",
+    "round",
+    "colorful",
+    "light and shadow"
+   ],
+   "colors": [
+    "#F0543F",
+    "#F5BE3A",
+    "#2FA596",
+    "#4B8FE0",
+    "#F3E6CB"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "blue-studio",
+   "name": "Blue Studio",
+   "about": "Glossy white and blue things, with a little black and one bright accent.",
+   "tags": [
+    "3d",
+    "blue",
+    "white",
+    "glossy",
+    "clean"
+   ],
+   "colors": [
+    "#2AB4FF",
+    "#F4F4F8",
+    "#23252B",
+    "#FF4B45",
+    "#FFC928"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "fruit-stand",
+   "name": "Fruit Stand",
+   "about": "Everything is something to eat: fruit, bread, cheese and chocolate, in the shape of the app.",
+   "tags": [
+    "3d",
+    "food",
+    "fruit",
+    "colorful",
+    "playful"
+   ],
+   "colors": [
+    "#E3202A",
+    "#FFC93A",
+    "#E3A052",
+    "#4A2413",
+    "#7CBF3A",
+    "#F58FAE"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "line-and-one-blue",
+   "name": "Line and One Blue",
+   "about": "A heavy round line, and in every icon one part filled with blue.",
+   "tags": [
+    "line",
+    "blue",
+    "clean",
+    "bold",
+    "simple"
+   ],
+   "colors": [
+    "#2F6BFF",
+    "#14161F",
+    "#F4F6FF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "night"
+   }
+  },
+  {
+   "id": "color-cards",
+   "name": "Color Cards",
+   "about": "One very thick line on a loud card, sometimes too big for it.",
+   "tags": [
+    "cards",
+    "loud",
+    "colorful",
+    "bold",
+    "thick"
+   ],
+   "colors": [
+    "#FF5A3C",
+    "#FFD23F",
+    "#2D5BFF",
+    "#17B890",
+    "#F7A8D8"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "lit-tiles",
+   "name": "Lit Tiles",
+   "about": "Deep colored tiles under one lamp, each sign glowing on its own.",
+   "tags": [
+    "tiles",
+    "glow",
+    "dark",
+    "raised",
+    "light"
+   ],
+   "colors": [
+    "#3B2BB8",
+    "#0E6B5C",
+    "#A3264F",
+    "#FFFFFF",
+    "#FFC24B"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "adventure-bag",
+   "name": "Adventure Bag",
+   "about": "Treasures from a long journey, with a thick black line and a little crooked.",
+   "tags": [
+    "treasure",
+    "cartoon",
+    "chunky",
+    "colorful",
+    "adventure"
+   ],
+   "colors": [
+    "#E0482E",
+    "#F2B233",
+    "#3E8E5A",
+    "#3A6FB5",
+    "#15110F"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "colored-shadow",
+   "name": "Colored Shadow",
+   "about": "Soft shapes in layers, and each one throws a shadow in its own color.",
+   "tags": [
+    "gradient",
+    "layers",
+    "soft",
+    "bright",
+    "shadow"
+   ],
+   "colors": [
+    "#FF6A88",
+    "#FF9A3D",
+    "#7A5CFF",
+    "#22B8CF",
+    "#FFD166"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
+  },
+  {
+   "id": "night-tiles",
+   "name": "Night Tiles",
+   "about": "White signs that float above dark, slanted tiles and leave their light on them.",
+   "tags": [
+    "dark",
+    "tiles",
+    "white",
+    "light",
+    "floating"
+   ],
+   "colors": [
+    "#1B1D26",
+    "#3A3E4D",
+    "#FFFFFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
+  },
+  {
+   "id": "pastel-corner",
+   "name": "Pastel Corner",
+   "about": "Small boxes in cream, mint and rose, all seen from the same corner.",
+   "tags": [
+    "pastel",
+    "boxes",
+    "isometric",
+    "soft",
+    "small"
+   ],
+   "colors": [
+    "#FBEFD9",
+    "#BFE6D3",
+    "#F4B9C6",
+    "#CDBEF0",
+    "#4B3A66"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "blocks-and-thread",
+   "name": "Blocks and Thread",
+   "about": "Two or three flat blocks, and one fine thread laid beside them.",
+   "tags": [
+    "shapes",
+    "thread",
+    "flat",
+    "playful",
+    "minimal"
+   ],
+   "colors": [
+    "#E8483F",
+    "#F5B82E",
+    "#2BA8A0",
+    "#7A5BD0",
+    "#232838"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "night",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "one-ribbon",
+   "name": "One Ribbon",
+   "about": "Every app is one broad band that turns and folds over itself.",
+   "tags": [
+    "ribbon",
+    "band",
+    "folded",
+    "gradient",
+    "smooth"
+   ],
+   "colors": [
+    "#FF5F6D",
+    "#FFB03A",
+    "#6C5CE7",
+    "#1FA2C8",
+    "#2EBD85"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "chubby",
+   "name": "Chubby",
+   "about": "One fat, soft shape in one cheerful color. The signs are holes.",
+   "tags": [
+    "fat",
+    "soft",
+    "flat",
+    "cheerful",
+    "simple"
+   ],
+   "colors": [
+    "#FF6B4A",
+    "#FFC531",
+    "#3DBE7B",
+    "#4C8DFF",
+    "#B36BFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.7
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.7
+    }
+   }
+  },
+  {
+   "id": "gray-and-black",
+   "name": "Gray and Black",
+   "about": "Gray is the thing, black is the part that does something.",
+   "tags": [
+    "gray",
+    "black",
+    "calm",
+    "solid",
+    "night"
+   ],
+   "colors": [
+    "#8A8F9A",
+    "#15171C",
+    "#FFFFFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "night",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "small-planets",
+   "name": "Small Planets",
+   "about": "Every app is something from space, and something always circles or shines.",
+   "tags": [
+    "space",
+    "planets",
+    "black",
+    "gray",
+    "night"
+   ],
+   "colors": [
+    "#15171C",
+    "#9AA0AC",
+    "#FFFFFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "night",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "one-dot-of-black",
+   "name": "One Dot of Black",
+   "about": "Calm, pale gray shapes with one small black thing, where you look first.",
+   "tags": [
+    "gray",
+    "pale",
+    "calm",
+    "minimal",
+    "night"
+   ],
+   "colors": [
+    "#C9CDD6",
+    "#15171C",
+    "#4A4F5C"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "night",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "little-movers",
+   "name": "Little Movers",
+   "about": "Every app is a small person who does it.",
+   "tags": [
+    "people",
+    "motion",
+    "line",
+    "playful",
+    "night"
+   ],
+   "colors": [
+    "#14161F",
+    "#F4F6FF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "night"
+   }
+  },
+  {
+   "id": "street-party",
+   "name": "Street Party",
+   "about": "Drums, horns, bunting and paper bits. Something is always playing or flying.",
+   "tags": [
+    "party",
+    "music",
+    "confetti",
+    "colorful",
+    "happy"
+   ],
+   "colors": [
+    "#FF7A2F",
+    "#F0438C",
+    "#28A864",
+    "#FFCB2E",
+    "#7B4FD6"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "line-with-a-lamp",
+   "name": "Line with a Lamp",
+   "about": "Fine, airy lines, and a few of the icons have the light on.",
+   "tags": [
+    "line",
+    "fine",
+    "violet",
+    "airy",
+    "night"
+   ],
+   "colors": [
+    "#262A3B",
+    "#7C5CFF",
+    "#E4DCFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "night"
+   }
+  },
+  {
+   "id": "broken-line",
+   "name": "Broken Line",
+   "about": "One line that opens once or twice, and your eye closes it.",
+   "tags": [
+    "line",
+    "minimal",
+    "open",
+    "simple",
+    "night"
+   ],
+   "colors": [
+    "#1B1E29",
+    "#FFFFFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "night"
+   }
+  },
+  {
+   "id": "folder-for-each",
+   "name": "A Folder for Each",
+   "about": "The same pale blue folder for every app, with its sign cut into the corner.",
+   "tags": [
+    "folders",
+    "blue",
+    "flat",
+    "tidy",
+    "office"
+   ],
+   "colors": [
+    "#A9D2FF",
+    "#2E6FE0",
+    "#FFFFFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "little-stones",
+   "name": "Little Stones",
+   "about": "Every app laid from small stones, with pale mortar in between.",
+   "tags": [
+    "mosaic",
+    "stone",
+    "handmade",
+    "warm",
+    "colorful"
+   ],
+   "colors": [
+    "#C8402F",
+    "#E0A233",
+    "#2E9C98",
+    "#2F6FB8",
+    "#F6EDDC"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "sewn-on",
+   "name": "Sewn On",
+   "about": "Embroidered patches with a thick rim, as on a favorite jacket.",
+   "tags": [
+    "embroidery",
+    "patches",
+    "thread",
+    "colorful",
+    "retro"
+   ],
+   "colors": [
+    "#D8372F",
+    "#F3B32B",
+    "#1F9C94",
+    "#6FB9E6",
+    "#F58FA3"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "blue-brushwork",
+   "name": "Blue Brushwork",
+   "about": "White glazed things, painted with a few quick strokes of blue.",
+   "tags": [
+    "porcelain",
+    "blue",
+    "white",
+    "brush",
+    "glossy"
+   ],
+   "colors": [
+    "#1F4FC4",
+    "#7FA6EE",
+    "#FFFFFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.4,
+     "solid": 1
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.4,
+     "solid": 1
+    }
+   }
+  },
+  {
+   "id": "loud-dots",
+   "name": "Loud Dots",
+   "about": "Thick ink, loud colors and printed dots, as in an old comic.",
+   "tags": [
+    "comic",
+    "dots",
+    "ink",
+    "loud",
+    "colorful"
+   ],
+   "colors": [
+    "#E8283C",
+    "#FFC21F",
+    "#1FA8F0",
+    "#7A3CF0",
+    "#14101C"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "washed-ashore",
+   "name": "Washed Ashore",
+   "about": "Driftwood, rope, shells and old enamel, found after high tide.",
+   "tags": [
+    "beach",
+    "driftwood",
+    "rope",
+    "shells",
+    "sea"
+   ],
+   "colors": [
+    "#1F8F96",
+    "#D8452F",
+    "#B08A5A",
+    "#F1E8D6",
+    "#1F3A5C"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "leather-and-brass",
+   "name": "Leather and Brass",
+   "about": "Out of an old study: leather, brass, dark wood and red sealing wax.",
+   "tags": [
+    "vintage",
+    "leather",
+    "brass",
+    "wood",
+    "library"
+   ],
+   "colors": [
+    "#7A2430",
+    "#C99A3C",
+    "#6B3F22",
+    "#F0E4C8",
+    "#1F5A46"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "rolled-paper",
+   "name": "Rolled Paper",
+   "about": "Strips of colored paper, rolled up and stood on edge, seen from above.",
+   "tags": [
+    "paper",
+    "rolls",
+    "handmade",
+    "colorful",
+    "garden"
+   ],
+   "colors": [
+    "#D9483B",
+    "#E9A23B",
+    "#2FA39A",
+    "#4F7FD0",
+    "#8C5BB5"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "iced-cookies",
+   "name": "Iced Cookies",
+   "about": "Baked, iced and decorated with sugar pearls. Please do not eat the phone.",
+   "tags": [
+    "cookies",
+    "icing",
+    "sweet",
+    "baked",
+    "colorful"
+   ],
+   "colors": [
+    "#E23E68",
+    "#5FC7AE",
+    "#F6C744",
+    "#8FC4F0",
+    "#B9824A"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "mid-century",
+   "name": "Mid-Century",
+   "about": "Things of the fifties in mustard, teal and rust, with sprayed grain.",
+   "tags": [
+    "fifties",
+    "retro",
+    "grain",
+    "teal",
+    "mustard"
+   ],
+   "colors": [
+    "#E0562F",
+    "#1F8C92",
+    "#E9AE33",
+    "#8DA23A",
+    "#F6EBD0"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "snowed-in",
+   "name": "Snowed In",
+   "about": "Wood, wool and brass, and fresh snow on everything that looks up.",
+   "tags": [
+    "winter",
+    "snow",
+    "wool",
+    "wood",
+    "cozy"
+   ],
+   "colors": [
+    "#B3262E",
+    "#1F6B4A",
+    "#E0A93A",
+    "#9A6235",
+    "#F5F9FF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "burin-and-ink",
+   "name": "Burin and Ink",
+   "about": "Engraved in fine lines that swell in the shade, in blue-black and red.",
+   "tags": [
+    "engraving",
+    "lines",
+    "ink",
+    "red",
+    "classic"
+   ],
+   "colors": [
+    "#1E2A44",
+    "#D8382F",
+    "#F5EBD3"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "five-chalks",
+   "name": "Five Chalks",
+   "about": "White, yellow, pink, blue and green chalk on a rough board. Blow off the dust.",
+   "tags": [
+    "chalk",
+    "school",
+    "hand-drawn",
+    "colorful",
+    "playful"
+   ],
+   "colors": [
+    "#F4F1E6",
+    "#F2C230",
+    "#F0709A",
+    "#57AEEA",
+    "#6BD17A"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "foil-balloons",
+   "name": "Foil Balloons",
+   "about": "Blown up from shiny foil, with a flat seam and small creases all around.",
+   "tags": [
+    "balloons",
+    "foil",
+    "shiny",
+    "party",
+    "colorful"
+   ],
+   "colors": [
+    "#D93A52",
+    "#E5B23C",
+    "#7A4FC0",
+    "#3E8FD0",
+    "#2FA38C"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "pressed-flowers",
+   "name": "Pressed Flowers",
+   "about": "Laid from dried leaves, petals, seeds and twigs, as on a page of an old plant book.",
+   "tags": [
+    "flowers",
+    "leaves",
+    "nature",
+    "dried",
+    "garden"
+   ],
+   "colors": [
+    "#4F7A3A",
+    "#C93A2C",
+    "#E3AE33",
+    "#7A8FD0",
+    "#8A5A34"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "cogs-and-springs",
+   "name": "Cogs and Springs",
+   "about": "Every app is a small machine of brass and steel, and most of them would really run.",
+   "tags": [
+    "brass",
+    "clockwork",
+    "machines",
+    "gears",
+    "steel"
+   ],
+   "colors": [
+    "#C99A3E",
+    "#B9C0C8",
+    "#C22A30",
+    "#3A5FB8",
+    "#2E3440"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "inlaid-wood",
+   "name": "Inlaid Wood",
+   "about": "Every app is a small wooden thing, sawn, fitted and polished from many kinds of wood.",
+   "tags": [
+    "wood",
+    "inlay",
+    "marquetry",
+    "handmade",
+    "grain"
+   ],
+   "colors": [
+    "#C08A48",
+    "#4A2E20",
+    "#F0DFB8",
+    "#A83E28",
+    "#3F7D4F"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "poured-sweets",
+   "name": "Poured Sweets",
+   "about": "Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shines right through.",
+   "tags": [
+    "sweets",
+    "jelly",
+    "candy",
+    "licorice",
+    "chocolate"
+   ],
+   "colors": [
+    "#E8283C",
+    "#2FA8E0",
+    "#F7B52C",
+    "#35B56A",
+    "#3A2620"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "tin-toys",
+   "name": "Tin Toys",
+   "about": "Every app is an old toy of printed tin, with bent tabs, rivets and a little paint worn off.",
+   "tags": [
+    "tin",
+    "toys",
+    "vintage",
+    "fair",
+    "wind-up"
+   ],
+   "colors": [
+    "#D8322A",
+    "#1F4FA0",
+    "#F2B632",
+    "#2E8B4E",
+    "#58A9DC"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "felt",
+   "name": "Felt",
+   "about": "Every app is sewn of thick wool felt, stuffed, stitched round the edge and closed with a button.",
+   "tags": [
+    "felt",
+    "wool",
+    "sewing",
+    "handmade",
+    "buttons"
+   ],
+   "colors": [
+    "#C8352E",
+    "#1F8A86",
+    "#E8AE2E",
+    "#5F9A38",
+    "#3F7FC4"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
     }
    }
   }
