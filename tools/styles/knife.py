@@ -34,11 +34,11 @@ def cloudy(h, w, size, seed, o=3):
 
 class Bench:
     def __init__(s, name="", k=8, w=108, h=108, pad=26, view=None, scale=.9):
-        s.k, s.pad, s.scale, s.R = k, pad, scale, VIEW if view is None else view; s.W, s.H = round((w + 2 * pad) * k), round((h + 2 * pad) * k); s.mid = (w / 2 + pad, h / 2 + pad); z = (s.H, s.W); s.Z = np.full(z, -1e6, np.float32); s.N = np.zeros(z + (3,), np.float32); s.C = np.zeros(z + (3,), np.float32); s.ID = np.zeros(z, np.int32); s.BODY = np.zeros(z, np.int32); s.G = np.zeros(z, np.float32); s.T = np.zeros(z, np.float32); s.n = s.body = 0; s.worn = 1.; s.g = np.random.default_rng(zlib.crc32(name.encode())); s.at()
+        s.k, s.pad, s.scale, s.R = k, pad, scale, VIEW if view is None else view; s.W, s.H = round((w + 2 * pad) * k), round((h + 2 * pad) * k); s.mid = (w / 2 + pad, h / 2 + pad); z = (s.H, s.W); s.Z = np.full(z, -1e6, np.float32); s.N = np.zeros(z + (3,), np.float32); s.C = np.zeros(z + (3,), np.float32); s.ID = np.zeros(z, np.int32); s.BODY = np.zeros(z, np.int32); s.G = np.zeros(z, np.float32); s.T = np.zeros(z, np.float32); s.S = np.zeros(z, np.float32); s.Q = np.ones(z, np.float32); s.n = s.body = 0; s.worn = 1.; s.g = np.random.default_rng(zlib.crc32(name.encode())); s.at()
     def at(s, M=None, o=(0, 0, 0)): s.M, s.o = np.eye(3) if M is None else M, A3(o); return s
 
     # ---- one body: what lies behind all its planes
-    def body_(s, N, d, c, minus=(), grain=(0, 1, 0), paint=None, bare=0., box=None):
+    def body_(s, N, d, c, minus=(), grain=(0, 1, 0), paint=None, bare=0., box=None, stain=0., knot=None, hollow=.3, rubs=1.):
         """N, d: planes n·p <= d in the place where the hand is. minus: bodies taken out of it, each a pair of N and d. paint(P): another color, by place; wear and grain come by themselves."""
         def seen(N, d): N = A3(N); q = N @ s.M.T; d = A3(d) + q @ s.o; return q @ s.R.T, d
         V, d = seen(N, d); lo, hi = box or extent(V, d); k = s.k * s.scale; x0, x1 = (int(np.clip(v, 0, s.W)) for v in (lo[0] * k + s.mid[0] * s.k - 3, hi[0] * k + s.mid[0] * s.k + 4)); y0, y1 = (int(np.clip(v, 0, s.H)) for v in (-hi[1] * k + s.mid[1] * s.k - 3, -lo[1] * k + s.mid[1] * s.k + 4))
@@ -58,20 +58,28 @@ class Bench:
         sl = (slice(y0, y1), slice(x0, x1)); m = ok & (f > s.Z[sl]); p = np.stack([X, Y, f], -1)[m] @ s.R - s.o; p = (p @ s.M).astype(np.float32); s.Z[sl][m] = f[m]; s.N[sl][m] = nor[m]; s.ID[sl][m] = no[m] + 1000 * s.body; s.BODY[sl][m] = s.body
         col = np.broadcast_to(rgb(c), p.shape).copy()
         if paint is not None: paint(p, col)
-        s.C[sl][m] = col; s.T[sl][m] = bare
+        s.C[sl][m] = col; s.T[sl][m] = bare; s.S[sl][m] = stain; s.Q[sl][m] = rubs
+        faces = no[m]; nn = nor[m].copy(); px = np.stack([X, Y, f], -1)[m]
+        for i in np.unique(faces):                            # a few cuts are hollow, as a turned blade leaves them
+            w = faces == i
+            if w.sum() < (5 * s.k) ** 2 or s.g.random() > hollow: continue
+            q = px[w][::max(1, w.sum() // 800)]; e, U = np.linalg.eigh(np.cov(q.T)); t = U[:, 1].astype(np.float32); c0 = q.mean(0); half = max(1., 2 * math.sqrt(max(e[1], 0))); nn[w] -= t * (np.clip((px[w] - c0) @ t / half, -1.2, 1.2) * .20)[:, None]
+        s.N[sl][m] = nn / np.linalg.norm(nn, axis=1)[:, None]
         # ---- grain: years round a heart that lies beside the body, drawn out along it
-        g = unit(grain); u = unit(np.cross(g, (0, 0, 1) if abs(g[2]) < .9 else (1, 0, 0))); v = np.cross(g, u); l = p @ g; a, q = p @ u + 9 + 1.6 * np.sin(l / 17 + s.body), p @ v - 13 + 1.2 * np.sin(l / 11); r = np.hypot(a, q); t = table(s.body % 7); s.G[sl][m] = t[(r * 34 + 3 * np.sin(l / 23)).astype(int) % 4096] * .65 + t[(r * 9 + 500).astype(int) % 4096] * .6
+        g = unit(grain); u = unit(np.cross(g, (0, 0, 1) if abs(g[2]) < .9 else (1, 0, 0))); v = np.cross(g, u); l = p @ g; a, q = p @ u + 9 + 1.6 * np.sin(l / 17 + s.body), p @ v - 13 + 1.2 * np.sin(l / 11); r = np.hypot(a, q); t = table(s.body % 7)
+        if knot is not None: dk = np.linalg.norm((p - A3(knot).astype(np.float32)) * np.where(np.abs(g) > .7, .62, 1.).astype(np.float32), axis=1); r = r + 5.5 * np.exp(-(dk / 3.4) ** 2); s.T[sl][m] = np.where(dk < 1.5, -1, s.T[sl][m]) if bare else s.T[sl][m]; col = np.where((dk < 1.5)[:, None], rgb('#8E5A30'), col); s.C[sl][m] = col
+        s.G[sl][m] = t[(r * 34 + 3 * np.sin(l / 23)).astype(int) % 4096] * .65 + t[(r * 9 + 500).astype(int) % 4096] * .6
         s.n += 1
 
     # ---- shapes: each gives its planes, not quite even, as a hand cuts them
     def jit(s, a): return s.g.uniform(-a, a)
-    def block(s, P, z0, z1, c, bevel=5., front=2, minus=(), back=True, **k):
+    def block(s, P, z0, z1, c, bevel=5., front=2, minus=(), back=True, round_=False, **k):
         """A board of any outline that bulges outward; its rim is cut slantwise and its face is two or three broad cuts."""
         P = A3(P); n = len(P); e = np.roll(P, -1, 0) - P; turn = np.sign((e[:, 0] * np.roll(e[:, 1], -1) - e[:, 1] * np.roll(e[:, 0], -1)).sum()); N, D = [(0, 0, 1), (0, 0, -1)], [z1, -z0]; size = np.ptp(P, 0).min(); bevel = min(bevel, size * .3, (z1 - z0) * .8)
         for i in range(n):
             o = unit((e[i][1] * turn, -e[i][0] * turn)); q = P[i]; N.append((*o, 0)); D.append(o @ q)
             if bevel:
-                for z, sg in ((z1, 1), (z0, -1)) if back else ((z1, 1),): b = bevel * (1 + s.jit(.38)); t = math.radians(42 + s.jit(9)); v = A3((*o * math.sin(t), math.cos(t) * sg)); N.append(v); D.append(v @ A3((*(q - o * b), z)))
+                for z, sg in ((z1, 1), (z0, -1)) if back else ((z1, 1),): b = bevel * (1 + s.jit(.38)); T = ((24, 1.5), (62, .62)) if round_ else ((42, 1),); [(N.append(v), D.append(v @ A3((*(q - o * b * f), z)))) for t, f in T for v in [A3((*o * math.sin(math.radians(t + s.jit(6))), 0)) + A3((0, 0, math.cos(math.radians(t)) * sg))]]
         c0 = P.mean(0); a = s.g.uniform(0, 2 * math.pi)
         for i in range(front): b = a + i * 2 * math.pi / front + s.jit(.35); t = math.radians(8 + s.jit(3)); w = A3((math.cos(b), math.sin(b))); v = A3((*w * math.sin(t), math.cos(t))); N.append(v); D.append(v @ A3((*(c0 + w * size * (.10 + s.jit(.05))), z1)))
         s.body_(N, D, c, minus, **k)
@@ -111,8 +119,9 @@ class Bench:
             b, d, z, _ = step(ax); jump = z > 1.2; E = np.maximum(E, np.where(b & ~jump, np.clip((d - .035) * 3.6, 0, 1), 0)); up = b & jump & (s.Z > np.roll(s.Z, 1, ax)); H = np.maximum(H, up.astype(np.float32)); dn = b & jump & (s.Z < np.roll(s.Z, 1, ax)); H = np.maximum(H, np.roll(dn, -1, ax).astype(np.float32))
         rim = np.clip(a - blurred(a, .9 * k * hem), 0, 1) * 2; w1 = blurred(E, .42 * k) * .42 * k * 2.5; hh = blurred(H, .5 * k) * .5 * k * 2.5; far = blurred(E, 1.7 * k) * 1.7 * k * .62  # far: where several edges meet a corner sticks out
         n0, n1, n2 = cloudy(s.H, s.W, 15 * k, 9, 2), cloudy(s.H, s.W, 6 * k, 3), cloudy(s.H, s.W, 1.3 * k, 5, 2); hand = ease(.5 + .55 * n0); near_ = np.clip((w1 + hh + rim * 2) * 3, 0, 1)
-        wear = np.maximum(np.maximum(w1 * (.22 + .72 * hand) + .42 * np.clip(far - .55, 0, 1) * np.clip(w1 * 1.6, 0, 1), hh * (.45 + .60 * hand)), rim * (1.15 + .75 * hand)) * worn * s.worn + (.17 * n1 + .10 * n2 + .05 * s.G) * near_; wear = np.where(s.T < 0, 0, np.maximum(ease((wear - .50) / .20), s.T)) * on
-        wood = rgb("wood") * (1 + .085 * s.G)[..., None] * np.array([1, .985, .95], np.float32) ** (1 + s.G)[..., None]; strokes = .020 * n1 + .014 * s.G; paint = s.C * (1 + strokes)[..., None]; col = paint * (1 - wear[..., None]) + wood * wear[..., None]
+        rub = ease((cloudy(s.H, s.W, 11 * k, 21, 2) - .42) / .5); inner = (w1 * (.45 + .75 * rub) + .35 * np.clip(far - .8, 0, 1) * np.clip(w1 * 1.6, 0, 1)) * rub * s.Q  # only where a hand or a table would rub
+        wear = np.maximum(np.maximum(inner, hh * (.25 + .85 * rub)), rim * (1.10 + .55 * hand + .55 * rub)) * worn * s.worn + (.17 * n1 + .10 * n2 + .05 * s.G) * near_; wear = np.where(s.T < 0, 0, np.maximum(ease((wear - .50) / .20), s.T)) * on
+        wood = rgb("wood") * (1 + .125 * s.G)[..., None] * np.array([1, .985, .95], np.float32) ** (1 + s.G)[..., None]; strokes = .022 * n1 + (.022 + .10 * s.S) * s.G; paint = s.C * (1 + strokes)[..., None]; col = paint * (1 - wear[..., None]) + wood * wear[..., None]
         light = sky + strong * np.clip(lit, 0, 1) ** 1.1 + .10 * N[..., 2]; per = (np.sin(s.ID * 12.9898) * 43758.5) % 1 - .5; light = light * (1 + .075 * blurred(per.astype(np.float32), .3 * k))
         # ---- where things come close to each other it is darker, and a soft shadow falls to the right and down
         zf = np.where(on, s.Z, s.Z[on].min() if on.any() else 0).astype(np.float32); q = round(2.6 * k)
@@ -143,19 +152,19 @@ def planes(P, z0, z1):
 # ---- the things
 def phone(s):                                                # a receiver from one bent branch, its two ends solid knobs
     s.worn = 1.3; s.at(VIEW.T @ rot(z=44) @ rot(x=-20) @ rot(y=12)); s.limb([(-43, 2, 0), (-31, 17, 0), (-12, 23, 0), (12, 23, 0), (31, 17, 0), (43, 2, 0)], (9.5, 9.5, 8.6, 8.6, 9.5, 9.5), "red", n=6)
-    for z in (-1, 1): s.turned((z * 40, 7, 0), (z * .16, -1, 0), [(0, 11), (5, 14.5), (15, 15.5), (18, 13)], "red", n=8); s.turned((z * 42.8, -10.5, 0), (z * .16, -1, 0), [(0, 13.6), (4.5, 12.4)], "cream", n=8)
+    for z in (-1, 1): s.turned((z * 40, 7, 0), (z * .16, -1, 0), [(0, 11), (5, 14.5), (15, 15.5), (18, 13)], "red", n=8, rubs=.3); s.turned((z * 42.8, -10.5, 0), (z * .16, -1, 0), [(0, 13.6), (4.5, 12.4)], "cream", n=8)
 
 
 def messages(s):                                             # a bubble with three pegs
-    s.block(ov(0, 8, 47, 34, 12, 372, 9), -10, 10, "teal", bevel=9, front=2); s.block([(-32, -8), (-8, -18), (-31, -45)], -8, 7, "teal", bevel=4, front=1); [s.turned((x, 8, 8), (0, 0, 1), [(0, 7.4), (6, 6.6)], "white", n=6) for x in (-22, 0, 22)]
+    s.block(ov(0, 8, 47, 34, 8, 368, 14), -11, 11, "teal", bevel=8, front=2, round_=True); s.block([(-32, -8), (-8, -18), (-31, -45)], -8, 7, "teal", bevel=4, front=1); [s.turned((x, 8, 8), (0, 0, 1), [(0, 7.6), (4, 7.4), (6.6, 4.6)], "white", n=13, uneven=.4, hollow=0) for x in (-22, 0, 22)]
 
 
 def camera(s):                                               # a block with a turned lens
-    s.block(bx(-46, -31, 46, 25, 6), -15, 14, "yellow", bevel=6, front=2); s.block([(-19, 24), (23, 24), (15, 40), (-11, 40)], -11, 9, "yellow", bevel=4, front=1); s.block(bx(-39, 24, -25, 33), -5, 6, "navy", bevel=2.4, front=1); s.turned((3, -4, 11), (0, 0, 1), [(0, 25), (12, 23)], "navy", n=9); s.turned((3, -4, 21), (0, 0, 1), [(0, 13.5), (5, 11.5)], "white", n=7)
+    s.block(bx(-46, -31, 46, 25, 6), -15, 14, "yellow", bevel=6, front=2); s.block([(-19, 24), (23, 24), (15, 40), (-11, 40)], -11, 9, "yellow", bevel=4, front=1); s.block(bx(-39, 24, -25, 33), -5, 6, "navy", bevel=2.4, front=1); s.turned((3, -4, 11), (0, 0, 1), [(0, 25), (12, 23)], "navy", n=9); s.turned((3, -4, 21), (0, 0, 1), [(0, 15), (3, 14.4), (5.6, 9)], "black", n=11); s.egg((-2.6, 2.6, 27), (3.6, 3, 1.6), "white", 12, bare=-1.)
 
 
 def maps(s):                                                 # a pin with a real hole, standing in a hill
-    s.block(np.vstack([ov(0, 18, 29, 29, -24, 204, 7), [(-3.5, -42), (3.5, -42)]]), -12, 12, "red", bevel=8, front=2, minus=[planes(ov(0, 18, 10.5, n=7), -40, 40)]); s.turned((0, -48, 0), (0, 1, 0), [(0, 38), (5, 37), (13, 17)], "green", n=8)
+    s.block(np.vstack([ov(0, 18, 29, 29, -24, 204, 11), [(-3.5, -42), (3.5, -42)]]), -13, 13, "red", bevel=8, front=2, round_=True, minus=[planes(ov(0, 18, 10.5, n=7), -40, 40)]); s.turned((0, -48, 0), (0, 1, 0), [(0, 38), (5, 37), (13, 17)], "green", n=8)
 
 
 def clock(s):                                                # an alarm clock, its bells two buttons
@@ -189,13 +198,13 @@ def home(s):                                                 # a small house fro
 def pets(s):                                                 # a sitting cat, its tail round its feet
     s.limb([(20, -39, -8), (36, -39, 2), (36, -39, 17), (22, -40, 28), (5, -40, 31)], (5.4, 5.6, 5.4, 5, 3.6), "black", n=5); s.turned((0, -45, 0), (0, 1, 0), [(0, 27), (14, 27), (54, 15)], "black", n=8); [s.egg((x, -41, 19), (8, 5.5, 9), "white", 12) for x in (-9, 9)]; s.block([(-9, 4), (9, 4), (6, -22), (0, -28), (-6, -22)], 8, 22.5, "white", bevel=4, front=1)
     for x in (-1, 1): s.block([(x * 22.5, 24), (x * 5, 33), (x * 18.5, 50)], -3, 6, "black", bevel=2.6, front=1)
-    s.egg((0, 18, 4), (24.5, 20, 18), "black", 34, uneven=.6); s.egg((0, 9.5, 18), (9, 6, 6), "white", 20, uneven=.5); s.block([(-3.2, 14.6), (3.2, 14.6), (0, 10.6)], 20, 25.4, "pink", bevel=1, front=1, bare=-1.)
+    s.egg((0, 18, 4), (24.5, 20, 18), "black", 34, uneven=.6, rubs=.25); s.egg((0, 9.5, 18), (9, 6, 6), "white", 20, uneven=.5); s.block([(-3.2, 14.6), (3.2, 14.6), (0, 10.6)], 20, 25.4, "pink", bevel=1, front=1, bare=-1.)
     for x in (-10.5, 10.5): s.at(rot(y=x * 1.6), (x, 20.5, 19)); s.block([(-5, 0), (-2, -3.6), (2, -3.6), (5, 0), (2, 3.6), (-2, 3.6)], -4, 3, "yellow", bevel=1, front=1, bare=-1.); s.block([(-1.3, -3.4), (1.3, -3.4), (1.3, 3.4), (-1.3, 3.4)], 0, 3.6, "black", bevel=0, front=0, bare=-1.)
     s.at()
 
 
 def coffee(s):                                               # a cup on a saucer, two shavings for steam
-    s.turned((0, -47, 0), (0, 1, 0), [(0, 27), (5, 43), (7, 43)], "wood", n=9, bare=1.); s.limb([(25, 6, 0), (41, 5, 0), (45, -9, 0), (36, -22, 0), (20, -24, 0)], 5.4, "green", n=5); s.turned((-3, -41, 0), (0, 1, 0), [(0, 20), (14, 28), (53, 31)], "green", n=8, minus=[cyl((-3, 5, 0), 25, 30)]); s.turned((-3, -2, 0), (0, 1, 0), [(0, 25.5), (7.5, 25.5)], "dark", n=9, bare=-1.)
+    s.turned((0, -47, 0), (0, 1, 0), [(0, 27), (5, 43), (7, 43)], "wood", n=9, bare=1., knot=(16, -40, 33)); s.limb([(25, 6, 0), (41, 5, 0), (45, -9, 0), (36, -22, 0), (20, -24, 0)], 5.4, "green", n=5); s.turned((-3, -41, 0), (0, 1, 0), [(0, 20), (14, 28), (53, 31)], "green", n=8, minus=[cyl((-3, 5, 0), 25, 30)]); s.turned((-3, -2, 0), (0, 1, 0), [(0, 25.5), (7.5, 25.5)], "dark", n=9, bare=-1.)
     for x in (-13, 5): t = np.linspace(0, 1, 7); s.limb(np.c_[x + 4 * np.sin(t * 5.6), 16 + 32 * t, t * 0], 1.5 + 1.9 * np.sin(np.pi * (.12 + .8 * t)), "wood", n=4, bare=1.)
 def cyl(o, r, h, n=9): t = np.arange(n) * 2 * math.pi / n + .2; N = [(math.cos(a), 0, math.sin(a)) for a in t] + [(0, 1, 0), (0, -1, 0)]; o = A3(o); return N, [A3(v) @ o + r for v in N[:n]] + [o[1] + h, -o[1]]
 
