@@ -11,7 +11,7 @@ from furnace import step, drawn, puff
 
 lin = lambda h: rgb(h) ** 2.2
 SUN = np.array([-.62, -.62, .48], F); SUN = SUN / np.sqrt((SUN * SUN).sum())
-DRY, WET = lin("#EDBB6C"), lin("#75502F")
+DRY, WET = lin("#E2CE9C"), lin("#766045")
 SEA, GREEN, RED, WHITE = "#1272BC", "#189C7A", "#D8301F", "#FFF6E6"
 bar = lambda line, w: dict(line=line, w=w)                      # a bar with round ends
 
@@ -22,8 +22,8 @@ def soften(p, r=1.5):
 
 
 class Sand(Sheet):
-    def __init__(s, w=134, h=134, k=9, o=8):
-        super().__init__(w=w, h=h, k=k, o=o); z = (s.H, s.W); s.Z, s.D, s.R, s.On, s.Gl = (np.zeros(z, F) for _ in range(5)); s.Cf = np.zeros(z + (3,), F); s.In = np.zeros(z, F); s.sun, s.sky, s.warm = (1.72, 1.42, .94), (.16, .20, .48), (.12, .07, .04); s.pale = 0.      # height; how wet; how rough; where a find lies; how much it mirrors; its color; light that comes through it
+    def __init__(s, w=146, h=142, k=9, o=13):
+        super().__init__(w=w, h=h, k=k, o=o); z = (s.H, s.W); s.Z, s.D, s.R, s.On, s.Gl = (np.zeros(z, F) for _ in range(5)); s.Cf = np.zeros(z + (3,), F); s.In = np.zeros(z, F); s.sun, s.sky, s.warm = (1.72, 1.55, 1.26), (.17, .20, .34), (.10, .07, .04); s.pale = 0.; s.big = 9      # height; how wet; how rough; where a find lies; how much it mirrors; its color; light that comes through it
 
     def dim(s, h, r):
         """A soft copy, by a bell of r units; the border is carried on outward."""
@@ -39,15 +39,16 @@ class Sand(Sheet):
         for u, v in zip(p, p[1:]): q = v - u; t = np.clip(((x - u[0]) * q[0] + (y - u[1]) * q[1]) / max(q @ q, 1e-6), 0, 1); d = np.minimum(d, np.hypot(x - u[0] - t * q[0], y - u[1] - t * q[1]))
         return (w - d).astype(F), x, y, sl, p
 
-    def uneven(s, d, x, y, much=1.): return d + much * (.16 * cloudy(x, y, 1.1, s.no * 5) + .24 * cloudy(x, y, 4.5, s.no * 5 + 1))      # an edge of grains is never a clean line
+    def uneven(s, d, x, y, much=1.): return d + much * (.30 * cloudy(x, y, 1.3, s.no * 5) + .75 * cloudy(x, y, 6.5, s.no * 5 + 1))      # an edge of grains is never a clean line
 
-    def pack(s, pts, top=8., low=0., edge=1.1, swell=0., wide=0., wet=0., holes=(), chew=(), lean=(0, 0), rough=0., tube=None):
+    def pack(s, pts, top=8., low=0., edge=2., swell=0., wide=0., wet=0., holes=(), chew=(), lean=(0, 0), rough=0., tube=None, lump=0.):
         """top: how high its face lies. swell: how much a round body rises above that, like a blown skin; wide: how flat it stays. chew: (x, y, r) where it has crumbled."""
         d, x, y, sl, p = s.field(pts, holes); d = s.uneven(d, x, y); worn = np.zeros_like(d)
         for u, v, r in chew: e = np.hypot(x - u, y - v) - r * (1 + .55 * cloudy(x, y, r * .55, s.no + 40) + .25 * cloudy(x, y, 1.6, s.no + 41)); d = np.minimum(d, e + .35 * r); worn = np.maximum(worn, step(.45 * r, .1 * r, e))
         on = np.clip(d * s.k + .5, 0, 1); t = np.clip(d / edge, 0, 1); h = low + (top - low) * (t * (2 - t)) ** .8
         if swell: u = np.sqrt(np.maximum(puff(on, s.k, wide or 60.), 0)); h = h + swell * u / max(float(u.max()), 1e-3)
         if tube: x0, w0, y0, w1, y1 = tube; q = np.clip((x - x0) / np.maximum(w0 + (w1 - w0) * (y - y0) / (y1 - y0), .1), -1, 1); h = h + w0 * .9 * np.sqrt(1 - .97 * q * q) * np.clip(d / .8, 0, 1)      # a bucket turned over: middle, half its width at two heights
+        if lump: h = h + lump * (cloudy(x, y, 4.2, s.no + 50) + .6 * cloudy(x, y, 1.9, s.no + 51)) * np.clip(d / 1.5, 0, 1)
         if any(lean): h = h + lean[0] * (x - p[:, 0].mean()) + lean[1] * (y - p[:, 1].mean())
         h = h - worn * (1.4 + 1.8 * cloudy(x, y, 1.7, s.no + 42) + 1.2 * cloudy(x, y, .8, s.no + 43))
         s.Z[sl] = s.Z[sl] * (1 - on) + np.maximum(h, 0) * on; s.D[sl] = s.D[sl] * (1 - on) + wet * on; s.R[sl] = s.R[sl] * (1 - on) + np.maximum(rough, worn) * on; s.On[sl] *= 1 - on; s.U[sl] = np.maximum(s.U[sl], on); return s
@@ -60,10 +61,24 @@ class Sand(Sheet):
         """A groove, drawn with a stick: round at the bottom, a small ridge of pushed sand beside it."""
         d, x, y, sl, _ = s.field(bar(l, w), more=3.); d = s.uneven(d, x, y, .5); on = s.U[sl] * (1 - s.On[sl]); q = np.clip(d / (w / 2), 0, 1); s.Z[sl] += (-deep * np.sqrt(q * (2 - q)) + .22 * np.exp(-((d + .45) / .35) ** 2)) * on; s.D[sl] = np.maximum(s.D[sl], wet * step(-.1, .3, d) * on); return s
 
+    def skirt(s, x0, x1, y, h=8., z=14., no=1, wet=0.):
+        """A low, uneven heap of loose sand at the foot; it covers the lower edge of what stands in it."""
+        g = np.random.default_rng(no); t = np.linspace(0, 1, 90); a = np.clip(4 * t * (1 - t), 0, 1) ** .55; up = sum(g.uniform(.5, 1) * np.sin(2 * np.pi * (t * f + g.random())) for f in (1.3, 2.4, 4.1)) / 4.2; top = y - h * a * (.72 + .42 * up) - .3; X = x0 + (x1 - x0) * t
+        s.pack(joined(np.stack([X, top], 1), np.stack([X, y + 2.4 * np.sqrt(np.clip(4 * t * (1 - t), 0, 1))], 1)[::-1]), z, low=z * .55, edge=h * .5, rough=.9, lump=2.6, lean=(0, .35), wet=wet)
+        for i, u in enumerate((-.045, 1.05, -.01, 1.015, .97, .03)): q = (1.5, 1.7, 2.2, 2., 2.4, 2.3)[i]; s.pack(arc(x0 + (x1 - x0) * u, y + 1.2 - q * .5, q, 0, 330, q * .85, 14), z * .6, low=z * .3, edge=.8, swell=q, rough=.5)
+        for i in range(8): u = g.uniform(.05, .95); q = g.uniform(.9, 2.3); v = y - h * .45 * np.interp(u, t, a) * g.uniform(-.2, 1); s.pack(arc(x0 + (x1 - x0) * u, v, q, 0, 330, q * .85, 12), z + .6, low=z * .8, edge=.6, swell=q * .8, rough=.8)
+        return s
+
+    def merlons(s, x0, x1, y, n, h=7., z=9., gap=.8, **q):
+        """A row of battlements, as a bucket leaves them."""
+        w = (x1 - x0) / (n + (n - 1) * gap)
+        for i in range(n): a = x0 + i * w * (1 + gap); s.pack(soften([(a + .3, y - h), (a + w - .3, y - h), (a + w + .2, y + 3), (a - .2, y + 3)], .7), z, **q)
+        return s
+
     def loose(s, x0, x1, y, n=14, r=(.7, 1.9), wet=0., no=1):
         """Loose sand that fell to the foot."""
         g = np.random.default_rng(no)
-        for i in range(n): u = g.uniform(x0, x1); q = g.uniform(*r) * (1 if g.random() < .4 else .7); v = y - q * .55 + g.uniform(-.6, .4); s.pack(arc(u, v, q, 0, 330, q * .8, 12), 1.2 + float(s.Z[min(max(int((v + s.o) * s.k), 0), s.H - 1), min(max(int((u + s.o) * s.k), 0), s.W - 1)]), edge=.5, swell=q, wet=wet, rough=.5)
+        for i in range(n): u = g.uniform(x0, x1); q = g.uniform(*r) * (1 if g.random() < .4 else .7); v = y - q * .55 + g.uniform(-.6, .4); z0 = float(s.Z[min(max(int((v + s.o) * s.k), 0), s.H - 1), min(max(int((u + s.o) * s.k), 0), s.W - 1)]); s.pack(arc(u, v, q, 0, 330, q * .8, 12), z0 + .8, low=z0, edge=.5, swell=q, wet=wet, rough=.5)
         return s
 
     # ---- finds
@@ -97,6 +112,11 @@ class Sand(Sheet):
         lit /= len(hard); ao = np.clip(1 - .13 * np.clip(s.dim(Z, 1.6) - Z, 0, 9) - .05 * np.clip(s.dim(Z, 5.) - Z, 0, 9), .3, 1)
         w = np.clip(s.D + .10 * cloudy(x, y, 5, 8) * (s.D > .05), 0, 1)[..., None]; A = DRY * (1 - w) + WET * w; low = step(24, 0, np.max(np.where(s.U > .5, y, 0)) - y)[..., None]; A = A * (1 - .12 * low * (1 - w)) * (1 + .055 * r1 + .035 * r2 + .10 * cloudy(x, y, 14, 9))[..., None]; r3 = s.dim(g.standard_normal(s.Z.shape).astype(F), .15); r3 /= r3.std(); A = A * (1 - .50 * step(1.9, 2.5, r3) + .30 * step(-2.1, -2.7, r3))[..., None]      # single dark and pale grains
         A = A * (1 - s.pale) + s.pale * 1.1 * A.mean(-1, keepdims=True); sun, sky, warm = (np.array(v, F) for v in (s.sun, s.sky, s.warm)); face = (lit * f ** .85)[..., None]; C = A * (face * sun + ao[..., None] * (sky + warm * np.clip(.4 + n[..., 1:2] * .8, 0, 1)))
+        # coarse grains: many small ones, and a few that can still be seen on a home
+        g = np.random.default_rng(23); A = A.copy(); spots = np.argwhere((s.U[::9, ::9] > .98) & (s.On[::9, ::9] < .02)) * 9
+        for i, r in enumerate(np.r_[g.uniform(1.25, 1.6, s.big), g.uniform(.30, .75, int(len(spots) / 38))]):
+            v, u = spots[g.integers(len(spots))]; m = int(r * k * 1.5) + 2; t = np.s_[max(v - m, 0):v + m, max(u - m, 0):u + m]; e = np.hypot((xx[t] - u) / k, (yy[t] - v) / k * g.uniform(1, 1.3)) + r * .5 * cloudy(x[t], y[t], r * .9, i) ; q = (step(r, r * .72, e) * sand[t] * step(.6, .95, s.dim(s.On[t], .1) * 0 + 1))[..., None]; A[t] = A[t] * (1 - q) + lin(("#4C4038", "#FFFDF4", "#6B5546", "#FFFFFF")[i % 4]) * (.9 + .5 * np.clip(-(xx[t] - u + yy[t] - v) / (k * r * 2), -.5, .5))[..., None] * q
+        C = A * (face * sun + ao[..., None] * (sky + warm * np.clip(.4 + n[..., 1:2] * .8, 0, 1)))
         # finds
         B = s.Cf * (face * sun * .95 + ao[..., None] * (sky * 1.15 + .10)); B = B + s.Cf ** .72 * (s.In * (.35 + .65 * lit))[..., None] * .46; hv = SUN + np.array([0, 0, 1.], F); hv /= np.sqrt((hv * hv).sum()); sp = np.clip(n @ hv, 0, 1); B = B + (s.Gl * (1.1 * sp ** 34 + .26 * sp ** 5) * (.25 + .75 * lit))[..., None]
         C = C * sand[..., None] + B * s.On[..., None]; m = np.maximum(C.max(-1, keepdims=True), 1e-4); C = C * 1.14 * (1 - np.exp(-1.30 * m)) / m; return np.clip(C, 0, 1) ** (1 / 2.2), np.clip(s.U, 0, 1), np.ones_like(s.U)
