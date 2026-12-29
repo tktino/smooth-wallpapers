@@ -2740,6 +2740,46 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "patchwork",
+   "name": "Patchwork",
+   "about": "Plump little cushions pieced from printed cotton and quilted by hand: a camera, a tortoise, a gramophone.",
+   "tags": [
+    "patchwork",
+    "quilt",
+    "cushion",
+    "cotton",
+    "sewn",
+    "buttons",
+    "handmade"
+   ],
+   "colors": [
+    "#CC3F38",
+    "#EA7655",
+    "#E6AC32",
+    "#8FB44F",
+    "#2A9295",
+    "#3A6AB8",
+    "#26375F"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

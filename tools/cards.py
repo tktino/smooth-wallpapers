@@ -460,6 +460,19 @@ def strand(s, night, dock):
         s.lay("#FFFFFF", on * soft((.21 * b - np.hypot(dx + .34 * b, dy + .42 * b)) * 4) * (.95 if not night else .70))
 
 
+def binding(s, night, dock):
+    """The bound edge of a quilt: scraps of printed cotton sewn end to end, plump, with a dark piping inside and a line of stitches along the middle."""
+    v = around(s, 24, 3.2) % 24; w = 6.2; inside = soft(s.e * 3) * soft((w - s.e) * 3); k = 1 if not night else .70; o = s.e - w / 2; n = (v // 6).astype(int) % 4; u = v % 6 - 3
+    s.lay("#0C1420", np.exp(-(np.maximum(s.e - w, 0) / 1.0) ** 1.4) * soft(s.e * 3) * .34)
+    for i, (c, two) in enumerate((("#CC3F38", "#F2B8A4"), ("#F0D9A0", "#D9A94A"), ("#2A8C90", "#9AD6D2"), ("#E6A72E", "#FBE3A0"))):
+        here = inside * (n == i); bump = 1.06 - .34 * np.clip(np.abs(o) / (w / 2), 0, 1) ** 3 - .34 * np.clip(np.abs(u) / 3, 0, 1) ** 8 - .07 * (s.up + s.left)
+        if i % 2 == 0: p = soft((.52 - np.hypot((u + 3) % 2 - 1, (o + 3) % 2 - 1)) * 4)
+        else: p = .55 * soft((.42 - np.abs((u + 3) % 2 - 1)) * 4) + .45 * soft((.42 - np.abs((o + 3) % 2 - 1)) * 4)
+        c = rgb(c) * (1 - p[..., None] * .75) + rgb(two) * p[..., None] * .75; s.lay(np.clip(c * bump[..., None] * k, 0, 1), here)
+    s.lay("#FFF6E2", inside * soft((.26 - np.abs(o)) * 5) * soft((.62 - np.abs(v % 2 - 1)) * 5) * (.95 if not night else .72))
+    s.lay("#26375F" if not night else "#8FA4D6", soft(s.e * 3) * soft((.62 - np.abs(s.e - w)) * 4))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -512,6 +525,7 @@ OF = {
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),
     "wire-wings": ("strung-beads", strand, 0, 24, 24, "Lora", "Circle", "Wire Wings", "Somebody had patience, wire and a jar of glass beads.", ("#12323A", "#FBF3E0", "#0B6A6E"), ("#EAF1FA", "#152040", "#F2C14E")),
+    "eiderdown-hills": ("patchwork", binding, 0, 24, 24, "Nunito", "Soft", "Eiderdown Hills", "A countryside sewn from scraps, soft as a quilt.", ("#26304E", "#FDF4DF", "#B5302B"), ("#F6EDD8", "#18233F", "#F2BE55")),
     "office-blue": ("office-blue", glints, 6, 16, 20, "Inter", "Soft", "Office Blue", "The meeting is over. The sea is still there.", ("#16294F", "#F1F5FA", "#1F4F9C"), ("#EAF1FC", "#13224A", "#FFD98A")),
 }
 
