@@ -56,8 +56,8 @@ def paint(name, i, scale):
     a = (np.clip(along * own * slope * go ** .62 * step(.08, .42, go) * 1.25, 0, 1) * .95)[..., None]; gloss = gloss * (1 - a) + shell * a
     pic = pic * (1 - sea[..., None]) + gloss * sea[..., None]; pic = pic + L["rim"] * (.10 * np.exp(-((Y - SEA) / .35) ** 2))[..., None]
     lo = np.clip((Y - SEA) / (H - SEA), 0, 1); near = np.where(Y > SEA, .14 + .64 * lo ** .7, .06); near = near * (1 - m) + .24 * m
-    return fine(np.clip(pic, 0, 1).astype(F), .0045), m, np.clip(near, 0, 1).astype(F)
+    return fine(np.clip(pic, 0, 1).astype(F), .009), m, np.clip(near, 0, 1).astype(F)
 
 
 if __name__ == "__main__":
-    both(__file__, {"name": "Pearl Rising", "about": "A round piece of shell rises over a sea of dark lacquer. By day a pale sun over green, by night a moon over blue.", "added": "2026-12-29", "tags": ["moon", "sun", "sea", "pearl", "shell", "lacquer", "calm", "waves", "day and night"]}, paint, {"tall": round((200 - R) / 585.5 - .025, 3), "wide": round((152 - R) / 350 - .025, 3)}, over=1.25, jobs=2, quality=92)
+    both(__file__, {"name": "Pearl Rising", "about": "A round piece of shell rises over a sea of dark lacquer. By day a pale sun over green, by night a moon over blue.", "added": "2026-12-29", "tags": ["moon", "sun", "sea", "pearl", "shell", "lacquer", "calm", "waves", "day and night"]}, paint, {"tall": round((200 - R) / 585.5 - .025, 3), "wide": round((152 - R) / 350 - .025, 3)}, over=1.25, jobs=2, quality=98)
