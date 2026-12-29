@@ -96,7 +96,7 @@ THINGS = {
     ADD(length(q - float3(0, .18, 0)) - .66, 107)
     ADD(cyl(q - float3(0, -.54, 0), .46, .085, .04), 13) ADD(bar_(q, float3(0, -.60, 0), float3(0, -.86, 0), .36, .56), 11)
     ADD(egg(q - float3(-.24, .44, .58), float3(.14, .085, .040)), 71)
-    for (int i = 0; i < 3; i++) { float3 c = q - float3(.10 + .16 * float(i), .06 + .17 * float(i % 2) - .06 * float(i), .64); ADD(length(c) - (.050 - .008 * float(i)), 104) }
+    for (int i = 0; i < 3; i++) { float3 c = q - (i == 0 ? float3(.10, .06, .64) : (i == 1 ? float3(.26, .17, .60) : float3(.38, -.02, .50))); ADD(length(c) - (.050 - .008 * float(i)), 104) }
 """, ""),
     "tripodcamera": ("""
     float3 q = turny(turnx(p, .10), .46);
@@ -109,8 +109,9 @@ THINGS = {
     "pinwheel": ("""
     float3 q = turny(turnx(p, .06), .20);
     ADD(bar_(q, float3(0, .22, -.08), float3(.06, -1.00, -.08), .045, .045), 18)
-    for (int i = 0; i < 6; i++) { float a = 1.0472 * float(i); float3 c = turnz(q - float3(0, .22, 0), a); int k = i % 3 == 0 ? 72 : (i % 3 == 1 ? 104 : 105);
-      float blade = max(max(box(c - float3(.20, .36, .02 + .05 * clamp(c.y, 0.0, .7)), float3(.21, .34, .024), .012), (c.x - c.y * .62) * .85), -c.x); ADD(blade * .8, k) ADD(bar_(c, float3(.36, .64, .10), float3(.03, .08, .14), .085, .020), 10) }
+    for (int i = 0; i < 4; i++) { float a = 1.5708 * float(i) + .35; float3 c = turnz(q - float3(0, .22, 0), a); int k = i == 0 ? 72 : (i == 1 ? 104 : (i == 2 ? 105 : 108));
+      ADD(max(max(bar_(c, float3(0, 0, 0), float3(0, .50, 0), .02, .40), abs(c.z) - .024), -c.x) * .9, k)
+      ADD(max(max(bar_(c, float3(0, .02, .032), float3(0, .34, .032), .01, .17), abs(c.z - .032) - .012), -c.x) * .9, 10) }
     ADD(length(q - float3(0, .22, .09)) - .105, 13)
 """, ""),
     "goldbars": ("""
