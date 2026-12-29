@@ -348,7 +348,7 @@ def video():
     f = y - 4; c = 41; b.disc("front", f, 0, c, 12, 1.4, GOLD); b.disc("front", f - 1.4, 0, c, 10.4, .6, plain("#E9EDF0", .5))                       # a round window like a reel
     for k in range(5): a = math.tau * k / 5 + .3; b.disc("front", f - 2, 6.1 * math.sin(a), c + 6.1 * math.cos(a), 2.6, .2, plain("#2A2448"), m=24, casts=False)
     b.disc("front", f - 2, 0, c, 1.6, .3, plain("#2A2448"), m=16, casts=False)
-    b.box(-17, 17, f - .4, f + 2, 0, 18, pane(0, 22, bars=(0, 0, 5.7, 40), frame="#C23B2C", width=1.1), left=deep); [b.box(x - 5.5, x + 5.5, y - .8, y, 5, 19, GOLD) for x in ()]
+    b.box(-17, 17, f - .4, f + 2, 0, 18, pane(0, 22, bars=(0, 0, 5.7, 40), frame="#C23B2C", width=1.1), left=deep);
     z = 19; m = [(-22, f + 3), (-19, f - 7), (-9, f - 11), (9, f - 11), (19, f - 7), (22, f + 3)]; b.solid([(*q, z) for q in m], (0, 0, 7.4), plain("#D8402F", .2), side=plain("#FFF9EA", .1, .02), end=plain("#D8402F", .2))
     for (x0, y0), (x1, y1) in zip(m, m[1:]):
         for q in np.arange(.5, max(2, round(math.hypot(x1 - x0, y1 - y0) / 3.6))) / max(2, round(math.hypot(x1 - x0, y1 - y0) / 3.6)):
@@ -625,7 +625,7 @@ def translate():
 def school():
     b = Building(); wall = wood("#D8483A", 3.8, across=True); w = 26; d = 12; y = -d; wh = plain("#FFF9EA"); roof = shingle("#6A7A94", "#546480"); b.box(-w - 2, w + 2, y - 14, d + 1, 0, 2, grass()); b.box(-w, w, y, d, 2, 23, wall); b.gable(-w, w, y, d, 23, 14, roof, wall, over=2.4, trim=wh); [b.box(q, q + 2.2, y - .5, y + 1, 2, 19.4, wh) for q in (-w - .3, w - 1.9)]
     for q in (-17.5, 17.5): b.window("front", y, q, 7, 11, 11.6, 0, bars=(3, 2), sill=WHITE)
-    b.box(-8, 8, y - 7, y + 2, 2, 25, wall); b.gable(-8, 8, y - 7, y + 8, 25, 9, roof, wall, along="y", over=1.8, trim=wh); b.door("front", y - 7, 0, 2, 9.4, 17, 0, wood("#2F6FA8", 4.7)); b.box(-6, 6, y - 11, y - 7, 0, 2, stone(STONE)); b.window("left", -w, 0, 8, 9, 10, 0, bars=(2, 2)); dial(b, "front", y - 7, 0, 26.6, 3.4) if 0 else b.disc("front", y - 7, 0, 26.4, 3, .8, wh, m=32)
+    b.box(-8, 8, y - 7, y + 2, 2, 25, wall); b.gable(-8, 8, y - 7, y + 8, 25, 9, roof, wall, along="y", over=1.8, trim=wh); b.door("front", y - 7, 0, 2, 9.4, 17, 0, wood("#2F6FA8", 4.7)); b.box(-6, 6, y - 11, y - 7, 0, 2, stone(STONE)); b.window("left", -w, 0, 8, 9, 10, 0, bars=(2, 2)); b.disc("front", y - 7, 0, 26.4, 3, .8, wh, m=32)
     q = y - 9; b.bar((-20, q, 2), (-20, q, 30), 1.3, wh); b.path([(-20, q, 29), (-15, q, 31), (-12, q, 29.4)], .9, wh); b.turn(-12, q, [(6, 16), (5, 18), (3.6, 23), (2.6, 26), (.01, 27.6)], GOLD); b.bar((-12, q, 27), (-12, q, 29.4), .7, BLACK); b.ball((-12, q, 15.6), 1.7, BLACK); return b
 
 
@@ -692,7 +692,7 @@ def compass():
     # four gables: valleys from the corners to the middle
     top = (0, 0, z + H); C = [(-e, -e, z), (e, -e, z), (e, e, z), (-e, e, z)]; M = [(0, -e - 1, z + H), (e + 1, 0, z + H), (0, e + 1, z + H), (-e - 1, 0, z + H)]
     for i in (2, 1, 3, 0):
-        m = red if i == 0 else blue; b.face([C[i], top, M[i]][::-1], m, n=np.cross(np.subtract(top, C[i]), np.subtract(M[i], C[i])) * -1 if 0 else None) if 0 else None
+        m = red if i == 0 else blue
         for c_ in (C[i], C[(i + 1) % 4]):
             n = unit(np.cross(np.subtract(top, c_), np.subtract(M[i], c_))); n = n if n[2] > 0 else -n; b.face([c_, M[i], top], m, n=n)
         f = {0: (0, -1, 0), 1: (1, 0, 0), 2: (0, 1, 0), 3: (-1, 0, 0)}[i]; b.face([C[i], C[(i + 1) % 4], np.array(M[i]) - np.array(f)], wood("#D9A05C", 4), n=f)
@@ -886,7 +886,7 @@ def work():
 
 def gifts():
     b = Building(); w = 18; y = -w; wall = plaster("#F28AB2"); band = plain("#F7C23C", .5, .03); b.box(-w - 2, w + 2, y - 3, w + 2, 0, 2.4, stone(STONE)); b.box(-w, w, y, w, 2.4, 33, wall); z = 35; e = w + 3; H = 18; b.box(-e, e, -e, e, 32, z, plain("#FFF6EA")); mg = plain("#C43A86", .2, .04); t_ = np.array([0, 0, z + H]); C = [np.array(c) for c in ((-e, -e, z), (e, -e, z), (e, e, z), (-e, e, z))]
-    for i in (2, 1, 3, 0): p, q = C[i], C[(i + 1) % 4]; b.face([p, q, t_], mg); m = (p + q) / 2; s = unit(q - p) * 4; o = unit(np.cross(q - p, t_ - p)) * .8; k = 4 / e; b.face([m - s + o, m + s + o, m + s * .0 + (t_ - m) * (1 - 0) + o], band, casts=False, edge=0) if 0 else b.face([m - s + o, m + s + o, m + (t_ - m) * (1 - k) + s + o, t_ + o, m + (t_ - m) * (1 - k) - s + o], band, casts=False, edge=.4)
+    for i in (2, 1, 3, 0): p, q = C[i], C[(i + 1) % 4]; b.face([p, q, t_], mg); m = (p + q) / 2; s = unit(q - p) * 4; o = unit(np.cross(q - p, t_ - p)) * .8; k = 4 / e; b.face([m - s + o, m + s + o, m + (t_ - m) * (1 - k) + s + o, t_ + o, m + (t_ - m) * (1 - k) - s + o], band, casts=False, edge=.4)
     b.box(-w - .9, -w, -4, 4, 2.4, 32.6, band); b.box(-4, 4, y - .9, y, 2.4, 32.6, band); b.box(-4, 4, -e - .8, -e, 32, z, band); b.box(-e - .8, -e, -4, 4, 32, z, band); b.door("front", y - .9, 0, 2.4, 7, 14, 1., wood("#C43A86", 2.4), rim=1.1)
     [b.window("front", y, x, 12, 6.6, 9, .5, bars=(2, 2)) for x in (-10.8, 10.8)]; [b.window("left", -w, x, 12, 6.6, 9, .5, bars=(2, 2)) for x in (-10.6, 10.6)]; h = z + H; c = np.array([0, 0, h + 1]); s = RIGHT
     for g in (1, -1):
