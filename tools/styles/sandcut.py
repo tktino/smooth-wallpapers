@@ -11,7 +11,7 @@ from furnace import step, drawn, puff
 
 lin = lambda h: rgb(h) ** 2.2
 SUN = np.array([-.62, -.62, .48], F); SUN = SUN / np.sqrt((SUN * SUN).sum())
-DRY, WET = lin("#E2CE9C"), lin("#766045")
+DRY, WET = lin("#E2CE9C"), lin("#88765A")
 SEA, GREEN, RED, WHITE = "#1272BC", "#189C7A", "#D8301F", "#FFF6E6"
 bar = lambda line, w: dict(line=line, w=w)                      # a bar with round ends
 

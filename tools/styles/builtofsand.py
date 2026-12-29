@@ -4,9 +4,9 @@ from scratched import ORDER
 
 
 def phone(s):
-    q = lambda p: (turned(p, -45, (59, 59)) - 59) * .96 + 59 + np.array([2, 7.]); s.pack(q(soften("M4 62C2 34 28 18 59 18C90 18 116 34 114 62L114 66L82 66L82 56C82 48 74 45 59 45C44 45 36 48 36 56L36 66L4 66Z", 2.)), 10, edge=2.6, swell=5, wide=12, chew=[(*q([(58, 16)])[0], 8)])
+    q = lambda p: (turned(p, -45, (59, 59)) - 59) * .96 + 59 + np.array([2, 2.]); s.skirt(12, 62, 111.2, 4.4, 5, 3); s.pack(q(soften("M4 62C2 34 28 18 59 18C90 18 116 34 114 62L114 66L82 66L82 56C82 48 74 45 59 45C44 45 36 48 36 56L36 66L4 66Z", 2.)), 10, edge=2.6, swell=5, wide=12, chew=[(*q([(58, 16)])[0], 8)])
     for x in (3, 81): s.pack(q(soften(rr(x - 1, 57, x + 35, 70, 3), 1.2)), 12, wet=1); s.glass(q(soften([(x + 1, 69), (x + 33, 69), (x + 29, 77), (x + 5, 77)], 1)), GREEN, 7.5, 1.5)
-    s.line(q("M20 44C28 34 36 31 44 30"), 3, 1.6); s.line(q("M74 30C82 31 90 35 97 43"), 3, 1.6); s.skirt(4, 66, 114, 13, 15, 3)
+    s.line(q("M20 44C28 34 36 31 44 30"), 3, 1.6); s.line(q("M74 30C82 31 90 35 97 43"), 3, 1.6)
 
 
 def messages(s):
