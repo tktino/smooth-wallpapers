@@ -225,4 +225,4 @@ def premult(im, px): a = np.asarray(im, F4); a = np.dstack([a[..., :3] * a[..., 
 def draw(job, px=432, dark=0): return big(job).resize((px, px), Image.LANCZOS)
 
 
-STYLE = dict(name="Cut Gems", has=tuple(THINGS), draw=draw)
+STYLE = dict(name="Cut Gems", halo=dict(width=.3, solid=.3), has=tuple(THINGS), draw=draw)
