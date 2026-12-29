@@ -310,14 +310,33 @@
   {
    "name": "1.59.2.2",
    "title": "Search floats and grows into All apps",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Search is a floating card that fills the screen as you pull it up",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "A message on the screen no longer blocks your swipe",
+     "s": "done"
+    },
+    {
+     "t": "Holding a finger on home works with Reduce motion on",
+     "s": "done"
+    }
+   ]
+  },
+  {
+   "name": "1.59.3",
+   "title": "Snow and water you can play with",
+   "state": "now",
+   "items": [
+    {
+     "t": "Snow piles up and slides, water runs and drips, and a finger moves them",
+     "s": "now"
+    },
+    {
+     "t": "Measured in heavy snow, so it does not drain the battery",
      "s": "now"
     },
     {
@@ -331,6 +350,10 @@
    "title": "The dock in your hands",
    "state": "next",
    "items": [
+    {
+     "t": "Hold an app in the dock for all it can do: side by side, small window, its shortcuts",
+     "s": "next"
+    },
     {
      "t": "Choose the dock's shape and how round its corners are",
      "s": "next"
