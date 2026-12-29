@@ -227,13 +227,13 @@ Soft colors, loose strokes and slow skies.
 
 Small pictures of big pixels, always moving.
 
-| **Far Light** | **Campfire** | **Ramen Stand** | **Aquarium** |
+| **Far Light** | **Turning Light** | **Campfire** | **Ramen Stand** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/far-light/preview/tall.webp" width="200" alt="Far Light"> | <img src="wallpapers/campfire/preview/motion.webp" width="200" alt="Campfire"> | <img src="wallpapers/ramen/preview/motion.webp" width="200" alt="Ramen Stand"> | <img src="wallpapers/aquarium/preview/motion.webp" width="200" alt="Aquarium"> |
-| A wide bay in small square dots, one sail, and a lighthouse that wakes up at night. | A fire, a tent and more stars than you can count. | Rain on the roof, soup on the counter. | Fish go about their day around a sunken castle. |
-|  | <img src="wallpapers/campfire/preview/thumb-day.webp" width="100" alt="Campfire, day"> | <img src="wallpapers/ramen/preview/thumb-day.webp" width="100" alt="Ramen Stand, day"> | <img src="wallpapers/aquarium/preview/thumb-night.webp" width="100" alt="Aquarium, night"> |
+| <img src="wallpapers/far-light/preview/tall.webp" width="200" alt="Far Light"> | <img src="wallpapers/turning-light/preview/motion.webp" width="200" alt="Turning Light"> | <img src="wallpapers/campfire/preview/motion.webp" width="200" alt="Campfire"> | <img src="wallpapers/ramen/preview/motion.webp" width="200" alt="Ramen Stand"> |
+| A wide bay in small square dots, one sail, and a lighthouse that wakes up at night. It moves in Turning Light. | The bay of Far Light: the boat rocks by day, and at night the lighthouse turns. | A fire, a tent and more stars than you can count. | Rain on the roof, soup on the counter. |
+|  | <img src="wallpapers/turning-light/preview/thumb-night.webp" width="100" alt="Turning Light, night"> | <img src="wallpapers/campfire/preview/thumb-day.webp" width="100" alt="Campfire, day"> | <img src="wallpapers/ramen/preview/thumb-day.webp" width="100" alt="Ramen Stand, day"> |
 
-[See all 12](gallery/live-pixels.md)
+[See all 13](gallery/live-pixels.md)
 
 ### Nature
 
@@ -263,13 +263,13 @@ For whoever loves a song, a ride, a map or a good book.
 
 Not much to look at, and hard to stop looking.
 
-| **Quiet Weave** | **One Sun** | **Slow Tide** | **Pendulum Wave** |
+| **Quiet Weave** | **Slow Gloss** | **One Sun** | **Slow Tide** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/quiet-weave/preview/tall.webp" width="200" alt="Quiet Weave"> | <img src="wallpapers/one-sun/preview/tall.webp" width="200" alt="One Sun"> | <img src="wallpapers/slow-tide/preview/motion.webp" width="200" alt="Slow Tide"> | <img src="wallpapers/pendulum-wave/preview/motion.webp" width="200" alt="Pendulum Wave"> |
-| Broad bands woven over and under in one color: teal by day, deep blue at night. | One yellow ball on black lacquer. Easy to see, easy to rest on. | Seven soft colors pass through each other. | Sixteen pendulums fall out of step, and always meet again. |
-|  |  | <img src="wallpapers/slow-tide/preview/thumb-night.webp" width="100" alt="Slow Tide, night"> | <img src="wallpapers/pendulum-wave/preview/thumb-night.webp" width="100" alt="Pendulum Wave, night"> |
+| <img src="wallpapers/quiet-weave/preview/tall.webp" width="200" alt="Quiet Weave"> | <img src="wallpapers/slow-gloss/preview/motion.webp" width="200" alt="Slow Gloss"> | <img src="wallpapers/one-sun/preview/tall.webp" width="200" alt="One Sun"> | <img src="wallpapers/slow-tide/preview/motion.webp" width="200" alt="Slow Tide"> |
+| Broad bands woven over and under in one color: teal by day, deep blue at night. It moves in Slow Gloss. | The cloth of Quiet Weave, and now and then a gloss that runs across it once. | One yellow ball on black lacquer. Easy to see, easy to rest on. | Seven soft colors pass through each other. |
+|  | <img src="wallpapers/slow-gloss/preview/thumb-night.webp" width="100" alt="Slow Gloss, night"> |  | <img src="wallpapers/slow-tide/preview/thumb-night.webp" width="100" alt="Slow Tide, night"> |
 
-[See all 7](gallery/calm.md)
+[See all 8](gallery/calm.md)
 
 ### Day and night
 

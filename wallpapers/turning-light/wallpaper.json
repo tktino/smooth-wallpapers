@@ -1,0 +1,23 @@
+{
+  "id": "turning-light",
+  "name": "Turning Light",
+  "kind": "live",
+  "category": "live-pixels",
+  "about": "The bay of Far Light: the boat rocks by day, and at night the lighthouse turns.",
+  "added": "2026-12-29",
+  "tags": [
+    "sea",
+    "bay",
+    "lighthouse",
+    "boat",
+    "pixels",
+    "dots",
+    "blue",
+    "stars",
+    "calm",
+    "day and night"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

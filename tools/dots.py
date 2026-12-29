@@ -17,3 +17,24 @@ def out(folder, draw, depth):
             Image.fromarray(draw(a, b, at == 3)).resize((a * DOT, b * DOT), 0).crop((x, y, x + w, y + h)).save(d / f"{name}-{at}.webp", lossless=True, method=6)
             Image.new("RGBA", (w, int((PEAK + .27) * h)), (0, 0, 0, 0)).save(d / f"front-{name}-{at}.webp", lossless=True, method=6)
         Image.fromarray(np.uint8(np.clip(depth(a, b), 0, 1) * 255)).resize((207, 448) if name == "tall" else (448, 285), Image.BILINEAR).convert("RGB").save(d / f"depth-{name}.webp", quality=90, method=6)
+
+
+# ---- The same dots in a live wallpaper: 2 units each, which are 6 pixels on a screen 1080 wide
+LETTERS = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!$%&()*+,-/:;<=>?@[]^_{|}~"
+key = lambda *k: [[round(a, 4), b] for a, b in k]
+
+
+def sprite(a, at, hold, off=(0, 0), depth=0., tile=False, moves=()):
+    """a: rows of colors as numbers, -1 where nothing is. off in dots."""
+    seen = [int(v) for v in np.unique(a) if v >= 0]; name = {v: LETTERS[i] for i, v in enumerate(seen)}; name[-1] = "."
+    o = {"kind": "pixels", "depth": depth, "rows": ["".join(name[int(v)] for v in r) for r in a], "colors": {name[v]: "#%06X" % v for v in seen}, "cell": 2, "at": list(at), "off": [2 * v for v in off], "hold": list(hold)}
+    return {**o, **({"tile": True} if tile else {}), **({"moves": list(moves)} if moves else {})}
+
+
+def move(what, every, keys, phase=0., ease="smooth"): return {"what": what, "every": every, "phase": round(phase % 1, 4), "ease": ease, "keys": key(*keys)}
+
+
+def live(folder, name, layers, ground, loop=24, still=0.):
+    import json
+    text = json.dumps({"format": 1, "loop": loop, "fps": 30, "clock": 1, "still": still, "ground": {"colors": [ground, ground], "at": [0, 1]}, "layers": layers}, separators=(",", ":")) + "\n"
+    (pathlib.Path(folder) / name).write_text(text); print(pathlib.Path(folder).resolve().name, name, len(layers), "layers,", len(text) // 1024, "KB")
