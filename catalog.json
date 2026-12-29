@@ -38603,6 +38603,148 @@
      0.217
     ]
    }
+  },
+  {
+   "id": "the-way-over",
+   "name": "The Way Over",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Paper hills, one path over the top, and a small house far away. At night its window is lit.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "paper",
+    "cut paper",
+    "hills",
+    "path",
+    "sun",
+    "moon",
+    "ink",
+    "warm",
+    "quiet",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#52697D",
+    "#6C3E32",
+    "#653A2F",
+    "#BF8F7E"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/the-way-over/preview/thumb.webp",
+     "bytes": 3384,
+     "sha256": "d03c01b8121f502499b40210ec320e100ef524fbfea97d3b553dee49e7b26422",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/the-way-over/preview/tall.webp",
+     "bytes": 17866,
+     "sha256": "3c7a1be91eea9038136268e23acbee3b5a5dda2e9c3133ddbdac4747f075753e",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/the-way-over/preview/wide.webp",
+     "bytes": 15756,
+     "sha256": "fdbc31799a5a64b233ca28b08d1c3e2e17f4d1d1022144885a447cb5365a3bc6",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/the-way-over/tall-1.webp",
+      "bytes": 131932,
+      "sha256": "f988285e1fff2c184d6ab62a55e65855b22264c3975646e1777b5b382cebc504",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/the-way-over/wide-1.webp",
+      "bytes": 160180,
+      "sha256": "dd87b41087787560cee0d8c6113cb4040b78832fdd0eebcd7ae918f26baad91c",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/the-way-over/front-tall-1.webp",
+      "bytes": 45374,
+      "sha256": "d16e27e1ea97b7c631d15d48bfbf671d3e0855568cc2bcde05560cec38a107db",
+      "w": 1082,
+      "h": 1168
+     },
+     "frontWide": {
+      "path": "wallpapers/the-way-over/front-wide-1.webp",
+      "bytes": 44604,
+      "sha256": "dcb37de0602e4faa823f36864cd116ea0c8092289d237740fa2ca1c57dd6c134",
+      "w": 2200,
+      "h": 705
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/the-way-over/tall-3.webp",
+      "bytes": 85402,
+      "sha256": "a8c47b68fc75c660a037685387464f603be9fcf97b32ea92fe6d27d3f882012e",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/the-way-over/wide-3.webp",
+      "bytes": 100998,
+      "sha256": "b77b6e064e0f1c63b75dadd55b4088659da0b93ed6fbbaa867f75ddeb07b30f7",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/the-way-over/front-tall-3.webp",
+      "bytes": 36674,
+      "sha256": "0d9dd8458d2c73cd33a886d70caa92607a6e60737c857a17382ebfd593d3cade",
+      "w": 1082,
+      "h": 1168
+     },
+     "frontWide": {
+      "path": "wallpapers/the-way-over/front-wide-3.webp",
+      "bytes": 34040,
+      "sha256": "70eb54ec262c3ac48db589275cd80bb2b369728948fc6a7b8e84fc979818f0a1",
+      "w": 2200,
+      "h": 705
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/the-way-over/depth-tall.webp",
+     "bytes": 1308,
+     "sha256": "57bb299b659015f53ccfc864f02921e4a2ff4684b3fb9850bf9e91a47c196e6d",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/the-way-over/depth-wide.webp",
+     "bytes": 1970,
+     "sha256": "1961e9d10ed973e6f365ae67458db59ac041f7abb4cc8df34da91a7ac9bddce3",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.229
+    ],
+    "wide": [
+     0.5,
+     0.234
+    ]
+   }
   }
  ]
 }
