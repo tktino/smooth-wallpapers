@@ -349,6 +349,146 @@
  ],
  "wallpapers": [
   {
+   "id": "quiet-weave",
+   "name": "Quiet Weave",
+   "kind": "scene",
+   "category": "calm",
+   "about": "Broad bands woven over and under in one color: teal by day, deep blue at night.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "weave",
+    "pattern",
+    "pixels",
+    "dots",
+    "teal",
+    "navy",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#017C7C",
+    "#007A79",
+    "#007474",
+    "#017D7C"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/quiet-weave/preview/thumb.webp",
+     "bytes": 1102,
+     "sha256": "89458f7e02298c1374d3c02d0b706876d4069546a1808aab93c9a221c0f8ca37",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/quiet-weave/preview/tall.webp",
+     "bytes": 23914,
+     "sha256": "7e82296ea967b7c421a259b8a555fde74fd2480d234b44848bc8751a0e7da661",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/quiet-weave/preview/wide.webp",
+     "bytes": 19010,
+     "sha256": "bfa3b42836dcb0634e733dd19c48a8d8b86d8c894390ae91a1151a13ed57a29b",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/quiet-weave/tall-1.webp",
+      "bytes": 1462,
+      "sha256": "0884029846f0ca361bdd3407f2fb2a731f9e4151839f5917a152d833efc7cd06",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/quiet-weave/wide-1.webp",
+      "bytes": 1280,
+      "sha256": "be050cfdaa98037d6c4d9ac80a6e125b558cb9195d112ae1a37d3b3e0a5616ca",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/quiet-weave/front-tall-1.webp",
+      "bytes": 94,
+      "sha256": "677cd759e33ba6743b24ce9dc4c6e1626c3290470b50edf3e78d6d329827555d",
+      "w": 1082,
+      "h": 1147
+     },
+     "frontWide": {
+      "path": "wallpapers/quiet-weave/front-wide-1.webp",
+      "bytes": 104,
+      "sha256": "dfbf47167e02b33adc81f4a154229b4320b567487b8ce88864d1cef6443a2b4d",
+      "w": 2200,
+      "h": 686
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/quiet-weave/tall-3.webp",
+      "bytes": 1460,
+      "sha256": "e35471599a60d1a0552206693dfd64dd68b962755ba2460ef40e1a56e1563777",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/quiet-weave/wide-3.webp",
+      "bytes": 1278,
+      "sha256": "08d8a9bef4d36c528a66eb68a599fe7749ecb035e758810e0868953a5df386b4",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/quiet-weave/front-tall-3.webp",
+      "bytes": 94,
+      "sha256": "677cd759e33ba6743b24ce9dc4c6e1626c3290470b50edf3e78d6d329827555d",
+      "w": 1082,
+      "h": 1147
+     },
+     "frontWide": {
+      "path": "wallpapers/quiet-weave/front-wide-3.webp",
+      "bytes": 104,
+      "sha256": "dfbf47167e02b33adc81f4a154229b4320b567487b8ce88864d1cef6443a2b4d",
+      "w": 2200,
+      "h": 686
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/quiet-weave/depth-tall.webp",
+     "bytes": 226,
+     "sha256": "3fd4994e99f2d826925d9b50225ffa58b9a71d7f606dbce9396d3717aa94494d",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/quiet-weave/depth-wide.webp",
+     "bytes": 290,
+     "sha256": "1121ba12dbb0585c788b1d67371812d6338cbfc4cfcb5ef2510f911fe0b28280",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.22
+    ],
+    "wide": [
+     0.5,
+     0.22
+    ]
+   }
+  },
+  {
    "id": "red-rowboat",
    "name": "Red Rowboat",
    "kind": "scene",

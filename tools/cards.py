@@ -391,6 +391,12 @@ def shells(s, night, dock):
     s.lay(np.clip(y * (.84 + .14 * np.sin((w + e) * 4.2) + .12 * np.clip(-d, 0, 1))[..., None], 0, 1), q)
 
 
+def netted(s, night, dock):
+    """A black line, a light one, and a band of two colors mixed in a net of square dots."""
+    k = np.floor(s.e / 2); net = (np.floor(s.x / 2) + np.floor(s.y / 2)) % 2 == 0; a, b = ("#007C7C", "#00B0B0") if not night else ("#2A2AB8", "#00007A")
+    s.lay("#000000", k == 0); s.lay("#FFFFFF" if not night else "#8C8CE8", k == 1); s.lay(a, (k == 2) | (k == 3)); s.lay(b, ((k == 2) | (k == 3)) & net); s.lay("#000000", k == 4)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -439,7 +445,10 @@ OF = {
     "paper-fleet": ("folded-paper", pennants, 0, 25, 24, "Nunito", "Soft", "Paper Fleet", "The captain says it will not rain.", ("#14304A", "#FBF4E2", "#C42A30"), ("#F6EDD8", "#0F2A48", "#F5C750")),
     "red-rowboat": ("watercolor", wash, 0, 25, 24, "Lora", "Soft", "Red Rowboat", "The paint is still wet. So is the river.", ("#17343A", "#FBF6EA", "#B23A2C"), ("#F3EBD9", "#142440", "#F2B25E")),
     "ripple-pond": ("crochet", shells, 0, 25, 24, "Nunito", "Soft", "Ripple Pond", "Somebody made this pond on a rainy weekend.", ("#17363C", "#FBF4E4", "#B53A2A"), ("#F4EAD4", "#122A44", "#F0B24C")),
+    "sixteen-colors": ("sixteen-colors", netted, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#10102A", "#E9ECEA", "#000080"), ("#F2F4FF", "#0C0C38", "#FFE14A")),
 }
+
+WALL = {"sixteen-colors": "quiet-weave"}          # where the wallpaper has a name of its own
 
 
 def plate(color, k):
@@ -448,7 +457,7 @@ def plate(color, k):
 
 def make(ident):
     icons, edge, dot, corner, inset, font, shape, name, about, day, night, *kind = OF[ident]; sides = day, night; to = ROOT / "themes" / ident
-    o = {"id": ident, "name": name, "kind": kind[0] if kind else "scene", "about": about, "by": "Smooth Launcher", "license": "LicenseRef-Smooth-Wallpapers", "added": DATE, "wallpaper": ident, "icons": icons, "shape": shape, "font": font, "corner": corner}
+    o = {"id": ident, "name": name, "kind": kind[0] if kind else "scene", "about": about, "by": "Smooth Launcher", "license": "LicenseRef-Smooth-Wallpapers", "added": DATE, "wallpaper": WALL.get(ident, ident), "icons": icons, "shape": shape, "font": font, "corner": corner}
     for part, (ink, panel, accent) in zip(("day", "night"), sides):
         d = to / part; d.mkdir(parents=True, exist_ok=True)
         Image.new("RGB", (48, 48), tuple(int(panel[i:i + 2], 16) for i in (1, 3, 5))).save(d / "tile.webp", "WEBP", lossless=True)
