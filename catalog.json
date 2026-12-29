@@ -353,7 +353,7 @@
    "name": "Far Light",
    "kind": "scene",
    "category": "live-pixels",
-   "about": "A wide bay in small square dots, one sail, and a lighthouse that wakes up at night.",
+   "about": "A wide bay in small square dots, one sail, and a lighthouse that wakes up at night. It moves in Turning Light.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-29",
@@ -495,7 +495,7 @@
    "name": "Quiet Weave",
    "kind": "scene",
    "category": "calm",
-   "about": "Broad bands woven over and under in one color: teal by day, deep blue at night.",
+   "about": "Broad bands woven over and under in one color: teal by day, deep blue at night. It moves in Slow Gloss.",
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-29",
@@ -910,6 +910,220 @@
      0.5,
      0.223
     ]
+   }
+  },
+  {
+   "id": "slow-gloss",
+   "name": "Slow Gloss",
+   "kind": "live",
+   "category": "calm",
+   "about": "The cloth of Quiet Weave, and now and then a gloss that runs across it once.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "weave",
+    "pattern",
+    "pixels",
+    "dots",
+    "teal",
+    "navy",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#027C7C",
+    "#017978",
+    "#007070",
+    "#0E8A89"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/slow-gloss/preview/thumb.webp",
+     "bytes": 4398,
+     "sha256": "08858939a683bbbd9bba8c46a18d9e3f1b454090cda6928c60cede8484eca210",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/slow-gloss/preview/tall.webp",
+     "bytes": 21012,
+     "sha256": "aac3cfb3704b623de75bd3be5ceca11c1cc6b606bc4d015a410b5d9906bc5f72",
+     "w": 648,
+     "h": 1404
+    },
+    "wide": {
+     "path": "wallpapers/slow-gloss/preview/wide.webp",
+     "bytes": 16392,
+     "sha256": "cb7e66c5bc7ac403d321acb1dfdb4dab2ed2bde05f6ab5f55a99702a77804788",
+     "w": 1018,
+     "h": 648
+    },
+    "motion": {
+     "path": "wallpapers/slow-gloss/preview/motion.webp",
+     "bytes": 7556,
+     "sha256": "2057352097c0469d407775561cca7f2d6f7eb026996f7e4d77099ce39d671a32",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/slow-gloss/live-night.json",
+      "bytes": 173242,
+      "sha256": "6db3ec4f055b0194549f16f4cfff303d5df45c2ece6546be4eddbd0f080cc3db"
+     },
+     "thumb": {
+      "path": "wallpapers/slow-gloss/preview/thumb-night.webp",
+      "bytes": 2564,
+      "sha256": "89a5ac3999d124ff2a99078710f9df9a71674da9a659aa23d31aac3b5f73531b",
+      "w": 216,
+      "h": 468
+     },
+     "tall": {
+      "path": "wallpapers/slow-gloss/preview/tall-night.webp",
+      "bytes": 17006,
+      "sha256": "7c91259b2c4b475646be4ca4a9a2fe702557ba0d03dc7f69d7b7e84e0d5cb2a7",
+      "w": 648,
+      "h": 1404
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/slow-gloss/live.json",
+     "bytes": 173242,
+     "sha256": "711a1823fc26643f41ec0e1c767c2524a4050c0cb1456ea07e3d60b1619d0291"
+    },
+    "tall": {
+     "path": "wallpapers/slow-gloss/still-tall.webp",
+     "bytes": 51636,
+     "sha256": "f79bd1cf4861006200057fbfb4490e1ff49a7c4677770506622e2c34f9fb40a6",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/slow-gloss/still-wide.webp",
+     "bytes": 200070,
+     "sha256": "7904606080a3432133136fb9b986611cc0c924e19ca09262677ad90fcb7b7e7d",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "turning-light",
+   "name": "Turning Light",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "The bay of Far Light: the boat rocks by day, and at night the lighthouse turns.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "sea",
+    "bay",
+    "lighthouse",
+    "boat",
+    "pixels",
+    "dots",
+    "blue",
+    "stars",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#4169A6",
+    "#315C9A",
+    "#6486B9",
+    "#8BA3C7"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/turning-light/preview/thumb.webp",
+     "bytes": 2196,
+     "sha256": "9ab74afd5ab776fca1617d02374693de1a7ea736648cf9ba05dc4e5d228b9cb9",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/turning-light/preview/tall.webp",
+     "bytes": 11122,
+     "sha256": "a7867f7e73163495816b37cecd09deb445eb41d69d03098ff325bf0c33b2185c",
+     "w": 648,
+     "h": 1404
+    },
+    "wide": {
+     "path": "wallpapers/turning-light/preview/wide.webp",
+     "bytes": 11010,
+     "sha256": "0e3f1d745ddfba12ec89dd79c1ee065a8fefb82fdb2e48fb33f771c3ff2280d7",
+     "w": 1018,
+     "h": 648
+    },
+    "motion": {
+     "path": "wallpapers/turning-light/preview/motion.webp",
+     "bytes": 58528,
+     "sha256": "b83f42a8b8d20d8821b7a5dd6ce0424fac190fd0b5303d9db2c23e3a5e1ee65e",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/turning-light/live-night.json",
+      "bytes": 224907,
+      "sha256": "dcaad1d7d93bdae701a521828fe28749c7cdfa7cd20b5e94e6f8b35a36d4603b"
+     },
+     "thumb": {
+      "path": "wallpapers/turning-light/preview/thumb-night.webp",
+      "bytes": 2288,
+      "sha256": "fd801125d10da7d5b5e2a6827a62a7960eca66f4ea682416824fcee1d0479a7b",
+      "w": 216,
+      "h": 468
+     },
+     "tall": {
+      "path": "wallpapers/turning-light/preview/tall-night.webp",
+      "bytes": 8994,
+      "sha256": "3a32564c7639a1db298cc031eb051d3a99e94b24543b34ee07fff4a98590af4d",
+      "w": 648,
+      "h": 1404
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/turning-light/live.json",
+     "bytes": 119807,
+     "sha256": "75a367c71f776529f1b1fdb8cb3d0a3db57c8737576a1908604dbcd21edf3779"
+    },
+    "tall": {
+     "path": "wallpapers/turning-light/still-tall.webp",
+     "bytes": 35594,
+     "sha256": "ebf4719f1b382da7bccb09dfb42b2d3557d41463583e40c7bdb3ec7a0bc4ac4c",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/turning-light/still-wide.webp",
+     "bytes": 121664,
+     "sha256": "8e8196a0b525fe717d6438366f30f85f07bbdd57711ab68f71985507baca3e25",
+     "w": 2560,
+     "h": 1600
+    }
    }
   },
   {
