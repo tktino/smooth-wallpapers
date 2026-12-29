@@ -1060,6 +1060,147 @@
    }
   },
   {
+   "id": "into-the-wind",
+   "name": "Into the Wind",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A weather vane high above the evening clouds: a wild goose of green copper. At night a thin moon lights its wings.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "goose",
+    "bird",
+    "weather vane",
+    "copper",
+    "clouds",
+    "sunset",
+    "moon",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#5F6995",
+    "#376892",
+    "#D0A996",
+    "#7E949D"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/into-the-wind/preview/thumb.webp",
+     "bytes": 3676,
+     "sha256": "661591f15de479d014dc7d5d32f7370b4f1378f437c09330cb1c9760a41b28e0",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/into-the-wind/preview/tall.webp",
+     "bytes": 14556,
+     "sha256": "02289d9015d368593811e5add1ed8cb287885a7c0c73578c8b217c35284d4143",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/into-the-wind/preview/wide.webp",
+     "bytes": 12940,
+     "sha256": "c207dbe7601f88b3d15d805c604d31ba433997aef3a627311de75521ea23d794",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/into-the-wind/tall-1.webp",
+      "bytes": 52412,
+      "sha256": "82c563336a6bab55ba70c0e24086e311688e1a98911c35532f585257714b326b",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/into-the-wind/wide-1.webp",
+      "bytes": 63142,
+      "sha256": "0f78d1482536f4fe32951248c7c330037066ce5a04d874860611d7c70ebca137",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/into-the-wind/front-tall-1.webp",
+      "bytes": 37952,
+      "sha256": "1301371df54373d9808f8b36ac4fee2e4e2b7b1cf7235f68372dc5bd8fcd53ce",
+      "w": 1082,
+      "h": 1131
+     },
+     "frontWide": {
+      "path": "wallpapers/into-the-wind/front-wide-1.webp",
+      "bytes": 26996,
+      "sha256": "cc55091b1eda2d7a76d8e5bb53533f28db4fd7f4306b951f6915c90ad6146081",
+      "w": 2200,
+      "h": 693
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/into-the-wind/tall-3.webp",
+      "bytes": 49162,
+      "sha256": "57f534431b04c19e4394b558eafa446519e66e04e172be357274f4489630df83",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/into-the-wind/wide-3.webp",
+      "bytes": 59784,
+      "sha256": "f483230b6258983034bee6bc0a2a1509ac1548fd9ea7c9ca8f766cf6b11184f2",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/into-the-wind/front-tall-3.webp",
+      "bytes": 36054,
+      "sha256": "ca6ec867df876d29a54233acae6c47710e95e2315945458f1000fc58beea01a6",
+      "w": 1082,
+      "h": 1131
+     },
+     "frontWide": {
+      "path": "wallpapers/into-the-wind/front-wide-3.webp",
+      "bytes": 25308,
+      "sha256": "18cc828103d4c1e2f1d022ac14667119af35ff2d9ef7287aa78ac6c23a0eeda3",
+      "w": 2200,
+      "h": 693
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/into-the-wind/depth-tall.webp",
+     "bytes": 1810,
+     "sha256": "8f47b39d0b52cdaade0e980d5e4a4f35a20c33c71238690996b01455e7a6b960",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/into-the-wind/depth-wide.webp",
+     "bytes": 2692,
+     "sha256": "e67a6c0af61b845faaf11c483f02d169e0d52174aa2dcdc8c39d9e11041a1326",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2325
+    ],
+    "wide": [
+     0.5,
+     0.245
+    ]
+   }
+  },
+  {
    "id": "lamplit-landing",
    "name": "Lamplit Landing",
    "kind": "scene",

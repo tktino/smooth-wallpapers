@@ -587,6 +587,21 @@ def whittled(s, night, dock):
     s.lay(np.clip(rgb("#C2301F") * k * (1 + .10 * lit)[..., None], 0, 1), body * soft((1 - np.abs((s.e - 6.1) / .85)) * 3))
 
 
+def riveted(s, night, dock):
+    """A frame of beaten copper: a round band with a bright and a dark reflection, a green line in its groove, small brass rivets."""
+    v = around(s, 24, 3.2) % 24; x = (v + 12) % 24 - 12; k = 1 if not night else .74; inside = soft(s.e * 3); w = 7.0; lit = s.up + s.left
+    s.lay("#0C0708", np.exp(-(np.maximum(s.e - w, 0) / 1.1) ** 1.4) * inside * .34); body = inside * soft((w - s.e) * 3)
+    u = (s.e - 2.5) / 2.5; r = np.clip(.52 - .42 * u + .16 * lit, 0, 1)[..., None]
+    low, mid, high = rgb("#4E1C0E"), rgb("#CB6A34"), rgb("#FBD3B0")
+    metal = np.where(r < .5, low + (mid - low) * (r / .5), mid + (high - mid) * ((r - .5) / .5) ** 1.4)
+    dents = np.exp(-((((v + 1.5) % 3 - 1.5) / 1.1) ** 2 + ((s.e - 2.4) / 1.6) ** 2)) * .10
+    s.lay(np.clip(metal * k * (1 - dents)[..., None], 0, 1), body)
+    s.lay(np.clip(rgb("#3E9A8B") * k * (1 + .12 * lit)[..., None], 0, 1), body * soft((1 - np.abs((s.e - 5.6) / .75)) * 3))
+    s.lay("#2A0F08", body * soft((1 - np.abs((s.e - 4.75) / .35)) * 2) * .55); s.lay("#2A0F08", body * soft((1 - np.abs((s.e - 6.65) / .35)) * 2) * .45)
+    y = s.e - 2.5; far = np.hypot(x, y); s.lay("#2A0F08", body * soft((1.75 - far) * 2) * .5)
+    s.lay(np.clip(rgb("#DDAA44") * k * (1.02 - .22 * y / 1.3 + .10 * lit)[..., None], 0, 1), body * soft((1.3 - far) * 3))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -642,6 +657,7 @@ OF = {
     "one-more-flight": ("balsa-glider", ribs, 0, 24, 24, "Nunito", "Soft", "One More Flight", "Dinner is ready, and you say: just one more.", ("#22304A", "#FBF1DD", "#B8321C"), ("#F6ECDD", "#13213C", "#FF8F6B")),
     "one-quiet-lily": ("pocket-gloss", plain, 0, 22, 20, "Inter", "Soft", "One Quiet Lily", "Clear water, one flower, and nothing in the way.", ("#12323A", "#F3F8F7", "#B02E66"), ("#EAF2F3", "#13232F", "#F7A3C4")),
     "stay-a-little-longer": ("whittled-wood", whittled, 0, 24, 24, "Nunito", "Soft", "Stay a Little Longer", "A pocket knife, a piece of wood, and nowhere else to be.", ("#33241A", "#FAEFD9", "#A8321F"), ("#F6ECDD", "#1A2830", "#F2B84B")),
+    "into-the-wind": ("hammered-copper", riveted, 0, 24, 24, "Lora", "Soft", "Into the Wind", "Beaten copper, green with weather, above the evening clouds.", ("#2A1A18", "#FAEFE2", "#A5421B"), ("#F6ECDD", "#17223F", "#F0A070")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

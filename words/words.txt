@@ -974,6 +974,11 @@ Carved from soft wood with a pocket knife, painted by hand and worn at the edges
 Stay a Little Longer	Bleib noch ein bisschen
 A big bear and a small one, carved from two woods, watch the sun go down. By night they stay for the moon.	Ein großer und ein kleiner Bär aus zweierlei Holz sehen der Sonne beim Untergehen zu. Nachts bleiben sie für den Mond.
 A pocket knife, a piece of wood, and nowhere else to be.	Ein Taschenmesser, ein Stück Holz und alle Zeit der Welt.
+Hammered Copper	Gehämmertes Kupfer
+Small things beaten by hand from copper, some bright, some gone green, with a little brass and tin.	Kleine Dinge, von Hand aus Kupfer getrieben: manche blank, manche grün geworden, dazu etwas Messing und Zinn.
+Into the Wind	Gegen den Wind
+A weather vane high above the evening clouds: a wild goose of green copper. At night a thin moon lights its wings.	Eine Wetterfahne hoch über den Abendwolken: eine Wildgans aus grünem Kupfer. Nachts beleuchtet ein schmaler Mond ihre Flügel.
+Beaten copper, green with weather, above the evening clouds.	Getriebenes Kupfer, vom Wetter grün, über den Abendwolken.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1954,6 +1959,11 @@ Carved from soft wood with a pocket knife, painted by hand and worn at the edges
 Stay a Little Longer	Reste encore un peu
 A big bear and a small one, carved from two woods, watch the sun go down. By night they stay for the moon.	Un grand ours et un petit, taillés dans deux bois, regardent le soleil se coucher. La nuit, ils restent pour la lune.
 A pocket knife, a piece of wood, and nowhere else to be.	Un canif, un bout de bois et tout le temps du monde.
+Hammered Copper	Cuivre martelé
+Small things beaten by hand from copper, some bright, some gone green, with a little brass and tin.	De petits objets en cuivre martelé à la main, brillants ou verdis, avec un peu de laiton et d’étain.
+Into the Wind	Face au vent
+A weather vane high above the evening clouds: a wild goose of green copper. At night a thin moon lights its wings.	Une girouette bien au-dessus des nuages du soir : une oie sauvage en cuivre vert. La nuit, un mince croissant de lune éclaire ses ailes.
+Beaten copper, green with weather, above the evening clouds.	Du cuivre martelé, verdi par le temps, au-dessus des nuages du soir.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2942,6 +2952,11 @@ Carved from soft wood with a pocket knife, painted by hand and worn at the edges
 Stay a Little Longer	Quédate un poco más
 A big bear and a small one, carved from two woods, watch the sun go down. By night they stay for the moon.	Un oso grande y uno pequeño, de dos maderas, miran la puesta de sol. De noche se quedan a ver la luna.
 A pocket knife, a piece of wood, and nowhere else to be.	Una navaja, un trozo de madera y todo el tiempo del mundo.
+Hammered Copper	Cobre martillado
+Small things beaten by hand from copper, some bright, some gone green, with a little brass and tin.	Pequeños objetos de cobre martillados a mano, unos brillantes, otros verdes, con algo de latón y estaño.
+Into the Wind	Cara al viento
+A weather vane high above the evening clouds: a wild goose of green copper. At night a thin moon lights its wings.	Una veleta muy por encima de las nubes del atardecer: un ganso salvaje de cobre verde. De noche, una luna fina ilumina sus alas.
+Beaten copper, green with weather, above the evening clouds.	Cobre martillado, verde por la intemperie, sobre las nubes del atardecer.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3948,6 +3963,11 @@ Carved from soft wood with a pocket knife, painted by hand and worn at the edges
 Stay a Little Longer	もう少しここにいよう
 A big bear and a small one, carved from two woods, watch the sun go down. By night they stay for the moon.	二種類の木から彫った大きなくまと小さなくまが、沈む夕日を見ています。夜は月を見るために、まだそこにいます。
 A pocket knife, a piece of wood, and nowhere else to be.	ナイフと木ぎれと、たっぷりの時間。
+Hammered Copper	槌目の銅
+Small things beaten by hand from copper, some bright, some gone green, with a little brass and tin.	手で打ち出した小さな銅細工。明るく光るものも、緑青をまとったものも。真鍮と錫を少し添えて。
+Into the Wind	風に向かって
+A weather vane high above the evening clouds: a wild goose of green copper. At night a thin moon lights its wings.	夕暮れの雲のはるか上に立つ風見。緑青をまとった銅の雁です。夜は細い月が翼を照らします。
+Beaten copper, green with weather, above the evening clouds.	風雨に緑青をまとった槌目の銅、夕暮れの雲の上。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4954,3 +4974,8 @@ Carved from soft wood with a pocket knife, painted by hand and worn at the edges
 Stay a Little Longer	조금만 더 있자
 A big bear and a small one, carved from two woods, watch the sun go down. By night they stay for the moon.	두 가지 나무로 깎은 큰 곰과 작은 곰이 지는 해를 바라봐요. 밤에는 달을 보려고 그대로 앉아 있어요.
 A pocket knife, a piece of wood, and nowhere else to be.	주머니칼 하나, 나무 한 조각, 그리고 넉넉한 시간.
+Hammered Copper	두드린 구리
+Small things beaten by hand from copper, some bright, some gone green, with a little brass and tin.	손으로 두드려 만든 작은 구리 물건들. 반짝이는 것도, 푸른 녹이 든 것도 있고 황동과 주석을 조금 더했어요.
+Into the Wind	바람을 마주하고
+A weather vane high above the evening clouds: a wild goose of green copper. At night a thin moon lights its wings.	저녁 구름 위로 높이 솟은 풍향계. 푸른 녹이 든 구리 기러기예요. 밤이면 가느다란 달이 날개를 비춥니다.
+Beaten copper, green with weather, above the evening clouds.	비바람에 푸르게 물든 두드린 구리, 저녁 구름 위에서.

@@ -47,7 +47,8 @@
     "long-shadow",
     "one-more-flight",
     "one-quiet-lily",
-    "stay-a-little-longer"
+    "stay-a-little-longer",
+    "into-the-wind"
    ]
   },
   {
@@ -91,7 +92,8 @@
     "the-garden-kiln",
     "long-shadow",
     "one-more-flight",
-    "stay-a-little-longer"
+    "stay-a-little-longer",
+    "into-the-wind"
    ]
   },
   {
@@ -185,7 +187,8 @@
     "long-shadow",
     "one-more-flight",
     "one-quiet-lily",
-    "stay-a-little-longer"
+    "stay-a-little-longer",
+    "into-the-wind"
    ]
   },
   {
@@ -8105,6 +8108,180 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 75,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   }
+  },
+  {
+   "id": "into-the-wind",
+   "name": "Into the Wind",
+   "kind": "scene",
+   "about": "Beaten copper, green with weather, above the evening clouds.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "into-the-wind",
+   "icons": "hammered-copper",
+   "shape": "Soft",
+   "font": "Lora",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/into-the-wind/preview/day.webp",
+     "bytes": 54992,
+     "sha256": "2f49fc0f42aa4e870e2751bcc7296cbc0ca263409ce6c908b8cd228ae6712ebb",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/into-the-wind/preview/night.webp",
+     "bytes": 54372,
+     "sha256": "1b0457bab777dc9095130baa43b9b5188781f9025de375f55a0bbb31f686c48f",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/into-the-wind/day/border.webp",
+     "bytes": 16642,
+     "sha256": "9a93618a379619d54873f26de6497f8ae9b213c1e8fbbc486cf52353d066be5c",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/into-the-wind/day/dock.webp",
+     "bytes": 22218,
+     "sha256": "b0b5af58be793b54c87c555f54e85acd54b0d0c5cbb532cb45cf4c87d5764b04",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/into-the-wind/day/plate-0.webp",
+     "bytes": 1394,
+     "sha256": "106efd5ab8bcc89743eed6759e1ac2453a25fcf57e8ce5cbb48169f2aa9e6f45",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/into-the-wind/day/plate-1.webp",
+     "bytes": 1310,
+     "sha256": "079a437ea7d4742dc3a9430ddf2bcfa92b8c2505bae6aa33b43db3c8874c23e1",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/into-the-wind/day/plate-2.webp",
+     "bytes": 1492,
+     "sha256": "c721d766251ff6c110159acf2c8c0b62ee8797950ec1876fda765a92ef47da72",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/into-the-wind/day/tile.webp",
+     "bytes": 44,
+     "sha256": "3b246528ce0d819af3c2ddb6a543a3f9938285d6f5d9757b6ae9fbaf03d19187",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/into-the-wind/night/border.webp",
+     "bytes": 15416,
+     "sha256": "6fcec9a66ebde5300cdd5b7a170ff06d2d03d0178556c470791a70211b62d909",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/into-the-wind/night/dock.webp",
+     "bytes": 20932,
+     "sha256": "24638c095edaba185ffd7f2422079c861a684cb561dcca7fc9b24db6729eb07f",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/into-the-wind/night/plate-0.webp",
+     "bytes": 680,
+     "sha256": "034a5c9d9151228d6c94837fd312e0b2640c03a7329d8712d8a080002a58961c",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/into-the-wind/night/plate-1.webp",
+     "bytes": 788,
+     "sha256": "9659b63713b45fcf72f37c67eb193324e1f70e2b6024cae31db31843909824e2",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/into-the-wind/night/plate-2.webp",
+     "bytes": 770,
+     "sha256": "bc8410f4d39e6a01d4fd65cdffaacee3a0e022ec983b9b152075deb47a9288d2",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/into-the-wind/night/tile.webp",
+     "bytes": 44,
+     "sha256": "9d6d8f0a8b7229c2d2f9d9be5126287930ea2d44c3d437c5f5cfd67961a8be04",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 81730,
+   "day": {
+    "ink": "#2A1A18",
+    "panel": "#FAEFE2",
+    "accent": "#A5421B",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#2A1A18",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F6ECDD",
+    "panel": "#17223F",
+    "accent": "#F0A070",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F6ECDD",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
      "inset": 24
     },
     "dock": {

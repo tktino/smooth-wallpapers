@@ -3179,6 +3179,46 @@
      "solid": 0.8
     }
    }
+  },
+  {
+   "id": "hammered-copper",
+   "name": "Hammered Copper",
+   "about": "Small things beaten by hand from copper, some bright, some gone green, with a little brass and tin.",
+   "tags": [
+    "copper",
+    "metal",
+    "hammered",
+    "patina",
+    "brass",
+    "handmade",
+    "shiny"
+   ],
+   "colors": [
+    "#CB6A34",
+    "#4E1C0E",
+    "#FACBA4",
+    "#34857A",
+    "#7FC4B1",
+    "#D09C36",
+    "#D5E0E4"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }
