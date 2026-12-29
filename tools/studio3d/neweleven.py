@@ -99,7 +99,7 @@ THINGS = {
 """, ""),
     "microphone": ("""
     float3 q = turny(turnx(p, .08), .26);
-    { float3 c = q - float3(0, .38, 0); ADD(egg(c, float3(.42, .56, .34)), 86) for (int i = 0; i < 5; i++) { float y = -.30 + .15 * float(i); ADD(ringy(c - float3(0, y, 0), .40 * sqrt(max(0.0, 1.0 - y * y / .31)), .024), 14) } ADD(ringy(float3(c.x, c.y + .01, c.z * 1.235), .42, .020), 13) }
+    { float3 c = q - float3(0, .38, 0); ADD(egg(c, float3(.42, .56, .34)), 86) for (int i = 0; i < 5; i++) { float y = -.30 + .15 * float(i); ADD(ringy(c - float3(0, y, 0), .40 * sqrt(max(0.0, 1.0 - y * y / .31)), .024), 14) } }
     { float3 c = q - float3(0, .22, 0); ADD(max(both(abs(length(c.xy) - .56) - .055, abs(c.z) - .065, .03), c.y) * .9, 72) }
     ADD(bar_(q, float3(0, -.34, 0), float3(0, -.78, 0), .075, .075), 72) ADD(cyl(q - float3(0, -.86, 0), .46, .075, .04), 72)
 """, ""),
