@@ -118,14 +118,14 @@ class Ware(Sheet):
         hv = SUN + np.array([0, 0, 1.], F); hv = hv / np.sqrt((hv * hv).sum()); C = C * (1 + .06 * cloudy(x, y, .35, no + 3) + .05 * cloudy(x, y, 2.4, no + 4))[..., None] + (.30 * np.clip(n @ hv, 0, 1) ** 9)[..., None] * lin("#FFE7A8")
         q = np.exp(-(np.clip(e, 0, 9) / .20) ** 2) * .40; C = C * (1 - q)[..., None] + q[..., None] * lin("#6A2412"); s.C[sl] = s.C[sl] * (1 - on[..., None]) + C * on[..., None]; s.Au[sl] = np.maximum(s.Au[sl], on); return s
 
-    def seam(s, *lines, w=2.9, much=.75):
+    def seam(s, *lines, w=2.9, much=.75, pool=1.):
         """Cracks that meet: each line starts or ends on another, or at the rim. Thicker where they meet."""
         s.no += 1; no = s.no * 13; P = [crack(l, much, no + i) for i, l in enumerate(lines)]; a, b, sl = s.cut(np.concatenate(P), w + 2); H, W = b[1] - a[1], b[0] - a[0]; yy, xx = np.mgrid[0:H, 0:W].astype(F); x, y = (xx + a[0] + .5) / s.k - s.o, (yy + a[1] + .5) / s.k - s.o; e = None
         for i, p in enumerate(P):
             q = 2; X, Y = x[::q, ::q], y[::q, ::q]; d, z = np.full(X.shape, 1e9, F), np.zeros(X.shape, F); g = np.random.default_rng(no + i); n = len(p); z = max(int(n / 7), 3) + 1; wd = w / 2 * (.98 + .36 * np.interp(np.arange(n), np.linspace(0, n - 1, z), g.uniform(-1, .9, z)))
             for j in range(n - 1):
                 v = p[j + 1] - p[j]; t = np.clip(((X - p[j, 0]) * v[0] + (Y - p[j, 1]) * v[1]) / max(v @ v, 1e-6), 0, 1); r = np.hypot(X - p[j, 0] - t * v[0], Y - p[j, 1] - t * v[1]) - wd[j]; d = np.minimum(d, r)
-            r = -np.asarray(Image.fromarray(d.astype(F)).resize((W, H), Image.BILINEAR), F); e = r if e is None else np.maximum(e, r) + .7 * np.clip(1 - np.abs(e - r) / 1.8, 0, 1) ** 2 * step(-1.6, .3, np.minimum(e, r))
+            r = -np.asarray(Image.fromarray(d.astype(F)).resize((W, H), Image.BILINEAR), F); e = r if e is None else np.maximum(e, r) + .7 * pool * np.clip(1 - np.abs(e - r) / 1.8, 0, 1) ** 2 * step(-1.6, .3, np.minimum(e, r))
         return s.gold(sl, x, y, e, w * .52, no)
 
     def chip(s, pts, w=2.4): s.no += 1; p = crack(joined(path(pts), path(pts)[:1]), .5, s.no); a, b, sl = s.cut(p, 2.); d, x, y = s.far([p], a, b); return s.gold(sl, x, y, d, w, s.no * 13)
