@@ -71,16 +71,14 @@ THINGS = {
     ADD(box(q - float3(0, -.90, .05), float3(1.02, .060, .42), .03), 11) ADD(egg(q - float3(0, -.82, .24), float3(.42, .030, .20)), 85)
 """, ""),
     "shoe": (TILT % (".20", ".34") + """
-    q.z += .42;
-    { float lift = .14 * smoothstep(.30, 1.0, q.x); float3 r = float3(q.x, q.y - lift, q.z);
-      float ankle = egg(r - float3(-.55, -.08, 0), float3(.40, .42, .30)); float mid_ = bar_(r, float3(-.40, -.14, 0), float3(.36, -.17, 0), .30, .25); float toe = egg(r - float3(.54, -.17, 0), float3(.42, .27, .31));
-      float body = smin(smin(ankle, mid_, .16), toe, .12);
-      float open_ = egg(q - float3(-.58, .36, 0), float3(.28, .26, .23)); float up = max(max(body, -open_), -(r.y + .32)); ADD(up * .8, 70)
-      ADD(max(max(body - .055, r.y + .27), -(r.y + .42)) * .7, 10)
-      ADD(max(max(body - .045, r.y + .40), -(r.y + .47)) * .7, 14)
-      ADD(ringy(q - float3(-.58, .26, 0), .215, .042) * .9, 71)
-      float2 k = rot(float2(r.x + .10, r.y + .10), -.42); ADD(max(max(both(body - .016, abs(k.y) - .060, .012), -k.x - .56), max(-(r.y + .28), r.y - .06)) * .8, 94) }
-    for (int i = 0; i < 4; i++) { float t = float(i); float x = -.24 + .14 * t; float y = .165 - .060 * t; ADD(bar_(q, float3(x, y, -.10), float3(x + .05, y - .015, .26), .026, .026), 71) }
+    float3 q = p; { float2 a = rot(q.xz, .30); q = float3(a.x, q.y, a.y); } q.z += .30;
+    { float leg = box(q - float3(-.30, .26, 0), float3(.34, .54, .27), .20); float foot = smin(box(q - float3(.02, -.14, 0), float3(.66, .20, .28), .18), egg(q - float3(.48, -.14, 0), float3(.40, .26, .29)), .10);
+      float boot = smin(leg, foot, .20); float open_ = egg(q - float3(-.30, .84, 0), float3(.28, .16, .22)); ADD(max(boot, -open_) * .8, 71) ADD(ringy(q - float3(-.30, .76, 0), .27, .065) * .9, 72) }
+    for (int i = 0; i < 4; i++) { float t = float(i); float y = .50 - .17 * t; float x = .01 + .03 * t; ADD(bar_(q, float3(x, y, -.14), float3(x, y, .29), .038, .038), 72) ADD(length(q - float3(x - .10, y, .27)) - .038, 13) }
+    ADD(box(q - float3(.04, -.40, 0), float3(.76, .055, .24), .035), 11)
+    ADD(egg(q - float3(.88, -.50, 0), float3(.15, .10, .14)), 72)
+    for (int i = 0; i < 2; i++) { float x = i == 0 ? -.48 : .50; ADD(box(q - float3(x, -.50, 0), float3(.11, .070, .20), .03), 86)
+      for (int j = 0; j < 2; j++) { float3 c = q - float3(x, -.68, j == 0 ? .30 : -.30); ADD(cyl(float3(c.x, c.z, c.y), .24, .11, .07), 94) ADD(cyl(float3(c.x, c.z - (j == 0 ? .11 : -.11), c.y), .085, .022, .012), 86) } }
 """, ""),
     "dummy": (TILT % (".10", ".30") + """
     q.z += .42;
