@@ -2546,6 +2546,42 @@
    "night": {
     "drawn": "all"
    }
+  },
+  {
+   "id": "topiary",
+   "name": "Topiary",
+   "about": "Things clipped from box, yew and privet, with roses and daisies wherever some color is wanted.",
+   "tags": [
+    "garden",
+    "hedge",
+    "leaves",
+    "flowers",
+    "green"
+   ],
+   "colors": [
+    "#4F8A3C",
+    "#1F6350",
+    "#7C3040",
+    "#CF4152",
+    "#F3EFE2"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }
