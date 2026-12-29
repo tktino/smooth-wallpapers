@@ -1,0 +1,70 @@
+{
+  "id": "one-more-flight",
+  "name": "One More Flight",
+  "kind": "scene",
+  "about": "Dinner is ready, and you say: just one more.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "one-more-flight",
+  "icons": "balsa-glider",
+  "shape": "Soft",
+  "font": "Nunito",
+  "corner": 24,
+  "day": {
+    "ink": "#22304A",
+    "panel": "#FBF1DD",
+    "accent": "#B8321C",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#22304A",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  },
+  "night": {
+    "ink": "#F6ECDD",
+    "panel": "#13213C",
+    "accent": "#FF8F6B",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F6ECDD",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  }
+}

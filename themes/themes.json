@@ -44,7 +44,8 @@
     "one-leg-up",
     "whale-town",
     "the-garden-kiln",
-    "long-shadow"
+    "long-shadow",
+    "one-more-flight"
    ]
   },
   {
@@ -86,7 +87,8 @@
     "one-leg-up",
     "whale-town",
     "the-garden-kiln",
-    "long-shadow"
+    "long-shadow",
+    "one-more-flight"
    ]
   },
   {
@@ -175,7 +177,8 @@
     "one-leg-up",
     "whale-town",
     "the-garden-kiln",
-    "long-shadow"
+    "long-shadow",
+    "one-more-flight"
    ]
   },
   {
@@ -9828,6 +9831,180 @@
     ],
     "sign": {
      "color": "#F9E9DF",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   }
+  },
+  {
+   "id": "one-more-flight",
+   "name": "One More Flight",
+   "kind": "scene",
+   "about": "Dinner is ready, and you say: just one more.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "one-more-flight",
+   "icons": "balsa-glider",
+   "shape": "Soft",
+   "font": "Nunito",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/one-more-flight/preview/day.webp",
+     "bytes": 59752,
+     "sha256": "ae2a228e2706e674eb02d1c19320bb1c44e9fc9c7807e1b19596662b03c8a693",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/one-more-flight/preview/night.webp",
+     "bytes": 57336,
+     "sha256": "73925fec62db29ded323e08a112b656e2f0be21be70b6f6b1e87f026487a1a03",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/one-more-flight/day/border.webp",
+     "bytes": 18486,
+     "sha256": "a295dabc95660d003f3c5a61dd46fddf7625d91085ea07bc4a2094aa855d8c6b",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/one-more-flight/day/dock.webp",
+     "bytes": 24064,
+     "sha256": "ac8142c06bff1592b6f948e1399d4143b64778509eb15593acacbdfdfafc8a59",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/one-more-flight/day/plate-0.webp",
+     "bytes": 1318,
+     "sha256": "e94c1b044f0eb9872daf5ade15d0435a563fbc248ca3fe2ffc85e8166ce3ca4c",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/one-more-flight/day/plate-1.webp",
+     "bytes": 1570,
+     "sha256": "d8eac9ad50bff9101a3f5ba3f72b1efb1c3790d40f2eb877f3394740d0009a6d",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/one-more-flight/day/plate-2.webp",
+     "bytes": 1480,
+     "sha256": "150c43715d5dbbca7a5a27851962705c0c311d3cafca20c70f42b899c4192df1",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/one-more-flight/day/tile.webp",
+     "bytes": 44,
+     "sha256": "b6deb90d7b5c82d257a3b6f182a572c1e0a96bb67090ac49fc81c42a86ef561e",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/one-more-flight/night/border.webp",
+     "bytes": 17076,
+     "sha256": "e6c2bf37b60daaa646ae08295b1c2c7db251291a2df02b712de8b6504aef0399",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/one-more-flight/night/dock.webp",
+     "bytes": 21912,
+     "sha256": "640ea9283dff4a104bf92f3add049907a5765fc2827a69837defbad244ac9187",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/one-more-flight/night/plate-0.webp",
+     "bytes": 608,
+     "sha256": "735748c06af8b6c0d4f3dc6d18cdd38ef3346db04e9f1ac16c61f41f65caa7d6",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/one-more-flight/night/plate-1.webp",
+     "bytes": 722,
+     "sha256": "deeeffd2e117df0e3d47941d44f9305aa27a1daf6faa9dd70238ba10932158ad",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/one-more-flight/night/plate-2.webp",
+     "bytes": 816,
+     "sha256": "d3895f35a498a62d92d24a66c6cfbc134fca08bfef3f1dc8aaccef661919d3b0",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/one-more-flight/night/tile.webp",
+     "bytes": 44,
+     "sha256": "8a42d6ed1e49b7fcc44f4357f7b73cc2b0db54226f3da8c8e7cb66c51829dd01",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 88140,
+   "day": {
+    "ink": "#22304A",
+    "panel": "#FBF1DD",
+    "accent": "#B8321C",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#22304A",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F6ECDD",
+    "panel": "#13213C",
+    "accent": "#FF8F6B",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F6ECDD",
      "edge": 0.12
     },
     "card": {

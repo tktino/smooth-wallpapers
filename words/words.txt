@@ -959,6 +959,11 @@ Cast from polished cement with chips of stone and glass and thin brass strips: a
 Long Shadow	Langer Schatten
 Someone rides across the square with a cat in the basket. By day the sun draws the shadow, at night the moon.	Jemand fährt mit einer Katze im Korb über den Platz. Am Tag zeichnet die Sonne den Schatten, nachts der Mond.
 From above you see a hat. The shadow tells the rest.	Von oben sieht man einen Hut. Den Rest erzählt der Schatten.
+Balsa Glider	Balsagleiter
+Light frames of balsa wood covered with colored tissue, so the light shines through: a camera, a dog, a teacup.	Leichte Rahmen aus Balsaholz mit buntem Seidenpapier, durch das Licht scheint: Kamera, Hund, Teetasse.
+One More Flight	Noch ein Flug
+A glider of balsa and tissue crosses the meadow with the last sun in its wing. By night the moon shines through.	Ein Gleiter aus Balsa und Papier zieht über die Wiese, die letzte Sonne im Flügel. Nachts scheint der Mond hindurch.
+Dinner is ready, and you say: just one more.	Das Essen ist fertig, und du sagst: nur noch einmal.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1924,6 +1929,11 @@ Cast from polished cement with chips of stone and glass and thin brass strips: a
 Long Shadow	Ombre longue
 Someone rides across the square with a cat in the basket. By day the sun draws the shadow, at night the moon.	Quelqu’un traverse la place à vélo, un chat dans le panier. Le jour, le soleil dessine l’ombre ; la nuit, la lune.
 From above you see a hat. The shadow tells the rest.	D’en haut, on voit un chapeau. L’ombre raconte le reste.
+Balsa Glider	Planeur en balsa
+Light frames of balsa wood covered with colored tissue, so the light shines through: a camera, a dog, a teacup.	De légers cadres en balsa tendus de papier de soie où passe la lumière : un appareil photo, un chien, une tasse.
+One More Flight	Encore un vol
+A glider of balsa and tissue crosses the meadow with the last sun in its wing. By night the moon shines through.	Un planeur de balsa et de papier survole le pré, le dernier soleil dans l’aile. La nuit, la lune brille à travers.
+Dinner is ready, and you say: just one more.	Le dîner est prêt, et tu dis : encore une fois, une seule.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2897,6 +2907,11 @@ Cast from polished cement with chips of stone and glass and thin brass strips: a
 Long Shadow	Sombra larga
 Someone rides across the square with a cat in the basket. By day the sun draws the shadow, at night the moon.	Alguien cruza la plaza en bici con un gato en la cesta. De día el sol dibuja la sombra; de noche, la luna.
 From above you see a hat. The shadow tells the rest.	Desde arriba se ve un sombrero. La sombra cuenta el resto.
+Balsa Glider	Planeador de balsa
+Light frames of balsa wood covered with colored tissue, so the light shines through: a camera, a dog, a teacup.	Marcos ligeros de balsa con papel de seda de colores que deja pasar la luz: una cámara, un perro, una taza.
+One More Flight	Un vuelo más
+A glider of balsa and tissue crosses the meadow with the last sun in its wing. By night the moon shines through.	Un planeador de balsa y papel cruza el prado con el último sol en el ala. De noche, la luna brilla a través de él.
+Dinner is ready, and you say: just one more.	La cena está lista y tú dices: solo una vez más.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3888,6 +3903,11 @@ Cast from polished cement with chips of stone and glass and thin brass strips: a
 Long Shadow	長い影
 Someone rides across the square with a cat in the basket. By day the sun draws the shadow, at night the moon.	かごにねこを乗せて、だれかが広場を自転車で横切ります。昼は太陽が、夜は月が影を描きます。
 From above you see a hat. The shadow tells the rest.	上から見えるのは帽子だけ。あとは影が教えてくれます。
+Balsa Glider	バルサのグライダー
+Light frames of balsa wood covered with colored tissue, so the light shines through: a camera, a dog, a teacup.	軽いバルサの骨組みに色とりどりの薄紙。光が透けて見えます。カメラ、犬、ティーカップ。
+One More Flight	もう一回だけ
+A glider of balsa and tissue crosses the meadow with the last sun in its wing. By night the moon shines through.	バルサと薄紙のグライダーが、翼に夕日を透かして草原を渡ります。夜は月の光が透けます。
+Dinner is ready, and you say: just one more.	ごはんだよ、と呼ばれても、あと一回だけ。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4879,3 +4899,8 @@ Cast from polished cement with chips of stone and glass and thin brass strips: a
 Long Shadow	긴 그림자
 Someone rides across the square with a cat in the basket. By day the sun draws the shadow, at night the moon.	누군가 바구니에 고양이를 태우고 광장을 가로질러요. 낮에는 해가, 밤에는 달이 그림자를 그려요.
 From above you see a hat. The shadow tells the rest.	위에서 보면 모자 하나. 나머지는 그림자가 말해 줘요.
+Balsa Glider	발사 글라이더
+Light frames of balsa wood covered with colored tissue, so the light shines through: a camera, a dog, a teacup.	가벼운 발사나무 뼈대에 색색의 얇은 종이를 발라 빛이 비쳐요. 카메라, 강아지, 찻잔.
+One More Flight	한 번만 더
+A glider of balsa and tissue crosses the meadow with the last sun in its wing. By night the moon shines through.	발사나무와 종이로 만든 글라이더가 날개에 마지막 햇빛을 담고 풀밭을 건너요. 밤에는 달빛이 비쳐요.
+Dinner is ready, and you say: just one more.	저녁 먹으라는 소리에 이렇게 말해요. 딱 한 번만 더.

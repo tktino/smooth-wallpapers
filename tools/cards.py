@@ -555,6 +555,19 @@ def chips(s, night, dock):
     s.lay(np.clip(rgb("#D9A441") * k * (1.05 - .30 * u + .22 * (s.up + s.left))[..., None], 0, 1), body * soft((1 - np.abs(u)) * 3))
 
 
+def ribs(s, night, dock):
+    """The edge of a wing: two strips of balsa, red tissue between them with light in it, and a rib every now and then."""
+    v = around(s, 12, 3.2) % 12; x = (v + 6) % 12 - 6; k = 1 if not night else .74; inside = soft(s.e * 3); w = 7.0
+    s.lay("#120A08", np.exp(-(np.maximum(s.e - w, 0) / 1.1) ** 1.4) * inside * .30); body = inside * soft((w - s.e) * 3)
+    glow = np.exp(-((s.e - 3.6) / 1.7) ** 2) * (1 - .55 * np.exp(-(np.abs(x) / 1.6) ** 2))
+    s.lay(np.clip(rgb("#D8351F") * k * (.86 + .34 * glow)[..., None] + np.array([.10, .07, .02]) * (glow * k)[..., None], 0, 1), body)
+    s.lay("#3A1008", body * np.exp(-(np.maximum(np.abs(x - .35) - .5, 0) / .55) ** 2) * .40)
+    u = x / .62; s.lay(np.clip(rgb("#E3C288") * k * (1.02 - .16 * u)[..., None], 0, 1), body * soft((1 - np.abs(u)) * 2.2))
+    for mid, half in ((.85, .85), (6.25, .75)):
+        u = (s.e - mid) / half; s.lay("#3A1808", body * soft((1.35 - np.abs(u)) * 2) * .38)
+        s.lay(np.clip(rgb("#EBCF98") * k * (1.0 - .13 * u + .10 * (s.up + s.left))[..., None], 0, 1), body * soft((1 - np.abs(u)) * 3))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -607,6 +620,7 @@ OF = {
     "whale-town": ("rainbow-scratch", scratch, 0, 24, 24, "Nunito", "Soft", "Whale Town", "Scratch the dark away. The color was there all along.", ("#241A16", "#FBF1E2", "#B4235E"), ("#F6EEE4", "#1C1A20", "#FFC94A")),
     "the-garden-kiln": ("stoneware", glaze, 0, 24, 24, "Nunito", "Pebble", "The Garden Kiln", "Clay, glaze and a warm kiln in the garden.", ("#33221A", "#FAEFD8", "#1F4FA8"), ("#F6EAD2", "#1A2436", "#F0B050")),
     "long-shadow": ("terrazzo", chips, 0, 24, 24, "Lora", "Soft", "Long Shadow", "From above you see a hat. The shadow tells the rest.", ("#2C1A18", "#FAF1E4", "#A8371F"), ("#F6ECDD", "#18203F", "#F2B84B")),
+    "one-more-flight": ("balsa-glider", ribs, 0, 24, 24, "Nunito", "Soft", "One More Flight", "Dinner is ready, and you say: just one more.", ("#22304A", "#FBF1DD", "#B8321C"), ("#F6ECDD", "#13213C", "#FF8F6B")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

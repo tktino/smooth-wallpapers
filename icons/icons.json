@@ -44408,6 +44408,491 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "balsa-glider",
+   "name": "Balsa Glider",
+   "about": "Light frames of balsa wood covered with colored tissue, so the light shines through: a camera, a dog, a teacup.",
+   "tags": [
+    "balsa",
+    "wood",
+    "tissue paper",
+    "glider",
+    "handmade",
+    "colorful",
+    "light"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "colors": [
+    "#E23A26",
+    "#1FA79A",
+    "#F08A24",
+    "#3F6FC4",
+    "#8A5CC2",
+    "#F0DDB0",
+    "#F27DA8"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/balsa-glider/preview/day.webp",
+     "bytes": 37394,
+     "sha256": "32e68532e45522c4726b951bb9c8550e21515e381c2941a52b025e5571bf789a"
+    },
+    "night": {
+     "path": "icons/balsa-glider/preview/night.webp",
+     "bytes": 37172,
+     "sha256": "c22305a1ced008fd9b7b326876c407488ed576ffb84dbbc707499df4bc916c80"
+    }
+   },
+   "files": {
+    "assistant.webp": {
+     "path": "icons/balsa-glider/assistant.webp",
+     "bytes": 24236,
+     "sha256": "2e6a38530f2d2bf18d8e39b0b550b80447c0f94657f0149b09d5638a18eabc8f"
+    },
+    "bank.webp": {
+     "path": "icons/balsa-glider/bank.webp",
+     "bytes": 29990,
+     "sha256": "24ec04fb5e78df340b24dcc09be2f2cdcd3c5e73c2d2790f896bf3e56b39a953"
+    },
+    "books.webp": {
+     "path": "icons/balsa-glider/books.webp",
+     "bytes": 30100,
+     "sha256": "2cec48dc583ab785aabbc0e5d02850a8b9d36aeec545feb66eb950647d2fedcf"
+    },
+    "browser.webp": {
+     "path": "icons/balsa-glider/browser.webp",
+     "bytes": 26438,
+     "sha256": "c4c05474c1033218a44d7f6ca9caf723aefa56722240187bdabdfdb0d2d5ba22"
+    },
+    "calculator.webp": {
+     "path": "icons/balsa-glider/calculator.webp",
+     "bytes": 27058,
+     "sha256": "789833fd0e7c5ad2f606b7ec53609b19b06c424b5758d5b9e62db069b92d9117"
+    },
+    "calendar.webp": {
+     "path": "icons/balsa-glider/calendar.webp",
+     "bytes": 20134,
+     "sha256": "926c2a13e678e66975d25ae10b3349c3444ea6132999f817e13790321272cb50"
+    },
+    "calm.webp": {
+     "path": "icons/balsa-glider/calm.webp",
+     "bytes": 24932,
+     "sha256": "5a01b253308fc12daa603457eedacb4b9bf322657cd1339ec2ec56d6b179fdbc"
+    },
+    "camera.webp": {
+     "path": "icons/balsa-glider/camera.webp",
+     "bytes": 27918,
+     "sha256": "2af2838a630085d7177d66fdec435620e784b974ea2ece45c2ab0759870e56e3"
+    },
+    "car.webp": {
+     "path": "icons/balsa-glider/car.webp",
+     "bytes": 24656,
+     "sha256": "d1494e7b2daea919450b26629c74b834ff5243f640bc3d902e587501ae440d3e"
+    },
+    "clock.webp": {
+     "path": "icons/balsa-glider/clock.webp",
+     "bytes": 25168,
+     "sha256": "f4b3c4148ebc8226dac21b29ce0c510bc5ce533d79a5e7b9f8c1a4ab60a32cda"
+    },
+    "cloud.webp": {
+     "path": "icons/balsa-glider/cloud.webp",
+     "bytes": 19212,
+     "sha256": "e6c54120f640dfe34a57b994d95c54611a2ea120762f179808a300b273089e76"
+    },
+    "coffee.webp": {
+     "path": "icons/balsa-glider/coffee.webp",
+     "bytes": 27182,
+     "sha256": "27fd57c6b1a49b0dfbec1dc7df751418cd25436b7cd3c3c5ba99f692d2374958"
+    },
+    "compass.webp": {
+     "path": "icons/balsa-glider/compass.webp",
+     "bytes": 22884,
+     "sha256": "41923e5310a3842d4efbaf5e33fdb51a78fb148eb37ae51d5f8014d4e81bbbd0"
+    },
+    "contacts.webp": {
+     "path": "icons/balsa-glider/contacts.webp",
+     "bytes": 20448,
+     "sha256": "713ed5605f6307b3b6088e9d00d872963b1ed49f36a1ba80c878c904131a0513"
+    },
+    "downloads.webp": {
+     "path": "icons/balsa-glider/downloads.webp",
+     "bytes": 21280,
+     "sha256": "a13ffe90594605c8bf678c9505057907456fdcbf76266edbd1869d96477ff58c"
+    },
+    "drawing.webp": {
+     "path": "icons/balsa-glider/drawing.webp",
+     "bytes": 28982,
+     "sha256": "b08838a56e43fa286da1cbcbfe383d4b487afb384d479c7981105bd2247cbce9"
+    },
+    "files.webp": {
+     "path": "icons/balsa-glider/files.webp",
+     "bytes": 20808,
+     "sha256": "e38c1135091472b8f2f302cb58a6ed4d840a881300b3242b217ddbb9a34bca19"
+    },
+    "fitness.webp": {
+     "path": "icons/balsa-glider/fitness.webp",
+     "bytes": 27646,
+     "sha256": "83d0208a49e428c99498711d6cdeb22d3aa2231290e53770eaeb4c3e473189d5"
+    },
+    "flashlight.webp": {
+     "path": "icons/balsa-glider/flashlight.webp",
+     "bytes": 22954,
+     "sha256": "51bbd1d2f97b2fc8e2759b2f3b0daee37ee7ae659811818e3fb35e272a70a031"
+    },
+    "flights.webp": {
+     "path": "icons/balsa-glider/flights.webp",
+     "bytes": 25272,
+     "sha256": "621b5bdd692b0e21e45078808f5e6ad23c660a7dce67864b1b3438f8d8b6e8b1"
+    },
+    "food.webp": {
+     "path": "icons/balsa-glider/food.webp",
+     "bytes": 24418,
+     "sha256": "0f49433327692a7b710b5b26b83e2731921724874306f28363aea1150e76a452"
+    },
+    "games.webp": {
+     "path": "icons/balsa-glider/games.webp",
+     "bytes": 22876,
+     "sha256": "10164c163def47bd8bab6c35e8f5cba2d54001bc16d6f3425a6ac00e58b80588"
+    },
+    "gifts.webp": {
+     "path": "icons/balsa-glider/gifts.webp",
+     "bytes": 22972,
+     "sha256": "4020b1101d21ae60ceaf8fcaec07d7e5f28b19d431ba65f35ed8859f737009c1"
+    },
+    "health.webp": {
+     "path": "icons/balsa-glider/health.webp",
+     "bytes": 22072,
+     "sha256": "462c2837a23bb52c6fcf594746f1afc5afa42d0c362a906af5bd58ce681a9da0"
+    },
+    "home.webp": {
+     "path": "icons/balsa-glider/home.webp",
+     "bytes": 24182,
+     "sha256": "05a05b99a8db78a123a8bdbef256ce72956280ae4e80b7cdfdd07a9a0753d666"
+    },
+    "mail.webp": {
+     "path": "icons/balsa-glider/mail.webp",
+     "bytes": 22364,
+     "sha256": "d16b648b9bc93d9ac67eeeba6476143474c193155841d886772f73e853c9c109"
+    },
+    "maps.webp": {
+     "path": "icons/balsa-glider/maps.webp",
+     "bytes": 22292,
+     "sha256": "6ac48b15a07c34fbe3c781e2b8c6d3ce3ed2b2c4e853d278e8442c5ded7f2ca3"
+    },
+    "meetings.webp": {
+     "path": "icons/balsa-glider/meetings.webp",
+     "bytes": 21284,
+     "sha256": "2625a24265306e7e4f20082b8456c134fe25dbf09adb79a0240e056b16548447"
+    },
+    "messages.webp": {
+     "path": "icons/balsa-glider/messages.webp",
+     "bytes": 23444,
+     "sha256": "5bff87e6cf676f204c8e0d3ed48f3681af32522300635a5b35b65f2e52468927"
+    },
+    "music.webp": {
+     "path": "icons/balsa-glider/music.webp",
+     "bytes": 19304,
+     "sha256": "0e195c26aa77c229e7eb03599d9b2023ecdd3c26eef3f265d1e16329dbfc19e9"
+    },
+    "news.webp": {
+     "path": "icons/balsa-glider/news.webp",
+     "bytes": 25728,
+     "sha256": "fbfd5395e1480da07232ce257d86320d3a5baf5faa337d0811032a87cc7e1f9b"
+    },
+    "notes.webp": {
+     "path": "icons/balsa-glider/notes.webp",
+     "bytes": 15570,
+     "sha256": "9b044f1c1e4410937e1aadd016e9fc4c185a96bdbe41419e971a249f0947d081"
+    },
+    "passwords.webp": {
+     "path": "icons/balsa-glider/passwords.webp",
+     "bytes": 20352,
+     "sha256": "584f0db655546b46f9fa812195b76194350b5d0941d60b5fe6ae3d00a62f264d"
+    },
+    "people.webp": {
+     "path": "icons/balsa-glider/people.webp",
+     "bytes": 19678,
+     "sha256": "057859746d52cbdac995f40b3897dcd346303f9ed4aaf19060f2a01141002cd0"
+    },
+    "pets.webp": {
+     "path": "icons/balsa-glider/pets.webp",
+     "bytes": 23480,
+     "sha256": "3693390f77c97415ee1c78cff8cc74c42a144731fe2ae43424fe1d1281f8bdf1"
+    },
+    "phone.webp": {
+     "path": "icons/balsa-glider/phone.webp",
+     "bytes": 25054,
+     "sha256": "aa038a3e436e3f081c582ddd223d8b39bcbc163d1159b1f6c999f349aafc5674"
+    },
+    "photos.webp": {
+     "path": "icons/balsa-glider/photos.webp",
+     "bytes": 25942,
+     "sha256": "bd13b0ddbc0c183a6a4cc74ed89927a9a25e9bdf5792c6bc1c53d321b7324148"
+    },
+    "plants.webp": {
+     "path": "icons/balsa-glider/plants.webp",
+     "bytes": 22824,
+     "sha256": "1e8ed6bb3d1b2afd4b64e674a5d1dfda523d242b8590c1ee4bab881ac85680c9"
+    },
+    "podcasts.webp": {
+     "path": "icons/balsa-glider/podcasts.webp",
+     "bytes": 30888,
+     "sha256": "c1b7deedf76dfe1d47a43d43e548407ee10dd29b3a078ef5f1eb08a3bd682203"
+    },
+    "radio.webp": {
+     "path": "icons/balsa-glider/radio.webp",
+     "bytes": 29772,
+     "sha256": "54c2889906cf7e33e46e21e8ae45e6565f0b3170ce38af9fefa17ee4041c7a16"
+    },
+    "recipes.webp": {
+     "path": "icons/balsa-glider/recipes.webp",
+     "bytes": 20916,
+     "sha256": "fc13d73f77211cb63f44abfa20d649c56ef686fb7b626cba260d121ba71fb9f1"
+    },
+    "recorder.webp": {
+     "path": "icons/balsa-glider/recorder.webp",
+     "bytes": 20702,
+     "sha256": "a0fa004019c0e65d3e715d3f6b1cc034722a562bee606dc1e6ce607aafb6ca3c"
+    },
+    "scanner.webp": {
+     "path": "icons/balsa-glider/scanner.webp",
+     "bytes": 23816,
+     "sha256": "90bff30a3b85d6b36b1243a5de3846db0dd82fc3c953d12976147e6218428bae"
+    },
+    "school.webp": {
+     "path": "icons/balsa-glider/school.webp",
+     "bytes": 21162,
+     "sha256": "c81fe74efe782038a9088fe5ce25f3fcad28e223d67403ba46d8808b12617278"
+    },
+    "search.webp": {
+     "path": "icons/balsa-glider/search.webp",
+     "bytes": 22378,
+     "sha256": "e6179583aaa69e5b177a8f111d037f28a7e3571288c5a0f2559330fe1424587b"
+    },
+    "security.webp": {
+     "path": "icons/balsa-glider/security.webp",
+     "bytes": 24050,
+     "sha256": "3359e96a0bf965a75a714afb90b401f03f96105df411e05fac06934be4cba2b1"
+    },
+    "settings.webp": {
+     "path": "icons/balsa-glider/settings.webp",
+     "bytes": 35108,
+     "sha256": "fea23b40a9b33673557d9d7655de461bdfbd495c2a2ac096de597d2176d165fe"
+    },
+    "shopping.webp": {
+     "path": "icons/balsa-glider/shopping.webp",
+     "bytes": 25312,
+     "sha256": "cabc2064665350a092d360bc30914388fe4022da33b28eb104df960d623c6aa8"
+    },
+    "sleep.webp": {
+     "path": "icons/balsa-glider/sleep.webp",
+     "bytes": 26310,
+     "sha256": "7d05325ddf7d158cce16e707b5e48c2b10f67794ce71f2e96bde279e2c5f712f"
+    },
+    "sports.webp": {
+     "path": "icons/balsa-glider/sports.webp",
+     "bytes": 25250,
+     "sha256": "6e74c585428cb434664edca1a77516316b5c599f67721b127cc15e1a8cdc57d0"
+    },
+    "store.webp": {
+     "path": "icons/balsa-glider/store.webp",
+     "bytes": 28660,
+     "sha256": "68a47e0c2173d14f68f885f27845b8cf1cd2fd048c17c2eac45fd497dbc994ae"
+    },
+    "tasks.webp": {
+     "path": "icons/balsa-glider/tasks.webp",
+     "bytes": 19060,
+     "sha256": "2fd3e3ae83c75782f974afd4df7e9b9440d1f4313334c7a0d521536210802cf1"
+    },
+    "tickets.webp": {
+     "path": "icons/balsa-glider/tickets.webp",
+     "bytes": 26894,
+     "sha256": "9e5be870e9433af8cc84232004859a1c9b8f98cf217f34001ce5f801447dda1f"
+    },
+    "train.webp": {
+     "path": "icons/balsa-glider/train.webp",
+     "bytes": 35242,
+     "sha256": "8528c15da004130fe4b9e955bbaa8c02cb90a8d631877cb515557ebaa74e7a09"
+    },
+    "translate.webp": {
+     "path": "icons/balsa-glider/translate.webp",
+     "bytes": 26214,
+     "sha256": "0e5f7960c2ce04b01343261ce99174900cc1b7c359015c7f77ba3f16ebf472be"
+    },
+    "travel.webp": {
+     "path": "icons/balsa-glider/travel.webp",
+     "bytes": 22108,
+     "sha256": "5719a39cb7dfe82d311f0d5255de8d40b93763ccda61388b9df6ceea21f063c5"
+    },
+    "tv.webp": {
+     "path": "icons/balsa-glider/tv.webp",
+     "bytes": 23830,
+     "sha256": "41ecb6f1c3dcaaf2bc8c56081442564b2d9375a617cb262cd4ce801b79c0010e"
+    },
+    "video.webp": {
+     "path": "icons/balsa-glider/video.webp",
+     "bytes": 27996,
+     "sha256": "4dad4cf116aa24e5db674b9725ee88fec25580451ecc8ea3705b7a6b710cc93b"
+    },
+    "wallet.webp": {
+     "path": "icons/balsa-glider/wallet.webp",
+     "bytes": 22418,
+     "sha256": "5181665859e2ac295dd250b59fa88f5ec7d5995c7cda8719dbb8e166a6a731ff"
+    },
+    "weather.webp": {
+     "path": "icons/balsa-glider/weather.webp",
+     "bytes": 22258,
+     "sha256": "7285449682eab00e353a57d52ba0f95e4d6cbb580def193b5b2083c4ca782f24"
+    },
+    "work.webp": {
+     "path": "icons/balsa-glider/work.webp",
+     "bytes": 23252,
+     "sha256": "9efbbeb7a71a7c0cc8fabb526d6100dba94aac3bdbe87e6188508b6ee5cfe03a"
+    }
+   },
+   "bytes": 1484730,
+   "day": {
+    "drawn": {
+     "assistant": "assistant.webp",
+     "bank": "bank.webp",
+     "books": "books.webp",
+     "browser": "browser.webp",
+     "calculator": "calculator.webp",
+     "calendar": "calendar.webp",
+     "calm": "calm.webp",
+     "camera": "camera.webp",
+     "car": "car.webp",
+     "clock": "clock.webp",
+     "cloud": "cloud.webp",
+     "coffee": "coffee.webp",
+     "compass": "compass.webp",
+     "contacts": "contacts.webp",
+     "downloads": "downloads.webp",
+     "drawing": "drawing.webp",
+     "files": "files.webp",
+     "fitness": "fitness.webp",
+     "flashlight": "flashlight.webp",
+     "flights": "flights.webp",
+     "food": "food.webp",
+     "games": "games.webp",
+     "gifts": "gifts.webp",
+     "health": "health.webp",
+     "home": "home.webp",
+     "mail": "mail.webp",
+     "maps": "maps.webp",
+     "meetings": "meetings.webp",
+     "messages": "messages.webp",
+     "music": "music.webp",
+     "news": "news.webp",
+     "notes": "notes.webp",
+     "passwords": "passwords.webp",
+     "people": "people.webp",
+     "pets": "pets.webp",
+     "phone": "phone.webp",
+     "photos": "photos.webp",
+     "plants": "plants.webp",
+     "podcasts": "podcasts.webp",
+     "radio": "radio.webp",
+     "recipes": "recipes.webp",
+     "recorder": "recorder.webp",
+     "scanner": "scanner.webp",
+     "school": "school.webp",
+     "search": "search.webp",
+     "security": "security.webp",
+     "settings": "settings.webp",
+     "shopping": "shopping.webp",
+     "sleep": "sleep.webp",
+     "sports": "sports.webp",
+     "store": "store.webp",
+     "tasks": "tasks.webp",
+     "tickets": "tickets.webp",
+     "train": "train.webp",
+     "translate": "translate.webp",
+     "travel": "travel.webp",
+     "tv": "tv.webp",
+     "video": "video.webp",
+     "wallet": "wallet.webp",
+     "weather": "weather.webp",
+     "work": "work.webp"
+    },
+    "halo": {
+     "width": 1.0,
+     "solid": 0.75
+    }
+   },
+   "night": {
+    "drawn": {
+     "assistant": "assistant.webp",
+     "bank": "bank.webp",
+     "books": "books.webp",
+     "browser": "browser.webp",
+     "calculator": "calculator.webp",
+     "calendar": "calendar.webp",
+     "calm": "calm.webp",
+     "camera": "camera.webp",
+     "car": "car.webp",
+     "clock": "clock.webp",
+     "cloud": "cloud.webp",
+     "coffee": "coffee.webp",
+     "compass": "compass.webp",
+     "contacts": "contacts.webp",
+     "downloads": "downloads.webp",
+     "drawing": "drawing.webp",
+     "files": "files.webp",
+     "fitness": "fitness.webp",
+     "flashlight": "flashlight.webp",
+     "flights": "flights.webp",
+     "food": "food.webp",
+     "games": "games.webp",
+     "gifts": "gifts.webp",
+     "health": "health.webp",
+     "home": "home.webp",
+     "mail": "mail.webp",
+     "maps": "maps.webp",
+     "meetings": "meetings.webp",
+     "messages": "messages.webp",
+     "music": "music.webp",
+     "news": "news.webp",
+     "notes": "notes.webp",
+     "passwords": "passwords.webp",
+     "people": "people.webp",
+     "pets": "pets.webp",
+     "phone": "phone.webp",
+     "photos": "photos.webp",
+     "plants": "plants.webp",
+     "podcasts": "podcasts.webp",
+     "radio": "radio.webp",
+     "recipes": "recipes.webp",
+     "recorder": "recorder.webp",
+     "scanner": "scanner.webp",
+     "school": "school.webp",
+     "search": "search.webp",
+     "security": "security.webp",
+     "settings": "settings.webp",
+     "shopping": "shopping.webp",
+     "sleep": "sleep.webp",
+     "sports": "sports.webp",
+     "store": "store.webp",
+     "tasks": "tasks.webp",
+     "tickets": "tickets.webp",
+     "train": "train.webp",
+     "translate": "translate.webp",
+     "travel": "travel.webp",
+     "tv": "tv.webp",
+     "video": "video.webp",
+     "wallet": "wallet.webp",
+     "weather": "weather.webp",
+     "work": "work.webp"
+    },
+    "halo": {
+     "width": 1.0,
+     "solid": 0.75
+    }
+   }
   }
  ]
 }

@@ -1487,6 +1487,148 @@
    }
   },
   {
+   "id": "one-more-flight",
+   "name": "One More Flight",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A glider of balsa and tissue crosses the meadow with the last sun in its wing. By night the moon shines through.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "glider",
+    "balsa",
+    "model airplane",
+    "meadow",
+    "poppies",
+    "sunset",
+    "moon",
+    "handmade",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#1F3220",
+    "#335B8E",
+    "#D7B69A",
+    "#7C6A3D"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/one-more-flight/preview/thumb.webp",
+     "bytes": 4610,
+     "sha256": "18dafdb19638b18296d86c5046695484dbcb42f7043193ca22324d91d64cd175",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/one-more-flight/preview/tall.webp",
+     "bytes": 20024,
+     "sha256": "5bc60f79b40a5f3808d5f7363f87df92e83fee353765f75a3bad6c7e727ea37f",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/one-more-flight/preview/wide.webp",
+     "bytes": 18642,
+     "sha256": "daaa5853e26768eb92832d0cb59babe1eb85f3efe3c20d8212558d3c4664d8fc",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/one-more-flight/tall-1.webp",
+      "bytes": 87356,
+      "sha256": "441b3516a589356969af7941112619fdcb5244e528fbb98962f4d9c637ee7441",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/one-more-flight/wide-1.webp",
+      "bytes": 109932,
+      "sha256": "70f4676ac0c3d2dd4f10ef429f74917dff25c9383a421d4c2d9f18dfbd993052",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/one-more-flight/front-tall-1.webp",
+      "bytes": 58132,
+      "sha256": "439cb1ebd4249fdef14480684d0d55aab43b538602bf7a7788ab88c09cc08e7f",
+      "w": 1082,
+      "h": 1269
+     },
+     "frontWide": {
+      "path": "wallpapers/one-more-flight/front-wide-1.webp",
+      "bytes": 54764,
+      "sha256": "ff4abe1798608d7254c2beb2d17f5327db5cf9b2e9458467ae9f6c98b3d75480",
+      "w": 2200,
+      "h": 735
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/one-more-flight/tall-3.webp",
+      "bytes": 71836,
+      "sha256": "ae05352bc005e83c88d0fe7d35dbeb5e3e18f5f2d13369700c3d6c2b46ecd33f",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/one-more-flight/wide-3.webp",
+      "bytes": 87584,
+      "sha256": "c829a0f3b5eefc0f0251ef2299f4e8f9188338078e871013e1f2269b1b16d1a7",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/one-more-flight/front-tall-3.webp",
+      "bytes": 55580,
+      "sha256": "ec7a4b9fc26dd11d22fcc3e147259d16acd27d76e747d6a63c8ad0eaede2c537",
+      "w": 1082,
+      "h": 1269
+     },
+     "frontWide": {
+      "path": "wallpapers/one-more-flight/front-wide-3.webp",
+      "bytes": 51472,
+      "sha256": "8548574e744886d4f6ed484cd2518440e367e1c98067961c12ae26b169e54c8f",
+      "w": 2200,
+      "h": 735
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/one-more-flight/depth-tall.webp",
+     "bytes": 1754,
+     "sha256": "91d438f56fb83c8dfab43dd7483a70b3f59b7ff374545e5122c77e6066315452",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/one-more-flight/depth-wide.webp",
+     "bytes": 1848,
+     "sha256": "51ce66c99e69ca6f9b7020356f63fd0127bde179b73fa6787731cd1beec93960",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.272
+    ],
+    "wide": [
+     0.5,
+     0.255
+    ]
+   }
+  },
+  {
    "id": "passing-lights",
    "name": "Passing Lights",
    "kind": "live",
