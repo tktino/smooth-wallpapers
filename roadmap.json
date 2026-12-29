@@ -380,6 +380,21 @@
    ]
   },
   {
+   "name": "1.59.6",
+   "title": "The dock, easy to reach in a phone case",
+   "state": "next",
+   "items": [
+    {
+     "t": "A wider touch area for the swipe that brings up the dock over other apps",
+     "s": "next"
+    },
+    {
+     "t": "A setting for it, with a size for phones in a case",
+     "s": "next"
+    }
+   ]
+  },
+  {
    "name": "2.0",
    "title": "Finds the app behind the ads",
    "state": "later",
