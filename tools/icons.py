@@ -25,10 +25,10 @@ NEAR, PART = 20, 5             # a color is as good as the ground if it is close
 FROM_BEFORE = {"toy-shelf", "glass-shelf", "sticker", "gradient", "pixel", "flat", "linocut", "folded"}     # looked at and passed by eye before there was this rule: said with --numbers, not refused
 # Rendered things of steel, paper and stone; all 61 looked at on light, gray and dark on December 29, 2026. The sum is over their pictures: when one changes, the rule refuses again until somebody has looked at the set once more.
 # A black edge cannot stand out 3 to 1 on a black ground. That is how these pictures are meant, so a named set may pass here too, while its sum in BY_EYE is right: somebody has read all 61 on all three grounds, at 48 dots.
-EDGE_BY_EYE = {"sixteen-colors": "black edge at the right and foot; every thing is read by its light faces. Lowest on black: car 34, books 45, home 43 on middle gray"}
+EDGE_BY_EYE = {"sixteen-colors": "black edge at the right and foot; every thing is read by its light faces. Lowest: car 34, books 45 and recipes 47 on black, browser 35 and home 43 on middle gray"}
 BY_EYE = {"realistic": "578756ff919d6d4f20f3a463f85d2dc293ff45e899a965a94b2293ce72c16714",
           "beige-desktop": "f51dc63bfefe60ef3a71ddc1de4006777c8c5fcb21975b3878b430386f961c27",     # one dot of dark line has gaps at its corners, so a pale part counts as run out; all 61 looked at on light, gray and dark on December 29, 2026
-          "sixteen-colors": "e4d30c055f59f089d51591451c9d31409b903ac9360871cef46e587e8667a4ee",     # flat faces run into a ground of the same color where the edge has none; all 61 looked at on light, gray and dark on December 29, 2026
+          "sixteen-colors": "b2bc7d0b2669db290b109efbd2d1366bc0c533f7f21b3bee53ac3d4beef78e4c",     # flat faces run into a ground of the same color where the edge has none; all 61 looked at on light, gray and dark on December 29, 2026
           "office-blue": "bc2566c67256eceda8ec69743ce8c6a8accdaba0d67b846d4f7594165053014b"}     # as Beige Desktop: the line has gaps at its corners; all 61 looked at on light, gray and dark on December 29, 2026
 SOFT_MIDDLE = 2.0               # a soft edge cannot reach 3 to 1 on middle gray, where even black has only 4.5: 2 to 1 there
 LEVELS = 60                     # a soft shadow with fewer steps of transparency turns into rings

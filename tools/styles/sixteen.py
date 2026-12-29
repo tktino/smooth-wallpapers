@@ -261,9 +261,9 @@ def coffee():
     return p
 def tickets():
     p = Pic()          # two tickets torn from a roll
-    for q, c, d in ((((8, 14), (25, 3), (31, 12), (14, 23)), AQ, TE), (((1, 13), (23, 11), (24, 23), (2, 26)), RE, MA)): p.part(p.P(*q), c, tl=d, hi=WH, lo=d)
-    for y in range(12, 24, 2): p.dot(WH, (18, y), (18, y))
-    p.rows(6, 15, ("..#..", "..#..", "#####", ".###.", ".#.#."), {"#": YE}); p.flat(WH, 13, 16, 16, 16); p.flat(WH, 13, 19, 16, 19); p.c[p.E(0, 17, 2, 21)] = 0; p.c[p.E(23, 15, 25, 19)] = 0; return p
+    for q, c, d in ((((8, 14), (25, 3), (31, 12), (14, 23)), AQ, TE), (((1, 13), (23, 11), (24, 23), (2, 26)), YE, OL)): p.part(p.P(*q), c, tl=d, hi=WH, lo=d)
+    for y in range(12, 24, 2): p.flat(OL, 18, y, 18, y)
+    p.flat(RE, 5, 15, 15, 17); p.flat(BK, 5, 20, 12, 20); p.flat(BK, 5, 22, 9, 22); p.flat(RE, 20, 15, 21, 20); p.c[p.E(0, 17, 2, 21)] = 0; p.c[p.E(23, 15, 25, 19)] = 0; return p
 def flashlight():
     p = Pic()          # a flashlight, lit, seen from the side and a little from the front
     p.ink(p.P((17, 4), (27, 14), (31, 7), (28, 3), (24, 0)), YE); p.ink(p.P((21, 7), (24, 10), (30, 6), (28, 3), (25, 1)), WH); p.part(p.P((11, 12), (18, 19), (8, 30), (5, 30), (1, 26), (1, 23)), RE, tl=MA, lo=MA); p.part(p.P((14, 4), (17, 4), (27, 14), (27, 17), (17, 20), (11, 14)), SI, lo=GY); p.part(p.P((15, 3), (18, 3), (28, 13), (28, 16)), WH, tl=GY, hi=None, lo=None); p.part(p.P((9, 18), (11, 17), (13, 19), (11, 21)), BK, tl=GY, hi=None, lo=None); p.ink(p.L((3, 23), (10, 15)), WH); return p

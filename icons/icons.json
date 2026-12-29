@@ -37540,8 +37540,8 @@
     },
     "tickets.webp": {
      "path": "icons/sixteen-colors/tickets.webp",
-     "bytes": 270,
-     "sha256": "5bd082fc1494bf2a502c83a0eb2ee5544060a0737cd1dd6531e8fb1576c697ac"
+     "bytes": 262,
+     "sha256": "b53e461be66a6393f223dc7fb20e625a44f8f5b98f4e1a3482786ad5912a245d"
     },
     "train.webp": {
      "path": "icons/sixteen-colors/train.webp",
@@ -37584,7 +37584,7 @@
      "sha256": "c5674bd466ea3c3fffe8273f2f3e0780c4b7f253b409be2aedae9148cc4d1478"
     }
    },
-   "bytes": 19736,
+   "bytes": 19728,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
