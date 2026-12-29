@@ -1,0 +1,70 @@
+{
+  "id": "an-evening-in",
+  "name": "An Evening In",
+  "kind": "scene",
+  "about": "Glowing wax, and a candle by a rainy window.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "an-evening-in",
+  "icons": "candlelight",
+  "shape": "Soft",
+  "font": "Lora",
+  "corner": 24,
+  "day": {
+    "ink": "#1B2A4A",
+    "panel": "#FBF1DD",
+    "accent": "#B4470E",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#1B2A4A",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  },
+  "night": {
+    "ink": "#F8EBD2",
+    "panel": "#131C3A",
+    "accent": "#FFB04A",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F8EBD2",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  }
+}

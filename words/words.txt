@@ -1014,6 +1014,11 @@ Small solid things of matte plastic and paper, white and gray with one clear col
 Down to the Bay	Hinunter zur Bucht
 A gap between two dunes with tall grass, and quiet water behind it. First light by day, a few stars by night.	Ein Durchgang zwischen zwei Dünen mit hohem Gras, dahinter ruhiges Wasser. Am Tag das erste Licht, nachts ein paar Sterne.
 Shoes in one hand, and nobody here yet.	Die Schuhe in der Hand, und noch ist niemand da.
+Candlelight	Kerzenschein
+Small things cast in colored wax. Most are candles, and near the flame the wax glows from inside.	Kleine Dinge aus farbigem Wachs. Die meisten sind Kerzen, und nahe der Flamme leuchtet das Wachs von innen.
+An Evening In	Ein Abend zu Hause
+A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns.	Eine dicke Kerze auf einer alten Fensterbank, dahinter Regen an der Scheibe. Am Tag ist sie gerade ausgeblasen, nachts brennt sie.
+Glowing wax, and a candle by a rainy window.	Leuchtendes Wachs und eine Kerze am verregneten Fenster.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -2034,6 +2039,11 @@ Small solid things of matte plastic and paper, white and gray with one clear col
 Down to the Bay	Descendre à la baie
 A gap between two dunes with tall grass, and quiet water behind it. First light by day, a few stars by night.	Un passage entre deux dunes aux herbes hautes, et l’eau calme derrière. Le jour, la première lumière ; la nuit, quelques étoiles.
 Shoes in one hand, and nobody here yet.	Les chaussures à la main, et encore personne.
+Candlelight	Lueur de bougie
+Small things cast in colored wax. Most are candles, and near the flame the wax glows from inside.	De petits objets en cire colorée. La plupart sont des bougies, et près de la flamme la cire s’illumine de l’intérieur.
+An Evening In	Une soirée chez soi
+A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns.	Une grosse bougie sur un vieux rebord de fenêtre, la pluie sur la vitre. Le jour, on vient de la souffler ; la nuit, elle brûle.
+Glowing wax, and a candle by a rainy window.	De la cire qui luit et une bougie près d’une fenêtre sous la pluie.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3062,6 +3072,11 @@ Small solid things of matte plastic and paper, white and gray with one clear col
 Down to the Bay	Bajando a la bahía
 A gap between two dunes with tall grass, and quiet water behind it. First light by day, a few stars by night.	Un paso entre dos dunas de hierba alta y, detrás, el agua en calma. De día, la primera luz; de noche, unas pocas estrellas.
 Shoes in one hand, and nobody here yet.	Los zapatos en la mano, y todavía no hay nadie.
+Candlelight	Luz de vela
+Small things cast in colored wax. Most are candles, and near the flame the wax glows from inside.	Pequeños objetos de cera de color. Casi todos son velas, y junto a la llama la cera brilla desde dentro.
+An Evening In	Una noche en casa
+A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns.	Una vela gruesa en un viejo alféizar, con lluvia en el cristal. De día la acaban de apagar; de noche arde.
+Glowing wax, and a candle by a rainy window.	Cera que brilla y una vela junto a una ventana con lluvia.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4108,6 +4123,11 @@ Small solid things of matte plastic and paper, white and gray with one clear col
 Down to the Bay	入り江へおりる道
 A gap between two dunes with tall grass, and quiet water behind it. First light by day, a few stars by night.	背の高い草がしげる二つの砂丘のあいだと、その向こうの静かな水。昼は朝いちばんの光、夜は少しの星。
 Shoes in one hand, and nobody here yet.	靴は手に持って。まだ誰もいない。
+Candlelight	キャンドルの灯り
+Small things cast in colored wax. Most are candles, and near the flame the wax glows from inside.	色とりどりのろうで作った小さなものたち。ほとんどがキャンドルで、炎のそばではろうが内側から光ります。
+An Evening In	おうちの夜
+A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns.	古い窓辺に太いキャンドルがひとつ、うしろの窓には雨のしずく。昼は吹き消したばかり、夜は火がともっています。
+Glowing wax, and a candle by a rainy window.	ほのかに光るろうと、雨の窓辺のキャンドル。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5154,3 +5174,8 @@ Small solid things of matte plastic and paper, white and gray with one clear col
 Down to the Bay	만으로 내려가는 길
 A gap between two dunes with tall grass, and quiet water behind it. First light by day, a few stars by night.	키 큰 풀이 자란 두 모래언덕 사이의 틈, 그 너머 잔잔한 물. 낮에는 첫 햇살, 밤에는 별 몇 개.
 Shoes in one hand, and nobody here yet.	신발은 손에 들고, 아직 아무도 없다.
+Candlelight	촛불
+Small things cast in colored wax. Most are candles, and near the flame the wax glows from inside.	색색의 밀랍으로 빚은 작은 물건들. 대부분 양초이고, 불꽃 가까이에서는 밀랍이 안에서부터 빛나요.
+An Evening In	집에서 보내는 저녁
+A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns.	오래된 창가에 놓인 굵은 양초 하나, 그 뒤 유리창에는 빗방울. 낮에는 막 불어 끈 모습이고, 밤에는 타오릅니다.
+Glowing wax, and a candle by a rainy window.	은은히 빛나는 밀랍, 그리고 비 내리는 창가의 양초.

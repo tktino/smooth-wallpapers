@@ -55,7 +55,8 @@
     "warm-inside",
     "light-left-on",
     "boots-by-the-door",
-    "down-to-the-bay"
+    "down-to-the-bay",
+    "an-evening-in"
    ]
   },
   {
@@ -105,7 +106,8 @@
     "past-bedtime",
     "warm-inside",
     "light-left-on",
-    "boots-by-the-door"
+    "boots-by-the-door",
+    "an-evening-in"
    ]
   },
   {
@@ -209,7 +211,8 @@
     "past-bedtime",
     "warm-inside",
     "light-left-on",
-    "boots-by-the-door"
+    "boots-by-the-door",
+    "an-evening-in"
    ]
   },
   {
@@ -6223,6 +6226,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 22
+    }
+   }
+  },
+  {
+   "id": "an-evening-in",
+   "name": "An Evening In",
+   "kind": "scene",
+   "about": "Glowing wax, and a candle by a rainy window.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "an-evening-in",
+   "icons": "candlelight",
+   "shape": "Soft",
+   "font": "Lora",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/an-evening-in/preview/day.webp",
+     "bytes": 50790,
+     "sha256": "e1fdeb7b2da8409a90f5e16e58a6801eeb8ed41a5c37fab71386e0100f8ad1f1",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/an-evening-in/preview/night.webp",
+     "bytes": 51934,
+     "sha256": "88b570b124f8023d7eb61f8e5246792c9b103452a5bcd694711458ad9b3dcdf6",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/an-evening-in/day/border.webp",
+     "bytes": 13902,
+     "sha256": "505b97ee16477d2c338c91002f878f404b98e16538fcdcd0b3e8dc215ec6bcc1",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/an-evening-in/day/dock.webp",
+     "bytes": 17812,
+     "sha256": "5d02d7232f0822627ee39cecc48ef1a3d7334de584f42dcbc0ed82d8037ce76a",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/an-evening-in/day/plate-0.webp",
+     "bytes": 1318,
+     "sha256": "e94c1b044f0eb9872daf5ade15d0435a563fbc248ca3fe2ffc85e8166ce3ca4c",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/an-evening-in/day/plate-1.webp",
+     "bytes": 1570,
+     "sha256": "d8eac9ad50bff9101a3f5ba3f72b1efb1c3790d40f2eb877f3394740d0009a6d",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/an-evening-in/day/plate-2.webp",
+     "bytes": 1480,
+     "sha256": "150c43715d5dbbca7a5a27851962705c0c311d3cafca20c70f42b899c4192df1",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/an-evening-in/day/tile.webp",
+     "bytes": 44,
+     "sha256": "b6deb90d7b5c82d257a3b6f182a572c1e0a96bb67090ac49fc81c42a86ef561e",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/an-evening-in/night/border.webp",
+     "bytes": 16206,
+     "sha256": "6dc3bf9d5100f998dddc292f9d0b5ee71ef2095f347fb5dea5c11f8dfff2bfbc",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/an-evening-in/night/dock.webp",
+     "bytes": 20674,
+     "sha256": "c14986e25de8d35874a2a5760b67792fc954023b987e9e78b7c289deac054e88",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/an-evening-in/night/plate-0.webp",
+     "bytes": 674,
+     "sha256": "d20703789db6a5b437bc328dbee867e95f2539a4528ac8258d9d84452411a70a",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/an-evening-in/night/plate-1.webp",
+     "bytes": 692,
+     "sha256": "c1c02405722f26cd16bea9b4e910ac273359bb1c4775a61773c85b172f1ee403",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/an-evening-in/night/plate-2.webp",
+     "bytes": 676,
+     "sha256": "d2560105ea03853fdeeb80c3dd453d1a57aa3a0564abd50604a0af874ffd1a12",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/an-evening-in/night/tile.webp",
+     "bytes": 44,
+     "sha256": "72524701ff7791624c592e12dbb77d7f02e764a456361fc27b1448188300dc25",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 75092,
+   "day": {
+    "ink": "#1B2A4A",
+    "panel": "#FBF1DD",
+    "accent": "#B4470E",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#1B2A4A",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F8EBD2",
+    "panel": "#131C3A",
+    "accent": "#FFB04A",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F8EBD2",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
     }
    }
   },

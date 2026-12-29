@@ -3503,6 +3503,48 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "candlelight",
+   "name": "Candlelight",
+   "about": "Small things cast in colored wax. Most are candles, and near the flame the wax glows from inside.",
+   "tags": [
+    "candle",
+    "wax",
+    "flame",
+    "glow",
+    "light",
+    "warm",
+    "cozy",
+    "evening",
+    "colorful"
+   ],
+   "colors": [
+    "#CF3B2E",
+    "#E8951F",
+    "#2C4299",
+    "#6E2C80",
+    "#0C8A8A",
+    "#6F9A2E",
+    "#F2DDB0"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

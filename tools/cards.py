@@ -656,6 +656,15 @@ def birchen(s, night, dock):
         x = (v - at + 12) % 24 - 12; s.lay("#2E2018", body * soft((1 - np.hypot(x / wide, (s.e - y) / long)) * 1.6) * .85)
 
 
+def waxen(s, night, dock):
+    """A soft roll of wax, a little uneven on its inner side: ivory by day like the candle on the sill; by night the light comes through it, bright inside and deep amber at the outer edge."""
+    v = around(s, 24, 3.2) % 24; lit = s.up + s.left; inside = soft(s.e * 3); turn = 2 * np.pi / 24; w = 6.6 + .30 * np.sin(v * turn + .7) + .14 * np.sin(v * turn * 2 + 2.1)
+    s.lay("#FFB347" if night else "#5A3210", np.exp(-(np.maximum(s.e - w, 0) / (3.2 if night else 1.3)) ** 1.2) * inside * (.34 if night else .30))
+    u = np.clip(s.e / w, 0, 1); low, mid, high = (rgb("#8E3F08"), rgb("#EE9A2C"), rgb("#FFE3A0")) if night else (rgb("#B99A6A"), rgb("#EAD6AC"), rgb("#FFF8E6"))
+    r = np.clip(.16 + .72 * u ** 1.15 + .10 * lit, 0, 1)[..., None]; c = np.where(r < .5, low + (mid - low) * (r / .5), mid + (high - mid) * ((r - .5) / .5)); body = inside * soft((w - s.e) * 2.6)
+    s.lay(np.clip(c, 0, 1), body); s.lay("#8A4208" if night else "#8C6E42", body * np.exp(-((s.e - w) / .55) ** 2) * .42); s.lay("#FFFFFF", body * np.exp(-((s.e - 1.9) / .75) ** 2) * np.clip(.20 + .45 * lit, 0, .6))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 def window(s, night, dock):
     """A plain gray window: light above and left, black below and right, a navy bar at the top, and a sunken white list. The dock is the same gray plate without the bar and the list."""
@@ -745,6 +754,7 @@ OF = {
     "light-left-on": ("palette-knife", impasto, 0, 24, 24, "Lora", "Soft", "Light Left On", "Thick paint, long furrows and one window that waits for you.", ("#2A1D22", "#FBF1DD", "#B23A1C"), ("#F6ECDD", "#1A1D42", "#F5B84A")),
     "boots-by-the-door": ("forest-finds", birchen, 0, 24, 24, "Nunito", "Soft", "Boots by the Door", "Full pockets, muddy boots, a good day.", ("#26301A", "#F5EEDC", "#A82C1E"), ("#F0EAD8", "#142420", "#F0B94A")),
     "down-to-the-bay": ("soft-plastic", molded, 0, 26, 21, "Nunito", "Smooth", "Down to the Bay", "Shoes in one hand, and nobody here yet.", ("#2A313B", "#F6F6F3", "#B04A08"), ("#F1F3F6", "#262C35", "#FFA65C")),
+    "an-evening-in": ("candlelight", waxen, 0, 24, 24, "Lora", "Soft", "An Evening In", "Glowing wax, and a candle by a rainy window.", ("#1B2A4A", "#FBF1DD", "#B4470E"), ("#F8EBD2", "#131C3A", "#FFB04A")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

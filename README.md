@@ -297,12 +297,12 @@ One color, one large shape, and light that moves through the day.
 
 One place, one craft, and the light it was made for.
 
-| **After the Shears** | **Boots by the Door** | **Clear Desk** | **Drawbridge Down** |
+| **After the Shears** | **An Evening In** | **Boots by the Door** | **Clear Desk** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/boots-by-the-door/preview/tall.webp" width="200" alt="Boots by the Door"> | <img src="wallpapers/clear-desk/preview/tall.webp" width="200" alt="Clear Desk"> | <img src="wallpapers/drawbridge-down/preview/tall.webp" width="200" alt="Drawbridge Down"> |
-| A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | A low door in an old oak, a hand's width open, muddy boots beside it. By night its light falls over the moss. | A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on. | A castle built from old boxes, and a dragon looking over its wall. At night a flashlight shines out of every window. |
+| <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/an-evening-in/preview/tall.webp" width="200" alt="An Evening In"> | <img src="wallpapers/boots-by-the-door/preview/tall.webp" width="200" alt="Boots by the Door"> | <img src="wallpapers/clear-desk/preview/tall.webp" width="200" alt="Clear Desk"> |
+| A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns. | A low door in an old oak, a hand's width open, muddy boots beside it. By night its light falls over the moss. | A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on. |
 
-[See all 54](gallery/made-by-hand.md)
+[See all 55](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Ninety-nine sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+One hundred sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in two looks: loose and in gold.
 
@@ -762,6 +762,10 @@ Ninety-nine sets, 61 icons in each. Every app is a thing of its own, not a sign 
 **Soft Plastic**: small solid things of matte plastic and paper, white and gray with one clear color each, all seen from the same side.
 
 <img src="docs/icons/soft-plastic.webp" width="760" alt="61 small things of matte plastic and paper">
+
+**Candlelight**: small things cast in colored wax. Most are candles, and near the flame the wax glows from inside.
+
+<img src="docs/icons/candlelight.webp" width="760" alt="61 things cast in colored wax, most with a small flame">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 
