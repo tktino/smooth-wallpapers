@@ -383,7 +383,7 @@ Seventy sets, 61 icons in each. Every app is a thing of its own, not a sign on a
 
 <img src="docs/icons/cut-paper.webp" width="760" alt="61 icons cut from layers of colored paper">
 
-**A Little Town**: a building for each app, with its sign on the roof.
+**A Little Town**: every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.
 
 <img src="docs/icons/little-town.webp" width="760" alt="61 small buildings seen from above, one for each app">
 

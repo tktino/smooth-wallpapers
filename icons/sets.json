@@ -159,27 +159,37 @@
   {
    "id": "little-town",
    "name": "A Little Town",
-   "about": "Every app has a building of its own, with its sign on the roof.",
+   "about": "Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.",
    "tags": [
     "town",
     "buildings",
-    "tiny",
-    "colorful"
+    "brick",
+    "roofs",
+    "tiny"
    ],
    "colors": [
-    "#2FA866",
-    "#FFB733",
-    "#F2574B",
-    "#35B8F5"
+    "#E8492F",
+    "#2F8FB8",
+    "#2E8B57",
+    "#F0B030",
+    "#7A56B0"
    ],
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "day": {
-    "drawn": "all"
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
    },
    "night": {
-    "drawn": "all"
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
    }
   },
   {

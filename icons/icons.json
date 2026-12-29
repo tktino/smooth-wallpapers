@@ -1111,343 +1111,345 @@
   {
    "id": "little-town",
    "name": "A Little Town",
-   "about": "Every app has a building of its own, with its sign on the roof.",
+   "about": "Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.",
    "tags": [
     "town",
     "buildings",
-    "tiny",
-    "colorful"
+    "brick",
+    "roofs",
+    "tiny"
    ],
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "colors": [
-    "#2FA866",
-    "#FFB733",
-    "#F2574B",
-    "#35B8F5"
+    "#E8492F",
+    "#2F8FB8",
+    "#2E8B57",
+    "#F0B030",
+    "#7A56B0"
    ],
    "needs": 1,
    "preview": {
     "day": {
      "path": "icons/little-town/preview/day.webp",
-     "bytes": 40048,
-     "sha256": "a4f443638e45f7105b2c8d7477cb6c8ab5329d5a8e60fc7ff18c856e6bea4549"
+     "bytes": 46768,
+     "sha256": "52ae168e19fb839068b747118f389930ca2045c388404a8c175064c2133cbb59"
     },
     "night": {
      "path": "icons/little-town/preview/night.webp",
-     "bytes": 35224,
-     "sha256": "91376cdbe5779e838fc78460c6a0a893ba1c07eaed1bce9bc131c2b0fe462a72"
+     "bytes": 46724,
+     "sha256": "806b1c2dd85ad8d8a8b7ef087f1a559b0b86b40dda9fbdb8b06e08a363f9ce6b"
     }
    },
    "files": {
     "assistant.webp": {
      "path": "icons/little-town/assistant.webp",
-     "bytes": 14334,
-     "sha256": "47d38239874797cbc149141b0a9b8c34b56d526eeaf65256299b9748994ab146"
+     "bytes": 21104,
+     "sha256": "1698efb7b5f04e5ff5c4e6a63651f4a757ba3302b3d2b7fac27ed540a75956a0"
     },
     "bank.webp": {
      "path": "icons/little-town/bank.webp",
-     "bytes": 15526,
-     "sha256": "ed01bbb66cccde0b0c51797a29e66269f0a20b8a32dadf6b13c6d29d2984881f"
+     "bytes": 32438,
+     "sha256": "057acc0452ca296ed2ea23cd69bdd2309faa6b7f521ce352b3db3a99ba52a1df"
     },
     "books.webp": {
      "path": "icons/little-town/books.webp",
-     "bytes": 19732,
-     "sha256": "406b8cb0f8f147509b3fa7ecbc3f9414fb1ab0146510072696c7f3324396c761"
+     "bytes": 23358,
+     "sha256": "032766bd203ce2b15359b23eb7d4e445aad1e2a705d742c55b50945099288d46"
     },
     "browser.webp": {
      "path": "icons/little-town/browser.webp",
-     "bytes": 17976,
-     "sha256": "bc0238bacfa6ffa5d59a56aa3e5e694f04c6e55ffb212ba05c3712045461f63f"
+     "bytes": 26880,
+     "sha256": "379e6bf853e98b25215c245514c205c1923b02e430d785161dcb0a05fc5c5cbc"
     },
     "calculator.webp": {
      "path": "icons/little-town/calculator.webp",
-     "bytes": 15822,
-     "sha256": "39a68a341c90fc59dd3adcdf519723e5976a55a85f11ed038028e65fcea838ef"
+     "bytes": 29176,
+     "sha256": "2ca664db9447b82538b0558263db2d16892dd299cc2a80084d7b765abebe4862"
     },
     "calendar.webp": {
      "path": "icons/little-town/calendar.webp",
-     "bytes": 17260,
-     "sha256": "7be45f4542386a13ca3e69fc553e68f4cc4c7c07a402091f02589b0293ebd250"
+     "bytes": 23202,
+     "sha256": "c48fe1fe3dd29ac8ce54cb9d260c38619acb30024c40cbd5090d1b6a462f58bc"
     },
     "calm.webp": {
      "path": "icons/little-town/calm.webp",
-     "bytes": 16890,
-     "sha256": "4151e5173380986e812d6b802c6778b7a08f80a614c33fce22f0c285feaed094"
+     "bytes": 34410,
+     "sha256": "a635a171544cca4bcb8d2667476b2cb8dab7b7eb57cb563fbab97b08a2184a40"
     },
     "camera.webp": {
      "path": "icons/little-town/camera.webp",
-     "bytes": 16944,
-     "sha256": "34823a94b6877e713b2ecd35ac7527b3b7fcece8b7e8bb254135e82e6893aace"
+     "bytes": 38570,
+     "sha256": "9e1878b9db7817cda209a6d0469b652e62b6035bb7e3673dad4907b688c2569a"
     },
     "car.webp": {
      "path": "icons/little-town/car.webp",
-     "bytes": 17900,
-     "sha256": "1dd1b50e28252a77d119e3a5d392858813a21c538233455508f5fc5fa734ecfa"
+     "bytes": 20226,
+     "sha256": "1b988da4a54ba6a31201defc9f54e44ed8f06c1a3401d45771a31eedb6681aea"
     },
     "clock.webp": {
      "path": "icons/little-town/clock.webp",
-     "bytes": 15918,
-     "sha256": "23427a7762d4eddc25dda149bc9f1ba5adf4d2e8cb45dc8b76b58a241ad3d131"
+     "bytes": 18320,
+     "sha256": "933ab51cdd8b5e8eeb763de433202bddee3b2069ad5033b97d74205a73bede5e"
     },
     "cloud.webp": {
      "path": "icons/little-town/cloud.webp",
-     "bytes": 17518,
-     "sha256": "2448ca67b400f4d0dcc383321e5872e3c3909661cff210f40ae1fda3e40caeef"
+     "bytes": 22634,
+     "sha256": "6662923038f714c563a2ec366283044b9dfd8608d51ee1ffdc3398e3a2f1ea5c"
     },
     "coffee.webp": {
      "path": "icons/little-town/coffee.webp",
-     "bytes": 16082,
-     "sha256": "3f41794ca7be018457f3a9d954591ba5797c697962804e813bd42934727f0361"
+     "bytes": 20390,
+     "sha256": "829e158301445b804fb17d2a7564f26656d70218348356a57863225e8427cdcf"
     },
     "compass.webp": {
      "path": "icons/little-town/compass.webp",
-     "bytes": 18094,
-     "sha256": "8d7a5ecc2d96eb5be4b41186a91dd190a763deda21f567dc97c74d3f78bcf60b"
+     "bytes": 29930,
+     "sha256": "d9eca61e0723367a9bb466b82541f68e4df6b605da5c885e71ba4f71fe2af3d9"
     },
     "contacts.webp": {
      "path": "icons/little-town/contacts.webp",
-     "bytes": 17096,
-     "sha256": "de20bc9620a8e872dfbd1f2305e3d78495b1ec23603335c7e627964efa54a933"
+     "bytes": 25374,
+     "sha256": "d1eaaf10dca2bf14b6f4dbff46eb1f716b92f7b1c4702cb480ad63a0e79713de"
     },
     "downloads.webp": {
      "path": "icons/little-town/downloads.webp",
-     "bytes": 15514,
-     "sha256": "ff85042956a2c3b8a89a96935f65dacb5167e50497d8dd43b2b6a1c9a7be4aee"
+     "bytes": 18330,
+     "sha256": "35759e6bd40bb9b60c0f98642e12b85227d2b5cd009639568e47776d3e16e6fd"
     },
     "drawing.webp": {
      "path": "icons/little-town/drawing.webp",
-     "bytes": 15316,
-     "sha256": "aa47368fac3eef6b764b30de0f0f9dd8bf8e585990c26de6931f06c90ea0fce7"
+     "bytes": 24554,
+     "sha256": "885dc7ea40e078ccdea1215bee167a97105cc7959bd799d2684bf0d6cd941f19"
     },
     "files.webp": {
      "path": "icons/little-town/files.webp",
-     "bytes": 16826,
-     "sha256": "85faf4875ce18b9f85a09b8491a553efd0edd1d387b8ab19db4a392ee6be48eb"
+     "bytes": 28588,
+     "sha256": "7e8b5e30d160f2551686ad278e3775db72f1dc48ebf598497c46f2feb69d9b9b"
     },
     "fitness.webp": {
      "path": "icons/little-town/fitness.webp",
-     "bytes": 16118,
-     "sha256": "64b7a87d4eee56a80647e4aec2945db7519118f473811e99ad6614491fbaa090"
+     "bytes": 23860,
+     "sha256": "bf7b61917e633687229cfbd09dccbccde0d9d1ea92b4022b0d23e62cdf346a6d"
     },
     "flashlight.webp": {
      "path": "icons/little-town/flashlight.webp",
-     "bytes": 18868,
-     "sha256": "afe7eb470aa98d436ab0ab72bca5a3671fe22ab9aedff00edabe52972d0efc45"
+     "bytes": 12224,
+     "sha256": "881828228feee5fed6c34d32e104d46d5212d56db1f65bc761307439d2f668e6"
     },
     "flights.webp": {
      "path": "icons/little-town/flights.webp",
-     "bytes": 16780,
-     "sha256": "9f8181da76e75abc925c2fe34e41e80c55d7be2175740bf67e6686394bd5c598"
+     "bytes": 16884,
+     "sha256": "9936da7f1d77642d0531801912df6ae033256104876ff3e66870703918497fc9"
     },
     "food.webp": {
      "path": "icons/little-town/food.webp",
-     "bytes": 15920,
-     "sha256": "3b27173f5b9033da7bf455aa84373183af597d01af67ac126771d91be7aa77ae"
+     "bytes": 31356,
+     "sha256": "ef162e6a792809e500e4294b9132eb843ded0c71118e1fa3b2a10ca74f884ee8"
     },
     "games.webp": {
      "path": "icons/little-town/games.webp",
-     "bytes": 17256,
-     "sha256": "3fd7b87a51414171cf2cd1352e07ef0169a3356cd1e1baf1cfb0cf35f44a7867"
+     "bytes": 19224,
+     "sha256": "cd53c946108dcf6493d6206e759c55e6699d3df57c09fd8af005ccbe67cfa1ce"
     },
     "gifts.webp": {
      "path": "icons/little-town/gifts.webp",
-     "bytes": 15646,
-     "sha256": "8d5425f3a23d09fcd016fd069cbf8ed1bb4fc0c077e118ae8c8fccdae91cb9f4"
+     "bytes": 21646,
+     "sha256": "dfda9895bc2ffd498d20d7c94439fc9ccfe3571d7db477fd65de48480438f362"
     },
     "health.webp": {
      "path": "icons/little-town/health.webp",
-     "bytes": 18420,
-     "sha256": "b2d50de4578bbcb6e782526a937a134bbfa990035f7cc8cf4a0c44de4afeef52"
+     "bytes": 21418,
+     "sha256": "711cd899f2a551ae8259a21eeeaf51d03653165f6909659667c1181fd99c769e"
     },
     "home.webp": {
      "path": "icons/little-town/home.webp",
-     "bytes": 16398,
-     "sha256": "36ec8cf535e4e38a837f3a707fae3dd2bb5a3b6796fac36687609f0429ede1ce"
+     "bytes": 24028,
+     "sha256": "81897f560ebc6c505df9c36ee5b5658974932c60e176bfd24f25936dc6c1a8a7"
     },
     "mail.webp": {
      "path": "icons/little-town/mail.webp",
-     "bytes": 16764,
-     "sha256": "95465b5d13b81550888f2ff4789c40d83770927f349142fe432422135f05d35c"
+     "bytes": 25090,
+     "sha256": "0e2408ed2541930bb69218798c0945796f91897a48700d245eedecad500e8d61"
     },
     "maps.webp": {
      "path": "icons/little-town/maps.webp",
-     "bytes": 17728,
-     "sha256": "ed7e14505dfe6831eadca93aabcf30583c0b47a515ffde47f069e364e6db666a"
+     "bytes": 32278,
+     "sha256": "f0fda3cc69e2d5723cbdbeabbdfe251dfffd6c0de87fac42f0fee2a4f37c476a"
     },
     "meetings.webp": {
      "path": "icons/little-town/meetings.webp",
-     "bytes": 16390,
-     "sha256": "9aecb369071506fbae170aa1fcefdd8fc096e19b064ec90ee07ec13dd1e50d5f"
+     "bytes": 34966,
+     "sha256": "6ea54eb20b198961afc9d4e18baa6db4e82c6e0701ce42bea55b89c254d163ef"
     },
     "messages.webp": {
      "path": "icons/little-town/messages.webp",
-     "bytes": 17898,
-     "sha256": "fa94aa6a1092469802c1c688e9f918245c186b267900400c63760d777c900241"
+     "bytes": 22364,
+     "sha256": "d99983da89cb1da9d51af4f891059a652279e32c5416460d22718f4401601854"
     },
     "music.webp": {
      "path": "icons/little-town/music.webp",
-     "bytes": 16570,
-     "sha256": "1c158eb4f29fc4a79395e68385b8aeb6dad256855c576a6e17155866afbf90f9"
+     "bytes": 24178,
+     "sha256": "9f617d6295aa386311e9861a5b8c71e7e22c748d2af7c68f06b5225a52f73af3"
     },
     "news.webp": {
      "path": "icons/little-town/news.webp",
-     "bytes": 16490,
-     "sha256": "d68b215615f12383eb5bcb7d595e08725498f24d8d08217c2e1f641e1c1817cd"
+     "bytes": 19256,
+     "sha256": "75d3d4e190930d7f49a99c6a93413b8b93336712b36a253bfdf7b4cd342cccd2"
     },
     "notes.webp": {
      "path": "icons/little-town/notes.webp",
-     "bytes": 17084,
-     "sha256": "2dccf3751371a9574c8567871a9199a983cef933cd0422c47b5d440a3fb9e2b6"
+     "bytes": 29580,
+     "sha256": "b4ab811a7dab032e34927abe96948b14836011982e6ba6b4561d801f65df5d73"
     },
     "passwords.webp": {
      "path": "icons/little-town/passwords.webp",
-     "bytes": 13828,
-     "sha256": "95cd5397715441da1f6d796c3f0850d04c46c53bc5a1edfdf74910ae6fa56782"
+     "bytes": 27392,
+     "sha256": "0579a9664e786e10c18e0acc99106eb61a0948ee20cbe1685a7239712b37ab7d"
     },
     "people.webp": {
      "path": "icons/little-town/people.webp",
-     "bytes": 18140,
-     "sha256": "0999f904f61644f4995eb1d09c2fcdbddf2227bbf9eedc0a8b4bb9bc0108f2d2"
+     "bytes": 36614,
+     "sha256": "a5ca0d3c67421a8702f07551ed678b0d3ea985b300981fa96995ad78b075e25a"
     },
     "pets.webp": {
      "path": "icons/little-town/pets.webp",
-     "bytes": 16774,
-     "sha256": "931c08dd248fd330df00ce069f00411b8a776faf45c0ab1fba26b0e5f8c43a5d"
+     "bytes": 29828,
+     "sha256": "d811c26d3f305d1883dec790457effeb9346ce69a10d84281ce867c1cd7b290b"
     },
     "phone.webp": {
      "path": "icons/little-town/phone.webp",
-     "bytes": 17504,
-     "sha256": "77d842bd6f3b56791d7dda119544fcf33f87971c96d7a53fcdccf97a212bdfe9"
+     "bytes": 23578,
+     "sha256": "5ba55a6bf92d1d4d209ac73f0aa0f82167d24d7c87d89212f69ff25aba98b04a"
     },
     "photos.webp": {
      "path": "icons/little-town/photos.webp",
-     "bytes": 15334,
-     "sha256": "a9c4932936bcb71b632b57be589a4f1a8a6d1ee83db108ca9684c094d02e905f"
+     "bytes": 32182,
+     "sha256": "bbd5a7d214c2bc5e301dd31bd92a5c93d07689b5f5cbcd2e85ee1d4ae233f7c9"
     },
     "plants.webp": {
      "path": "icons/little-town/plants.webp",
-     "bytes": 16946,
-     "sha256": "8c9a5777b103395ef0826650f88e841aa754a81fd95b2e98615111490ad86751"
+     "bytes": 32374,
+     "sha256": "221c7f1fffc70f6f790ed4fc14ce0fa2cd483cfbfaeed9e0350e3e79bf0bf3a8"
     },
     "podcasts.webp": {
      "path": "icons/little-town/podcasts.webp",
-     "bytes": 16566,
-     "sha256": "0eb3102ca49ba769c69ef9a0196a65660eb59f49243525a541cd3e0c8c657f60"
+     "bytes": 26828,
+     "sha256": "bc79c208b398b60ec4505d44cf2a0ed7c91b0757e6373cfd77ed9d9644eda697"
     },
     "radio.webp": {
      "path": "icons/little-town/radio.webp",
-     "bytes": 17234,
-     "sha256": "ea8a195a97e90b4892a79bf39ba0cf24f952d491dae30ea9b9bdda75c3473115"
+     "bytes": 24520,
+     "sha256": "fa82af87f108c6d64d6e0a914a31fda1491b8fc12b54771ea6554b7158b75911"
     },
     "recipes.webp": {
      "path": "icons/little-town/recipes.webp",
-     "bytes": 15678,
-     "sha256": "5f1d7a752491cd0419e4af4bae4ef29da05d176b7cea3d0f04a3c3d89a1bf199"
+     "bytes": 21874,
+     "sha256": "9c577d0f2a97c2094b95204e250f1316731113202b4e5b5288f8ffe35cc204f7"
     },
     "recorder.webp": {
      "path": "icons/little-town/recorder.webp",
-     "bytes": 17482,
-     "sha256": "7c28d9ad653223adf2bb07d490cf9c02834295dcb0407ac19c25e3be8c6f72a0"
+     "bytes": 27700,
+     "sha256": "f0558b07f4d48e599cfd1e95e78f7e12b648edd0fc0ff5584d8fad53af4b4587"
     },
     "scanner.webp": {
      "path": "icons/little-town/scanner.webp",
-     "bytes": 17386,
-     "sha256": "a1aa9145b8759724adae485df7aeea90dbcc755d706396a1e69a8ac5c1e3f096"
+     "bytes": 26250,
+     "sha256": "44a06349353cecc77bf39ab27751e117863f8a532926ef34382f42f3f0faf516"
     },
     "school.webp": {
      "path": "icons/little-town/school.webp",
-     "bytes": 16912,
-     "sha256": "b243d79305d857926a0afac238219a075b0128e749cb005eee2b92c64d5c8d5b"
+     "bytes": 30348,
+     "sha256": "4194c520f46cae0236944b68acbc6c1008c131f21c5e09fe028a4218c8c24d99"
     },
     "search.webp": {
      "path": "icons/little-town/search.webp",
-     "bytes": 17078,
-     "sha256": "6ea32ec03d256102f221e561d99de1657c6a9896089d83191d764fa3b4c3719c"
+     "bytes": 14384,
+     "sha256": "7b2f17749af797bc4fd4d816e7d5be34c18b1ef3d77f5e2f0eb3e0d68eda1ee8"
     },
     "security.webp": {
      "path": "icons/little-town/security.webp",
-     "bytes": 17186,
-     "sha256": "a6648e49a057dd22e92dd6a2a9c034da40fae8a05f7635b29d809904e4c2ab01"
+     "bytes": 19662,
+     "sha256": "ca057abd65c2c6558a3031aa437cd48a32fc6756c2b2d9ccf77b8c843e4c438e"
     },
     "settings.webp": {
      "path": "icons/little-town/settings.webp",
-     "bytes": 17172,
-     "sha256": "a2fb95fffa7f103885bbed8afbcb1e7df0c1f6398f1621c25bb982fd4d6cecf8"
+     "bytes": 37912,
+     "sha256": "7c269cf5ca66a6da9b94b0ccb853f0de4c22b5356b2e752230bcd75e7ce78333"
     },
     "shopping.webp": {
      "path": "icons/little-town/shopping.webp",
-     "bytes": 19458,
-     "sha256": "c587dba3bfef0f30a6ee9abf8ce4acf113982446cf2d449bc8ef5ab985af0893"
+     "bytes": 27720,
+     "sha256": "9905af60384b968237d08629f6ca5dadf327c2b3b588f1dfc199ee7c99226dd7"
     },
     "sleep.webp": {
      "path": "icons/little-town/sleep.webp",
-     "bytes": 16634,
-     "sha256": "fcec01ed22cf890066d7c6562df9414c1ec4efc59cb0629f2c264a2c189f178c"
+     "bytes": 31780,
+     "sha256": "19fabae3832eee99af66e7e9247ee9300aa231a7312a791f314ae1663c4ee206"
     },
     "sports.webp": {
      "path": "icons/little-town/sports.webp",
-     "bytes": 18868,
-     "sha256": "073780bd5290b823401a5d3f2d6f5d29f5e15b3dc04b78f948d294d76fcc4faa"
+     "bytes": 33132,
+     "sha256": "4484ab8c3f83092529592983a8a5a4156a99ed7e42ae890f6b8fb11dd27b1b8a"
     },
     "store.webp": {
      "path": "icons/little-town/store.webp",
-     "bytes": 15228,
-     "sha256": "384bf075d65d88a787761eb7f0cf86c3227b5e7c24016e669a1d77d002281192"
+     "bytes": 31918,
+     "sha256": "a86dd4499e4ae19c69affce08b2f2a55330c7846de4e8cb4a73c2ef8c3772e2c"
     },
     "tasks.webp": {
      "path": "icons/little-town/tasks.webp",
-     "bytes": 16960,
-     "sha256": "cb9ab181b5e58b2d5421ce64475556eafbad3f14e83844910cb32fa9993dfff0"
+     "bytes": 29964,
+     "sha256": "c64897aa1599b7a8b647939e4ef89bd5e75561e825c18b812b18e8a00c2c3439"
     },
     "tickets.webp": {
      "path": "icons/little-town/tickets.webp",
-     "bytes": 16014,
-     "sha256": "fb0b38625af6d8d3ee16e12d5ce4a909169b2163aefa44652260a52889033712"
+     "bytes": 18632,
+     "sha256": "f673f25914921bbf693f466fac8bd1b36dcf77dd2bacbef071e2f296c619ade8"
     },
     "train.webp": {
      "path": "icons/little-town/train.webp",
-     "bytes": 17216,
-     "sha256": "0756332f3b899e5e9a0b2f4a104569ed39a2e01cfc2026a5d00bff2839a2f32a"
+     "bytes": 29350,
+     "sha256": "30106765ae602b60dbbca0d6dddb144d9dd3dffa5ea52526d7279bc911f93ccd"
     },
     "translate.webp": {
      "path": "icons/little-town/translate.webp",
-     "bytes": 17696,
-     "sha256": "d03a0c9992982363766838ae93a62232cfebab3615846545b964b67d72e109ae"
+     "bytes": 25620,
+     "sha256": "93ebfeb63dbab3f364100cd0e23a09187b66d2097f9220068974d07eaa73c726"
     },
     "travel.webp": {
      "path": "icons/little-town/travel.webp",
-     "bytes": 16270,
-     "sha256": "a17db797eb255a1f8e638da0a36d1aef4cabe4666f761e2a8e0f8f515716ce09"
+     "bytes": 28366,
+     "sha256": "2642dba15a524c67ae95b18713d8363d1be028a12d0e391a5a5dfa507cfb344c"
     },
     "tv.webp": {
      "path": "icons/little-town/tv.webp",
-     "bytes": 17506,
-     "sha256": "fc8b1d7e509f3a98b4de5678b9ca7c8e6655c674b959c4dc22b6de6545778496"
+     "bytes": 11064,
+     "sha256": "e79463252efba517e9cca88e31c3a6b9aeaab0a924593383c70cfd725aa3a417"
     },
     "video.webp": {
      "path": "icons/little-town/video.webp",
-     "bytes": 15576,
-     "sha256": "10b9e739f4b043906fa004c913c1e9e96437b95cc6c44026b101d0d8fbe93710"
+     "bytes": 18498,
+     "sha256": "cf857e3b818138f2057bb2b9bbd117f6a3d2af956f80788a7505fa9f15334c60"
     },
     "wallet.webp": {
      "path": "icons/little-town/wallet.webp",
-     "bytes": 14548,
-     "sha256": "42aba8edcc247cecd3893813dea04342b7f7e530c827db25af23d7f89e62929b"
+     "bytes": 22726,
+     "sha256": "7ef7bf77ac2de7897b306855b4e5e67173e9557a03e9b4c74a02a8dcb3e405ca"
     },
     "weather.webp": {
      "path": "icons/little-town/weather.webp",
-     "bytes": 16874,
-     "sha256": "acc634a5bdb88aa24f67fd943e094aac6d3f3d5c84b3829f0effbca13e94d0de"
+     "bytes": 28560,
+     "sha256": "62c69a86e8a617c8a0addfea6497a588f99d8ad8bc7d9025874d42b4fc0acbda"
     },
     "work.webp": {
      "path": "icons/little-town/work.webp",
-     "bytes": 13952,
-     "sha256": "4051fbd4ee92076d4f338fa3a84a6cfc6ead1026d17ba738481ad69d4dfd0188"
+     "bytes": 20064,
+     "sha256": "71c60e0853d323b9f2303fc7ca37ec36dc739b8039bf494afced8cd3b5dc8f73"
     }
    },
-   "bytes": 1023098,
+   "bytes": 1564676,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -1511,6 +1513,10 @@
      "wallet": "wallet.webp",
      "weather": "weather.webp",
      "work": "work.webp"
+    },
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
     }
    },
    "night": {
@@ -1576,6 +1582,10 @@
      "wallet": "wallet.webp",
      "weather": "weather.webp",
      "work": "work.webp"
+    },
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
     }
    }
   },

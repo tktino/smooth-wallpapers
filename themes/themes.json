@@ -4208,15 +4208,15 @@
    "preview": {
     "day": {
      "path": "themes/stripe-pop/preview/day.webp",
-     "bytes": 51600,
-     "sha256": "36c159975b3eac7b7a93c8511c405186f110914e435f9d71f991b055f32a279a",
+     "bytes": 53582,
+     "sha256": "298bc76da0db3a1f42c12dd4d669a582d13b88b4f41c98ee24d163de4425f136",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/stripe-pop/preview/night.webp",
-     "bytes": 48484,
-     "sha256": "d4f6206754f3d1943fa6e075737f6fe7472525c1fe4be3c2cc49646c118643df",
+     "bytes": 50864,
+     "sha256": "069c24575e0b4064e581abd4b29d85e015750c9d363a66dde4af03dad7c5a81f",
      "w": 540,
      "h": 1170
     }

@@ -631,7 +631,7 @@ Bright color in cells of gold, like a pin on a jacket.	Leuchtende Farbe in Zelle
 Cut Paper	Papierschnitt
 A little scene for each app, cut from layers of colored paper.	Für jede App eine kleine Szene, aus Schichten von buntem Papier geschnitten.
 A Little Town	Eine kleine Stadt
-Every app has a building of its own, with its sign on the roof.	Jede App hat ihr eigenes Haus, mit ihrem Zeichen auf dem Dach.
+Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.	Jede App hat das Haus ihres Fachs: Sternwarte, Wassermühle, Kino, Bootshaus.
 Watercolor	Aquarell
 Painted with water and color, with an ink line, and cut out of paper.	Mit Wasser und Farbe gemalt, mit einer Linie aus Tusche, und aus Papier ausgeschnitten.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	Flicken aus Indigo und Leinen, mit weißer Baumwolle bestickt, jeder mit einer Kordel eingefasst.
@@ -1509,7 +1509,7 @@ Bright color in cells of gold, like a pin on a jacket.	Des couleurs vives dans d
 Cut Paper	Papier découpé
 A little scene for each app, cut from layers of colored paper.	Une petite scène pour chaque appli, découpée dans des couches de papier coloré.
 A Little Town	Une petite ville
-Every app has a building of its own, with its sign on the roof.	Chaque appli a son bâtiment à elle, avec son enseigne sur le toit.
+Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.	Chaque appli a le bâtiment de son métier : observatoire, moulin à eau, cinéma, hangar à bateaux.
 Watercolor	Aquarelle
 Painted with water and color, with an ink line, and cut out of paper.	Peint à l’eau et à la couleur, avec un trait d’encre, puis découpé dans le papier.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	Des pièces d’indigo et de lin, brodées de coton blanc, chacune bordée d’un cordon.
@@ -2394,7 +2394,7 @@ Bright color in cells of gold, like a pin on a jacket.	Colores vivos en celdas d
 Cut Paper	Papel recortado
 A little scene for each app, cut from layers of colored paper.	Una pequeña escena para cada app, recortada en capas de papel de colores.
 A Little Town	Un pueblecito
-Every app has a building of its own, with its sign on the roof.	Cada app tiene su propio edificio, con su letrero en el tejado.
+Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.	Cada app tiene el edificio de su oficio: observatorio, molino de agua, cine, embarcadero.
 Watercolor	Acuarela
 Painted with water and color, with an ink line, and cut out of paper.	Pintado con agua y color, con una línea de tinta, y recortado en papel.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	Retales de índigo y lino, bordados con algodón blanco, cada uno rodeado por un cordón.
@@ -3297,7 +3297,7 @@ Bright color in cells of gold, like a pin on a jacket.	金の枠に鮮やかな�
 Cut Paper	切り紙
 A little scene for each app, cut from layers of colored paper.	アプリごとに小さな情景。色紙を切って重ねました。
 A Little Town	小さな町
-Every app has a building of its own, with its sign on the roof.	アプリごとに建物がひとつ。屋根の上に看板があります。
+Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.	アプリごとに、その仕事の建物を。天文台、水車小屋、映画館、舟小屋。
 Watercolor	水彩
 Painted with water and color, with an ink line, and cut out of paper.	水と絵の具で描き、インクの線を添えて、紙から切り抜きました。
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	藍とリネンの布に、白い木綿糸の刺繍。ひとつずつ紐で縁取りました。
@@ -4200,7 +4200,7 @@ Bright color in cells of gold, like a pin on a jacket.	금빛 칸에 담긴 선�
 Cut Paper	오린 종이
 A little scene for each app, cut from layers of colored paper.	앱마다 작은 장면 하나, 색종이를 겹겹이 오려서.
 A Little Town	작은 마을
-Every app has a building of its own, with its sign on the roof.	앱마다 건물이 한 채씩, 지붕 위에는 간판이 있어요.
+Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.	앱마다 제 일에 맞는 건물이 있어요. 천문대, 물레방앗간, 영화관, 보트 창고.
 Watercolor	수채화
 Painted with water and color, with an ink line, and cut out of paper.	물과 물감으로 그리고 잉크 선을 더해 종이에서 오려 냈어요.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	쪽빛 천과 리넨 조각에 흰 무명실로 수를 놓고, 하나하나 끈을 둘렀어요.
