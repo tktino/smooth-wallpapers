@@ -2244,6 +2244,42 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "tin-toys",
+   "name": "Tin Toys",
+   "about": "Every app is an old toy of printed tin, with bent tabs, rivets and a little paint worn off.",
+   "tags": [
+    "tin",
+    "toys",
+    "vintage",
+    "fair",
+    "wind-up"
+   ],
+   "colors": [
+    "#D8322A",
+    "#1F4FA0",
+    "#F2B632",
+    "#2E8B4E",
+    "#58A9DC"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

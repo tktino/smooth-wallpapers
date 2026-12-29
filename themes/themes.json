@@ -24,7 +24,8 @@
     "plant-press",
     "behind-the-dial",
     "inlaid-sky",
-    "spilled-sweets"
+    "spilled-sweets",
+    "tin-fairground"
    ]
   },
   {
@@ -50,7 +51,8 @@
     "kidney-table",
     "first-lesson",
     "let-go",
-    "spilled-sweets"
+    "spilled-sweets",
+    "tin-fairground"
    ]
   },
   {
@@ -98,7 +100,8 @@
     "wave",
     "orbit",
     "let-go",
-    "inlaid-sky"
+    "inlaid-sky",
+    "tin-fairground"
    ]
   },
   {
@@ -9595,6 +9598,180 @@
     ],
     "sign": {
      "color": "#FFEFE6",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 75,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   }
+  },
+  {
+   "id": "tin-fairground",
+   "name": "Tin Fairground",
+   "kind": "scene",
+   "about": "One more ride. The tent can wait.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "tin-fairground",
+   "icons": "tin-toys",
+   "shape": "Soft",
+   "font": "Lora",
+   "corner": 25,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/tin-fairground/preview/day.webp",
+     "bytes": 76448,
+     "sha256": "422f5006958aba6aae923b8ee59aee6a3453d04f2efbf43f3660cf108fc3c56b",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/tin-fairground/preview/night.webp",
+     "bytes": 66456,
+     "sha256": "040018e66e93f98e48e8ffd22649d5930b3d89a8c22cb321569d7ee320090ba7",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/tin-fairground/day/border.webp",
+     "bytes": 14266,
+     "sha256": "c9c119d6f19026cb967672c99bc09ed30dae93076c539905dbc5a934590c2af0",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/tin-fairground/day/dock.webp",
+     "bytes": 18652,
+     "sha256": "80e79cb35177857a925bc825e8f487cc0d9bf2ee6d31cb00f4559ddafe626b36",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/tin-fairground/day/plate-0.webp",
+     "bytes": 1438,
+     "sha256": "2da1171ce9e7ba1ee98b71390c55cf2216b3cef33f7da4ea001b58043bf08249",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/tin-fairground/day/plate-1.webp",
+     "bytes": 1626,
+     "sha256": "080d55e4adfa86137e4ce8ce6b01b1d19de1a10febc046f9965975fc22ae4f0f",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/tin-fairground/day/plate-2.webp",
+     "bytes": 1568,
+     "sha256": "81726a279c5257631da86c46bf6604bc24d19d264e31579097de523666be06c4",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/tin-fairground/day/tile.webp",
+     "bytes": 44,
+     "sha256": "f34a28a5cce6d344debc6bafbb63977b8bee7c767025a2d2c3bd7ea135017c81",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/tin-fairground/night/border.webp",
+     "bytes": 20020,
+     "sha256": "7f70d1e950e69c0e93cb1425132e29e216af95ec8662c504df1b9c2a213e32ba",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/tin-fairground/night/dock.webp",
+     "bytes": 25454,
+     "sha256": "f45ea7a43c2a92d77a6fc101c05abdeacd9ad5a034a6b60b8495adc74b5dfd32",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/tin-fairground/night/plate-0.webp",
+     "bytes": 734,
+     "sha256": "1aebcd200cd36f5ad8e1c2fbb35a3ff1e582a04bd3d2078b1e6b7eb67fec9001",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/tin-fairground/night/plate-1.webp",
+     "bytes": 698,
+     "sha256": "3a3b0447b8d4805e32573c7900264d2d8eceff9bf31d50ae0ff78eab9477aab4",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/tin-fairground/night/plate-2.webp",
+     "bytes": 766,
+     "sha256": "25111ee28da35005b8041ae30ba5f8113a15c7b00cc63cc573429fb317342b2c",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/tin-fairground/night/tile.webp",
+     "bytes": 44,
+     "sha256": "c5da51b4b18f19c4ad1eab017fc051dafe3f6e4a82fa8b79679d569fe201c381",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 85310,
+   "day": {
+    "ink": "#1B2C4A",
+    "panel": "#FBF3E0",
+    "accent": "#B9271F",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#1B2C4A",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 75,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#FBEFD6",
+    "panel": "#14243A",
+    "accent": "#FFC45A",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#FBEFD6",
      "edge": 0.12
     },
     "card": {

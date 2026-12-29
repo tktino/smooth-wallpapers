@@ -3899,6 +3899,147 @@
    }
   },
   {
+   "id": "tin-fairground",
+   "name": "Tin Fairground",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "tin",
+    "toys",
+    "fair",
+    "ferris wheel",
+    "circus",
+    "vintage",
+    "colorful",
+    "green",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#357946",
+    "#2F75AB",
+    "#A3BCC2",
+    "#A56F50"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/tin-fairground/preview/thumb.webp",
+     "bytes": 6352,
+     "sha256": "ff9bafa903963878025198739a346255c653c9ba7ec4f1d85c4d573c344b1449",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/tin-fairground/preview/tall.webp",
+     "bytes": 24626,
+     "sha256": "bad45a3079fa8dfada42308c2e07b0fef8b7a5e4f1d08271b6f5fadc3a46d624",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/tin-fairground/preview/wide.webp",
+     "bytes": 20398,
+     "sha256": "0cacccbf983447dbf241f1aab43b40efb567449492e12dd416686df03041ea35",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/tin-fairground/tall-1.webp",
+      "bytes": 109184,
+      "sha256": "e7726423a78bad13e66a5ad300c2b84479cced82b0014599aa8a8f3066f88b36",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/tin-fairground/wide-1.webp",
+      "bytes": 121710,
+      "sha256": "9e61ea276f2963f2e9f723f0e7283244000cf544bfa8c0ee147b25c4fc8ebf1a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/tin-fairground/front-tall-1.webp",
+      "bytes": 115898,
+      "sha256": "7ab1d53fefbcd830628a862dee4ef55e76a13fc8b4ec76bff29d67e4cce48699",
+      "w": 1082,
+      "h": 1165
+     },
+     "frontWide": {
+      "path": "wallpapers/tin-fairground/front-wide-1.webp",
+      "bytes": 93810,
+      "sha256": "ca4f701b598a79a70ed979be43c6a24579a0b669645db59b40ef7137c59bcb52",
+      "w": 2200,
+      "h": 717
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/tin-fairground/tall-3.webp",
+      "bytes": 70468,
+      "sha256": "e46533256a689d535cda1763771ac53f749e2158c98cf681e84d4ff46386bb43",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/tin-fairground/wide-3.webp",
+      "bytes": 77128,
+      "sha256": "bc37127b48679d92a939ce47ca40df7883c7a8b3851baadb27617b18261b132f",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/tin-fairground/front-tall-3.webp",
+      "bytes": 83134,
+      "sha256": "e9fc4e3d4e337b805d43c538a2c3b9311e1f75810ca00a6ec48ecddb50c59fdc",
+      "w": 1082,
+      "h": 1165
+     },
+     "frontWide": {
+      "path": "wallpapers/tin-fairground/front-wide-3.webp",
+      "bytes": 70062,
+      "sha256": "ee0fafe1542aed18ede75f9a0b530373e726615b1dec1c56921b00fc741b8560",
+      "w": 2200,
+      "h": 717
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/tin-fairground/depth-tall.webp",
+     "bytes": 4200,
+     "sha256": "13370bfd84a255b0e3fe4fbaf79a16068e0fdcf332aae750c042f0e6adad9d13",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/tin-fairground/depth-wide.webp",
+     "bytes": 4860,
+     "sha256": "3d61d533bf010b08ff5dfa61891607f27ff5bbe75497ed4245863f94d5149be5",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2475
+    ],
+    "wide": [
+     0.5,
+     0.262
+    ]
+   }
+  },
+  {
    "id": "uncharted-island",
    "name": "Uncharted Island",
    "kind": "scene",

@@ -321,6 +321,16 @@ def cane(s, night, dock):
     s.lay("#FFFFFF", soft((.42 - np.abs(s.e - 2.5)) * 2.6) * (.45 + .45 * np.clip((s.up + s.left) / 1.4, 0, 1)) * (.9 if not night else .6))
 
 
+def lamps(s, night, dock):
+    """The lamp rail of a fairground: a band of red tin with a yellow line at each side, a bright bend along the outside, and round bulbs that burn at night."""
+    v = around(s, 24, 6.0); u = v % 8 - 4; q = np.hypot(u, s.e - 3.5); m = soft((6.6 - s.e) * 3); red = "#CC2B25" if not night else "#7E1A1C"
+    s.lay("#0A1420", soft((7.6 - s.e) * 1.1) * .34); s.lay(red, m); s.lay("#3A070A", m * np.clip((s.e - 3.2) / 3.4, 0, 1) * .35 + m * np.clip(-(s.up + s.left) / 1.4, 0, 1) * .16)
+    for at in (1.0, 6.0): s.lay("#F5BE3C" if not night else "#A87C28", soft((.42 - np.abs(s.e - at)) * 4))
+    s.lay("#FFFFFF", soft((.26 - np.abs(s.e - .35)) * 4) * np.clip((s.up + s.left) / 1.4 + .3, 0, 1) * (.8 if not night else .4))
+    if night: s.lay("#FF9A2E", np.exp(-(q / 2.3) ** 2) * .85 * m)
+    s.lay("#3A070A", soft((1.85 - q) * 3) * .7); s.lay("#FFF6DC" if not night else "#FFE7A6", soft((1.5 - q) * 3)); s.lay("#D8A860" if not night else "#FFC24E", soft((1.5 - q) * 3) * np.clip((u + s.e - 3.5) / 2.2, 0, 1) * .8); s.lay("#FFFFFF", soft((.5 - np.hypot(u + .5, s.e - 3.0)) * 4))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -362,6 +372,7 @@ OF = {
     "behind-the-dial": ("cogs-and-springs", ring, 0, 25, 24, "Lora", "Circle", "Behind the Dial", "It has never been late. You have.", ("#33261A", "#F6EFE0", "#9E2A22"), ("#F1E6CF", "#211C17", "#E9B95A")),
     "inlaid-sky": ("inlaid-wood", banding, 0, 25, 24, "Nunito", "Soft", "Inlaid Sky", "Somebody cut out the sun with a very small saw.", ("#2E1C10", "#F7ECD6", "#8E3A1C"), ("#F4E6CA", "#291B13", "#F2B865")),
     "spilled-sweets": ("poured-sweets", cane, 0, 25, 24, "Nunito", "Pebble", "Spilled Sweets", "Nobody saw anything. Least of all the bear.", ("#1D3345", "#FFF7F0", "#BE2238"), ("#FFEFE6", "#182938", "#FF9CA6")),
+    "tin-fairground": ("tin-toys", lamps, 0, 25, 24, "Lora", "Soft", "Tin Fairground", "One more ride. The tent can wait.", ("#1B2C4A", "#FBF3E0", "#B9271F"), ("#FBEFD6", "#14243A", "#FFC45A")),
 }
 
 

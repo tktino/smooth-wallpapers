@@ -863,6 +863,11 @@ Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shine
 Spilled Sweets	Verschüttete Süßigkeiten
 A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.	Ein paar große Süßigkeiten auf blauem Zuckerpapier; das Licht fällt farbig durch das Gelee.
 Nobody saw anything. Least of all the bear.	Niemand hat etwas gesehen. Der Bär schon gar nicht.
+Tin Toys	Blechspielzeug
+Every app is an old toy of printed tin, with bent tabs, rivets and a little paint worn off.	Jede App ist ein altes Spielzeug aus bedrucktem Blech, mit Laschen, Nieten und etwas abgeriebener Farbe.
+Tin Fairground	Jahrmarkt aus Blech
+A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.	Ein Jahrmarkt aus Blech auf grünem Hügel: Riesenrad, Zelt, Karussell. Nachts brennen die Lampen.
+One more ride. The tent can wait.	Noch eine Runde. Das Zelt kann warten.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1732,6 +1737,11 @@ Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shine
 Spilled Sweets	Bonbons renversés
 A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.	Quelques grosses friandises sur du papier à sucre bleu ; la lumière traverse la gelée et colore le papier.
 Nobody saw anything. Least of all the bear.	Personne n’a rien vu. L’ours encore moins.
+Tin Toys	Jouets en tôle
+Every app is an old toy of printed tin, with bent tabs, rivets and a little paint worn off.	Chaque appli est un vieux jouet de tôle imprimée, avec pattes, rivets et peinture un peu usée.
+Tin Fairground	Fête foraine en tôle
+A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.	Une fête foraine en tôle sur une colline verte : grande roue, chapiteau, manège. La nuit, tout s’allume.
+One more ride. The tent can wait.	Encore un tour. Le chapiteau attendra.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2608,6 +2618,11 @@ Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shine
 Spilled Sweets	Dulces derramados
 A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.	Unos dulces grandes sobre papel de azúcar azul; la luz atraviesa la gelatina y tiñe el papel.
 Nobody saw anything. Least of all the bear.	Nadie ha visto nada. Y el oso, menos.
+Tin Toys	Juguetes de hojalata
+Every app is an old toy of printed tin, with bent tabs, rivets and a little paint worn off.	Cada app es un viejo juguete de hojalata impresa, con pestañas, remaches y algo de pintura gastada.
+Tin Fairground	Feria de hojalata
+A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.	Una feria de hojalata en una colina verde: noria, carpa, tiovivo. De noche se encienden las luces.
+One more ride. The tent can wait.	Una vuelta más. La carpa puede esperar.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3501,6 +3516,11 @@ Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shine
 Spilled Sweets	こぼれたお菓子
 A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.	青い砂糖紙の上に大きなお菓子がいくつか。光がゼリーを通り、紙に色を落とします。
 Nobody saw anything. Least of all the bear.	だれも何も見ていません。くまは、なおさら。
+Tin Toys	ブリキのおもちゃ
+Every app is an old toy of printed tin, with bent tabs, rivets and a little paint worn off.	どのアプリも古いブリキのおもちゃ。折り曲げたつめ、びょう、少しはげた塗装まで。
+Tin Fairground	ブリキの遊園地
+A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.	緑の丘のブリキの遊園地。観覧車、しま模様のテント、メリーゴーランド。夜は明かりがともります。
+One more ride. The tent can wait.	もう一回だけ乗ろう。テントはあとで。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4394,3 +4414,8 @@ Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shine
 Spilled Sweets	쏟아진 사탕
 A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.	푸른 설탕 종이 위의 커다란 사탕 몇 개. 빛이 젤리를 지나 종이에 색을 드리워요.
 Nobody saw anything. Least of all the bear.	아무도 아무것도 못 봤어요. 곰은 더더욱요.
+Tin Toys	양철 장난감
+Every app is an old toy of printed tin, with bent tabs, rivets and a little paint worn off.	앱마다 오래된 양철 장난감. 접힌 이음새와 리벳, 살짝 벗겨진 칠까지.
+Tin Fairground	양철 놀이공원
+A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.	푸른 언덕 위의 양철 놀이공원. 대관람차와 줄무늬 천막, 회전목마. 밤에는 등이 켜져요.
+One more ride. The tent can wait.	한 번만 더 타요. 천막은 기다려 줄 거예요.
