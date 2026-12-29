@@ -1,4 +1,4 @@
-"""Bright Metal: thick, polished metal, as if it had been poured and were still a little liquid. It has no color of its own: it mirrors a pale lilac ceiling, a dark band where the room turns, and a warm violet floor. Its neighbors flow into each other, and one reflection runs through all parts of a thing. Now and then there is one drop of color.
+"""Bright Metal: thick, polished metal, as if it had been poured and were still a little liquid. It has no color of its own. Every part is a real surface; at every dot it is asked which way it leans, and from that where in the room its mirror looks. The room is the one of the wallpaper Liquid Chrome: a dark wall across from us, light walls beside it, a window with panes at the left, a pale ceiling, a violet floor with a gray field, and, where a thing asks for it, a lime ball. Now and then there is one drop of color.
   python3 -W ignore tools/styles/try.py bright <picture.png>"""
 import math
 from functools import lru_cache
@@ -9,15 +9,13 @@ from pebbles import P, at, curve, disc, lin, step, turned
 from patchwork import Table, soft
 
 F = np.float32
-# what the metal sees, from the floor right under it (-1) over the turn of the room (0) to the ceiling (1)
-ROOM = [(-1.25, "#A98FB8"), (-.98, "#F6E6F0"), (-.66, "#E6D3E4"), (-.47, "#B9A6C4"), (-.375, "#8D7C9E"), (-.355, "#EFE6F2"), (-.315, "#E4DAEA"), (-.295, "#6A5C7C"), (-.17, "#3E3652"), (-.06, "#1D1A2C"), (.0, "#141220"), (.052, "#1B1928"), (.066, "#8E8BA4"), (.17, "#BDBACD"), (.42, "#E9E8F2"), (.70, "#FFFFFF"), (.96, "#DEDAEA"), (1.25, "#A79CC4")]
 DROP = dict(lime=("#4C5C06", "#B9D81C", "#F4FFAE"), rose=("#6E2A50", "#E58DB6", "#FFE3F0"), ink=("#0C0A18", "#1C1830", "#6F62A0"))
 
 
-def body(*shapes, up=9., tip=0., melt=1.6, cut=(), drop=None, win=True, holes=()):
-    """One pour. shapes: outlines, or (path, width) for a rod; they melt together. up: how high it stands at most; tip: how far it leans back (it then sees more of the ceiling) or forward; melt: how far corners are rounded off; cut: hollows; drop: a drop of color."""
+def body(*shapes, up=9., tip=0., melt=1.6, cut=(), drop=None, bulge=.22, wave=1., holes=(), ball=None, lean=.34, field=False):
+    """One pour. shapes: outlines, or (path, width) for a rod; they melt together. up: how thick it is at the rim; bulge: how much it goes on rising toward its middle; wave: how unquiet the surface still is; tip: how far it leans back (it then sees more of the wall) or forward (more of the floor); melt: how far corners are rounded off; cut: hollows; drop: a drop of color; lean: how askew the room hangs in it; field: a gray field on the floor; ball: where the lime ball of the room shows in it, if it does: (from the left, from the floor)."""
     f = lambda s: (P(s[0]), s[1]) if isinstance(s, tuple) and len(s) == 2 and not isinstance(s[1], (tuple, list)) else (P(s), 0)
-    return dict(shapes=[f(s) for s in shapes], up=up, tip=tip, melt=melt, cut=[f(c) for c in cut], drop=drop, win=win, holes=[P(h) for h in holes])
+    return dict(shapes=[f(s) for s in shapes], up=up, tip=tip, melt=melt, cut=[f(c) for c in cut], drop=drop, bulge=bulge, wave=wave, ball=ball, lean=lean, field=field, holes=[P(h) for h in holes])
 
 
 def fit(S, size=101):
@@ -37,22 +35,37 @@ def pour(m, k):
 def ramp(v, xs, cs): return np.stack([np.interp(v, xs, [c[i] for c in cs]) for i in range(3)], -1).astype(F)
 
 
-def lay(t, s):
+def room(a, e, ball=None, field=False):
+    """The room, by where one looks: a from the left (-) to the right (+), 0 is straight at us; e from the floor to the ceiling."""
+    s = lambda x, v, w=.022: step(x - w, x + w, v); over = lambda pic, c, m: pic * (1 - m[..., None]) + (lin(c) if isinstance(c, str) else c) * m[..., None]
+    wall = ramp(e, (0, .25, .8, 1.1), [lin(c) for c in ("#14131B", "#24242D", "#565860", "#6E7074")])                       # the dark wall we have behind us
+    wall = over(wall, "#DDD8E8", 1 - s(-.62, a)); wall = over(wall, "#EDEAF3", s(.84, a)); wall = over(wall, "#6B677F", s(1.22, a)); wall = over(wall, "#B3A6D0", s(1.75, a, .06)); wall = over(wall, "#A79CC9", 1 - s(-1.62, a, .06))
+    x, y = (a + 1.0) / .29, (e - .60) / .34; pane = step(1.04, .96, np.maximum(np.abs(x), np.abs(y))); bars = np.maximum(step(.10, .05, np.abs(x)), step(.09, .045, np.abs(np.abs(y) - .34))); wall = over(wall, "#FFFFFF", pane * (1 - .45 * bars))
+    pic = over(wall, "#F6F3FA", s(1.02, e))                                                                                    # the ceiling
+    floor = ramp(-e, (0, .10, .30, .62, 1.15, 1.5), [lin(c) for c in ("#5C5570", "#A9A2BC", "#DDD8E8", "#EDE9F4", "#C9BCDD", "#8E7FAE")])
+    if field: q = np.hypot((a - .52) / .50, (e + .50) / .24); floor = over(floor, "#8A849C", step(1.05, .95, q))      # a gray field on the floor; small things leave it out
+    pic = over(pic, "#0E0D15", s(.05, -e + .10)); pic = over(pic, floor, s(.05, -e))
+    if ball: x, y = ball; q = np.hypot(a - x, e - y); pic = over(pic, ramp((y - e) / .17, (-1, .2, 1), [lin(c) for c in ("#DDF04A", "#B9D81C", "#6C7D08")]), step(.18, .15, q))
+    return pic
+
+
+def lay(t, s, seed=1):
     k = t.k; one = lambda p, w: t.line(p, w) if w else t.shape(p); m = np.maximum.reduce([one(p, w) for p, w in s["shapes"]])
     for h in s["holes"]: m = m * (1 - t.shape(h))
-    if s["melt"]: m = step(.40, .60, t.blur(m, s["melt"] * k)) if s["melt"] > .4 else m
-    z = pour(m.astype(F), k); u = s["up"] ** 2; z = np.sqrt(np.clip(u * (1 - np.exp(-2 * z / u)), 0, None)); z = t.blur(z, .30 * k); gy, gx = np.gradient(z, 1 / k); l = np.sqrt(1 + gx ** 2 + gy ** 2); up, left, out = gy / l, gx / l, 1 / l
-    edge = edt(np.pad(m > .5, 1))[1:-1, 1:-1].astype(F) / k; X, Y = t.x, t.y
-    # where in the room the mirror looks: how it is inclined, and a little, where on the thing we are; that carries one reflection across everything
-    turn = np.arcsin(np.clip(up, -1, 1)) * 2 / math.pi + .30 * np.arcsin(np.clip(left, -1, 1)) * 2 / math.pi; along = (54 - Y) / 54 + .22 * (54 - X) / 54
-    see = 1.06 * turn + .34 * along + s["tip"] + .045 * np.sin(X / 13. + .7) + .03 * np.sin(X / 6.7 - Y / 21.)
+    if s["melt"]: m = step(.40, .60, t.blur(m, s["melt"] * k))
+    # how high it stands: steep at the rim, then slowly rising to the middle, and nowhere quite still
+    v = pour(m.astype(F), k); u = s["up"] ** 2; z = np.sqrt(np.clip(u * (1 - np.exp(-2 * v / u)), 0, None)) + s["bulge"] * np.sqrt(2 * v); calm = t.blur(np.roll(t.n["soft"], seed * 131, 1), 11 * k); z = z + s["wave"] * calm / calm.std() * step(0, 9, v ** .5)
+    z = t.blur(z, .40 * k); gy, gx = np.gradient(z, 1 / k); l = np.sqrt(1 + gx ** 2 + gy ** 2); nx, ny, nz = -gx / l, gy / l, 1 / l; edge = edt(np.pad(m > .5, 1))[1:-1, 1:-1].astype(F) / k; X, Y = t.x, t.y
+    # the mirrored direction; a thing has a place in the room too, so the picture goes on from one part to the next
+    rx, ry, rz = 2 * nz * nx, 2 * nz * ny, 2 * nz * nz - 1; a = np.arctan2(rx, rz) + .42 * (X - 54) / 54; e = np.arcsin(np.clip(ry, -1, 1)) + .38 * (54 - Y) / 54 + s["tip"]; e = e + s["lean"] * a; pic = room(a, e, s["ball"], s["field"])                          # the metal hangs a little askew, so nothing in it lies level
     if s["drop"]:
-        a, b, c = (lin(v) for v in DROP[s["drop"]]); pic = ramp(turn + .10 * along, (-.9, -.45, -.12, .02, .06, .5, .95), (c * .75 + b * .25, b, a * .7 + b * .3, a * .7 + b * .3, b, b * .8 + c * .2, c))
-    else: pic = ramp(see, [a for a, _ in ROOM], [lin(c) for _, c in ROOM])
-    # right at the rim it looks past itself, at the wall behind
-    rim = step(1.75, .55, edge); wall = lin("#5F5384") if not s["drop"] else lin(DROP[s["drop"]][0]); pic = pic * (1 - .86 * rim)[..., None] + wall * (.86 * rim)[..., None]
-    if s["win"]:
-        a, b = (left - .46) / .17, (up - .52) / .19; a, b = a * .96 - b * .28, a * .28 + b * .96; pane = step(1.05, .93, np.maximum(np.abs(a), np.abs(b))) * (1 - .55 * step(.13, .06, np.minimum(np.abs(a), np.abs(b)))); pane = pane * step(.4, .9, edge); pic = pic * (1 - pane)[..., None] + np.array([1, 1, 1], F) * pane[..., None]
+        d, b, c = (lin(v) for v in DROP[s["drop"]]); lum = pic @ np.array([.21, .72, .07], F); hot = step(.80, .97, lum) * step(.2, .5, e)
+        if s["drop"] == "ink": pic = pic * .10 + d + (b - d) * step(.2, -.9, e)[..., None]
+        else: pic = d + (b - d) * np.clip(.25 + 1.0 * lum ** .6, 0, 1)[..., None]
+        pic = pic * (1 - hot[..., None]) + c * .3 * hot[..., None] + .7 * hot[..., None]
+    # where it turns away: a thin bright line, and outside it the metal's own firm, dark rim
+    turned_ = step(1.5, 1.7, edge) * step(2.7, 2.2, edge) * (.25 + .75 * step(-.2, .7, ny * .8 - nx * .6)); pic = pic + (np.array([1, .98, 1], F) - pic) * (.75 * turned_)[..., None]
+    rim = step(1.72, 1.48, edge); wall = lin("#241D38") if not s["drop"] else lin(DROP[s["drop"]][0]); pic = pic * (1 - .95 * rim)[..., None] + wall * (.95 * rim)[..., None]
     for p, w in s["cut"]:
         q = step(.42, .58, t.blur(one(p, w), .35 * k)); e = np.clip(np.roll(t.blur(q, .5 * k), round(-.7 * k), 0) * 1., 0, 1); lip = np.clip(t.blur(q, .45 * k) * 2, 0, 1) * (1 - q); gy_, gx_ = np.gradient(t.blur(q, .5 * k)); low = step(0, .5, -gy_ * k * 1.2 - gx_ * k * .5)
         ys = Y[q > .5]; down = (Y - ys.min()) / max(float(np.ptp(ys)), 1); deep = ramp(down + .12 * np.sin(X / 9.), (0, .55, 1), (lin("#120F22"), lin("#1E1936"), lin("#43396A"))); pic = pic * (1 - lip[..., None] * .55) + np.array([1, 1, 1], F) * (lip * low * .9)[..., None]; pic = pic * (1 - q[..., None]) + deep * q[..., None]
@@ -62,7 +75,7 @@ def lay(t, s):
 
 
 def build(t, S):
-    for s in S: lay(t, s)
+    for i, s in enumerate(S): lay(t, s, i + 1)
     return t
 
 
@@ -77,13 +90,17 @@ def draw(job, px, night=False):
 # ---- the things
 
 
+def _across(q): return turned(q, -45)
+def _cap(d, q): return [(54 + d * (x - 54), y) for x, y in P(q)]
+
+
 THINGS = dict(
-    phone=[body((curve("23,82 22,62 32,40 40,32 62,22 82,23"), 19), turned(soft(2, 67, 46, 35, 11), 22, 25, 84.5), turned(soft(67, 2, 35, 46, 11), -22, 84.5, 25), up=14, melt=2.6)],
-    messages=[body(soft(3, 6, 66, 50, 22), "14,44 34,50 12,72", up=11, melt=2.4, tip=.0), body(soft(32, 36, 73, 52, 24), "78,78 97,72 99,103", up=12, melt=2.4, tip=.20, cut=[disc(51, 61, 6), disc(68.5, 61, 6)]), body(disc(86, 61, 6.8), up=6, melt=0, drop="lime")],
-    camera=[body(soft(17, 15, 20, 20, 6), up=7, drop="lime"), body(soft(3, 26, 102, 70, 18), curve("36,34 42,14 66,14 72,34", n=4), up=11, melt=2.6, tip=.16), body(disc(54, 61, 29, n=90), up=8, melt=0, tip=-.05), body(disc(54, 61, 18, n=90), up=13, melt=0, drop="ink")],
-    calendar=[body(soft(5, 15, 98, 89, 17), up=9, melt=1.5, tip=.43, cut=[soft(12.5, 23, 83, 15, 6), ("32,56 42,49 42,87", 8.8), ("56,51 78,51 65,87", 8.8)]), *[body((f"{x},8 {x},28", 9.5), up=6, tip=.05, win=False) for x in (32, 76)]],
-    music=[body(("38,84 38,22", 11), ("92,72 92,12", 11), "32.5,13 97.5,2 97.5,26 32.5,37", turned(disc(24, 86, 21, 16), -18, 24, 86), turned(disc(78, 74, 21, 16), -18, 78, 74), up=12, melt=2.)],
-    pets=[body((curve("70,96 92,98 102,86 97,70 101,56"), 12), up=8, melt=1.), body(curve("36,48 68,48 77,70 85,92 81,104 23,104 19,92 27,70", True, 6), up=15, melt=1.5, tip=.22), *[body((f"{52 + d * 11},84 {52 + d * 12.5},97", 17), up=8, melt=0, tip=.42, win=False) for d in (-1, 1)],
-          body(curve("17,30 14,7 19,3 36,14 52,12 68,14 85,3 90,7 87,30 86,46 72,60 52,64 32,60 18,46", True, 6), up=14, melt=1.2, tip=.25), *[body(disc(52 + d * 17, 35, 8, 8.6), up=5, melt=0, drop="lime", win=False) for d in (-1, 1)], *[body(disc(52 + d * 17, 35, 2.4, 6), up=2, melt=0, drop="ink", win=False) for d in (-1, 1)], body(curve("46.5,46 57.5,46 52,52", True, 5), up=3, melt=0, drop="ink", win=False)],
+    phone=[body((_across(curve("14,41 30,31 54,28 78,31 94,41", n=8)), 21), *[_across(_cap(d, "5,36 30,36 32,56 4,54")) for d in (1, -1)], up=14, melt=2.2, tip=.14), *[body((_across(_cap(d, "7,55 29.5,58.5")), 15.5), up=9, tip=.12, wave=0) for d in (1, -1)]],
+    messages=[body(soft(3, 6, 66, 50, 22), "14,44 34,50 12,72", up=11, melt=2.4, tip=-.14, wave=1.5), body(soft(32, 36, 73, 52, 24), "78,78 97,72 99,103", up=12, melt=2.4, tip=-.12, wave=.6, field=True, cut=[disc(51, 64, 6), disc(68.5, 64, 6)]), body(disc(86, 64, 6.8), up=6, melt=0, drop="lime")],
+    camera=[body(soft(17, 15, 20, 20, 6), up=7, drop="lime"), body(soft(3, 26, 102, 70, 18), curve("36,34 42,14 66,14 72,34", n=4), up=11, melt=2.6, wave=1.5, field=True), body(disc(54, 61, 29, n=90), up=8, melt=0, bulge=0, wave=0), body(disc(54, 61, 18, n=90), up=13, melt=0, drop="ink")],
+    calendar=[body(soft(5, 15, 98, 89, 17), up=9, melt=1.5, tip=-.20, wave=.35, field=True, cut=[soft(12.5, 22.5, 83, 12, 6), ("32,59 42,53 42,89", 9), ("56,55 77,55 65,89", 9)]), *[body((f"{x},8 {x},28", 9.5), up=6, wave=0) for x in (32, 76)]],
+    music=[body(("38,84 38,22", 11), ("92,72 92,12", 11), "32.5,13 97.5,2 97.5,26 32.5,37", turned(disc(24, 86, 21, 16), -18, 24, 86), turned(disc(78, 74, 21, 16), -18, 78, 74), up=12, melt=2., tip=.10)],
+    pets=[body((curve("70,96 92,98 102,86 97,70 101,56"), 12), up=8, melt=1., tip=.15), body(curve("36,48 68,48 77,70 85,92 81,104 23,104 19,92 27,70", True, 6), up=15, melt=1.5, tip=.42), *[body((f"{52 + d * 11},84 {52 + d * 12.5},97", 17), up=8, melt=0, wave=0, tip=.12) for d in (-1, 1)],
+          body(curve("17,30 14,7 19,3 36,14 52,12 68,14 85,3 90,7 87,30 86,46 72,60 52,64 32,60 18,46", True, 6), up=14, melt=1.2, tip=-.04, wave=.6, lean=.10, cut=[curve("46,46 58,46 52,52.5", True, 5)]), *[body(disc(52 + d * 17, 34, 8.4, 9), up=5, melt=0, wave=0, drop="lime", cut=[disc(52 + d * 17, 34, 2.5, 6.4)]) for d in (-1, 1)]],
 )
-STYLE = dict(name="Bright Metal", has=tuple(THINGS), draw=draw, halo=.55, edge=.8)
+STYLE = dict(name="Bright Metal", has=tuple(THINGS), draw=draw, halo=.9, edge=.35)
