@@ -508,6 +508,10 @@
      "s": "now"
     },
     {
+     "t": "At least 12 testers for 14 days, then Google lets us ask for the public release",
+     "s": "next"
+    },
+    {
      "t": "Public release",
      "s": "next"
     }
