@@ -14,7 +14,7 @@ static Look four_(int k, float3 p, float3 n) { Look m = shiny(0x808080);
     else if (k == 76) m = dull(p, 0xF2E3BE);                      // cream
     else if (k == 77) { m = shiny(0xA80C08, .25); m.glow = float3(.30, .05, .01) * smoothstep(.75, .0, length(p.xy - float2(0, .02))); }   // red lantern paper
     else if (k == 78) m = shiny(0xD9C89A, .10);                   // cream enamel
-    else if (k == 79) { m = shiny(0x2F7A62, .22); m.col *= .72 + .55 * grain_(p * 60); }                   // sea green
+    else if (k == 79) m = shiny(0x2F7A62, .07);                   // sea green
     else if (k == 80) { float a = step(.5, fract(atan2(p.x, p.z) * 7 + floor(p.y * 11) * .5)); m = dull(p * 4, 0xB07C34); m.col *= .66 + .50 * a; m.coat = .4; m.coatrough = .25; }   // wicker
     else if (k == 81) { m = dull(p * 3, 0x6B4428); m.col *= .88 + .12 * sin((p.x + p.y) * 70) + .12 * grain_(p * 14); }   // tweed
     else if (k == 82) m = dull(p * 2, 0x2E7D25);                  // leaves
