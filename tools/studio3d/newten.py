@@ -79,11 +79,11 @@ THINGS = {
     # An old telegraph key: a brass lever with a black knob on a walnut base
     "key": ("""
     float3 q = p; { float2 a = rot(q.yz, .24); q = float3(q.x, a.x, a.y); a = rot(q.xz, -.10); q = float3(a.x, q.y, a.y); }
-    ADD(box(q - float3(0, -.56, 0), float3(1.02, .11, .50), .06), 11) ADD(box(q - float3(0, -.69, 0), float3(1.08, .045, .55), .035), 14)
+    ADD(box(q - float3(0, -.56, 0), float3(1.02, .11, .50), .06), 18) ADD(box(q - float3(0, -.69, 0), float3(1.08, .045, .55), .035), 14)
     ADD(push(abs(box2(q.xz, float2(.94, .42), .05)) - .016, q.y + .448, .012, .006), 13)
     { float3 s = float3(q.x - .02, q.y + .24, abs(q.z) - .17); ADD(box(s, float3(.085, .24, .035), .025), 13) ADD(disc(s - float3(0, .12, .05), .060, .025, .012), 12) }
     ADD(bar_(q, float3(-.98, .02, 0), float3(.72, .12, 0), .065, .075), 13)
-    ADD(cyl(q - float3(.72, .24, 0), .070, .14, .02), 13) ADD(cyl(q - float3(.72, .37, 0), .27, .045, .04), 14) ADD(egg(q - float3(.72, .46, 0), float3(.27, .20, .27)), 14)
+    ADD(cyl(q - float3(.72, .24, 0), .070, .14, .02), 13) ADD(cyl(q - float3(.72, .37, 0), .27, .045, .04), 37) ADD(egg(q - float3(.72, .46, 0), float3(.27, .20, .27)), 37)
     ADD(cyl(q - float3(.72, -.30, 0), .10, .15, .025), 13)
     for (int i = 0; i < 2; i++) { float3 c = q - float3(-.66 + .37 * float(i), 0, -.27); ADD(cyl(c - float3(0, -.24, 0), .085, .22, .02), 12)
       for (int k = 0; k < 6; k++) { ADD(ringy(c - float3(0, -.38 + .072 * float(k), 0), .118, .036), 13) } ADD(cyl(c - float3(0, .03, 0), .155, .030, .02), 14) ADD(cyl(c - float3(0, -.445, 0), .155, .030, .02), 14) ADD(length(c - float3(0, .09, 0)) - .055, 13) }
