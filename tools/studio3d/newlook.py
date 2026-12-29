@@ -26,7 +26,7 @@ static float chalk_(float2 p) { float d = line2(p, float2(-.64, -.09), float2(.6
     return d; }
 // black and white paint on wood, rubbed off along the edges
 static Look striped(float2 a, float3 p, float edge) { float c = fract((a.x + a.y * .9) / .42); Look m = enamel(c < .5 ? 0x101015 : 0xE6E2D8); m.coat = .5; m.coatrough = .25;
-    if (edge > .007 + .03 * (noise(p * 17) - .5)) { m.col = lin(0x9A6630) * (.85 + .3 * noise(float3(p.x * 4, p.y * 45, p.z * 45))); m.coat = .2; m.coatrough = .4; } return m; }
+    if (edge > .007 + .03 * (noise(p * 17) - .5)) { m.col = lin(0x6B503A) * (.85 + .3 * noise(float3(p.x * 4, p.y * 45, p.z * 45))); m.coat = .2; m.coatrough = .4; } return m; }
 // the ring of numbers round the lock, drawn as on a counter
 static Look numbers_(float2 p) { float2 q = (p - float2(-.22, .31)) / .81; float r = length(q); float turn = atan2(q.x, q.y) / 6.28318; Look m = enamel(0xD9D2BF); m.coat = .6; m.coatrough = .15;
     float tick = abs(fract(turn * 40 + .5) - .5) / 40 * 6.28318 * r; bool ink = tick < .0045 && r > .192 && r < .212;
@@ -132,7 +132,7 @@ THINGS = {
     { float3 o = float3(p.x + .62, abs(p.y - .03) - .32, p.z - .50); ADD(cyl(o, .060, .13, .03), 29)
       float3 plate = float3(p.x + .50, abs(p.y - .03) - .32, p.z - .515); ADD(box(plate, float3(.10, .075, .018), .012), 29)
       ADD(disc(float3(plate.x - .045, abs(plate.y) - .038, plate.z - .022), .022, .016, .01), 12) }
-    { float3 w = p - float3(.17, -.12, .66); ADD(hoop(w, .30, .048), 29)
+    { float3 w = p - float3(.19, -.14, .66); ADD(hoop(w, .30, .048), 29)
       for (int i = 0; i < 3; i++) { float2 b = rot(w.xy, 1.0472 * float(i) + .26); ADD(max(length(float2(b.y, w.z)) - .032, abs(b.x) - .30), 29)
         ADD(length(float3(abs(b.x) - .37, b.y, w.z)) - .058, 29) }
       ADD(disc(w, .095, .060, .03), 29) ADD(disc(w + float3(0, 0, .09), .055, .08, .01), 12) }
