@@ -391,6 +391,11 @@
     {
      "t": "A setting for it, with a size for phones in a case",
      "s": "done"
+    },
+    {
+     "t": "With Google for the closed test",
+     "s": "now",
+     "who": "lead"
     }
    ]
   },
@@ -421,6 +426,11 @@
    "title": "One place for wallpapers",
    "state": "next",
    "items": [
+    {
+     "t": "Over other apps, the panel moves up and down with the keyboard, without a jump",
+     "s": "next",
+     "who": "app"
+    },
     {
      "t": "One gallery for all wallpapers, with your own photo first",
      "s": "next",
