@@ -56,7 +56,7 @@ THINGS = {
       for (int i = 0; i < 10; i++) { float x = -.63 + .14 * float(i); ADD(box(f - float3(x, .195, .026), float3(.038, .030, .008), .006), 71) ADD(box(f - float3(x, -.195, .026), float3(.038, .030, .008), .006), 71) } }
 """, ""),
     "stereoscope": ("""
-    float3 q = turny(turnx(p, .34), .66);
+    float3 q = turny(turnx(p, .34), -.66);
     ADD(box(q - float3(-.62, .06, 0), float3(.24, .34, .52), .12), 11)
     for (int i = 0; i < 2; i++) { float z = i == 0 ? -.24 : .24; float3 l = q - float3(-.89, .06, z); ADD(cyl(float3(l.y, l.x, l.z), .17, .12, .03), 13) }
     ADD(box(q - float3(-.36, .06, 0), float3(.030, .37, .55), .012), 13)
