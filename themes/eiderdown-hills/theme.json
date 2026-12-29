@@ -1,0 +1,70 @@
+{
+  "id": "eiderdown-hills",
+  "name": "Eiderdown Hills",
+  "kind": "scene",
+  "about": "A countryside sewn from scraps, soft as a quilt.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "eiderdown-hills",
+  "icons": "patchwork",
+  "shape": "Soft",
+  "font": "Nunito",
+  "corner": 24,
+  "day": {
+    "ink": "#26304E",
+    "panel": "#FDF4DF",
+    "accent": "#B5302B",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#26304E",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  },
+  "night": {
+    "ink": "#F6EDD8",
+    "panel": "#18233F",
+    "accent": "#F2BE55",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F6EDD8",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  }
+}

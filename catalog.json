@@ -631,6 +631,149 @@
    }
   },
   {
+   "id": "eiderdown-hills",
+   "name": "Eiderdown Hills",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Hills and fields sewn into one soft quilt, with a small house on it. At night its windows are lit, and a button is the moon.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "quilt",
+    "patchwork",
+    "cloth",
+    "hills",
+    "fields",
+    "house",
+    "cozy",
+    "moon",
+    "stitched",
+    "countryside",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#497B58",
+    "#456984",
+    "#346451",
+    "#A4B086"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/eiderdown-hills/preview/thumb.webp",
+     "bytes": 7912,
+     "sha256": "7113449fa2c5f642367f0ebb6c122a62402664918b9aed5d484cba4e2af6c1ff",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/eiderdown-hills/preview/tall.webp",
+     "bytes": 52136,
+     "sha256": "e3d7304f261fd71cb93f1b66cd6d6d5b549aa2f3a06fae55205a9e0175a098a5",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/eiderdown-hills/preview/wide.webp",
+     "bytes": 48060,
+     "sha256": "30d6965da9130b763b5c3456a5fbcde9efeeac8483fc5d5bc5f48c7ea5f96fde",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/eiderdown-hills/tall-1.webp",
+      "bytes": 283190,
+      "sha256": "61710ae03c8455367355175e60c6597dd4dacea0def448fc5b1d678ba84c39f3",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/eiderdown-hills/wide-1.webp",
+      "bytes": 374618,
+      "sha256": "857607c33beb8cdfc367ec516f9289650c1e70af8527100072fee5534ddf30f0",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/eiderdown-hills/front-tall-1.webp",
+      "bytes": 89920,
+      "sha256": "02c81167f891ad9fd244e2b81d908d5fe788cf2a28148ea086cda6c22acead89",
+      "w": 1082,
+      "h": 1119
+     },
+     "frontWide": {
+      "path": "wallpapers/eiderdown-hills/front-wide-1.webp",
+      "bytes": 121388,
+      "sha256": "4343643bc7f5d52ae54960e481524de5996685f6e7543fe55fa4873b461e98b5",
+      "w": 2200,
+      "h": 679
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/eiderdown-hills/tall-3.webp",
+      "bytes": 126128,
+      "sha256": "e8ac592bf8bf31c1ea40c3d9f3d7681bad3b98674df9f228830ae9982fd9228a",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/eiderdown-hills/wide-3.webp",
+      "bytes": 171870,
+      "sha256": "7af4e2478bc6d583784de7b7e6e9104a2093cac0b96d1a74e32d81f732b2693a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/eiderdown-hills/front-tall-3.webp",
+      "bytes": 51032,
+      "sha256": "f48b408ce4329f84a7ae6928eefdceae9b2914c88b254a9b4c2f2f4f8903c869",
+      "w": 1082,
+      "h": 1119
+     },
+     "frontWide": {
+      "path": "wallpapers/eiderdown-hills/front-wide-3.webp",
+      "bytes": 71042,
+      "sha256": "9c2ac2a97d592708c1ed6a9d59a252d156d5c553e05596e3f43a1e2587f35120",
+      "w": 2200,
+      "h": 679
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/eiderdown-hills/depth-tall.webp",
+     "bytes": 1660,
+     "sha256": "450609fcfc878c782d065e6a770be52a346051ee0d00fb6ce8b5d864946c0a1f",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/eiderdown-hills/depth-wide.webp",
+     "bytes": 2958,
+     "sha256": "419ef26aa0d4f381d6549ebf00efe3f2888d4c8d44f8e192fc8ad38c1ed5bdc6",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2277
+    ],
+    "wide": [
+     0.5,
+     0.235
+    ]
+   }
+  },
+  {
    "id": "lamplit-landing",
    "name": "Lamplit Landing",
    "kind": "scene",

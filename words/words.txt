@@ -913,6 +913,10 @@ A dragonfly of glass beads on a window sill, colored light at its feet. At night
 Somebody had patience, wire and a jar of glass beads.	Jemand hatte Geduld, Draht und ein Glas voller Perlen.
 Passing Lights	Lichter unterwegs
 Small lights run through the joints of a tiled floor. They turn at every corner, and now and then two of them meet.	Kleine Lichter laufen durch die Fugen eines Fliesenbodens. An jeder Ecke biegen sie ab, und ab und zu begegnen sich zwei.
+Plump little cushions pieced from printed cotton and quilted by hand: a camera, a tortoise, a gramophone.	Pralle kleine Kissen aus bedruckten Stoffresten, von Hand gesteppt: eine Kamera, eine Schildkröte, ein Grammofon.
+Eiderdown Hills	Daunendeckenhügel
+Hills and fields sewn into one soft quilt, with a small house on it. At night its windows are lit, and a button is the moon.	Hügel und Felder, zu einer weichen Decke zusammengenäht, darauf ein kleines Haus. Nachts leuchten seine Fenster, und ein Knopf ist der Mond.
+A countryside sewn from scraps, soft as a quilt.	Eine Landschaft aus Stoffresten, weich wie eine Steppdecke.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1832,6 +1836,10 @@ A dragonfly of glass beads on a window sill, colored light at its feet. At night
 Somebody had patience, wire and a jar of glass beads.	Quelqu’un avait de la patience, du fil et un bocal de perles de verre.
 Passing Lights	Lumières de passage
 Small lights run through the joints of a tiled floor. They turn at every corner, and now and then two of them meet.	De petites lumières filent dans les joints d’un sol carrelé. Elles tournent à chaque angle, et parfois deux d’entre elles se croisent.
+Plump little cushions pieced from printed cotton and quilted by hand: a camera, a tortoise, a gramophone.	De petits coussins dodus en cotons imprimés, matelassés à la main : un appareil photo, une tortue, un gramophone.
+Eiderdown Hills	Les collines d’édredon
+Hills and fields sewn into one soft quilt, with a small house on it. At night its windows are lit, and a button is the moon.	Des collines et des champs cousus en un doux édredon, avec une petite maison dessus. La nuit, ses fenêtres s’allument, et un bouton fait la lune.
+A countryside sewn from scraps, soft as a quilt.	Une campagne cousue de bouts de tissu, douce comme un édredon.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2758,6 +2766,10 @@ A dragonfly of glass beads on a window sill, colored light at its feet. At night
 Somebody had patience, wire and a jar of glass beads.	Alguien tenía paciencia, alambre y un tarro de cuentas de vidrio.
 Passing Lights	Luces de paso
 Small lights run through the joints of a tiled floor. They turn at every corner, and now and then two of them meet.	Pequeñas luces corren por las juntas de un suelo de baldosas. Giran en cada esquina y, de vez en cuando, dos se encuentran.
+Plump little cushions pieced from printed cotton and quilted by hand: a camera, a tortoise, a gramophone.	Cojines rellenos hechos con retales de algodón estampado y acolchados a mano: una cámara, una tortuga, un gramófono.
+Eiderdown Hills	Colinas de edredón
+Hills and fields sewn into one soft quilt, with a small house on it. At night its windows are lit, and a button is the moon.	Colinas y campos cosidos en una suave colcha, con una casita encima. De noche se iluminan sus ventanas y un botón es la luna.
+A countryside sewn from scraps, soft as a quilt.	Un paisaje cosido con retales, suave como una colcha.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3701,6 +3713,11 @@ A dragonfly of glass beads on a window sill, colored light at its feet. At night
 Somebody had patience, wire and a jar of glass beads.	根気とワイヤーと、ガラスビーズの瓶がひとつ。
 Passing Lights	すれちがう光
 Small lights run through the joints of a tiled floor. They turn at every corner, and now and then two of them meet.	タイルの床の目地を、小さな光が走ります。角ごとに曲がり、ときどき二つが出会います。
+Patchwork	パッチワーク
+Plump little cushions pieced from printed cotton and quilted by hand: a camera, a tortoise, a gramophone.	プリント木綿のはぎれを縫い合わせ、手でキルティングしたふっくらクッション。カメラ、カメ、蓄音機。
+Eiderdown Hills	羽根布団の丘
+Hills and fields sewn into one soft quilt, with a small house on it. At night its windows are lit, and a button is the moon.	丘と畑を縫い合わせた、一枚のやわらかなキルト。その上に小さな家。夜は窓に灯りがともり、ボタンが月になります。
+A countryside sewn from scraps, soft as a quilt.	はぎれで縫った田園、キルトのようにやわらか。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4644,3 +4661,8 @@ A dragonfly of glass beads on a window sill, colored light at its feet. At night
 Somebody had patience, wire and a jar of glass beads.	누군가에게 끈기와 철사, 그리고 유리구슬 한 병이 있었어요.
 Passing Lights	스쳐 가는 빛
 Small lights run through the joints of a tiled floor. They turn at every corner, and now and then two of them meet.	타일 바닥의 줄눈을 따라 작은 빛들이 달려요. 모퉁이마다 방향을 틀고, 가끔은 둘이 만나요.
+Patchwork	패치워크
+Plump little cushions pieced from printed cotton and quilted by hand: a camera, a tortoise, a gramophone.	무늬 있는 면 조각을 이어 손으로 누빈 통통한 쿠션. 카메라, 거북이, 축음기.
+Eiderdown Hills	솜이불 언덕
+Hills and fields sewn into one soft quilt, with a small house on it. At night its windows are lit, and a button is the moon.	언덕과 들판을 이어 꿰맨 포근한 퀼트 한 장, 그 위의 작은 집. 밤이면 창에 불이 켜지고 단추가 달이 돼요.
+A countryside sewn from scraps, soft as a quilt.	자투리 천으로 꿰맨 시골 풍경, 퀼트처럼 포근하게.
