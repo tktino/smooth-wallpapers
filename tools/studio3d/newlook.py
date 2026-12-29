@@ -6,12 +6,35 @@ static float3 room(float3 n, float much) { float y = 2 * n.z * n.y; float up = s
 static float grain(float3 p) { float3 k = cells(p * 46 + .35 * noise(p * 9)); return smoothstep(.02, .30, k.y - k.x); }
 // about the distance to an ellipse with half axes r
 static float oval(float2 p, float2 r) { return (length(p / r) - 1) * min(r.x, r.y); }
-static float3 cab(float3 p) { float2 a = rot(p.xz, .62); return float3(a.x, p.y, a.y); }      // the taxi's own directions: x to its nose, z to its near side
+static float3 cab(float3 p) { float2 a = rot(p.xz, .95); return float3(a.x, p.y / 1.07, a.y); }      // the taxi's own directions: x to its nose, z to its near side
 static float2 lid(float2 p) { return rot(p - float2(-.80, .60), .32); }                             // along the raised stick of the clapper
 static Look enamel(uint c) { Look m; m.col = lin(c); m.coat = 1; m.coatrough = .04; return m; }
 static Look paper(float3 p, uint c) { Look m; m.col = lin(c) * (.97 + .06 * noise(p * 40)); m.rough = .8; m.coat = .30; m.coatrough = .40; return m; }
 static Look brass() { Look m = steel(lin(0xC08A2E), .16); m.glow = lin(0xC08A2E) * .10; return m; }
-static Look other(int k, float3 p) { Look m = enamel(0x808080);
+static float line2(float2 p, float2 a, float2 b) { float2 e = b - a; return length(p - a - e * clamp(dot(p - a, e) / dot(e, e), 0.0, 1.0)); }
+static float bubble_back(float2 p) { return smin(box2(p - float2(-.18, .20), float2(.76, .56), .40), tri2(p, float2(-.74, -.12), float2(-.32, -.32), float2(-.86, -.70)) - .035, .10); }
+static float bubble_front(float2 p) { return smin(box2(p - float2(.42, -.36), float2(.58, .40), .32), tri2(p, float2(.90, -.56), float2(.54, -.70), float2(1.00, -1.00)) - .03, .08); }
+static float window_(float3 n, float2 at) { float3 r = 2 * n.z * n - float3(0, 0, 1); return smoothstep(.035, -.015, box2(rot(r.xy - at, .5), float2(.09, .17), .04)); }
+// thick glaze: thin and light in the middle, deep where it has run to the edge
+static Look glaze(float3 p, float3 n, float d, uint c, uint deep) { Look m = enamel(c); float k = smoothstep(-.17, -.02, d + .025 * noise(p * 9)); m.col = mix(lin(c), lin(deep), k) * (.96 + .08 * noise(p * 31)); m.coat = .55; m.coatrough = .26; m.glow = float3(.45, .50, .54) * window_(n, float2(-.46, .50)); return m; }
+// white chalk on the slate: lines and tally strokes, no words
+static float chalk_(float2 p) { float d = line2(p, float2(-.64, -.09), float2(.64, -.075)); d = min(d, line2(p, float2(-.64, -.33), float2(.64, -.34))); d = min(d, line2(p, float2(.05, -.33), float2(.04, -.56)));
+    for (int g = 0; g < 2; g++) { float x = -.55 + .36 * float(g); for (int i = 0; i < 4; i++) d = min(d, line2(p, float2(x + .06 * float(i), .14), float2(x + .06 * float(i) + .02, -.02)) ); d = min(d, line2(p, float2(x - .04, .01), float2(x + .23, .11))); }
+    d = min(d, abs(length((p - float2(.40, .06)) * float2(.8, 1.0)) - .085));
+    d = min(d, line2(p, float2(-.57, -.21), float2(-.47, -.17))); d = min(d, line2(p, float2(-.47, -.17), float2(-.37, -.23))); d = min(d, line2(p, float2(-.37, -.23), float2(-.25, -.18))); d = min(d, line2(p, float2(-.25, -.18), float2(-.10, -.22)));
+    d = min(d, line2(p, float2(.17, -.19), float2(.52, -.20))); d = min(d, line2(p, float2(-.52, -.45), float2(-.18, -.46))); d = min(d, line2(p, float2(.20, -.40), float2(.30, -.52))); d = min(d, line2(p, float2(.30, -.40), float2(.20, -.52))); d = min(d, line2(p, float2(.40, -.46), float2(.56, -.45)));
+    return d; }
+// black and white paint on wood, rubbed off along the edges
+static Look striped(float2 a, float3 p, float edge) { float c = fract((a.x + a.y * .9) / .42); Look m = enamel(c < .5 ? 0x101015 : 0xE6E2D8); m.coat = .5; m.coatrough = .25;
+    if (edge > -.020 + .045 * (noise(p * 17) - .35)) { m.col = lin(0x9A6630) * (.85 + .3 * noise(float3(p.x * 4, p.y * 45, p.z * 45))); m.coat = .2; m.coatrough = .4; } return m; }
+// the ring of numbers round the lock, drawn as on a counter
+static Look numbers_(float2 p) { float2 q = p - float2(-.27, .30); float r = length(q); float turn = atan2(q.x, q.y) / 6.28318; Look m = enamel(0xD9D2BF); m.coat = .6; m.coatrough = .15;
+    float tick = abs(fract(turn * 40 + .5) - .5) / 40 * 6.28318 * r; bool ink = tick < .0045 && r > .192 && r < .212;
+    int i = (int(floor(turn * 8 + .5)) + 8) % 8; float a = float(i) * .785398; float2 c = q - float2(sin(a), cos(a)) * .158; const int bits[8] = {0x3F, 0x06, 0x5B, 0x4F, 0x66, 0x6D, 0x7D, 0x07}; int b = bits[i];
+    float2 A = float2(-.012, .022), B = float2(.012, .022), C = float2(.012, 0), D = float2(.012, -.022), E_ = float2(-.012, -.022), F_ = float2(-.012, 0); float d = 1;
+    if (b & 1) d = min(d, line2(c, A, B)); if (b & 2) d = min(d, line2(c, B, C)); if (b & 4) d = min(d, line2(c, C, D)); if (b & 8) d = min(d, line2(c, D, E_)); if (b & 16) d = min(d, line2(c, E_, F_)); if (b & 32) d = min(d, line2(c, F_, A)); if (b & 64) d = min(d, line2(c, F_, C));
+    if (ink || d < .0055) m.col = lin(0x14141A); return m; }
+static Look other(int k, float3 p, float3 n) { Look m = enamel(0x808080);
     if (k == 20) { m = paper(p, 0x8E0B0A); m.coat = .10; m.coatrough = .55; m.rough = .95; }                                    // red carton
     else if (k == 21) m = paper(p, 0xC9B994);                               // cream paper
     else if (k == 22) { m.col = lin(0x8A5A24) * (.85 + .3 * noise(float3(rot(float2(rot(p.xz, .30).x, p.y) - float2(.02, -.22), -.95) * float2(3, 55), 0))); m.coat = .6; m.coatrough = .2; }   // lacquered wood
@@ -23,11 +46,15 @@ static Look other(int k, float3 p) { Look m = enamel(0x808080);
     else if (k == 28) m = enamel(0x083098);                                 // cobalt
     else if (k == 29) m = brass();
     else if (k == 30) m = enamel(0x3A189C);                                 // violet slate
-    else if (k == 31) { float2 a = p.xy; float c = fract((a.x + a.y * .9) / .42); m = enamel(c < .5 ? 0x0B0B10 : 0xE6E2D8); }   // stripes
-    else if (k == 32) { float c = fract((lid(p.xy).x + lid(p.xy).y * .9) / .42); m = enamel(c < .5 ? 0x0B0B10 : 0xE6E2D8); }
+    else if (k == 31) m = striped(p.xy, p, box2(p.xy - float2(0, .47), float2(.86, .115), .035));
+    else if (k == 32) { float2 a = lid(p.xy); m = striped(a, p, box2(a - float2(.84, .045), float2(.86, .112), .035)); }
     else if (k == 33) m = enamel(0xD9D4C8);                                 // white paint
-    else if (k == 34) { m = enamel(0x045A5C); m.coatrough = .17; }                                 // turquoise glaze
-    else if (k == 35) m = enamel(0xC4B393);                                 // cream glaze
+    else if (k == 34) m = glaze(p, n, bubble_back(p.xy), 0x07605F, 0x022A33);
+    else if (k == 35) m = glaze(p, n, bubble_front(p.xy), 0xC9B994, 0x8A5A2C);
+    else if (k == 36) { float c = smoothstep(.016, .007, chalk_(p.xy) + .012 * (noise(p * 60) - .5)); float dust = .5 + .5 * noise(p * 5); m.col = mix(float3(.012, .016, .017) * (.8 + .6 * dust), lin(0xE9E7DF), c * (.72 + .5 * noise(p * 90))); m.rough = .95; m.coat = .06; m.coatrough = .6; }
+    else if (k == 37) { m = enamel(0x3A189C); m.col = lin(0x3A189C) * (.82 + .36 * noise(float3(p.x * 3, p.y * 38, p.z * 38))); m.coat = .7; m.coatrough = .14; }   // painted wood
+    else if (k == 38) m = numbers_(p.xy);
+    else if (k == 39) { m = steel(lin(0xD9A441), .10); m.glow = lin(0xD9A441) * .22; }   // gold
     return m; }
 static Look stuff(float id, float3 p, float3 n) { Look m; int k = int(id + .5);
     float3 r = 2 * n.z * n - float3(0, 0, 1);                                                                                             // where a mirror looks
@@ -40,7 +67,7 @@ static Look stuff(float id, float3 p, float3 n) { Look m; int k = int(id + .5);
     else if (k == 13) { float3 g = cells(p * 70); m.col = float3(.030, .026, .025) * (.55 + .9 * smoothstep(.0, .35, g.y - g.x)); m.rough = .95; }   // woven cloth
     else if (k == 14) { m.col = lin(0x6E4526); m.rough = .8; }                                                                            // thread
     else if (k == 15) { m.col = lin(0x34150A); m.coat = .4; m.coatrough = .34; m.rough = .7; }                                            // piping of the seam
-    else if (k >= 20) m = other(k, p);
+    else if (k >= 20) m = other(k, p, n);
     m.glow += float3(.13, .17, .25) * pow(1 - clamp(abs(n.z), 0.0, 1.0), 2.5);                                                            // soft light from behind, along the edges
     return m; }
 """
@@ -102,28 +129,36 @@ THINGS = {
     "bank": ("""
     ADD(box(p - float3(0, .03, -.04), float3(.80, .76, .48), .13), 28)
     ADD(push(box2(p.xy - float2(.02, .03), float2(.60, .57), .09), p.z - .46, .050, .025), 28)
-    { float3 o = float3(p.x + .62, abs(p.y - .03) - .32, p.z - .50); ADD(cyl(o, .060, .13, .03), 29) }
-    { float3 w = p - float3(.13, -.08, .66); ADD(hoop(w, .30, .048), 29)
+    { float3 o = float3(p.x + .62, abs(p.y - .03) - .32, p.z - .50); ADD(cyl(o, .060, .13, .03), 29)
+      float3 plate = float3(p.x + .50, abs(p.y - .03) - .32, p.z - .515); ADD(box(plate, float3(.10, .075, .018), .012), 29)
+      ADD(disc(float3(plate.x - .045, abs(plate.y) - .038, plate.z - .022), .022, .016, .01), 12) }
+    { float3 w = p - float3(.17, -.12, .66); ADD(hoop(w, .30, .048), 29)
       for (int i = 0; i < 3; i++) { float2 b = rot(w.xy, 1.0472 * float(i) + .26); ADD(max(length(float2(b.y, w.z)) - .032, abs(b.x) - .30), 29)
         ADD(length(float3(abs(b.x) - .37, b.y, w.z)) - .058, 29) }
       ADD(disc(w, .095, .060, .03), 29) ADD(disc(w + float3(0, 0, .09), .055, .08, .01), 12) }
-    { float3 d = p - float3(-.29, .34, .53); ADD(disc(d, .125, .035, .015), 12) ADD(disc(d - float3(0, 0, .04), .075, .035, .02), 29) ADD(box(d - float3(0, .045, .078), float3(.012, .03, .008), .005), 25) }
+    { float3 d = p - float3(-.27, .30, .525); ADD(disc(d, .235, .022, .010), 29) ADD(disc(d - float3(0, 0, .016), .216, .022, .006), 38) ADD(disc(d - float3(0, 0, .05), .105, .045, .02), 12) ADD(disc(d - float3(0, 0, .10), .055, .025, .012), 29) ADD(box(d - float3(0, .075, .098), float3(.010, .028, .008), .004), 25) }
     ADD(box(float3(abs(p.x) - .55, p.y + .80, abs(p.z + .04) - .28), float3(.13, .09, .12), .05), 12)
     ADD(push(abs(box2(p.xy - float2(.02, .03), float2(.615, .585), .10)) - .011, p.z - .445, .012, .006), 25)
 """, ""),
-    # A clapperboard, its stick raised
+    # A used clapperboard: a slate in a painted wooden frame, chalk strokes, two striped bars on a brass hinge
     "video": ("""
-    ADD(push(box2(p.xy - float2(0, -.20), float2(.86, .55), .07), p.z, .10, .035), 30)
-    ADD(push(box2(p.xy - float2(0, -.17), float2(.74, .022), .02), p.z - .100, .008, .004), 33)
-    ADD(push(box2(p.xy - float2(.08, -.44), float2(.022, .25), .02), p.z - .100, .008, .004), 33)
-    ADD(push(box2(p.xy - float2(0, .47), float2(.86, .115), .035), p.z, .125, .035), 31)
-    { float2 b = lid(p.xy); ADD(push(box2(b - float2(.84, .045), float2(.86, .112), .035), p.z, .125, .035), 32) }
-    { float3 o = p - float3(-.80, .59, .0); ADD(disc(o - float3(0, 0, .12), .17, .045, .025), 29) ADD(disc(o - float3(0, 0, .175), .060, .025, .012), 12) }
+    { float2 a = p.xy - float2(0, -.20); float outer = box2(a, float2(.88, .57), .07); float inner = box2(a, float2(.74, .43), .03);
+      ADD(push(both(outer, -inner, .012), p.z, .14, .035), 37) ADD(push(inner - .02, p.z, .075, .006), 36)
+      ADD(disc(float3(abs(a.x) - .81, abs(a.y) - .50, p.z - .14), .030, .016, .012), 39) }
+    ADD(push(box2(p.xy - float2(0, .47), float2(.86, .115), .035), p.z, .135, .035), 31)
+    { float2 b = lid(p.xy); ADD(push(box2(b - float2(.84, .045), float2(.86, .112), .035), p.z, .135, .035), 32)
+      ADD(push(box2(b - float2(.24, .045), float2(.17, .070), .02), p.z - .140, .016, .008), 39)
+      ADD(disc(float3(abs(b.x - .28) - .085, b.y - .045, p.z - .160), .026, .012, .010), 12)
+      ADD(push(box2(b - float2(1.55, -.070), float2(.085, .028), .01), p.z, .09, .012), 39) }
+    ADD(push(box2(p.xy - float2(-.56, .47), float2(.17, .070), .02), p.z - .140, .016, .008), 39)
+    ADD(disc(float3(abs(p.x + .52) - .085, p.y - .47, p.z - .160), .026, .012, .010), 12)
+    ADD(push(box2(p.xy - float2(.70, .585), float2(.085, .030), .01), p.z, .09, .012), 12)
+    { float3 pin_ = p - float3(-.80, .59, .0); ADD(disc(pin_ - float3(0, 0, .12), .17, .050, .025), 39) ADD(disc(pin_ - float3(0, 0, .185), .065, .028, .012), 12) ADD(box(pin_ - float3(0, 0, .215), float3(.045, .010, .008), .004), 25) }
 """, ""),
-    # Two glazed speech bubbles, the answer in front, three dots in it
+    # Two speech bubbles of thick glazed clay with a gold rim, three beads set into the front one
     "chat": ("""
-    { float d = smin(box2(p.xy - float2(-.18, .20), float2(.76, .56), .40), tri2(p.xy, float2(-.74, -.12), float2(-.32, -.32), float2(-.86, -.70)) - .035, .10); ADD(push(d, p.z + .14, .17, .15) * .9, 34) }
-    { float d = smin(box2(p.xy - float2(.42, -.36), float2(.58, .40), .32), tri2(p.xy, float2(.90, -.56), float2(.54, -.70), float2(1.00, -1.00)) - .03, .08); ADD(push(d, p.z - .24, .14, .12) * .9, 35) }
-    { float3 o = float3(p.x - .42 - clamp(round((p.x - .42) / .24), -1.0, 1.0) * .24, p.y + .36, p.z - .385); ADD(length(o) - .078, 34) }
+    { float d = bubble_back(p.xy); ADD(push(d, p.z + .14, .17, .085) * .9, 34) ADD(push(abs(d + .085) - .020, p.z - .030, .018, .014) * .9, 39) }
+    { float d = bubble_front(p.xy); ADD(push(d, p.z - .24, .15, .08) * .9, 35) ADD(push(abs(d + .078) - .019, p.z - .390, .017, .013) * .9, 39) }
+    { float3 o = float3(p.x - .42 - clamp(round((p.x - .42) / .23), -1.0, 1.0) * .23, p.y + .36, p.z - .392); ADD(hoop(o, .075, .017), 39) ADD(length(o) - .066, 34) }
 """, ""),
 }
