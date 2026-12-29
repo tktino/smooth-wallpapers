@@ -387,9 +387,9 @@ Seventy sets, 61 icons in each. Every app is a thing of its own, not a sign on a
 
 <img src="docs/icons/little-town.webp" width="760" alt="61 small buildings seen from above, one for each app">
 
-**Watercolor**: washes of color and an ink line, cut out of paper.
+**Watercolor**: things painted with a wet brush, where colors run into each other and the paper stays white for light.
 
-<img src="docs/icons/watercolor.webp" width="760" alt="61 icons painted in watercolor with an ink line">
+<img src="docs/icons/watercolor.webp" width="760" alt="61 things painted in watercolor">
 
 **White Thread**: indigo and linen patches with diamonds stitched in white cotton.
 
@@ -463,9 +463,9 @@ Seventy sets, 61 icons in each. Every app is a thing of its own, not a sign on a
 
 <img src="docs/icons/front-desk.webp" width="760" alt="61 small things for a desk in black, steel and blue">
 
-**Stained Glass**: panes of colored glass held by lead, with the light behind them.
+**Stained Glass**: things a glazier would build, with light falling through them.
 
-<img src="docs/icons/stained-glass.webp" width="760" alt="61 icons, colored glass in lead">
+<img src="docs/icons/stained-glass.webp" width="760" alt="61 things of colored glass in lead">
 
 **Big and Clear**: three large shapes at most, strong color and a thick edge, for eyes that want it easy.
 

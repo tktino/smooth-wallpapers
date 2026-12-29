@@ -633,7 +633,7 @@ A little scene for each app, cut from layers of colored paper.	Für jede App ein
 A Little Town	Eine kleine Stadt
 Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.	Jede App hat das Haus ihres Fachs: Sternwarte, Wassermühle, Kino, Bootshaus.
 Watercolor	Aquarell
-Painted with water and color, with an ink line, and cut out of paper.	Mit Wasser und Farbe gemalt, mit einer Linie aus Tusche, und aus Papier ausgeschnitten.
+Painted with a wet brush: colors run into each other, dry in blooms and leave the paper white for light.	Mit nassem Pinsel gemalt: Farben laufen ineinander, trocknen in Rändern, und das Licht ist blankes Papier.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	Flicken aus Indigo und Leinen, mit weißer Baumwolle bestickt, jeder mit einer Kordel eingefasst.
 Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.	Dinge einer Straße, gebaut aus dick glasierten Kacheln in Kobalt, Meergrün, Honig und Ochsenblut.
 Toy Shelf	Spielzeugregal
@@ -688,7 +688,7 @@ Black lacquer, brushed steel and stitched leather, with one bright blue.	Schwarz
 Lamp in the Wave	Lampe in der Welle
 A round lamp rests in a curl of thick glass, and its light runs along the wave.	Eine runde Lampe ruht in einer Welle aus dickem Glas, und ihr Licht läuft daran entlang.
 Stained Glass	Buntglas
-Panes of colored glass held by lead, with the light behind them.	Bunte Glasscheiben, in Blei gefasst, mit Licht dahinter.
+Things a glazier would build, with light falling through: a gramophone, a globe, a parrot, a lantern.	Dinge aus der Glaserwerkstatt, durch die Licht fällt: Grammofon, Globus, Papagei, Laterne.
 Big and Clear	Groß und klar
 Three large shapes at most, strong color and a thick edge. Easy to see.	Höchstens drei große Formen, kräftige Farbe und ein dicker Rand. Leicht zu erkennen.
 Woodblock	Holzdruck
@@ -1511,7 +1511,7 @@ A little scene for each app, cut from layers of colored paper.	Une petite scène
 A Little Town	Une petite ville
 Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.	Chaque appli a le bâtiment de son métier : observatoire, moulin à eau, cinéma, hangar à bateaux.
 Watercolor	Aquarelle
-Painted with water and color, with an ink line, and cut out of paper.	Peint à l’eau et à la couleur, avec un trait d’encre, puis découpé dans le papier.
+Painted with a wet brush: colors run into each other, dry in blooms and leave the paper white for light.	Peint au pinceau mouillé : les couleurs se mêlent, sèchent en auréoles, et la lumière est le papier nu.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	Des pièces d’indigo et de lin, brodées de coton blanc, chacune bordée d’un cordon.
 Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.	Les choses d’une rue, bâties en carreaux à l’émail épais : cobalt, vert d’eau, miel et sang-de-bœuf.
 Toy Shelf	Étagère à jouets
@@ -1567,7 +1567,7 @@ Black lacquer, brushed steel and stitched leather, with one bright blue.	Laque n
 Lamp in the Wave	La lampe dans la vague
 A round lamp rests in a curl of thick glass, and its light runs along the wave.	Une lampe ronde repose au creux d’une vague de verre épais, et sa lumière court le long de la vague.
 Stained Glass	Vitrail
-Panes of colored glass held by lead, with the light behind them.	Des morceaux de verre coloré sertis de plomb, éclairés par derrière.
+Things a glazier would build, with light falling through: a gramophone, a globe, a parrot, a lantern.	Des objets de maître verrier, traversés par la lumière : gramophone, globe, perroquet, lanterne.
 Big and Clear	Grand et clair
 Three large shapes at most, strong color and a thick edge. Easy to see.	Trois grandes formes au plus, des couleurs franches et un bord épais. Facile à voir.
 Woodblock	Gravure sur bois
@@ -2396,7 +2396,7 @@ A little scene for each app, cut from layers of colored paper.	Una pequeña esce
 A Little Town	Un pueblecito
 Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.	Cada app tiene el edificio de su oficio: observatorio, molino de agua, cine, embarcadero.
 Watercolor	Acuarela
-Painted with water and color, with an ink line, and cut out of paper.	Pintado con agua y color, con una línea de tinta, y recortado en papel.
+Painted with a wet brush: colors run into each other, dry in blooms and leave the paper white for light.	Pintado con pincel mojado: los colores se funden, dejan cercos al secar y la luz es papel en blanco.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	Retales de índigo y lino, bordados con algodón blanco, cada uno rodeado por un cordón.
 Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.	Cosas de una calle, hechas de azulejos de esmalte grueso en cobalto, verde mar, miel y granate.
 Toy Shelf	Estante de juguetes
@@ -2453,7 +2453,7 @@ Black lacquer, brushed steel and stitched leather, with one bright blue.	Laca ne
 Lamp in the Wave	La lámpara en la ola
 A round lamp rests in a curl of thick glass, and its light runs along the wave.	Una lámpara redonda descansa en una ola de vidrio grueso, y su luz recorre la ola.
 Stained Glass	Vidriera
-Panes of colored glass held by lead, with the light behind them.	Piezas de vidrio de color unidas con plomo y con la luz detrás.
+Things a glazier would build, with light falling through: a gramophone, a globe, a parrot, a lantern.	Objetos de taller de vidriero, atravesados por la luz: gramófono, globo terráqueo, loro, farol.
 Big and Clear	Grande y claro
 Three large shapes at most, strong color and a thick edge. Easy to see.	Tres formas grandes como máximo, color intenso y un borde grueso. Fácil de ver.
 Woodblock	Grabado en madera
@@ -3299,7 +3299,7 @@ A little scene for each app, cut from layers of colored paper.	アプリごと�
 A Little Town	小さな町
 Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.	アプリごとに、その仕事の建物を。天文台、水車小屋、映画館、舟小屋。
 Watercolor	水彩
-Painted with water and color, with an ink line, and cut out of paper.	水と絵の具で描き、インクの線を添えて、紙から切り抜きました。
+Painted with a wet brush: colors run into each other, dry in blooms and leave the paper white for light.	たっぷりの水で描いた水彩画。色がにじんで混ざり合い、光は紙の白で残しています。
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	藍とリネンの布に、白い木綿糸の刺繍。ひとつずつ紐で縁取りました。
 Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.	通りにあるものを、厚い釉薬のタイルで。コバルト、海の緑、はちみつ色、深い赤。
 Toy Shelf	おもちゃの棚
@@ -3356,7 +3356,7 @@ Black lacquer, brushed steel and stitched leather, with one bright blue.	黒い�
 Lamp in the Wave	波のなかの灯り
 A round lamp rests in a curl of thick glass, and its light runs along the wave.	厚いガラスの波のくぼみに丸い灯り。光が波をつたいます。
 Stained Glass	ステンドグラス
-Panes of colored glass held by lead, with the light behind them.	鉛の線でつないだ色ガラスに、後ろから光がさします。
+Things a glazier would build, with light falling through: a gramophone, a globe, a parrot, a lantern.	ガラス職人が作りそうなものを、光が通りぬけます。蓄音機、地球儀、オウム、ランタン。
 Big and Clear	大きくはっきり
 Three large shapes at most, strong color and a thick edge. Easy to see.	大きな形は三つまで。はっきりした色と太いふちで、見やすく。
 Woodblock	木版画
@@ -4202,7 +4202,7 @@ A little scene for each app, cut from layers of colored paper.	앱마다 작은 
 A Little Town	작은 마을
 Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.	앱마다 제 일에 맞는 건물이 있어요. 천문대, 물레방앗간, 영화관, 보트 창고.
 Watercolor	수채화
-Painted with water and color, with an ink line, and cut out of paper.	물과 물감으로 그리고 잉크 선을 더해 종이에서 오려 냈어요.
+Painted with a wet brush: colors run into each other, dry in blooms and leave the paper white for light.	물을 듬뿍 머금은 붓으로 그렸어요. 색이 번져 섞이고, 빛은 종이의 흰색으로 남겼습니다.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	쪽빛 천과 리넨 조각에 흰 무명실로 수를 놓고, 하나하나 끈을 둘렀어요.
 Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.	거리의 물건들을 두꺼운 유약 타일로 지었어요. 코발트, 바다색, 꿀색, 검붉은색.
 Toy Shelf	장난감 선반
@@ -4259,7 +4259,7 @@ Black lacquer, brushed steel and stitched leather, with one bright blue.	검은 
 Lamp in the Wave	물결 속 등불
 A round lamp rests in a curl of thick glass, and its light runs along the wave.	두꺼운 유리 물결 안에 둥근 등이 놓이고, 빛이 물결을 따라 흐릅니다.
 Stained Glass	스테인드글라스
-Panes of colored glass held by lead, with the light behind them.	납선으로 이은 색유리 뒤에서 빛이 비칩니다.
+Things a glazier would build, with light falling through: a gramophone, a globe, a parrot, a lantern.	유리 장인이 만들 법한 물건에 빛이 스며듭니다. 축음기, 지구본, 앵무새, 랜턴.
 Big and Clear	크고 또렷하게
 Three large shapes at most, strong color and a thick edge. Easy to see.	큰 모양은 셋까지, 선명한 색과 두꺼운 테두리. 알아보기 쉽습니다.
 Woodblock	목판화

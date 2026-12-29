@@ -3272,15 +3272,15 @@
    "preview": {
     "day": {
      "path": "themes/pool-house/preview/day.webp",
-     "bytes": 46832,
-     "sha256": "5a1f36d5592a62d9927afb3272ed7257f5a6c10cd3e8c123c462c90c1af17c5a",
+     "bytes": 48520,
+     "sha256": "8cfff20ac5c3dd95b8f29d2c1499e5152966b9ae1f2ede971e5116f3b49cb923",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/pool-house/preview/night.webp",
-     "bytes": 46886,
-     "sha256": "45288b3b6c5ae660fa3ce167914e42d7dba4483762e524c0810f2d6ee25c12ad",
+     "bytes": 47682,
+     "sha256": "5d89e63ba9c2b3715e8562021f2413386aecb584cc85a71ef420befd71cb3bd1",
      "w": 540,
      "h": 1170
     }
@@ -7722,15 +7722,15 @@
    "preview": {
     "day": {
      "path": "themes/leaded-hills/preview/day.webp",
-     "bytes": 72374,
-     "sha256": "318a28f63696b6e3b076999b36dbd9681936beeb6b87367f370f083d957931a6",
+     "bytes": 79058,
+     "sha256": "98554bea58b924b9dc556a79a9e4f7ea8fcf1d7fbdd8ca8c2c1d57be3f8a9e83",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/leaded-hills/preview/night.webp",
-     "bytes": 61870,
-     "sha256": "b8ab2adea517e511ddfb66ca2300aaa3cf0cc13b0b32acfeff0616f1761ba7be",
+     "bytes": 69356,
+     "sha256": "52e75704c45c1c53481df7cc77d05bf21cd43a6f27dd8e063aa574f160dfe99a",
      "w": 540,
      "h": 1170
     }

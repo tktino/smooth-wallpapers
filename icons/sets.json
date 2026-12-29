@@ -195,27 +195,35 @@
   {
    "id": "watercolor",
    "name": "Watercolor",
-   "about": "Painted with water and color, with an ink line, and cut out of paper.",
+   "about": "Painted with a wet brush: colors run into each other, dry in blooms and leave the paper white for light.",
    "tags": [
     "watercolor",
-    "ink",
     "painted",
+    "paper",
     "colorful"
    ],
    "colors": [
-    "#DE4A48",
-    "#3C86D8",
-    "#22A58C",
-    "#F6BE3E"
+    "#D4393B",
+    "#2F78B7",
+    "#2E8B7F",
+    "#F0B73A"
    ],
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "day": {
-    "drawn": "all"
+    "drawn": "all",
+    "halo": {
+     "width": 0.6,
+     "solid": 0.95
+    }
    },
    "night": {
-    "drawn": "all"
+    "drawn": "all",
+    "halo": {
+     "width": 0.6,
+     "solid": 0.95
+    }
    }
   },
   {
@@ -839,7 +847,7 @@
   {
    "id": "stained-glass",
    "name": "Stained Glass",
-   "about": "Panes of colored glass held by lead, with the light behind them.",
+   "about": "Things a glazier would build, with light falling through: a gramophone, a globe, a parrot, a lantern.",
    "tags": [
     "glass",
     "lead",
@@ -849,9 +857,9 @@
    "colors": [
     "#D8453E",
     "#F2B632",
-    "#2F9E5B",
-    "#2F74C9",
-    "#7A4FB0",
+    "#18B5A8",
+    "#2F6FD0",
+    "#8A4FD0",
     "#2A2C33"
    ],
    "by": "Smooth Launcher",
