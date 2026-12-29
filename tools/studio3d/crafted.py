@@ -3,6 +3,8 @@ and clay, kneaded and pressed by hand. python3 tools/soft3d.py --world=real (or 
 
 A thing: (shape, look). The same view and light as objects.py: x and y from about -1 to 1, z toward us, ids from 10 on."""
 
+import real
+
 REAL_HEAD = """
 // brushed: fine scratches along x, or round the axis z. The scratches part the light, so the metal is never a mirror
 static Look brushed(float3 p, uint c, float r = .26) { float g = noise(float3(p.x * 3, p.y * 170, p.z * 170)) * .6 + noise(float3(p.x * 7 + 4, p.y * 390, p.z * 390)) * .4; Look m = steel(lin(c) * (1 + .16 * g), r + .07 * g); return m; }
@@ -53,7 +55,7 @@ REAL = {
 """, """
     float3 q = p - float3(0, -.36, -.06); float3 d = q - float3(0, -.05, .515); float3 l = float3(d.x, d.y * .956 - d.z * .293, d.y * .293 + d.z * .956); float r = length(l.xy);
     if (id < 10.5) m = bakelite(p, 0xB01E16);
-    else if (id < 11.5) { float a = atan2(l.y, l.x), s = 6.28319 / 12; float k = round((a + 1.05) / s + (a < -1.05 ? 12.0 : 0.0)); float b = k * s - 1.05; float2 h = l.xy - float2(cos(b), sin(b)) * .310; m = enamel(float3(.80, .74, .60)); if (k > .5 && k < 10.5 && (length(h * float2(1.5, 1)) < .030 && length(h * float2(1.5, 1)) > .016)) m.col = float3(.03); }
+    else if (id < 11.5) { float a = atan2(l.y, l.x), s = 6.28319 / 12; float k = round((a + 1.05) / s + (a < -1.05 ? 12.0 : 0.0)); float b = k * s - 1.05; float2 h = l.xy - float2(cos(b), sin(b)) * .310; m = enamel(float3(.80, .74, .60)); if (k > .5 && k < 10.5 && num(h / .080, int(k + .5) % 10) < .085) m.col = float3(.02); }
     else if (id < 12.5) m = spun(l, float3(0), 0xE2E2DE, .15);
     else if (id < 13.5) m = steel(lin(0xE8E6E0), .07);
     else if (id < 14.5) { m = enamel(float3(.82, .78, .68)); if (abs(l.y) < .006 && abs(l.x) < .085) m.col = float3(.25, .05, .04); if (r > .118) m.col = float3(.35, .05, .04); }
@@ -151,4 +153,4 @@ CLAY = {
 """),
 }
 
-WORLDS = {"real": (REAL_HEAD, REAL), "clay": (CLAY_HEAD, CLAY)}
+WORLDS = {"real": (REAL_HEAD + real.HEAD, {**REAL, **real.REAL}), "clay": (CLAY_HEAD, CLAY)}
