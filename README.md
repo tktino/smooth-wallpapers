@@ -371,9 +371,9 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 Seventy-eight sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
-**Drawn**, in three looks: loose, on color, and in gold.
+**Drawn**, in two looks: loose and in gold.
 
-<img src="docs/icons/drawn.webp" width="760" alt="61 drawn icons in three looks: without a plate, on tiles in color, and in gold">
+<img src="docs/icons/drawn.webp" width="760" alt="61 drawn icons in two looks: in their own colors, and in gold">
 
 **Enamel**: things of white and colored kitchen enamel, with blue rims and a chip where they were once knocked.
 
@@ -674,6 +674,10 @@ Seventy-eight sets, 61 icons in each. Every app is a thing of its own, not a sig
 **Topiary**: things clipped from box, yew and privet, with roses and daisies wherever some color is wanted.
 
 <img src="docs/icons/topiary.webp" width="760" alt="61 things clipped from hedge plants, with roses and daisies">
+
+**Drawn, on Color**: thick, matte paint on torn paper. The paper is the body of the thing; the brush adds the light and one deep dark.
+
+<img src="docs/icons/drawn-color.webp" width="760" alt="61 things in matte paint on torn colored paper">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 
