@@ -7026,15 +7026,15 @@
    "preview": {
     "day": {
      "path": "themes/icing/preview/day.webp",
-     "bytes": 63114,
-     "sha256": "8a70bce22bf080070d0b2ae14054d5bd3fd7b028623d5168b1fb6211e7507eb7",
+     "bytes": 66788,
+     "sha256": "c212078f1d741a345e4dfe89372dce13bd8dafb0c525d7528c30f5b307c06210",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/icing/preview/night.webp",
-     "bytes": 61690,
-     "sha256": "50e8f21da2bd41a1bf9b9f81e7d26886e683237b4e9ddfd02f083fd36ae2cd1d",
+     "bytes": 65104,
+     "sha256": "2ed7e325321fec564680b4eaad2194f5f985b0f020801b88983b4cc6fc597d70",
      "w": 540,
      "h": 1170
     }
