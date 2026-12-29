@@ -396,31 +396,8 @@
   },
   {
    "name": "2.0",
-   "title": "Finds the app behind the ads",
-   "state": "later",
-   "items": [
-    {
-     "t": "Ads out of nowhere? Prism shows which app was behind them",
-     "s": "next"
-    },
-    {
-     "t": "Notifications that only advertise wait in one quiet place",
-     "s": "next"
-    },
-    {
-     "t": "Your driver, your bank and your family still come through",
-     "s": "next"
-    },
-    {
-     "t": "First a proof that it works",
-     "s": "next"
-    }
-   ]
-  },
-  {
-   "name": "2.1",
    "title": "Your photo, your whole home",
-   "state": "later",
+   "state": "next",
    "items": [
     {
      "t": "Being built: choose a photo, place it with a finger, and the home follows its colors",
@@ -442,8 +419,8 @@
    ]
   },
   {
-   "name": "2.2",
-   "title": "Set up in one minute",
+   "name": "2.1",
+   "title": "Your home comes with you",
    "state": "later",
    "items": [
     {
@@ -452,6 +429,29 @@
     },
     {
      "t": "Or Prism sorts your apps for you, and new ones find their place",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "2.2",
+   "title": "Quiet from ads",
+   "state": "later",
+   "items": [
+    {
+     "t": "Notifications that only advertise wait in one quiet place",
+     "s": "next"
+    },
+    {
+     "t": "Your driver, your bank and your family still come through",
+     "s": "next"
+    },
+    {
+     "t": "A small tool shows which app was on screen when an ad came up",
+     "s": "next"
+    },
+    {
+     "t": "First a proof that it holds nothing important back",
      "s": "next"
     }
    ]
