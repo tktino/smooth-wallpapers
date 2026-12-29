@@ -7,6 +7,7 @@ from render import SCENE
 import felt as T
 from felt import felt, yarn, button, bead, disc, egg, box, put, rgb, W
 
+GRASS = "#3F7142", "#39683C", "#335F37"                    # close tones, dark enough for white names under the icons
 NIGHT = np.array([.36, .44, .68])                            # what is left of the colors under the moon
 
 
@@ -20,7 +21,7 @@ class Garden(T.Cloth):
 def petals(n, r, long, wide, c, st, up=6): return [q for i in range(n) for q in put([felt(f"M0 {-r * .3}C{-wide * .7} {-r * .5} {-wide} {-long * .62} {-wide * .8} {-long * .84}C{-wide * .5} {-long * 1.04} {wide * .5} {-long * 1.04} {wide * .8} {-long * .84}C{wide} {-long * .62} {wide * .7} {-r * .5} 0 {-r * .3}Z", c, up, st, pitch=6, leg=3.4, tw=1.3)], i * 360 / n + (i % 2) * 3)]
 
 
-def leaf(x, y, turn, l=30, w=9, c="green", st="leaf"): return put([felt(f"M0 0C{-w} {-l * .25} {-w} {-l * .7} 0 {-l}C{w} {-l * .7} {w} {-l * .25} 0 0Z", c, 6, st, pitch=6, leg=3.2, tw=1.2), yarn(f"M0 {-l * .1}V{-l * .78}", st, 1.3, back=4.5)], turn, move=(x, y))
+def leaf(x, y, turn, l=30, w=9, c="green", st="leaf"): return put([felt(f"M0 0C{-w} {-l * .25} {-w} {-l * .7} 0 {-l}C{w} {-l * .7} {w} {-l * .25} 0 0Z", c, 6, st, pitch=6, leg=3.2, tw=1.2), yarn(f"M0 {-l * .1}V{-l * .78}", "leaf" if st in "+-" else st, 1.3, back=4.5)], turn, move=(x, y))
 
 
 stem = lambda x, y, X, Y, bend=0: [felt(f"M{x - 2.4} {y}C{x - 2.4 + bend} {(y + Y) / 2} {X - 2.4 + bend} {(y + Y) / 2} {X - 2.4} {Y}H{X + 2.4}C{X + 2.4 + bend} {(y + Y) / 2} {x + 2.4 + bend} {(y + Y) / 2} {x + 2.4} {y}Z", "green", 4, rim=.4, melt=.3)]
@@ -62,29 +63,31 @@ def ground(w, h, pts, c, st):
 def paint(name, i, over):
     tall, night = name == "tall", i == 3; px, py = (int(v * over) for v in SCENE[name]); k = px / (216 if tall else 440); w, h = px / k, py / k
     y = np.linspace(0, 1, py, dtype=np.float32)[:, None, None]; sky = (1 - y) * rgb("#1F5678") + y * rgb("#3A7F9E"); tex, cl = T.tile(T.wool(), 0, 0, py, px, 1), T.tile(T.clouds(), 0, 0, py, px, 1); sky = sky * (1 + (.020 * tex + .020 * cl)[..., None])
-    g = Garden(px, py, k, sky.astype(np.float32)); sun = (164, 160, 17) if tall else (352, 100, 17); X, Y, r = sun
+    g = Garden(px, py, k, sky.astype(np.float32)); sun = (108, 148, 11) if tall else (225.4, 104.5, 11.5); X, Y, r = sun
     def sew(near, *l):
         g.near = near
         for p in l: g.sew(p)
-    if night: sew(.1, [felt(f"M{X + 3} {Y - r}C{X - 20} {Y - r} {X - 26} {Y + 14} {X - 8} {Y + r}C{X + 4} {Y + r + 5} {X + 17} {Y + 11} {X + 19} {Y + 2}C{X + 8} {Y + 8} {X - 5} {Y + 1} {X - 5} {Y - 8}C{X - 5} {Y - 12} {X - 1} {Y - 15} {X + 3} {Y - r}Z", "#FFF3CF", 8, "mustard", pitch=6)])
-    else: sew(.1, [yarn("".join(f"M{X + (r + 4) * np.sin(t)} {Y - (r + 4) * np.cos(t)}L{X + (r + 11) * np.sin(t)} {Y - (r + 11) * np.cos(t)}" for t in np.arange(12) * np.pi / 6), "mustard", 2.2, into=1), felt(disc(X, Y, r), "mustard", 9, "orange", pitch=6)])
-    if tall:
-        sew(.25, bush(22, 292, 40), bush(196, 286, 38), bush(110, 304, 44, "petrol", "teal")); sew(.35, ground(w, h, (318, 304, 316, 302, 314), "pine", "green"))
-        sew(.5, tulip(112, 214, 330, "plum", "pink", .92, 3), daisy(48, 158, 340, 29), tulip(176, 232, 340, "orange", "cream", 1.0)); sew(.6, ground(w, h, (352, 340, 356, 342, 350), "green", "leaf"))
-        sew(.7, tulip(20, 278, 372, "pink", "red", .86), toadstool(158, 322, 1.0, turn=4), toadstool(194, 346, .56, "orange", -5)); sew(.85, ground(w, h, (392, 384, 398, 388, 396), "#6F9440", "pine")); sew(.95, hedgehog(76, 366, .92), leaf(12, 404, -20, 24, 8, "pine", "leaf"), leaf(14, 406, 16, 26, 8, "pine", "leaf"), ladybird(182, 408, 62))
-        glow = [(84, 246), (146, 268), (30, 232), (196, 196), (118, 344), (12, 336), (70, 296)]
-    else:
-        sew(.25, bush(40, 196, 44), bush(410, 190, 46), bush(150, 200, 40, "petrol", "teal"), bush(290, 200, 48, "petrol", "teal")); sew(.35, ground(w, h, (212, 198, 210, 196, 208, 200), "pine", "green"))
-        sew(.5, daisy(70, 106, 232, 27), tulip(130, 134, 226, "plum", "pink", .92), tulip(300, 142, 226, "orange", "cream"), daisy(398, 142, 236, 22, "pink", "red", "cream", "dark", 8), tulip(28, 158, 236, "pink", "red", .86)); sew(.6, ground(w, h, (232, 222, 236, 224, 234, 226), "green", "leaf"))
-        sew(.7, toadstool(346, 208, .98, turn=4), toadstool(386, 228, .56, "orange", -5)); sew(.85, ground(w, h, (258, 250, 262, 252, 262, 254), "#6F9440", "pine")); sew(.95, hedgehog(196, 232, .90), leaf(104, 262, -22, 26, 8, "pine", "leaf"), leaf(106, 264, 20, 30, 8, "pine", "leaf"), ladybird(270, 266, 62))
-        glow = [(100, 150), (166, 164), (330, 160), (246, 176), (20, 122), (426, 176), (150, 214)]
+    if night: sew(.1, put([felt("M3 -17C-20 -17 -26 14 -8 17C4 22 17 11 19 2C8 8 -5 1 -5 -8C-5 -12 -1 -15 3 -17Z", "#FFF3CF", 8, "mustard", pitch=6)], size=.8, move=(X, Y)))
+    else: sew(.1, [yarn("".join(f"M{X + (r + 3) * np.sin(t)} {Y - (r + 3) * np.cos(t)}L{X + (r + 9) * np.sin(t)} {Y - (r + 9) * np.cos(t)}" for t in np.arange(12) * np.pi / 6), "mustard", 2.2, into=1), felt(disc(X, Y, r), "mustard", 9, "orange", pitch=6)])
+    z = 1. if tall else 1.05; m = 0 if tall else 112; o = 0 if tall else -50; at = lambda x, y: (x * z + m, y * z + o)      # one hill, all stand on its top
+    P = lambda l: put(l, by=[[z, 0, m], [0, z, o], [0, 0, 1]])
+    hill = (226, 214, 203, 199, 203, 212, 222) if tall else (196, 184, 168, 159, 160, 170, 186, 196)
+    if not tall: sew(.22, ground(w, h, (176, 186, 196, 200, 196, 184, 172), "#3E7A62", "-"))
+    else: sew(.22, ground(w, h, (196, 204, 212, 214, 208, 200, 192), "#3E7A62", "-"))
+    sew(.5, P(daisy(36, 152, 215, 24, bend=3)), P(tulip(66, 178, 212, "plum", "+", .72)), P(tulip(196, 172, 216, "orange", "-", .80)), P(tulip(12, 188, 222, "pink", "-", .66)))
+    sew(.6, P(toadstool(158, 176, .74, turn=3)), P(toadstool(181, 193, .42, "orange", -5)))
+    if not tall: sew(.5, daisy(52, 146, 214, 17, "pink", "red", "cream", "dark", 8), tulip(84, 166, 208, "orange", "-", .7), tulip(376, 152, 216, "coral", "-", .74))
+    sew(.85, ground(w, h, hill, GRASS[0], "#6E9E6C"))
+    sew(.95, P(hedgehog(108, 189.5, .56)), P(leaf(80, 214, -20, 17, 6, "green", "+")), P(leaf(81, 215, 18, 20, 6, "green", "+")), P(ladybird(136, 209, 62)))
+    for q, c_ in zip(((318, 306, 298, 302, 312, 318), (398, 404, 410, 404, 394, 390)) if tall else ((222, 216, 210, 208, 214, 222), (246, 252, 258, 258, 250, 244)), GRASS[1:]): sew(.9, [{**q_, "rim": 1.2, "pitch": 9} for q_ in ground(w, h, q, c_, None)])
+    glow = [at(*q) for q in ((88, 170), (140, 158), (18, 168), (205, 196), (124, 192), (58, 200), (176, 148))]
     c = np.clip(g.c, 0, 1) ** 2.2
     if night:
-        c = c * NIGHT ** 1.7 * .62; ys, xs = np.mgrid[0:py, 0:px].astype(np.float32) / k; m = np.exp(-(((xs - X) ** 2 + (ys - Y) ** 2) / 24 ** 2) ** 1.0); moon = np.clip(1 - np.maximum(np.hypot(xs - X, ys - Y) - 23, 0), 0, 1) * (g.z == np.float32(.1)) * g.front
-        c = c + (np.clip(g.c, 0, 1) ** 2.2 * .74 * moon[..., None]) + (m * .035 * (1 - moon))[..., None] * np.array([1, .9, .6])
+        c = c * NIGHT ** 1.7 * .62; ys, xs = np.mgrid[0:py, 0:px].astype(np.float32) / k; m = np.exp(-(((xs - X) ** 2 + (ys - Y) ** 2) / 13 ** 2) ** 1.0); moon = np.clip(1 - np.maximum(np.hypot(xs - X, ys - Y) - 24, 0), 0, 1) * (g.z == np.float32(.1)) * g.front
+        c = c + (np.clip(g.c, 0, 1) ** 2.2 * .74 * moon[..., None]) + (m * .03 * (1 - moon))[..., None] * np.array([1, .9, .6])
         for x, y_ in glow: q = (xs - x) ** 2 + (ys - y_) ** 2; c = c + (.42 * np.exp(-q / 7 ** 2) + .10 * np.exp(-q / 17 ** 2))[..., None] * np.array([1, .72, .22]) * np.clip(np.clip(g.c, 0, 1) + .22, 0, 1) + (1.0 * np.clip((1.9 - np.sqrt(q)) * 2, 0, 1))[..., None] * np.array([1, .86, .45])
     return np.clip(fine(c.astype(np.float32), .003), 0, 1), g.front, np.clip(g.z, 0, 1)
 
 
 if __name__ == "__main__":
-    both(__file__, {"name": "Felt Garden", "about": "Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.", "added": "2026-12-28", "tags": ["felt", "wool", "sewing", "garden", "flowers", "toadstool", "hedgehog", "handmade", "day and night"]}, paint, {"tall": .2474, "wide": .2279})
+    both(__file__, {"name": "Felt Garden", "about": "Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.", "added": "2026-12-28", "tags": ["felt", "wool", "sewing", "garden", "flowers", "toadstool", "hedgehog", "handmade", "day and night"]}, paint, {"tall": .2457, "wide": .2707})
