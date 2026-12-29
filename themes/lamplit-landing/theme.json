@@ -1,0 +1,70 @@
+{
+  "id": "lamplit-landing",
+  "name": "Lamplit Landing",
+  "kind": "scene",
+  "about": "An evening by the lake, lit by paper lanterns.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "lamplit-landing",
+  "icons": "paper-lanterns",
+  "shape": "Circle",
+  "font": "Nunito",
+  "corner": 24,
+  "day": {
+    "ink": "#3A2214",
+    "panel": "#FFF2D2",
+    "accent": "#B23A1E",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#3A2214",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  },
+  "night": {
+    "ink": "#FFEBC8",
+    "panel": "#1B1D3C",
+    "accent": "#FFB84D",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#FFEBC8",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  }
+}
