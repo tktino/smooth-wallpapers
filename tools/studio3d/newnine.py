@@ -13,7 +13,8 @@ THINGS = {
 """, ""),
     "coinpurse": ("""
     float3 q = turny(turnx(p, .16), .26);
-    ADD(egg(q - float3(0, -.30, 0), float3(.82, .58, .40)), 102)
+    ADD(egg(q - float3(0, -.30, 0), float3(.82, .58, .40)), 107)
+    for (int i = 0; i < 5; i++) { float u = -.48 + .24 * float(i); ADD(bar_(q, float3(u * .55, .14, .24), float3(u * 1.15, -.20, .38), .014, .022), 19) }
     ADD(bar_(q, float3(-.62, .22, 0), float3(.62, .22, 0), .065, .065), 13)
     for (int i = 0; i < 2; i++) { float x = i == 0 ? -.09 : .09; ADD(length(q - float3(x, .38, 0)) - .105, 13) }
     for (int i = 0; i < 3; i++) { float3 c = q - float3(-.36 + .34 * float(i), .36 + .12 * float(i == 1), -.12); ADD(cyl(float3(c.x, c.z, c.y), .20, .040, .015), 13) }
@@ -140,15 +141,16 @@ THINGS = {
 """, ""),
     "satchel": ("""
     float3 q = turny(turnx(p, .12), .28);
-    ADD(box(q - float3(0, -.24, 0), float3(.78, .56, .30), .14), 102)
-    ADD(box(q - float3(0, .04, .10), float3(.80, .32, .26), .13), 111)
-    for (int i = 0; i < 2; i++) { float x = i == 0 ? -.38 : .38; ADD(box(q - float3(x, -.22, .36), float3(.075, .40, .020), .012), 102) ADD(box(q - float3(x, -.40, .39), float3(.11, .085, .016), .01), 13) ADD(box(q - float3(x, -.40, .40), float3(.050, .032, .016), .006), 102) }
-    ADD(max(hoop(q - float3(0, .34, 0), .30, .060), .30 - q.y), 102)
-    ADD(box(q - float3(0, -.62, .31), float3(.40, .14, .030), .03), 111)
+    ADD(box(q - float3(0, -.24, 0), float3(.78, .56, .30), .14), 105)
+    ADD(box(q - float3(0, .04, .10), float3(.80, .32, .26), .13), 106)
+    for (int i = 0; i < 2; i++) { float x = i == 0 ? -.38 : .38; ADD(box(q - float3(x, -.22, .36), float3(.075, .40, .020), .012), 104) ADD(box(q - float3(x, -.40, .39), float3(.11, .085, .016), .01), 13) ADD(box(q - float3(x, -.40, .40), float3(.050, .032, .016), .006), 104) }
+    ADD(max(hoop(q - float3(0, .34, 0), .30, .060), .30 - q.y), 104)
+    ADD(box(q - float3(0, -.62, .31), float3(.40, .14, .030), .03), 106)
+    ADD(bar_(q, float3(.52, .20, -.08), float3(.70, .76, -.08), .065, .065), 104) ADD(bar_(q, float3(.70, .76, -.08), float3(.75, .92, -.08), .065, .010), 18)
 """, ""),
     "steering": ("""
     float3 q = turny(turnx(p, -.22), .28);
-    ADD(hoop(q, .82, .135), 14)
+    ADD(hoop(q, .82, .135), 18)
     for (int i = 0; i < 3; i++) { float a = i == 0 ? 3.14159 : (i == 1 ? 1.5708 : -1.5708); ADD(bar_(q, float3(0, 0, -.06), float3(.76 * sin(a), .76 * cos(a), 0), .130, .085), 86) }
     ADD(cyl(float3(q.x, q.z - .02, q.y), .30, .090, .05), 14) ADD(hoop(q - float3(0, 0, .12), .17, .024), 86)
     ADD(box(q - float3(0, .83, .12), float3(.075, .12, .035), .02), 72)
@@ -166,7 +168,7 @@ THINGS = {
     ADD(box(q - float3(0, .18, 0), float3(.94, .66, .060), .02), 18) ADD(box(q - float3(0, .18, .055), float3(.82, .54, .016), .006), 14)
     ADD(box(q - float3(0, -.52, .11), float3(.94, .035, .11), .012), 18) ADD(box(q - float3(.40, -.46, .14), float3(.14, .030, .030), .014), 71) ADD(box(q - float3(.08, -.46, .14), float3(.11, .030, .030), .014), 104)
     for (int i = 0; i < 2; i++) { float x = i == 0 ? -.66 : .66; ADD(bar_(q, float3(x * .8, -.50, 0), float3(x, -1.00, .20), .050, .050), 11) }
-    ADD(bar_(q, float3(-.56, -.04, .075), float3(-.30, .42, .075), .022, .022), 71) ADD(bar_(q, float3(-.30, .42, .075), float3(-.04, -.04, .075), .022, .022), 71) ADD(bar_(q, float3(-.56, -.04, .075), float3(-.04, -.04, .075), .022, .022), 71)
-    ADD(hoop(q - float3(.42, .24, .075), .22, .022), 104)
+    { float3 c = q - float3(-.42, .36, .075); ADD(hoop(c, .12, .022), 104) for (int i = 0; i < 8; i++) { float a = .7854 * float(i); ADD(bar_(c, float3(.18 * sin(a), .18 * cos(a), 0), float3(.26 * sin(a), .26 * cos(a), 0), .020, .020), 104) } }
+    ADD(bar_(q, float3(-.02, -.20, .075), float3(-.02, .12, .075), .022, .022), 71) ADD(bar_(q, float3(.52, -.20, .075), float3(.52, .12, .075), .022, .022), 71) ADD(bar_(q, float3(-.10, .10, .075), float3(.25, .40, .075), .022, .022), 71) ADD(bar_(q, float3(.25, .40, .075), float3(.60, .10, .075), .022, .022), 71) ADD(bar_(q, float3(-.02, -.20, .075), float3(.52, -.20, .075), .022, .022), 71)
 """, ""),
 }
