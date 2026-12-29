@@ -2227,6 +2227,146 @@
    }
   },
   {
+   "id": "whale-town",
+   "name": "Whale Town",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A whale carries a small town on its back, scratched out of one dark sheet. At night a few windows are lit.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "whale",
+    "town",
+    "sea",
+    "scratch",
+    "rainbow",
+    "dark",
+    "handmade",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#35261F",
+    "#433027",
+    "#C9715D",
+    "#6EB067"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/whale-town/preview/thumb.webp",
+     "bytes": 9282,
+     "sha256": "8339642984e649bdded48aff0b81855c1aaff6149c0e06a6c16d1e17be4abfe7",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/whale-town/preview/tall.webp",
+     "bytes": 37306,
+     "sha256": "6f94a067345634c890052259f0af8b0222f93221c7bfc9be977d8d142c46603d",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/whale-town/preview/wide.webp",
+     "bytes": 19742,
+     "sha256": "55d22763cd8132b9f5ab96e2ee61e6f2147121eabdb7baefe81a4bba19ac4c04",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/whale-town/tall-1.webp",
+      "bytes": 132274,
+      "sha256": "17d4e6843359a02cca98c1805cefffcf2ce598c499e7231606780f65de74277b",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/whale-town/wide-1.webp",
+      "bytes": 109022,
+      "sha256": "5926d2c0a047c11f08d2c11a615cc4a96a95b427df8aeccdfcd36d209d802288",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/whale-town/front-tall-1.webp",
+      "bytes": 107352,
+      "sha256": "4cd03a95713e21be4dc99cb72e031f567e15a840e9488fe6cd3b6c12073a94f4",
+      "w": 1082,
+      "h": 1127
+     },
+     "frontWide": {
+      "path": "wallpapers/whale-town/front-wide-1.webp",
+      "bytes": 62986,
+      "sha256": "dfe7fdac496f963f40aa865bc31c91d82a9153cef868bc6588e5c593bbd5bc84",
+      "w": 2200,
+      "h": 667
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/whale-town/tall-3.webp",
+      "bytes": 118642,
+      "sha256": "0228d67eecb068b23558226fce260ca0bc359aface444c6e045bad4a0ba2773a",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/whale-town/wide-3.webp",
+      "bytes": 84732,
+      "sha256": "4a4329f53d4a5d5b23b4c83cce130cad84433435615c66136d16589e1276b12e",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/whale-town/front-tall-3.webp",
+      "bytes": 104370,
+      "sha256": "c2ae1627e5279a132d8c084d999cdba126100fc31892095b49a385b4c100182f",
+      "w": 1082,
+      "h": 1127
+     },
+     "frontWide": {
+      "path": "wallpapers/whale-town/front-wide-3.webp",
+      "bytes": 64112,
+      "sha256": "c5beae9bcc6c6febd2f37894bf39b6f7c18d3f6e0edcd6884d5b918fa98c0450",
+      "w": 2200,
+      "h": 667
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/whale-town/depth-tall.webp",
+     "bytes": 3226,
+     "sha256": "39208f425839e9853e1122b3960e540e70a4a68cd33a3fac67ce25ea73c052e5",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/whale-town/depth-wide.webp",
+     "bytes": 4106,
+     "sha256": "fc47d5255a04626da2a71cdf2eaafc68ac8ffe05f1e6679b6fbf908834fd738e",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2312
+    ],
+    "wide": [
+     0.5,
+     0.2264
+    ]
+   }
+  },
+  {
    "id": "wire-wings",
    "name": "Wire Wings",
    "kind": "scene",

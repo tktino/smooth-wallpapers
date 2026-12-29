@@ -41,7 +41,8 @@
     "the-way-over",
     "hive-hour",
     "drawbridge-down",
-    "one-leg-up"
+    "one-leg-up",
+    "whale-town"
    ]
   },
   {
@@ -80,7 +81,8 @@
     "eiderdown-hills",
     "hive-hour",
     "drawbridge-down",
-    "one-leg-up"
+    "one-leg-up",
+    "whale-town"
    ]
   },
   {
@@ -166,7 +168,8 @@
     "spilled-sweets",
     "wire-wings",
     "drawbridge-down",
-    "one-leg-up"
+    "one-leg-up",
+    "whale-town"
    ]
   },
   {
@@ -12618,6 +12621,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 23
+    }
+   }
+  },
+  {
+   "id": "whale-town",
+   "name": "Whale Town",
+   "kind": "scene",
+   "about": "Scratch the dark away. The color was there all along.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "whale-town",
+   "icons": "rainbow-scratch",
+   "shape": "Soft",
+   "font": "Nunito",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/whale-town/preview/day.webp",
+     "bytes": 90990,
+     "sha256": "e7a35d5a3e14b726dc41622567e0a52da6a46cb6341964b446266c2ca045938b",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/whale-town/preview/night.webp",
+     "bytes": 85604,
+     "sha256": "14f4496932f92c1906a360e4fb632ffbe3f9569b1008df32e07e71e7e6eabe32",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/whale-town/day/border.webp",
+     "bytes": 23968,
+     "sha256": "9fc9859b9172afa40a9640512ce8b8f1d68f749599d053b63504a4161b4c54f7",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/whale-town/day/dock.webp",
+     "bytes": 24558,
+     "sha256": "0939cd7f68f5f029296d00984d6141a83b06db2b5541d66349d489823ebe0baf",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/whale-town/day/plate-0.webp",
+     "bytes": 1426,
+     "sha256": "01919cdee0c1e8ff0443d395e545236d8f886b244f321af1ad2efd3862165570",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/whale-town/day/plate-1.webp",
+     "bytes": 1526,
+     "sha256": "e8cc33f2009975ed046fc72a7851fa896b8c0db99d9fd7bbd03948aa0fe715f0",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/whale-town/day/plate-2.webp",
+     "bytes": 1546,
+     "sha256": "a3c2016b35e738ee1201b588abbddfe045a751a6c720ada5ffc847f6a735a70a",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/whale-town/day/tile.webp",
+     "bytes": 44,
+     "sha256": "c7d8de4e0b11d4eb424e8a9148e8ae264c0bb2bf2b7bff3a35a8ebaf6fe2633f",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/whale-town/night/border.webp",
+     "bytes": 23130,
+     "sha256": "656a24a7bdd56b812f571f1fc8ac01ea69ac610b269be294dbd9bce9f57f354c",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/whale-town/night/dock.webp",
+     "bytes": 23872,
+     "sha256": "d7796c7672022b6259b3b5897dfbf701b20e13c692e06cbf0664f34c6225ad36",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/whale-town/night/plate-0.webp",
+     "bytes": 682,
+     "sha256": "78b43f5cb13df198a057744a0d25f1d65c7b392eff211ac21a993629ce267d27",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/whale-town/night/plate-1.webp",
+     "bytes": 588,
+     "sha256": "0f94df7fdfb50afd6448598ace646e428eb1ec74c716f49cb419499217d3196d",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/whale-town/night/plate-2.webp",
+     "bytes": 592,
+     "sha256": "0b92e9636d9d07dbd03e39d04a251afe928c96517ddbae60cb19ab23265930a4",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/whale-town/night/tile.webp",
+     "bytes": 44,
+     "sha256": "0ed4b37f7696c70d57ccab7d52aef412c51422993d763d266baf50d8645e3c2d",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 101976,
+   "day": {
+    "ink": "#241A16",
+    "panel": "#FBF1E2",
+    "accent": "#B4235E",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#241A16",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F6EEE4",
+    "panel": "#1C1A20",
+    "accent": "#FFC94A",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F6EEE4",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
     }
    }
   },

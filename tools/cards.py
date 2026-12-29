@@ -521,6 +521,16 @@ def twist(s, night, dock):
     s.lay("#FFFFFF", body * np.clip(high - .82, 0, 1) * 1.1 * k * (.6 + .4 * hair))
 
 
+def scratch(s, night, dock):
+    """Black wax over a rainbow, scratched open in short slanted strokes that end round."""
+    v = around(s, 6, 3.2); inside = soft(s.e * 3); w = 6.4; t = 2 * np.pi * v / 24; k = 1 if not night else .86
+    s.lay("#0C0A10", np.exp(-(np.maximum(s.e - w, 0) / 1.1) ** 1.4) * inside * .34)
+    body = inside * soft((w + .16 * np.sin(5 * t) + .14 * np.sin(11 * t + 1.3) - s.e) * 3); s.lay("#19151C", body)
+    mx, my = (np.minimum(q - 40, 0) + np.maximum(q - 64, 0) for q in (s.x, s.y)); h = np.arctan2(my, mx) / (2 * np.pi) * 6 % 6; ramp = np.stack([rgb(c) for c in ("#FF3D8B", "#FF7A2F", "#FFC91F", "#7ED32F", "#1FC9B4", "#8A5BFF")]); i = np.floor(h).astype(int) % 6; f = (h - np.floor(h))[..., None]; hue = np.clip((ramp[i] * (1 - f) + ramp[(i + 1) % 6] * f) * k, 0, 1)
+    q = (v + .55 * s.e) % 3 - 1.5; long = 2.15 + .30 * np.sin(4 * t + 1) + .22 * np.sin(8 * t); u = np.abs(s.e - w / 2) - long + .8
+    s.lay(hue, body * soft((.80 + .10 * np.sin(7 * t + 2 * s.e) - np.hypot(q, np.maximum(u, 0))) * 3.2))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -570,6 +580,7 @@ OF = {
     "red-rowboat": ("watercolor", wash, 0, 25, 24, "Lora", "Soft", "Red Rowboat", "The paint is still wet. So is the river.", ("#17343A", "#FBF6EA", "#B23A2C"), ("#F3EBD9", "#142440", "#F2B25E")),
     "ripple-pond": ("crochet", shells, 0, 25, 24, "Nunito", "Soft", "Ripple Pond", "Somebody made this pond on a rainy weekend.", ("#17363C", "#FBF4E4", "#B53A2A"), ("#F4EAD4", "#122A44", "#F0B24C")),
     "one-leg-up": ("fuzzy-wire", twist, 0, 24, 24, "Nunito", "Pebble", "One Leg Up", "Bend it, twist it, roll it up. The flamingo took all afternoon.", ("#331332", "#FCEDDD", "#B81F5C"), ("#F9E9DF", "#291731", "#FF8DB5")),
+    "whale-town": ("rainbow-scratch", scratch, 0, 24, 24, "Nunito", "Soft", "Whale Town", "Scratch the dark away. The color was there all along.", ("#241A16", "#FBF1E2", "#B4235E"), ("#F6EEE4", "#1C1A20", "#FFC94A")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

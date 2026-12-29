@@ -945,6 +945,11 @@ Boxy things in sixteen loud colors and not one more, 32 dots wide: a shade is a 
 Every dot had to earn its place.	Jeder Punkt musste sich seinen Platz verdienen.
 Beige Desktop	Beiger Schreibtisch
 Small pictures from a beige desktop, 32 dots wide: a dark line, soft gray and a few clear colors.	Kleine Bilder von einem beigen Schreibtisch, 32 Punkte breit: dunkle Linie, weiches Grau, wenige klare Farben.
+Rainbow Scratch	Regenbogenkratzer
+Scratched through black wax until the rainbow shows: an owl, a violin, a steam train, an old telephone.	Durch schwarzes Wachs gekratzt, bis der Regenbogen erscheint: eine Eule, eine Geige, eine Dampflok, ein altes Telefon.
+Whale Town	Walstadt
+A whale carries a small town on its back, scratched out of one dark sheet. At night a few windows are lit.	Ein Wal trägt eine kleine Stadt auf dem Rücken, aus einem dunklen Blatt gekratzt. Nachts leuchten ein paar Fenster.
+Scratch the dark away. The color was there all along.	Kratz das Dunkel weg. Die Farbe war die ganze Zeit da.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1896,6 +1901,11 @@ Boxy things in sixteen loud colors and not one more, 32 dots wide: a shade is a 
 Every dot had to earn its place.	Chaque point a dû mériter sa place.
 Beige Desktop	Bureau beige
 Small pictures from a beige desktop, 32 dots wide: a dark line, soft gray and a few clear colors.	Petites images d’un bureau beige, sur 32 points : un trait sombre, un gris doux et quelques couleurs franches.
+Rainbow Scratch	Arc-en-ciel gratté
+Scratched through black wax until the rainbow shows: an owl, a violin, a steam train, an old telephone.	Grattés dans la cire noire jusqu’à l’arc-en-ciel : un hibou, un violon, un train à vapeur, un vieux téléphone.
+Whale Town	La ville baleine
+A whale carries a small town on its back, scratched out of one dark sheet. At night a few windows are lit.	Une baleine porte une petite ville sur son dos, grattée dans une feuille sombre. La nuit, quelques fenêtres s’allument.
+Scratch the dark away. The color was there all along.	Gratte le noir. La couleur était là depuis le début.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2854,6 +2864,11 @@ Boxy things in sixteen loud colors and not one more, 32 dots wide: a shade is a 
 Every dot had to earn its place.	Cada punto tuvo que ganarse su sitio.
 Beige Desktop	Escritorio beige
 Small pictures from a beige desktop, 32 dots wide: a dark line, soft gray and a few clear colors.	Pequeñas imágenes de un escritorio beige, con 32 puntos de ancho: línea oscura, gris suave y pocos colores claros.
+Rainbow Scratch	Arcoíris rascado
+Scratched through black wax until the rainbow shows: an owl, a violin, a steam train, an old telephone.	Rascados en cera negra hasta que asoma el arcoíris: un búho, un violín, un tren de vapor, un teléfono antiguo.
+Whale Town	Ciudad ballena
+A whale carries a small town on its back, scratched out of one dark sheet. At night a few windows are lit.	Una ballena lleva un pueblo en el lomo, rascado en una hoja oscura. De noche se encienden algunas ventanas.
+Scratch the dark away. The color was there all along.	Rasca lo oscuro. El color siempre estuvo ahí.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3830,6 +3845,11 @@ Boxy things in sixteen loud colors and not one more, 32 dots wide: a shade is a 
 Every dot had to earn its place.	どのドットも、そこにいる理由があります。
 Beige Desktop	ベージュのデスクトップ
 Small pictures from a beige desktop, 32 dots wide: a dark line, soft gray and a few clear colors.	ベージュのデスクトップの小さな絵を横32ドットで。濃い線、やわらかな灰色、澄んだ色を少しだけ。
+Rainbow Scratch	虹のスクラッチ
+Scratched through black wax until the rainbow shows: an owl, a violin, a steam train, an old telephone.	黒いろうを引っかくと虹が顔を出します。ふくろう、バイオリン、蒸気機関車、昔の電話。
+Whale Town	くじらの町
+A whale carries a small town on its back, scratched out of one dark sheet. At night a few windows are lit.	一枚の黒い紙を引っかいて生まれた、背中に小さな町を乗せたくじら。夜にはいくつかの窓に明かりがともります。
+Scratch the dark away. The color was there all along.	黒を引っかいてみて。色はずっとそこにありました。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4806,3 +4826,8 @@ Boxy things in sixteen loud colors and not one more, 32 dots wide: a shade is a 
 Every dot had to earn its place.	점 하나하나가 제자리를 얻어 냈어요.
 Beige Desktop	베이지 데스크톱
 Small pictures from a beige desktop, 32 dots wide: a dark line, soft gray and a few clear colors.	베이지 데스크톱의 작은 그림들을 가로 32도트로. 진한 선, 부드러운 회색, 맑은 색 몇 가지.
+Rainbow Scratch	무지개 스크래치
+Scratched through black wax until the rainbow shows: an owl, a violin, a steam train, an old telephone.	검은 왁스를 긁으면 무지개가 나타나요. 부엉이, 바이올린, 증기 기관차, 옛날 전화기.
+Whale Town	고래 마을
+A whale carries a small town on its back, scratched out of one dark sheet. At night a few windows are lit.	어두운 종이 한 장을 긁어 그린, 등에 작은 마을을 태운 고래. 밤이면 창문 몇 개에 불이 켜져요.
+Scratch the dark away. The color was there all along.	어둠을 긁어 보세요. 색은 처음부터 거기 있었어요.
