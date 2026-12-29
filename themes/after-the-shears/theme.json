@@ -1,0 +1,70 @@
+{
+  "id": "after-the-shears",
+  "name": "After the Shears",
+  "kind": "scene",
+  "about": "The gardener went in for tea, and the hare kept still.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "after-the-shears",
+  "icons": "topiary",
+  "shape": "Leaf",
+  "font": "Lora",
+  "corner": 25,
+  "day": {
+    "ink": "#1E3420",
+    "panel": "#FAF6E6",
+    "accent": "#9E3F26",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#1E3420",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 75,
+      "inset": 22
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 22
+    }
+  },
+  "night": {
+    "ink": "#F1EBD4",
+    "panel": "#152238",
+    "accent": "#F2C25E",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F1EBD4",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 75,
+      "inset": 22
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 22
+    }
+  }
+}

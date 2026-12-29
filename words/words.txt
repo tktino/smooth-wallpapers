@@ -896,6 +896,11 @@ Small stuffed things in thick cotton yarn, worked round by round, one stitch aft
 Ripple Pond	Maschenteich
 A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry.	Eine Ente und zwei Küken auf einem gehäkelten Teich, und keine Masche hat es eilig.
 Somebody made this pond on a rainy weekend.	Diesen Teich hat jemand an einem Regenwochenende gemacht.
+Topiary	Formschnitt
+Things clipped from box, yew and privet, with roses and daisies wherever some color is wanted.	Dinge aus Buchs, Eibe und Liguster geschnitten, mit Rosen und Gänseblümchen, wo Farbe hingehört.
+After the Shears	Nach dem Schnitt
+A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night.	Ein geschnittener Hase und ein Zaunkönig auf einer alten Hecke, daneben die vergessene Schere. Nachts geht der Mond auf.
+The gardener went in for tea, and the hare kept still.	Der Gärtner ist zum Tee hineingegangen, und der Hase hat stillgehalten.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1798,6 +1803,11 @@ Small stuffed things in thick cotton yarn, worked round by round, one stitch aft
 Ripple Pond	L’étang au crochet
 A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry.	Une cane et deux canetons sur un étang au crochet, et pas une maille n’est pressée.
 Somebody made this pond on a rainy weekend.	Quelqu’un a fait cet étang un week-end de pluie.
+Topiary	Art topiaire
+Things clipped from box, yew and privet, with roses and daisies wherever some color is wanted.	Des objets taillés dans le buis, l’if et le troène, avec des roses et des pâquerettes là où il faut de la couleur.
+After the Shears	Après la taille
+A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night.	Un lièvre taillé et un troglodyte sur une vieille haie, et la cisaille oubliée là. La nuit, la lune se lève.
+The gardener went in for tea, and the hare kept still.	Le jardinier est rentré prendre le thé, et le lièvre n’a pas bougé.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2707,6 +2717,11 @@ Small stuffed things in thick cotton yarn, worked round by round, one stitch aft
 Ripple Pond	Estanque de ganchillo
 A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry.	Una pata y dos patitos en un estanque de ganchillo, y ni un solo punto tiene prisa.
 Somebody made this pond on a rainy weekend.	Alguien hizo este estanque un fin de semana de lluvia.
+Topiary	Topiaria
+Things clipped from box, yew and privet, with roses and daisies wherever some color is wanted.	Cosas recortadas en boj, tejo y aligustre, con rosas y margaritas donde hace falta color.
+After the Shears	Después de la poda
+A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night.	Una liebre recortada y un chochín sobre un seto viejo, y las tijeras olvidadas. De noche sale la luna.
+The gardener went in for tea, and the hare kept still.	El jardinero entró a tomar el té, y la liebre se quedó quieta.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3633,6 +3648,11 @@ Small stuffed things in thick cotton yarn, worked round by round, one stitch aft
 Ripple Pond	さざなみ編みの池
 A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry.	かぎ針で編んだ池に、アヒルの親子が三羽。急いでいる編み目はひとつもありません。
 Somebody made this pond on a rainy weekend.	だれかが、雨の週末に編んだ池。
+Topiary	トピアリー
+Things clipped from box, yew and privet, with roses and daisies wherever some color is wanted.	ツゲ、イチイ、イボタノキを刈り込んだもの。色がほしいところには、バラとヒナギク。
+After the Shears	刈り込みのあとで
+A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night.	古い生け垣の上に、刈り込まれた野ウサギとミソサザイ。はさみは置き忘れたまま。夜には月がのぼります。
+The gardener went in for tea, and the hare kept still.	庭師はお茶を飲みに中へ。野ウサギはじっとしていました。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4559,3 +4579,8 @@ Small stuffed things in thick cotton yarn, worked round by round, one stitch aft
 Ripple Pond	물결뜨기 연못
 A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry.	코바늘로 뜬 연못 위에 엄마 오리와 아기 오리 두 마리. 서두르는 코는 하나도 없어요.
 Somebody made this pond on a rainy weekend.	누군가 비 오는 주말에 만든 연못이에요.
+Topiary	토피어리
+Things clipped from box, yew and privet, with roses and daisies wherever some color is wanted.	회양목과 주목, 쥐똥나무를 다듬어 만든 물건들. 색이 필요한 곳에는 장미와 데이지.
+After the Shears	가지치기가 끝나고
+A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night.	오래된 산울타리 위에 다듬어 만든 산토끼와 굴뚝새, 그리고 두고 간 가위. 밤에는 달이 떠올라요.
+The gardener went in for tea, and the hare kept still.	정원사는 차를 마시러 들어갔고, 산토끼는 가만히 있었어요.
