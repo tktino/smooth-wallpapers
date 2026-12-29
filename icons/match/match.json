@@ -1,0 +1,95 @@
+{
+ "format": 1,
+ "sign": {
+  "size": 206,
+  "center": [
+   216,
+   201
+  ]
+ },
+ "sets": {
+  "felt": {
+   "finish": "stitched",
+   "face": {
+    "file": "felt-face.webp",
+    "bytes": 49602,
+    "sha256": "e842668ec21c441e8a15b8c35a56a6c05b51b94a0e37e3ac9642a5dbbb7a17a2"
+   },
+   "over": {
+    "file": "felt-over.webp",
+    "bytes": 2964,
+    "sha256": "367f3b21721c58964d5262604ad776c6f8e2b2f44f83f42e27e520bbd891e31b"
+   }
+  },
+  "iced-cookies": {
+   "finish": "icing",
+   "under": {
+    "file": "iced-cookies-under.webp",
+    "bytes": 61820,
+    "sha256": "6bb9c4da98b486e3dc89e1ae3d0bbbe4f2aaf9134a6167b6c68740cd80d09cd0"
+   },
+   "face": {
+    "file": "iced-cookies-face.webp",
+    "bytes": 11432,
+    "sha256": "58304086f027152d9a26a78b258b678dade71d207160e0848f9a9effa878dab9"
+   },
+   "over": {
+    "file": "iced-cookies-over.webp",
+    "bytes": 14652,
+    "sha256": "e5fd9ec6fa030baacbd978f088d92584936aa0264e596d17277e240b6e501fc6"
+   }
+  },
+  "inlaid-wood": {
+   "finish": "inlay",
+   "under": {
+    "file": "inlaid-wood-under.webp",
+    "bytes": 72518,
+    "sha256": "373e31085ba8876113ced4c997eb7e908353fc05bb6482ae6da4930cf750ed54"
+   },
+   "face": {
+    "file": "inlaid-wood-face.webp",
+    "bytes": 41470,
+    "sha256": "33383aa3c4fcf1df60331e3a53bd850d56e8a379281bd8bee0d3ca8838cd3404"
+   }
+  },
+  "crochet": {
+   "finish": "crochet",
+   "face": {
+    "file": "crochet-face.webp",
+    "bytes": 54244,
+    "sha256": "04c7dbc71e04d471bb38a74d1b5bc1078363e1cd4bb3e5ece2be1ccc878adc46"
+   }
+  },
+  "realistic": {
+   "finish": "enamel",
+   "under": {
+    "file": "realistic-under.webp",
+    "bytes": 36804,
+    "sha256": "6fe1061449b490652d5564366524bf86c30769731fabe7debf7122e4cdd1c689"
+   },
+   "face": {
+    "file": "realistic-face.webp",
+    "bytes": 21844,
+    "sha256": "10b90798b65dad6aa2c06d529ea75f759dae2ae8c46e3736a95a8e1013d2bde4"
+   },
+   "over": {
+    "file": "realistic-over.webp",
+    "bytes": 5402,
+    "sha256": "c4d683d0e1de9cea5c2ee57e61f72dc4e1da514a3ea2f18480bffc4c2b7c48d9"
+   }
+  },
+  "neon": {
+   "finish": "glow",
+   "under": {
+    "file": "neon-under.webp",
+    "bytes": 36850,
+    "sha256": "1d42d6656b59f12d25e9daf1c38047203514b2d6bb10580499346e751024cba6"
+   },
+   "face": {
+    "file": "neon-face.webp",
+    "bytes": 5454,
+    "sha256": "5d963a8357ed670ec703b88925b30d7a918afc97a33645e1395b09213f309e7c"
+   }
+  }
+ }
+}
