@@ -102,6 +102,7 @@ THINGS = {
     { float3 c = q - float3(0, .38, 0); ADD(egg(c, float3(.42, .56, .34)), 86) for (int i = 0; i < 5; i++) { float y = -.30 + .15 * float(i); ADD(ringy(c - float3(0, y, 0), .40 * sqrt(max(0.0, 1.0 - y * y / .31)), .024), 14) } }
     { float3 c = q - float3(0, .22, 0); ADD(max(both(abs(length(c.xy) - .56) - .055, abs(c.z) - .065, .03), c.y) * .9, 72) }
     ADD(bar_(q, float3(0, -.34, 0), float3(0, -.78, 0), .075, .075), 72) ADD(cyl(q - float3(0, -.86, 0), .46, .075, .04), 72)
+    for (int i = 0; i < 2; i++) { float u = i == 0 ? -1.0 : 1.0; ADD(bar_(q, float3(.36 * u, .21, 0), float3(.56 * u, .21, 0), .048, .048), 116) }
 """, ""),
     "goal": ("""
     float3 q = turny(turnx(p, .16), .30);
