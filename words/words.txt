@@ -999,6 +999,11 @@ Things sewn like a down jacket: light nylon, plump channels, fine gathers, now a
 Warm Inside	Drinnen ist es warm
 A small quilted tent alone on a wide field of snow. By night it is lit from within.	Ein kleines gestepptes Zelt allein auf einem weiten Schneefeld. Nachts leuchtet es von innen.
 Plump quilted nylon, and a lit tent in the snow.	Pralles Steppnylon und ein leuchtendes Zelt im Schnee.
+Palette Knife	Malmesser
+A few broad strokes of thick oil color, laid down with a knife. The light sits on the ridges.	Wenige breite Züge dicker Ölfarbe, mit dem Messer aufgetragen. Das Licht sitzt auf den Graten.
+Light Left On	Noch Licht
+A wide field and one small house. The sun goes down, and somebody has left a light on.	Ein weites Feld und ein kleines Haus. Die Sonne geht unter, und jemand hat das Licht angelassen.
+Thick paint, long furrows and one window that waits for you.	Dicke Farbe, lange Furchen und ein Fenster, das auf dich wartet.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -2004,6 +2009,11 @@ Things sewn like a down jacket: light nylon, plump channels, fine gathers, now a
 Warm Inside	Bien au chaud
 A small quilted tent alone on a wide field of snow. By night it is lit from within.	Une petite tente matelassée, seule dans une vaste étendue de neige. La nuit, elle s’éclaire de l’intérieur.
 Plump quilted nylon, and a lit tent in the snow.	Du nylon matelassé bien gonflé et une tente éclairée dans la neige.
+Palette Knife	Couteau à peindre
+A few broad strokes of thick oil color, laid down with a knife. The light sits on the ridges.	Quelques larges touches d'huile épaisse, posées au couteau. La lumière s'accroche aux crêtes.
+Light Left On	Une lumière allumée
+A wide field and one small house. The sun goes down, and somebody has left a light on.	Un vaste champ et une petite maison. Le soleil se couche, et quelqu'un a laissé une lumière allumée.
+Thick paint, long furrows and one window that waits for you.	De la peinture épaisse, de longs sillons et une fenêtre qui vous attend.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3017,6 +3027,11 @@ Things sewn like a down jacket: light nylon, plump channels, fine gathers, now a
 Warm Inside	Calor de refugio
 A small quilted tent alone on a wide field of snow. By night it is lit from within.	Una pequeña tienda acolchada, sola en un amplio campo de nieve. De noche se ilumina desde dentro.
 Plump quilted nylon, and a lit tent in the snow.	Nailon acolchado y mullido, y una tienda iluminada en la nieve.
+Palette Knife	Espátula de pintor
+A few broad strokes of thick oil color, laid down with a knife. The light sits on the ridges.	Pocos trazos anchos de óleo espeso, puestos con espátula. La luz se posa en los relieves.
+Light Left On	Una luz encendida
+A wide field and one small house. The sun goes down, and somebody has left a light on.	Un campo amplio y una casita. El sol se pone y alguien ha dejado una luz encendida.
+Thick paint, long furrows and one window that waits for you.	Pintura espesa, surcos largos y una ventana que te espera.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4048,6 +4063,11 @@ Things sewn like a down jacket: light nylon, plump channels, fine gathers, now a
 Warm Inside	なかはあたたかい
 A small quilted tent alone on a wide field of snow. By night it is lit from within.	広い雪原にぽつんと立つ、キルティングの小さなテント。夜は内側から明かりがともります。
 Plump quilted nylon, and a lit tent in the snow.	ふっくらキルティングのナイロンと、雪のなかの明かりのともるテント。
+Palette Knife	ペインティングナイフ
+A few broad strokes of thick oil color, laid down with a knife. The light sits on the ridges.	厚い油絵の具を、ナイフで大きく数回。盛り上がったところに光がとまります。
+Light Left On	ともしたままの灯り
+A wide field and one small house. The sun goes down, and somebody has left a light on.	広い畑に、小さな家がひとつ。日が沈み、誰かが灯りをつけたままにしています。
+Thick paint, long furrows and one window that waits for you.	厚い絵の具、長い畝、そして帰りを待つ窓ひとつ。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5079,3 +5099,8 @@ Things sewn like a down jacket: light nylon, plump channels, fine gathers, now a
 Warm Inside	안은 따뜻해
 A small quilted tent alone on a wide field of snow. By night it is lit from within.	넓은 눈밭에 홀로 선 작은 누빔 텐트. 밤이면 안에서 불빛이 새어 나옵니다.
 Plump quilted nylon, and a lit tent in the snow.	통통하게 누빈 나일론, 그리고 눈 속에 불 켜진 텐트.
+Palette Knife	페인팅 나이프
+A few broad strokes of thick oil color, laid down with a knife. The light sits on the ridges.	두꺼운 유화 물감을 나이프로 넓게 몇 번 발랐어요. 도드라진 자리에 빛이 머물러요.
+Light Left On	켜 둔 불빛
+A wide field and one small house. The sun goes down, and somebody has left a light on.	넓은 들판에 작은 집 한 채. 해가 지고, 누군가 불을 켜 두었어요.
+Thick paint, long furrows and one window that waits for you.	두꺼운 물감, 긴 이랑, 그리고 당신을 기다리는 창 하나.

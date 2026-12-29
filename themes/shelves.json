@@ -49,7 +49,8 @@
    "clear-desk",
    "long-way-round",
    "past-bedtime",
-   "warm-inside"
+   "warm-inside",
+   "light-left-on"
   ]
  },
  {
@@ -97,7 +98,8 @@
    "into-the-wind",
    "long-way-round",
    "past-bedtime",
-   "warm-inside"
+   "warm-inside",
+   "light-left-on"
   ]
  },
  {
@@ -197,7 +199,8 @@
    "clear-desk",
    "long-way-round",
    "past-bedtime",
-   "warm-inside"
+   "warm-inside",
+   "light-left-on"
   ]
  },
  {

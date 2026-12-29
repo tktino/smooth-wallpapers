@@ -629,6 +629,19 @@ def quilted(s, night, dock):
     s.lay("#140A20", inside * np.exp(-((s.e - cut) / .34) ** 2) * (.55 + .35 * soft(np.sin(v * 2 * np.pi / 1.5) * 2)))
 
 
+def impasto(s, night, dock):
+    """One long stroke of ocher laid over a red one: fine lines the knife drew along the edge, white half mixed in, a soft raised ridge where it ran out."""
+    v = around(s, 24, 3.2) * 2 * np.pi / 24; lit = s.up + s.left; k = 1 if not night else .78; inside = soft(s.e * 3)
+    red = 8.2 + .22 * np.sin(v + .6) + .08 * np.sin(2 * v + 2.1); top = 5.7 + .24 * np.sin(v + 2.4) + .07 * np.sin(3 * v + .4)
+    s.lay("#1A0C10", np.exp(-(np.maximum(s.e - red, 0) / 1.3) ** 1.4) * inside * .32)
+    for edge, low, mid, high in ((red, "#7E1E14", "#D2412A", "#F39A6A"), (top, "#B26A12", "#EDAF34", "#FFF0C4")):
+        body = inside * soft((edge - s.e) * 2.5); drift = s.e + .10 * np.sin(v + .9)
+        hair = .5 + .22 * np.sin(drift * 4.1) + .16 * np.sin(drift * 7.3 + 1.2) + .16 * np.sin(drift * 2.2 + .5 * np.sin(v)); ridge = np.exp(-((edge - s.e - .85) / .55) ** 2)
+        r = np.clip(.18 + .55 * hair + .13 * lit + ridge * (.42 - .16 * lit) - .30 * np.exp(-((edge - s.e - .05) / .4) ** 2), 0, 1)[..., None]
+        low, mid, high = rgb(low), rgb(mid), rgb(high); c = np.where(r < .5, low + (mid - low) * (r / .5), mid + (high - mid) * ((r - .5) / .5) ** 1.3)
+        s.lay("#3A0E0A", inside * np.exp(-(np.maximum(s.e - edge, 0) / .8) ** 1.4) * soft((red - s.e) * 3) * .45); s.lay(np.clip(c * k, 0, 1), body)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 def window(s, night, dock):
     """A plain gray window: light above and left, black below and right, a navy bar at the top, and a sunken white list. The dock is the same gray plate without the bar and the list."""
@@ -708,6 +721,7 @@ OF = {
     "long-way-round": ("blown-glass", glassrod, 0, 24, 24, "Lora", "Soft", "Long Way Round", "Clear glass, deep color and the last light on wet sand.", ("#1C2A2C", "#F6F1E8", "#0E6F62"), ("#EAF3F0", "#10243A", "#7FD9C2")),
     "past-bedtime": ("dial-up-tunes", window, 6, 4, 21, "Inter", "Square", "Past Bedtime", "The house is asleep, and one song is still on its way.", ("#000000", "#FFFFFF", "#000080"), ("#F4F4F0", "#14141C", "#FFD800")),
     "warm-inside": ("puffer", quilted, 0, 24, 24, "Nunito", "Soft", "Warm Inside", "Plump quilted nylon, and a lit tent in the snow.", ("#1D2740", "#F8F0E3", "#C2470C"), ("#F6ECDD", "#16213F", "#FFA25C")),
+    "light-left-on": ("palette-knife", impasto, 0, 24, 24, "Lora", "Soft", "Light Left On", "Thick paint, long furrows and one window that waits for you.", ("#2A1D22", "#FBF1DD", "#B23A1C"), ("#F6ECDD", "#1A1D42", "#F5B84A")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

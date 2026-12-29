@@ -1486,6 +1486,148 @@
    }
   },
   {
+   "id": "light-left-on",
+   "name": "Light Left On",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A wide field and one small house. The sun goes down, and somebody has left a light on.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "field",
+    "house",
+    "oil paint",
+    "sky",
+    "furrows",
+    "yellow",
+    "blue",
+    "red",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#58352C",
+    "#30557F",
+    "#B16F2B",
+    "#DEBF7F"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/light-left-on/preview/thumb.webp",
+     "bytes": 9186,
+     "sha256": "8749e0bceaf3213be614b31f40f0b6cf3e7c6d39a8547c849319fe6b75251247",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/light-left-on/preview/tall.webp",
+     "bytes": 38406,
+     "sha256": "db75a5e31a3106adb8b9081f757d433e329810828db48185261dafb886fbe5fd",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/light-left-on/preview/wide.webp",
+     "bytes": 35248,
+     "sha256": "30e7ec200bfbe566b973d8fe24eeb2b9a50ac0eb14106c69887c8bf14a25e6f1",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/light-left-on/tall-1.webp",
+      "bytes": 208418,
+      "sha256": "9d1665bf62abb481c2fac19f4ce75b7f1ff7579afbf12700e777c634b62beb9b",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/light-left-on/wide-1.webp",
+      "bytes": 256248,
+      "sha256": "b7e2ded4288cbdba2d909585549ccc8c213879c08a97e44e7b11ebb694153316",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/light-left-on/front-tall-1.webp",
+      "bytes": 2352,
+      "sha256": "6d97a56e5d134860d971e4e2402427a8dad77215d627de79a2b01c7353adcd03",
+      "w": 1082,
+      "h": 1129
+     },
+     "frontWide": {
+      "path": "wallpapers/light-left-on/front-wide-1.webp",
+      "bytes": 2866,
+      "sha256": "5b2f8da5e78a503f60d079a3171ef001c3bb64867554da0529d2ffa55fedb30f",
+      "w": 2200,
+      "h": 679
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/light-left-on/tall-3.webp",
+      "bytes": 149700,
+      "sha256": "76848e55ef23ab10ffe43ef225f9792debb206fd92f69969efd0aefc606e95cd",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/light-left-on/wide-3.webp",
+      "bytes": 181168,
+      "sha256": "12e388e896376f55fb1713680648f38ec760490c714c9de9a31ce0c0610cf886",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/light-left-on/front-tall-3.webp",
+      "bytes": 2352,
+      "sha256": "6d97a56e5d134860d971e4e2402427a8dad77215d627de79a2b01c7353adcd03",
+      "w": 1082,
+      "h": 1129
+     },
+     "frontWide": {
+      "path": "wallpapers/light-left-on/front-wide-3.webp",
+      "bytes": 2866,
+      "sha256": "5b2f8da5e78a503f60d079a3171ef001c3bb64867554da0529d2ffa55fedb30f",
+      "w": 2200,
+      "h": 679
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/light-left-on/depth-tall.webp",
+     "bytes": 608,
+     "sha256": "be1704f12e5589d7c3f00331bc0842aae47ea15b0dfd61b161b550656dafb86c",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/light-left-on/depth-wide.webp",
+     "bytes": 760,
+     "sha256": "eb5482a96a94e6c500b2a41af8b5dfff59979192b7226f9b636184b1887aa043",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.232
+    ],
+    "wide": [
+     0.5,
+     0.235
+    ]
+   }
+  },
+  {
    "id": "long-shadow",
    "name": "Long Shadow",
    "kind": "scene",

@@ -52,7 +52,8 @@
     "clear-desk",
     "long-way-round",
     "past-bedtime",
-    "warm-inside"
+    "warm-inside",
+    "light-left-on"
    ]
   },
   {
@@ -100,7 +101,8 @@
     "into-the-wind",
     "long-way-round",
     "past-bedtime",
-    "warm-inside"
+    "warm-inside",
+    "light-left-on"
    ]
   },
   {
@@ -200,7 +202,8 @@
     "clear-desk",
     "long-way-round",
     "past-bedtime",
-    "warm-inside"
+    "warm-inside",
+    "light-left-on"
    ]
   },
   {
@@ -9338,6 +9341,180 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 78,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   }
+  },
+  {
+   "id": "light-left-on",
+   "name": "Light Left On",
+   "kind": "scene",
+   "about": "Thick paint, long furrows and one window that waits for you.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "light-left-on",
+   "icons": "palette-knife",
+   "shape": "Soft",
+   "font": "Lora",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/light-left-on/preview/day.webp",
+     "bytes": 78712,
+     "sha256": "d588f22c12021ab970dfe3063631f2e15be78ac4c79965fb638c922582fcde7f",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/light-left-on/preview/night.webp",
+     "bytes": 68272,
+     "sha256": "e2ec022e87c1e51511990b03ba54f826746d61fb2c29b6a82e73f43c7b53b22f",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/light-left-on/day/border.webp",
+     "bytes": 26450,
+     "sha256": "f07c715e7eb2568c74239cbe5fcaa6fe0c16e8f56f716b5ab43bb0c703bc9576",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/light-left-on/day/dock.webp",
+     "bytes": 33672,
+     "sha256": "9f3640f932122473cc5230b4276fd1f9f98faf229ebab8b639abee6faceb3295",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/light-left-on/day/plate-0.webp",
+     "bytes": 1318,
+     "sha256": "e94c1b044f0eb9872daf5ade15d0435a563fbc248ca3fe2ffc85e8166ce3ca4c",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/light-left-on/day/plate-1.webp",
+     "bytes": 1570,
+     "sha256": "d8eac9ad50bff9101a3f5ba3f72b1efb1c3790d40f2eb877f3394740d0009a6d",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/light-left-on/day/plate-2.webp",
+     "bytes": 1480,
+     "sha256": "150c43715d5dbbca7a5a27851962705c0c311d3cafca20c70f42b899c4192df1",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/light-left-on/day/tile.webp",
+     "bytes": 44,
+     "sha256": "b6deb90d7b5c82d257a3b6f182a572c1e0a96bb67090ac49fc81c42a86ef561e",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/light-left-on/night/border.webp",
+     "bytes": 24128,
+     "sha256": "024796e6b06e023f4b602129f267321980cb982dc78cc030ed465edd9b1ae157",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/light-left-on/night/dock.webp",
+     "bytes": 31090,
+     "sha256": "5133fb80a4700659f3a4f6c1a3a8772d155d3f2f1fd4fee0f5b2974a5a2424fc",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/light-left-on/night/plate-0.webp",
+     "bytes": 884,
+     "sha256": "18d8a2c4a7a40c7863788afabae13d072bef2a40b9c17f0789b13052cabbce58",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/light-left-on/night/plate-1.webp",
+     "bytes": 798,
+     "sha256": "6101f21ef014f669eb828af142c6105264fbb80a8368b0990751eef470948b6b",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/light-left-on/night/plate-2.webp",
+     "bytes": 740,
+     "sha256": "48cd08074b59bafcb8ede04d875d8c3e54a544287093df6f9d7fd8edbd3825e7",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/light-left-on/night/tile.webp",
+     "bytes": 44,
+     "sha256": "c93507b85f3a0a621370e9bd34a9ec17253052322ebda18b5d6f0be14be247b3",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 122218,
+   "day": {
+    "ink": "#2A1D22",
+    "panel": "#FBF1DD",
+    "accent": "#B23A1C",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#2A1D22",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F6ECDD",
+    "panel": "#1A1D42",
+    "accent": "#F5B84A",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F6ECDD",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
      "inset": 24
     },
     "dock": {
