@@ -246,8 +246,11 @@ def security(s):
 
 
 def assistant(s):
-    s.part(soften("M30 84L88 84L100 111L18 111Z", 2), DARK, 10, foot=4.5); s.chip([(82, 116), (84, 106), (91, 102), (93, 94), (104, 92), (106, 116)]); s.ware(disc(59, 49, 45), PLUM); s.seam("M92 12L86 26L96 38L92 54L98 66L88 86")
-    p = [polar((57, 51), 4 + 23 * i / 40, 20 + 520 * i / 40) for i in range(41)]; s.part(bar(p, 6.5), MILK, 7, uneven=.1)
+    s.part(bar([(59, 26), (59, 12)], 6), DARK, 9); s.part(disc(59, 10, 8), KAKI, 12, uneven=.1)
+    for x in (2, 102): s.part(rr(x, 54, x + 14, 82, 6), DARK, 9)
+    s.ware(soften(rr(10, 24, 108, 112, 24), 1), PLUM, 14, foot=4.5); s.seam("M82 22L86 32L97 38L99 48L110 54"); s.part(rr(22, 44, 96, 84, 17), MILK, 6, cast=.5)
+    for x in (43, 75): s.part(disc(x, 63, 7.5), INK, 8, uneven=.1, cast=.3)
+    s.part(bar([(47, 94), (53, 98), (59, 99.3), (65, 98), (71, 94)], 5), MILK, 6, uneven=.1, cast=.35)
 
 
 def search(s):
@@ -306,10 +309,8 @@ def tasks(s):
 
 
 def meetings(s):
-    for m in (-1, 1):
-        f = lambda *l: [(59 + m * x, y) for x, y in l]
-        s.part(bar(f((26, 78), (24, 107)), 8), CELADON, 9); s.part(bar(f((47, 78), (51, 107)), 8), CELADON, 9); s.part(bar(f((51, 30), (48, 76), (26, 76)), 9.5), CELADON, 10, gloss=.7); s.seam("M2 48L10 54L18 50") if m < 0 else None
-    s.bare(rr(42, 104, 76, 112, 3), 5); s.part(rr(53, 58, 65, 106, 3), DARK, 14); s.ware(soften(rr(20, 48, 98, 62, 5), .8), DARK, 9); s.seam("M66 46L62 54L68 60L64 66")
+    s.ware(soften("M18 6L100 6C109 6 114 11 114 20L114 78C114 87 109 92 100 92L58 92L34 113L36 92L18 92C9 92 4 87 4 78L4 20C4 11 9 6 18 6Z", 1.2), CELADON, 9); s.seam("M88 4L92 16L104 22L106 32L116 38")
+    for x, g in ((37, KAKI), (79, INK)): s.part(f"M{x - 19} 81C{x - 19} 62 {x - 11} 54 {x} 54C{x + 11} 54 {x + 19} 62 {x + 19} 81Z", g, 9, cast=.5); s.part(disc(x, 37, 12.5), g, 12, uneven=.2, cast=.5)
 
 
 THINGS = {n: f for n, f in list(globals().items()) if n in ORDER and callable(f)}
