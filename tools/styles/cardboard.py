@@ -3,9 +3,12 @@ from corrugated import *
 
 
 def phone():
-    b = Board(); t = lambda p: turned(path(p), -42, (54, 56)); b.string("M26 88C12 96 16 106 30 104C46 101 50 108 64 104C78 100 84 106 96 100", 2.2, "#F4E6C6")
-    b.slab(t("M2 50C10 28 98 28 106 50L106 58C106 62 103 64 99 64L82 64C78 64 76 62 76 58L75 54C62 49 46 49 33 54L32 58C32 62 30 64 26 64L9 64C5 64 2 62 2 58Z"), RED, ply=2, th=6, ang=-50)
-    for x in (17, 91): c = t([(x, 62)])[0]; b.slab(disc(*c, 16.5), NAVY, th=6, lift=3); [b.punch(*polar(c, 7.6, k * 60), 1.9) for k in range(6)]; b.punch(*c, 1.9)
+    """The receiver from the side: both cups point the same way as the hollow of the handle, so their faces show as narrow ovals."""
+    a = -50; b = Board(1, 11, .90); t = lambda p: turned(path(p), a, (54, 56)); b.string("M36 92C44 108 56 96 66 101C77 106 86 96 102 102", 2.4, "#F4E6C6")
+    for x in (18, 90):
+        A, B = t([(x, 50), (x, 69)]); b.roll(A, B, 14, 18, NAVY, flat=.36, cap=NAVY); ax = (B - A) / np.hypot(*(B - A)); n = np.array([-ax[1], ax[0]]); oval = lambda u, v, r: np.array([B + n * (u + r * math.cos(q)) + ax * .36 * (v + r * math.sin(q)) for q in np.radians(range(0, 360, 20))])
+        for u, v in [(0, 0)] + [(9.6 * math.cos(q), 9.6 * math.sin(q)) for q in np.radians(range(0, 360, 60))]: b.wall(oval(u, v, 2.5))
+    b.slab(t("M0 48C4 28 24 21 54 21C84 21 104 28 108 48L108 54C108 58 105 60 101 60L80 60C76 60 74 58 73 54L71 48C62 41 46 41 37 48L35 54C34 58 32 60 28 60L7 60C3 60 0 58 0 54Z"), RED, ply=2, th=6, ang=-60)
     return b
 
 

@@ -9220,13 +9220,13 @@
    "preview": {
     "day": {
      "path": "icons/building-blocks/preview/day.webp",
-     "bytes": 20752,
-     "sha256": "465175628b822dede2476a3c20dbdd00c50b06764403544bdb87b70a5f8c01d5"
+     "bytes": 23436,
+     "sha256": "e7f9f47867e7788331ee14abdc90b4f647eaef39d70ef33b422bc303451c400f"
     },
     "night": {
      "path": "icons/building-blocks/preview/night.webp",
-     "bytes": 21186,
-     "sha256": "bb50de5b59921d010a00ae1c091e981a60ba3c570de4acebb02ab45ef0be7326"
+     "bytes": 23018,
+     "sha256": "3df9817a2871b03def3ca64ca6deb28ecf6d60f23a65cbc2f75db14bff5c261f"
     }
    },
    "files": {
@@ -9701,13 +9701,13 @@
    "preview": {
     "day": {
      "path": "icons/on-foot/preview/day.webp",
-     "bytes": 37902,
-     "sha256": "fba772d26c3512a45410e70b901b398df590b857f9a5ecf70c50e2bbf8166398"
+     "bytes": 46142,
+     "sha256": "ee2b49e86838dbcd892a7f7e962dd594766aa6648ea8b1e71708ecafd315f4ad"
     },
     "night": {
      "path": "icons/on-foot/preview/night.webp",
-     "bytes": 39916,
-     "sha256": "25261dd620c4782ca7ce47abe0492aca76b027b39dccdbdd2823a782b41ffb96"
+     "bytes": 46018,
+     "sha256": "780e48ca7ec1508fee258eac1eeea4eef208b68a4b32bb044ee5a918eb9ce28d"
     }
    },
    "files": {
@@ -42013,13 +42013,13 @@
    "preview": {
     "day": {
      "path": "icons/cardboard/preview/day.webp",
-     "bytes": 47004,
-     "sha256": "634299327c3a766f838ec9ed871f01c0d05a475bd7991b326d931bf528fa83ce"
+     "bytes": 46416,
+     "sha256": "0ba6f46017ad30187ec21c3073db9c56b867de106ffb883a6445954e3c4a51f6"
     },
     "night": {
      "path": "icons/cardboard/preview/night.webp",
-     "bytes": 47424,
-     "sha256": "7c62ac3a09db866c84d50d45cfb56e5bddc7a811756d5c4a6fb7d656eb59783f"
+     "bytes": 47054,
+     "sha256": "5e7a6f1e58c961590dfd9e13c51984d48e5d3e84baf40f4b625cf2d724b2fbe3"
     }
    },
    "files": {
@@ -42200,8 +42200,8 @@
     },
     "phone.webp": {
      "path": "icons/cardboard/phone.webp",
-     "bytes": 28154,
-     "sha256": "8c01b661ae11e00719ebb4e84040bb1c3552f0972208a252c56fa160e8686b86"
+     "bytes": 23246,
+     "sha256": "c1a34959bc49a2c64f13b9900528a5ca761b8a7641c681fd75177830e67555c2"
     },
     "photos.webp": {
      "path": "icons/cardboard/photos.webp",
@@ -42329,7 +42329,7 @@
      "sha256": "eb3bbacefd9f48ed6d58423f747a4205940e1ca5dedbc1072bf09b5968654121"
     }
    },
-   "bytes": 1817908,
+   "bytes": 1813000,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",

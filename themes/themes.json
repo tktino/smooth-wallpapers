@@ -6719,15 +6719,15 @@
    "preview": {
     "day": {
      "path": "themes/drawbridge-down/preview/day.webp",
-     "bytes": 84176,
-     "sha256": "db99ed4206b2ad5c4d59bf637cef022f1a895006d9f922f895343ef2e5841f58",
+     "bytes": 84646,
+     "sha256": "5165e0dc4b1d8cb102b85f9e241ace361136abdfa4a9e224c64d8f9021b8dc9b",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/drawbridge-down/preview/night.webp",
-     "bytes": 74426,
-     "sha256": "bb2533de74506d94af19dc8c5872480b8832c441bd9e84410898f3257b6654c2",
+     "bytes": 73024,
+     "sha256": "a97d2341275936d093bf13a1dce6d0273b4db4eb968715cb76da907568db5a14",
      "w": 540,
      "h": 1170
     }
