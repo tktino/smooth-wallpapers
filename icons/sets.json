@@ -2534,6 +2534,38 @@
    "night": {
     "drawn": "all"
    }
+  },
+  {
+   "id": "sixteen-colors",
+   "name": "Sixteen Colors",
+   "about": "Boxy things in sixteen loud colors and not one more, 32 dots wide: a shade is a checkerboard of two.",
+   "tags": [
+    "pixel",
+    "retro",
+    "desktop",
+    "loud",
+    "colorful"
+   ],
+   "colors": [
+    "#C0C0C0",
+    "#808080",
+    "#008080",
+    "#000080",
+    "#FFFF00",
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "dots": 36,
+   "needs": 2,
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
   }
  ]
 }

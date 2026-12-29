@@ -25,7 +25,8 @@ NEAR, PART = 20, 5             # a color is as good as the ground if it is close
 FROM_BEFORE = {"toy-shelf", "glass-shelf", "sticker", "gradient", "pixel", "flat", "linocut", "folded"}     # looked at and passed by eye before there was this rule: said with --numbers, not refused
 # Rendered things of steel, paper and stone; all 61 looked at on light, gray and dark on December 29, 2026. The sum is over their pictures: when one changes, the rule refuses again until somebody has looked at the set once more.
 BY_EYE = {"realistic": "578756ff919d6d4f20f3a463f85d2dc293ff45e899a965a94b2293ce72c16714",
-          "beige-desktop": "f51dc63bfefe60ef3a71ddc1de4006777c8c5fcb21975b3878b430386f961c27"}     # one dot of dark line has gaps at its corners, so a pale part counts as run out; all 61 looked at on light, gray and dark on December 29, 2026
+          "beige-desktop": "f51dc63bfefe60ef3a71ddc1de4006777c8c5fcb21975b3878b430386f961c27",     # one dot of dark line has gaps at its corners, so a pale part counts as run out; all 61 looked at on light, gray and dark on December 29, 2026
+          "sixteen-colors": "be75572dc15368c061cfb8996e635da03b51713395f9c111347e0d97bd70dc4d"}     # as Beige Desktop: the line has gaps at its corners; all 61 looked at on light, gray and dark on December 29, 2026
 SOFT_MIDDLE = 2.0               # a soft edge cannot reach 3 to 1 on middle gray, where even black has only 4.5: 2 to 1 there
 LEVELS = 60                     # a soft shadow with fewer steps of transparency turns into rings
 NIGHT, WHITE = (7, 12, 30), (255, 255, 255)
@@ -272,7 +273,7 @@ SHEETS = {"drawn": ["drawn", "drawn-night", "drawn-color", "drawn-gold"], **{x: 
     "line-and-one-blue", "color-cards", "lit-tiles", "adventure-bag", "colored-shadow", "night-tiles", "pastel-corner", "blocks-and-thread", "one-ribbon", "chubby", "gray-and-black", "small-planets", "one-dot-of-black", "little-movers", "street-party", "line-with-a-lamp", "broken-line", "folder-for-each",
     "little-stones", "sewn-on", "blue-brushwork", "loud-dots", "washed-ashore", "leather-and-brass",
     "rolled-paper", "iced-cookies", "mid-century", "snowed-in", "burin-and-ink", "five-chalks",
-    "foil-balloons", "pressed-flowers", "cogs-and-springs", "inlaid-wood", "poured-sweets", "tin-toys", "felt", "modeling-clay", "folded-paper", "realistic", "crochet", "beige-desktop")}}
+    "foil-balloons", "pressed-flowers", "cogs-and-springs", "inlaid-wood", "poured-sweets", "tin-toys", "felt", "modeling-clay", "folded-paper", "realistic", "crochet", "beige-desktop", "sixteen-colors")}}
 
 
 def pictures(sets, d, again):
