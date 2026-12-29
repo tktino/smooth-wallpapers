@@ -109,9 +109,9 @@ THINGS = {
     "pinwheel": ("""
     float3 q = turny(turnx(p, .06), .20);
     ADD(bar_(q, float3(0, .22, -.08), float3(.06, -1.00, -.08), .045, .045), 18)
-    for (int i = 0; i < 4; i++) { float a = 1.5708 * float(i) + .35; float3 c = turnz(q - float3(0, .22, 0), a); int k = i == 0 ? 72 : (i == 1 ? 104 : (i == 2 ? 105 : 108));
-      ADD(max(max(bar_(c, float3(0, 0, 0), float3(0, .50, 0), .02, .40), abs(c.z) - .024), -c.x) * .9, k)
-      ADD(max(max(bar_(c, float3(0, .02, .032), float3(0, .34, .032), .01, .17), abs(c.z - .032) - .012), -c.x) * .9, 10) }
+    for (int i = 0; i < 6; i++) { float a = 1.0472 * float(i) + .35; float3 c = turnz(q - float3(0, .22, 0), a); int k = i % 2 == 0 ? 109 : 79;
+      ADD(max(max(bar_(c, float3(0, 0, 0), float3(0, .56, 0), .015, .26), abs(c.z) - .024), -c.x) * .9, k)
+      ADD(max(max(bar_(c, float3(0, .02, .032), float3(0, .36, .032), .01, .11), abs(c.z - .032) - .012), -c.x) * .9, 10) }
     ADD(length(q - float3(0, .22, .09)) - .105, 13)
 """, ""),
     "goldbars": ("""
