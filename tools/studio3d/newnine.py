@@ -15,7 +15,6 @@ THINGS = {
     "coinpurse": ("""
     float3 q = turny(turnx(p, .16), .26);
     ADD(egg(q - float3(0, -.30, 0), float3(.82, .58, .40)), 107)
-    for (int i = 0; i < 5; i++) { float u = -.48 + .24 * float(i); ADD(bar_(q, float3(u * .55, .14, .24), float3(u * 1.15, -.20, .38), .014, .022), 19) }
     ADD(bar_(q, float3(-.62, .22, 0), float3(.62, .22, 0), .065, .065), 13)
     for (int i = 0; i < 2; i++) { float x = i == 0 ? -.09 : .09; ADD(length(q - float3(x, .38, 0)) - .105, 13) }
     for (int i = 0; i < 3; i++) { float3 c = q - float3(-.36 + .34 * float(i), .36 + .12 * float(i == 1), -.12); ADD(cyl(float3(c.x, c.z, c.y), .20, .040, .015), 13) }
