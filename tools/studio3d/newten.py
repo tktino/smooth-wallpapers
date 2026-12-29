@@ -14,7 +14,7 @@ static Look metal_(uint c, float r, float g) { Look m = steel(lin(c), r); m.glow
 static float3 picture_(int which, float2 q) { float3 c = lin(0xF3EBD8);
     if (which == 0) { c = lin(0xF3EBD8); if (length((q - float2(-.17, -.10)) * float2(1, .95)) < .42 || length((q - float2(.17, -.10)) * float2(1, .95)) < .42) c = lin(0xA81410); if (line2(q, float2(0, .24), float2(.08, .55)) < .055) c = lin(0x4A2A10); if (length((q - float2(.28, .46)) * float2(.6, 1.4)) < .17) c = lin(0x2E6B22); }
     else if (which == 1) { c = q.y < -.30 + .05 * sin(q.x * 11) ? lin(0x14467E) : lin(0xBFE0F2); if (q.y > -.34 && q.y < -.08 && abs(q.x) < .42 + (q.y + .08) * 1.1) c = lin(0x7A2E12); if (abs(q.x) < .035 && q.y > -.08 && q.y < .62) c = lin(0x3A2410); if (q.x > .05 && q.y > .0 && q.x < (.62 - q.y) * .8) c = lin(0xF6F3EA); if (q.x < -.05 && q.y > .02 && -q.x < (.50 - q.y) * .75) c = lin(0xC22A18); }
-    else { c = lin(0x9FD4EE); float a = atan2(q.y - .05, q.x); if (length(q - float2(0, .05)) < .44 + .17 * max(cos(a * 9), 0.0)) c = lin(0xF2A900); if (length(q - float2(0, .05)) < .34) c = lin(0xFFC61A); }
+    else { c = lin(0x6FB6E6); float2 o = q - float2(0, .12); float r = length(o); if (r > .42 && r < .70 && cos(atan2(o.y, o.x) * 10) > .55) c = lin(0xF29A00); if (r < .34) c = lin(0xFFC21A); if (q.y < -.55 + .12 * cos(q.x * 3)) c = lin(0x2E6B34); }
     return c; }
 static float3 view_(int which, float2 q) {
     if (which == 0) { float3 c = mix(lin(0xF7C9A0), lin(0x5C8FD0), smoothstep(-.2, .8, q.y)); if (q.y < .30 - abs(q.x + .25) * .95) c = lin(0x2F4A66); if (q.y < .12 - abs(q.x - .45) * .8) c = lin(0x20364E); if (q.y < .30 - abs(q.x + .25) * .95 && q.y > .10 - abs(q.x + .25) * .3) c = lin(0xEFF2F6); if (q.y < -.45) c = lin(0x24583A); return c; }
@@ -58,13 +58,13 @@ static Look stuff(float id, float3 p, float3 n) { Look m; int k = int(id + .5);
 THINGS = {
     # Flash cards on a brass ring, fanned out, a small painted picture on each
     "cards": ("""
-    float2 o = p.xy - float2(-.52, .64);
-    for (int i = 0; i < 3; i++) { float a = .52 - .36 * float(i); float2 q = rot(o, a) - float2(.36, -.48); float z = p.z - .085 * float(i) + .08;
-      float card = both(box2(q, float2(.47, .62), .09), -(length(q - float2(-.36, .48)) - .055), .01); ADD(push(card, z, .030, .012), 10)
-      ADD(push(box2(q - float2(.0, -.07), float2(.36, .42), .03), z - .030, .006, .003), 40 + i) }
-    { float2 d = float2(-.7071, .7071); float3 r = p - float3(-.52 - .13, .64 + .13, .0); float along = dot(r.xy, d); float t = dot(r.xy, float2(d.y, -d.x)); float up = .55 * t + .835 * r.z; float off = .835 * t - .55 * r.z; ADD(length(float2(length(float2(along, up)) - .184, off)) - .036, 13) }
+    float2 o = p.xy - float2(0, .52);
+    for (int i = 0; i < 3; i++) { float a = i == 0 ? -.86 : (i == 1 ? .86 : 0.0); float2 q = rot(o, a) - float2(0, -.48); float z = p.z - (i == 2 ? .09 : (i == 1 ? .0 : -.07));
+      float card = both(box2(q, float2(.36, .61), .08), -(length(q - float2(0, .48)) - .055), .01); ADD(push(card, z, .026, .012), 10)
+      ADD(push(box2(q - float2(.0, -.21), float2(.29, .31), .03), z - .026, .006, .003), 40 + i) }
+    { float3 r = p - float3(0, .70, 0); float up = .55 * r.x + .835 * r.z; float off = .835 * r.x - .55 * r.z; ADD(length(float2(length(float2(r.y, up)) - .184, off)) - .038, 13) }
 """, """
-    if (id > 39) { int i = int(id - 39.5); float2 q = rot(p.xy - float2(-.52, .64), .52 - .36 * float(i)) - float2(.36, -.48) - float2(0, -.07); m.col = picture_(i == 2 ? 0 : (i == 1 ? 1 : 2), q / .40); m.rough = .8; m.coat = .5; m.coatrough = .2; }
+    if (id > 39) { int i = int(id - 39.5); float a = i == 0 ? -.86 : (i == 1 ? .86 : 0.0); float2 q = rot(p.xy - float2(0, .52), a) - float2(0, -.48) - float2(0, -.21); m.col = picture_(i == 0 ? 2 : (i == 1 ? 0 : 1), q / float2(.29, .31)); m.rough = .8; m.coat = .5; m.coatrough = .2; }
 """),
     # A tin-can telephone, the red string hanging between in one loop
     "cans": ("""
@@ -78,16 +78,17 @@ THINGS = {
 """, ""),
     # An old telegraph key: a brass lever with a black knob on a walnut base
     "key": ("""
-    float3 q = p; { float2 a = rot(q.yz, .42); q = float3(q.x, a.x, a.y); a = rot(q.xz, -.30); q = float3(a.x, q.y, a.y); }
-    ADD(box(q - float3(0, -.42, 0), float3(.98, .13, .52), .07), 37) ADD(box(q - float3(0, -.57, 0), float3(1.04, .05, .57), .04), 14)
-    { float3 s = float3(q.x + .10, q.y + .16, abs(q.z) - .17); ADD(box(s, float3(.09, .16, .035), .025), 13) ADD(disc(s - float3(0, .06, .05), .055, .025, .012), 12) }
-    ADD(box(q - float3(-.05, .02, 0), float3(.80, .065, .085), .045), 13)
-    ADD(cyl(q - float3(.66, .14, 0), .062, .10, .02), 13) ADD(cyl(q - float3(.66, .27, 0), .33, .065, .055), 14) ADD(egg(q - float3(.66, .33, 0), float3(.24, .12, .24)), 14)
-    ADD(cyl(q - float3(.66, -.23, 0), .085, .075, .02), 13)
-    for (int i = 0; i < 4; i++) { ADD(ringy(q - float3(-.55, -.25 + .065 * float(i), 0), .095, .022), 12) }
-    ADD(cyl(q - float3(-.55, .07, 0), .050, .05, .02), 13)
-    { float3 s = float3(q.x - .12, q.y + .24, q.z - .33); for (int i = 0; i < 2; i++) { float3 t = s - float3(.44 * float(i), 0, 0); ADD(cyl(t, .085, .055, .02), 13) ADD(cyl(t - float3(0, .07, 0), .042, .045, .015), 12) } }
-    ADD(cyl(q - float3(-.78, -.24, .0), .07, .07, .02), 12)
+    float3 q = p; { float2 a = rot(q.yz, .24); q = float3(q.x, a.x, a.y); a = rot(q.xz, -.10); q = float3(a.x, q.y, a.y); }
+    ADD(box(q - float3(0, -.56, 0), float3(1.02, .11, .50), .06), 11) ADD(box(q - float3(0, -.69, 0), float3(1.08, .045, .55), .035), 14)
+    ADD(push(abs(box2(q.xz, float2(.94, .42), .05)) - .016, q.y + .448, .012, .006), 13)
+    { float3 s = float3(q.x - .02, q.y + .24, abs(q.z) - .17); ADD(box(s, float3(.085, .24, .035), .025), 13) ADD(disc(s - float3(0, .12, .05), .060, .025, .012), 12) }
+    ADD(bar_(q, float3(-.98, .02, 0), float3(.72, .12, 0), .065, .075), 13)
+    ADD(cyl(q - float3(.72, .24, 0), .070, .14, .02), 13) ADD(cyl(q - float3(.72, .37, 0), .27, .045, .04), 14) ADD(egg(q - float3(.72, .46, 0), float3(.27, .20, .27)), 14)
+    ADD(cyl(q - float3(.72, -.30, 0), .10, .15, .025), 13)
+    for (int i = 0; i < 2; i++) { float3 c = q - float3(-.66 + .37 * float(i), 0, -.27); ADD(cyl(c - float3(0, -.24, 0), .085, .22, .02), 12)
+      for (int k = 0; k < 6; k++) { ADD(ringy(c - float3(0, -.38 + .072 * float(k), 0), .118, .036), 13) } ADD(cyl(c - float3(0, .03, 0), .155, .030, .02), 14) ADD(cyl(c - float3(0, -.445, 0), .155, .030, .02), 14) ADD(length(c - float3(0, .09, 0)) - .055, 13) }
+    ADD(bar_(q, float3(-.95, .0, 0), float3(-.95, -.40, 0), .035, .035), 12) ADD(cyl(q - float3(-.95, -.40, 0), .085, .045, .02), 13)
+    for (int i = 0; i < 2; i++) { float3 t = q - float3(.12 + .36 * float(i), -.40, .32); ADD(cyl(t, .075, .050, .02), 13) ADD(cyl(t - float3(0, .065, 0), .038, .040, .012), 12) }
 """, ""),
     # Party glasses with a nose and a false moustache
     "glasses": ("""
@@ -138,7 +139,7 @@ THINGS = {
     body = smin(body, tri2(a, float2(0, .34), float2(.62, .06), float2(0, -.20)) - .04, .06);
     float arm = line2(a, float2(.50, .04), float2(.78, -.54)) - .165; float d = smin(body, arm, .03); d = both(d, -(length((p.xy - float2(0, .34)) * float2(1, 1.25)) - .22), .03);
     ADD(push(d, p.z, .15, .12) * .85, 27)
-    ADD(push(length(p.xy - float2(0, .28)) - .23, p.z + .085, .035, .012), 38)
+    ADD(push(length(p.xy - float2(0, .28)) - .265, p.z + .085, .035, .012), 38)
     ADD(push(box2(p.xy - float2(0, -.76), float2(.47, .085), .04), p.z, .165, .07), 28)
     { float2 c = rot(a - float2(.785, -.555), -.45); ADD(push(box2(c, float2(.165, .075), .04), p.z, .165, .07), 28) }
     ADD(push(abs(length((p.xy - float2(0, .34)) * float2(1, 1.25)) - .24) - .042, p.z - .10, .070, .04) * .8, 39)
