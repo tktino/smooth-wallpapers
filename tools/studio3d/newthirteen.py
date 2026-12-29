@@ -94,9 +94,9 @@ THINGS = {
     ADD(egg(q - float3(-.06, -.20, 0), float3(.60, .34, .46)), 13)
     ADD(cyl(q - float3(-.06, -.62, 0), .24, .10, .03), 13) ADD(cyl(q - float3(-.06, -.78, 0), .42, .065, .035), 13)
     ADD(egg(q - float3(-.06, .12, 0), float3(.30, .13, .28)), 72) ADD(length(q - float3(-.06, .30, 0)) - .085, 13)
-    ADD(bar_(q, float3(.36, -.18, 0), float3(.74, -.10, 0), .20, .12), 13) ADD(bar_(q, float3(.74, -.10, 0), float3(1.04, .16, 0), .12, .075), 13)
-    { float3 c = q - float3(-.70, -.12, 0); ADD(max(hoop(c, .26, .065), c.x - .10), 13) }
-    ADD(egg(q - float3(1.06, .40, 0), float3(.11, .19, .09)), 109) ADD(bar_(q, float3(1.06, .44, 0), float3(1.10, .70, 0), .085, .006), 109) ADD(egg(q - float3(1.05, .37, .08), float3(.055, .10, .040)), 104)
+    ADD(bar_(q, float3(.36, -.18, 0), float3(.62, -.14, 0), .20, .14), 13) ADD(bar_(q, float3(.62, -.14, 0), float3(.85, -.02, 0), .14, .10), 13) ADD(bar_(q, float3(.85, -.02, 0), float3(1.04, .17, 0), .10, .075), 13)
+    { float3 c = q - float3(-.70, -.12, 0); ADD(max(hoop(c, .26, .065), c.x - .23), 13) }
+    ADD(bar_(q, float3(1.06, .38, 0), float3(1.10, .72, 0), .12, .008), 109) ADD(bar_(q, float3(1.055, .36, .09), float3(1.075, .52, .09), .060, .008), 104)
 """, ""),
     "binoculars": ("""
     float3 q = turny(turnx(p, .30), .40);
