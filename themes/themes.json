@@ -60,7 +60,8 @@
     "one-gold-seam",
     "what-the-stone-kept",
     "pearl-rising",
-    "before-the-tide"
+    "before-the-tide",
+    "kingfisher"
    ]
   },
   {
@@ -115,7 +116,8 @@
     "one-gold-seam",
     "what-the-stone-kept",
     "pearl-rising",
-    "before-the-tide"
+    "before-the-tide",
+    "kingfisher"
    ]
   },
   {
@@ -224,7 +226,8 @@
     "one-gold-seam",
     "what-the-stone-kept",
     "pearl-rising",
-    "before-the-tide"
+    "before-the-tide",
+    "kingfisher"
    ]
   },
   {
@@ -9544,6 +9547,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 23
+    }
+   }
+  },
+  {
+   "id": "kingfisher",
+   "name": "Kingfisher",
+   "kind": "scene",
+   "about": "Drawn one stroke at a time.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "kingfisher",
+   "icons": "colored-pencil",
+   "shape": "Soft",
+   "font": "Lora",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/kingfisher/preview/day.webp",
+     "bytes": 80904,
+     "sha256": "0ef12cbd5b6ad2119d2427546031bc15d233e6082b560a85d1a28b49a3996ffe",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/kingfisher/preview/night.webp",
+     "bytes": 65598,
+     "sha256": "e0913e1a47ae88f1500e9dfbd45b96feecc698971413dbd4b5e9bbf809a95510",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/kingfisher/day/border.webp",
+     "bytes": 36408,
+     "sha256": "7dce3da3d72efefef940ce4284431b3ca25bc5ea010062ec179d198de810df2c",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/kingfisher/day/dock.webp",
+     "bytes": 44728,
+     "sha256": "88672ccaf24f28e99b1494ff55b39c4ac2696a48a2704e4966368bc67d53ae18",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/kingfisher/day/plate-0.webp",
+     "bytes": 1230,
+     "sha256": "ac0c1e12939636b54c5a399515ff89027f4d9548c17bc874b0c9399b33717e82",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/kingfisher/day/plate-1.webp",
+     "bytes": 1162,
+     "sha256": "6945a1561d9688c0bc6d37a2b91cf45342a94b245d1e86f64a6d9624bf614ae4",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/kingfisher/day/plate-2.webp",
+     "bytes": 1288,
+     "sha256": "23b0affdc683c710b4c0b2410f94b35041ece824e9a77759efa35abe152cf9b2",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/kingfisher/day/tile.webp",
+     "bytes": 44,
+     "sha256": "8b7bf2025d54e23bcde8c95daf12bd443093eb12a11269f7942e627a5b997925",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/kingfisher/night/border.webp",
+     "bytes": 34750,
+     "sha256": "ed75f3b3635716c153deab62bd122915a52e9eed8b34f9a28381d4ea68f3fc28",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/kingfisher/night/dock.webp",
+     "bytes": 42634,
+     "sha256": "5fd13bfaec4e034233f1f8890379ca0c714ba9c05e3ed00ca7e2c5216a04485e",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/kingfisher/night/plate-0.webp",
+     "bytes": 664,
+     "sha256": "ef8f06dc0e3d5945fcc02143f0669eeb668f362592e6f55123ca78e176b54f39",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/kingfisher/night/plate-1.webp",
+     "bytes": 772,
+     "sha256": "a1b9e383ba4c15e6e202f70592b3f65eb27c5d08b3a9945a18516c7900f0377a",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/kingfisher/night/plate-2.webp",
+     "bytes": 746,
+     "sha256": "6e3234ea1c73c18fc9832accc874cd9143d90c0e0f00a9ff537410810758449c",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/kingfisher/night/tile.webp",
+     "bytes": 44,
+     "sha256": "d28d7866fa240112b7693e9ac8497d15874bdf2e555db8eada3275ab3e879a5c",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 164470,
+   "day": {
+    "ink": "#1F2A3A",
+    "panel": "#FAF5E8",
+    "accent": "#B8431A",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#1F2A3A",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F3EDE0",
+    "panel": "#14203A",
+    "accent": "#FFA766",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F3EDE0",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
     }
    }
   },

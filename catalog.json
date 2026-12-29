@@ -1908,6 +1908,146 @@
    }
   },
   {
+   "id": "kingfisher",
+   "name": "Kingfisher",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A kingfisher sits on a thin branch over still, green water. By night the moon finds the blue on its back.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "kingfisher",
+    "bird",
+    "river",
+    "water",
+    "green",
+    "colored pencil",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#21423B",
+    "#1D3B32",
+    "#496E5A",
+    "#92AD8B"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/kingfisher/preview/thumb.webp",
+     "bytes": 3310,
+     "sha256": "f6b88c5b6fa7cbc8518524b659c6bcce0511e918ea9c9013cdb7717d9fb86404",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/kingfisher/preview/tall.webp",
+     "bytes": 20120,
+     "sha256": "70fa26ce72ddc930160eb7fb6993cf2cf6ee623ddd3664eda87a43a3e439e5bc",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/kingfisher/preview/wide.webp",
+     "bytes": 24578,
+     "sha256": "b1adcaf5be24a93aeee57cc30a86488a7093d93ee21eeb1bda70c70773e91156",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/kingfisher/tall-1.webp",
+      "bytes": 231638,
+      "sha256": "70511dfcd2d659babf15cbb99e11f3ec75942309ce2b15dc810d27c125ddc54d",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/kingfisher/wide-1.webp",
+      "bytes": 380048,
+      "sha256": "148050a622f6de4a78da4d973cdc0f15c9a92f94231a6f3fa6103d801bc87115",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/kingfisher/front-tall-1.webp",
+      "bytes": 60684,
+      "sha256": "842349f0b9041d8db86ce9a157f005211cca98ef88520acf76d1fc22c3a92a6f",
+      "w": 1082,
+      "h": 1171
+     },
+     "frontWide": {
+      "path": "wallpapers/kingfisher/front-wide-1.webp",
+      "bytes": 88640,
+      "sha256": "585c666e2ad54ce27c8091e884d10a0672a2ebf0b950d5cc61b84e758124719d",
+      "w": 2200,
+      "h": 729
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/kingfisher/tall-3.webp",
+      "bytes": 136240,
+      "sha256": "04443fcc36c50ccfc6f15b8ebb1b2e118213744483a069583733c1d9305c9520",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/kingfisher/wide-3.webp",
+      "bytes": 236038,
+      "sha256": "07d87bfe1f419c158595bb93d80b707f8b49ba5e6ca06cea3bcb935e45f5a24b",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/kingfisher/front-tall-3.webp",
+      "bytes": 45124,
+      "sha256": "0689cd3c3f8fed93c64f07daaba12ca80101c805ca885cc3f693b34572d63d39",
+      "w": 1082,
+      "h": 1171
+     },
+     "frontWide": {
+      "path": "wallpapers/kingfisher/front-wide-3.webp",
+      "bytes": 63148,
+      "sha256": "0e39c003cf438d0ee28a285e34d95482e6e25069d20aee7a30af3117cbe711a8",
+      "w": 2200,
+      "h": 729
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/kingfisher/depth-tall.webp",
+     "bytes": 1416,
+     "sha256": "77ef246acf198c7f5c4032610fba5630c0b094081949482dae6b4129e3594f8f",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/kingfisher/depth-wide.webp",
+     "bytes": 2300,
+     "sha256": "42aa44db4754d6ff1707bc4299b9ee608b50242c919ae142dff81c68bb9931ca",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.23
+    ],
+    "wide": [
+     0.5,
+     0.251
+    ]
+   }
+  },
+  {
    "id": "lamplit-landing",
    "name": "Lamplit Landing",
    "kind": "scene",

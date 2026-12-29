@@ -717,6 +717,19 @@ def sandrim(s, night, dock):
     s.lay("#2A1C0E", blur(shell) * .55 * inside); s.lay(np.clip(rgb("#D9CFC6" if night else "#FFF7EC") * (1 - .20 * (.5 - .5 * np.cos(a * 11)) - .13 * np.clip(a, -1, 1) - .10 * (1 - np.clip(d / 7.4, 0, 1)))[..., None], 0, 1), shell)
 
 
+def hatched(s, night, dock):
+    """The edge of a sheet of paper, shaded all round with slanted strokes of blue and teal pencil; the tooth of the paper shows through."""
+    rng = np.random.default_rng(5); g = rng.random((72, 72)); g = sum(np.roll(g, (i, j), (0, 1)) for i in (0, 1) for j in (0, 1)) / 4; tooth = np.tile(g, (N // 72 + 1, N // 72 + 1))[:N, :N]
+    v = around(s, 6, 3.2); inside = soft(s.e * 3); s.lay("#0A1224" if night else "#5A4A30", np.exp(-(np.maximum(s.e, 0) / 1.0) ** 1.2) * inside * .25)
+    def strokes(color, every, lean, first, wide, long, uneven, dark, seed):
+        n = round(24 / every); r = np.random.default_rng(seed).random((3, n)); q = (v + lean * s.e + first) % 24; k = np.floor(q / every).astype(int) % n; off = q % every - every / 2 + (r[0][k] - .5) * every * .35
+        end = long + (r[1][k] - .5) * uneven; press = np.clip((end - s.e) / 2.2, 0, 1) ** .7; hold = np.clip((tooth - (.60 - .30 * press * (.7 + .5 * r[2][k]))) / .16, 0, 1)
+        s.lay(color, inside * soft((wide * (.55 + .45 * press) - np.abs(off)) * 3) * hold * press * dark)
+    a, b, c = ("#5E92CC", "#3A6BB4", "#3C958F") if night else ("#5D9AD8", "#1F57A8", "#1C7D78")
+    strokes(a, 2, .60, 0, .62, 8.2, 3.6, .85, 1); strokes(c, 3, .85, .7, .60, 7.0, 3.4, .85, 2); strokes(b, 2, .60, .9, .52, 5.4, 3.0, .95, 3)
+    s.lay(b, inside * np.exp(-((s.e - .75) / .55) ** 2) * np.clip((tooth - .30) / .2, 0, 1) * .9)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 def window(s, night, dock):
     """A plain gray window: light above and left, black below and right, a navy bar at the top, and a sunken white list. The dock is the same gray plate without the bar and the list."""
@@ -811,6 +824,7 @@ OF = {
     "what-the-stone-kept": ("cut-gems", facet, 0, 24, 24, "Nunito", "Soft", "What the Stone Kept", "Plain on the outside, full of light within.", ("#1E1830", "#F3EEFA", "#6A2FC0"), ("#F1ECFB", "#16172B", "#B78CF6")),
     "pearl-rising": ("shell-and-lacquer", inlay, 0, 24, 24, "Lora", "Soft", "Pearl Rising", "Shimmering shell in dark lacquer, and a pearl over a calm sea.", ("#14241F", "#F4F1E8", "#0D6B52"), ("#F3EEE2", "#0A1026", "#7FE0D0")),
     "before-the-tide": ("built-of-sand", sandrim, 0, 24, 24, "Lora", "Soft", "Before the Tide", "An afternoon at the beach that stays, even when the tide comes in.", ("#2C2419", "#FBF4E3", "#B5291D"), ("#F6ECD8", "#121B36", "#FFC45E")),
+    "kingfisher": ("colored-pencil", hatched, 0, 24, 24, "Lora", "Soft", "Kingfisher", "Drawn one stroke at a time.", ("#1F2A3A", "#FAF5E8", "#B8431A"), ("#F3EDE0", "#14203A", "#FFA766")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

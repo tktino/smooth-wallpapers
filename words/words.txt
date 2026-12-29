@@ -1039,6 +1039,11 @@ Packed from damp sand and carved with a small knife, each with a find from the b
 Before the Tide	Vor der Flut
 A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside.	Eine kleine Sandburg mit roter Fahne. Die erste flache Welle ist schon da, und nachts brennt drinnen Licht.
 An afternoon at the beach that stays, even when the tide comes in.	Ein Nachmittag am Strand, der bleibt, auch wenn die Flut kommt.
+Colored Pencil	Buntstift
+Familiar things, drawn stroke by stroke with colored pencils. The light is the white of the paper.	Vertraute Dinge, Strich für Strich mit Buntstiften gezeichnet. Das Licht ist das Weiß des Papiers.
+Kingfisher	Eisvogel
+A kingfisher sits on a thin branch over still, green water. By night the moon finds the blue on its back.	Ein Eisvogel sitzt auf einem dünnen Ast über stillem, grünem Wasser. Nachts streift der Mond das Blau am Rücken.
+Drawn one stroke at a time.	Gezeichnet, Strich für Strich.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -2084,6 +2089,11 @@ Packed from damp sand and carved with a small knife, each with a find from the b
 Before the Tide	Avant la marée
 A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside.	Un petit château de sable au drapeau rouge. La première vague vient d'arriver, et la nuit, une lumière brille.
 An afternoon at the beach that stays, even when the tide comes in.	Un après-midi à la plage qui reste, même quand la mer monte.
+Colored Pencil	Crayons de couleur
+Familiar things, drawn stroke by stroke with colored pencils. The light is the white of the paper.	Des objets familiers, dessinés trait par trait aux crayons de couleur. La lumière, c'est le blanc du papier.
+Kingfisher	Martin-pêcheur
+A kingfisher sits on a thin branch over still, green water. By night the moon finds the blue on its back.	Un martin-pêcheur sur une branche fine, au-dessus d'une eau verte et calme. La nuit, la lune éclaire son dos bleu.
+Drawn one stroke at a time.	Dessiné trait après trait.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3137,6 +3147,11 @@ Packed from damp sand and carved with a small knife, each with a find from the b
 Before the Tide	Antes de la marea
 A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside.	Un pequeño castillo de arena con bandera roja. La primera ola acaba de llegar, y de noche hay luz dentro.
 An afternoon at the beach that stays, even when the tide comes in.	Una tarde de playa que se queda, aunque suba la marea.
+Colored Pencil	Lápices de colores
+Familiar things, drawn stroke by stroke with colored pencils. The light is the white of the paper.	Cosas conocidas, dibujadas trazo a trazo con lápices de colores. La luz es el blanco del papel.
+Kingfisher	Martín pescador
+A kingfisher sits on a thin branch over still, green water. By night the moon finds the blue on its back.	Un martín pescador en una rama fina sobre el agua verde y quieta. De noche, la luna ilumina el azul de su espalda.
+Drawn one stroke at a time.	Dibujado trazo a trazo.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4208,6 +4223,11 @@ Packed from damp sand and carved with a small knife, each with a find from the b
 Before the Tide	潮が満ちる前に
 A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside.	赤い旗の小さな砂の城。最初の薄い波が、いま届いたところ。夜は窓に明かりがともります。
 An afternoon at the beach that stays, even when the tide comes in.	潮が満ちても消えない、浜辺の午後。
+Colored Pencil	色えんぴつ
+Familiar things, drawn stroke by stroke with colored pencils. The light is the white of the paper.	身近なものを、色えんぴつで一本一本の線を重ねて描きました。光っているところは、紙の白です。
+Kingfisher	カワセミ
+A kingfisher sits on a thin branch over still, green water. By night the moon finds the blue on its back.	静かな緑の水の上、細い枝にとまる一羽のカワセミ。夜は月の光が、背中の青をそっと照らします。
+Drawn one stroke at a time.	一本ずつ、線を重ねて。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5279,3 +5299,8 @@ Packed from damp sand and carved with a small knife, each with a find from the b
 Before the Tide	밀물이 오기 전에
 A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside.	빨간 깃발을 단 작은 모래성. 첫 물결이 막 다가왔고, 밤에는 안에 불이 켜져요.
 An afternoon at the beach that stays, even when the tide comes in.	밀물이 들어와도 사라지지 않는 바닷가의 오후.
+Colored Pencil	색연필
+Familiar things, drawn stroke by stroke with colored pencils. The light is the white of the paper.	익숙한 물건들을 색연필로 한 획 한 획 그렸어요. 빛나는 부분은 종이의 흰색이에요.
+Kingfisher	물총새
+A kingfisher sits on a thin branch over still, green water. By night the moon finds the blue on its back.	잔잔한 초록빛 물 위, 가는 가지에 물총새 한 마리가 앉아 있어요. 밤에는 달빛이 등의 푸른빛을 비춰요.
+Drawn one stroke at a time.	한 획씩, 정성껏 그렸어요.

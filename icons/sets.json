@@ -3712,6 +3712,48 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "colored-pencil",
+   "name": "Colored Pencil",
+   "about": "Familiar things, drawn stroke by stroke with colored pencils. The light is the white of the paper.",
+   "tags": [
+    "pencil",
+    "colored pencil",
+    "drawing",
+    "sketch",
+    "paper",
+    "nature",
+    "hand drawn",
+    "handmade",
+    "colorful"
+   ],
+   "colors": [
+    "#D8452F",
+    "#E98A2B",
+    "#3E8E3A",
+    "#1E7F74",
+    "#2F62B8",
+    "#7A4A2C",
+    "#F6EBD2"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.3,
+     "solid": 0.3
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.3,
+     "solid": 0.3
+    }
+   }
   }
  ]
 }
