@@ -135,7 +135,8 @@ THINGS = {
     "tunnel": ("""
     float3 q = turny(turnx(p, .22), .34);
     { float3 c = q - float3(0, -.34, 0); float arch = max(max(length(c.xy) - .96, abs(c.z) - .46), -c.y - .36); float hole = min(length(c.xy) - .52, max(abs(c.x) - .52, c.y)); ADD(max(arch, -hole), 117) }
-    for (int i = 0; i < 9; i++) { float a = -1.5708 + .3927 * float(i); ADD(box(turnz(q - float3(.60 * sin(a), -.34 + .60 * cos(a), .46), a), float3(.105, .085, .045), .02), 17) }
+    { float3 c = q - float3(0, -.34, .46); ADD(max(max(abs(min(length(c.xy), max(abs(c.x), c.y)) - .61) - .095, abs(c.z) - .045), -c.y - .34), 17) }
+    for (int i = 0; i < 8; i++) { float a = -1.3744 + .3927 * float(i); ADD(bar_(q, float3(.52 * sin(a), -.34 + .52 * cos(a), .505), float3(.70 * sin(a), -.34 + .70 * cos(a), .505), .012, .012), 10) }
     { float3 c = q - float3(0, -.34, -.04); ADD(max(max(abs(length(c.xy) - .98) - .075, abs(c.z) - .42), .34 - c.y) * .9, 82) }
     ADD(box(q - float3(0, -.72, .12), float3(1.02, .040, .62), .02), 14) for (int i = 0; i < 3; i++) { ADD(box(q - float3(0, -.675, .12 + .24 * float(i)), float3(.040, .010, .080), .005), 104) }
 """, ""),
