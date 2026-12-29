@@ -4,6 +4,7 @@ and clay, kneaded and pressed by hand. python3 tools/soft3d.py --world=real (or 
 A thing: (shape, look). The same view and light as objects.py: x and y from about -1 to 1, z toward us, ids from 10 on."""
 
 import real
+import real2
 
 REAL_HEAD = """
 // brushed: fine scratches along x, or round the axis z. The scratches part the light, so the metal is never a mirror
@@ -153,4 +154,4 @@ CLAY = {
 """),
 }
 
-WORLDS = {"real": (REAL_HEAD + real.HEAD, {**REAL, **real.REAL}), "clay": (CLAY_HEAD, CLAY)}
+WORLDS = {"real": (REAL_HEAD + real.HEAD + real2.HEAD, {**REAL, **real.REAL, **real2.REAL}), "clay": (CLAY_HEAD, CLAY)}

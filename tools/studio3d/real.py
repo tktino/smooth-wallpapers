@@ -21,21 +21,11 @@ static float wire(float d2, float z, float r) { return length(float2(d2, z)) - r
 static Look paper(float3 p, uint c) { Look m; m.col = lin(c) * (1 + .05 * fbm(p * 7) + .03 * noise(float3(p.x * 90, p.y * 30, p.z * 60))); m.rough = 1; m.sheen = m.col * .10; m.bs = 60; m.bh = .0006; return m; }
 static Look board(float3 p, uint c) { Look m = paper(p, c); m.col = m.col * (1 + .10 * noise(p * 60)); return m; }
 static Look timber(float3 p, uint a, uint b) { Look m = wood(p, lin(a), lin(b)); float pore = smoothstep(.35, .7, noise(float3(p.x * 14, p.y * 210, p.z * 90))); m.col = m.col * (1 - .30 * pore); m.coat = .7; m.coatrough = .20; return m; }
-static float bubble(float2 p) { return smin(box2(p, float2(.64, .44), .34), tri2(p, float2(-.40, -.30), float2(-.02, -.34), float2(-.50, -.68)) - .03, .07); }
 static float gear2(float2 p, float R, float h, float n) { return (length(p) - R - h * smoothstep(-.30, .30, cos(atan2(p.y, p.x) * n))) * .72; }
 static float fold(float x) { return .24 * (abs(fract(x / .92 + .25) - .5) * 2 - .5); }
 """
 
 REAL = {
-    # Two enamel pin badges, blue over white, with an edge of polished steel
-    "Messages": ("""
-    { float3 q = p - float3(-.26, .26, -.12); float b = bubble(float2(-q.x, q.y)); ADD(push(b, q.z, .075, .035), 10) ADD(push(b + .055, q.z - .030, .055, .012), 11) }
-    { float3 q = p - float3(.20, -.16, .13); float b = bubble(q.xy); ADD(push(b, q.z, .075, .035), 10) ADD(push(b + .055, q.z - .030, .055, .012), 12)
-      ADD(egg(q - float3(clamp(round(q.x / .27), -1.0, 1.0) * .27, 0, .085), float3(.075, .075, .035)), 10) }
-""", """
-    if (id < 10.5) m = steel(lin(0xE4E2DC), .09); else if (id < 11.5) m = enamel(float3(.74, .71, .64) * (1 + .03 * fbm(p * 5))); else m = enamel(lin(0x0E4C9E) * (1 + .10 * fbm(p * 3)));
-    if (id > 10.5) { m.coat = 1; m.coatrough = .05; }
-"""),
     # A letter with a wax seal, and behind it one that shows its stamp
     "Mail": ("""
     { float3 q = p - float3(.14, .25, -.16); q = float3(rot(q.xy, .13), q.z); ADD(push(box2(q.xy, float2(.82, .52), .02), q.z, .022, .008), 10)
@@ -135,7 +125,7 @@ REAL = {
     { float3 q = p - float3(0, 0, .235); float g = gear2(rot(q.xy, .15), .330, .085, 10); ADD(push(g, q.z, .065, .018) * .9, 11) ADD(disc(q - float3(0, 0, .05), .19, .045, .015), 11)
       float2 b = abs(rot(q.xy, .2)); float hex = max(b.x * .866 + b.y * .5, b.y) - .105; ADD(push(hex, q.z - .125, .055, .015), 12) ADD(disc(q - float3(0, 0, .175), .050, .030, .012), 12) }
 """, """
-    if (id < 10.5) { m = spun(p, float3(0), 0xC9CCD0, .22); float r = length(p.xy); m.glow = float3(.10, .11, .13) * smoothstep(.2, .9, n.z); if (r > .36 && r < .75 && n.z > .9) { m.col = m.col * .75; m.rough = .34; } } else if (id < 11.5) { m = spun(p, float3(0), 0xD9A03C, .16); m.glow = lin(0xD9A03C) * .10 * smoothstep(.2, .9, n.z); } else m = steel(lin(0xE8E8E6), .09);
+    if (id < 10.5) { m = spun(p, float3(0), 0xC9CCD0, .22); float r = length(p.xy); m.glow = float3(.10, .11, .13) * smoothstep(.2, .9, n.z); if (r < .75 && n.z > .9) { m.col = m.col * (r > .36 ? .75 : .85); m.rough = .60; m.glow += float3(.03, .034, .04); } } else if (id < 11.5) { m = spun(p, float3(0), 0xD9A03C, .16); m.glow = lin(0xD9A03C) * .10 * smoothstep(.2, .9, n.z); } else m = steel(lin(0xE8E8E6), .09);
 """),
     # A market stall: a striped cloth roof, a wooden counter, three heaps of fruit
     "Store": ("""
