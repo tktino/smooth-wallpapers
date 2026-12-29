@@ -3100,6 +3100,45 @@
      "solid": 0.75
     }
    }
+  },
+  {
+   "id": "pocket-gloss",
+   "name": "Pocket Gloss",
+   "about": "Rounded squares under glass, each with one whole picture in it: a balloon over fields, a leather wallet, a brass bell.",
+   "tags": [
+    "glossy",
+    "retro",
+    "leather",
+    "wood",
+    "metal",
+    "shiny"
+   ],
+   "colors": [
+    "#1C7FD6",
+    "#22A35A",
+    "#F2761B",
+    "#DB2A72",
+    "#8E1A12",
+    "#B8702F",
+    "#C3CAD1"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

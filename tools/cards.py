@@ -568,6 +568,11 @@ def ribs(s, night, dock):
         s.lay(np.clip(rgb("#EBCF98") * k * (1.0 - .13 * u + .10 * (s.up + s.left))[..., None], 0, 1), body * soft((1 - np.abs(u)) * 3))
 
 
+def plain(s, night, dock):
+    """Nothing but the card: one thin bright line along the upper edge, as on a sheet of glass, and a breath of shade at the foot."""
+    s.line("#FFFFFF", .15, .8, .05 if night else .30); s.lay("#FFFFFF", soft((.9 - np.abs(s.e - .75)) * 1.6) * np.clip(s.up, 0, 1) ** 1.5 * (.42 if night else .95)); s.lay("#06141A", np.exp(-np.maximum(s.e, 0) / 1.6) * soft(s.e * 3) * np.clip(-s.up, 0, 1) * (.34 if night else .16))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -621,6 +626,7 @@ OF = {
     "the-garden-kiln": ("stoneware", glaze, 0, 24, 24, "Nunito", "Pebble", "The Garden Kiln", "Clay, glaze and a warm kiln in the garden.", ("#33221A", "#FAEFD8", "#1F4FA8"), ("#F6EAD2", "#1A2436", "#F0B050")),
     "long-shadow": ("terrazzo", chips, 0, 24, 24, "Lora", "Soft", "Long Shadow", "From above you see a hat. The shadow tells the rest.", ("#2C1A18", "#FAF1E4", "#A8371F"), ("#F6ECDD", "#18203F", "#F2B84B")),
     "one-more-flight": ("balsa-glider", ribs, 0, 24, 24, "Nunito", "Soft", "One More Flight", "Dinner is ready, and you say: just one more.", ("#22304A", "#FBF1DD", "#B8321C"), ("#F6ECDD", "#13213C", "#FF8F6B")),
+    "one-quiet-lily": ("pocket-gloss", plain, 0, 22, 20, "Inter", "Soft", "One Quiet Lily", "Clear water, one flower, and nothing in the way.", ("#12323A", "#F3F8F7", "#B02E66"), ("#EAF2F3", "#13232F", "#F7A3C4")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

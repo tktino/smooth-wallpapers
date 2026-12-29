@@ -39735,6 +39735,147 @@
      "h": 280
     }
    }
+  },
+  {
+   "id": "one-quiet-lily",
+   "name": "One Quiet Lily",
+   "kind": "scene",
+   "category": "nature",
+   "about": "A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "water lily",
+    "flower",
+    "pond",
+    "water",
+    "leaves",
+    "moon",
+    "calm",
+    "realistic",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#2C5D64",
+    "#76A171",
+    "#275359",
+    "#EBAFBD"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/one-quiet-lily/preview/thumb.webp",
+     "bytes": 6042,
+     "sha256": "ed542a0f20ae8bb830b46b39fa464b6295a32cc81d30f7ca50de4a308b11d53e",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/one-quiet-lily/preview/tall.webp",
+     "bytes": 23000,
+     "sha256": "8f7414ddd45bb1d9491a6ff08a5d3d6dafb92efba201c178dedc19ea45aa744d",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/one-quiet-lily/preview/wide.webp",
+     "bytes": 21008,
+     "sha256": "f1dbd65eff9fee8ad94a5592e54a152003f3dffa70af83d210d81de058f62dd5",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/one-quiet-lily/tall-1.webp",
+      "bytes": 142898,
+      "sha256": "cc58f45ea8612251b1840555dc29db0af29bdeb78a73218c2de8fd9a7ccf663c",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/one-quiet-lily/wide-1.webp",
+      "bytes": 160670,
+      "sha256": "cad36f14f2ab5d28b39b57eff2ace89cc07f80cbe0e88d6d294be06fc32fbff8",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/one-quiet-lily/front-tall-1.webp",
+      "bytes": 88114,
+      "sha256": "8518a46859dfc26b2e3307065117d6d519b675227047f9836c458d9e34ec97e8",
+      "w": 1082,
+      "h": 1083
+     },
+     "frontWide": {
+      "path": "wallpapers/one-quiet-lily/front-wide-1.webp",
+      "bytes": 79660,
+      "sha256": "7e3f8afc8e7633903de67f3a64720564c58ba423597d4b5da3ce38c19b643091",
+      "w": 2200,
+      "h": 744
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/one-quiet-lily/tall-3.webp",
+      "bytes": 79272,
+      "sha256": "76eb8647cdf72c588ff5e22464ff306537e726fa3bc9b006a968da1b780c2c11",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/one-quiet-lily/wide-3.webp",
+      "bytes": 95196,
+      "sha256": "45caf7ef0d8eb910c7b57f145f33ced188d153d6f5687e70956588567df83a2f",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/one-quiet-lily/front-tall-3.webp",
+      "bytes": 57852,
+      "sha256": "c3302fc1ea455f1764ff34ce00fa0e3e794bd18bd1d96cfa7e242c9f5a4c1cce",
+      "w": 1082,
+      "h": 1083
+     },
+     "frontWide": {
+      "path": "wallpapers/one-quiet-lily/front-wide-3.webp",
+      "bytes": 56804,
+      "sha256": "c182233435ab86a42ed8ccdcb818a5603721ad7b67c51c56c8e6e4d87775e003",
+      "w": 2200,
+      "h": 744
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/one-quiet-lily/depth-tall.webp",
+     "bytes": 1076,
+     "sha256": "51db72a1815dfef2f3e2a6f225f3165bc763374eb7f3c56dada84894e4ce89ba",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/one-quiet-lily/depth-wide.webp",
+     "bytes": 1568,
+     "sha256": "860ea148d755e7eaaf3d33c892ef23cb9f5da8790ebfbdd666b6c05c71793686",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2126
+    ],
+    "wide": [
+     0.5,
+     0.2814
+    ]
+   }
   }
  ]
 }
