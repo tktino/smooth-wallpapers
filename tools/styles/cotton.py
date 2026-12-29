@@ -94,7 +94,7 @@ def clock():
 def video():
     b = Sewn(); b.white("M78 62L101 48C103 47 105 48 105 51L105 91C105 94 103 95 101 94L78 80Z", ang=0, puff=3)
     b.cloth(rr(5, 46, 82, 98, 7), None, w=2.4); b.run([(14, 88), (74, 88)], 5, 4, 2.4)
-    for x, y, q in ((27, 27, 21), (62, 25, 19)): b.white(disc(x, y, q), w=2.4); [b.deep(disc(*polar((x, y), q * .5, a), q * .2), puff=2, w=1.2) for a in (90, 210, 330)]; b.knot(x, y, 2.4)
+    for x, y, q in ((27, 27, 21), (62, 25, 19)): b.white(disc(x, y, q), w=2.4); [b.deep(disc(*polar((x, y), q * .56, a), q * .2), puff=2, w=1.1) for a in range(-90, 270, 72)]
     b.red(disc(24, 67, 7.5), puff=4, w=1.6); return b
 
 
@@ -346,7 +346,7 @@ def tasks():
 def meetings():
     b = Sewn(); seats = [(x, y, 0) for x in (35, 73) for y in (19, 89)] + [(10, 54, 90), (98, 54, 90)]
     for x, y, a in seats: b.cloth(at(rr(-14, -9, 14, 9, 6), (x, y), a), None, puff=6, w=2.2)
-    b.white(rr(18, 29, 90, 79, 12), puff=4, w=2.6); b.plain(rr(30, 43, 78, 65, 5), puff=2, w=1.8); b.knot(44, 54, 5.4); b.knot(64, 54, 5.4, RED); return b
+    b.white(rr(18, 29, 90, 79, 12), puff=4, w=2.6); [b.plain(at(box(-7, -5, 7, 5), q, a), puff=1.5, w=1.4) for q, a in (((36, 40), 0), ((73, 41), 8), ((34, 68), -8), ((72, 68), 0))]; b.knot(53, 62, 5, RED); return b
 
 
 THINGS = {f.__name__: f for f in (phone, messages, mail, camera, browser, photos, calendar, music, weather, settings, home, passwords, maps, clock, video, files, store, notes, calculator, games, health, contacts, wallet, bank, shopping, food, flights, travel, car, train, fitness, news, books, recorder, podcasts, radio, tv, translate, school, drawing, recipes, coffee, tickets, flashlight, compass, scanner, security, assistant, search, downloads, cloud, people, pets, plants, sleep, calm, sports, work, gifts, tasks, meetings)}
