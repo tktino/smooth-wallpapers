@@ -45,12 +45,13 @@ THINGS = {
     { float3 a = float3(-.66, -.62, .34), b = float3(.52, .48, .34); ADD(bar_(q, a + (b - a) * .26, b, .080, .080), 18) ADD(bar_(q, a + (b - a) * .18, a + (b - a) * .28, .115, .115), 72) ADD(bar_(q, a, a + (b - a) * .18, .014, .110), 14) ADD(bar_(q, b, b + float3(.05, .05, 0), .095, .095), 72) }
     ADD(box(q - float3(.68, -.58, -.04), float3(.14, .26, .12), .03), 14) ADD(box(q - float3(.68, -.58, .09), float3(.050, .16, .010), .006), 13)
 """, ""),
-    "scissors": ("""
-    float3 q = turny(p, .20);
-    { float3 f = turnz(q - float3(0, -.54, -.16), .12); float strip = box(f, float3(.96, .26, .030), .015); ADD(strip, 14) for (int i = 0; i < 4; i++) { ADD(box(f - float3(-.66 + .44 * float(i), 0, .03), float3(.16, .15, .012), .008), 85) } for (int i = 0; i < 9; i++) { float x = -.84 + .21 * float(i); ADD(box(f - float3(x, .22, .03), float3(.045, .022, .010), .004), 71) ADD(box(f - float3(x, -.22, .03), float3(.045, .022, .010), .004), 71) } }
-    for (int i = 0; i < 2; i++) { float s = i == 0 ? 1.0 : -1.0; float z = .10 + .06 * float(i);
-      ADD(bar_(q, float3(0, .10, z), float3(-.34 * s, -.60, z), .095, .012), 86) ADD(bar_(q, float3(0, .10, z), float3(.30 * s, .46, z), .085, .085), 72) ADD(hoop(q - float3(.44 * s, .66, z), .22, .085), 72) }
-    ADD(length(q - float3(0, .10, .24)) - .085, 13)
+    "filmcan": ("""
+    float3 q = turny(turnx(p, .48), .26);
+    { float3 c = q - float3(-.16, -.30, -.06); float d = max(length(float2(c.x, c.y)) - .66, abs(c.z) - .15); float hole = max(length(float2(c.x, c.y)) - .58, -(c.z - .00)); ADD(max(d, -hole), 86)
+      ADD(max(length(float2(c.x, c.y)) - .52, abs(c.z - .06) - .055), 11) ADD(max(length(float2(c.x, c.y)) - .17, abs(c.z - .10) - .075), 13)
+      for (int i = 0; i < 5; i++) { float a = 1.2566 * float(i); ADD(egg(c - float3(.34 * sin(a), .34 * cos(a), .12), float3(.095, .095, .025)), 14) } }
+    { float3 l = turnz(q - float3(.44, .52, -.16), -.62); ADD(max(length(float2(l.x, l.y)) - .60, abs(l.z) - .065), 86) ADD(max(length(float2(l.x, l.y)) - .30, abs(l.z - .070) - .016), 72) }
+    { float3 last = float3(.34, -.62, .08); for (int i = 1; i <= 8; i++) { float t = float(i) / 8.0; float3 nx = float3(.34 + .66 * t, -.62 - .26 * sin(t * 3.0), .08 + .34 * t); ADD(bar_(q, last, nx, .115, .115), 14) if (i % 2 == 1) { ADD(egg(q - (last + nx) * .5 - float3(0, 0, .11), float3(.060, .060, .022)), 85) } last = nx; } }
 """, ""),
     "stereoscope": ("""
     float3 q = turny(turnx(p, .22), .52);
