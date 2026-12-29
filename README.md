@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-One hundred and five sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+One hundred and six sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in two looks: loose and in gold.
 
@@ -786,6 +786,10 @@ One hundred and five sets, 61 icons in each. Every app is a thing of its own, no
 **Colored Pencil**: familiar things, drawn stroke by stroke with colored pencils. The light is the white of the paper.
 
 <img src="docs/icons/colored-pencil.webp" width="760" alt="61 familiar things drawn stroke by stroke with colored pencils">
+
+**Bright Metal**: small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.
+
+<img src="docs/icons/bright-metal.webp" width="760" alt="61 things of thick, polished metal, some with a drop of lime green">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

@@ -2023,7 +2023,7 @@
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "wallpaper": "liquid-chrome",
-   "icons": "pastel-shelf",
+   "icons": "bright-metal",
    "shape": "Circle",
    "font": "Space Grotesk",
    "corner": 34,
@@ -2031,15 +2031,15 @@
    "preview": {
     "day": {
      "path": "themes/liquid-chrome/preview/day.webp",
-     "bytes": 46244,
-     "sha256": "b13e87e15a465e47c71ba526105ab0fb51da8830ac5270b51940010a03de1777",
+     "bytes": 42704,
+     "sha256": "2b0f7ea955779a3c1518df6a2c387064fda553af2b6984f64b33d6f6c87f7e78",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/liquid-chrome/preview/night.webp",
-     "bytes": 43342,
-     "sha256": "40cf04de87d9d61e8921ac02e968e3b59f6c42cef8b65551350c6255710e2371",
+     "bytes": 41438,
+     "sha256": "2ceafaf5c8c91277549fc6641fae7cf75945a5e4e09faf87db53e4637e5203f6",
      "w": 540,
      "h": 1170
     }

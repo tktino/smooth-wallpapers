@@ -1044,6 +1044,8 @@ Familiar things, drawn stroke by stroke with colored pencils. The light is the w
 Kingfisher	Eisvogel
 A kingfisher sits on a thin branch over still, green water. By night the moon finds the blue on its back.	Ein Eisvogel sitzt auf einem dünnen Ast über stillem, grünem Wasser. Nachts streift der Mond das Blau am Rücken.
 Drawn one stroke at a time.	Gezeichnet, Strich für Strich.
+Bright Metal	Blankes Metall
+Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.	Kleine Dinge aus dickem, poliertem Metall, in denen sich der Raum spiegelt. Hier und da ein Tropfen Limettengrün.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -2094,6 +2096,8 @@ Familiar things, drawn stroke by stroke with colored pencils. The light is the w
 Kingfisher	Martin-pêcheur
 A kingfisher sits on a thin branch over still, green water. By night the moon finds the blue on its back.	Un martin-pêcheur sur une branche fine, au-dessus d'une eau verte et calme. La nuit, la lune éclaire son dos bleu.
 Drawn one stroke at a time.	Dessiné trait après trait.
+Bright Metal	Métal brillant
+Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.	De petits objets en métal épais et poli où se reflète la pièce. Çà et là, une goutte de vert citron.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3152,6 +3156,8 @@ Familiar things, drawn stroke by stroke with colored pencils. The light is the w
 Kingfisher	Martín pescador
 A kingfisher sits on a thin branch over still, green water. By night the moon finds the blue on its back.	Un martín pescador en una rama fina sobre el agua verde y quieta. De noche, la luna ilumina el azul de su espalda.
 Drawn one stroke at a time.	Dibujado trazo a trazo.
+Bright Metal	Metal brillante
+Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.	Pequeños objetos de metal grueso y pulido que reflejan la sala. Aquí y allá, una gota de verde lima.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4228,6 +4234,8 @@ Familiar things, drawn stroke by stroke with colored pencils. The light is the w
 Kingfisher	カワセミ
 A kingfisher sits on a thin branch over still, green water. By night the moon finds the blue on its back.	静かな緑の水の上、細い枝にとまる一羽のカワセミ。夜は月の光が、背中の青をそっと照らします。
 Drawn one stroke at a time.	一本ずつ、線を重ねて。
+Bright Metal	かがやく金属
+Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.	まわりの部屋を映す、厚くなめらかな金属の小さなものたち。ところどころにライムグリーンをひとしずく。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5304,3 +5312,5 @@ Familiar things, drawn stroke by stroke with colored pencils. The light is the w
 Kingfisher	물총새
 A kingfisher sits on a thin branch over still, green water. By night the moon finds the blue on its back.	잔잔한 초록빛 물 위, 가는 가지에 물총새 한 마리가 앉아 있어요. 밤에는 달빛이 등의 푸른빛을 비춰요.
 Drawn one stroke at a time.	한 획씩, 정성껏 그렸어요.
+Bright Metal	빛나는 금속
+Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.	주변 방을 비추는 두툼하고 매끈한 금속으로 만든 작은 물건들. 군데군데 라임빛 한 방울.

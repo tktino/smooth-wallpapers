@@ -3754,6 +3754,47 @@
      "solid": 0.3
     }
    }
+  },
+  {
+   "id": "bright-metal",
+   "name": "Bright Metal",
+   "about": "Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.",
+   "tags": [
+    "metal",
+    "silver",
+    "chrome",
+    "mirror",
+    "polished",
+    "liquid",
+    "glossy",
+    "modern",
+    "lilac",
+    "lime"
+   ],
+   "colors": [
+    "#E6E3EE",
+    "#ACA2C5",
+    "#443D5A",
+    "#14131B",
+    "#B9D81C"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.8,
+     "solid": 0.55
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.8,
+     "solid": 0.55
+    }
+   }
   }
  ]
 }
