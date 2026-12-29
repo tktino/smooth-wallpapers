@@ -3298,6 +3298,45 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "dial-up-tunes",
+   "name": "Dial-Up Tunes",
+   "about": "Raised gray buttons, each with a flat sign in large dots: a red telephone, a floppy, a cassette, a joystick.",
+   "tags": [
+    "pixels",
+    "retro",
+    "buttons",
+    "gray",
+    "music",
+    "flat"
+   ],
+   "colors": [
+    "#C0C0C0",
+    "#E01818",
+    "#000080",
+    "#FFD800",
+    "#00A030",
+    "#1C62E0",
+    "#A0209C"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

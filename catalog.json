@@ -2299,6 +2299,147 @@
    }
   },
   {
+   "id": "past-bedtime",
+   "name": "Past Bedtime",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "pixels",
+    "retro",
+    "desk",
+    "screen",
+    "discs",
+    "blinds",
+    "glow",
+    "music",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#4E2F1B",
+    "#224549",
+    "#935D33",
+    "#B2A37D"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/past-bedtime/preview/thumb.webp",
+     "bytes": 5424,
+     "sha256": "ed96e8d4b76b6de7569bca9d272e8c9955ca6f5d8b72ab7f3e05001427da8397",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/past-bedtime/preview/tall.webp",
+     "bytes": 59058,
+     "sha256": "d44cb59e44d3ae36164e3a45d69121b78eda7b0f83cf78c47b2b55b4e5c16319",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/past-bedtime/preview/wide.webp",
+     "bytes": 38812,
+     "sha256": "b43e40c7495a532dc0b19d7e4786445f9601e9e8f6ad8cc62877fbc9e134dcd6",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/past-bedtime/tall-1.webp",
+      "bytes": 210060,
+      "sha256": "5aba15de8a07a76432fc087449fb089a2b57a5c962ec220f145a93903c839912",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/past-bedtime/wide-1.webp",
+      "bytes": 245222,
+      "sha256": "dceaaeea1f7d1bedef9a9e1c5b76bd9d700b55381fe893e95b91290ef2213cf5",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/past-bedtime/front-tall-1.webp",
+      "bytes": 14418,
+      "sha256": "316e53fb4eba0aa2e0caafc35c2e58e6f259773ffe1abadf3a77408712d59583",
+      "w": 1082,
+      "h": 1095
+     },
+     "frontWide": {
+      "path": "wallpapers/past-bedtime/front-wide-1.webp",
+      "bytes": 14776,
+      "sha256": "10d4389e5605676ee1e362a7896ab57dd3ad546b72dec60404cecab2973b56d8",
+      "w": 2200,
+      "h": 655
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/past-bedtime/tall-3.webp",
+      "bytes": 228786,
+      "sha256": "71886cc1632ed5c022bb77ab660268580fb888a0d3700bdb93c96e75b44f5f4f",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/past-bedtime/wide-3.webp",
+      "bytes": 228076,
+      "sha256": "e3b8569cdcb9f3ce362a9244ee20754c1958fa2b7bf6a57ed2df98d3b10d218d",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/past-bedtime/front-tall-3.webp",
+      "bytes": 20378,
+      "sha256": "806dc19b2be2557553564641aa4dd45aa012ef0435d9413a52940e508cd3fc44",
+      "w": 1082,
+      "h": 1095
+     },
+     "frontWide": {
+      "path": "wallpapers/past-bedtime/front-wide-3.webp",
+      "bytes": 17064,
+      "sha256": "f065233b6603e633041669f85c5914bd52beb25c94ca44fa1e750235385b7824",
+      "w": 2200,
+      "h": 655
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/past-bedtime/depth-tall.webp",
+     "bytes": 1162,
+     "sha256": "6c1194378163f741a8dcfdaf1fe80ca047fbb472d8c47dc26c014dc16fd207a7",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/past-bedtime/depth-wide.webp",
+     "bytes": 2168,
+     "sha256": "fd342c281d5c8d9f3e17b403ea453ae448aab854d3f907fec699546fbd3c31f2",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2176
+    ],
+    "wide": [
+     0.5,
+     0.2176
+    ]
+   }
+  },
+  {
    "id": "quiet-weave",
    "name": "Quiet Weave",
    "kind": "scene",

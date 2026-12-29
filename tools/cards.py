@@ -618,6 +618,16 @@ def glassrod(s, night, dock):
 
 
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
+def window(s, night, dock):
+    """A plain gray window: light above and left, black below and right, a navy bar at the top, and a sunken white list. The dock is the same gray plate without the bar and the list."""
+    k = np.floor(s.e / 2); lit = s.x + s.y < 104; hi, face, low = ("#FFFFFF", "#C0C0C0", "#808080") if not night else ("#9A9AA6", "#4A4A54", "#26262E"); X, Y = np.floor(s.x / 2), np.floor(s.y / 2)
+    if dock: s.lay(face, k >= 0)
+    else:
+        list_ = (X >= 5) & (X <= 46) & (Y >= 10) & (Y <= 46); s.lay(face, (k >= 0) & ~list_); s.lay("#000080" if not night else "#1C1C9C", (X >= 3) & (X <= 48) & (Y >= 3) & (Y <= 7))
+        s.lay(low, (X >= 3) & (X <= 48) & (Y >= 8) & (Y <= 48) & ~((X >= 4) & (Y >= 9))); s.lay("#000000", (X >= 4) & (X <= 47) & (Y >= 9) & (Y <= 47) & ~list_ & ((X == 4) | (Y == 9))); s.lay(hi, ((X == 48) & (Y >= 8) & (Y <= 48)) | ((Y == 48) & (X >= 3) & (X <= 48)))
+    s.lay(hi, (k == 0) & lit); s.lay("#000000", (k == 0) & ~lit); s.lay(low, (k == 1) & ~lit)
+
+
 def clear(s, night, dock):
     """Clear plastic with light from above. The card is calm: a thin dark rim and one bright line inside. The dock is thick: a bright field in the upper part, and light that gathers at the foot."""
     up, low = np.clip(s.up, 0, 1), np.clip(-s.up, 0, 1); s.lay("#FFFFFF", soft((1.7 - np.abs(s.e - 1.7)) * 1.8) * (.20 + .8 * up) * (.30 if night else .95))
@@ -684,6 +694,7 @@ OF = {
     "into-the-wind": ("hammered-copper", riveted, 0, 24, 24, "Lora", "Soft", "Into the Wind", "Beaten copper, green with weather, above the evening clouds.", ("#2A1A18", "#FAEFE2", "#A5421B"), ("#F6ECDD", "#17223F", "#F0A070")),
     "clear-desk": ("paper-and-steel", clear, 0, 20, 20, "Inter", "Soft", "Clear Desk", "Everything is put away, and the sun is still out.", ("#1E2A36", "#E9ECEE", "#941C12"), ("#EEF2F7", "#1B2129", "#FFB86B")),
     "long-way-round": ("blown-glass", glassrod, 0, 24, 24, "Lora", "Soft", "Long Way Round", "Clear glass, deep color and the last light on wet sand.", ("#1C2A2C", "#F6F1E8", "#0E6F62"), ("#EAF3F0", "#10243A", "#7FD9C2")),
+    "past-bedtime": ("dial-up-tunes", window, 6, 4, 21, "Inter", "Square", "Past Bedtime", "The house is asleep, and one song is still on its way.", ("#000000", "#FFFFFF", "#000080"), ("#F4F4F0", "#14141C", "#FFD800")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),
@@ -695,6 +706,7 @@ OF = {
     "office-blue": ("office-blue", stepped, 6, 8, 20, "Inter", "Soft", "Office Blue", "The meeting is over. The sea is still there.", ("#16294F", "#F1F5FA", "#1F4F9C"), ("#EAF1FC", "#13224A", "#FFD98A")),
 }
 
+TILE = {"past-bedtime": (("#FFFFFF", "#C0C0C0"), ("#14141C", "#4A4A54"))}          # card, and dock with plates, by day and at night, where the two differ
 WALL = {"sixteen-colors": "quiet-weave", "office-blue": "far-light"}          # where the wallpaper has a name of its own
 
 
@@ -730,18 +742,19 @@ def make(ident):
     for part, (ink, panel, accent) in zip(("day", "night"), sides):
         d = to / part; d.mkdir(parents=True, exist_ok=True)
         Image.new("RGB", (48, 48), tuple(int(panel[i:i + 2], 16) for i in (1, 3, 5))).save(d / "tile.webp", "WEBP", lossless=True)
+        if ident in TILE: Image.new("RGB", (48, 48), rgb8(TILE[ident][part == "night"][0])).save(d / "tile.webp", "WEBP", lossless=True); Image.new("RGB", (48, 48), rgb8(TILE[ident][part == "night"][1])).save(d / "dock-tile.webp", "WEBP", lossless=True)
         for f, r in (("border", corner), ("dock", 32)):               # the dock is always as round as 32, so it has an edge of its own
             s = Sheet(r, dot); edge(s, part == "night", f == "dock"); s.save(d / f"{f}.webp")
         for k in range(3):
-            if edge is raised:
-                pressed(panel, k, part == "night").save(d / f"plate-{k}.webp", "WEBP", lossless=True)
+            if edge in (raised, window):
+                pressed(TILE[ident][part == "night"][1] if ident in TILE else panel, k, part == "night").save(d / f"plate-{k}.webp", "WEBP", lossless=True)
             elif edge is stepped:
                 mixed(panel, k, part == "night").save(d / f"plate-{k}.webp", "WEBP", lossless=True)
             elif edge is clear:
                 button(panel, k, part == "night").save(d / f"plate-{k}.webp", "WEBP", quality=94, method=6)
             else:
                 plate(panel, k).save(d / f"plate-{k}.webp", "WEBP", quality=90, method=6)
-        w = lambda f, r: {"tile": f"{part}/tile.webp", "border": f"{part}/{f}.webp", "slice": 120, "corner": r * 3, "inset": inset}
+        w = lambda f, r: {"tile": f"{part}/{'dock-' if f == 'dock' and ident in TILE else ''}tile.webp", "border": f"{part}/{f}.webp", "slice": 120, "corner": r * 3, "inset": inset}
         o[part] = {"ink": ink, "panel": panel, "accent": accent, "plates": [f"{part}/plate-{k}.webp" for k in range(3)], "sign": {"color": ink, "edge": .12}, "card": w("border", corner), "dock": w("dock", 32)}
     (to / "theme.json").write_text(json.dumps(o, indent=2, ensure_ascii=False) + "\n")
 

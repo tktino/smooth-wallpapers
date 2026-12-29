@@ -47316,6 +47316,490 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "dial-up-tunes",
+   "name": "Dial-Up Tunes",
+   "about": "Raised gray buttons, each with a flat sign in large dots: a red telephone, a floppy, a cassette, a joystick.",
+   "tags": [
+    "pixels",
+    "retro",
+    "buttons",
+    "gray",
+    "music",
+    "flat"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "colors": [
+    "#C0C0C0",
+    "#E01818",
+    "#000080",
+    "#FFD800",
+    "#00A030",
+    "#1C62E0",
+    "#A0209C"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/dial-up-tunes/preview/day.webp",
+     "bytes": 24262,
+     "sha256": "357a695d62784ae369bdf0e28862095ecdfcdbce1446802080a4fda69b7021b4"
+    },
+    "night": {
+     "path": "icons/dial-up-tunes/preview/night.webp",
+     "bytes": 24530,
+     "sha256": "2b16a7d6bca864cd7f1a611c3f5d16ba6ecf75e021973b8ec20d9c7e8e6b6d46"
+    }
+   },
+   "files": {
+    "assistant.webp": {
+     "path": "icons/dial-up-tunes/assistant.webp",
+     "bytes": 2804,
+     "sha256": "7a39e90abcdaeb7e66877a4d847e5ec96c343264b8319bea291662185de9b498"
+    },
+    "bank.webp": {
+     "path": "icons/dial-up-tunes/bank.webp",
+     "bytes": 2608,
+     "sha256": "b6fb3562a5efc5eb6859fe4be3b9b886620d09b36a44ec01c5c23c278cf05669"
+    },
+    "books.webp": {
+     "path": "icons/dial-up-tunes/books.webp",
+     "bytes": 2562,
+     "sha256": "b21880e741f0bd4c335048419445af9d6da19cfd8aa6f312e4d0e3e9156ac4b0"
+    },
+    "browser.webp": {
+     "path": "icons/dial-up-tunes/browser.webp",
+     "bytes": 3492,
+     "sha256": "20397fcb9a8546c50eefb69a9a214182d9af1a69da3a09faed5978f3d97dc226"
+    },
+    "calculator.webp": {
+     "path": "icons/dial-up-tunes/calculator.webp",
+     "bytes": 3396,
+     "sha256": "951bad135a8cd52c166be07143587e6d04d2d5b77933db7d7a0c9e6d8f29246b"
+    },
+    "calendar.webp": {
+     "path": "icons/dial-up-tunes/calendar.webp",
+     "bytes": 2216,
+     "sha256": "48e40c0e904790a8f37a25907357760c5b93c3cc50ce63e4949beb12e453ef27"
+    },
+    "calm.webp": {
+     "path": "icons/dial-up-tunes/calm.webp",
+     "bytes": 3156,
+     "sha256": "8343bb4ff985377222e6faf5cc61933ff3f8d005074e3e8da114eea8f991e2be"
+    },
+    "camera.webp": {
+     "path": "icons/dial-up-tunes/camera.webp",
+     "bytes": 3364,
+     "sha256": "7929137837dd0cdd6ccd9409582b8d85f3b6cb4d683c713a892112cc29d7da14"
+    },
+    "car.webp": {
+     "path": "icons/dial-up-tunes/car.webp",
+     "bytes": 3936,
+     "sha256": "f6d63a789bcb2bff1e9fbf20c15eab38a87a38b64f0f2652ed2030ad08608a65"
+    },
+    "clock.webp": {
+     "path": "icons/dial-up-tunes/clock.webp",
+     "bytes": 3716,
+     "sha256": "83770fb6c2173f4b1903b08527ec9a51441c7c123431a56bdeb9e7a92e281f6b"
+    },
+    "cloud.webp": {
+     "path": "icons/dial-up-tunes/cloud.webp",
+     "bytes": 3718,
+     "sha256": "544eeaf46dd050f97d83eb59f73c1608de6aefb2372241f4397528493bb1cccb"
+    },
+    "coffee.webp": {
+     "path": "icons/dial-up-tunes/coffee.webp",
+     "bytes": 2248,
+     "sha256": "505248d0a8580e73296167fbcb38c23b4e9173e284e14a2e3301d9e21378afb7"
+    },
+    "compass.webp": {
+     "path": "icons/dial-up-tunes/compass.webp",
+     "bytes": 5226,
+     "sha256": "46a6611a69113f86c61e894b99280244055fe930423f413bb7151f6a44fa7882"
+    },
+    "contacts.webp": {
+     "path": "icons/dial-up-tunes/contacts.webp",
+     "bytes": 2794,
+     "sha256": "a14258724543aa1e389fbaa5a3bc30375bda417ddc01d990587b7bdf6e2927e2"
+    },
+    "downloads.webp": {
+     "path": "icons/dial-up-tunes/downloads.webp",
+     "bytes": 2590,
+     "sha256": "638f75f3a2a25bc1b500f88f7d33497b8ca87b631f67d227124f01244d0cf9ce"
+    },
+    "drawing.webp": {
+     "path": "icons/dial-up-tunes/drawing.webp",
+     "bytes": 4310,
+     "sha256": "ece7ba542c7f094c3550ea5b05cb86d71240e3c1c95027d4bbec53ff94706f9e"
+    },
+    "files.webp": {
+     "path": "icons/dial-up-tunes/files.webp",
+     "bytes": 1934,
+     "sha256": "48a5e1983e49bbf5d8be13e2d53060345f1d2b787bd4d9614799a9fbac6846ae"
+    },
+    "fitness.webp": {
+     "path": "icons/dial-up-tunes/fitness.webp",
+     "bytes": 2282,
+     "sha256": "5a320f5a6f4faa8e56422d2dd9a0a128ae7f521a84677a7f334dd61ccddea553"
+    },
+    "flashlight.webp": {
+     "path": "icons/dial-up-tunes/flashlight.webp",
+     "bytes": 4776,
+     "sha256": "3bdbb54bb96d7541f48ca52ead78f9b3ea21a9f49503debb51782671bd728115"
+    },
+    "flights.webp": {
+     "path": "icons/dial-up-tunes/flights.webp",
+     "bytes": 3732,
+     "sha256": "ddfb885f675a20c815346891646edb81e75feaf50f25d4c350c2b76405793b3a"
+    },
+    "food.webp": {
+     "path": "icons/dial-up-tunes/food.webp",
+     "bytes": 4340,
+     "sha256": "d48bcba65018af3602e1e77827436fbd5b9e06555581d2718a4634b23278602a"
+    },
+    "games.webp": {
+     "path": "icons/dial-up-tunes/games.webp",
+     "bytes": 3898,
+     "sha256": "49e01e469b56f5a598cd36cea8145f971f1eccefca1ae8a3712ae5cecf09825a"
+    },
+    "gifts.webp": {
+     "path": "icons/dial-up-tunes/gifts.webp",
+     "bytes": 3618,
+     "sha256": "7eb4dbc3da1bce27bbc9e3caf9bac493876b4b9c260769f94e3dae31df5a5b2a"
+    },
+    "health.webp": {
+     "path": "icons/dial-up-tunes/health.webp",
+     "bytes": 4540,
+     "sha256": "6f870647ba3718264b17d57abe125c543e00413602e532b0b5d76753dfc12e8d"
+    },
+    "home.webp": {
+     "path": "icons/dial-up-tunes/home.webp",
+     "bytes": 3432,
+     "sha256": "7ca4687e7c7ef5c5a4965b98393c749ffa335291cfc812fe9219a86cd6ab24d0"
+    },
+    "mail.webp": {
+     "path": "icons/dial-up-tunes/mail.webp",
+     "bytes": 2992,
+     "sha256": "c707348b3599fd3cfe89882cb8b0c354441165d4fe84c037a4cf230c39c252fa"
+    },
+    "maps.webp": {
+     "path": "icons/dial-up-tunes/maps.webp",
+     "bytes": 5174,
+     "sha256": "2de893f096c7b69795ced92d693342d8b4e08160737fed8bc09e7a7ee4de72e3"
+    },
+    "meetings.webp": {
+     "path": "icons/dial-up-tunes/meetings.webp",
+     "bytes": 2156,
+     "sha256": "fce657d6e77abe4194ae51233acef48a8fe0538280e125b4fd686f7f5127a872"
+    },
+    "messages.webp": {
+     "path": "icons/dial-up-tunes/messages.webp",
+     "bytes": 2406,
+     "sha256": "4271f1357fc8b80cdfb3f45776e03005fcd462ca67c2f66cde2b15dac3414704"
+    },
+    "music.webp": {
+     "path": "icons/dial-up-tunes/music.webp",
+     "bytes": 4186,
+     "sha256": "badbd7e6be8a52d5d8d0ff03ca0913feb477252a0a55182e9e9c2e6486f73f74"
+    },
+    "news.webp": {
+     "path": "icons/dial-up-tunes/news.webp",
+     "bytes": 2020,
+     "sha256": "60217bd29686ce242d2a19dff1732b10174dc32bd329465f7467133bb4f1a95a"
+    },
+    "notes.webp": {
+     "path": "icons/dial-up-tunes/notes.webp",
+     "bytes": 3630,
+     "sha256": "25ddbe349f705e4337404e84e2533b7edd6cfd29211781956b04929e7738b30f"
+    },
+    "passwords.webp": {
+     "path": "icons/dial-up-tunes/passwords.webp",
+     "bytes": 4854,
+     "sha256": "9eb8513efa369b250b47683afbc2bb9d5172aa0b2c9316bd31889cea3bbc8641"
+    },
+    "people.webp": {
+     "path": "icons/dial-up-tunes/people.webp",
+     "bytes": 4144,
+     "sha256": "c1e94ea62c996ab71b8bc388fee090c5d65bfbba6de257a28443b863c8ad6a62"
+    },
+    "pets.webp": {
+     "path": "icons/dial-up-tunes/pets.webp",
+     "bytes": 2252,
+     "sha256": "b49a606ca14e65d3f560bb14e206138abce5e2349741f8bfe81fdb3d772864ed"
+    },
+    "phone.webp": {
+     "path": "icons/dial-up-tunes/phone.webp",
+     "bytes": 4184,
+     "sha256": "f3df6e4affc462199297a7a74b402c4ea89e21f3e2baa4e495cef55518b8380d"
+    },
+    "photos.webp": {
+     "path": "icons/dial-up-tunes/photos.webp",
+     "bytes": 2608,
+     "sha256": "6c90dfc9ffa2d794e85e6bdcb4ac21ddd919983ac00e73ebec3c4134ed0cb040"
+    },
+    "plants.webp": {
+     "path": "icons/dial-up-tunes/plants.webp",
+     "bytes": 4636,
+     "sha256": "2aad0d44ac2a09933bdd9a3d59aeeca5c633e4fbd30737abf9ba12cb3fe2d91b"
+    },
+    "podcasts.webp": {
+     "path": "icons/dial-up-tunes/podcasts.webp",
+     "bytes": 3918,
+     "sha256": "b9203ddd8c2b913c07bea8fb119da4b143f752b123377daebc4819a27f975d90"
+    },
+    "radio.webp": {
+     "path": "icons/dial-up-tunes/radio.webp",
+     "bytes": 4070,
+     "sha256": "781e51bb42747bcc461a9f34fc2b409848e06b42f73c0c8b8c8ea4b1e1057e7a"
+    },
+    "recipes.webp": {
+     "path": "icons/dial-up-tunes/recipes.webp",
+     "bytes": 2562,
+     "sha256": "dbabdca187e12d530db9f81f0dc328480d57077ae11aef250706580d2fb4b9ee"
+    },
+    "recorder.webp": {
+     "path": "icons/dial-up-tunes/recorder.webp",
+     "bytes": 2354,
+     "sha256": "fee7c7dd28e5a50da649daee74473501ed87af4a4ba26f1a746a6b6d5dc0b557"
+    },
+    "scanner.webp": {
+     "path": "icons/dial-up-tunes/scanner.webp",
+     "bytes": 2626,
+     "sha256": "7ad721d16cf9159c4bb9fbc95e07f4bb5f948ce10e1175e804d90d5d60d45138"
+    },
+    "school.webp": {
+     "path": "icons/dial-up-tunes/school.webp",
+     "bytes": 2990,
+     "sha256": "c4ad6dbc56eec7bef96808fc55013dfe91c05a173124ccf389f9297fe1b2b6e4"
+    },
+    "search.webp": {
+     "path": "icons/dial-up-tunes/search.webp",
+     "bytes": 4714,
+     "sha256": "e1edc6b1ab8b30940037ef4f203e9dc5cb6aba05aa9229a50ba05a45fa8987e6"
+    },
+    "security.webp": {
+     "path": "icons/dial-up-tunes/security.webp",
+     "bytes": 2198,
+     "sha256": "1e22642ac201ddd6bfaf8399dc5df4fc171f4423005eaaa8156439dba89b851e"
+    },
+    "settings.webp": {
+     "path": "icons/dial-up-tunes/settings.webp",
+     "bytes": 2824,
+     "sha256": "73edb4bd15840d87c2187154193d824b9862d702246e84bbd594e7d4ccb4592a"
+    },
+    "shopping.webp": {
+     "path": "icons/dial-up-tunes/shopping.webp",
+     "bytes": 2348,
+     "sha256": "4b2ffd97af8308fc8fe118320bfc5e8a5a79e8b1b2bf6c1add5d6838875c6ee9"
+    },
+    "sleep.webp": {
+     "path": "icons/dial-up-tunes/sleep.webp",
+     "bytes": 2970,
+     "sha256": "f6ab8b30ad418d6b484efde9b8ebd8584d93126c2b1756bee0addd4ac416b6f1"
+    },
+    "sports.webp": {
+     "path": "icons/dial-up-tunes/sports.webp",
+     "bytes": 5278,
+     "sha256": "42b47c5012d912c1584eaff923d11741d7c8a2202786ce5fff7813346a53d0c4"
+    },
+    "store.webp": {
+     "path": "icons/dial-up-tunes/store.webp",
+     "bytes": 3622,
+     "sha256": "b93c306602eb39f7024d63ea0a117648765f66095824b9f640a06b63bc954c5d"
+    },
+    "tasks.webp": {
+     "path": "icons/dial-up-tunes/tasks.webp",
+     "bytes": 3374,
+     "sha256": "a13474d8837d32e237fe60ed3a220749925f0aefb3272b34469d1604962b26b2"
+    },
+    "tickets.webp": {
+     "path": "icons/dial-up-tunes/tickets.webp",
+     "bytes": 4104,
+     "sha256": "439bc85e518d1548266a703ed660d472c75e04e040fdd390030be10f1a5daa51"
+    },
+    "train.webp": {
+     "path": "icons/dial-up-tunes/train.webp",
+     "bytes": 2778,
+     "sha256": "b3f9fc2f8a01912c26ac445caa2d8b925ffa00afb1f63de0a61e98ccf628e4ad"
+    },
+    "translate.webp": {
+     "path": "icons/dial-up-tunes/translate.webp",
+     "bytes": 3750,
+     "sha256": "13e299012ccad40ad082078d6e208c45d897207fc1f494866272056e1abb1a0f"
+    },
+    "travel.webp": {
+     "path": "icons/dial-up-tunes/travel.webp",
+     "bytes": 3366,
+     "sha256": "ae665b03560f2d42254ac4559bce06ea8d9489f6fe430187613d92a3c7007a2d"
+    },
+    "tv.webp": {
+     "path": "icons/dial-up-tunes/tv.webp",
+     "bytes": 3324,
+     "sha256": "04b511351477efa2df90bfdf342fb54397ff05aba00f039d6d7f86068eaf3496"
+    },
+    "video.webp": {
+     "path": "icons/dial-up-tunes/video.webp",
+     "bytes": 1996,
+     "sha256": "b833fca5f5a10f5144d19e959f3ad175c508bf17d2018ea00ae3be4afadc3d59"
+    },
+    "wallet.webp": {
+     "path": "icons/dial-up-tunes/wallet.webp",
+     "bytes": 2176,
+     "sha256": "e13264731dafb86f751986e90825ec8b404ed9daeb904cf0924574f57f2bd303"
+    },
+    "weather.webp": {
+     "path": "icons/dial-up-tunes/weather.webp",
+     "bytes": 4976,
+     "sha256": "f025ae4be7e6fc1d292ff46437fa094bd3414d144e14d870d0c363069946c72a"
+    },
+    "work.webp": {
+     "path": "icons/dial-up-tunes/work.webp",
+     "bytes": 2320,
+     "sha256": "05de06e4949f8fc2c35e8a05dc5b297e2f6cf04aa7ebba3a47cb6a45a74984c3"
+    }
+   },
+   "bytes": 204568,
+   "day": {
+    "drawn": {
+     "assistant": "assistant.webp",
+     "bank": "bank.webp",
+     "books": "books.webp",
+     "browser": "browser.webp",
+     "calculator": "calculator.webp",
+     "calendar": "calendar.webp",
+     "calm": "calm.webp",
+     "camera": "camera.webp",
+     "car": "car.webp",
+     "clock": "clock.webp",
+     "cloud": "cloud.webp",
+     "coffee": "coffee.webp",
+     "compass": "compass.webp",
+     "contacts": "contacts.webp",
+     "downloads": "downloads.webp",
+     "drawing": "drawing.webp",
+     "files": "files.webp",
+     "fitness": "fitness.webp",
+     "flashlight": "flashlight.webp",
+     "flights": "flights.webp",
+     "food": "food.webp",
+     "games": "games.webp",
+     "gifts": "gifts.webp",
+     "health": "health.webp",
+     "home": "home.webp",
+     "mail": "mail.webp",
+     "maps": "maps.webp",
+     "meetings": "meetings.webp",
+     "messages": "messages.webp",
+     "music": "music.webp",
+     "news": "news.webp",
+     "notes": "notes.webp",
+     "passwords": "passwords.webp",
+     "people": "people.webp",
+     "pets": "pets.webp",
+     "phone": "phone.webp",
+     "photos": "photos.webp",
+     "plants": "plants.webp",
+     "podcasts": "podcasts.webp",
+     "radio": "radio.webp",
+     "recipes": "recipes.webp",
+     "recorder": "recorder.webp",
+     "scanner": "scanner.webp",
+     "school": "school.webp",
+     "search": "search.webp",
+     "security": "security.webp",
+     "settings": "settings.webp",
+     "shopping": "shopping.webp",
+     "sleep": "sleep.webp",
+     "sports": "sports.webp",
+     "store": "store.webp",
+     "tasks": "tasks.webp",
+     "tickets": "tickets.webp",
+     "train": "train.webp",
+     "translate": "translate.webp",
+     "travel": "travel.webp",
+     "tv": "tv.webp",
+     "video": "video.webp",
+     "wallet": "wallet.webp",
+     "weather": "weather.webp",
+     "work": "work.webp"
+    },
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": {
+     "assistant": "assistant.webp",
+     "bank": "bank.webp",
+     "books": "books.webp",
+     "browser": "browser.webp",
+     "calculator": "calculator.webp",
+     "calendar": "calendar.webp",
+     "calm": "calm.webp",
+     "camera": "camera.webp",
+     "car": "car.webp",
+     "clock": "clock.webp",
+     "cloud": "cloud.webp",
+     "coffee": "coffee.webp",
+     "compass": "compass.webp",
+     "contacts": "contacts.webp",
+     "downloads": "downloads.webp",
+     "drawing": "drawing.webp",
+     "files": "files.webp",
+     "fitness": "fitness.webp",
+     "flashlight": "flashlight.webp",
+     "flights": "flights.webp",
+     "food": "food.webp",
+     "games": "games.webp",
+     "gifts": "gifts.webp",
+     "health": "health.webp",
+     "home": "home.webp",
+     "mail": "mail.webp",
+     "maps": "maps.webp",
+     "meetings": "meetings.webp",
+     "messages": "messages.webp",
+     "music": "music.webp",
+     "news": "news.webp",
+     "notes": "notes.webp",
+     "passwords": "passwords.webp",
+     "people": "people.webp",
+     "pets": "pets.webp",
+     "phone": "phone.webp",
+     "photos": "photos.webp",
+     "plants": "plants.webp",
+     "podcasts": "podcasts.webp",
+     "radio": "radio.webp",
+     "recipes": "recipes.webp",
+     "recorder": "recorder.webp",
+     "scanner": "scanner.webp",
+     "school": "school.webp",
+     "search": "search.webp",
+     "security": "security.webp",
+     "settings": "settings.webp",
+     "shopping": "shopping.webp",
+     "sleep": "sleep.webp",
+     "sports": "sports.webp",
+     "store": "store.webp",
+     "tasks": "tasks.webp",
+     "tickets": "tickets.webp",
+     "train": "train.webp",
+     "translate": "translate.webp",
+     "travel": "travel.webp",
+     "tv": "tv.webp",
+     "video": "video.webp",
+     "wallet": "wallet.webp",
+     "weather": "weather.webp",
+     "work": "work.webp"
+    },
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

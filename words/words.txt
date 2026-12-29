@@ -989,6 +989,11 @@ Blown from one deep color and clear glass, the rims a little uneven. Light comes
 Long Way Round	Der lange Weg
 A glass float has come ashore after years at sea. The evening shines through it, and at night the moon.	Nach Jahren auf See liegt eine Glaskugel am Strand. Der Abend scheint hindurch, nachts der Mond.
 Clear glass, deep color and the last light on wet sand.	Klares Glas, tiefe Farbe und das letzte Licht auf nassem Sand.
+Dial-Up Tunes	Lieder per Modem
+Raised gray buttons, each with a flat sign in large dots: a red telephone, a floppy, a cassette, a joystick.	Erhabene graue Knöpfe, jeder mit einem flachen Bild aus groben Punkten: ein rotes Telefon, eine Diskette, eine Kassette, ein Joystick.
+Past Bedtime	Längst Schlafenszeit
+A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.	Ein Schreibtisch aus Punkten: ein Röhrenbildschirm, ein Stapel CDs, Stifte im Becher. Tagsüber fällt die Sonne durch die Jalousie, nachts leuchtet nur der Bildschirm.
+The house is asleep, and one song is still on its way.	Das Haus schläft, und ein Lied ist noch unterwegs.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1984,6 +1989,11 @@ Blown from one deep color and clear glass, the rims a little uneven. Light comes
 Long Way Round	Le grand détour
 A glass float has come ashore after years at sea. The evening shines through it, and at night the moon.	Après des années en mer, un flotteur de verre s’est échoué. Le soir brille au travers et, la nuit, la lune.
 Clear glass, deep color and the last light on wet sand.	Du verre clair, une couleur profonde et la dernière lumière sur le sable mouillé.
+Dial-Up Tunes	Chansons par modem
+Raised gray buttons, each with a flat sign in large dots: a red telephone, a floppy, a cassette, a joystick.	Des boutons gris en relief, chacun avec un dessin plat en gros points : un téléphone rouge, une disquette, une cassette, un joystick.
+Past Bedtime	Bien après l’heure du coucher
+A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.	Un bureau en points : un écran à tube, une pile de CD, des stylos dans une tasse. Le jour, le soleil passe par les stores ; la nuit, seul l’écran est allumé.
+The house is asleep, and one song is still on its way.	La maison dort, et une chanson est encore en route.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2987,6 +2997,11 @@ Blown from one deep color and clear glass, the rims a little uneven. Light comes
 Long Way Round	El camino largo
 A glass float has come ashore after years at sea. The evening shines through it, and at night the moon.	Tras años en el mar, una boya de vidrio llegó a la orilla. La atraviesa la luz de la tarde y, de noche, la luna.
 Clear glass, deep color and the last light on wet sand.	Vidrio claro, color intenso y la última luz sobre la arena mojada.
+Dial-Up Tunes	Canciones por módem
+Raised gray buttons, each with a flat sign in large dots: a red telephone, a floppy, a cassette, a joystick.	Botones grises en relieve, cada uno con un dibujo plano de puntos grandes: un teléfono rojo, un disquete, un casete, un joystick.
+Past Bedtime	Ya es tarde para estar despierto
+A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.	Un escritorio hecho de puntos: una pantalla de tubo, una pila de discos, bolígrafos en una taza. De día entra el sol por la persiana; de noche solo brilla la pantalla.
+The house is asleep, and one song is still on its way.	La casa duerme, y una canción aún está en camino.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4008,6 +4023,11 @@ Blown from one deep color and clear glass, the rims a little uneven. Light comes
 Long Way Round	長い回り道
 A glass float has come ashore after years at sea. The evening shines through it, and at night the moon.	何年も海を旅したガラスの浮き玉が、浜に着きました。夕日が透けて光り、夜は月が照らします。
 Clear glass, deep color and the last light on wet sand.	透きとおるガラス、深い色、濡れた砂に残る光。
+Dial-Up Tunes	ダイヤルアップの歌
+Raised gray buttons, each with a flat sign in large dots: a red telephone, a floppy, a cassette, a joystick.	盛り上がったグレーのボタンに、大きなドットの平らな絵。赤い電話、フロッピー、カセット、ジョイスティック。
+Past Bedtime	寝る時間はとっくに過ぎて
+A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.	ドットで描いた机。ブラウン管の画面、積み重ねたディスク、マグカップのペン。昼はブラインドから日が差し、夜は画面だけが光ります。
+The house is asleep, and one song is still on its way.	家はもう眠っていて、一曲だけがまだ届く途中。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5029,3 +5049,8 @@ Blown from one deep color and clear glass, the rims a little uneven. Light comes
 Long Way Round	먼 길을 돌아
 A glass float has come ashore after years at sea. The evening shines through it, and at night the moon.	여러 해 바다를 떠돌던 유리 부표가 바닷가에 닿았어요. 저녁 빛이 비쳐 들고, 밤에는 달빛이 비쳐요.
 Clear glass, deep color and the last light on wet sand.	맑은 유리와 깊은 색, 젖은 모래 위의 마지막 빛.
+Dial-Up Tunes	전화선 너머의 노래
+Raised gray buttons, each with a flat sign in large dots: a red telephone, a floppy, a cassette, a joystick.	볼록한 회색 단추마다 큰 점으로 그린 납작한 그림. 빨간 전화기, 플로피 디스크, 카세트, 조이스틱.
+Past Bedtime	잘 시간이 지났는데
+A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.	점으로 그린 책상. 브라운관 화면, 쌓아 둔 디스크, 머그잔에 꽂힌 펜. 낮에는 블라인드 사이로 해가 들고, 밤에는 화면만 빛나요.
+The house is asleep, and one song is still on its way.	집은 잠들었고, 노래 한 곡이 아직 오는 중이에요.

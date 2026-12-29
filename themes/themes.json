@@ -50,7 +50,8 @@
     "stay-a-little-longer",
     "into-the-wind",
     "clear-desk",
-    "long-way-round"
+    "long-way-round",
+    "past-bedtime"
    ]
   },
   {
@@ -96,7 +97,8 @@
     "one-more-flight",
     "stay-a-little-longer",
     "into-the-wind",
-    "long-way-round"
+    "long-way-round",
+    "past-bedtime"
    ]
   },
   {
@@ -194,7 +196,8 @@
     "stay-a-little-longer",
     "into-the-wind",
     "clear-desk",
-    "long-way-round"
+    "long-way-round",
+    "past-bedtime"
    ]
   },
   {
@@ -10906,6 +10909,194 @@
      "slice": 120,
      "corner": 96,
      "inset": 24
+    }
+   }
+  },
+  {
+   "id": "past-bedtime",
+   "name": "Past Bedtime",
+   "kind": "scene",
+   "about": "The house is asleep, and one song is still on its way.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "past-bedtime",
+   "icons": "dial-up-tunes",
+   "shape": "Square",
+   "font": "Inter",
+   "corner": 4,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/past-bedtime/preview/day.webp",
+     "bytes": 86296,
+     "sha256": "b03fb693b0cd63f28a20ed988e585ae6dfc74484c8a7beb18b257459291be649",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/past-bedtime/preview/night.webp",
+     "bytes": 91680,
+     "sha256": "6af181bbcaef39822de18911d647cec6b6f8379e0fa2940a6071721bc6a792f4",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/past-bedtime/day/border.webp",
+     "bytes": 146,
+     "sha256": "2dc35c33425c33b5badc65b18ec1ffeec9986b70415a3d88287d749f582bb588",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock-tile.webp": {
+     "path": "themes/past-bedtime/day/dock-tile.webp",
+     "bytes": 44,
+     "sha256": "6e57de7bd91037f98e1a4d9194c8bcb5bc3a1e1d45a61e01559040c25ef832ac",
+     "w": 48,
+     "h": 48
+    },
+    "day/dock.webp": {
+     "path": "themes/past-bedtime/day/dock.webp",
+     "bytes": 246,
+     "sha256": "e02876eb6b7f36d2ddf7fee4d895283f24da40e70cb80c308f19ddd5e6d51495",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/past-bedtime/day/plate-0.webp",
+     "bytes": 98,
+     "sha256": "b7b8647704e2af13bf886a28f5d5e1370d408576e75551cfa950be24c2e24ea8",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/past-bedtime/day/plate-1.webp",
+     "bytes": 98,
+     "sha256": "b7b8647704e2af13bf886a28f5d5e1370d408576e75551cfa950be24c2e24ea8",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/past-bedtime/day/plate-2.webp",
+     "bytes": 98,
+     "sha256": "b7b8647704e2af13bf886a28f5d5e1370d408576e75551cfa950be24c2e24ea8",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/past-bedtime/day/tile.webp",
+     "bytes": 44,
+     "sha256": "87775e6584a080160bc10e77719500ae78746e40d2d76eadcddf1dd35dc52e26",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/past-bedtime/night/border.webp",
+     "bytes": 152,
+     "sha256": "2883fd9476ef33e4850b2759d73b176dc1fb6eaa29fbbea6dc28c062a79fa19e",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock-tile.webp": {
+     "path": "themes/past-bedtime/night/dock-tile.webp",
+     "bytes": 44,
+     "sha256": "d9d2bd0be9c1a8a44bd338ab9db6ff3ab68ecce7cb4ac280f1731899540f471c",
+     "w": 48,
+     "h": 48
+    },
+    "night/dock.webp": {
+     "path": "themes/past-bedtime/night/dock.webp",
+     "bytes": 246,
+     "sha256": "174a33e172403d15931557732b38564e3c4a65bd3394d7c1f0d98bfced7211ac",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/past-bedtime/night/plate-0.webp",
+     "bytes": 96,
+     "sha256": "6aa1216157fa9e4c65dd518d78ec182798d9d4cfe679fc550a7c7998c54e9016",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/past-bedtime/night/plate-1.webp",
+     "bytes": 96,
+     "sha256": "6aa1216157fa9e4c65dd518d78ec182798d9d4cfe679fc550a7c7998c54e9016",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/past-bedtime/night/plate-2.webp",
+     "bytes": 96,
+     "sha256": "6aa1216157fa9e4c65dd518d78ec182798d9d4cfe679fc550a7c7998c54e9016",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/past-bedtime/night/tile.webp",
+     "bytes": 44,
+     "sha256": "4c232a1ba2f8aec6557c61f36158528ec29619b60d2771de3c9e0f2557116032",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 1548,
+   "day": {
+    "ink": "#000000",
+    "panel": "#FFFFFF",
+    "accent": "#000080",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#000000",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 12,
+     "inset": 21
+    },
+    "dock": {
+     "tile": "day/dock-tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 21
+    }
+   },
+   "night": {
+    "ink": "#F4F4F0",
+    "panel": "#14141C",
+    "accent": "#FFD800",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F4F4F0",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 12,
+     "inset": 21
+    },
+    "dock": {
+     "tile": "night/dock-tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 21
     }
    }
   },
