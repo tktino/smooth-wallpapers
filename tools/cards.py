@@ -665,6 +665,22 @@ def waxen(s, night, dock):
     s.lay(np.clip(c, 0, 1), body); s.lay("#8A4208" if night else "#8C6E42", body * np.exp(-((s.e - w) / .55) ** 2) * .42); s.lay("#FFFFFF", body * np.exp(-((s.e - 1.9) / .75) ** 2) * np.clip(.20 + .45 * lit, 0, .6))
 
 
+def goldseam(s, night, dock):
+    """A rounded rim of cream glaze, bare clay at its outer edge. It broke once at the lower right corner, and one thin seam of gold holds it."""
+    w = 5.4; lit = s.up + s.left; inside = soft(s.e * 3); body = inside * soft((w - s.e) * 2.6); u = np.clip(s.e / w, 0, 1)
+    s.lay("#000000" if night else "#5A3A1E", np.exp(-(np.maximum(s.e - w, 0) / 1.5) ** 1.2) * inside * (.45 if night else .24))
+    low, high = (rgb("#8F7B5C"), rgb("#DCCBA8")) if night else (rgb("#CDB88F"), rgb("#FFFBF0")); round_ = np.sin(np.pi * u ** .8)
+    s.lay(low + (high - low) * np.clip(.34 + .52 * round_ + .20 * lit, 0, 1)[..., None], body); s.lay("#FFFFFF", body * np.exp(-((s.e - 2.0) / .5) ** 2) * np.clip(lit, 0, 1) * (.35 if night else .8))
+    s.lay("#7C5636" if night else "#B98A5C", inside * soft((.95 - s.e) * 3))
+    k = .92 if dock else 1; way = [(104 - a * k, 104 - b * k) for a, b in ((-1, 36), (3, 34.2), (6.5, 31), (8.2, 26.5), (10.8, 22.8), (15.2, 20.4), (18.2, 17.6), (19.6, 12.6), (21.4, 8.8), (24.6, 6.4), (26.2, 3.2), (26.8, -1))]
+    d, side = np.full((N, N), 99.), np.zeros((N, N))
+    for (x0, y0), (x1, y1) in zip(way, way[1:]):
+        dx, dy = x1 - x0, y1 - y0; g = np.hypot(dx, dy); t = np.clip(((s.x - x0) * dx + (s.y - y0) * dy) / g ** 2, 0, 1); ox, oy = s.x - x0 - t * dx, s.y - y0 - t * dy; h = np.hypot(ox, oy); near = h < d; d = np.where(near, h, d); side = np.where(near, -(ox + oy) / 1.41, side)
+    thick = .78 + .16 * np.sin(s.x * .9 + 1) + .10 * np.sin(s.y * 1.7); s.lay("#2A1608", np.exp(-(np.maximum(d - thick, 0) / .55) ** 1.3) * inside * (.5 if night else .30))
+    tone = np.clip(.52 + side / thick * .42, 0, 1)[..., None]; dark, gold, pale = rgb("#A66A14"), rgb("#E6A936"), rgb("#FFE59A")
+    s.lay(np.where(tone < .5, dark + (gold - dark) * tone * 2, gold + (pale - gold) * (tone * 2 - 1)), inside * soft((thick - d) * 3))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 def window(s, night, dock):
     """A plain gray window: light above and left, black below and right, a navy bar at the top, and a sunken white list. The dock is the same gray plate without the bar and the list."""
@@ -755,6 +771,7 @@ OF = {
     "boots-by-the-door": ("forest-finds", birchen, 0, 24, 24, "Nunito", "Soft", "Boots by the Door", "Full pockets, muddy boots, a good day.", ("#26301A", "#F5EEDC", "#A82C1E"), ("#F0EAD8", "#142420", "#F0B94A")),
     "down-to-the-bay": ("soft-plastic", molded, 0, 26, 21, "Nunito", "Smooth", "Down to the Bay", "Shoes in one hand, and nobody here yet.", ("#2A313B", "#F6F6F3", "#B04A08"), ("#F1F3F6", "#262C35", "#FFA65C")),
     "an-evening-in": ("candlelight", waxen, 0, 24, 24, "Lora", "Soft", "An Evening In", "Glowing wax, and a candle by a rainy window.", ("#1B2A4A", "#FBF1DD", "#B4470E"), ("#F8EBD2", "#131C3A", "#FFB04A")),
+    "one-gold-seam": ("mended-in-gold", goldseam, 0, 24, 24, "Lora", "Soft", "One Gold Seam", "What broke is whole again, and the gold shows where.", ("#2A1C16", "#FAF3E4", "#A8401A"), ("#F6EBD6", "#1A2140", "#F0B54A")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

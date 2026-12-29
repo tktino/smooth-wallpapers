@@ -1,0 +1,70 @@
+{
+  "id": "one-gold-seam",
+  "name": "One Gold Seam",
+  "kind": "scene",
+  "about": "What broke is whole again, and the gold shows where.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "one-gold-seam",
+  "icons": "mended-in-gold",
+  "shape": "Soft",
+  "font": "Lora",
+  "corner": 24,
+  "day": {
+    "ink": "#2A1C16",
+    "panel": "#FAF3E4",
+    "accent": "#A8401A",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#2A1C16",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  },
+  "night": {
+    "ink": "#F6EBD6",
+    "panel": "#1A2140",
+    "accent": "#F0B54A",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F6EBD6",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  }
+}

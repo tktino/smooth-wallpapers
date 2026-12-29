@@ -56,7 +56,8 @@
     "light-left-on",
     "boots-by-the-door",
     "down-to-the-bay",
-    "an-evening-in"
+    "an-evening-in",
+    "one-gold-seam"
    ]
   },
   {
@@ -107,7 +108,8 @@
     "warm-inside",
     "light-left-on",
     "boots-by-the-door",
-    "an-evening-in"
+    "an-evening-in",
+    "one-gold-seam"
    ]
   },
   {
@@ -212,7 +214,8 @@
     "warm-inside",
     "light-left-on",
     "boots-by-the-door",
-    "an-evening-in"
+    "an-evening-in",
+    "one-gold-seam"
    ]
   },
   {
@@ -10924,6 +10927,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 25
+    }
+   }
+  },
+  {
+   "id": "one-gold-seam",
+   "name": "One Gold Seam",
+   "kind": "scene",
+   "about": "What broke is whole again, and the gold shows where.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "one-gold-seam",
+   "icons": "mended-in-gold",
+   "shape": "Soft",
+   "font": "Lora",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/one-gold-seam/preview/day.webp",
+     "bytes": 42380,
+     "sha256": "6b572570fe0c7af0c70bda876ca6201a3be3464b9a89387e3e36a8e08e7dbcdd",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/one-gold-seam/preview/night.webp",
+     "bytes": 42384,
+     "sha256": "c966786ea27a5de5afb2b7934563a464681d120e052d0cd0da428c27fd818819",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/one-gold-seam/day/border.webp",
+     "bytes": 14052,
+     "sha256": "cddd34095aa211b218e878f156bf9884da67232b58aaca4fa45dfb0bdb5bdbae",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/one-gold-seam/day/dock.webp",
+     "bytes": 16024,
+     "sha256": "de02e0c628f93d21248d227493a00e14a67847debf747a22690f3ac1b0749884",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/one-gold-seam/day/plate-0.webp",
+     "bytes": 1266,
+     "sha256": "d5e45e717fcbdceaea4a58d58832078b5a733840d56ba03ca570a0f2d42c43d0",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/one-gold-seam/day/plate-1.webp",
+     "bytes": 1374,
+     "sha256": "27513d0a4f3759eaa83531a18fcb85d5abfb3f25aa71afff545c84433ab56cb5",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/one-gold-seam/day/plate-2.webp",
+     "bytes": 1360,
+     "sha256": "e2ec8c15801b40f367929f680be163046ff614f24d33dc61da6919e4f92181c0",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/one-gold-seam/day/tile.webp",
+     "bytes": 44,
+     "sha256": "4a667092fc31b76667ab5e1aa4c5c1fc03e9ffca8de7deabd4076b90b5d3bead",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/one-gold-seam/night/border.webp",
+     "bytes": 15022,
+     "sha256": "33c238e46716bc1a0ea644404e1e420892043faeb788d270fae7d14b2a912820",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/one-gold-seam/night/dock.webp",
+     "bytes": 17214,
+     "sha256": "4a76b4b36d5e885d44348c47c6614400b60ccd20a339abb37061a81f53f575a0",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/one-gold-seam/night/plate-0.webp",
+     "bytes": 824,
+     "sha256": "1cfd0c5a7a970f70f78dea77fcce47ac3c16f25d7c1b50b0fc4a71399f1e0781",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/one-gold-seam/night/plate-1.webp",
+     "bytes": 672,
+     "sha256": "574607ddfae0602750f864cb3f1d593637bfe05d0c9c1d7ee7db2c27628ca0d6",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/one-gold-seam/night/plate-2.webp",
+     "bytes": 762,
+     "sha256": "c4305e92809e012ecf7948b99108ff0b72ff96305c7603622555718fe9996a89",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/one-gold-seam/night/tile.webp",
+     "bytes": 44,
+     "sha256": "c23a02906d28998376363d777b483930128ed2341d2d5bfef48c23efbdb11318",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 68658,
+   "day": {
+    "ink": "#2A1C16",
+    "panel": "#FAF3E4",
+    "accent": "#A8401A",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#2A1C16",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F6EBD6",
+    "panel": "#1A2140",
+    "accent": "#F0B54A",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F6EBD6",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
     }
    }
   },

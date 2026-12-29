@@ -1019,6 +1019,11 @@ Small things cast in colored wax. Most are candles, and near the flame the wax g
 An Evening In	Ein Abend zu Hause
 A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns.	Eine dicke Kerze auf einer alten Fensterbank, dahinter Regen an der Scheibe. Am Tag ist sie gerade ausgeblasen, nachts brennt sie.
 Glowing wax, and a candle by a rainy window.	Leuchtendes Wachs und eine Kerze am verregneten Fenster.
+Mended in Gold	Mit Gold geflickt
+Glazed porcelain that broke once and was joined again with gold, after the Japanese craft of kintsugi.	Glasiertes Porzellan, einmal zerbrochen und mit Gold wieder gefügt, nach der japanischen Kunst Kintsugi.
+One Gold Seam	Eine goldene Naht
+A blue bowl that once broke. Someone put it together again, and the mend is the brightest thing in the room.	Eine blaue Schale, die einmal zerbrach. Jemand hat sie wieder gefügt, und die Naht leuchtet am hellsten.
+What broke is whole again, and the gold shows where.	Was zerbrach, ist wieder ganz, und das Gold zeigt, wo.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -2044,6 +2049,11 @@ Small things cast in colored wax. Most are candles, and near the flame the wax g
 An Evening In	Une soirée chez soi
 A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns.	Une grosse bougie sur un vieux rebord de fenêtre, la pluie sur la vitre. Le jour, on vient de la souffler ; la nuit, elle brûle.
 Glowing wax, and a candle by a rainy window.	De la cire qui luit et une bougie près d’une fenêtre sous la pluie.
+Mended in Gold	Réparé à l'or
+Glazed porcelain that broke once and was joined again with gold, after the Japanese craft of kintsugi.	De la porcelaine émaillée, brisée puis réunie à l'or, d'après l'art japonais du kintsugi.
+One Gold Seam	Une couture d'or
+A blue bowl that once broke. Someone put it together again, and the mend is the brightest thing in the room.	Un bol bleu qui s'est brisé un jour. Quelqu'un l'a réparé, et la couture est ce qui brille le plus.
+What broke is whole again, and the gold shows where.	Ce qui s'est brisé est de nouveau entier, et l'or montre où.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3077,6 +3087,11 @@ Small things cast in colored wax. Most are candles, and near the flame the wax g
 An Evening In	Una noche en casa
 A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns.	Una vela gruesa en un viejo alféizar, con lluvia en el cristal. De día la acaban de apagar; de noche arde.
 Glowing wax, and a candle by a rainy window.	Cera que brilla y una vela junto a una ventana con lluvia.
+Mended in Gold	Reparado con oro
+Glazed porcelain that broke once and was joined again with gold, after the Japanese craft of kintsugi.	Porcelana esmaltada que se rompió y se unió de nuevo con oro, según el arte japonés del kintsugi.
+One Gold Seam	Una costura de oro
+A blue bowl that once broke. Someone put it together again, and the mend is the brightest thing in the room.	Un cuenco azul que una vez se rompió. Alguien lo reparó, y la costura es lo que más brilla.
+What broke is whole again, and the gold shows where.	Lo que se rompió vuelve a estar entero, y el oro muestra dónde.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4128,6 +4143,11 @@ Small things cast in colored wax. Most are candles, and near the flame the wax g
 An Evening In	おうちの夜
 A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns.	古い窓辺に太いキャンドルがひとつ、うしろの窓には雨のしずく。昼は吹き消したばかり、夜は火がともっています。
 Glowing wax, and a candle by a rainy window.	ほのかに光るろうと、雨の窓辺のキャンドル。
+Mended in Gold	金で継ぐ
+Glazed porcelain that broke once and was joined again with gold, after the Japanese craft of kintsugi.	一度割れた磁器を、金でつなぎ直しました。日本の金継ぎにならった姿です。
+One Gold Seam	金のひとすじ
+A blue bowl that once broke. Someone put it together again, and the mend is the brightest thing in the room.	一度割れた青い鉢。誰かがつなぎ直し、その継ぎ目が部屋でいちばん明るく光ります。
+What broke is whole again, and the gold shows where.	割れたものが、またひとつに。その跡を金が教えてくれます。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5179,3 +5199,8 @@ Small things cast in colored wax. Most are candles, and near the flame the wax g
 An Evening In	집에서 보내는 저녁
 A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns.	오래된 창가에 놓인 굵은 양초 하나, 그 뒤 유리창에는 빗방울. 낮에는 막 불어 끈 모습이고, 밤에는 타오릅니다.
 Glowing wax, and a candle by a rainy window.	은은히 빛나는 밀랍, 그리고 비 내리는 창가의 양초.
+Mended in Gold	금으로 잇다
+Glazed porcelain that broke once and was joined again with gold, after the Japanese craft of kintsugi.	한 번 깨진 도자기를 금으로 다시 이었어요. 일본의 긴쓰기 공예를 따랐어요.
+One Gold Seam	금빛 이음새 하나
+A blue bowl that once broke. Someone put it together again, and the mend is the brightest thing in the room.	한때 깨졌던 파란 그릇. 누군가 다시 이었고, 그 이음새가 방에서 가장 환하게 빛나요.
+What broke is whole again, and the gold shows where.	깨진 것이 다시 하나가 되고, 금이 그 자리를 보여 줘요.

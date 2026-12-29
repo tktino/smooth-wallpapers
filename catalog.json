@@ -2336,6 +2336,147 @@
    }
   },
   {
+   "id": "one-gold-seam",
+   "name": "One Gold Seam",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A blue bowl that once broke. Someone put it together again, and the mend is the brightest thing in the room.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "bowl",
+    "kintsugi",
+    "porcelain",
+    "gold",
+    "blue",
+    "wood",
+    "window light",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#523524",
+    "#5F4A38",
+    "#79644E",
+    "#394F83"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/one-gold-seam/preview/thumb.webp",
+     "bytes": 2242,
+     "sha256": "bcad131df7243b5739b2eb01ea885e20ca1e24745ad8b11099df573b99781e45",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/one-gold-seam/preview/tall.webp",
+     "bytes": 8044,
+     "sha256": "8aaf74c9cf482d7970aadc47fe6ea352fcb494039d98350068e9c566062e1217",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/one-gold-seam/preview/wide.webp",
+     "bytes": 7734,
+     "sha256": "c7ae87ff5129178372dd5991129182d0748cb27f9f460d973684a761fd81b07a",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/one-gold-seam/tall-1.webp",
+      "bytes": 41930,
+      "sha256": "1cabe3adbf599e03706a500f85865539f33181d6a2be87d352ae8174201fa109",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/one-gold-seam/wide-1.webp",
+      "bytes": 54550,
+      "sha256": "7f470ea2a2f73cb17aff5013f115894dadeee38292807878d6fdcd51b1e7b0f6",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/one-gold-seam/front-tall-1.webp",
+      "bytes": 2388,
+      "sha256": "3d59f5d89599f3c348ee4dfaaf0947ca1b73ab9bd1086a27cf21077542ad5c49",
+      "w": 1082,
+      "h": 1148
+     },
+     "frontWide": {
+      "path": "wallpapers/one-gold-seam/front-wide-1.webp",
+      "bytes": 2480,
+      "sha256": "988e04e0f54764f98bc141dcd22c19351dc8f05edea0f59eb2dafaf1fe12ffe1",
+      "w": 2200,
+      "h": 581
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/one-gold-seam/tall-3.webp",
+      "bytes": 34584,
+      "sha256": "f86838276f96270b1803758e58cc5fe55fff59f1d59e97764df7ed29ea4d1dd3",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/one-gold-seam/wide-3.webp",
+      "bytes": 45978,
+      "sha256": "211e437dc3f9cf76e7e7dd0e53905dcee23380748ab500ff7e2668c13f254263",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/one-gold-seam/front-tall-3.webp",
+      "bytes": 2388,
+      "sha256": "3d59f5d89599f3c348ee4dfaaf0947ca1b73ab9bd1086a27cf21077542ad5c49",
+      "w": 1082,
+      "h": 1148
+     },
+     "frontWide": {
+      "path": "wallpapers/one-gold-seam/front-wide-3.webp",
+      "bytes": 2480,
+      "sha256": "988e04e0f54764f98bc141dcd22c19351dc8f05edea0f59eb2dafaf1fe12ffe1",
+      "w": 2200,
+      "h": 581
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/one-gold-seam/depth-tall.webp",
+     "bytes": 958,
+     "sha256": "8b1ad522812ca6f5152a141a75f0561b91850c220f1907b6d9d942dc0d913ab2",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/one-gold-seam/depth-wide.webp",
+     "bytes": 1196,
+     "sha256": "ae81917803aaec11a5fcac9681764e1a245fa0e0ae8f54beb43ac81a91229f4e",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.24
+    ],
+    "wide": [
+     0.5,
+     0.165
+    ]
+   }
+  },
+  {
    "id": "one-leg-up",
    "name": "One Leg Up",
    "kind": "scene",

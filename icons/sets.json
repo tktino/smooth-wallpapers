@@ -3545,6 +3545,48 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "mended-in-gold",
+   "name": "Mended in Gold",
+   "about": "Glazed porcelain that broke once and was joined again with gold, after the Japanese craft of kintsugi.",
+   "tags": [
+    "porcelain",
+    "pottery",
+    "glaze",
+    "gold",
+    "kintsugi",
+    "mended",
+    "handmade",
+    "calm",
+    "colorful"
+   ],
+   "colors": [
+    "#1F3F9E",
+    "#E5622B",
+    "#5A7F33",
+    "#93CDB8",
+    "#6B3A7C",
+    "#EFE7D6",
+    "#E2A73A"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }
