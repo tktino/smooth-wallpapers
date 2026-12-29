@@ -50,7 +50,7 @@ room("book-nook", hero=(0, 2.0, .22), eye=2.35, tall=4.15, wide=4.2, sun=(-.22, 
     if (id < 1.5) { float g = fract(p.x / .21 + .5); m = paint(p, lin(0x506078) * (.92 + .16 * h1(float3(floor(p.x / .21 + .5), 1.0, 1.0)))); if (g < .035 || g > .965) m.col *= .6; }
     else if (id < 2.5) m = boards(p, lin(0x4A2A18), lin(0x6E4226), .22);
     else if (id < 3.5) { float up = clamp((p.y - 2.0) / 1.0, 0.0, 1.0);
-      if (L == 1) { m = paint(p, mix(lin(0x5E8FB8), lin(0x1F4F86), up)); float cl = smoothstep(.52, .72, noise(float3(p.x * 4.0, p.y * 9.0, 2.0))); m.col = mix(m.col, lin(0xAFC6DA), cl * .7); }
+      if (L == 1) { float cl = smoothstep(.52, .72, noise(float3(p.x * 4.0, p.y * 9.0, 2.0))); m = shine(mix(mix(lin(0x5E8FB8), lin(0x1F4F86), up), lin(0xAFC6DA), cl * .7) * .85); }
       else { m = paint(p, mix(lin(0x5A3052), lin(0x141A3C), up)); float c = clamp(length(p.xy - float2(0, 2.50)) / .5, 0.0, 1.0); m.glow = float3(.95, .48, .22) * pow(c, 5.0) * .16;
         float2 cell = floor(p.xy * 13.0); float2 at = float2(h1(float3(cell.x, cell.y, 3.0)), h1(float3(cell.x, cell.y, 4.0))) * .7 + .15; float big = h1(float3(cell.x, cell.y, 5.0));
         if (h1(float3(cell.x, cell.y, 6.0)) > .80 && length(p.xy * 13.0 - cell - at) < .05 + .09 * big) m.glow += float3(.9, .8, .6) * (.5 + big); } }
@@ -70,4 +70,4 @@ room("book-nook", hero=(0, 2.0, .22), eye=2.35, tall=4.15, wide=4.2, sun=(-.22, 
     else if (id < 21.5) m = lacquer(lin(0xEDE3CF), .05);
     else m = lacquer(lin(0xB0302A), .1);
     """, lamp=[((0, 2.50, .95), .35, (.55, .38, .22)), ((-1.3, 1.2, 2.2), .60, (.90, .62, .36)), ((.55, -.30, 1.10), .14, (.90, .48, .18))],
-    lights={0: dict(lamp=8.0), 1: dict(lamp=9.0, power=2.4, room=(.62, .58, .56)), 2: dict(lamp=16.0), 3: dict(lamp=30.0, power=.22, room=(.040, .044, .075), much=.32)})
+    lights={0: dict(lamp=8.0), 1: dict(lamp=9.0, power=2.4, room=(.62, .58, .56)), 2: dict(lamp=16.0), 3: dict(lamp=9.0, power=.18, room=(.022, .028, .060), much=.20)})
