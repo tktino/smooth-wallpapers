@@ -3500,6 +3500,147 @@
    }
   },
   {
+   "id": "warm-inside",
+   "name": "Warm Inside",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A small quilted tent alone on a wide field of snow. By night it is lit from within.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "tent",
+    "snow",
+    "winter",
+    "camping",
+    "lamp",
+    "stars",
+    "quiet",
+    "cozy",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#4D6796",
+    "#316397",
+    "#7A92BB",
+    "#CDB4AE"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/warm-inside/preview/thumb.webp",
+     "bytes": 3178,
+     "sha256": "a58c78c8561a4185b8e7a4bb4d50f3be0b2241270ab7a0fceb67f41adef5ef21",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/warm-inside/preview/tall.webp",
+     "bytes": 12500,
+     "sha256": "27ee2b48ffc81923f9dc01a7a47523417f86780832b221e3f0b5f348d679b752",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/warm-inside/preview/wide.webp",
+     "bytes": 11312,
+     "sha256": "6f4a7c0b109887fbb43c1ff4f621605fb22a3a32f819aa571dd8462085f83af5",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/warm-inside/tall-1.webp",
+      "bytes": 49598,
+      "sha256": "7db52f2566159499385985a3b5333fc2db191b87e455ccea5b05dd4eacf9de61",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/warm-inside/wide-1.webp",
+      "bytes": 60874,
+      "sha256": "4cf842c3094c0a8cfb26b79a07fc25d67851550c19d29b044b9d67e06e734dbf",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/warm-inside/front-tall-1.webp",
+      "bytes": 26112,
+      "sha256": "d6ddcfb726a2d3603b6eecb66f0d2e708bcefdedb59ed716fcd98d3929353c0e",
+      "w": 1082,
+      "h": 1192
+     },
+     "frontWide": {
+      "path": "wallpapers/warm-inside/front-wide-1.webp",
+      "bytes": 29364,
+      "sha256": "4379755ee7a4167abbe26de81be1a3eba69b795b1baa6536c8d1ef195feaf986",
+      "w": 2200,
+      "h": 770
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/warm-inside/tall-3.webp",
+      "bytes": 44416,
+      "sha256": "2c505e046b0b52dc6c89dcf66dbd9e7daceed444e938b3d772b9afb18127d029",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/warm-inside/wide-3.webp",
+      "bytes": 56722,
+      "sha256": "db88067df1d71a4ab10baeb1d048aed1813b0f96b9f9526d4cf439c6abc65be2",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/warm-inside/front-tall-3.webp",
+      "bytes": 21726,
+      "sha256": "313ed53b75c410c3cd6cf3dffc4c5672b93cfdb769f7ab9aca494b39b8171f56",
+      "w": 1082,
+      "h": 1192
+     },
+     "frontWide": {
+      "path": "wallpapers/warm-inside/front-wide-3.webp",
+      "bytes": 23914,
+      "sha256": "8f4a38b6f97bc4b8919e09de2ad6923e3e6db73f714d9a70fd642085c80a8c98",
+      "w": 2200,
+      "h": 770
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/warm-inside/depth-tall.webp",
+     "bytes": 918,
+     "sha256": "9ffe5533bd97943e9ac20285879ea3b10b7090ea2a94c5ba6a44007a4ccd20ad",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/warm-inside/depth-wide.webp",
+     "bytes": 1102,
+     "sha256": "81e4683df1dd59478da218c9cf9515f188703434d851d191c59797400776af29",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.259
+    ],
+    "wide": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  {
    "id": "whale-town",
    "name": "Whale Town",
    "kind": "scene",

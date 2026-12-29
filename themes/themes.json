@@ -51,7 +51,8 @@
     "into-the-wind",
     "clear-desk",
     "long-way-round",
-    "past-bedtime"
+    "past-bedtime",
+    "warm-inside"
    ]
   },
   {
@@ -98,7 +99,8 @@
     "stay-a-little-longer",
     "into-the-wind",
     "long-way-round",
-    "past-bedtime"
+    "past-bedtime",
+    "warm-inside"
    ]
   },
   {
@@ -197,7 +199,8 @@
     "into-the-wind",
     "clear-desk",
     "long-way-round",
-    "past-bedtime"
+    "past-bedtime",
+    "warm-inside"
    ]
   },
   {
@@ -14229,6 +14232,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 23
+    }
+   }
+  },
+  {
+   "id": "warm-inside",
+   "name": "Warm Inside",
+   "kind": "scene",
+   "about": "Plump quilted nylon, and a lit tent in the snow.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "warm-inside",
+   "icons": "puffer",
+   "shape": "Soft",
+   "font": "Nunito",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/warm-inside/preview/day.webp",
+     "bytes": 56356,
+     "sha256": "bdbf53828e3069ea47ee0d83b211ae0ce404327ae9c4f68a7b14877720fb1d66",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/warm-inside/preview/night.webp",
+     "bytes": 53328,
+     "sha256": "150ea14a87a6240eb222c131324dc90456a7850d7da40fd1e5da649620930b66",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/warm-inside/day/border.webp",
+     "bytes": 28310,
+     "sha256": "9de1bc87a9b8dee8f2341411131c1c22530e99b9d03fb14381a875ccadf5050f",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/warm-inside/day/dock.webp",
+     "bytes": 35966,
+     "sha256": "cc5c0b6610f69e983d814df83d0ea54a1216c0f2d0bdb045f1b124a9f38585eb",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/warm-inside/day/plate-0.webp",
+     "bytes": 1360,
+     "sha256": "abeb2d9be16f240bb39efea847c08097dd48861a6589a9990a08c405f151dd9d",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/warm-inside/day/plate-1.webp",
+     "bytes": 1638,
+     "sha256": "24cf4d41db6f388e7a4e1fe7ab39e1d6ba0d021970fc5a6fdabb83074569356a",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/warm-inside/day/plate-2.webp",
+     "bytes": 1514,
+     "sha256": "280d56f1a3003fbf220696f8637377cabcb984ae8615ecac03998cafecf2e31a",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/warm-inside/day/tile.webp",
+     "bytes": 44,
+     "sha256": "f1bbdb342f04e6c2ad94f4d0a335b41a908e742245cc53bcbbab650581e51ac8",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/warm-inside/night/border.webp",
+     "bytes": 27448,
+     "sha256": "c64a264dafa7efc7519c241655b6ff1f2230cddf0acde80a141f462a033a9c54",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/warm-inside/night/dock.webp",
+     "bytes": 33792,
+     "sha256": "06f071384b5ee9d86f8bd5ab727789337cad846bbd5e500d430835e99d27d5e3",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/warm-inside/night/plate-0.webp",
+     "bytes": 710,
+     "sha256": "e8815cf4aef322c417d496aaaa72dfeb5cfed228238a3476da3f7e87f7b96ea2",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/warm-inside/night/plate-1.webp",
+     "bytes": 820,
+     "sha256": "6a85f6268956411851e5e32842e758e97362e209dc4c4088c80a4dae0af327a9",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/warm-inside/night/plate-2.webp",
+     "bytes": 728,
+     "sha256": "50545176b9e859250c69982bd79e59a88423a3280b8b072d14ab7feeda10ce66",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/warm-inside/night/tile.webp",
+     "bytes": 44,
+     "sha256": "95400c9c666bf101e2b12e632ef0aa0aacb83d72ab64293e13a69e752987743a",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 132374,
+   "day": {
+    "ink": "#1D2740",
+    "panel": "#F8F0E3",
+    "accent": "#C2470C",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#1D2740",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F6ECDD",
+    "panel": "#16213F",
+    "accent": "#FFA25C",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F6ECDD",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
     }
    }
   },

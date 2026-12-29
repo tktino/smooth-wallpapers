@@ -994,6 +994,11 @@ Raised gray buttons, each with a flat sign in large dots: a red telephone, a flo
 Past Bedtime	Längst Schlafenszeit
 A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.	Ein Schreibtisch aus Punkten: ein Röhrenbildschirm, ein Stapel CDs, Stifte im Becher. Tagsüber fällt die Sonne durch die Jalousie, nachts leuchtet nur der Bildschirm.
 The house is asleep, and one song is still on its way.	Das Haus schläft, und ein Lied ist noch unterwegs.
+Puffer	Daunenjacke
+Things sewn like a down jacket: light nylon, plump channels, fine gathers, now and then a zipper or a snap.	Dinge, genäht wie eine Daunenjacke: leichtes Nylon, pralle Kammern, feine Falten, mal ein Reißverschluss.
+Warm Inside	Drinnen ist es warm
+A small quilted tent alone on a wide field of snow. By night it is lit from within.	Ein kleines gestepptes Zelt allein auf einem weiten Schneefeld. Nachts leuchtet es von innen.
+Plump quilted nylon, and a lit tent in the snow.	Pralles Steppnylon und ein leuchtendes Zelt im Schnee.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1994,6 +1999,11 @@ Raised gray buttons, each with a flat sign in large dots: a red telephone, a flo
 Past Bedtime	Bien après l’heure du coucher
 A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.	Un bureau en points : un écran à tube, une pile de CD, des stylos dans une tasse. Le jour, le soleil passe par les stores ; la nuit, seul l’écran est allumé.
 The house is asleep, and one song is still on its way.	La maison dort, et une chanson est encore en route.
+Puffer	Doudoune
+Things sewn like a down jacket: light nylon, plump channels, fine gathers, now and then a zipper or a snap.	Des objets cousus comme une doudoune : nylon léger, boudins gonflés, fines fronces, parfois une fermeture éclair.
+Warm Inside	Bien au chaud
+A small quilted tent alone on a wide field of snow. By night it is lit from within.	Une petite tente matelassée, seule dans une vaste étendue de neige. La nuit, elle s’éclaire de l’intérieur.
+Plump quilted nylon, and a lit tent in the snow.	Du nylon matelassé bien gonflé et une tente éclairée dans la neige.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3002,6 +3012,11 @@ Raised gray buttons, each with a flat sign in large dots: a red telephone, a flo
 Past Bedtime	Ya es tarde para estar despierto
 A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.	Un escritorio hecho de puntos: una pantalla de tubo, una pila de discos, bolígrafos en una taza. De día entra el sol por la persiana; de noche solo brilla la pantalla.
 The house is asleep, and one song is still on its way.	La casa duerme, y una canción aún está en camino.
+Puffer	Plumífero
+Things sewn like a down jacket: light nylon, plump channels, fine gathers, now and then a zipper or a snap.	Objetos cosidos como un plumífero: nailon ligero, canales mullidos, frunces finos y alguna cremallera.
+Warm Inside	Calor de refugio
+A small quilted tent alone on a wide field of snow. By night it is lit from within.	Una pequeña tienda acolchada, sola en un amplio campo de nieve. De noche se ilumina desde dentro.
+Plump quilted nylon, and a lit tent in the snow.	Nailon acolchado y mullido, y una tienda iluminada en la nieve.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4028,6 +4043,11 @@ Raised gray buttons, each with a flat sign in large dots: a red telephone, a flo
 Past Bedtime	寝る時間はとっくに過ぎて
 A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.	ドットで描いた机。ブラウン管の画面、積み重ねたディスク、マグカップのペン。昼はブラインドから日が差し、夜は画面だけが光ります。
 The house is asleep, and one song is still on its way.	家はもう眠っていて、一曲だけがまだ届く途中。
+Puffer	ダウンジャケット
+Things sewn like a down jacket: light nylon, plump channels, fine gathers, now and then a zipper or a snap.	ダウンジャケットのように縫った小さなものたち。軽いナイロン、ふっくらしたキルト、細かなギャザー、ときどきファスナー。
+Warm Inside	なかはあたたかい
+A small quilted tent alone on a wide field of snow. By night it is lit from within.	広い雪原にぽつんと立つ、キルティングの小さなテント。夜は内側から明かりがともります。
+Plump quilted nylon, and a lit tent in the snow.	ふっくらキルティングのナイロンと、雪のなかの明かりのともるテント。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5054,3 +5074,8 @@ Raised gray buttons, each with a flat sign in large dots: a red telephone, a flo
 Past Bedtime	잘 시간이 지났는데
 A desk in dots: a tube screen, a pile of discs, pens in a mug. By day the sun comes through the blinds, at night only the screen is on.	점으로 그린 책상. 브라운관 화면, 쌓아 둔 디스크, 머그잔에 꽂힌 펜. 낮에는 블라인드 사이로 해가 들고, 밤에는 화면만 빛나요.
 The house is asleep, and one song is still on its way.	집은 잠들었고, 노래 한 곡이 아직 오는 중이에요.
+Puffer	패딩
+Things sewn like a down jacket: light nylon, plump channels, fine gathers, now and then a zipper or a snap.	패딩처럼 누빈 작은 물건들. 가벼운 나일론, 통통한 칸, 잔주름, 가끔은 지퍼나 똑딱단추도 있어요.
+Warm Inside	안은 따뜻해
+A small quilted tent alone on a wide field of snow. By night it is lit from within.	넓은 눈밭에 홀로 선 작은 누빔 텐트. 밤이면 안에서 불빛이 새어 나옵니다.
+Plump quilted nylon, and a lit tent in the snow.	통통하게 누빈 나일론, 그리고 눈 속에 불 켜진 텐트.

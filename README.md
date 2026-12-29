@@ -302,7 +302,7 @@ One place, one craft, and the light it was made for.
 | <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/clear-desk/preview/tall.webp" width="200" alt="Clear Desk"> | <img src="wallpapers/drawbridge-down/preview/tall.webp" width="200" alt="Drawbridge Down"> | <img src="wallpapers/eiderdown-hills/preview/tall.webp" width="200" alt="Eiderdown Hills"> |
 | A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on. | A castle built from old boxes, and a dragon looking over its wall. At night a flashlight shines out of every window. | Hills and fields sewn into one soft quilt, with a small house on it. At night its windows are lit, and a button is the moon. |
 
-[See all 51](gallery/made-by-hand.md)
+[See all 52](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Ninety-five sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Ninety-six sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in two looks: loose and in gold.
 
@@ -746,6 +746,10 @@ Ninety-five sets, 61 icons in each. Every app is a thing of its own, not a sign 
 **Dial-Up Tunes**: raised gray buttons, each with a flat sign in large dots: a red telephone, a floppy, a cassette, a joystick.
 
 <img src="docs/icons/dial-up-tunes.webp" width="760" alt="61 raised gray buttons with signs drawn in dots">
+
+**Puffer**: things sewn like a down jacket: light nylon, plump channels, fine gathers, now and then a zipper or a snap.
+
+<img src="docs/icons/puffer.webp" width="760" alt="61 things sewn like a down jacket">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 
