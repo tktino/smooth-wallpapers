@@ -2636,6 +2636,46 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "strung-beads",
+   "name": "Strung Beads",
+   "about": "Threaded from glass beads on silver wire, row by row: a camera, a goldfish in its bowl, a jellyfish.",
+   "tags": [
+    "beads",
+    "glass",
+    "wire",
+    "handmade",
+    "craft",
+    "shiny",
+    "colorful"
+   ],
+   "colors": [
+    "#D3182F",
+    "#F4694A",
+    "#FFC928",
+    "#3FA83C",
+    "#0E9C95",
+    "#2D7FE8",
+    "#8B4FD8"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

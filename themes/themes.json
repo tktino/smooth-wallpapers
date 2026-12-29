@@ -33,7 +33,8 @@
     "red-rowboat",
     "ripple-pond",
     "after-the-shears",
-    "lamplit-landing"
+    "lamplit-landing",
+    "wire-wings"
    ]
   },
   {
@@ -66,7 +67,8 @@
     "paper-fleet",
     "ripple-pond",
     "after-the-shears",
-    "lamplit-landing"
+    "lamplit-landing",
+    "wire-wings"
    ]
   },
   {
@@ -143,7 +145,8 @@
     "first-lesson",
     "plant-press",
     "behind-the-dial",
-    "spilled-sweets"
+    "spilled-sweets",
+    "wire-wings"
    ]
   },
   {
@@ -11377,6 +11380,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 23
+    }
+   }
+  },
+  {
+   "id": "wire-wings",
+   "name": "Wire Wings",
+   "kind": "scene",
+   "about": "Somebody had patience, wire and a jar of glass beads.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "wire-wings",
+   "icons": "strung-beads",
+   "shape": "Circle",
+   "font": "Lora",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/wire-wings/preview/day.webp",
+     "bytes": 80930,
+     "sha256": "612c35c7bf6c2890516bb46caaaa6847acfc2cfd436b2704f53a15007454fd7d",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/wire-wings/preview/night.webp",
+     "bytes": 71086,
+     "sha256": "bdcb5b7ae3ba50ff37096b2adde573bcfe2d490bdad60c63544dde9e33539dd6",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/wire-wings/day/border.webp",
+     "bytes": 25124,
+     "sha256": "3886443bb36fd600ee4c51ce2781edc499adb7760273f3f8f2a4dac24fba3995",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/wire-wings/day/dock.webp",
+     "bytes": 31042,
+     "sha256": "8f90fbc8192e4022233fbbf9b9aa0582206dd4338cd3881722f56d06c3f29a38",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/wire-wings/day/plate-0.webp",
+     "bytes": 1438,
+     "sha256": "2da1171ce9e7ba1ee98b71390c55cf2216b3cef33f7da4ea001b58043bf08249",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/wire-wings/day/plate-1.webp",
+     "bytes": 1626,
+     "sha256": "080d55e4adfa86137e4ce8ce6b01b1d19de1a10febc046f9965975fc22ae4f0f",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/wire-wings/day/plate-2.webp",
+     "bytes": 1568,
+     "sha256": "81726a279c5257631da86c46bf6604bc24d19d264e31579097de523666be06c4",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/wire-wings/day/tile.webp",
+     "bytes": 44,
+     "sha256": "f34a28a5cce6d344debc6bafbb63977b8bee7c767025a2d2c3bd7ea135017c81",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/wire-wings/night/border.webp",
+     "bytes": 24310,
+     "sha256": "318dd470fbea24dbde97341f1e23c58421f61d6c06447d304da7b42e0bd2d44e",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/wire-wings/night/dock.webp",
+     "bytes": 29348,
+     "sha256": "f85715f2192dc2d70db45015db668d08776668e9f5a25269590e371818f7c6d2",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/wire-wings/night/plate-0.webp",
+     "bytes": 688,
+     "sha256": "177377ce7c8882acc54ae937fcd894e77f05ec3f2260569e430420c41fe8201d",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/wire-wings/night/plate-1.webp",
+     "bytes": 750,
+     "sha256": "6b858ee22f00387fd90ef5fa4e334335142fd1fa7253fdf3ce73465f4e4885d1",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/wire-wings/night/plate-2.webp",
+     "bytes": 634,
+     "sha256": "8a0275efdf4bd4f1fa95d929661b07603682f928409ae46fdeb567789844b027",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/wire-wings/night/tile.webp",
+     "bytes": 44,
+     "sha256": "618f3d514587450b5b413459ee857be2947a5fffabd9564a97f656815823fc90",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 116616,
+   "day": {
+    "ink": "#12323A",
+    "panel": "#FBF3E0",
+    "accent": "#0B6A6E",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#12323A",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#EAF1FA",
+    "panel": "#152040",
+    "accent": "#F2C14E",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#EAF1FA",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
     }
    }
   },

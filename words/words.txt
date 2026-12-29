@@ -906,6 +906,11 @@ Hand-built lanterns of wire and colored paper, each with a flame inside: a telep
 Lamplit Landing	Steg im Laternenlicht
 Paper lanterns set down on a wooden landing, and the lake holds their light. At night they are all that shines.	Papierlaternen stehen auf einem Holzsteg, und der See hält ihr Licht. Nachts leuchten nur noch sie.
 An evening by the lake, lit by paper lanterns.	Ein Abend am See im Licht von Papierlaternen.
+Strung Beads	Aufgefädelte Perlen
+Threaded from glass beads on silver wire, row by row: a camera, a goldfish in its bowl, a jellyfish.	Reihe um Reihe aus Glasperlen auf Silberdraht gefädelt: eine Kamera, ein Goldfisch im Glas, eine Qualle.
+Wire Wings	Flügel aus Draht
+A dragonfly of glass beads on a window sill, colored light at its feet. At night the moon shines through its wing.	Eine Libelle aus Glasperlen auf der Fensterbank, buntes Licht zu ihren Füßen. Nachts scheint der Mond durch ihren Flügel.
+Somebody had patience, wire and a jar of glass beads.	Jemand hatte Geduld, Draht und ein Glas voller Perlen.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1818,6 +1823,11 @@ Hand-built lanterns of wire and colored paper, each with a flame inside: a telep
 Lamplit Landing	Le ponton aux lanternes
 Paper lanterns set down on a wooden landing, and the lake holds their light. At night they are all that shines.	Des lanternes de papier posées sur un ponton de bois, et le lac garde leur lumière. La nuit, elles seules brillent.
 An evening by the lake, lit by paper lanterns.	Un soir au bord du lac, à la lueur des lanternes de papier.
+Strung Beads	Perles enfilées
+Threaded from glass beads on silver wire, row by row: a camera, a goldfish in its bowl, a jellyfish.	Des perles de verre enfilées rang par rang sur du fil d’argent : un appareil photo, un poisson rouge dans son bocal, une méduse.
+Wire Wings	Ailes de fil
+A dragonfly of glass beads on a window sill, colored light at its feet. At night the moon shines through its wing.	Une libellule en perles de verre sur le rebord de la fenêtre, une lumière colorée à ses pieds. La nuit, la lune brille à travers son aile.
+Somebody had patience, wire and a jar of glass beads.	Quelqu’un avait de la patience, du fil et un bocal de perles de verre.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2737,6 +2747,11 @@ Hand-built lanterns of wire and colored paper, each with a flame inside: a telep
 Lamplit Landing	El embarcadero de los farolillos
 Paper lanterns set down on a wooden landing, and the lake holds their light. At night they are all that shines.	Farolillos de papel sobre un embarcadero de madera, y el lago guarda su luz. De noche solo brillan ellos.
 An evening by the lake, lit by paper lanterns.	Un anochecer junto al lago, a la luz de farolillos de papel.
+Strung Beads	Cuentas ensartadas
+Threaded from glass beads on silver wire, row by row: a camera, a goldfish in its bowl, a jellyfish.	Cuentas de vidrio ensartadas fila a fila en alambre de plata: una cámara, un pez en su pecera, una medusa.
+Wire Wings	Alas de alambre
+A dragonfly of glass beads on a window sill, colored light at its feet. At night the moon shines through its wing.	Una libélula de cuentas de vidrio en el alféizar, con luz de colores a sus pies. De noche, la luna brilla a través de su ala.
+Somebody had patience, wire and a jar of glass beads.	Alguien tenía paciencia, alambre y un tarro de cuentas de vidrio.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3673,6 +3688,11 @@ Hand-built lanterns of wire and colored paper, each with a flame inside: a telep
 Lamplit Landing	灯りの桟橋
 Paper lanterns set down on a wooden landing, and the lake holds their light. At night they are all that shines.	木の桟橋に置かれた紙のランタン。湖がその光を映します。夜に光るのは、このランタンだけ。
 An evening by the lake, lit by paper lanterns.	紙のランタンが照らす、湖畔の夕べ。
+Strung Beads	つないだビーズ
+Threaded from glass beads on silver wire, row by row: a camera, a goldfish in its bowl, a jellyfish.	銀色のワイヤーにガラスビーズを一列ずつ通しました。カメラ、鉢の中の金魚、クラゲ。
+Wire Wings	ワイヤーの羽
+A dragonfly of glass beads on a window sill, colored light at its feet. At night the moon shines through its wing.	窓辺にとまる、ガラスビーズのトンボ。足もとには色とりどりの光。夜は羽ごしに月が輝きます。
+Somebody had patience, wire and a jar of glass beads.	根気とワイヤーと、ガラスビーズの瓶がひとつ。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4609,3 +4629,8 @@ Hand-built lanterns of wire and colored paper, each with a flame inside: a telep
 Lamplit Landing	등불 켜진 선착장
 Paper lanterns set down on a wooden landing, and the lake holds their light. At night they are all that shines.	나무 선착장에 내려놓은 종이 등불, 호수가 그 빛을 품어요. 밤에는 등불만이 빛나요.
 An evening by the lake, lit by paper lanterns.	종이 등불이 밝히는 호숫가의 저녁.
+Strung Beads	구슬 꿰기
+Threaded from glass beads on silver wire, row by row: a camera, a goldfish in its bowl, a jellyfish.	은빛 철사에 유리구슬을 한 줄씩 꿰어 만들었어요. 카메라, 어항 속 금붕어, 해파리.
+Wire Wings	철사 날개
+A dragonfly of glass beads on a window sill, colored light at its feet. At night the moon shines through its wing.	창가에 앉은 유리구슬 잠자리, 발치에는 알록달록한 빛. 밤이면 날개 너머로 달이 빛나요.
+Somebody had patience, wire and a jar of glass beads.	누군가에게 끈기와 철사, 그리고 유리구슬 한 병이 있었어요.

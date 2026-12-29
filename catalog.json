@@ -917,6 +917,148 @@
    }
   },
   {
+   "id": "wire-wings",
+   "name": "Wire Wings",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A dragonfly of glass beads on a window sill, colored light at its feet. At night the moon shines through its wing.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "beads",
+    "glass",
+    "dragonfly",
+    "window",
+    "handmade",
+    "garden",
+    "sunset",
+    "moon",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#32525C",
+    "#416E8D",
+    "#41636D",
+    "#C5BC96"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/wire-wings/preview/thumb.webp",
+     "bytes": 4946,
+     "sha256": "331f188ac5089e20d60ddce10e84df41b31bdb871e8c9c60f928b6155373a0c2",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/wire-wings/preview/tall.webp",
+     "bytes": 19908,
+     "sha256": "b46bc78308f1300b5f4d958f77cbc97321062fd16dbfb5fba3344f55031a837b",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/wire-wings/preview/wide.webp",
+     "bytes": 17370,
+     "sha256": "decaee5db65721688982df6f03f099dfc0dc88f891ca1b0964ef8c1759f254fe",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/wire-wings/tall-1.webp",
+      "bytes": 84062,
+      "sha256": "2fb77e64bee4885585415753739df0bd7b0f66753859b9e4510236deafffadbf",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/wire-wings/wide-1.webp",
+      "bytes": 99988,
+      "sha256": "8416a69d428fccf847ccf6b012521ee5b97e7243d0dd629147734e8a92642475",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/wire-wings/front-tall-1.webp",
+      "bytes": 84608,
+      "sha256": "5d46e3e81fd738d034f330ec72d64afdc506620fce20c26da28356aece6ad34b",
+      "w": 1082,
+      "h": 1100
+     },
+     "frontWide": {
+      "path": "wallpapers/wire-wings/front-wide-1.webp",
+      "bytes": 85804,
+      "sha256": "aceb62368a907e8cf4368d806059fedde05442f35dac2441d22b0bc157fbe199",
+      "w": 2200,
+      "h": 654
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/wire-wings/tall-3.webp",
+      "bytes": 63376,
+      "sha256": "1ad561639ff3eb7e1912648a4587681a9cd1545b639278b355dedd14d43c1d5a",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/wire-wings/wide-3.webp",
+      "bytes": 70736,
+      "sha256": "f4e98ac8e509dfa57d2ebe04156996812e064afd731130d02c23ff043e81ee9e",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/wire-wings/front-tall-3.webp",
+      "bytes": 70506,
+      "sha256": "f25eb507fda90e92b8db11b3b3977709b90d3756d33a2bb68ce9cbc50f078e82",
+      "w": 1082,
+      "h": 1100
+     },
+     "frontWide": {
+      "path": "wallpapers/wire-wings/front-wide-3.webp",
+      "bytes": 70894,
+      "sha256": "b5abb2b05833d40c71bdf22de4c771e7020c0ed6eca9ba12b2b91aaaf0a8b918",
+      "w": 2200,
+      "h": 654
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/wire-wings/depth-tall.webp",
+     "bytes": 2464,
+     "sha256": "3c76ed9cbec4cb3fb001141eea04f29cddd2667164f265e7a958ed6563dad136",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/wire-wings/depth-wide.webp",
+     "bytes": 2772,
+     "sha256": "d6bab28d613ecf0e455bd406144d31229756bb4a4f9f4d2c58de9c378c4e136d",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2197
+    ],
+    "wide": [
+     0.5,
+     0.217
+    ]
+   }
+  },
+  {
    "id": "front-desk",
    "name": "Front Desk",
    "kind": "scene",
