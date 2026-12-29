@@ -1,0 +1,45 @@
+diff --git a/tools/studio3d/newlook.py b/tools/studio3d/newlook.py
+index e402d46f..c2e995ca 100644
+--- a/tools/studio3d/newlook.py
++++ b/tools/studio3d/newlook.py
+@@ -72,11 +72,11 @@ THINGS = {
+ """, ""),
+     # A takeaway carton with a wire handle, chopsticks held by its paper sleeve
+     "delivery": ("""
+-    float2 a = rot(p.xz, .30); float3 q = float3(a.x, p.y, a.y); float w = .50 + .12 * clamp((q.y + .75) / 1.2, 0.0, 1.0);
+-    ADD(both(both(abs(q.x) - w, abs(q.z) - w * .78, .05), abs(q.y + .17) - .60, .05) * .95, 20)
++    float2 a = rot(p.xz, .30); float3 q = float3(a.x, p.y, a.y); float wide = .50 + .12 * clamp((q.y + .75) / 1.2, 0.0, 1.0);
++    ADD(both(both(abs(q.x) - wide, abs(q.z) - wide * .78, .05), abs(q.y + .17) - .60, .05) * .95, 20)
+     ADD(both(box(q - float3(0, .54, 0), float3(.61, .13, .47), .02), (abs(q.z) + (q.y - .42) * 1.7 - .49) * .5, .02), 20)
+     ADD(box(q - float3(0, .69, 0), float3(.56, .05, .045), .02), 20)
+-    ADD(both(both(abs(q.x) - w - .014, abs(q.z) - w * .78 - .014, .05), abs(q.y + .24) - .20, .02) * .95, 21)
++    ADD(both(both(abs(q.x) - wide - .014, abs(q.z) - wide * .78 - .014, .05), abs(q.y + .24) - .20, .02) * .95, 21)
+     { float e = oval(q.xy - float2(0, .14), float2(.72, .80)); ADD(max((length(float2(e, q.z)) - .030), .14 - q.y) * .9, 12) }
+     { float3 r = float3(abs(q.x) - .65, q.y - .14, q.z); ADD(push(length(r.yz) - .075, r.x, .06, .02), 12) }
+     { float2 b = rot(q.xy - float2(.02, -.22), -.95); float z = q.z - .49;
+@@ -95,14 +95,14 @@ THINGS = {
+     ADD(push(box2(q.xy - float2(0, -.155), float2(.36, .085), .01), q.z, .475, .004), 26)
+     { float3 w = float3(abs(q.x) - .62, q.y + .40, az - .43); ADD(length(float2(length(w.xy) - .150, w.z * .9)) - .090, 25) ADD(disc(w - float3(0, 0, .045), .105, .045, .03), 12) ADD(egg(w - float3(0, 0, .09), float3(.045, .045, .03)), 12) }
+     ADD(box(float3(abs(q.x) - 1.02, q.y + .33, q.z), float3(.055, .055, .45), .045), 12)
+-    { float3 h = float3(q.x - 1.005, q.y + .11, az - .28); ADD(push(length(h.yz) - .095, h.x, .030, .02), 12) ADD(egg(h - float3(.02, 0, 0), float3(.045, .072, .072)), 27) }
++    { float3 o = float3(q.x - 1.005, q.y + .11, az - .28); ADD(push(length(o.yz) - .095, o.x, .030, .02), 12) ADD(egg(o - float3(.02, 0, 0), float3(.045, .072, .072)), 27) }
+     ADD(box(q - float3(-.10, .50, 0), float3(.11, .035, .25), .02), 12) ADD(box(q - float3(-.10, .61, 0), float3(.14, .095, .23), .08), 27)
+ """, ""),
+     # A safe: cobalt enamel, a brass wheel on its door, a lock dial
+     "bank": ("""
+     ADD(box(p - float3(0, .03, -.04), float3(.80, .76, .48), .13), 28)
+     ADD(push(box2(p.xy - float2(.02, .03), float2(.60, .57), .09), p.z - .46, .050, .025), 28)
+-    { float3 h = float3(p.x + .62, abs(p.y - .03) - .32, p.z - .50); ADD(cyl(h, .060, .13, .03), 29) }
++    { float3 o = float3(p.x + .62, abs(p.y - .03) - .32, p.z - .50); ADD(cyl(o, .060, .13, .03), 29) }
+     { float3 w = p - float3(.13, -.08, .66); ADD(hoop(w, .30, .048), 29)
+       for (int i = 0; i < 3; i++) { float2 b = rot(w.xy, 1.0472 * float(i) + .26); ADD(max(length(float2(b.y, w.z)) - .032, abs(b.x) - .30), 29)
+         ADD(length(float3(abs(b.x) - .37, b.y, w.z)) - .058, 29) }
+@@ -117,7 +117,7 @@ THINGS = {
+     ADD(push(box2(p.xy - float2(.08, -.44), float2(.022, .25), .02), p.z - .100, .008, .004), 33)
+     ADD(push(box2(p.xy - float2(0, .47), float2(.86, .115), .035), p.z, .125, .035), 31)
+     { float2 b = lid(p.xy); ADD(push(box2(b - float2(.82, .125), float2(.88, .115), .035), p.z, .125, .035), 32) }
+-    { float3 h = p - float3(-.80, .59, .0); ADD(disc(h - float3(0, 0, .12), .17, .045, .025), 29) ADD(disc(h - float3(0, 0, .175), .060, .025, .012), 12) }
++    { float3 o = p - float3(-.80, .59, .0); ADD(disc(o - float3(0, 0, .12), .17, .045, .025), 29) ADD(disc(o - float3(0, 0, .175), .060, .025, .012), 12) }
+ """, ""),
+     # Two glazed speech bubbles, the answer in front, three dots in it
+     "chat": ("""
