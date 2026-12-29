@@ -2566,6 +2566,38 @@
    "night": {
     "drawn": "all"
    }
+  },
+  {
+   "id": "office-blue",
+   "name": "Office Blue",
+   "about": "Calm things for a desk, 32 dots wide: cool blues, cream and silver, soft shading in small steps and a dotted shadow.",
+   "tags": [
+    "pixel",
+    "retro",
+    "office",
+    "calm",
+    "blue"
+   ],
+   "colors": [
+    "#4F7FC4",
+    "#1F3C78",
+    "#A9C8EA",
+    "#F4ECD4",
+    "#C4CCD8",
+    "#DDB455",
+    "#B8483E"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "dots": 36,
+   "needs": 2,
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
   }
  ]
 }
