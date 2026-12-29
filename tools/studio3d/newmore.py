@@ -4,7 +4,7 @@ from newten import STUFF as BASE
 
 MORE = """
 static Look more_(int k, float3 p, float3 n) { Look m = shiny(0x808080);
-    if (k == 67) { m = glassy(float3(.30, .78, .45)); m.coatrough = .02; }                       // bottle glass
+    if (k == 67) { m = glassy(float3(.10, .62, .22)); m.coatrough = .02; }                       // bottle glass
     else if (k == 68) { float3 g = cells(p * 24); m = dull(p, 0x9A6A32); m.col *= .65 + .7 * smoothstep(.0, .5, g.y - g.x); }   // cork
     else if (k == 69) m = shiny(0x0A1650, .08);                  // navy
     else if (k == 53) m = shiny(0x04383C, .08);                  // dark teal
@@ -35,7 +35,7 @@ THINGS = {
       float inside = smin(both(round_ - .385, abs(q.x + .30) - .505, .13), both(round_ - .115, abs(q.x - .56) - .36, .02), .18); ADD(max(glass_, -inside) * .8, 67) }
     ADD(ringy(float3(q.y, q.x - .82, q.z), .175, .040), 67)
     ADD(both(length(q.yz) - .125 - .02 * (q.x - .9), abs(q.x - .93) - .13, .025), 68)
-    { float3 s = q - float3(-.34, -.05, 0); s.xy = rot(s.xy, .09); ADD(both(length(s.yz) - .17, abs(s.x) - .42, .02), 10) ADD(both(length(s.yz) - .182, abs(s.x - .02) - .050, .012), 16) }
+    { float3 s = q - float3(-.32, -.04, 0); s.xy = rot(s.xy, .08); ADD(both(length(s.yz) - .226, abs(s.x) - .47, .02), 10) ADD(both(length(s.yz) - .240, abs(s.x - .02) - .062, .012), 16) }
 """, ""),
     # A hand megaphone, white enamel with dark teal
     "megaphone": ("""
@@ -70,13 +70,17 @@ THINGS = {
 """, ""),
     # Two theatre masks, one glad and one sad, with ribbons
     "masks": ("""
-    for (int i = 0; i < 2; i++) { float glad = float(i); float3 q = p - (i == 0 ? float3(-.36, .24, -.16) : float3(.34, -.18, .16)); q.xy = rot(q.xy, i == 0 ? -.24 : .20);
-      float face = egg(q, float3(.50, .66, .30)); face = max(face, -egg(q + float3(0, 0, .07), float3(.45, .61, .30))); face = max(face, -q.z - .02);
-      float2 e = float2(abs(q.x) - .185, q.y - .14); e = rot(e, i == 0 ? .35 : -.30); face = both(face, -(length(e * float2(1, 1.9)) - .125), .02);
-      float curve = i == 0 ? -1.0 : 1.0; float2 mo = float2(q.x, q.y + .26); float bend = mo.y - curve * (-1.35) * (mo.x * mo.x - .045); float mouth = max(abs(mo.x) - .25, abs(bend) - .080 * clamp(1 - mo.x * mo.x * 12, 0.0, 1.0) - .012); face = both(face, -mouth, .02);
-      ADD(face * .8, i == 0 ? 56 : 55)
-      { float2 b = float2(abs(q.x) - .19, q.y - .30); float lift = i == 0 ? b.y + 2.2 * b.x * b.x : b.y + .38 * b.x; ADD(max(length(float2(lift, q.z - sqrt(max(1 - (b.x + .19) * (b.x + .19) * 4 - .21, 0.0)) * .30)) - .026, abs(b.x) - .12) * .7, i == 0 ? 57 : 13) }
-      { float side = i == 0 ? -1.0 : 1.0; float x = q.x - side * .47 - .075 * sin(q.y * 15) * smoothstep(.10, -.30, q.y); ADD(max(length(float2(x, q.z + .14)) - .026, abs(q.y + .34) - .40) * .6, 54) } }
+    for (int i = 0; i < 2; i++) { float3 q = p - (i == 0 ? float3(-.36, .24, -.20) : float3(.34, -.18, .14)); q.xy = rot(q.xy, i == 0 ? -.22 : .18);
+      int clay = i == 0 ? 56 : 55;
+      float wid = .50 * (.56 + .44 * smoothstep(-.62, .22, q.y)); float d2 = (length(float2(q.x / wid, q.y / .64)) - 1) * min(wid, .60);
+      float zz = q.z - .20 * max(1 - (q.x * q.x) / .28 - (q.y * q.y) / .70, 0.0);
+      float2 e = float2(abs(q.x) - .185, q.y - .13); e = rot(e, i == 0 ? .35 : -.34); float eye = length(e * float2(1, 1.8)) - .135;
+      float2 mo = float2(q.x, q.y + .27); float bend = mo.y + (i == 0 ? 1.0 : -1.0) * 1.35 * (mo.x * mo.x - .045); float mouth = max(abs(mo.x) - .24, abs(bend) - .085 * clamp(1 - mo.x * mo.x * 13, 0.0, 1.0) - .014);
+      float plate = both(both(both(d2, abs(zz) - .040, .02), -eye, .02), -mouth, .02); ADD(plate * .7, clay)
+      ADD((length(float2(d2, zz)) - .062) * .7, clay)
+      ADD((length(float2(eye, zz - .02)) - .030) * .6, clay) ADD((length(float2(mouth, zz - .02)) - .028) * .6, clay)
+      { float2 b = float2(abs(q.x) - .19, q.y - .31); float lift = i == 0 ? b.y + 2.2 * b.x * b.x : b.y + .38 * b.x; ADD(max(length(float2(lift, zz - .055)) - .030, abs(b.x) - .12) * .6, i == 0 ? 57 : 13) }
+      ADD(max(length(float2(q.x, zz - .05)) - .022 - .025 * smoothstep(.12, -.10, q.y), abs(q.y + .03) - .14) * .6, clay) }
 """, ""),
     # A fountain pen leaning on a bottle of ink
     "pen": ("""
@@ -114,13 +118,13 @@ THINGS = {
     # A spyglass on three legs, white and black
     "spyglass": ("""
     float3 q = p; { float2 a = rot(q.xz, -.35); q = float3(a.x, q.y, a.y); }
-    { float3 s = q - float3(0, .28, 0); s.xy = rot(s.xy, .36); float round_ = length(s.yz);
-      ADD(both(round_ - .215, abs(s.x - .34) - .46, .025), 15) ADD(both(round_ - .175, abs(s.x + .36) - .30, .025), 15) ADD(both(round_ - .12, abs(s.x + .78) - .16, .02), 14)
-      ADD(both(round_ - .265, abs(s.x - .84) - .11, .03), 14) ADD(both(round_ - .235, abs(s.x + .08) - .050, .012), 14) ADD(both(round_ - .195, abs(s.x + .64) - .035, .01), 57) ADD(both(round_ - .25, abs(s.x - .60) - .025, .008), 57)
-      ADD(both(round_ - .20, abs(s.x - .955) - .012, .006), 20) ADD(both(round_ - .145, abs(s.x + .95) - .045, .015), 14) }
-    ADD(cyl(q - float3(0, .06, 0), .085, .07, .02), 57) ADD(cyl(q - float3(0, -.07, 0), .14, .065, .025), 14)
-    ADD(bar_(q, float3(0, -.08, 0), float3(-.58, -.92, .22), .062, .045), 14) ADD(bar_(q, float3(0, -.08, 0), float3(.58, -.92, .22), .062, .045), 14) ADD(bar_(q, float3(0, -.08, 0), float3(.05, -.90, -.55), .058, .042), 14)
-    ADD(length(q - float3(-.58, -.93, .22)) - .068, 57) ADD(length(q - float3(.58, -.93, .22)) - .068, 57) ADD(length(q - float3(.05, -.91, -.55)) - .064, 57)
+    { float3 s = q - float3(0, .24, 0); s.xy = rot(s.xy, .34); s /= 1.30; float round_ = length(s.yz);
+      ADD(1.3 * both(round_ - .215, abs(s.x - .34) - .46, .025), 15) ADD(1.3 * both(round_ - .175, abs(s.x + .36) - .30, .025), 15) ADD(1.3 * both(round_ - .12, abs(s.x + .78) - .16, .02), 14)
+      ADD(1.3 * both(round_ - .265, abs(s.x - .84) - .11, .03), 14) ADD(1.3 * both(round_ - .235, abs(s.x + .08) - .050, .012), 13) ADD(1.3 * both(round_ - .195, abs(s.x + .64) - .035, .01), 13) ADD(1.3 * both(round_ - .25, abs(s.x - .60) - .025, .008), 13)
+      ADD(1.3 * both(round_ - .20, abs(s.x - .955) - .012, .006), 20) ADD(1.3 * both(round_ - .145, abs(s.x + .95) - .045, .015), 14) }
+    ADD(cyl(q - float3(0, -.09, 0), .11, .08, .02), 13) ADD(cyl(q - float3(0, -.21, 0), .17, .070, .025), 57)
+    ADD(bar_(q, float3(0, -.22, 0), float3(-.55, -.80, .22), .095, .080), 13) ADD(bar_(q, float3(0, -.22, 0), float3(.55, -.80, .22), .095, .080), 13) ADD(bar_(q, float3(0, -.22, 0), float3(.05, -.78, -.52), .090, .076), 13)
+    ADD(length(q - float3(-.55, -.81, .22)) - .10, 57) ADD(length(q - float3(.55, -.81, .22)) - .10, 57) ADD(length(q - float3(.05, -.79, -.52)) - .095, 57)
 """, ""),
     # A ball of small mirrors on a cord
     "mirrorball": ("""
