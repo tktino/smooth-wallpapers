@@ -7,7 +7,7 @@ from whittle import *
 from whittle import away, uneven, big, smooth
 from topiary import rr, polar
 
-RED, ORANGE, YELLOW, GREEN, TEAL, BLUE, NAVY, VIOLET, PINK, WHITE, BLACK, PALE, BROWN, BARE = "#DC3B2C", "#F0832A", "#F8C32E", "#4FA246", "#219E98", "#2C74CE", "#2B4485", "#7D55BC", "#F07FA2", "#FAF3E3", "#35323A", "#A9D3EE", "#8A5230", "#CB9A62"
+RED, ORANGE, YELLOW, GREEN, TEAL, BLUE, NAVY, VIOLET, PINK, WHITE, BLACK, PALE, BROWN, BARE = "#DC3B2C", "#EE6A12", "#FFBE0A", "#4FA246", "#219E98", "#2C74CE", "#2B4485", "#7D55BC", "#F07FA2", "#FAF3E3", "#35323A", "#A9D3EE", "#8A5230", "#CB9A62"
 BACK = np.array([.50, -.866])                             # where the back of a thing lies on the picture
 WAVE = 5.6                                                # from one crest of the core to the next
 LIGHT = np.array([-.52, -.64, .57]); LIGHT = LIGHT / np.linalg.norm(LIGHT)
@@ -21,10 +21,10 @@ def ribbon(line, w, taper=0):
 
 
 class Board(Soap):
-    """dx, dy: moves all that is drawn. wave: from crest to crest of the core. lamp: a light burns inside; G is then where it shines out."""
+    """dx, dy, z: moves all that is drawn and makes it larger or smaller. wave: from crest to crest of the core. lamp: a light burns inside; G is then where it shines out."""
     no = 0
 
-    def __init__(s, dx=0., dy=0., wave=WAVE, lamp=False): super().__init__(); s.o = np.array([dx, dy], float); s.wave = wave; s.fine = min(1., wave / WAVE); s.G = np.zeros((N, N), F) if lamp else None
+    def __init__(s, dx=0., dy=0., z=1., wave=WAVE, lamp=False): super().__init__(); s.z = z; s.o = np.array([dx, dy], float); s.wave = wave; s.fine = min(1., wave / WAVE); s.G = np.zeros((N, N), F) if lamp else None
 
     def put(s, sl, m, c):
         m = m[..., None]; s.C[sl] = s.C[sl] * (1 - m) + np.clip(c, 0, 1.2) * m; s.A[sl] = np.maximum(s.A[sl], m[..., 0])
@@ -40,11 +40,11 @@ class Board(Soap):
         xx, yy, d, WAVE = xx / s.fine, yy / s.fine, d / s.fine, s.wave / s.fine; r = math.radians(flute); across = xx * math.sin(r) - yy * math.cos(r); along = xx * math.cos(r) + yy * math.sin(r); base = rgb(BARE) * (1 + .07 * cloudy(xx, yy, 11, no) + .05 * cloudy(along * .3, across * 1.6, 1.1, no + 1) + .022 * np.cos(across * 2 * np.pi / WAVE))[..., None]
         if not color: return base
         r = math.radians(ang); u, v = xx * math.cos(r) + yy * math.sin(r), -xx * math.sin(r) + yy * math.cos(r); v = v + 1.6 * cloudy(u, v, 24, no + 2); hair = cloudy(u * .06, v, .62, no + 3); wide = cloudy(u * .10, v, 3.4, no + 4); c = rgb(color); lum = float(c @ [.3, .59, .11]); c = c * (1 + (.17 * hair + .16 * wide + .05 * cloudy(xx, yy, 17, no + 5)))[..., None] + (.05 * np.clip(hair, 0, 1))[..., None]
-        full = np.clip((d - thin * (.55 + 1.3 * (hair + .5) * (.5 + wide + .5)) + .55) / .75, 0, 1); dry = step(.30, .47, hair + .55 * wide - .10) * step(9, 0, d) * .75; k = (full * (1 - dry) * .97)[..., None]; return base * .97 * (1 - k) + c * k * (1 + .018 * np.cos(across * 2 * np.pi / WAVE))[..., None]
+        full = np.clip((d - thin * (.55 + 1.3 * (hair + .5) * (.5 + wide + .5)) + .55) / .75, 0, 1); dry = step(.30, .47, hair + .55 * wide - .10) * step(9, 0, d) * .75; k = (full * (1 - dry) * .97)[..., None]; c = c * (1 - .34 * float(rgb(color).max() - rgb(color).min()) ** 1.3 * step(2., 9., d.max()) * step(3.4, .4, d - thin))[..., None]; base = base * (1 - .85 * full * (1 - full))[..., None]; return base * .97 * (1 - k) + c * k * (1 + .018 * np.cos(across * 2 * np.pi / WAVE))[..., None]
 
-    def slab(s, pts, color=None, th=6.4, ply=1, holes=(), ang=-28, flute=90, lift=None, wrap=None, rib=False, thin=1.4, rough=.35, bend=None, creases=(), shade=.62, glow=1., leak=0., at=None):
-        """One piece of board, th thick for each of its ply layers. wrap: the edge is covered with this color (a box with folded corners, or with rib a ribbed strip laid around); lift: how high it stands above what is below; bend: (angle, how much) if the face is bent like a roll."""
-        s.no += 1; no = s.no * 7; o = s.o if at is None else at; WAVE, z_ = s.wave, s.fine; pts = path(pts) + o; holes = [path(h) + o for h in holes]; creases = [path(q) + o for q in creases]; p = uneven(pts, rough, no) if rough else pts; T_ = th * ply; v = BACK * T_; a0 = np.minimum(p.min(0), (p + v).min(0)) - 1.5; b0 = np.maximum(p.max(0), (p + v).max(0)) + 1.5; a = np.clip(np.floor(a0 * K), 0, N - 2).astype(int); b = np.clip(np.ceil(b0 * K), 1, N).astype(int); sl = np.s_[a[1]:b[1], a[0]:b[0]]; m = s.mask(p, sl, a); hs = [path(h) for h in holes]
+    def slab(s, pts, color=None, th=6.4, ply=1, holes=(), ang=-28, flute=90, lift=None, wrap=None, rib=False, thin=1.4, rough=.35, bend=None, creases=(), shade=.62, glow=1., leak=0., at=None, wave=None):
+        """One piece of board, th thick for each of its ply layers. wave: how fine the core is, by itself finer on small pieces; wrap: the edge is covered with this color (a box with folded corners, or with rib a ribbed strip laid around); lift: how high it stands above what is below; bend: (angle, how much) if the face is bent like a roll."""
+        s.no += 1; no = s.no * 7; o, g = (s.o, s.z) if at is None else (at, 1.); th = th * g; T_ = th * ply; pts = path(pts) * g + o; WAVE = wave or s.wave * float(np.interp(np.ptp(pts, axis=0).min(), [9, 34], [.62, 1.])); z_ = min(1., WAVE / 5.6); holes = [path(h) * g + o for h in holes]; creases = [path(q) * g + o for q in creases]; p = uneven(pts, rough, no) if rough else pts; v = BACK * T_; a0 = np.minimum(p.min(0), (p + v).min(0)) - 1.5; b0 = np.maximum(p.max(0), (p + v).max(0)) + 1.5; a = np.clip(np.floor(a0 * K), 0, N - 2).astype(int); b = np.clip(np.ceil(b0 * K), 1, N).astype(int); sl = np.s_[a[1]:b[1], a[0]:b[0]]; m = s.mask(p, sl, a); hs = [path(h) for h in holes]
         for h in hs: m = m * (1 - s.mask(h, sl, a))
         yy, xx = np.mgrid[sl].astype(F) / K; H, W = m.shape
         # the edge: for each spot the nearest layer that covers it
@@ -85,7 +85,7 @@ class Board(Soap):
 
     def roll(s, A, B, r0, r1=None, color=RED, flat=.30, rib=True, cap=None, hollow=True, lift=2.5, wide=2.6, ang=None, sleeve=False):
         """A strip rolled into a tube from A (its foot) to B (its open end). cap: a lid of this color in place of the opening."""
-        s.no += 1; no = s.no * 7; r1 = r1 or r0; WAVE = s.wave; A, B = np.array(A, float) + s.o, np.array(B, float) + s.o; ax = B - A; ln = np.hypot(*ax); ax /= ln; n = np.array([-ax[1], ax[0]]); el = lambda c, r, a0, a1: np.array([c + n * r * math.cos(t) + ax * r * flat * math.sin(t) for t in np.radians(np.linspace(a0, a1, 40))]); p = np.concatenate([el(B, r1, 360, 180) if sleeve else el(B, r1, 0, 180), el(A, r0, 180, 360)]); sl, a = s.cut(p, 1.); m = s.mask(p, sl, a); s.shadow(m, sl, lift); yy, xx = np.mgrid[sl].astype(F) / K
+        s.no += 1; no = s.no * 7; r1 = r1 or r0; WAVE = s.wave; r0, r1, wide = r0 * s.z, r1 * s.z, wide * s.z; A, B = np.array(A, float) * s.z + s.o, np.array(B, float) * s.z + s.o; ax = B - A; ln = np.hypot(*ax); ax /= ln; n = np.array([-ax[1], ax[0]]); el = lambda c, r, a0, a1: np.array([c + n * r * math.cos(t) + ax * r * flat * math.sin(t) for t in np.radians(np.linspace(a0, a1, 40))]); p = np.concatenate([el(B, r1, 360, 180) if sleeve else el(B, r1, 0, 180), el(A, r0, 180, 360)]); sl, a = s.cut(p, 1.); m = s.mask(p, sl, a); s.shadow(m, sl, lift); yy, xx = np.mgrid[sl].astype(F) / K
         u = (xx - A[0]) * ax[0] + (yy - A[1]) * ax[1]; r = r0 + (r1 - r0) * np.clip(u / ln, 0, 1); z = np.clip(((xx - A[0]) * n[0] + (yy - A[1]) * n[1]) / r, -1, 1); th = np.arcsin(z); R = max(r0, r1); cnt = max(round(np.pi * R / (WAVE * .80)), 4); ph = th / np.pi * 2 * np.pi * cnt; tilt = th + (.62 * np.sin(ph) if rib else 0); nn = np.stack([n[0] * np.sin(tilt), n[1] * np.sin(tilt), np.cos(tilt)], -1); f = np.clip(nn @ LIGHT, 0, 1); edge = np.clip(np.minimum(u + r * flat, ln - u + (r * flat if sleeve else 0)), 0, 99); c = s.paint(xx, yy, np.minimum(edge, 9), color, math.degrees(math.atan2(*ax[::-1])) if ang is None else ang, no, flute=math.degrees(math.atan2(*ax[::-1]))); c = c * (.40 + .82 * f)[..., None]
         if rib: c = c * (1 - .30 * np.clip(-np.cos(ph), 0, 1) ** 2)[..., None]
         s.put(sl, m, c)
@@ -96,19 +96,19 @@ class Board(Soap):
 
     def tape(s, line, w=9, ends=True, no=1):
         """A strip of brown paper tape, torn off at both ends."""
-        A, B = (np.array(q, float) + s.o for q in (path(line)[0], path(line)[-1])); ax = (B - A) / np.hypot(*(B - A)); n = np.array([-ax[1], ax[0]]); k = 7; e = lambda c, d, sg: [c + n * w * (.5 - i / k) * sg + ax * d * (1.3 if i % 2 else 0) for i in range(k + 1)]; p = np.array(e(B, 1, 1) + e(A, -1, -1)); sl, a = s.cut(p, 1); m = s.mask(p, sl, a) * np.clip(s.A[sl], 0, 1); s.shadow(m, sl, .5, .4); yy, xx = np.mgrid[sl].astype(F) / K; u = (xx - A[0]) * ax[0] + (yy - A[1]) * ax[1]; v = (xx - A[0]) * n[0] + (yy - A[1]) * n[1]
+        A, B = (np.array(q, float) * s.z + s.o for q in (path(line)[0], path(line)[-1])); ax = (B - A) / np.hypot(*(B - A)); n = np.array([-ax[1], ax[0]]); w = w * s.z; k = 7; e = lambda c, d, sg: [c + n * w * (.5 - i / k) * sg + ax * d * (1.3 if i % 2 else 0) for i in range(k + 1)]; p = np.array(e(B, 1, 1) + e(A, -1, -1)); sl, a = s.cut(p, 1); m = s.mask(p, sl, a) * np.clip(s.A[sl], 0, 1); s.shadow(m, sl, .5, .4); yy, xx = np.mgrid[sl].astype(F) / K; u = (xx - A[0]) * ax[0] + (yy - A[1]) * ax[1]; v = (xx - A[0]) * n[0] + (yy - A[1]) * n[1]
         c = rgb("#B97F45") * (1 + .10 * cloudy(u * .3, v, 1.5, no + 60) + .10 * cloudy(u, v * .2, 5, no + 61) + .10 * np.exp(-((v / w + .18) / .12) ** 2))[..., None]; e = soft(m, .3); gy, gx = np.gradient(e, 1 / K); c = c * (1 + .22 * np.clip(gx * .6 + gy * .8, -1, 1))[..., None]; s.put(sl, m * .95, c); return s
 
     def punch(s, x, y, r=2.4):
         """A hole pushed through with a pencil: dark, with a torn bright rim."""
-        x, y = x + s.o[0], y + s.o[1]; q = np.array([polar((x, y), r * (1.22 + .22 * dice(k, x, y)), k * 24) for k in range(15)]); sl, a = s.cut(q, 1); m = s.mask(q, sl, a); s.put(sl, m, rgb("#E3B984") * np.ones(m.shape + (1,), F)); m = np.clip(soft(s.mask(disc(x, y, r), sl, a), .12), 0, 1); yy = np.mgrid[sl].astype(F)[0] / K; s.put(sl, m, rgb("#3A2010") * (.8 + .5 * np.clip((yy - y) / r, 0, 1))[..., None]); return s
+        x, y, r = x * s.z + s.o[0], y * s.z + s.o[1], r * s.z; q = np.array([polar((x, y), r * (1.22 + .22 * dice(k, x, y)), k * 24) for k in range(15)]); sl, a = s.cut(q, 1); m = s.mask(q, sl, a); s.put(sl, m, rgb("#E3B984") * np.ones(m.shape + (1,), F)); m = np.clip(soft(s.mask(disc(x, y, r), sl, a), .12), 0, 1); yy = np.mgrid[sl].astype(F)[0] / K; s.put(sl, m, rgb("#3A2010") * (.8 + .5 * np.clip((yy - y) / r, 0, 1))[..., None]); return s
 
     def string(s, line, w=1.5, color="#EFE0BE", lift=1.2):
         """Kitchen string, twisted."""
-        p = even(path(line) + s.o, .4); sl, a = s.cut(p, w + 1); m = np.clip(s.stroke_(p, w, sl, a) * 1.6 - .3, 0, 1); s.shadow(m, sl, lift, .45); im = Image.new("F", (m.shape[1], m.shape[0]), 0); D = ImageDraw.Draw(im); [D.line([tuple(p[i] * K - a), tuple(p[i + 1] * K - a)], fill=float(i * .4), width=int(w * K + 6)) for i in range(len(p) - 1)]; yy, xx = np.mgrid[sl].astype(F) / K; t = np.asarray(im, F); c = rgb(color) * (.76 + .30 * np.sin((t + (yy - xx) * .4) * 2 * np.pi / 1.7))[..., None]; e = soft(m, .35); gy, gx = np.gradient(e, 1 / K); s.put(sl, m, c * (1 + .35 * np.clip(gx * .6 + gy * .8, -1, 1))[..., None]); return s
+        w = w * s.z; p = even(path(line) * s.z + s.o, .4); sl, a = s.cut(p, w + 1); m = np.clip(s.stroke_(p, w, sl, a) * 1.6 - .3, 0, 1); s.shadow(m, sl, lift, .45); im = Image.new("F", (m.shape[1], m.shape[0]), 0); D = ImageDraw.Draw(im); [D.line([tuple(p[i] * K - a), tuple(p[i + 1] * K - a)], fill=float(i * .4), width=int(w * K + 6)) for i in range(len(p) - 1)]; yy, xx = np.mgrid[sl].astype(F) / K; t = np.asarray(im, F); c = rgb(color) * (.76 + .30 * np.sin((t + (yy - xx) * .4) * 2 * np.pi / 1.7))[..., None]; e = soft(m, .35); gy, gx = np.gradient(e, 1 / K); s.put(sl, m, c * (1 + .35 * np.clip(gx * .6 + gy * .8, -1, 1))[..., None]); return s
 
     def wall(s, pts, color="#3A2413"):
         """What one sees through a hole: the dark inside, or the lamp."""
-        pts = path(pts) + s.o; sl, a = s.cut(pts, .5); m = s.mask(pts, sl, a); s.put(sl, m, rgb(color) * np.ones(m.shape + (1,), F))
+        pts = path(pts) * s.z + s.o; sl, a = s.cut(pts, .5); m = s.mask(pts, sl, a); s.put(sl, m, rgb(color) * np.ones(m.shape + (1,), F))
         if s.G is not None: s.G[sl] = np.maximum(s.G[sl], m)
         return s
