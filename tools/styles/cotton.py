@@ -27,7 +27,7 @@ def camera():
 
 
 def browser():
-    b = Sewn(); b.cord("M54 12C44 4 50 0 54 0C58 0 64 4 54 12", 2.2); g = (54, 58, 47, 47); lands = ["M20 28C30 14 52 10 58 20C60 30 48 32 46 40C44 50 34 48 30 56C22 58 12 48 20 28Z", "M34 62C46 58 56 66 52 76C48 86 44 96 38 94C32 84 28 70 34 62Z", "M66 30C78 22 94 34 98 50C100 62 92 78 84 82C74 80 78 66 70 60C60 56 58 38 66 30Z"]
+    b = Sewn(); b.cord("M54 13C44 6 49 3 54 3C59 3 64 6 54 13", 2.2); g = (54, 58, 47, 47); lands = ["M20 28C30 14 52 10 58 20C60 30 48 32 46 40C44 50 34 48 30 56C22 58 12 48 20 28Z", "M34 62C46 58 56 66 52 76C48 86 44 96 38 94C32 84 28 70 34 62Z", "M66 30C78 22 94 34 98 50C100 62 92 78 84 82C74 80 78 66 70 60C60 56 58 38 66 30Z"]
     b.cloth(disc(54, 58, 46), rows(1, 5), cw=1.5, ch=2.4, puff=11, bend=g, parts=[(q, full) for q in lands])
     b.line([(76, 44), (91, 15)], 1.3); b.knot(91.5, 14, 5.6, RED); return b
 
@@ -63,13 +63,13 @@ def settings():
     b = Sewn(); c = (50, 58); t = []
     for k in range(8):
         for q, z in ((-15, 35), (-10, 45), (10, 45), (15, 35)): a = math.radians(k * 45 + q); t.append((c[0] + z * math.cos(a), c[1] + z * math.sin(a)))
-    b.cloth(t, net(14, 12, 2, 3), puff=8, at=c); b.cloth(disc(*c, 19), full, puff=5, w=2.); b.button(*c, 9, ang=30)
+    b.cloth(t, seeds, puff=8, at=c); b.cloth(disc(*c, 19), full, puff=5, w=2.); b.button(*c, 9, ang=30)
     for x, y, x2, y2, k in ((68, 34, 92, 8, RED), (76, 47, 101, 30, COTTON), (55, 28, 66, 6, COTTON)): b.line([(x, y), (x2, y2)], 1.5); b.knot(x2, y2, 5.4, k)
     return b
 
 
 def home():
-    b = Sewn(); b.cord("M54 10C46 2 50 0 54 0C58 0 62 2 54 10", 2.2); b.cloth("M16 46L92 46L92 97C92 100 90 102 87 102L21 102C18 102 16 100 16 97Z", spots(10, 12, 2), puff=5, at=(54, 74)); b.cloth("M42 102L42 78C42 62 66 62 66 78L66 102Z", None, color=RED, puff=3, w=2., thread=RED); b.knot(61, 84, 2.2)
+    b = Sewn(); b.cord("M54 12C45 5 50 3 54 3C58 3 63 5 54 12", 2.2); b.cloth("M16 46L92 46L92 97C92 100 90 102 87 102L21 102C18 102 16 100 16 97Z", spots(10, 12, 2), puff=5, at=(54, 74)); b.cloth("M42 102L42 78C42 62 66 62 66 78L66 102Z", None, color=RED, puff=3, w=2., thread=RED); b.knot(61, 84, 2.2)
     for x in (22, 73): b.cloth(box(x, 62, x + 13, 76), full, cw=1.2, ch=2., puff=2, w=1.5, margin=.7)
     b.cloth("M54 8C57 8 59 9 61 11L104 47C108 51 105 55 101 55L7 55C3 55 0 51 4 47L47 11C49 9 51 8 54 8Z", zig(10, 5, 3), puff=5, at=(54, 34)); return b
 

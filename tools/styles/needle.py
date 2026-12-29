@@ -5,7 +5,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 from glazier import F, K, N, rgb, step, dice, cloudy, path, arc, disc, box, turned, joined, soft
 
-INDIGO, DEEP, WASHED, COTTON, RED = "#24407F", "#172A5A", "#4A6DB2", "#FBF7EC", "#D8342C"
+INDIGO, DEEP, WASHED, COTTON, RED = "#1B3273", "#0F1D48", "#4A6DB2", "#FBF7EC", "#D8342C"
 LONGEST = 5
 L = np.array([-.52, -.64, .57], F)
 
@@ -146,7 +146,12 @@ class Sewn:
 
     def knot(s, x, y, r, color=COTTON): p = disc(x, y, r); sl, a = s.cut(p, 1); m = s.mask(p, sl, a); yy, xx = np.mgrid[sl[0], sl[1]].astype(F) / K; q = np.hypot(xx - x, yy - y) / r; return s.lay(np.sqrt(np.clip(1 - q * q, 0, 1)) * r * .8 + .12 * np.sin((xx + yy * .6) * 6.28 / (r * .55)), m, sl, color)
 
+    def hem(s, r=2.7, color="#0A1330"):
+        """The dark cloth on the back, a little wider than the thing: it parts the thing from a stitched ground."""
+        g = np.max([np.roll(s.A, (round(q * K * math.sin(a)), round(q * K * math.cos(a))), (0, 1)) for q in (r, r * .55) for a in np.arange(28) * math.pi / 14], 0); g = np.maximum(g, s.A); g = step(.35, .65, soft(g, .35)); e = soft(g, .5); gy, gx = np.gradient(e, 1 / K); yy, xx = np.mgrid[0:len(g), 0:len(g)].astype(F) / K
+        w = .10 * np.sin(xx * 7) * np.sin(yy * 7); c = rgb(color) * (1 + w + np.clip((gx + gy) * 1.1, -.4, 1.4))[..., None]; k = soft(np.roll(s.A, (6, 5), (0, 1)), .7); c = c * (1 - .5 * k)[..., None]; s.C = s.C * s.A[..., None] + c * (1 - s.A[..., None]); s.A = g; return s
+
     def picture(s, px, room=101.):
         """Fitted into the picture and made small."""
-        C = np.clip(s.C, 0, 1); yy, xx = np.nonzero(s.A > .3); x0, x1, y0, y1 = xx.min(), xx.max() + 1, yy.min(), yy.max() + 1; q = np.dstack([C * s.A[..., None], s.A])[y0:y1, x0:x1]; z = room / 108 * 432 / max(x1 - x0, y1 - y0); w, h = round((x1 - x0) * z), round((y1 - y0) * z)
+        s.C = np.pad(s.C, ((60, 60), (60, 60), (0, 0))); s.A = np.pad(s.A, 60); s.hem(); C = np.clip(s.C, 0, 1); yy, xx = np.nonzero(s.A > .3); x0, x1, y0, y1 = xx.min(), xx.max() + 1, yy.min(), yy.max() + 1; q = np.dstack([C * s.A[..., None], s.A])[y0:y1, x0:x1]; z = room / 108 * 432 / max(x1 - x0, y1 - y0); w, h = round((x1 - x0) * z), round((y1 - y0) * z)
         r = np.stack([np.asarray(Image.fromarray(q[..., i].astype(F)).resize((w, h), Image.LANCZOS)) for i in range(4)], -1); a = np.clip(r[..., 3:], 0, 1); c = np.clip(r[..., :3] / np.maximum(a, 1e-3), 0, 1); out = Image.new("RGBA", (432, 432), (0, 0, 0, 0)); out.paste(Image.fromarray((np.dstack([c, a]) * 255 + .5).astype(np.uint8), "RGBA"), ((432 - w) // 2, (432 - h) // 2)); return out if px == 432 else out.resize((px, px), Image.LANCZOS)
