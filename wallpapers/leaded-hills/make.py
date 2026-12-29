@@ -61,4 +61,4 @@ def lin_mix(a, b, t):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Leaded Hills", "added": "2026-12-28", "about": "Hills and a lake in stained glass. By night the moon stands behind it.", "tags": ["glass", "stained glass", "hills", "lake", "sun", "moon", "colorful", "day and night"]}, paint, {"tall": (390 - 46 - 35 * 1.98 - 14) / 780, "wide": (180 - 18 - 27 * 1.98 - 10) / 360}, over=1.5, jobs=2, lights=(1, 3))
+    scene(__file__, {"name": "Leaded Hills", "added": "2026-12-28", "about": "Hills and a lake in stained glass. By night the moon stands behind it.", "tags": ["glass", "stained glass", "hills", "lake", "sun", "moon", "colorful", "day and night"]}, paint, {"tall": 0.329, "wide": 0.2737}, over=1.5, jobs=2, lights=(1, 3))

@@ -35,11 +35,11 @@
   "peak": {
     "tall": [
       0.5,
-      0.2703
+      0.245
     ],
     "wide": [
       0.5,
-      0.2803
+      0.255
     ]
   },
   "depthTall": "depth-tall.webp",

@@ -57,4 +57,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Jean Jacket", "about": "Dark denim from near: one seam, one pocket and a few embroidered patches.", "added": "2026-12-28", "tags": ["denim", "patches", "embroidery", "blue", "day and night"]}, paint, {"tall": (390 - 178) / 780, "wide": (180 - 84) / 360}, over=1.5, jobs=2, lights=(1, 3))
+    scene(__file__, {"name": "Jean Jacket", "about": "Dark denim from near: one seam, one pocket and a few embroidered patches.", "added": "2026-12-28", "tags": ["denim", "patches", "embroidery", "blue", "day and night"]}, paint, {"tall": 0.248, "wide": 0.254}, over=1.5, jobs=2, lights=(1, 3))

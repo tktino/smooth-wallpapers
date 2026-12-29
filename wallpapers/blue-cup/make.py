@@ -121,4 +121,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    both(__file__, {"name": "Blue Cup", "about": "A white cup from near with three strokes of blue, in the shade of a blue room.", "added": "2026-12-28", "tags": ["cup", "porcelain", "blue", "brush", "tea", "still life", "calm", "day and night"]}, paint, {"tall": .28, "wide": .40})
+    both(__file__, {"name": "Blue Cup", "about": "A white cup from near with three strokes of blue, in the shade of a blue room.", "added": "2026-12-28", "tags": ["cup", "porcelain", "blue", "brush", "tea", "still life", "calm", "day and night"]}, paint, {"tall": 0.256, "wide": 0.379})

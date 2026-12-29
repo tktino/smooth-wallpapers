@@ -139,4 +139,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    both(__file__, {"name": "Behind the Dial", "added": "2026-12-28", "about": "The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow.", "tags": ["clockwork", "gears", "clock", "brass", "mechanical", "vintage", "steampunk", "dark", "day and night"]}, paint, {"tall": .2703, "wide": .2803}, over=1.5, jobs=2, quality=92)
+    both(__file__, {"name": "Behind the Dial", "added": "2026-12-28", "about": "The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow.", "tags": ["clockwork", "gears", "clock", "brass", "mechanical", "vintage", "steampunk", "dark", "day and night"]}, paint, {"tall": 0.245, "wide": 0.255}, over=1.5, jobs=2, quality=92)

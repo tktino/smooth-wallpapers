@@ -89,4 +89,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Curled Garden", "about": "A garden of rolled paper on dark plum card, with a round flower below the clock.", "added": "2026-12-28", "tags": ["paper", "flowers", "garden", "plum", "day and night"]}, paint, {"tall": (390 - 176) / 780, "wide": (180 - 82) / 360}, over=1.5, jobs=2, lights=(1, 3))
+    scene(__file__, {"name": "Curled Garden", "about": "A garden of rolled paper on dark plum card, with a round flower below the clock.", "added": "2026-12-28", "tags": ["paper", "flowers", "garden", "plum", "day and night"]}, paint, {"tall": 0.254, "wide": 0.255}, over=1.5, jobs=2, lights=(1, 3))

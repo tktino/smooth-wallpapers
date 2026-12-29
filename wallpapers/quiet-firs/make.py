@@ -97,4 +97,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    both(__file__, {"name": "Quiet Firs", "added": "2026-12-28", "about": "Firs under the first snow, a calm white slope, and one lit window far away.", "tags": ["snow", "winter", "forest", "firs", "cabin", "calm", "blue", "cozy", "day and night"]}, paint, {"tall": .2677, "wide": .2685}, over=1.5, jobs=2, quality=92)
+    both(__file__, {"name": "Quiet Firs", "added": "2026-12-28", "about": "Firs under the first snow, a calm white slope, and one lit window far away.", "tags": ["snow", "winter", "forest", "firs", "cabin", "calm", "blue", "cozy", "day and night"]}, paint, {"tall": 0.246, "wide": 0.2685}, over=1.5, jobs=2, quality=92)

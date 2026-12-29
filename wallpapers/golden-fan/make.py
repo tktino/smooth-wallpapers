@@ -46,4 +46,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Golden Fan", "added": "2026-12-28", "about": "Gold rays laid into lacquer. Green by day, black by night.", "tags": ["gold", "black", "green", "1920s", "rays", "lacquer", "elegant", "day and night"]}, paint, {"tall": (390 - 172) / 780, "wide": (180 - 88) / 360}, over=1.5, jobs=2, quality=93, lights=(1, 3))
+    scene(__file__, {"name": "Golden Fan", "added": "2026-12-28", "about": "Gold rays laid into lacquer. Green by day, black by night.", "tags": ["gold", "black", "green", "1920s", "rays", "lacquer", "elegant", "day and night"]}, paint, {"tall": 0.261, "wide": 0.239}, over=1.5, jobs=2, quality=93, lights=(1, 3))

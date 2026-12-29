@@ -37,6 +37,7 @@ lights = [
     {"sky": [(0, "#164F8E"), (0.5, "#2268A8"), (0.8, "#7FBBE4"), (1, "#EAF0E4")], "from": 128, "high": 44, "light": "#FFF2DA", "power": 1.0, "shade": "#9A9AB2", "clouds": (0.42, "#FFFFFF"), "haze": 0.75},
     {"sky": [(0, "#35306C"), (0.4, "#8A4280"), (0.75, "#EC7056"), (1, "#FFBE6E")], "from": -104, "high": 15, "light": "#FF9C5C", "power": 1.35, "shade": "#70508A", "spot": (0.14, 0.88, 0.0, "#FFB868", 0.8), "clouds": (0.0, "#F4826A")},
     {"sky": [(0, "#090F2C"), (0.6, "#1B2858"), (1, "#44508A")], "from": 120, "high": 36, "light": "#B8C6FF", "power": 0.55, "shade": "#30376A", "spot": (0.84, 0.77, 0.032, "#DCE4FF", 0.35), "stars": 1700, "haze": 0.8}]
-peak(__file__, land(__file__, height, paint, lights, 1.05, {"tall": (0.5, 0.29), "wide": (0.31, 0.285)}, {"tall": 0.47, "wide": 0.52}, (Z0 - 0.5, 10.4), fog=30))
+land(__file__, height, paint, lights, 1.05, {"tall": (0.5, 0.29), "wide": (0.31, 0.285)}, {"tall": 0.47, "wide": 0.52}, (Z0 - 0.5, 10.4), fog=30)
+peak(__file__, {"tall": [0.5, 0.25], "wide": [0.31, 0.24]})                                # the top of the rock less the room under the clock
 import subprocess
 subprocess.run([sys.executable, str(pathlib.Path(__file__).resolve().parents[2] / "tools/deepen.py"), pathlib.Path(__file__).resolve().parent.name], check=True)                 # the sky behind the clock

@@ -143,4 +143,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Pastel Street", "added": "2026-12-28", "about": "A street corner on a stone quay, with small houses, awnings and plants, and still water.", "tags": ["pastel", "street", "houses", "plants", "water", "quay", "drawn", "day and night"]}, paint, {"tall": .235, "wide": .215}, over=1.5, jobs=2, lights=(1, 3))
+    scene(__file__, {"name": "Pastel Street", "added": "2026-12-28", "about": "A street corner on a stone quay, with small houses, awnings and plants, and still water.", "tags": ["pastel", "street", "houses", "plants", "water", "quay", "drawn", "day and night"]}, paint, {"tall": 0.235, "wide": 0.195}, over=1.5, jobs=2, lights=(1, 3))
