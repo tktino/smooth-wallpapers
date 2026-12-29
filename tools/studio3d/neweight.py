@@ -89,14 +89,12 @@ THINGS = {
       int col = k == 0 ? 106 : (k == 1 ? 109 : (k == 2 ? 104 : (k == 3 ? 108 : (k == 4 ? 31 : (k == 5 ? 105 : (k == 6 ? 107 : 103))))));
       ADD(disc_ * .9, col) ADD(hoop(c, .81, .050), 71) ADD(egg(c - float3(0, 0, .09), float3(.17, .17, .080)), 71) ADD(length(c - float3(0, 0, .17)) - .060, 13) }
 """, ""),
-    "airbrush": ("""
-    float3 q = turny(turnx(p, .10), .22); q = turnz(q, -.30);
-    { float3 c = q - float3(.06, .02, 0); ADD(cyl(float3(c.y, c.x, c.z), .20, .60, .07), 86) }
-    ADD(bar_(q, float3(-.54, .02, 0), float3(-.92, .02, 0), .15, .055), 13) ADD(bar_(q, float3(-.90, .02, 0), float3(-1.04, .02, 0), .028, .022), 86) ADD(bar_(q, float3(.66, .02, 0), float3(.96, .02, 0), .14, .11), 13)
-    ADD(cyl(q - float3(-.14, .42, 0), .24, .18, .06), 13) ADD(cyl(q - float3(-.14, .63, 0), .27, .045, .02), 14)
-    ADD(bar_(q, float3(.28, .18, 0), float3(.34, .38, 0), .050, .050), 86) ADD(egg(q - float3(.35, .42, 0), float3(.12, .065, .11)), 72)
-    ADD(bar_(q, float3(.14, -.16, 0), float3(.30, -.62, 0), .095, .095), 113) ADD(bar_(q, float3(.30, -.62, 0), float3(.62, -.84, .04), .070, .070), 72)
-    for (int i = 0; i < 9; i++) { float t = float(i); float3 c = float3(-.98 - .05 * fract(t * .37), -.30 - .072 * t + .0, .10 * sin(t * 2.3)); c.x += .24 * fract(t * .61); ADD(length(q - c) - (.040 + .024 * fract(t * .53)), 107) }
+    "painttubes": ("""
+    float3 q = turny(turnx(p, .20), .18);
+    for (int i = 0; i < 2; i++) { float3 at = i == 0 ? float3(-.36, .10, -.14) : float3(.40, -.04, .16); float3 g = turnz(q - at, i == 0 ? .34 : -.42); int c = i == 0 ? 31 : 72;
+      { float t = clamp((g.y + .56) / 1.08, 0.0, 1.0); float wide = mix(.20, .31, t); float deep = mix(.21, .055, t); float body = max((length(float2(g.x / wide, g.z / deep)) - 1.0) * deep, abs(g.y + .02) - .54); ADD(body * .7, 86) ADD(max(body - .012, abs(g.y - .02) - .22) * .7, c) }
+      ADD(box(g - float3(0, .57, 0), float3(.32, .060, .055), .025), 86) ADD(cyl(g - float3(0, -.64, 0), .11, .060, .02), 86) ADD(cyl(g - float3(0, -.78, 0), .17, .095, .035), c) }
+    ADD(egg(q - float3(-.52, -.84, .46), float3(.40, .11, .22)), 104) ADD(egg(q - float3(-.30, -.80, .48), float3(.20, .14, .16)), 104)
 """, ""),
     "armillary": ("""
     float3 q = turny(p, .24);
@@ -104,12 +102,14 @@ THINGS = {
     { float3 c = q - float3(0, .16, 0); ADD(hoop(c, .70, .052), 13) ADD(hoop(turny(c, 1.05), .66, .045), 86) ADD(ringy(turnz(c, .46), .62, .050), 111) ADD(ringy(turnz(c, -.20), .48, .034), 13)
       ADD(bar_(c, float3(-.42, -.62, 0), float3(.42, .62, 0), .030, .030), 86) ADD(length(c) - .22, 105) ADD(length(c - float3(.45, .66, 0)) - .085, 104) }
 """, ""),
-    "fortuneteller": ("""
-    float3 q = turny(turnx(p, .52), .20); q = turnz(q, .06);
-    for (int i = 0; i < 4; i++) { float sx = (i == 0 || i == 3) ? -1.0 : 1.0; float sy = i < 2 ? 1.0 : -1.0; int c = i == 0 ? 94 : (i == 1 ? 31 : (i == 2 ? 72 : 107));
-      float3 g = q - float3(.45 * sx, .45 * sy, -.10); float pyr = max(max(abs(g.x), abs(g.y)) * .84 + (g.z - .66) * .542, -g.z); ADD(pyr * .9, c)
-      ADD(bar_(g, float3(0, 0, .66), float3(.43 * sx, .43 * sy, .02), .022, .022), 71) ADD(length(g - float3(-.02 * sx, -.02 * sy, .66)) - .040, 71) }
-    ADD(box(q - float3(0, 0, -.14), float3(.88, .88, .040), .02), 71)
+    "yoyo": ("""
+    float3 q = turny(turnx(p, .10), .46); q.z += .06;
+    { float3 c = q - float3(0, -.26, 0);
+      for (int i = 0; i < 2; i++) { float z = i == 0 ? -.23 : .23; float3 g = c - float3(0, 0, z); float disc_ = max(length(g.xy) - .62, abs(g.z) - .115); ADD((disc_ - .045) * .9, 79) }
+      ADD(cyl(float3(c.x, c.z, c.y), .15, .20, .02), 86)
+      ADD(hoop(c - float3(0, 0, .40), .40, .040), 71) ADD(egg(c - float3(0, 0, .39), float3(.19, .19, .075)), 13) }
+    ADD(bar_(q, float3(.0, -.20, 0), float3(.02, .62, 0), .030, .030), 71) ADD(bar_(q, float3(.02, .62, 0), float3(.30, .72, .02), .030, .030), 71)
+    ADD(hoop(q - float3(.50, .76, .02), .19, .055), 72)
 """, ""),
     "wheelbarrow": ("""
     float3 q = turny(turnx(p, .46), .20);
