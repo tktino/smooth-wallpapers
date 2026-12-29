@@ -263,13 +263,13 @@ For whoever loves a song, a ride, a map or a good book.
 
 Not much to look at, and hard to stop looking.
 
-| **Quiet Weave** | **Slow Gloss** | **One Sun** | **Slow Tide** |
+| **Passing Lights** | **Quiet Weave** | **Slow Gloss** | **One Sun** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/quiet-weave/preview/tall.webp" width="200" alt="Quiet Weave"> | <img src="wallpapers/slow-gloss/preview/motion.webp" width="200" alt="Slow Gloss"> | <img src="wallpapers/one-sun/preview/tall.webp" width="200" alt="One Sun"> | <img src="wallpapers/slow-tide/preview/motion.webp" width="200" alt="Slow Tide"> |
-| Broad bands woven over and under in one color: teal by day, deep blue at night. It moves in Slow Gloss. | The cloth of Quiet Weave, and now and then a gloss that runs across it once. | One yellow ball on black lacquer. Easy to see, easy to rest on. | Seven soft colors pass through each other. |
-|  | <img src="wallpapers/slow-gloss/preview/thumb-night.webp" width="100" alt="Slow Gloss, night"> |  | <img src="wallpapers/slow-tide/preview/thumb-night.webp" width="100" alt="Slow Tide, night"> |
+| <img src="wallpapers/passing-lights/preview/motion.webp" width="200" alt="Passing Lights"> | <img src="wallpapers/quiet-weave/preview/tall.webp" width="200" alt="Quiet Weave"> | <img src="wallpapers/slow-gloss/preview/motion.webp" width="200" alt="Slow Gloss"> | <img src="wallpapers/one-sun/preview/tall.webp" width="200" alt="One Sun"> |
+| Small lights run through the joints of a tiled floor. They turn at every corner, and now and then two of them meet. | Broad bands woven over and under in one color: teal by day, deep blue at night. It moves in Slow Gloss. | The cloth of Quiet Weave, and now and then a gloss that runs across it once. | One yellow ball on black lacquer. Easy to see, easy to rest on. |
+| <img src="wallpapers/passing-lights/preview/thumb-day.webp" width="100" alt="Passing Lights, day"> |  | <img src="wallpapers/slow-gloss/preview/thumb-night.webp" width="100" alt="Slow Gloss, night"> |  |
 
-[See all 8](gallery/calm.md)
+[See all 9](gallery/calm.md)
 
 ### Day and night
 
