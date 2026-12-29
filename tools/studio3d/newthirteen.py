@@ -89,10 +89,14 @@ THINGS = {
     ADD(box(q - float3(.27, -.30, .47), float3(.17, .15, .016), .02), 85) ADD(box(q - float3(.27, -.30, .49), float3(.010, .15, .010), .004), 11) ADD(box(q - float3(.27, -.30, .49), float3(.17, .010, .010), .004), 11)
     ADD(cyl(q - float3(0, -.84, .08), .96, .055, .03), 82)
 """, ""),
-    "paperplane": ("""
-    float3 q = turnz(turny(turnx(p, 1.05), .40), .42);
-    for (int i = 0; i < 2; i++) { float s = i == 0 ? -1.0 : 1.0; float3 c = turnx(q, .48 * s); float wing = max(max(abs(c.y) - .022, -s * c.z), (s * c.z - (.86 - c.x) * .46) * .9); wing = max(wing, max(c.x - .86, (-.30 - s * c.z * .62 - c.x) * .84)); int k = i == 0 ? 104 : 109; ADD(wing, k) }
-    ADD(max(max(abs(q.z) - .024, q.y), max((-q.y - (.66 - q.x) * .28) * .9, max(q.x - .66, -q.x - .66))), 111)
+    "magiclamp": ("""
+    float3 q = turny(turnx(p, .22), .22);
+    ADD(egg(q - float3(-.06, -.20, 0), float3(.60, .34, .46)), 13)
+    ADD(cyl(q - float3(-.06, -.62, 0), .24, .10, .03), 13) ADD(cyl(q - float3(-.06, -.78, 0), .42, .065, .035), 13)
+    ADD(egg(q - float3(-.06, .12, 0), float3(.30, .13, .28)), 72) ADD(length(q - float3(-.06, .30, 0)) - .085, 13)
+    ADD(bar_(q, float3(.36, -.18, 0), float3(.74, -.10, 0), .20, .12), 13) ADD(bar_(q, float3(.74, -.10, 0), float3(1.04, .16, 0), .12, .075), 13)
+    { float3 c = q - float3(-.70, -.12, 0); ADD(max(hoop(c, .26, .065), c.x - .10), 13) }
+    ADD(egg(q - float3(1.06, .40, 0), float3(.11, .19, .09)), 109) ADD(bar_(q, float3(1.06, .44, 0), float3(1.10, .70, 0), .085, .006), 109) ADD(egg(q - float3(1.05, .37, .08), float3(.055, .10, .040)), 104)
 """, ""),
     "binoculars": ("""
     float3 q = turny(turnx(p, .30), .40);
