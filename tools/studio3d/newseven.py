@@ -43,7 +43,7 @@ THINGS = {
     float3 q = turny(turnx(p, .66), .16);
     { float3 c = q - float3(-.10, -.10, -.08); float3 d = float3(c.x, c.z, c.y); ADD(max(cyl(d, .80, .17, .07), -cyl(d - float3(0, .17, 0), .60, .10, .04)), 117)
       ADD(cyl(d - float3(0, .085, 0), .58, .020, .008), 14) }
-    { float3 a = float3(-.44, -.46, .08), b = float3(.92, .72, .17); ADD(bar_(q, a + (b - a) * .34, b, .085, .085), 18) ADD(bar_(q, a + (b - a) * .26, a + (b - a) * .35, .122, .122), 72) ADD(bar_(q, a + (b - a) * .10, a + (b - a) * .27, .135, .112), 14) ADD(bar_(q, a, a + (b - a) * .11, .016, .135), 14) ADD(bar_(q, b, b + float3(.05, .045, 0), .100, .100), 72) }
+    { float3 a = float3(-.67, -.66, .17), b = float3(.69, .52, .19); ADD(bar_(q, a + (b - a) * .26, b, .085, .085), 18) ADD(bar_(q, a + (b - a) * .17, a + (b - a) * .27, .122, .122), 72) ADD(bar_(q, a, a + (b - a) * .17, .010, .112), 14) ADD(bar_(q, b, b + float3(.05, .045, 0), .100, .100), 72) }
 """, ""),
     "filmcan": ("""
     float3 q = turny(turnx(p, .42), .24);
