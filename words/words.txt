@@ -621,7 +621,7 @@ The color was brushed on through a cut sheet of metal. Four tiles or more make o
 Drawn	Gezeichnet
 Every app is a thing of its own, in its own colors, with no plate behind it.	Jede App ist ein eigenes Ding in eigenen Farben, ohne Platte dahinter.
 Drawn, on Dark	Gezeichnet, auf Dunkel
-The drawings on dark tiles, with the light on.	Die Zeichnungen auf dunklen Kacheln, und das Licht ist an.
+Colored chalk on broken slate, drawn by lamplight: the light is chalk, the shadow is left to the stone.	Farbige Kreide auf gebrochenem Schiefer, im Lampenlicht gezeichnet: Das Licht ist Kreide, der Schatten bleibt dem Stein.
 Drawn, on Color	Gezeichnet, auf Farbe
 White drawings with a little gold, each on a tile in its own color.	Weiße Zeichnungen mit ein wenig Gold, jede auf einer Kachel in eigener Farbe.
 Drawn, in Gold	Gezeichnet, in Gold
@@ -1522,7 +1522,7 @@ The color was brushed on through a cut sheet of metal. Four tiles or more make o
 Drawn	Dessiné
 Every app is a thing of its own, in its own colors, with no plate behind it.	Chaque appli est un objet à elle, dans ses propres couleurs, sans plaque derrière.
 Drawn, on Dark	Dessiné, sur fond sombre
-The drawings on dark tiles, with the light on.	Les dessins sur des carreaux sombres, lumière allumée.
+Colored chalk on broken slate, drawn by lamplight: the light is chalk, the shadow is left to the stone.	Craie de couleur sur ardoise brisée, dessinée à la lampe : la lumière est à la craie, l’ombre est laissée à la pierre.
 Drawn, on Color	Dessiné, sur couleur
 White drawings with a little gold, each on a tile in its own color.	Des dessins blancs avec un peu d’or, chacun sur un carreau de sa couleur.
 Drawn, in Gold	Dessiné, en or
@@ -2430,7 +2430,7 @@ The color was brushed on through a cut sheet of metal. Four tiles or more make o
 Drawn	Dibujado
 Every app is a thing of its own, in its own colors, with no plate behind it.	Cada app es un objeto propio, con sus propios colores y sin placa detrás.
 Drawn, on Dark	Dibujado, sobre oscuro
-The drawings on dark tiles, with the light on.	Los dibujos sobre placas oscuras, con la luz encendida.
+Colored chalk on broken slate, drawn by lamplight: the light is chalk, the shadow is left to the stone.	Tiza de colores sobre pizarra rota, dibujada a la luz de una lámpara: la luz es tiza y la sombra queda para la piedra.
 Drawn, on Color	Dibujado, sobre color
 White drawings with a little gold, each on a tile in its own color.	Dibujos blancos con un poco de oro, cada uno sobre una placa de su color.
 Drawn, in Gold	Dibujado, en oro
@@ -3356,7 +3356,7 @@ The color was brushed on through a cut sheet of metal. Four tiles or more make o
 Drawn	ドローイング
 Every app is a thing of its own, in its own colors, with no plate behind it.	アプリごとに別の物、別の色。うしろに台はありません。
 Drawn, on Dark	ドローイング、ダーク
-The drawings on dark tiles, with the light on.	暗いタイルの上のドローイング。明かりがついています。
+Colored chalk on broken slate, drawn by lamplight: the light is chalk, the shadow is left to the stone.	割れた石板に色チョークで、ランプの明かりをたよりに描きました。光はチョーク、影は石のままです。
 Drawn, on Color	ドローイング、カラー
 White drawings with a little gold, each on a tile in its own color.	金を少し添えた白いドローイング。タイルの色はひとつずつ違います。
 Drawn, in Gold	ドローイング、ゴールド
@@ -4282,7 +4282,7 @@ The color was brushed on through a cut sheet of metal. Four tiles or more make o
 Drawn	그린 아이콘
 Every app is a thing of its own, in its own colors, with no plate behind it.	앱마다 저만의 물건, 저만의 색. 뒤에 판은 없어요.
 Drawn, on Dark	그린 아이콘, 어두운 판
-The drawings on dark tiles, with the light on.	어두운 타일 위의 그림, 불이 켜져 있어요.
+Colored chalk on broken slate, drawn by lamplight: the light is chalk, the shadow is left to the stone.	깨진 석판 위에 색분필로, 등불 아래에서 그렸어요. 빛은 분필로, 그림자는 돌에 맡겼어요.
 Drawn, on Color	그린 아이콘, 색깔 판
 White drawings with a little gold, each on a tile in its own color.	금빛을 살짝 더한 하얀 그림, 저마다 다른 색 타일 위에.
 Drawn, in Gold	그린 아이콘, 금빛
