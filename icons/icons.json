@@ -2524,343 +2524,345 @@
   {
    "id": "tile-street",
    "name": "Tile Street",
-   "about": "Painted in cobalt and yellow on white glaze, each cut out like a tile.",
+   "about": "Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.",
    "tags": [
     "tiles",
     "glaze",
-    "cobalt",
-    "painted"
+    "ceramic",
+    "street",
+    "shiny"
    ],
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "colors": [
     "#1D3F94",
-    "#EDB52E",
-    "#F3F2EA",
-    "#3F8463"
+    "#1F8A72",
+    "#E39A22",
+    "#8E2622",
+    "#F3F2EA"
    ],
    "needs": 1,
    "preview": {
     "day": {
      "path": "icons/tile-street/preview/day.webp",
-     "bytes": 46006,
-     "sha256": "aef78da7b9d63009e678fce9b73091c22cb9b006e490f3cd3199350989d8654d"
+     "bytes": 44372,
+     "sha256": "2a536f3df248ce19eb4ea85d2afec7ee524a23ae95394bf8863908acd6e1da69"
     },
     "night": {
      "path": "icons/tile-street/preview/night.webp",
-     "bytes": 43900,
-     "sha256": "7215d039fefd040e02a40abebb600c74b7dde403d1137a89b22391a923eda123"
+     "bytes": 45050,
+     "sha256": "4139197685de5d198a6611150ad8d2ace6fb82f399a13e6442fd587de3611e17"
     }
    },
    "files": {
     "assistant.webp": {
      "path": "icons/tile-street/assistant.webp",
-     "bytes": 30490,
-     "sha256": "ec0654ac65c6fa2d952bf68540772d3ed3a9ccb45efb4ef032bfe93d949263f3"
+     "bytes": 12672,
+     "sha256": "486f43204d5add62ea3ea9654680969c9d54ce068b272136aa3760371ff70c4e"
     },
     "bank.webp": {
      "path": "icons/tile-street/bank.webp",
-     "bytes": 24816,
-     "sha256": "f013798906ef662167d0fb948bbf44fc22610d73e4a75ef9a1d45f89619f3d82"
+     "bytes": 19780,
+     "sha256": "60c8b4a3ca7682933a938110e55e480fa0462f4bd05addbd401bef26a51fe404"
     },
     "books.webp": {
      "path": "icons/tile-street/books.webp",
-     "bytes": 22966,
-     "sha256": "7f5f66e4d2fd70321ccc04a43d2455b5b8b40af6132d7e2d5adaeb485e76ad92"
+     "bytes": 13986,
+     "sha256": "47abb22213865d69dd196bc81753020d8f6e5eed15bda56cc29fbad889ac12d6"
     },
     "browser.webp": {
      "path": "icons/tile-street/browser.webp",
-     "bytes": 32474,
-     "sha256": "af2ba4682d4f4dc181ab36d013028343c9cdd5834a892d26a307cfdf33e51d10"
+     "bytes": 30528,
+     "sha256": "2b1d0f5e1847b7f183a1bab311236101809bfb1be157a7dc96165667a8e12de2"
     },
     "calculator.webp": {
      "path": "icons/tile-street/calculator.webp",
-     "bytes": 23112,
-     "sha256": "5bb5cff195db1b7e40580ee48630c7a689268946dc4ce48b6bf74cff9c2a6c6b"
+     "bytes": 19772,
+     "sha256": "21cab96dab09b82f5234ad952b488ca4d852132132efe3810fee99f8d26ecf5e"
     },
     "calendar.webp": {
      "path": "icons/tile-street/calendar.webp",
-     "bytes": 25904,
-     "sha256": "6384daadf52eb188830fea5d72eff134af466ac8ac2b82ffbc4a2102ef975738"
+     "bytes": 27036,
+     "sha256": "67bdadb0f854ed11013886a62f818bb2df93928b5a3befcc7d4a3e7e01deede0"
     },
     "calm.webp": {
      "path": "icons/tile-street/calm.webp",
-     "bytes": 26890,
-     "sha256": "593f6e83411e6371a58e9a5e8032049fb415787680d24472ef35ea8149c39f28"
+     "bytes": 17382,
+     "sha256": "faccd395a561e3b0478256e15ad68443cc653f57dadb878094e54b108226f1e9"
     },
     "camera.webp": {
      "path": "icons/tile-street/camera.webp",
-     "bytes": 26336,
-     "sha256": "2132a22e4fa12e892b2cfd975d7be717ce959048ba288c3e5cf7abd612c81fd0"
+     "bytes": 22298,
+     "sha256": "bc8f5cf2ddf031d60624f19e375632470f59575d382fe3c2dcfd60797ba22133"
     },
     "car.webp": {
      "path": "icons/tile-street/car.webp",
-     "bytes": 25580,
-     "sha256": "24d171a9fd6dbdd0a36968624d362aea8f0173efa76ba824721d64ff3bb21f3d"
+     "bytes": 18220,
+     "sha256": "5b7d63be748d3c3213052f8fdbe1668c32257397b62a1f6509bdeb6b0f339c21"
     },
     "clock.webp": {
      "path": "icons/tile-street/clock.webp",
-     "bytes": 31528,
-     "sha256": "5df6f8019fc44c3133ad082c9def4c59091f61bc9256e04d31dae36e148c188a"
+     "bytes": 16816,
+     "sha256": "1d3ee9379b980b2ddb0ce7778761abdd70f498c2c371203a0fcc2a0a31d647ed"
     },
     "cloud.webp": {
      "path": "icons/tile-street/cloud.webp",
-     "bytes": 23786,
-     "sha256": "5b315db43ed81da9960c8efd5f746dc5e610f4a895e0b575e922c252353e1126"
+     "bytes": 13654,
+     "sha256": "5289eaef53120bba39fab719a61a524719a8b1fa7286c33adca185ece375fd1c"
     },
     "coffee.webp": {
      "path": "icons/tile-street/coffee.webp",
-     "bytes": 29330,
-     "sha256": "23a15a9f53bcf50edf5bd9724463cc54b2dc0795370a9846c613727d40189704"
+     "bytes": 26676,
+     "sha256": "8a403fc97417840c9f36b53616e26317acd2f436b76e046c3b5bddfd1e5b8fb4"
     },
     "compass.webp": {
      "path": "icons/tile-street/compass.webp",
-     "bytes": 26880,
-     "sha256": "a6a9592ce2ada44eedf4b33ead184d4839a0cfc9003160d221005804eb5b8440"
+     "bytes": 23002,
+     "sha256": "125bb1d86616882d2e81f197657b1cc9482683957632b7bd6b7da9b0790ea30a"
     },
     "contacts.webp": {
      "path": "icons/tile-street/contacts.webp",
-     "bytes": 23392,
-     "sha256": "db6a0809366daa3c6052d62c393bd4512e28362d336692f70aed11877f05c734"
+     "bytes": 14128,
+     "sha256": "ad2702ef598ca856397e54cf1493d1ac8fc3f10480af9421ff3cfcb6e8dbcdc3"
     },
     "downloads.webp": {
      "path": "icons/tile-street/downloads.webp",
-     "bytes": 24870,
-     "sha256": "f36cc4ad53d1285a305a2a3cfc7da8ecca4599182d029b92a511339bdad1bd6d"
+     "bytes": 17286,
+     "sha256": "1c5485aaa5875026ff5367c8eb6f57f22f02fdc944989789eee91151a71c961e"
     },
     "drawing.webp": {
      "path": "icons/tile-street/drawing.webp",
-     "bytes": 32244,
-     "sha256": "57769d01dea0ea3b8e11eec373e8c3ef37a9b5c48d41479b4d084569026f112b"
+     "bytes": 20534,
+     "sha256": "4ad77cf7068bdfe4ceb8e7a27dacd497d2149c1bef502e387eca4af35ffed265"
     },
     "files.webp": {
      "path": "icons/tile-street/files.webp",
-     "bytes": 22036,
-     "sha256": "c6d162395c4c9605e2872c0bc9446299b74147325f5417cf951143db659954af"
+     "bytes": 12176,
+     "sha256": "84ea2b9cb1512f03d07e9238d9e9601298bacfeb92ce2431619376901d04e428"
     },
     "fitness.webp": {
      "path": "icons/tile-street/fitness.webp",
-     "bytes": 27508,
-     "sha256": "2e4f936d7703ff00c3e4654e3cd339077f63a2d38704bc59282ccedd6c3cafbf"
+     "bytes": 17292,
+     "sha256": "daaf467d228a9c1e8317dc1bfc08401c2c1017d39a31a1e3bf58ab15afb71443"
     },
     "flashlight.webp": {
      "path": "icons/tile-street/flashlight.webp",
-     "bytes": 24396,
-     "sha256": "19ff14c0b192bfe65390e216023ba1db9665bb52fd9d20f55fe40e05e66cafa4"
+     "bytes": 15132,
+     "sha256": "5f1ad18c0788164d011610b59b1dc8445208ec0270ea84b2c9e188f90eff8e6d"
     },
     "flights.webp": {
      "path": "icons/tile-street/flights.webp",
-     "bytes": 29450,
-     "sha256": "ebf7a9febe2bb92f8594f56195c2408f102bf302915de979841930ea9f06d5da"
+     "bytes": 17070,
+     "sha256": "ae4bc7181eb3960a8e421d47e0afda42b3eabdb6e9ef5018576ab0d23b1d522e"
     },
     "food.webp": {
      "path": "icons/tile-street/food.webp",
-     "bytes": 29494,
-     "sha256": "d27d0f7f3129a661e7540af646d6b10077ad9317cb7a75bfb761cc471d95df58"
+     "bytes": 23496,
+     "sha256": "1b15d147b919283ef74346515eda6851c9e3daa0f45f20450b42bd4e23b73df7"
     },
     "games.webp": {
      "path": "icons/tile-street/games.webp",
-     "bytes": 25936,
-     "sha256": "18e5df284c1370e91db67e55dc55b311fab94c7b2ab79a9e8cb6c2aef4f6177c"
+     "bytes": 18856,
+     "sha256": "5965f41152d579fb439f9c37977457ac7230e0c4057dc7eaa99a5ef03904bf56"
     },
     "gifts.webp": {
      "path": "icons/tile-street/gifts.webp",
-     "bytes": 25570,
-     "sha256": "e7b9e75d7931b81be33b61d50ba5d67c830f25c2e64f4c0a70fa57764bc901a6"
+     "bytes": 18892,
+     "sha256": "e51e82a31364e94ae0177ee85bd9ef1d3c5a2e7d0b7da2b7733f2b6d5d0e2b1d"
     },
     "health.webp": {
      "path": "icons/tile-street/health.webp",
-     "bytes": 29108,
-     "sha256": "f080b92ddf74f2731a0f067cd63c086e15b969fe0740c0058463ea0885c10aac"
+     "bytes": 18670,
+     "sha256": "406a11c1b221a3edbf88589922a04902558890201b3a231e72520097b78ec3d6"
     },
     "home.webp": {
      "path": "icons/tile-street/home.webp",
-     "bytes": 23654,
-     "sha256": "bd0caf8507a19efeb12a753676f62c5b4fe66b09cffc3e88e1943dd36503a298"
+     "bytes": 19188,
+     "sha256": "0cded5c58076a8b5ef496ad70d136d4e07cbe39879ac006b321a64f0a79cc8c2"
     },
     "mail.webp": {
      "path": "icons/tile-street/mail.webp",
-     "bytes": 24892,
-     "sha256": "2a373c88acb423c4a95d3f3cfe09feedd32dba420febe1c37149d12517aa4fc4"
+     "bytes": 17478,
+     "sha256": "e0e01744fd3e19c799b4147568d3f32f9e258d972a83964ce9326348c947eaf8"
     },
     "maps.webp": {
      "path": "icons/tile-street/maps.webp",
-     "bytes": 31266,
-     "sha256": "741b6928a433b204a7a5b8b65734d97dbdaadd9984a19f77f8eb03947b31be31"
+     "bytes": 17018,
+     "sha256": "ebb936db73e92a247aee44371b5e1bd39a7254617ccda776d6139250bfbb45fe"
     },
     "meetings.webp": {
      "path": "icons/tile-street/meetings.webp",
-     "bytes": 20140,
-     "sha256": "25397701802f7b117fc9b2d911fad929a5d0f3b44ab861ffc871b28ffa17a89c"
+     "bytes": 22696,
+     "sha256": "66fa5f2958926825c0599a04fdc4d07f0d4e5629035bc2bb4307f4445669daeb"
     },
     "messages.webp": {
      "path": "icons/tile-street/messages.webp",
-     "bytes": 25940,
-     "sha256": "4f36900dace657bc9c620c462e4cbcc92f4fc98e1b714ac1ababfda212cf31bb"
+     "bytes": 17640,
+     "sha256": "1a40fae91cce09ec1c9f9ccd63d599d325112bce896b03e9fb130dd406606f30"
     },
     "music.webp": {
      "path": "icons/tile-street/music.webp",
-     "bytes": 28296,
-     "sha256": "2d960052227b9a47f13a42768087fef295bc0f8d5a1ccc5fff6a6c592145167f"
+     "bytes": 27074,
+     "sha256": "e59085b9fe83845ce64a19655e3c58f52eaeba497bd0fd7b1d4e7093034e93e8"
     },
     "news.webp": {
      "path": "icons/tile-street/news.webp",
-     "bytes": 21196,
-     "sha256": "a882380931f84e7e43e4c8b6e6fdb7a880b9278da936fb25531b7c61a24facea"
+     "bytes": 14714,
+     "sha256": "c6ac4420fd61fba0152bef07de2df781792983347988f79da02167d9da2c6921"
     },
     "notes.webp": {
      "path": "icons/tile-street/notes.webp",
-     "bytes": 20496,
-     "sha256": "c64109633c117ec1eb568b30e5dede1600d85cc67efcfe1a7c3dedb9948cb9ea"
+     "bytes": 20426,
+     "sha256": "e2330f2be8d6a8be0f11c76d36b48ad6e6544707a895060079e0a9db7b7a7883"
     },
     "passwords.webp": {
      "path": "icons/tile-street/passwords.webp",
-     "bytes": 22202,
-     "sha256": "81f9325e7d1034cfce7ed14cc7f80f275fce03a9723226779a2b9508cb3240c6"
+     "bytes": 16068,
+     "sha256": "af78d6383d3c5eeeb8a670fb66dba7a520959b7f5a79710cdcd3006a7ef50368"
     },
     "people.webp": {
      "path": "icons/tile-street/people.webp",
-     "bytes": 28604,
-     "sha256": "c11bb0f74ec3829fbbad98404714883522592b8c1f9cb9e74621b50ed37b2508"
+     "bytes": 21636,
+     "sha256": "38a4f427a4123e61bdf33a4273933baac30e5a5aee1429927da1d04a0a0cd2c1"
     },
     "pets.webp": {
      "path": "icons/tile-street/pets.webp",
-     "bytes": 33982,
-     "sha256": "b5ca1ba81d8f5d939901311827338f50c7e35c81f37024b354a58ee4c189818c"
+     "bytes": 18570,
+     "sha256": "6b0da0c69c3ec2834b9dc69fc3e50c6d1da03af1414c3c84ca360c481753f583"
     },
     "phone.webp": {
      "path": "icons/tile-street/phone.webp",
-     "bytes": 32260,
-     "sha256": "64fcb85e5580a8ea7c54169932b4295f28d7cf8c42b873010200231b3870863b"
+     "bytes": 26972,
+     "sha256": "ca336a599e33c3488a20cc5bdd9512090ccc09e2747e094594905380e68358e5"
     },
     "photos.webp": {
      "path": "icons/tile-street/photos.webp",
-     "bytes": 31652,
-     "sha256": "ce3f3a7f9e75531871a4716b1668de0b813d2ac38b3a9d4e74b98789d9b58742"
+     "bytes": 20710,
+     "sha256": "392dd072a1a4f1f9c660e810d3961c7df0a253816b25492441006a81196bb9dc"
     },
     "plants.webp": {
      "path": "icons/tile-street/plants.webp",
-     "bytes": 28534,
-     "sha256": "c441572a918938a2f1cedeb3984cfdad7d37a14a438a16290b1c0fdb11e02069"
+     "bytes": 18938,
+     "sha256": "d21a9e41a941358f773a1b151d23e9aa9e83372b094509c917eafa13afa3780b"
     },
     "podcasts.webp": {
      "path": "icons/tile-street/podcasts.webp",
-     "bytes": 23678,
-     "sha256": "940974760e11da495ace6d42ceeb51f5c2185f005a9d536038d5dfdc9a0699ce"
+     "bytes": 15330,
+     "sha256": "a3f1b2eda047d38e3a18f009f3bb26a9398eed8e003096c6b4eb8dacaeb501d2"
     },
     "radio.webp": {
      "path": "icons/tile-street/radio.webp",
-     "bytes": 28998,
-     "sha256": "6ae4df2a989217b371ff8fb2be53c61daa2c439f18f3768ccf96274163b39195"
+     "bytes": 17622,
+     "sha256": "fddd00a4975d3194738514b075cdf06cff8e88070172ba44c0d63ebb9f659a35"
     },
     "recipes.webp": {
      "path": "icons/tile-street/recipes.webp",
-     "bytes": 23324,
-     "sha256": "9b86817e69a026504b0ef7a633120e2700e7fc208808c33de9720f50b3eb4316"
+     "bytes": 14378,
+     "sha256": "0eeed2639c2420ee7ec9ff41506988612040c01542498cf768eb80ce65b495ef"
     },
     "recorder.webp": {
      "path": "icons/tile-street/recorder.webp",
-     "bytes": 21300,
-     "sha256": "85e191e06422828c2beebc3e2be244dd176a32c7ccad275603112d4370a1eded"
+     "bytes": 15730,
+     "sha256": "d7100904c88507e43c504f6b64616f8d6f001d14329ff94f0587e4a9b2db750e"
     },
     "scanner.webp": {
      "path": "icons/tile-street/scanner.webp",
-     "bytes": 29582,
-     "sha256": "22965522e74c54ae91062701a5714ddf7ddb3403a8e56857f9535803930f02d2"
+     "bytes": 9834,
+     "sha256": "6dc5b6102060452400d95034051a00cefb2aff4928ee677781969b80c1950b96"
     },
     "school.webp": {
      "path": "icons/tile-street/school.webp",
-     "bytes": 24154,
-     "sha256": "c6a15079f2fc512958206e056cae46814f47dee24c521589ed5a47c6f71463b1"
+     "bytes": 12486,
+     "sha256": "0982e3a912d701328455fbd7aa87a2d8b6a74a8ad042abd6707a466ffac4c685"
     },
     "search.webp": {
      "path": "icons/tile-street/search.webp",
-     "bytes": 28572,
-     "sha256": "8105ee5724abdc47e8ef2b9a0eff6908371e0efaf4ba8a4faf58c99f099bdf03"
+     "bytes": 14662,
+     "sha256": "14661e8c792f880e0a838d3a823033781dc54210a721a41d3b762649479ff88d"
     },
     "security.webp": {
      "path": "icons/tile-street/security.webp",
-     "bytes": 27162,
-     "sha256": "d23ae7f0340ac5ffbb3fb2b66ca5504382b35926f77373947ce6d72f1245db10"
+     "bytes": 18914,
+     "sha256": "c7eff7f27ea5196c993ae5fb930978f6d509899a81bc48f58b92b63802861e6e"
     },
     "settings.webp": {
      "path": "icons/tile-street/settings.webp",
-     "bytes": 30120,
-     "sha256": "1a1453393d25a73d4bbcfc4e439d9854cde79d735aa69f20f30bce34962da235"
+     "bytes": 23550,
+     "sha256": "b4a7b6eb244b9c83d7deed13df72a9f729a912903943c8ba77fa5958aee50605"
     },
     "shopping.webp": {
      "path": "icons/tile-street/shopping.webp",
-     "bytes": 25530,
-     "sha256": "188c37685e75ddf888ba89955ad2da0aaa0c5f95a95daf72458e1655bcb97694"
+     "bytes": 16170,
+     "sha256": "d490b1471279fc582aa07aca196e83051ac6f2456f143ea494c06f56aae65a63"
     },
     "sleep.webp": {
      "path": "icons/tile-street/sleep.webp",
-     "bytes": 32746,
-     "sha256": "9ac44f3ee0af9943284951221ecad099ed4c6361dd1b7638bf77fec3876a2f16"
+     "bytes": 25648,
+     "sha256": "b107a6a121a11ef47427f2c88495f3bca9b04877e57060e99a5d386a78b39338"
     },
     "sports.webp": {
      "path": "icons/tile-street/sports.webp",
-     "bytes": 32396,
-     "sha256": "cb47e8bb0a55d7f74032a558fb5b7eae399e0d8379cd3264e9889644d7b05830"
+     "bytes": 12010,
+     "sha256": "0dd6fd3fbb658e8f7f8045ac77c3b023a6a953380a7945ecd95eb9181f71849d"
     },
     "store.webp": {
      "path": "icons/tile-street/store.webp",
-     "bytes": 23762,
-     "sha256": "f7975aa7f47574892c6ef29f7a7c0b2b8d506b75cd5378424024f81f4113fef7"
+     "bytes": 18930,
+     "sha256": "6b299ec8bb998cdde3eb6be3b31440bfc44007da3f1fc5f9d6e6ccf673afc0c8"
     },
     "tasks.webp": {
      "path": "icons/tile-street/tasks.webp",
-     "bytes": 22738,
-     "sha256": "a51bbe94616a3db221f2f2c75eb4a2eb51563bea40e740fc9e5d2e7b89f8538e"
+     "bytes": 13818,
+     "sha256": "94e69598e49d7e9b8c0dcbcb96cd6a9ff5eab29566b6d62ee41974166c58137c"
     },
     "tickets.webp": {
      "path": "icons/tile-street/tickets.webp",
-     "bytes": 26076,
-     "sha256": "2515206d54514284a929501a1ff9300822282aff0fa4691391cead93b410246a"
+     "bytes": 14822,
+     "sha256": "44f87c0c5d6c87732245b810c359cce210799c8b117eb60a9d316fed2f6f5500"
     },
     "train.webp": {
      "path": "icons/tile-street/train.webp",
-     "bytes": 24458,
-     "sha256": "790262b929fee391d655338bb90f29244e0a1a7e92249e460468088409e63d81"
+     "bytes": 21698,
+     "sha256": "107d83b15913f0f422e9473def1abdc13005131f02f59a269501a9bd3c557c2d"
     },
     "translate.webp": {
      "path": "icons/tile-street/translate.webp",
-     "bytes": 25562,
-     "sha256": "8975dcd167c5cda5e591d0a205ea6c1c5fc83f965a1f42d0ddc9c2074f1769b7"
+     "bytes": 12492,
+     "sha256": "8340da12eae3fd340daeb0a51069ce8279667fcf4d220ee87b5032ab5aebddd8"
     },
     "travel.webp": {
      "path": "icons/tile-street/travel.webp",
-     "bytes": 24344,
-     "sha256": "10ba64cba2954540b805cabc307cdac35225bf2cc49e21bcdc439d3c1c630278"
+     "bytes": 16720,
+     "sha256": "4fc2c085dbd551b4e76119c0dc9c49dfea1e23f31206780b8074e966737227ab"
     },
     "tv.webp": {
      "path": "icons/tile-street/tv.webp",
-     "bytes": 27358,
-     "sha256": "5131432e7e8fcc685ee359b793657e12d16ca7dd660919389b5487d9b782436e"
+     "bytes": 17536,
+     "sha256": "90e1266a57260d16f6f42aff16680b7d8394ff76d6b319fad38b1da3cad0840c"
     },
     "video.webp": {
      "path": "icons/tile-street/video.webp",
-     "bytes": 30654,
-     "sha256": "3f575d912a98e0826c23cca864e4aa82da6695b645668e266b556dd7d601960d"
+     "bytes": 17728,
+     "sha256": "3e1d2a2402f1e119d0d8b7a367f23abfbe6e04c7043c8665353864f459dfc95d"
     },
     "wallet.webp": {
      "path": "icons/tile-street/wallet.webp",
-     "bytes": 24986,
-     "sha256": "7dc3d25a129c326a493cb2af3d4692a159b81b30697144a3d664b3bc7a38018d"
+     "bytes": 16654,
+     "sha256": "ecc4d5fb5afe7a7eea51cee0bb30a1b8c86a2b8331faaf21a3461fe36f7ab467"
     },
     "weather.webp": {
      "path": "icons/tile-street/weather.webp",
-     "bytes": 35720,
-     "sha256": "ed0bd35b98bd0948b0209852a2cc0693474e233f234fe957a941c3f4dcc4e3eb"
+     "bytes": 19558,
+     "sha256": "d30132e0b3b7c809f9eb1e4489fdd95e8e096af43e4b2f0e613a8f29697d00da"
     },
     "work.webp": {
      "path": "icons/tile-street/work.webp",
-     "bytes": 22416,
-     "sha256": "c349137e0f40207027045f05c48ec8550b00b370f529d351e1420bee8596a84e"
+     "bytes": 14730,
+     "sha256": "26ba215f9cc42e701501c0e840daf4b39f6127658aaecc53215710e48cad68af"
     }
    },
-   "bytes": 1632846,
+   "bytes": 1115502,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -2924,6 +2926,10 @@
      "wallet": "wallet.webp",
      "weather": "weather.webp",
      "work": "work.webp"
+    },
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
     }
    },
    "night": {
@@ -2989,6 +2995,10 @@
      "wallet": "wallet.webp",
      "weather": "weather.webp",
      "work": "work.webp"
+    },
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
     }
    }
   },

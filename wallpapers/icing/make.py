@@ -82,4 +82,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Icing", "about": "One cookie as large as the screen: dark chocolate icing, a piped flower and a few sugar pearls.", "added": "2026-12-28", "tags": ["cookie", "icing", "chocolate", "flower", "day and night"]}, paint, {"tall": (390 - 176) / 780, "wide": (180 - 82) / 360}, over=1.5, jobs=2, lights=(1, 3))
+    scene(__file__, {"name": "Icing", "about": "One cookie as large as the screen: dark chocolate icing, a piped flower and a few sugar pearls.", "added": "2026-12-28", "tags": ["cookie", "icing", "chocolate", "flower", "day and night"]}, paint, {"tall": .2547, "wide": .2586}, over=1.5, jobs=2, lights=(1, 3))

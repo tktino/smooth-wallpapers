@@ -635,7 +635,7 @@ Every app has a building of its own, with its sign on the roof.	Jede App hat ihr
 Watercolor	Aquarell
 Painted with water and color, with an ink line, and cut out of paper.	Mit Wasser und Farbe gemalt, mit einer Linie aus Tusche, und aus Papier ausgeschnitten.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	Flicken aus Indigo und Leinen, mit weißer Baumwolle bestickt, jeder mit einer Kordel eingefasst.
-Painted in cobalt and yellow on white glaze, each cut out like a tile.	In Kobalt und Gelb auf weiße Glasur gemalt, jedes ausgeschnitten wie eine Kachel.
+Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.	Dinge einer Straße, gebaut aus dick glasierten Kacheln in Kobalt, Meergrün, Honig und Ochsenblut.
 Toy Shelf	Spielzeugregal
 Round things in bright colors, each with real light and a soft shadow of its own.	Runde Dinge in kräftigen Farben, jedes mit echtem Licht und einem eigenen weichen Schatten.
 Pastel Shelf	Pastellregal
@@ -1513,7 +1513,7 @@ Every app has a building of its own, with its sign on the roof.	Chaque appli a s
 Watercolor	Aquarelle
 Painted with water and color, with an ink line, and cut out of paper.	Peint à l’eau et à la couleur, avec un trait d’encre, puis découpé dans le papier.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	Des pièces d’indigo et de lin, brodées de coton blanc, chacune bordée d’un cordon.
-Painted in cobalt and yellow on white glaze, each cut out like a tile.	Peints en cobalt et jaune sur émail blanc, chacun découpé comme un carreau.
+Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.	Les choses d’une rue, bâties en carreaux à l’émail épais : cobalt, vert d’eau, miel et sang-de-bœuf.
 Toy Shelf	Étagère à jouets
 Round things in bright colors, each with real light and a soft shadow of its own.	Des objets tout ronds aux couleurs vives, chacun avec une vraie lumière et son ombre douce.
 Pastel Shelf	Étagère pastel
@@ -2398,7 +2398,7 @@ Every app has a building of its own, with its sign on the roof.	Cada app tiene s
 Watercolor	Acuarela
 Painted with water and color, with an ink line, and cut out of paper.	Pintado con agua y color, con una línea de tinta, y recortado en papel.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	Retales de índigo y lino, bordados con algodón blanco, cada uno rodeado por un cordón.
-Painted in cobalt and yellow on white glaze, each cut out like a tile.	Pintados en cobalto y amarillo sobre esmalte blanco, cada uno recortado como un azulejo.
+Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.	Cosas de una calle, hechas de azulejos de esmalte grueso en cobalto, verde mar, miel y granate.
 Toy Shelf	Estante de juguetes
 Round things in bright colors, each with real light and a soft shadow of its own.	Objetos redondeados de colores vivos, cada uno con luz real y su propia sombra suave.
 Pastel Shelf	Estante pastel
@@ -3301,7 +3301,7 @@ Every app has a building of its own, with its sign on the roof.	アプリごと�
 Watercolor	水彩
 Painted with water and color, with an ink line, and cut out of paper.	水と絵の具で描き、インクの線を添えて、紙から切り抜きました。
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	藍とリネンの布に、白い木綿糸の刺繍。ひとつずつ紐で縁取りました。
-Painted in cobalt and yellow on white glaze, each cut out like a tile.	白い釉薬にコバルトと黄色で描き、タイルのように切り抜きました。
+Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.	通りにあるものを、厚い釉薬のタイルで。コバルト、海の緑、はちみつ色、深い赤。
 Toy Shelf	おもちゃの棚
 Round things in bright colors, each with real light and a soft shadow of its own.	まるみのある、色あざやかなものたち。ひとつひとつに本物の光とやわらかな影があります。
 Pastel Shelf	パステルの棚
@@ -4204,7 +4204,7 @@ Every app has a building of its own, with its sign on the roof.	앱마다 건물
 Watercolor	수채화
 Painted with water and color, with an ink line, and cut out of paper.	물과 물감으로 그리고 잉크 선을 더해 종이에서 오려 냈어요.
 Patches of indigo and linen, stitched in white cotton, with a cord around each.	쪽빛 천과 리넨 조각에 흰 무명실로 수를 놓고, 하나하나 끈을 둘렀어요.
-Painted in cobalt and yellow on white glaze, each cut out like a tile.	흰 유약 위에 코발트색과 노란색으로 그리고, 타일처럼 하나씩 오려 냈어요.
+Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.	거리의 물건들을 두꺼운 유약 타일로 지었어요. 코발트, 바다색, 꿀색, 검붉은색.
 Toy Shelf	장난감 선반
 Round things in bright colors, each with real light and a soft shadow of its own.	둥글둥글하고 색이 선명한 물건들. 하나하나 진짜 빛과 부드러운 그림자가 있어요.
 Pastel Shelf	파스텔 선반

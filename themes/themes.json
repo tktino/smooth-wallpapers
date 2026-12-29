@@ -5770,15 +5770,15 @@
    "preview": {
     "day": {
      "path": "themes/tile-street/preview/day.webp",
-     "bytes": 133882,
-     "sha256": "5d4065f9e638531ebb94252061f84d47cd013c37117fd5986e7e56b84878365e",
+     "bytes": 135022,
+     "sha256": "561a93510f69465fdd41e6f9e663d621a4d77fb9fd23c4c70597d092cb21098c",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/tile-street/preview/night.webp",
-     "bytes": 114812,
-     "sha256": "46b2ed8aa4f72c987e5da7df974074c00ad1aa1741878103bd2b2f183ef94493",
+     "bytes": 116696,
+     "sha256": "b29a12159e335ea2d8557c960625627ea2782116574edcd558cb4f43c5a73ab6",
      "w": 540,
      "h": 1170
     }
@@ -7026,15 +7026,15 @@
    "preview": {
     "day": {
      "path": "themes/icing/preview/day.webp",
-     "bytes": 66788,
-     "sha256": "c212078f1d741a345e4dfe89372dce13bd8dafb0c525d7528c30f5b307c06210",
+     "bytes": 65450,
+     "sha256": "886cebccd2742d80fd888520dc6337085dec7b98b12727a7dc8144f48edc66f9",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/icing/preview/night.webp",
-     "bytes": 65104,
-     "sha256": "2ed7e325321fec564680b4eaad2194f5f985b0f020801b88983b4cc6fc597d70",
+     "bytes": 63202,
+     "sha256": "ca70d491e680a5328a4e173a9525db51382d8a1fd156e23f7cadba518d1b43bc",
      "w": 540,
      "h": 1170
     }

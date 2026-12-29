@@ -15,7 +15,7 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | A Little Town | A building for each app, seen from above | `icons/little-town/` |
 | Watercolor | Washes and an ink line on paper | `icons/watercolor/` |
 | White Thread | Patches of indigo and linen with stitches of cotton | `icons/white-thread/` |
-| Tile Street | Cobalt, yellow and green on white glaze | `icons/tile-street/` |
+| Tile Street | Things of a street, built of large glazed tiles | `icons/tile-street/` |
 | Toy Shelf | Round things in bright colors, with light and a soft shadow | `icons/toy-shelf/` |
 | Pastel Shelf | The same things in milky pastel | `icons/pastel-shelf/` |
 | Glass Shelf | Things of violet and blue glass with a light inside | `icons/glass-shelf/` |
@@ -147,9 +147,9 @@ Toy Shelf, Pastel Shelf, Glass Shelf, Front Desk, Soft Glow, Blue Studio, Fruit 
 
 **A Little Town and Watercolor on busy wallpapers:** all 61 were tried at 48 dp on White Thread, Tile Street, Cooling Fields, Hover Race and Pocket Post, by day and at night, each in more than 50 places. In the middle place Watercolor has 75 percent of its outline or more at 3 to 1, on all ten pictures. A Little Town has less: half to seven eighths for the middle icon, and the least is Maps with 43 on Pocket Post at night. It has one thin dark edge, and what is inside has to carry the rest. By eye all could be told apart.
 
-**White Thread and Tile Street on busy wallpapers:** tried the same way, on the same ten pictures. In the middle place every icon of White Thread has 70 percent of its outline or more, and every icon of Tile Street 66 or more. The least of all places is lower: 54 for White Thread, the radio on Pocket Post at night, and 39 for Tile Street, the flashlight on Pocket Post at night.
+**White Thread on busy wallpapers:** tried the same way, on the same ten pictures. In the middle place every icon has 70 percent of its outline or more. The least of all places is 54, the radio on Pocket Post at night. Tile Street was drawn anew after that and has not been tried this way.
 
-**What is old and what is ours:** the stitches of White Thread go over 1, 3 or 5 threads, as in kogin. The linen, the blue thread, the seams and the cord around the edge are our own. Tile Street has the metal colors of glazed tiles, on shapes that are our own. The two themes name the sources.
+**What is old and what is ours:** the stitches of White Thread go over 1, 3 or 5 threads, as in kogin. The linen, the blue thread, the seams and the cord around the edge are our own. Tile Street is glazed clay, on things and patterns that are our own. The two themes name the sources.
 
 ## Cozy Magic, the pixel set
 

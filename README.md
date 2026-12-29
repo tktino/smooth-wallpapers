@@ -395,9 +395,9 @@ Seventy sets, 61 icons in each. Every app is a thing of its own, not a sign on a
 
 <img src="docs/icons/white-thread.webp" width="760" alt="61 icons sewn from indigo and linen">
 
-**Tile Street**: cobalt, yellow and green under a clear glaze, each cut out like a tile.
+**Tile Street**: things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.
 
-<img src="docs/icons/tile-street.webp" width="760" alt="61 icons painted on white glaze">
+<img src="docs/icons/tile-street.webp" width="760" alt="61 things of a street built of glazed tiles">
 
 **Toy Shelf**: round things in bright colors, each with real light and a soft shadow of its own.
 
