@@ -1034,6 +1034,11 @@ Small things of deep, polished lacquer, inlaid with large pieces of shimmering s
 Pearl Rising	Aufgehende Perle
 A round piece of shell rises over a sea of dark lacquer. By day a pale sun over green, by night a moon over blue.	Ein rundes Stück Muschel steigt aus einem Meer aus dunklem Lack. Am Tag eine blasse Sonne über Grün, nachts ein Mond über Blau.
 Shimmering shell in dark lacquer, and a pearl over a calm sea.	Schimmernde Muschel in dunklem Lack und eine Perle über ruhigem Meer.
+Built of Sand	Aus Sand gebaut
+Packed from damp sand and carved with a small knife, each with a find from the beach: sea glass, a shell, red paper.	Aus feuchtem Sand gebaut und geschnitzt, jedes mit einem Fund vom Strand: Meerglas, Muschel, rotes Papier.
+Before the Tide	Vor der Flut
+A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside.	Eine kleine Sandburg mit roter Fahne. Die erste flache Welle ist schon da, und nachts brennt drinnen Licht.
+An afternoon at the beach that stays, even when the tide comes in.	Ein Nachmittag am Strand, der bleibt, auch wenn die Flut kommt.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -2074,6 +2079,11 @@ Small things of deep, polished lacquer, inlaid with large pieces of shimmering s
 Pearl Rising	Lever de perle
 A round piece of shell rises over a sea of dark lacquer. By day a pale sun over green, by night a moon over blue.	Un disque de nacre se lève sur une mer de laque sombre. Le jour, un soleil pâle sur du vert ; la nuit, une lune sur du bleu.
 Shimmering shell in dark lacquer, and a pearl over a calm sea.	De la nacre chatoyante dans la laque sombre, et une perle sur une mer calme.
+Built of Sand	Bâti de sable
+Packed from damp sand and carved with a small knife, each with a find from the beach: sea glass, a shell, red paper.	Du sable humide, tassé puis sculpté, avec chaque fois un trésor de plage : verre poli, coquillage, papier rouge.
+Before the Tide	Avant la marée
+A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside.	Un petit château de sable au drapeau rouge. La première vague vient d'arriver, et la nuit, une lumière brille.
+An afternoon at the beach that stays, even when the tide comes in.	Un après-midi à la plage qui reste, même quand la mer monte.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3122,6 +3132,11 @@ Small things of deep, polished lacquer, inlaid with large pieces of shimmering s
 Pearl Rising	Perla naciente
 A round piece of shell rises over a sea of dark lacquer. By day a pale sun over green, by night a moon over blue.	Un disco de nácar se alza sobre un mar de laca oscura. De día, un sol pálido sobre verde; de noche, una luna sobre azul.
 Shimmering shell in dark lacquer, and a pearl over a calm sea.	Nácar brillante en laca oscura y una perla sobre un mar en calma.
+Built of Sand	Hecho de arena
+Packed from damp sand and carved with a small knife, each with a find from the beach: sea glass, a shell, red paper.	Arena húmeda, compactada y tallada, siempre con un hallazgo de la playa: vidrio de mar, una concha, papel rojo.
+Before the Tide	Antes de la marea
+A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside.	Un pequeño castillo de arena con bandera roja. La primera ola acaba de llegar, y de noche hay luz dentro.
+An afternoon at the beach that stays, even when the tide comes in.	Una tarde de playa que se queda, aunque suba la marea.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4188,6 +4203,11 @@ Small things of deep, polished lacquer, inlaid with large pieces of shimmering s
 Pearl Rising	のぼる真珠
 A round piece of shell rises over a sea of dark lacquer. By day a pale sun over green, by night a moon over blue.	暗い漆の海から、まるい貝がのぼります。昼は緑の上の淡い太陽、夜は青の上の月。
 Shimmering shell in dark lacquer, and a pearl over a calm sea.	暗い漆にきらめく貝と、静かな海にのぼる真珠。
+Built of Sand	砂でつくる
+Packed from damp sand and carved with a small knife, each with a find from the beach: sea glass, a shell, red paper.	湿った砂を固めて彫りました。どれにも浜辺の拾いものをひとつ。シーグラス、貝がら、赤い紙。
+Before the Tide	潮が満ちる前に
+A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside.	赤い旗の小さな砂の城。最初の薄い波が、いま届いたところ。夜は窓に明かりがともります。
+An afternoon at the beach that stays, even when the tide comes in.	潮が満ちても消えない、浜辺の午後。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5254,3 +5274,8 @@ Small things of deep, polished lacquer, inlaid with large pieces of shimmering s
 Pearl Rising	떠오르는 진주
 A round piece of shell rises over a sea of dark lacquer. By day a pale sun over green, by night a moon over blue.	어두운 옻칠 바다 위로 둥근 자개가 떠오릅니다. 낮에는 초록 위의 옅은 해, 밤에는 파랑 위의 달.
 Shimmering shell in dark lacquer, and a pearl over a calm sea.	어두운 옻칠 속에 빛나는 자개, 그리고 고요한 바다 위의 진주.
+Built of Sand	모래로 지은
+Packed from damp sand and carved with a small knife, each with a find from the beach: sea glass, a shell, red paper.	젖은 모래를 다져 깎고, 저마다 바닷가에서 주운 것을 하나씩 달았어요. 바다유리, 조개껍데기, 빨간 종이.
+Before the Tide	밀물이 오기 전에
+A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside.	빨간 깃발을 단 작은 모래성. 첫 물결이 막 다가왔고, 밤에는 안에 불이 켜져요.
+An afternoon at the beach that stays, even when the tide comes in.	밀물이 들어와도 사라지지 않는 바닷가의 오후.

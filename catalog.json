@@ -633,6 +633,147 @@
    }
   },
   {
+   "id": "before-the-tide",
+   "name": "Before the Tide",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "sandcastle",
+    "beach",
+    "sea",
+    "waves",
+    "sand",
+    "flag",
+    "summer",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#695D51",
+    "#245E87",
+    "#787871",
+    "#C0B8A1"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/before-the-tide/preview/thumb.webp",
+     "bytes": 3190,
+     "sha256": "bf6fd614c0a959af1fcacfd8ab9c40bc42a251ffda7f42f563ccdf39c19af063",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/before-the-tide/preview/tall.webp",
+     "bytes": 15796,
+     "sha256": "cbaeab43ea9ad9c3199f3dccb51eb9e516b329212fbd9f2830802c1c86538dd5",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/before-the-tide/preview/wide.webp",
+     "bytes": 18264,
+     "sha256": "7832ded878aaaea9d21b949c176edbc9bd5c89ee87a3d2ab51a8402745b52e67",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/before-the-tide/tall-1.webp",
+      "bytes": 327628,
+      "sha256": "12b94e2dfa52e2fd407e181ee33eda46592322344ea2752dddf18c10b639717b",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/before-the-tide/wide-1.webp",
+      "bytes": 400650,
+      "sha256": "dedaa0564b1838c32dd86b7aa7abede8b85a6e5df154cd0454144e4584c81ccf",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/before-the-tide/front-tall-1.webp",
+      "bytes": 2320,
+      "sha256": "b7f2f9ca22adfbee2aedfa2ca737b9595200eebfc47f5e81c93d07ca3e4ff88b",
+      "w": 1082,
+      "h": 1112
+     },
+     "frontWide": {
+      "path": "wallpapers/before-the-tide/front-wide-1.webp",
+      "bytes": 2610,
+      "sha256": "cf40235f01bd34db45a218f06e8f1eea8a873650096d95dc83b54e172e5e40fa",
+      "w": 2200,
+      "h": 616
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/before-the-tide/tall-3.webp",
+      "bytes": 221872,
+      "sha256": "50a40186ce34e50b2a8320bac639eedc32b2ab21e2e4831e1b234544db34bbef",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/before-the-tide/wide-3.webp",
+      "bytes": 300922,
+      "sha256": "30aac2284aacff0e28fa59188d475bd1fb769daddbd00a3d56ff3c6bbb38b844",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/before-the-tide/front-tall-3.webp",
+      "bytes": 2320,
+      "sha256": "b7f2f9ca22adfbee2aedfa2ca737b9595200eebfc47f5e81c93d07ca3e4ff88b",
+      "w": 1082,
+      "h": 1112
+     },
+     "frontWide": {
+      "path": "wallpapers/before-the-tide/front-wide-3.webp",
+      "bytes": 2610,
+      "sha256": "cf40235f01bd34db45a218f06e8f1eea8a873650096d95dc83b54e172e5e40fa",
+      "w": 2200,
+      "h": 616
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/before-the-tide/depth-tall.webp",
+     "bytes": 830,
+     "sha256": "f1142f6df7b04d8e1af52bdb34bdc0ed0271dc2d09048f3f670bb4dc9a44cf10",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/before-the-tide/depth-wide.webp",
+     "bytes": 1096,
+     "sha256": "28a3c567301e44b73be1da4466948f631b7bdbdb4899e2035550fbe96fde7348",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.225
+    ],
+    "wide": [
+     0.5,
+     0.19
+    ]
+   }
+  },
+  {
    "id": "boots-by-the-door",
    "name": "Boots by the Door",
    "kind": "scene",

@@ -703,6 +703,20 @@ def inlay(s, night, dock):
     s.lay("#000000", soft((1.15 - np.abs(s.e - 4.2)) * 3) * .45); s.lay(shell, line); s.lay("#FFFFFF", np.exp(-((s.e - 3.8) / .22) ** 2) * .30)
 
 
+def sandrim(s, night, dock):
+    """A low wall of packed sand with a groove drawn along it and loose grains at its foot; one small shell is pressed into the lower right corner."""
+    rng = np.random.default_rng(12); tile = lambda n: np.tile(rng.random((n, n)), (N // n + 1, N // n + 1))[:N, :N]; g = tile(72); box = lambda q: sum(np.roll(q, (i, j), (0, 1)) for i in (-1, 0, 1) for j in (-1, 0, 1)) / 9; near = box(box(g)); near = .5 + (near - .5) * 1.6; some = lambda q, at: np.clip((q - at) / .05 + .5, 0, 1)
+    v = np.where(np.abs(s.up) > np.abs(s.left), s.x, s.y); wave = .34 * np.sin(v * np.pi / 6) + .22 * np.sin(v * np.pi / 4 + 1.3); w = 7.0 + wave + (near - .5) * 1.6; inside = soft(s.e * 3); body = inside * soft((w - s.e) * 3)
+    dry, wet = (rgb("#B79F78"), rgb("#6B563F")) if night else (rgb("#E4CB9B"), rgb("#A2845E")); lit = (s.up + s.left) / 1.41
+    s.lay("#000000" if night else "#4A351C", np.exp(-(np.maximum(s.e - w, 0) / 1.5) ** 1.2) * inside * (.5 if night else .30))
+    round_ = np.clip((s.e - 3.6) / 3.6, -1, 1); tone = 1 + .17 * lit * -round_ + (near - .5) * .55 + (g - .5) * .10; s.lay(np.clip(dry * tone[..., None], 0, 1), body)
+    s.lay(wet * .8, np.exp(-((s.e - 3.7) / .55) ** 2) * body * .85); s.lay("#FFF3D6", np.exp(-((s.e - 4.7) / .4) ** 2) * body * np.clip(.35 - .4 * lit, 0, .6))
+    s.lay(wet * .55, body * some(near, .67) * .8); s.lay("#FFFFFF", body * some(1 - near, .67) * .6); s.lay(dry, soft((w + 2.6 - s.e) * 3) * (1 - body) * inside * some(near, .65) * .9)
+    m = 104 - s.r + (s.r - 4.6) * .7071; dx, dy = s.x - m, s.y - (m + 3.6); a = np.arctan2(dx, -dy); d = np.hypot(dx, dy); far = 7.4 * (1 - .10 * (a / 1.1) ** 2) + .22 * np.cos(a * 11); fan = soft((far - d) * 3) * soft((1.12 - np.abs(a)) * d * 3); foot = soft((1.3 - np.hypot(dx, dy + .5)) * 3); shell = np.maximum(fan, foot)
+    blur = lambda q: sum(np.roll(q, (i, j), (0, 1)) for i in range(0, 6) for j in range(0, 6)) / 36
+    s.lay("#2A1C0E", blur(shell) * .55 * inside); s.lay(np.clip(rgb("#D9CFC6" if night else "#FFF7EC") * (1 - .20 * (.5 - .5 * np.cos(a * 11)) - .13 * np.clip(a, -1, 1) - .10 * (1 - np.clip(d / 7.4, 0, 1)))[..., None], 0, 1), shell)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 def window(s, night, dock):
     """A plain gray window: light above and left, black below and right, a navy bar at the top, and a sunken white list. The dock is the same gray plate without the bar and the list."""
@@ -796,6 +810,7 @@ OF = {
     "one-gold-seam": ("mended-in-gold", goldseam, 0, 24, 24, "Lora", "Soft", "One Gold Seam", "What broke is whole again, and the gold shows where.", ("#2A1C16", "#FAF3E4", "#A8401A"), ("#F6EBD6", "#1A2140", "#F0B54A")),
     "what-the-stone-kept": ("cut-gems", facet, 0, 24, 24, "Nunito", "Soft", "What the Stone Kept", "Plain on the outside, full of light within.", ("#1E1830", "#F3EEFA", "#6A2FC0"), ("#F1ECFB", "#16172B", "#B78CF6")),
     "pearl-rising": ("shell-and-lacquer", inlay, 0, 24, 24, "Lora", "Soft", "Pearl Rising", "Shimmering shell in dark lacquer, and a pearl over a calm sea.", ("#14241F", "#F4F1E8", "#0D6B52"), ("#F3EEE2", "#0A1026", "#7FE0D0")),
+    "before-the-tide": ("built-of-sand", sandrim, 0, 24, 24, "Lora", "Soft", "Before the Tide", "An afternoon at the beach that stays, even when the tide comes in.", ("#2C2419", "#FBF4E3", "#B5291D"), ("#F6ECD8", "#121B36", "#FFC45E")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

@@ -297,12 +297,12 @@ One color, one large shape, and light that moves through the day.
 
 One place, one craft, and the light it was made for.
 
-| **After the Shears** | **An Evening In** | **Boots by the Door** | **Clear Desk** |
+| **After the Shears** | **An Evening In** | **Before the Tide** | **Boots by the Door** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/an-evening-in/preview/tall.webp" width="200" alt="An Evening In"> | <img src="wallpapers/boots-by-the-door/preview/tall.webp" width="200" alt="Boots by the Door"> | <img src="wallpapers/clear-desk/preview/tall.webp" width="200" alt="Clear Desk"> |
-| A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns. | A low door in an old oak, a hand's width open, muddy boots beside it. By night its light falls over the moss. | A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on. |
+| <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/an-evening-in/preview/tall.webp" width="200" alt="An Evening In"> | <img src="wallpapers/before-the-tide/preview/tall.webp" width="200" alt="Before the Tide"> | <img src="wallpapers/boots-by-the-door/preview/tall.webp" width="200" alt="Boots by the Door"> |
+| A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns. | A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside. | A low door in an old oak, a hand's width open, muddy boots beside it. By night its light falls over the moss. |
 
-[See all 58](gallery/made-by-hand.md)
+[See all 59](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-One hundred and three sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+One hundred and four sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in two looks: loose and in gold.
 
@@ -778,6 +778,10 @@ One hundred and three sets, 61 icons in each. Every app is a thing of its own, n
 **Shell and Lacquer**: small things of deep, polished lacquer, inlaid with large pieces of shimmering shell.
 
 <img src="docs/icons/shell-and-lacquer.webp" width="760" alt="61 things of dark lacquer, inlaid with shimmering shell">
+
+**Built of Sand**: packed from damp sand and carved with a small knife, each with a find from the beach: sea glass, a shell, red paper.
+
+<img src="docs/icons/built-of-sand.webp" width="760" alt="61 things built of sand, each with a bright find from the beach">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

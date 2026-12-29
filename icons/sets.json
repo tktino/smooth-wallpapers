@@ -3671,6 +3671,47 @@
      "solid": 0.55
     }
    }
+  },
+  {
+   "id": "built-of-sand",
+   "name": "Built of Sand",
+   "about": "Packed from damp sand and carved with a small knife, each with a find from the beach: sea glass, a shell, red paper.",
+   "tags": [
+    "sand",
+    "beach",
+    "sandcastle",
+    "sea glass",
+    "shell",
+    "summer",
+    "carved",
+    "handmade",
+    "vacation"
+   ],
+   "colors": [
+    "#E2C897",
+    "#8C6F4F",
+    "#2E78D2",
+    "#2DB38C",
+    "#E2352A",
+    "#FFF6E6"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

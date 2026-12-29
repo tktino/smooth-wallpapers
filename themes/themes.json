@@ -59,7 +59,8 @@
     "an-evening-in",
     "one-gold-seam",
     "what-the-stone-kept",
-    "pearl-rising"
+    "pearl-rising",
+    "before-the-tide"
    ]
   },
   {
@@ -113,7 +114,8 @@
     "an-evening-in",
     "one-gold-seam",
     "what-the-stone-kept",
-    "pearl-rising"
+    "pearl-rising",
+    "before-the-tide"
    ]
   },
   {
@@ -221,7 +223,8 @@
     "an-evening-in",
     "one-gold-seam",
     "what-the-stone-kept",
-    "pearl-rising"
+    "pearl-rising",
+    "before-the-tide"
    ]
   },
   {
@@ -6394,6 +6397,180 @@
     ],
     "sign": {
      "color": "#F8EBD2",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   }
+  },
+  {
+   "id": "before-the-tide",
+   "name": "Before the Tide",
+   "kind": "scene",
+   "about": "An afternoon at the beach that stays, even when the tide comes in.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "before-the-tide",
+   "icons": "built-of-sand",
+   "shape": "Soft",
+   "font": "Lora",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/before-the-tide/preview/day.webp",
+     "bytes": 64446,
+     "sha256": "99c78cd727456cf03b71e700845acd7d2355826d306ca9fc3486fe29804ee482",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/before-the-tide/preview/night.webp",
+     "bytes": 67222,
+     "sha256": "c5144fd3308bda38439b96ab29a77d07094cc75771490e005dcb6f852c7bd7dd",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/before-the-tide/day/border.webp",
+     "bytes": 37346,
+     "sha256": "c3b6f701e153024e28996b34c39d5fff9c1afbb5f37cbbb5e680fe5e0cc74a4d",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/before-the-tide/day/dock.webp",
+     "bytes": 43774,
+     "sha256": "7be7c7eae95cf24503d45f3fe027a2b501d6c042a1b94dfd11c0e733966c3bb6",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/before-the-tide/day/plate-0.webp",
+     "bytes": 1174,
+     "sha256": "6d97b8596263af63ecf6b2f273f6dac0fa0d5942e5201c24cd355b8a8e9b7504",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/before-the-tide/day/plate-1.webp",
+     "bytes": 1144,
+     "sha256": "c8c2db74840ec459c8f9143a974c1c0aa8e19909d318a0a3e28d8196f222eaa5",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/before-the-tide/day/plate-2.webp",
+     "bytes": 1344,
+     "sha256": "cdfbfdeb5383659f3241cfbad6459b6477d3322efcc868760c16e76f428a9522",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/before-the-tide/day/tile.webp",
+     "bytes": 44,
+     "sha256": "ddf77710f4bc492da7e0f098d68d8517c083137fcec880a745ce7fa38d07fee7",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/before-the-tide/night/border.webp",
+     "bytes": 35008,
+     "sha256": "d1a6f51162760770ad302a09d346104eef1791ddf7c5f6399dec0c16a64f4757",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/before-the-tide/night/dock.webp",
+     "bytes": 41638,
+     "sha256": "bccd624aeba7dd3799776b9d5a9d332861f53c2d51d8c65455e13879e30c5333",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/before-the-tide/night/plate-0.webp",
+     "bytes": 724,
+     "sha256": "2054cd62b07e2d1ba2bf0e5402b38f6f4168b361b6c4be993fd06b0aead86a63",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/before-the-tide/night/plate-1.webp",
+     "bytes": 772,
+     "sha256": "05e903a2c8c4af8fa4ea235855def5c0dd98d59d67a4404d63ef7b5efc880f31",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/before-the-tide/night/plate-2.webp",
+     "bytes": 742,
+     "sha256": "c1faca3183217de66816c2ca578573b021c5f50caa43f78bb6207ad00739f414",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/before-the-tide/night/tile.webp",
+     "bytes": 44,
+     "sha256": "d82d52bc88b30edf082f3fa5b4b22a8a6b95d062237e4ccd89e4096a2aab2ea8",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 163754,
+   "day": {
+    "ink": "#2C2419",
+    "panel": "#FBF4E3",
+    "accent": "#B5291D",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#2C2419",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F6ECD8",
+    "panel": "#121B36",
+    "accent": "#FFC45E",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F6ECD8",
      "edge": 0.12
     },
     "card": {
