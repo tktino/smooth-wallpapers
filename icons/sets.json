@@ -67,27 +67,41 @@
   {
    "id": "drawn-color",
    "name": "Drawn, on Color",
-   "about": "White drawings with a little gold, each on a tile in its own color.",
+   "about": "Thick, matte paint on torn paper in strong colors: a dial telephone, a great wave, a coffee pot, a weathercock.",
    "tags": [
-    "drawn",
+    "gouache",
+    "paint",
+    "paper",
     "colorful",
-    "white",
-    "tiles"
+    "picture book",
+    "poster",
+    "retro"
    ],
    "colors": [
-    "#118658",
-    "#2F55F5",
-    "#F0433A",
-    "#FFD25A"
+    "#2C50CC",
+    "#D9452E",
+    "#DE9F28",
+    "#1F6E55",
+    "#71325F",
+    "#F0A07C",
+    "#74B2DB"
    ],
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "day": {
-    "look": "gloss"
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
    },
    "night": {
-    "look": "gloss"
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
    }
   },
   {
