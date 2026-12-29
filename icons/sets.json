@@ -3258,6 +3258,46 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "blown-glass",
+   "name": "Blown Glass",
+   "about": "Blown from one deep color and clear glass, the rims a little uneven. Light comes through every wall.",
+   "tags": [
+    "glass",
+    "blown",
+    "clear",
+    "colorful",
+    "shiny",
+    "handmade",
+    "light"
+   ],
+   "colors": [
+    "#1D4FC4",
+    "#C81B4E",
+    "#17A9A6",
+    "#8A5BB8",
+    "#15804E",
+    "#E8940F",
+    "#DCEBF2"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

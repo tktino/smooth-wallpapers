@@ -1628,6 +1628,148 @@
    }
   },
   {
+   "id": "long-way-round",
+   "name": "Long Way Round",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A glass float has come ashore after years at sea. The evening shines through it, and at night the moon.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "sea",
+    "beach",
+    "glass",
+    "float",
+    "evening",
+    "green",
+    "rose",
+    "gold",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#402743",
+    "#693B54",
+    "#9C5B5D",
+    "#C59165"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/long-way-round/preview/thumb.webp",
+     "bytes": 3422,
+     "sha256": "1e196d2db4e7e34376a91850ad8f856b5f4f11ff696f14327365c57748da2213",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/long-way-round/preview/tall.webp",
+     "bytes": 19726,
+     "sha256": "cdd1b3e13f005150566252680425c95aaf08e6cda4711f51bb527b89711053e3",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/long-way-round/preview/wide.webp",
+     "bytes": 14872,
+     "sha256": "de56b9e3f21bb75996e9674f027308872d6cebb2d8fabbf750b93e73078bcd47",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/long-way-round/tall-1.webp",
+      "bytes": 192920,
+      "sha256": "8691d89d0e93281b563212a79765e0e8fedeb6b847cab4bd4e65522b6f946667",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/long-way-round/wide-1.webp",
+      "bytes": 188990,
+      "sha256": "a56065f2af5e59900f597489f6b4891ab20262169b93a5a68cb9488c76cfc3a8",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/long-way-round/front-tall-1.webp",
+      "bytes": 15370,
+      "sha256": "4fcfcd82e060dcd4c77e5580befb2628e7a534a4443402e17e152626b189348e",
+      "w": 1082,
+      "h": 1129
+     },
+     "frontWide": {
+      "path": "wallpapers/long-way-round/front-wide-1.webp",
+      "bytes": 15274,
+      "sha256": "c02f135bf59ef29ba866d18824d80c8f8400a2dc1773d88a8b46d97790cc6a66",
+      "w": 2200,
+      "h": 767
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/long-way-round/tall-3.webp",
+      "bytes": 136764,
+      "sha256": "65932b8665b8a07ba8623b9a3a7a7962f52db0ff627e0f86acc19e6a723d514d",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/long-way-round/wide-3.webp",
+      "bytes": 158886,
+      "sha256": "46da316b13921170d6a93a94b0b5ac6f639dda246a229f1c20f180015352d50b",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/long-way-round/front-tall-3.webp",
+      "bytes": 13690,
+      "sha256": "3c91e0cd03aedf25f059f6ca59338ad776afae341e281fd7c54bbdda1f98a26e",
+      "w": 1082,
+      "h": 1129
+     },
+     "frontWide": {
+      "path": "wallpapers/long-way-round/front-wide-3.webp",
+      "bytes": 13712,
+      "sha256": "08c119b226c07bd83020b9b7621f84ba5fef37dac163caa3f23c21f412e0f663",
+      "w": 2200,
+      "h": 767
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/long-way-round/depth-tall.webp",
+     "bytes": 760,
+     "sha256": "e7d39dc51023db8fc78e696a7a0930c57fec95f1f17077bc58eb91e629a85cf4",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/long-way-round/depth-wide.webp",
+     "bytes": 916,
+     "sha256": "a06dc26ae8093a6bb025391a9b45fda8dda64bee9550c47bd4cb678faea71f0d",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2321
+    ],
+    "wide": [
+     0.5,
+     0.2979
+    ]
+   }
+  },
+  {
    "id": "one-leg-up",
    "name": "One Leg Up",
    "kind": "scene",

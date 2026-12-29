@@ -984,6 +984,11 @@ Things from a desk, many with a small tool across them: a letter and its opener,
 Clear Desk	Aufgeräumter Schreibtisch
 A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.	Ein Stift, ein Blatt Papier, und die Sonne quer über dem Tisch. Nachts scheint der Mond herein, und eine Lampe brennt.
 Everything is put away, and the sun is still out.	Alles ist aufgeräumt, und draußen scheint noch die Sonne.
+Blown Glass	Mundgeblasenes Glas
+Blown from one deep color and clear glass, the rims a little uneven. Light comes through every wall.	Aus einer tiefen Farbe und klarem Glas geblasen, die Ränder nicht ganz gleich. Durch jede Wand fällt Licht.
+Long Way Round	Der lange Weg
+A glass float has come ashore after years at sea. The evening shines through it, and at night the moon.	Nach Jahren auf See liegt eine Glaskugel am Strand. Der Abend scheint hindurch, nachts der Mond.
+Clear glass, deep color and the last light on wet sand.	Klares Glas, tiefe Farbe und das letzte Licht auf nassem Sand.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1974,6 +1979,11 @@ Things from a desk, many with a small tool across them: a letter and its opener,
 Clear Desk	Bureau rangé
 A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.	Un crayon, une feuille de papier, et le soleil en travers du bureau. La nuit, la lune entre et une lampe est allumée.
 Everything is put away, and the sun is still out.	Tout est rangé, et il fait encore soleil.
+Blown Glass	Verre soufflé
+Blown from one deep color and clear glass, the rims a little uneven. Light comes through every wall.	Soufflé dans une couleur profonde et du verre clair, aux bords un peu irréguliers. La lumière traverse chaque paroi.
+Long Way Round	Le grand détour
+A glass float has come ashore after years at sea. The evening shines through it, and at night the moon.	Après des années en mer, un flotteur de verre s’est échoué. Le soir brille au travers et, la nuit, la lune.
+Clear glass, deep color and the last light on wet sand.	Du verre clair, une couleur profonde et la dernière lumière sur le sable mouillé.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2972,6 +2982,11 @@ Things from a desk, many with a small tool across them: a letter and its opener,
 Clear Desk	Escritorio despejado
 A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.	Un lápiz, una hoja de papel y el sol sobre el escritorio. De noche entra la luna, y hay una lámpara encendida.
 Everything is put away, and the sun is still out.	Todo está recogido, y aún hace sol.
+Blown Glass	Vidrio soplado
+Blown from one deep color and clear glass, the rims a little uneven. Light comes through every wall.	Soplado en un color intenso y vidrio claro, con bordes algo irregulares. La luz atraviesa cada pared.
+Long Way Round	El camino largo
+A glass float has come ashore after years at sea. The evening shines through it, and at night the moon.	Tras años en el mar, una boya de vidrio llegó a la orilla. La atraviesa la luz de la tarde y, de noche, la luna.
+Clear glass, deep color and the last light on wet sand.	Vidrio claro, color intenso y la última luz sobre la arena mojada.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3988,6 +4003,11 @@ Things from a desk, many with a small tool across them: a letter and its opener,
 Clear Desk	片づいた机
 A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.	ペンが一本、紙が一枚、机に差しこむ日の光。夜は月明かりが入り、ランプがともります。
 Everything is put away, and the sun is still out.	すっかり片づいて、外はまだいい天気。
+Blown Glass	吹きガラス
+Blown from one deep color and clear glass, the rims a little uneven. Light comes through every wall.	深い色ひとつと透明なガラスを吹いて作りました。少しゆがんだ縁、どの面からも光が透けます。
+Long Way Round	長い回り道
+A glass float has come ashore after years at sea. The evening shines through it, and at night the moon.	何年も海を旅したガラスの浮き玉が、浜に着きました。夕日が透けて光り、夜は月が照らします。
+Clear glass, deep color and the last light on wet sand.	透きとおるガラス、深い色、濡れた砂に残る光。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5004,3 +5024,8 @@ Things from a desk, many with a small tool across them: a letter and its opener,
 Clear Desk	말끔한 책상
 A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on.	연필 한 자루, 종이 한 장, 책상을 가로지르는 햇빛. 밤에는 달빛이 들고 램프가 켜져요.
 Everything is put away, and the sun is still out.	모두 치웠는데, 아직 해가 떠 있어요.
+Blown Glass	입으로 분 유리
+Blown from one deep color and clear glass, the rims a little uneven. Light comes through every wall.	깊은 색 하나와 투명한 유리를 불어 만들었어요. 가장자리는 조금씩 다르고, 빛이 벽마다 비쳐요.
+Long Way Round	먼 길을 돌아
+A glass float has come ashore after years at sea. The evening shines through it, and at night the moon.	여러 해 바다를 떠돌던 유리 부표가 바닷가에 닿았어요. 저녁 빛이 비쳐 들고, 밤에는 달빛이 비쳐요.
+Clear glass, deep color and the last light on wet sand.	맑은 유리와 깊은 색, 젖은 모래 위의 마지막 빛.

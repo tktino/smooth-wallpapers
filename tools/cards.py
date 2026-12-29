@@ -602,6 +602,21 @@ def riveted(s, night, dock):
     s.lay(np.clip(rgb("#DDAA44") * k * (1.02 - .22 * y / 1.3 + .10 * lit)[..., None], 0, 1), body * soft((1.3 - far) * 3))
 
 
+def glassrod(s, night, dock):
+    """A frame drawn from one rod of bottle green glass: dark walls, light gathered along the inner side, one thin white reflection, a rare bubble."""
+    v = around(s, 24, 3.2); w = 7.0; inside = soft(s.e * 3); body = inside * soft((w - s.e) * 3); lit = s.up + s.left; k = 1 if not night else .84
+    s.lay("#0B4A40", np.exp(-(np.maximum(s.e - w, 0) / 1.6) ** 1.3) * inside * (.26 if not night else .4))
+    u = np.clip(s.e / w, 0, 1); wall = np.clip(np.maximum(1 - s.e / 1.3, 1 - (w - s.e) / 1.0), 0, 1) ** .8
+    dark, mid, glow = rgb("#06382F"), rgb("#1B8069"), rgb("#8FE6B8")
+    g = np.exp(-((u - .70) / .17) ** 2) * (.92 - .20 * lit)
+    c = mid + (rgb("#0D5A4B") - mid) * np.exp(-((u - .42) / .14) ** 2)[..., None] * .75
+    c = c + (glow - c) * np.clip(g, 0, 1)[..., None]; c = c + (dark - c) * wall[..., None] * .92
+    s.lay(np.clip(c * k, 0, 1), body)
+    s.lay("#FFFFFF", body * np.exp(-((s.e - 1.95) / .34) ** 2) * np.clip(.50 + .48 * lit, .10, .97) * k)
+    x = (v - 7 + 12) % 24 - 12; far = np.hypot(x, s.e - 4.1)
+    s.lay("#C9FFE4", body * soft((.22 - np.abs(far - .5)) * 4) * .5)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 def clear(s, night, dock):
     """Clear plastic with light from above. The card is calm: a thin dark rim and one bright line inside. The dock is thick: a bright field in the upper part, and light that gathers at the foot."""
@@ -668,6 +683,7 @@ OF = {
     "stay-a-little-longer": ("whittled-wood", whittled, 0, 24, 24, "Nunito", "Soft", "Stay a Little Longer", "A pocket knife, a piece of wood, and nowhere else to be.", ("#33241A", "#FAEFD9", "#A8321F"), ("#F6ECDD", "#1A2830", "#F2B84B")),
     "into-the-wind": ("hammered-copper", riveted, 0, 24, 24, "Lora", "Soft", "Into the Wind", "Beaten copper, green with weather, above the evening clouds.", ("#2A1A18", "#FAEFE2", "#A5421B"), ("#F6ECDD", "#17223F", "#F0A070")),
     "clear-desk": ("paper-and-steel", clear, 0, 20, 20, "Inter", "Soft", "Clear Desk", "Everything is put away, and the sun is still out.", ("#1E2A36", "#E9ECEE", "#941C12"), ("#EEF2F7", "#1B2129", "#FFB86B")),
+    "long-way-round": ("blown-glass", glassrod, 0, 24, 24, "Lora", "Soft", "Long Way Round", "Clear glass, deep color and the last light on wet sand.", ("#1C2A2C", "#F6F1E8", "#0E6F62"), ("#EAF3F0", "#10243A", "#7FD9C2")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),
