@@ -7368,15 +7368,15 @@
    "preview": {
     "day": {
      "path": "themes/kidney-table/preview/day.webp",
-     "bytes": 78360,
-     "sha256": "fec8db687283caaa0956c1f1307ed815caee7a33cf0c862d327c6d5f05338e3f",
+     "bytes": 81232,
+     "sha256": "fe0d40e0085667b8eded96da6bf5d8f129a67560b079ddf78ac591e2210519f5",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/kidney-table/preview/night.webp",
-     "bytes": 79310,
-     "sha256": "31e036b2998d79588180b6e8311f90abe9a8487a31511fd832a1163669addd27",
+     "bytes": 82310,
+     "sha256": "d84ef3af11c48bd6468358686f118351737f0621a0b2f48258b518a4cddc0c66",
      "w": 540,
      "h": 1170
     }

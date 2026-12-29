@@ -29534,115 +29534,115 @@
    "preview": {
     "day": {
      "path": "icons/mid-century/preview/day.webp",
-     "bytes": 48752,
-     "sha256": "3462ccbeeb6a65c49bf1f2090f947fab8c0bb95fc1b5567f0cdb92ff77d7471c"
+     "bytes": 52312,
+     "sha256": "4884073ac709012c3b07b38527ef69bdc403db913a270a4f2a8e0340b447ad57"
     },
     "night": {
      "path": "icons/mid-century/preview/night.webp",
-     "bytes": 49262,
-     "sha256": "fc64f2d4f5a849f68c8176aa94e3ac789bf5c4006b8e594923fa7dc63952fdc3"
+     "bytes": 52690,
+     "sha256": "ebdd738f63246fe0430c4771fd303fd13159872850c483c308dc709e3b2beb50"
     }
    },
    "files": {
     "assistant.webp": {
      "path": "icons/mid-century/assistant.webp",
-     "bytes": 33024,
-     "sha256": "351c0e866c6920ba460711178ce39be549ef059bc910953950f1fc5cf9bc4764"
+     "bytes": 35326,
+     "sha256": "e648ffb1c82a30056be468066ce6e7e686d6a3c0ce1dd02ecd7bed8516c7435c"
     },
     "bank.webp": {
      "path": "icons/mid-century/bank.webp",
-     "bytes": 32818,
-     "sha256": "dc9caf6f6d2e084862735fa1c1e7ae20ac74be2e6d6938886d8fe22528cf5bb6"
+     "bytes": 36876,
+     "sha256": "7eed701f4a252870c2fa5e3b60dbe36a6ad91fe039e12f77a7512fa4689f37b7"
     },
     "books.webp": {
      "path": "icons/mid-century/books.webp",
-     "bytes": 39676,
-     "sha256": "f97df12bf98307fcbd28994bd4bf3490568d3ad7f1db208bb903d47e2ae09b06"
+     "bytes": 31332,
+     "sha256": "338076760282dbcac4ddd7074cd26a4dddf0ffc147e4359e04c1bccd331f10cd"
     },
     "browser.webp": {
      "path": "icons/mid-century/browser.webp",
-     "bytes": 36064,
-     "sha256": "1afd5a364045cdc9e52049fcfcbbb22eaecf702581119cd56f212b2aaa1e2d78"
+     "bytes": 27752,
+     "sha256": "c1b75827d363f9b00da95dc2122c146cc36759e1e6da54601dd343d4f47f37f5"
     },
     "calculator.webp": {
      "path": "icons/mid-century/calculator.webp",
-     "bytes": 39184,
-     "sha256": "b288e8f4ac22ca847fe78645ceba017122b633791a839ba8fa48aade3e6ae2fd"
+     "bytes": 39794,
+     "sha256": "7387a95f32315c7be300fca9db5470e9e8cbd435e0a1dedaa2ec0a62863ca45e"
     },
     "calendar.webp": {
      "path": "icons/mid-century/calendar.webp",
-     "bytes": 45570,
-     "sha256": "a2f1976adcdaf520e40238c775701bac42c69ccb6536e9ed7dc61256e53455fa"
+     "bytes": 40912,
+     "sha256": "2c56d1aa1f754630c435f2fc1ecff446f56d162c84fd962e41d2939ea088d0de"
     },
     "calm.webp": {
      "path": "icons/mid-century/calm.webp",
-     "bytes": 30758,
-     "sha256": "ef1dc42703d70f7ada55a8e31f1651037d455e322db354a99d85f5067685a70c"
+     "bytes": 26548,
+     "sha256": "62bfb41edb63a4a11e1931f4918f64b3e9d942506e0f85e026077a7e404b96e7"
     },
     "camera.webp": {
      "path": "icons/mid-century/camera.webp",
-     "bytes": 41304,
-     "sha256": "dbedf4404e05004837419641dd57536bc1c7e4c18e57eedf4fe285d44e928587"
+     "bytes": 34406,
+     "sha256": "61379e6cfb9ec7fc104fecb6d5ce42d01f3fb6dca7265c988764d73620b4c748"
     },
     "car.webp": {
      "path": "icons/mid-century/car.webp",
-     "bytes": 26256,
-     "sha256": "b6a3c90a277be85c130f5fb6bf83e40762442b778af5546996b937f95ffb9c4a"
+     "bytes": 23974,
+     "sha256": "3212b76514e83afa490288c877a559ef98c446cb6b7e815461c19c4a870030b9"
     },
     "clock.webp": {
      "path": "icons/mid-century/clock.webp",
-     "bytes": 33282,
-     "sha256": "f93fd6f2c7458fa6151709fce6a72d2d4c8c558990dc6307f31a32236c11758a"
+     "bytes": 35578,
+     "sha256": "7089f416818651da1f933041364858ac127b73004c05cac91d5e5dab59cdf536"
     },
     "cloud.webp": {
      "path": "icons/mid-century/cloud.webp",
-     "bytes": 28812,
-     "sha256": "b074ac917aa79d0b92a1e864711c97ec2d11028380caad7d09f8632dd6310046"
+     "bytes": 20360,
+     "sha256": "c4acaedae9e563b1412935561ee9f284ff42c0a54e3f217faffaa2eb591c09b0"
     },
     "coffee.webp": {
      "path": "icons/mid-century/coffee.webp",
-     "bytes": 36060,
-     "sha256": "30f3cef94ff64ceae3849baca1160be7e3105eb1e4486fa9d353ae821a2a07ee"
+     "bytes": 33666,
+     "sha256": "b580238a845b587532ada827049a4d200142a82002e8a36bad06294cd8fab753"
     },
     "compass.webp": {
      "path": "icons/mid-century/compass.webp",
-     "bytes": 41378,
-     "sha256": "37985e5de106eaf534040a5388d95a6dc340dbaffbc25093f91baecc00036af3"
+     "bytes": 33284,
+     "sha256": "5718ace6d55bcbdf98054f7311c0e1f7b3c60d25d6f536fc8a58d3c3b7db2453"
     },
     "contacts.webp": {
      "path": "icons/mid-century/contacts.webp",
-     "bytes": 47364,
-     "sha256": "703a689d4f0673fe9986ab8830b3d15588ab9bd9fb1eb16a4b3786eada56dc89"
+     "bytes": 34882,
+     "sha256": "96a07ffa7394aadb9df78957e8d0a3a363ed89b6adfec8be4d93514ccfaeba2b"
     },
     "downloads.webp": {
      "path": "icons/mid-century/downloads.webp",
-     "bytes": 29492,
-     "sha256": "64bc28ddfa726522a07d78f66d4cc58428527e55567c92bc045b0db724f5dc31"
+     "bytes": 32298,
+     "sha256": "8bddb65ba9448cf4ff8a42226d50ba4fc1ab711884ccc7720248a0c063d07444"
     },
     "drawing.webp": {
      "path": "icons/mid-century/drawing.webp",
-     "bytes": 40448,
-     "sha256": "74b76313c4ee2842d99447c991c5ad9503e8d1e48ca1493d3c32b324c5318c94"
+     "bytes": 38704,
+     "sha256": "14d8318cfe243a91564302d9b8df86dc3c47f5c4ee15e4b97a2489e6f7a9ce29"
     },
     "files.webp": {
      "path": "icons/mid-century/files.webp",
-     "bytes": 40410,
-     "sha256": "27b8fd0baab21b50a076122f11ec69d42ab22e3d7a2c0960e584eae98bf4b83f"
+     "bytes": 35648,
+     "sha256": "b68395894c2db277245e103c4aff2e9352ebed36216ef957023419f66308bd78"
     },
     "fitness.webp": {
      "path": "icons/mid-century/fitness.webp",
-     "bytes": 25092,
-     "sha256": "aa596c7588d6ccecb8b97a7a5fd4a2500ac5c20db519f4a18f15fac525abe0bb"
+     "bytes": 17070,
+     "sha256": "c0c1803a7ca9bc04b757cb04758704174e06f7b3f4a786c18ae0f8bb50435601"
     },
     "flashlight.webp": {
      "path": "icons/mid-century/flashlight.webp",
-     "bytes": 23038,
-     "sha256": "2bd23fcd1e57d171fc160a90d715322593701b4400f5ba96dca7f154ae086986"
+     "bytes": 21336,
+     "sha256": "d4fa1dba2e636a247d39a861936c9e4bfc9b4fb536937a5ee207aa0e699b6e3d"
     },
     "flights.webp": {
      "path": "icons/mid-century/flights.webp",
-     "bytes": 26402,
-     "sha256": "45e73b2ea96e7ab8d0b568cade16bf84d5c057480214f7dd81bf9130a51da94e"
+     "bytes": 30356,
+     "sha256": "831dcf9395a657bd27cd95e657ac94015b2a6d70587ce49bdef274d178825e9f"
     },
     "food.webp": {
      "path": "icons/mid-century/food.webp",
@@ -29651,18 +29651,18 @@
     },
     "games.webp": {
      "path": "icons/mid-century/games.webp",
-     "bytes": 27232,
-     "sha256": "0520445c4a64e8d9e4bfc936a9fa4abb31a0efb45b7c17af5c9bfa6451a75406"
+     "bytes": 34068,
+     "sha256": "78ff2123ea2d662e2e17e9e650cd78a6e3473cac21e4f3c7715642a5768555be"
     },
     "gifts.webp": {
      "path": "icons/mid-century/gifts.webp",
-     "bytes": 39788,
-     "sha256": "d7ecbee56e636ca056922615438bcb1e4d5bb4593d21461631476766ad8738cd"
+     "bytes": 42076,
+     "sha256": "d341b579d0e484c7b79c878f050748c58e76463ba5f15fe927192e20d49f1c68"
     },
     "health.webp": {
      "path": "icons/mid-century/health.webp",
-     "bytes": 30812,
-     "sha256": "f7345efdaba453f89455109435313df3f317e40de1a72be0355849ff9fa77172"
+     "bytes": 21046,
+     "sha256": "8240cf3be21300a374a8b137c77c9bd6ce4ab46a5a5074b1634985cfee6aff42"
     },
     "home.webp": {
      "path": "icons/mid-century/home.webp",
@@ -29671,123 +29671,123 @@
     },
     "mail.webp": {
      "path": "icons/mid-century/mail.webp",
-     "bytes": 39640,
-     "sha256": "0b83e0ea3fc10b4c70302cd69e48e50237bfbc2a7fe6a6faea5a050a4a3e8aba"
+     "bytes": 37162,
+     "sha256": "24f0956856069654038c1b9aca42befecea156bc622b621751e742f310791e79"
     },
     "maps.webp": {
      "path": "icons/mid-century/maps.webp",
-     "bytes": 38998,
-     "sha256": "cad01d0040e6ec861c937cea1b0ff35d85fee0dbeb79a2a7f814fdd49f2a3ba0"
+     "bytes": 36106,
+     "sha256": "0439a0535455c20c0a48d461a621996bb2421730916323340f2891640d8e55af"
     },
     "meetings.webp": {
      "path": "icons/mid-century/meetings.webp",
-     "bytes": 33792,
-     "sha256": "5d12d5920fff5019a430373523dd15e85eb6cd87f3f98382daebb869d0e2c5e2"
+     "bytes": 29272,
+     "sha256": "a304abf394cdd306f65278b2f43b6bbafe03a9916aad53140f21acb806fd743a"
     },
     "messages.webp": {
      "path": "icons/mid-century/messages.webp",
-     "bytes": 34950,
-     "sha256": "e952190bb4f07d86dbe4bf23a9389e4363b7826cdc371d21db0647e898067ae1"
+     "bytes": 41268,
+     "sha256": "3e7eab53b5e04b7baab4c64191236bda93d1e26265d679da9cfa54be8748a923"
     },
     "music.webp": {
      "path": "icons/mid-century/music.webp",
-     "bytes": 29226,
-     "sha256": "60388714f890799198974584f01811010fd3cba1366d9bd136f93c8c1c6b6447"
+     "bytes": 46736,
+     "sha256": "7024330bbf884ad8e68a41256b9b9628c9abc34216be96ceea843076d04bdee2"
     },
     "news.webp": {
      "path": "icons/mid-century/news.webp",
-     "bytes": 48734,
-     "sha256": "603bfbe4eb02af3f389b46cd02047943d7c6c29d25ea6b6f80e1f1946502b728"
+     "bytes": 25598,
+     "sha256": "1828ebec2e63f0686db7b9de91c2a045f0b0b281caa0ffe3ef42e9f93d4a9dae"
     },
     "notes.webp": {
      "path": "icons/mid-century/notes.webp",
-     "bytes": 39846,
-     "sha256": "e223cea50944f018b537c571f1b523fab32ff87f2f08f11aa55f452d50e422a8"
+     "bytes": 37012,
+     "sha256": "790146e9d2cc2a72dcac5320029000ae42826559082558afbc16232b52084a86"
     },
     "passwords.webp": {
      "path": "icons/mid-century/passwords.webp",
-     "bytes": 20774,
-     "sha256": "19cfbd7936fd18171620f0dc83ed1ff0fa139d3c01db7d3025c405e5c5012ec5"
+     "bytes": 23334,
+     "sha256": "dd662e98a7bab9495239c4feb57bc0f9c19cfc727766733cc082755f7177a668"
     },
     "people.webp": {
      "path": "icons/mid-century/people.webp",
-     "bytes": 37064,
-     "sha256": "e3296eb3ffb616ff9a3d2307dc3766b6b07136a229c1feeb2470b3543920ba7d"
+     "bytes": 27728,
+     "sha256": "220a8d2afba435bb3dccefb406ef0fbbd2ecb31d9deef733b24ebfc944cde61c"
     },
     "pets.webp": {
      "path": "icons/mid-century/pets.webp",
-     "bytes": 31826,
-     "sha256": "d1578b8f1502be0ae21f2bb49fb43b12d5876be625468674a1cf0fc76edb6cd7"
+     "bytes": 31086,
+     "sha256": "7067d84f36416ed01b6aa5a0f2c0233555e377731743ebcfeb574a280a8c77d7"
     },
     "phone.webp": {
      "path": "icons/mid-century/phone.webp",
-     "bytes": 41832,
-     "sha256": "a63d91d40b3204704ae239bbb24d3271e4688ab7c12401f57f5c0f655b6e66d9"
+     "bytes": 44862,
+     "sha256": "801f93c91b084d6439ee93bd19d49e5c6f024d1225fea72edbc2ad3ab6c70ac3"
     },
     "photos.webp": {
      "path": "icons/mid-century/photos.webp",
-     "bytes": 42506,
-     "sha256": "c07b3ab400b76b21cca8df15712700973f48559a744f7c8ad233f91be767bb79"
+     "bytes": 30262,
+     "sha256": "a4502a481d778d5020c5be14df34a35be6d2d8175a934769bc2ac9dfadead7ee"
     },
     "plants.webp": {
      "path": "icons/mid-century/plants.webp",
-     "bytes": 28434,
-     "sha256": "8c802a6b3f853446ef62a723500f82e7dd247a69578d7de8c3cd609a3057f709"
+     "bytes": 30136,
+     "sha256": "f5a0dc47a42e0c71c4a9cb789ae10c4c5861d3857bca64b7c2b1c353d982f64b"
     },
     "podcasts.webp": {
      "path": "icons/mid-century/podcasts.webp",
-     "bytes": 28068,
-     "sha256": "0160d5212976f73681a6256f092dbb97c5f9da9552fa231934886cfcfac16f70"
+     "bytes": 24486,
+     "sha256": "e68f95c2ea2f5f40fd5188ff6245c9271c3d1b0bb9e51484d8965901d09a6cb2"
     },
     "radio.webp": {
      "path": "icons/mid-century/radio.webp",
-     "bytes": 41828,
-     "sha256": "26d09bc4a46b9fbf607961332d1595a2f8bdf38dd81619a458e311d49d738929"
+     "bytes": 42542,
+     "sha256": "aebd483b02511cf8ce045a363535c3bfbaccb5b6df594f8ced5c73e15831b329"
     },
     "recipes.webp": {
      "path": "icons/mid-century/recipes.webp",
-     "bytes": 33574,
-     "sha256": "c32701eeac28414c87ce466acc40173d8325b08f890efa4048544087517c03c3"
+     "bytes": 36936,
+     "sha256": "9a7931d84c3a11e1774bed392d7b127e4382f52128fb87fc7c7db77cfd2e4b05"
     },
     "recorder.webp": {
      "path": "icons/mid-century/recorder.webp",
-     "bytes": 47404,
-     "sha256": "3f59cb02cf4b0abd0bcd7b6c7df5bc42402c54f781da9a4ff7f8c4a5db8507e4"
+     "bytes": 50204,
+     "sha256": "92493b5b80294449bfe605f05c417f5a07944e52843fe35bbbcef7c03173f2bf"
     },
     "scanner.webp": {
      "path": "icons/mid-century/scanner.webp",
-     "bytes": 27750,
-     "sha256": "d089b2dea7bbac6588e62fc9fb18cc8370914a0997d7accdee7bde51564efbd4"
+     "bytes": 39526,
+     "sha256": "777f3a6d57af6488aa37ee6b3ec82e95b54bb6789c34b71001c1bd96bd389844"
     },
     "school.webp": {
      "path": "icons/mid-century/school.webp",
-     "bytes": 24802,
-     "sha256": "c6ed24161eb34641cb1007d15924929cbc68d8cd0ae43a2e6b64470787f73d79"
+     "bytes": 22696,
+     "sha256": "56e50d812b5ddaba127d2fd36ea39ecf6bc2edba5504c7559bbc029204344763"
     },
     "search.webp": {
      "path": "icons/mid-century/search.webp",
-     "bytes": 25658,
-     "sha256": "6109b73dee10659d4c4af2c493f966f3e9fef8a7b4be341af3890a29c74ab8af"
+     "bytes": 35762,
+     "sha256": "c7295783e26943ba60922e81d0ff38520f9d7b2a6b874d247d7a16889841ac42"
     },
     "security.webp": {
      "path": "icons/mid-century/security.webp",
-     "bytes": 35204,
-     "sha256": "cb76e3e7ce27bffed4c3d5301767149f35ffff299faf3ffe0ddcbafea7a85b8b"
+     "bytes": 32572,
+     "sha256": "9e37a3ffc0da0ba3b5290e9966b0dc953d7f8f526e05e9141b004d66af1f1999"
     },
     "settings.webp": {
      "path": "icons/mid-century/settings.webp",
-     "bytes": 39154,
-     "sha256": "0c715717aa4a6e96a3e02130bc1916244933e3895904711e5dac4deabea88412"
+     "bytes": 37720,
+     "sha256": "3c5ae419e13b598be554d3eac38a8aae8fac5c7c2994e8dcf58c04225ba31729"
     },
     "shopping.webp": {
      "path": "icons/mid-century/shopping.webp",
-     "bytes": 38930,
-     "sha256": "3a7f8b7a6c9298b67ca931d952920c5c8b3ec5b718c0c5cfaabe46787969bf0b"
+     "bytes": 36590,
+     "sha256": "253f65efa66e5a73f47f6a251a950a49e04a08cf89074eec006d4c024ad3d0f4"
     },
     "sleep.webp": {
      "path": "icons/mid-century/sleep.webp",
-     "bytes": 32824,
-     "sha256": "1edb23263186c089b35ba8dd677f3ace3788a1571a1673460d85fd367d643a98"
+     "bytes": 24220,
+     "sha256": "c59b68600bdce71e6cfdeb9f6850b49d7ea6756a8852e085daeb4fb8b5e68d2e"
     },
     "sports.webp": {
      "path": "icons/mid-century/sports.webp",
@@ -29796,61 +29796,61 @@
     },
     "store.webp": {
      "path": "icons/mid-century/store.webp",
-     "bytes": 47492,
-     "sha256": "4c9513cc7f33b6ba47a9d516820b566a29e9627b1e5cddb2e0820794856668ec"
+     "bytes": 30334,
+     "sha256": "086a3a2cabad7a14183a382ed78772b78ccc4eba27c5faadfc602239f42068d5"
     },
     "tasks.webp": {
      "path": "icons/mid-century/tasks.webp",
-     "bytes": 44334,
-     "sha256": "7245004c8a1639468435d4fe31576b52c9386965c1d03dcb0b69f3752c1b4aad"
+     "bytes": 34434,
+     "sha256": "8306c862077f0cb4e7467b785a7c10db6d1ee596cf5e6f506c26276435a0bc30"
     },
     "tickets.webp": {
      "path": "icons/mid-century/tickets.webp",
-     "bytes": 32558,
-     "sha256": "8de1434084432eed3a532e103027f3b545ccf6bb4f755e4e5ec36399816a684c"
+     "bytes": 38540,
+     "sha256": "1a437b0610bbb556bb861c839c58d5fa4ef24f417fad832cd31834c997730b29"
     },
     "train.webp": {
      "path": "icons/mid-century/train.webp",
-     "bytes": 35462,
-     "sha256": "bdcacb38e00fc860ac65278db16fb00a5374078db1a18e0835e062074b17285a"
+     "bytes": 41182,
+     "sha256": "b3787a97aed099d2ae7b1d94581dab11304cbddd96284a11943571c67dfb8df6"
     },
     "translate.webp": {
      "path": "icons/mid-century/translate.webp",
-     "bytes": 33960,
-     "sha256": "96382fc19bfc87c491a149c9b1d24d136b039375fc4a95987a928b16d871c100"
+     "bytes": 30872,
+     "sha256": "7e229efca9f29ac3cd4b91585cd5a8eb336aa3bf3d6844415ef8c10a508a33cb"
     },
     "travel.webp": {
      "path": "icons/mid-century/travel.webp",
-     "bytes": 40376,
-     "sha256": "ee1709e299c1dfef208896565039bfb246a50f2dcd25a55274f6f6cc37ec7944"
+     "bytes": 35346,
+     "sha256": "08311cf36213d845c8cfd87ed446bcd9a344b82e564b0600acc72b12d12fbca9"
     },
     "tv.webp": {
      "path": "icons/mid-century/tv.webp",
-     "bytes": 40894,
-     "sha256": "b3f85fcbe04f6d4ba63f601f1c68628608fa840ab3032340a3f8e26924beea92"
+     "bytes": 41764,
+     "sha256": "82673f2e6897c3e94b0017d8cc9758ac53d07c2a8dadc798a6958e33e4e5f35b"
     },
     "video.webp": {
      "path": "icons/mid-century/video.webp",
-     "bytes": 43948,
-     "sha256": "6d5f5c284f90dbc429a8585b72725a904dfeec46ef68efae8c99d29ddd96b02c"
+     "bytes": 39126,
+     "sha256": "9e63648a99634c129a9309c9782c89333316234e7822d47cb2f69e0a9185827f"
     },
     "wallet.webp": {
      "path": "icons/mid-century/wallet.webp",
-     "bytes": 40468,
-     "sha256": "9d788ca11299adca48839fe69d983ab850364805e7f8f2bc2c078bb2e42119e3"
+     "bytes": 39746,
+     "sha256": "a26647564232650b8ce59ef5fbbc772590abeb8da66ceed94c58a16f91f9058e"
     },
     "weather.webp": {
      "path": "icons/mid-century/weather.webp",
-     "bytes": 33908,
-     "sha256": "4f76d2ab19b65963100d20ef0c1a0334ba4417c0e5da0a3bed5aa8fab651820a"
+     "bytes": 37010,
+     "sha256": "31fd6a58f5b2db2f3dc44f0b343354bae53968b5bb6949dcc16b458d3226e265"
     },
     "work.webp": {
      "path": "icons/mid-century/work.webp",
-     "bytes": 43320,
-     "sha256": "a10567ed50211c56c51d9b8b13eebe13f827d7d957c05b9c1000c5405fcad058"
+     "bytes": 25792,
+     "sha256": "f89aed476738a690ea372914c1478dcd16b65cdb177f4ef9fe5d27889813eb52"
     }
    },
-   "bytes": 2181734,
+   "bytes": 2053186,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
