@@ -27,7 +27,7 @@ THINGS = {
     "rotaryphone": ("""
     float3 q = turny(turnx(p, .30), .26);
     ADD(box(q - float3(0, -.46, 0), float3(.72, .34, .46), .24), 72)
-    { float3 c = turnx(q - float3(0, -.22, .40), .50); ADD(cyl(float3(c.x, c.z, c.y), .34, .070, .03), 71) for (int i = 0; i < 8; i++) { float a = .6981 * float(i) + .6; ADD(length(c - float3(.23 * sin(a), .23 * cos(a), .075)) - .052, 14) } ADD(length(c - float3(0, 0, .07)) - .085, 13) }
+    { float3 c = turnx(q - float3(0, -.30, .54), .40); ADD(cyl(float3(c.x, c.z, c.y), .34, .070, .03), 71) for (int i = 0; i < 8; i++) { float a = .6981 * float(i) + .6; ADD(length(c - float3(.23 * sin(a), .23 * cos(a), .075)) - .052, 14) } ADD(length(c - float3(0, 0, .07)) - .085, 13) }
     for (int i = 0; i < 2; i++) { float x = i == 0 ? -.34 : .34; ADD(bar_(q, float3(x, -.14, -.06), float3(x, .16, -.06), .085, .085), 13) }
     ADD(bar_(q, float3(-.60, .32, -.06), float3(.60, .32, -.06), .105, .105), 72) for (int i = 0; i < 2; i++) { float x = i == 0 ? -.72 : .72; ADD(egg(q - float3(x, .24, -.06), float3(.22, .19, .22)), 72) }
 """, ""),
@@ -93,7 +93,7 @@ THINGS = {
 """, ""),
     "crystalball": ("""
     float3 q = turny(turnx(p, .14), .24);
-    ADD(length(q - float3(0, .18, 0)) - .66, 59)
+    ADD(length(q - float3(0, .18, 0)) - .66, 107)
     ADD(cyl(q - float3(0, -.54, 0), .46, .085, .04), 13) ADD(bar_(q, float3(0, -.60, 0), float3(0, -.86, 0), .36, .56), 11)
     ADD(egg(q - float3(-.24, .44, .58), float3(.14, .085, .040)), 71)
     for (int i = 0; i < 3; i++) { float3 c = q - float3(.10 + .16 * float(i), .06 + .17 * float(i % 2) - .06 * float(i), .64); ADD(length(c) - (.050 - .008 * float(i)), 104) }
