@@ -58,7 +58,7 @@ static Look other(int k, float3 p, float3 n) { Look m = enamel(0x808080);
     return m; }
 static Look stuff(float id, float3 p, float3 n) { Look m; int k = int(id + .5);
     float3 r = 2 * n.z * n - float3(0, 0, 1);                                                                                             // where a mirror looks
-    if (k == 10) { m.col = lin(0x083A2E); m.coat = 1; m.coatrough = .02;                                                                  // deep green enamel, one window in it
+    if (k == 10) { m.col = lin(0x4C0513); m.coat = 1; m.coatrough = .02;                                                                  // deep green enamel, one window in it
         m.glow = float3(.62, .68, .72) * smoothstep(.035, -.015, box2(rot(r.xy - float2(-.46, .50), .5), float2(.11, .20), .05)); }
     else if (k == 11) { m.col = lin(0x50290F) * (.97 + .05 * noise(p * 14)); m.coat = .55; m.coatrough = .30; m.rough = .65; }            // smooth tan leather
     else if (k == 12) { m = steel(lin(0x8C919C), .07);                                                                                     // steel: bright sky, dark band, pale floor
