@@ -2924,6 +2924,144 @@
    }
   },
   {
+   "id": "paper-fleet",
+   "name": "Paper Fleet",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Three folded paper boats on a sea of creased paper; by night there is light in their sails and a folded moon above.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "paper",
+    "folded",
+    "boats",
+    "sea",
+    "moon",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#115875",
+    "#29649B",
+    "#D44447",
+    "#E1BA74"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/paper-fleet/preview/thumb.webp",
+     "bytes": 4978,
+     "sha256": "6944e826d5428b60075fd4a3c60a93107c60797d419427ffc42f25420e51c043",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/paper-fleet/preview/tall.webp",
+     "bytes": 19480,
+     "sha256": "cc5a4254efec22bb938001bdcfa15a8ff0ecc59766cee33d3f758380b3836c29",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/paper-fleet/preview/wide.webp",
+     "bytes": 19828,
+     "sha256": "fc3546cf7f79f9fd8bd220187dfd225d88b0c2e9557e26b92e056ac73cfb698e",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/paper-fleet/tall-1.webp",
+      "bytes": 78088,
+      "sha256": "1b08bb3c1ac2fecf98386e2ba13d35c41b102456bd3e3cd92b7034f2d36b0635",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/paper-fleet/wide-1.webp",
+      "bytes": 112420,
+      "sha256": "82d4773239498ef60cf8b93c73ae55d3ee94b5520bc7fa04ea1f7c1c1d548895",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/paper-fleet/front-tall-1.webp",
+      "bytes": 76760,
+      "sha256": "a5a6242f130699dd4cbc31951308753e61cae68e97f0cf66667f80268b634bf1",
+      "w": 1082,
+      "h": 1131
+     },
+     "frontWide": {
+      "path": "wallpapers/paper-fleet/front-wide-1.webp",
+      "bytes": 63036,
+      "sha256": "06402fcb93e555fc596468f99b37810beeb913d57a606fc80a725592f871e831",
+      "w": 2200,
+      "h": 668
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/paper-fleet/tall-3.webp",
+      "bytes": 48488,
+      "sha256": "3b2f9a822d4c64c3c3d584fd3782fafae0e9b520a2ae2a5b566d58124444aaf9",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/paper-fleet/wide-3.webp",
+      "bytes": 65518,
+      "sha256": "be7b1528ae2f051dd1e322b8ebccb641c4a93eaf598c3b97b39ead8cfc472080",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/paper-fleet/front-tall-3.webp",
+      "bytes": 56590,
+      "sha256": "813139ab83e7afc0943363bcbc4526442dd129bb64b1149e1f5cb3abaf6a86c3",
+      "w": 1082,
+      "h": 1131
+     },
+     "frontWide": {
+      "path": "wallpapers/paper-fleet/front-wide-3.webp",
+      "bytes": 52748,
+      "sha256": "d59ff89d20d8ee22f59d9dac1daeb8092342e788c6976fe022671058a9d7e92c",
+      "w": 2200,
+      "h": 668
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/paper-fleet/depth-tall.webp",
+     "bytes": 1074,
+     "sha256": "5c45356f52c69ca740fae888269cb7859446ae232398ce5a7a06b9be11c63bf4",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/paper-fleet/depth-wide.webp",
+     "bytes": 1826,
+     "sha256": "4af669305ee93000af9755e833866ea508b73b9c38aacf61071bfeb17acf01b8",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.233
+    ],
+    "wide": [
+     0.5,
+     0.227
+    ]
+   }
+  },
+  {
    "id": "pastel-street",
    "name": "Pastel Street",
    "kind": "scene",

@@ -881,6 +881,11 @@ They will be there by spring.	Bis zum Frühling sind sie da.
 Shingle Bay	Schindelbucht
 A little town on a bay, with a lighthouse, sails and smoke from the chimneys.	Eine kleine Stadt an der Bucht, mit Leuchtturm, Segeln und Rauch aus den Schornsteinen.
 Everybody here knows when the bakery opens.	Hier weiß jeder, wann die Bäckerei aufmacht.
+Folded Paper	Gefaltetes Papier
+Every app is folded from strong colored paper: straight creases, flat planes and a soft shadow under each edge.	Jede App ist aus kräftigem buntem Papier gefaltet: gerade Knicke, glatte Flächen, ein weicher Schatten unter jeder Kante.
+Paper Fleet	Papierflotte
+Three folded paper boats on a sea of creased paper; by night there is light in their sails and a folded moon above.	Drei gefaltete Papierboote auf einem Meer aus geknicktem Papier; nachts leuchten ihre Segel, darüber steht ein gefalteter Mond.
+The captain says it will not rain.	Der Kapitän sagt, es regnet nicht.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1768,6 +1773,11 @@ They will be there by spring.	Ils arriveront au printemps.
 Shingle Bay	Baie des Bardeaux
 A little town on a bay, with a lighthouse, sails and smoke from the chimneys.	Une petite ville au bord d’une baie, avec un phare, des voiles et la fumée des cheminées.
 Everybody here knows when the bakery opens.	Ici, tout le monde sait à quelle heure ouvre la boulangerie.
+Folded Paper	Papier plié
+Every app is folded from strong colored paper: straight creases, flat planes and a soft shadow under each edge.	Chaque appli est pliée dans un papier de couleur épais : plis droits, faces planes, une ombre douce sous chaque bord.
+Paper Fleet	Flotte de papier
+Three folded paper boats on a sea of creased paper; by night there is light in their sails and a folded moon above.	Trois bateaux en papier plié sur une mer de papier froissé ; la nuit, leurs voiles s’éclairent sous une lune pliée.
+The captain says it will not rain.	Le capitaine dit qu’il ne pleuvra pas.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2662,6 +2672,11 @@ They will be there by spring.	Llegarán para la primavera.
 Shingle Bay	Bahía de las Tejuelas
 A little town on a bay, with a lighthouse, sails and smoke from the chimneys.	Un pueblecito en la bahía, con un faro, velas y humo en las chimeneas.
 Everybody here knows when the bakery opens.	Aquí todos saben a qué hora abre la panadería.
+Folded Paper	Papel plegado
+Every app is folded from strong colored paper: straight creases, flat planes and a soft shadow under each edge.	Cada app está plegada en papel grueso de color: dobleces rectos, caras lisas y una sombra suave bajo cada borde.
+Paper Fleet	Flota de papel
+Three folded paper boats on a sea of creased paper; by night there is light in their sails and a folded moon above.	Tres barcos de papel sobre un mar de papel plegado; de noche hay luz en sus velas y una luna plegada en lo alto.
+The captain says it will not rain.	El capitán dice que no lloverá.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3573,6 +3588,11 @@ They will be there by spring.	春までには着くでしょう。
 Shingle Bay	こけら屋根の入り江
 A little town on a bay, with a lighthouse, sails and smoke from the chimneys.	入り江の小さな町。灯台と帆船、煙突からのぼる煙。
 Everybody here knows when the bakery opens.	パン屋の開く時間は、町のみんなが知っています。
+Folded Paper	折り紙
+Every app is folded from strong colored paper: straight creases, flat planes and a soft shadow under each edge.	どのアプリも、厚手の色紙を折ったもの。まっすぐな折り目、平らな面、ふちの下のやわらかな影。
+Paper Fleet	紙の船団
+Three folded paper boats on a sea of creased paper; by night there is light in their sails and a folded moon above.	折り目の海に浮かぶ三そうの紙の船。夜は帆に明かりがともり、空には折り紙の月。
+The captain says it will not rain.	船長いわく、雨は降らない。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4484,3 +4504,8 @@ They will be there by spring.	봄까지는 도착할 거예요.
 Shingle Bay	너와 지붕 만
 A little town on a bay, with a lighthouse, sails and smoke from the chimneys.	만에 자리한 작은 마을. 등대와 돛단배, 굴뚝에서 피어오르는 연기.
 Everybody here knows when the bakery opens.	빵집 여는 시간은 온 동네가 다 알아요.
+Folded Paper	종이접기
+Every app is folded from strong colored paper: straight creases, flat planes and a soft shadow under each edge.	앱마다 두꺼운 색종이로 접었어요. 곧은 주름, 평평한 면, 가장자리 아래 부드러운 그림자.
+Paper Fleet	종이 함대
+Three folded paper boats on a sea of creased paper; by night there is light in their sails and a folded moon above.	접힌 종이 바다 위의 종이배 세 척. 밤이면 돛에 불이 켜지고 종이로 접은 달이 떠요.
+The captain says it will not rain.	선장님 말씀이, 비는 안 온대요.

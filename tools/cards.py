@@ -361,6 +361,15 @@ def shingles(s, night, dock):
         s.lay(np.clip(tone * (.74 + .40 * deep[..., None]), 0, 1), q); s.lay("#1A0A08", q * (.10 + .10 * np.sin(u * 5.2 + k * 1.7)) * .8); s.lay("#1A0A08", q * soft((.30 - (3 - np.abs(u))) * 4) * .6); s.lay("#FFE3C0", q * soft((.45 - np.abs(low - .5 - s.e)) * 3) * (.42 if not night else .22))
 
 
+def pennants(s, night, dock):
+    """Little triangles of colored paper along the rim, points inward, each creased down the middle: one half in the light, one in the shade."""
+    v = around(s, 24, 4.2); c = ("#E0343A", "#F4C330", "#14988F", "#2C66D6") if not night else ("#B22A34", "#D2A22C", "#107A76", "#2450A8"); band = soft((3.0 - s.e) * 3)
+    u = v % 6 - 3; k = (np.floor(v / 6) % 4).astype(int); tip = 9.4 - np.abs(u) * 2.15; s.lay("#0A1420", soft((tip + 1.8 - s.e) * .6) * .30); q = soft((tip - s.e) * 1.25); tone = np.stack([rgb(x) for x in c])[k]
+    lit = np.where(u < 0, 1.10, .80) + .10 * np.clip(s.e / 9, 0, 1); s.lay(np.clip(tone * lit[..., None], 0, 1), q); s.lay("#FFFFFF", q * soft((.28 - np.abs(u + .1)) * 4) * .38)
+    n = np.random.default_rng(3).normal(0, 1, s.e.shape); n = sum(np.roll(n, (i, j), (0, 1)) for i in (0, 1) for j in (0, 1)) / 2; s.lay("#1A1020", q * np.clip(n * .3, 0, 1) * .10)
+    s.lay("#0A1420", soft((4.0 - s.e) * 1.2) * .26); s.lay("#F6EAD0" if not night else "#B7A98C", band); s.lay("#FFFFFF", soft((.5 - np.abs(s.e - .6)) * 3) * .5); s.lay("#6A5030", soft((.35 - np.abs(s.e - 2.6)) * 3) * .28)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -406,6 +415,7 @@ OF = {
     "felt-garden": ("felt", blanket, 0, 25, 24, "Nunito", "Soft", "Felt Garden", "The hedgehog looks after the pins.", ("#23303F", "#F8EFDC", "#B92C26"), ("#F6EBD2", "#17304A", "#F2C04E")),
     "slow-parade": ("modeling-clay", balls, 0, 25, 24, "Nunito", "Pebble", "Slow Parade", "They will be there by spring.", ("#1E2C48", "#FBF4E2", "#C22F28"), ("#F8EED8", "#14264A", "#F3C650")),
     "shingle-bay": ("little-town", shingles, 0, 25, 24, "Lora", "Soft", "Shingle Bay", "Everybody here knows when the bakery opens.", ("#2A1E18", "#FBF1DC", "#A83A22"), ("#F8EACB", "#1A2238", "#F6BE5A")),
+    "paper-fleet": ("folded-paper", pennants, 0, 25, 24, "Nunito", "Soft", "Paper Fleet", "The captain says it will not rain.", ("#14304A", "#FBF4E2", "#C42A30"), ("#F6EDD8", "#0F2A48", "#F5C750")),
 }
 
 
