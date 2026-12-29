@@ -8,9 +8,9 @@ static float grain(float3 p) { float3 k = cells(p * 46 + .35 * noise(p * 9)); re
 static float oval(float2 p, float2 r) { return (length(p / r) - 1) * min(r.x, r.y); }
 static Look stuff(float id, float3 p, float3 n) { Look m; int k = int(id + .5);
     float3 r = 2 * n.z * n - float3(0, 0, 1);                                                                                             // where a mirror looks
-    if (k == 10) { m.col = lin(0x0C5443); m.coat = 1; m.coatrough = .02;                                                                  // deep green enamel, one window in it
+    if (k == 10) { m.col = lin(0x083A2E); m.coat = 1; m.coatrough = .02;                                                                  // deep green enamel, one window in it
         m.glow = float3(.62, .68, .72) * smoothstep(.035, -.015, box2(rot(r.xy - float2(-.46, .50), .5), float2(.11, .20), .05)); }
-    else if (k == 11) { m.col = lin(0x6B3A17) * (.97 + .05 * noise(p * 14)); m.coat = .55; m.coatrough = .30; m.rough = .65; }            // smooth tan leather
+    else if (k == 11) { m.col = lin(0x50290F) * (.97 + .05 * noise(p * 14)); m.coat = .55; m.coatrough = .30; m.rough = .65; }            // smooth tan leather
     else if (k == 12) { m = steel(lin(0x8C919C), .07);                                                                                     // steel: bright sky, dark band, pale floor
         float sky = smoothstep(.30, .42, r.y) * (1 - .55 * smoothstep(.70, .95, r.y)); float side = smoothstep(.06, .0, abs(r.x + .62) - .08) + .7 * smoothstep(.05, .0, abs(r.x - .70) - .05);
         m.glow = float3(.92, .95, 1.0) * (.52 * sky + .40 * side + .12 * smoothstep(-.35, -.75, r.y)); }
