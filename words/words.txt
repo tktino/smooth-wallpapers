@@ -901,6 +901,11 @@ Things clipped from box, yew and privet, with roses and daisies wherever some co
 After the Shears	Nach dem Schnitt
 A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night.	Ein geschnittener Hase und ein Zaunkönig auf einer alten Hecke, daneben die vergessene Schere. Nachts geht der Mond auf.
 The gardener went in for tea, and the hare kept still.	Der Gärtner ist zum Tee hineingegangen, und der Hase hat stillgehalten.
+Paper Lanterns	Papierlaternen
+Hand-built lanterns of wire and colored paper, each with a flame inside: a telephone, a cat, a steam engine.	Handgebaute Laternen aus Draht und buntem Papier, in jeder eine Flamme: ein Telefon, eine Katze, eine Dampflok.
+Lamplit Landing	Steg im Laternenlicht
+Paper lanterns set down on a wooden landing, and the lake holds their light. At night they are all that shines.	Papierlaternen stehen auf einem Holzsteg, und der See hält ihr Licht. Nachts leuchten nur noch sie.
+An evening by the lake, lit by paper lanterns.	Ein Abend am See im Licht von Papierlaternen.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1808,6 +1813,11 @@ Things clipped from box, yew and privet, with roses and daisies wherever some co
 After the Shears	Après la taille
 A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night.	Un lièvre taillé et un troglodyte sur une vieille haie, et la cisaille oubliée là. La nuit, la lune se lève.
 The gardener went in for tea, and the hare kept still.	Le jardinier est rentré prendre le thé, et le lièvre n’a pas bougé.
+Paper Lanterns	Lanternes de papier
+Hand-built lanterns of wire and colored paper, each with a flame inside: a telephone, a cat, a steam engine.	Des lanternes de fil de fer et de papier coloré, une flamme dans chacune : un téléphone, un chat, une locomotive.
+Lamplit Landing	Le ponton aux lanternes
+Paper lanterns set down on a wooden landing, and the lake holds their light. At night they are all that shines.	Des lanternes de papier posées sur un ponton de bois, et le lac garde leur lumière. La nuit, elles seules brillent.
+An evening by the lake, lit by paper lanterns.	Un soir au bord du lac, à la lueur des lanternes de papier.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2722,6 +2732,11 @@ Things clipped from box, yew and privet, with roses and daisies wherever some co
 After the Shears	Después de la poda
 A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night.	Una liebre recortada y un chochín sobre un seto viejo, y las tijeras olvidadas. De noche sale la luna.
 The gardener went in for tea, and the hare kept still.	El jardinero entró a tomar el té, y la liebre se quedó quieta.
+Paper Lanterns	Farolillos de papel
+Hand-built lanterns of wire and colored paper, each with a flame inside: a telephone, a cat, a steam engine.	Farolillos hechos a mano con alambre y papel de colores, con una llama dentro: un teléfono, un gato, un tren.
+Lamplit Landing	El embarcadero de los farolillos
+Paper lanterns set down on a wooden landing, and the lake holds their light. At night they are all that shines.	Farolillos de papel sobre un embarcadero de madera, y el lago guarda su luz. De noche solo brillan ellos.
+An evening by the lake, lit by paper lanterns.	Un anochecer junto al lago, a la luz de farolillos de papel.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3653,6 +3668,11 @@ Things clipped from box, yew and privet, with roses and daisies wherever some co
 After the Shears	刈り込みのあとで
 A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night.	古い生け垣の上に、刈り込まれた野ウサギとミソサザイ。はさみは置き忘れたまま。夜には月がのぼります。
 The gardener went in for tea, and the hare kept still.	庭師はお茶を飲みに中へ。野ウサギはじっとしていました。
+Paper Lanterns	紙のランタン
+Hand-built lanterns of wire and colored paper, each with a flame inside: a telephone, a cat, a steam engine.	針金と色紙で手作りしたランタン。ひとつひとつに灯がともります。電話、猫、蒸気機関車。
+Lamplit Landing	灯りの桟橋
+Paper lanterns set down on a wooden landing, and the lake holds their light. At night they are all that shines.	木の桟橋に置かれた紙のランタン。湖がその光を映します。夜に光るのは、このランタンだけ。
+An evening by the lake, lit by paper lanterns.	紙のランタンが照らす、湖畔の夕べ。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4584,3 +4604,8 @@ Things clipped from box, yew and privet, with roses and daisies wherever some co
 After the Shears	가지치기가 끝나고
 A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night.	오래된 산울타리 위에 다듬어 만든 산토끼와 굴뚝새, 그리고 두고 간 가위. 밤에는 달이 떠올라요.
 The gardener went in for tea, and the hare kept still.	정원사는 차를 마시러 들어갔고, 산토끼는 가만히 있었어요.
+Paper Lanterns	종이 등불
+Hand-built lanterns of wire and colored paper, each with a flame inside: a telephone, a cat, a steam engine.	철사와 색종이로 손수 만든 등불. 하나하나 안에 불꽃이 켜져 있어요. 전화기, 고양이, 증기 기관차.
+Lamplit Landing	등불 켜진 선착장
+Paper lanterns set down on a wooden landing, and the lake holds their light. At night they are all that shines.	나무 선착장에 내려놓은 종이 등불, 호수가 그 빛을 품어요. 밤에는 등불만이 빛나요.
+An evening by the lake, lit by paper lanterns.	종이 등불이 밝히는 호숫가의 저녁.
