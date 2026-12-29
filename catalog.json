@@ -3762,6 +3762,143 @@
    }
   },
   {
+   "id": "spilled-sweets",
+   "name": "Spilled Sweets",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "sweets",
+    "jelly",
+    "paper",
+    "light",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#305C75",
+    "#386984",
+    "#C04C52",
+    "#E1BA9A"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/spilled-sweets/preview/thumb.webp",
+     "bytes": 5120,
+     "sha256": "d223e05bacdc563f36640fc3813da19a511cf0a4a815c1f1f245fa3bbeded723",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/spilled-sweets/preview/tall.webp",
+     "bytes": 22250,
+     "sha256": "e0f0751ff208797563053f7d7dcfe3ec1272dd86b5c41ad170921596e4cfc6ae",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/spilled-sweets/preview/wide.webp",
+     "bytes": 18052,
+     "sha256": "d6a23a531db6e88208c8c41875d846e1fc369e8f49d3c00de77f532ed1a05a3a",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/spilled-sweets/tall-1.webp",
+      "bytes": 90506,
+      "sha256": "d81902345c7b1ced2f09f6fb7be2238816d832b6d33ee55e3e63fb42c7e9038b",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/spilled-sweets/wide-1.webp",
+      "bytes": 99656,
+      "sha256": "d687b0f89b94581a36583d4eaebf8567f3f86042bc2338abcd72a7028892246b",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/spilled-sweets/front-tall-1.webp",
+      "bytes": 110896,
+      "sha256": "5cf31020b045f90dcd8bb5c0cb2f2d40d58c17d4f6fc4f8da979c01a47e598e2",
+      "w": 1082,
+      "h": 1190
+     },
+     "frontWide": {
+      "path": "wallpapers/spilled-sweets/front-wide-1.webp",
+      "bytes": 105574,
+      "sha256": "060f17fe8d03c8d5bdff0121017cdffdedd768a1fa40173f54d865b92ab14f94",
+      "w": 2200,
+      "h": 680
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/spilled-sweets/tall-3.webp",
+      "bytes": 70158,
+      "sha256": "1e880a1c05bd2a5e64d44738b3314dd31abbf8cf909341ef2685b70273eb4a1a",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/spilled-sweets/wide-3.webp",
+      "bytes": 78060,
+      "sha256": "6ca778d3611bf56c3abf8cdf1ea854aed0ea5520296c04681d3d76e20c17a78f",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/spilled-sweets/front-tall-3.webp",
+      "bytes": 101310,
+      "sha256": "3072a9e420b37e327ad8653def783b4d3fa1b7254b086683edd78400da5094c3",
+      "w": 1082,
+      "h": 1190
+     },
+     "frontWide": {
+      "path": "wallpapers/spilled-sweets/front-wide-3.webp",
+      "bytes": 96184,
+      "sha256": "86e3c175cd567a9498fd77c792e3bb57f587b7293bbf836422f4fdc4ef9145ef",
+      "w": 2200,
+      "h": 680
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/spilled-sweets/depth-tall.webp",
+     "bytes": 1504,
+     "sha256": "2e36496336d7e0ac3d1c28d852a36555cd4ece0aaf7b2ca8010b7d3c0c3f92a0",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/spilled-sweets/depth-wide.webp",
+     "bytes": 1652,
+     "sha256": "454294aa8cf41f9fd2edbae6dd1d7a3084dcf8391acceb937918a5a8a7fc52fd",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.258
+    ],
+    "wide": [
+     0.5,
+     0.236
+    ]
+   }
+  },
+  {
    "id": "uncharted-island",
    "name": "Uncharted Island",
    "kind": "scene",

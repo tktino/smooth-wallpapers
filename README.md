@@ -302,7 +302,7 @@ One place, one craft, and the light it was made for.
 | <img src="wallpapers/behind-the-dial/preview/tall.webp" width="200" alt="Behind the Dial"> | <img src="wallpapers/blocks-and-thread/preview/tall.webp" width="200" alt="Blocks and Thread"> | <img src="wallpapers/blue-cup/preview/tall.webp" width="200" alt="Blue Cup"> | <img src="wallpapers/curled-garden/preview/tall.webp" width="200" alt="Curled Garden"> |
 | The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow. | Painted wooden blocks stand like a small town, with one thread laid and sewn around them. | A white cup from near with three strokes of blue, in the shade of a blue room. | A garden of rolled paper on dark plum card, with a round flower below the clock. |
 
-[See all 26](gallery/made-by-hand.md)
+[See all 27](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Sixty-seven sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Sixty-eight sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -626,6 +626,10 @@ Sixty-seven sets, 61 icons in each. Every app is a thing of its own, not a sign 
 **Inlaid Wood**: every app is a small wooden thing, sawn, fitted and polished from many kinds of wood.
 
 <img src="docs/icons/inlaid-wood.webp" width="760" alt="61 icons inlaid from light and dark woods">
+
+**Poured Sweets**: every app is a sweet of jelly, licorice, chocolate or sugar, and the light shines right through.
+
+<img src="docs/icons/poured-sweets.webp" width="760" alt="61 icons as sweets of jelly, licorice and chocolate">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

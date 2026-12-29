@@ -312,6 +312,15 @@ def banding(s, night, dock):
     s.lay("#FFF3D6", soft((.3 - np.abs(s.e - .35)) * 3) * np.clip(s.up + .4, 0, 1) * .55)
 
 
+def cane(s, night, dock):
+    """A stick of candy cane laid round the card: white sugar with wide and thin red stripes that wind round it, and a wet light along its back."""
+    v = around(s, 24, 6.0); q = (s.e - 3.4) / 3.0; bend = np.arcsin(np.clip(q, -1, 1)) * 2.6; u = (v + bend) % 12; m = soft((3.0 - np.abs(s.e - 3.4)) * 3)
+    s.lay("#0A1420", soft((7.6 - s.e) * 1.1) * .32); s.lay("#FFF9F2" if not night else "#D9CEC8", m)
+    for at, wide in ((3.2, 2.1), (8.0, .5), (9.8, .5)): s.lay("#D81E34" if not night else "#A81A2C", soft((wide - np.abs(u - at)) * 2.6) * m)
+    s.lay("#4A0A18", m * np.clip(np.abs(q), 0, 1) ** 3 * .42); s.lay("#4A0A18", m * np.clip(-(s.up + s.left) / 1.4 * -q, 0, 1) * .18)
+    s.lay("#FFFFFF", soft((.42 - np.abs(s.e - 2.5)) * 2.6) * (.45 + .45 * np.clip((s.up + s.left) / 1.4, 0, 1)) * (.9 if not night else .6))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -352,6 +361,7 @@ OF = {
     "plant-press": ("pressed-flowers", vine, 0, 25, 24, "Lora", "Leaf", "Plant Press", "Last summer, kept between two pages.", ("#2B3A26", "#F7F0DC", "#A83222"), ("#F0E9D3", "#1A2A21", "#EDB95A")),
     "behind-the-dial": ("cogs-and-springs", ring, 0, 25, 24, "Lora", "Circle", "Behind the Dial", "It has never been late. You have.", ("#33261A", "#F6EFE0", "#9E2A22"), ("#F1E6CF", "#211C17", "#E9B95A")),
     "inlaid-sky": ("inlaid-wood", banding, 0, 25, 24, "Nunito", "Soft", "Inlaid Sky", "Somebody cut out the sun with a very small saw.", ("#2E1C10", "#F7ECD6", "#8E3A1C"), ("#F4E6CA", "#291B13", "#F2B865")),
+    "spilled-sweets": ("poured-sweets", cane, 0, 25, 24, "Nunito", "Pebble", "Spilled Sweets", "Nobody saw anything. Least of all the bear.", ("#1D3345", "#FFF7F0", "#BE2238"), ("#FFEFE6", "#182938", "#FF9CA6")),
 }
 
 

@@ -858,6 +858,11 @@ Every app is a small wooden thing, sawn, fitted and polished from many kinds of 
 Inlaid Sky	Himmel aus Holz
 Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.	Tags die Sonne, nachts der Mond über stillen Hügeln, gelegt aus Ahorn, Eiche, Olive und Maser.
 Somebody cut out the sun with a very small saw.	Jemand hat die Sonne mit einer sehr kleinen Säge ausgeschnitten.
+Poured Sweets	Gegossene Süßigkeiten
+Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shines right through.	Jede App ist etwas Süßes aus Gelee, Lakritz, Schokolade oder Zucker, und das Licht scheint hindurch.
+Spilled Sweets	Verschüttete Süßigkeiten
+A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.	Ein paar große Süßigkeiten auf blauem Zuckerpapier; das Licht fällt farbig durch das Gelee.
+Nobody saw anything. Least of all the bear.	Niemand hat etwas gesehen. Der Bär schon gar nicht.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1722,6 +1727,11 @@ Every app is a small wooden thing, sawn, fitted and polished from many kinds of 
 Inlaid Sky	Ciel en marqueterie
 Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.	Le soleil le jour, la lune la nuit, sur des collines calmes en érable, chêne, olivier et loupe.
 Somebody cut out the sun with a very small saw.	Quelqu’un a découpé le soleil avec une toute petite scie.
+Poured Sweets	Bonbons coulés
+Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shines right through.	Chaque appli est une friandise en gelée, réglisse, chocolat ou sucre, et la lumière passe à travers.
+Spilled Sweets	Bonbons renversés
+A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.	Quelques grosses friandises sur du papier à sucre bleu ; la lumière traverse la gelée et colore le papier.
+Nobody saw anything. Least of all the bear.	Personne n’a rien vu. L’ours encore moins.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2593,6 +2603,11 @@ Every app is a small wooden thing, sawn, fitted and polished from many kinds of 
 Inlaid Sky	Cielo de taracea
 Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.	Sol de día y luna de noche sobre colinas tranquilas, en arce, roble, olivo y raíz.
 Somebody cut out the sun with a very small saw.	Alguien recortó el sol con una sierra muy pequeña.
+Poured Sweets	Dulces de molde
+Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shines right through.	Cada app es un dulce de gelatina, regaliz, chocolate o azúcar, y la luz lo atraviesa.
+Spilled Sweets	Dulces derramados
+A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.	Unos dulces grandes sobre papel de azúcar azul; la luz atraviesa la gelatina y tiñe el papel.
+Nobody saw anything. Least of all the bear.	Nadie ha visto nada. Y el oso, menos.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3481,6 +3496,11 @@ Every app is a small wooden thing, sawn, fitted and polished from many kinds of 
 Inlaid Sky	木象嵌の空
 Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.	昼は太陽、夜は月。静かな丘を楓、オーク、オリーブ、瘤杢ではめ込みました。
 Somebody cut out the sun with a very small saw.	だれかが、とても小さなのこぎりで太陽を切り抜きました。
+Poured Sweets	型流しのお菓子
+Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shines right through.	どのアプリもゼリー、リコリス、チョコ、砂糖のお菓子。光が透けて見えます。
+Spilled Sweets	こぼれたお菓子
+A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.	青い砂糖紙の上に大きなお菓子がいくつか。光がゼリーを通り、紙に色を落とします。
+Nobody saw anything. Least of all the bear.	だれも何も見ていません。くまは、なおさら。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4369,3 +4389,8 @@ Every app is a small wooden thing, sawn, fitted and polished from many kinds of 
 Inlaid Sky	나무 상감 하늘
 Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.	낮에는 해, 밤에는 달. 고요한 언덕을 단풍나무, 참나무, 올리브나무와 옹이 무늬로 맞췄어요.
 Somebody cut out the sun with a very small saw.	누군가 아주 작은 톱으로 해를 오려 냈어요.
+Poured Sweets	틀에 부은 사탕
+Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shines right through.	앱마다 젤리, 감초, 초콜릿, 설탕으로 만든 과자. 빛이 그대로 비쳐요.
+Spilled Sweets	쏟아진 사탕
+A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color.	푸른 설탕 종이 위의 커다란 사탕 몇 개. 빛이 젤리를 지나 종이에 색을 드리워요.
+Nobody saw anything. Least of all the bear.	아무도 아무것도 못 봤어요. 곰은 더더욱요.

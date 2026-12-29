@@ -2208,6 +2208,42 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "poured-sweets",
+   "name": "Poured Sweets",
+   "about": "Every app is a sweet of jelly, licorice, chocolate or sugar, and the light shines right through.",
+   "tags": [
+    "sweets",
+    "jelly",
+    "candy",
+    "licorice",
+    "chocolate"
+   ],
+   "colors": [
+    "#E8283C",
+    "#2FA8E0",
+    "#F7B52C",
+    "#35B56A",
+    "#3A2620"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

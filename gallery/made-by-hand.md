@@ -27,14 +27,14 @@ One place, one craft, and the light it was made for.
 | <img src="../wallpapers/pebble-fish/preview/tall.webp" width="200" alt="Pebble Fish"> | <img src="../wallpapers/plant-press/preview/tall.webp" width="200" alt="Plant Press"> | <img src="../wallpapers/quiet-firs/preview/tall.webp" width="200" alt="Quiet Firs"> | <img src="../wallpapers/reed-lake/preview/tall.webp" width="200" alt="Reed Lake"> |
 | One large fish of river pebbles, laid between still, plain stones. | A large fern, a daisy and a cosmos, pressed flat on deep green card and held by strips of paper. | Firs under the first snow, a calm white slope, and one lit window far away. | An evening by the water, printed from wooden blocks. |
 
-| **Rooftop Leap** | **Satin Dusk** | **Uncharted Island** | **Scrap Light** |
+| **Rooftop Leap** | **Satin Dusk** | **Spilled Sweets** | **Uncharted Island** |
 | :---: | :---: | :---: | :---: |
-| <img src="../wallpapers/rooftop-leap/preview/tall.webp" width="200" alt="Rooftop Leap"> | <img src="../wallpapers/satin-dusk/preview/tall.webp" width="200" alt="Satin Dusk"> | <img src="../wallpapers/uncharted-island/preview/tall.webp" width="200" alt="Uncharted Island"> | <img src="../wallpapers/scrap-light/preview/tall.webp" width="200" alt="Scrap Light"> |
-| A cat leaps from roof to roof at dusk, in thick ink and printed dots. | Sheets of satin paper before a low sun, each with a soft shadow of its own color. | An engraved sea chart of an island that is on no other map, a small ship, and much empty water. | A Korean wrapping cloth, sewn from what was left over, with the sun behind it. |
+| <img src="../wallpapers/rooftop-leap/preview/tall.webp" width="200" alt="Rooftop Leap"> | <img src="../wallpapers/satin-dusk/preview/tall.webp" width="200" alt="Satin Dusk"> | <img src="../wallpapers/spilled-sweets/preview/tall.webp" width="200" alt="Spilled Sweets"> | <img src="../wallpapers/uncharted-island/preview/tall.webp" width="200" alt="Uncharted Island"> |
+| A cat leaps from roof to roof at dusk, in thick ink and printed dots. | Sheets of satin paper before a low sun, each with a soft shadow of its own color. | A few large sweets on blue sugar paper; the light goes through the jelly and lies on the paper in its color. | An engraved sea chart of an island that is on no other map, a small ship, and much empty water. |
 
-| **White Thread** | **Tile Street** |   |   |
+| **Scrap Light** | **White Thread** | **Tile Street** |   |
 | :---: | :---: | :---: | :---: |
-| <img src="../wallpapers/white-thread/preview/tall.webp" width="200" alt="White Thread"> | <img src="../wallpapers/tile-street/preview/tall.webp" width="200" alt="Tile Street"> |  |  |
-| Farmers of Tsugaru sewed their summer clothes warm for the snow, one odd count at a time. | A house front in Lisbon, glazed against rain and sun, and washed by both. |   |   |
+| <img src="../wallpapers/scrap-light/preview/tall.webp" width="200" alt="Scrap Light"> | <img src="../wallpapers/white-thread/preview/tall.webp" width="200" alt="White Thread"> | <img src="../wallpapers/tile-street/preview/tall.webp" width="200" alt="Tile Street"> |  |
+| A Korean wrapping cloth, sewn from what was left over, with the sun behind it. | Farmers of Tsugaru sewed their summer clothes warm for the snow, one odd count at a time. | A house front in Lisbon, glazed against rain and sun, and washed by both. |   |
 
 [Back to all categories](../README.md)
