@@ -179,8 +179,8 @@ REAL = {
     # A stethoscope: steel, and a dark green tube laid in a loop
     "Health": ("""
     float3 q = p - float3(-.20, .10, 0); float3 a = float3(abs(q.x), q.y, q.z);
-    { float2 e = float2(.30, .80), k = float2(.40, .40), v = float2(.055, .02); float d = smin(seg2(a.xy, e, k), seg2(a.xy, k, v), .10); ADD(wire(d, q.z, .036), 11) ADD(egg(float3(rot(a.xy - float2(.285, .845), .35), q.z), float3(.058, .085, .058)), 12) }
-    { float d = min(seg2(a.xy, float2(.075, .07), float2(0, -.12)), seg2(q.xy, float2(0, -.10), float2(0, -.32))); d = smin(d, arc2(q.xy, float2(.42, -.34), .42, -1.5708, 1.5708), .03); d = smin(d, seg2(q.xy, float2(.84, -.34), float2(.84, .10)), .03); ADD(wire(d, q.z, .060), 10) }
+    { float d = min(arc2(a.xy, float2(-.02, .47), .40, .05, .84), seg2(a.xy, float2(.265, .186), float2(.055, .02))); ADD(wire(d, q.z, .036), 11) ADD(egg(float3(rot(a.xy - float2(.215, .815), -.75), q.z), float3(.085, .058, .058)), 12) }
+    { float d = min(seg2(a.xy, float2(.075, .07), float2(0, -.12)), seg2(q.xy, float2(0, -.10), float2(0, -.32))); d = min(d, arc2(q.xy, float2(.42, -.32), .42, -1.5708, 1.5708)); d = min(d, seg2(q.xy, float2(.84, -.32), float2(.84, .10))); ADD(wire(d, q.z, .060), 10) }
     { float3 c = q - float3(.84, .38, .03); ADD(rod(q, float3(.84, .06, 0), float3(.84, .24, .02), .044), 11) ADD(disc(c, .270, .060, .025), 11) ADD(disc(c - float3(0, 0, .055), .225, .030, .010), 13) ADD(wire(length(c.xy) - .235, c.z - .070, .030), 12) ADD(disc(c + float3(0, 0, .09), .15, .06, .03), 11) }
 """, """
     float3 c = p - float3(.64, .48, .03);
