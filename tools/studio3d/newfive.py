@@ -12,6 +12,7 @@ static Look five_(int k, float3 p, float3 n) { Look m = shiny(0x808080);
     else if (k == 102) { m = dull(p * 3, 0x6E3B1C); m.col *= .70 + .60 * grain_(p * 34); m.coat = .35; m.coatrough = .25; }   // leather
     else if (k == 103) { m = shiny(0xE8899A, .14); }              // glazed pink
     else if (k == 116) m = dull(p, 0x2A2C30);
+    else if (k == 117) { m = dull(p * 3, 0x868C96); m.col *= .92 + .10 * grain_(p * 30); }
     else if (k == 104) m = shiny(0xE8A80E, .03);                  // yellow ball
     else if (k == 105) m = shiny(0x1746A8, .03);                  // blue ball
     else if (k == 106) m = shiny(0xA8120C, .03);                  // red ball
