@@ -496,6 +496,16 @@ def plait(s, night, dock):
             s.lay(np.clip(c * lit[..., None], 0, 1), on); s.lay("#FFF1CF", on * soft((.24 - np.abs(q + .42)) * 4) * soft((2.2 - np.abs(p)) * 2) * .42 * k)
 
 
+def board(s, night, dock):
+    """The cut edge of a cardboard box: brown paper, the wavy core, brown paper, and a rim of poster paint inside that did not quite reach the edge."""
+    v = around(s, 6, 3.0); k = 1 if not night else .74; inside = soft(s.e * 3); w = 5.0; t = 2 * np.pi * v / 24
+    s.lay("#0C1018", np.exp(-(np.maximum(s.e - 6.7, 0) / 1.1) ** 1.4) * inside * .36)
+    reach = 6.6 + .24 * np.sin(4 * t) + .20 * np.sin(7 * t + 1) + .16 * np.sin(11 * t + 2.2); s.lay(np.clip(rgb("#D93A2B") * k * (1.0 + .07 * np.sin(9 * t + s.e * 2.2))[..., None], 0, 1), inside * soft((reach - s.e) * 3))
+    s.lay("#C99A5E" if not night else "#8F6C40", inside * soft((w + .5 - s.e) * 3)); s.lay("#4A2A12", inside * soft((s.e - .75) * 4) * soft((w - .75 - s.e) * 4))
+    wave = w / 2 + (w / 2 - 1.05) * np.sin(2 * np.pi * v / 6); slope = np.hypot(1, (w / 2 - 1.05) * 2 * np.pi / 6 * np.cos(2 * np.pi * v / 6)); on = inside * soft((.50 - np.abs(s.e - wave) / slope) * 4) * soft((w - .3 - s.e) * 4)
+    s.lay(np.clip(rgb("#E3BC84") * k * (1 - .10 * (s.up + s.left))[..., None], 0, 1), on); s.lay("#FFEBC6", inside * (soft((.22 - np.abs(s.e - .42)) * 5) + soft((.18 - np.abs(s.e - w + .1)) * 5)) * .55 * k)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -551,6 +561,7 @@ OF = {
     "eiderdown-hills": ("patchwork", binding, 0, 24, 24, "Nunito", "Soft", "Eiderdown Hills", "A countryside sewn from scraps, soft as a quilt.", ("#26304E", "#FDF4DF", "#B5302B"), ("#F6EDD8", "#18233F", "#F2BE55")),
     "the-way-over": ("clay-and-paper", snips, 0, 24, 24, "Lora", "Pebble", "The Way Over", "A few sheets of warm paper, one brush, no hurry.", ("#33251D", "#F6EBD3", "#A6401F"), ("#F3E8D2", "#2A2023", "#E9A05F")),
     "hive-hour": ("woven-willow", plait, 0, 24, 24, "Nunito", "Circle", "Hive Hour", "An orchard, a basket of apples, and the bees on their way home.", ("#33221A", "#FBF1D9", "#1F569E"), ("#F6ECD4", "#17251F", "#EDB24A")),
+    "drawbridge-down": ("cardboard", board, 0, 24, 24, "Nunito", "Soft", "Drawbridge Down", "The best toy of the year came in the box around it.", ("#2E2018", "#FBF0DA", "#B52A1E"), ("#F8EDD6", "#1A2138", "#F2C04A")),
     "office-blue": ("office-blue", glints, 6, 16, 20, "Inter", "Soft", "Office Blue", "The meeting is over. The sea is still there.", ("#16294F", "#F1F5FA", "#1F4F9C"), ("#EAF1FC", "#13224A", "#FFD98A")),
 }
 

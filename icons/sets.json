@@ -2860,6 +2860,46 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "cardboard",
+   "name": "Cardboard",
+   "about": "Built from old boxes and poster paint, wavy where it is cut: an arcade machine, a dog on wheels, a cuckoo clock.",
+   "tags": [
+    "cardboard",
+    "boxes",
+    "poster paint",
+    "corrugated",
+    "toys",
+    "colorful",
+    "handmade"
+   ],
+   "colors": [
+    "#C99A5E",
+    "#5A3416",
+    "#D93A2B",
+    "#F2C21C",
+    "#2560C4",
+    "#1D9A8C",
+    "#6E3FB8"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

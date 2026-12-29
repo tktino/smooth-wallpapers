@@ -492,6 +492,148 @@
    }
   },
   {
+   "id": "drawbridge-down",
+   "name": "Drawbridge Down",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A castle built from old boxes, and a dragon looking over its wall. At night a flashlight shines out of every window.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "cardboard",
+    "castle",
+    "dragon",
+    "toys",
+    "children",
+    "handmade",
+    "play",
+    "flashlight",
+    "cozy",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#2C5263",
+    "#417089",
+    "#885B3A",
+    "#E0BF8D"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/drawbridge-down/preview/thumb.webp",
+     "bytes": 7542,
+     "sha256": "d19f43f3cd7826759566098993a4e5bd880b3dadfd20106a958d6e8fd0d2b83a",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/drawbridge-down/preview/tall.webp",
+     "bytes": 35252,
+     "sha256": "b0fe8a2badc3a897905e79ffad3c9b92a1fd908de5bd8bd07be4478eb5a42d3d",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/drawbridge-down/preview/wide.webp",
+     "bytes": 27676,
+     "sha256": "6028193b363742f6d7a4d2157d0d2d47922369614f48a2f50a58b4b99f869369",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/drawbridge-down/tall-1.webp",
+      "bytes": 176874,
+      "sha256": "cc8ab2df6e0a1c4a0f9ffdd576a4c8d63227e34627d0fca14021e0e52ce1f262",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/drawbridge-down/wide-1.webp",
+      "bytes": 209998,
+      "sha256": "4daeacc8c137df3ba8bcf02395c92e142645a0acb598c208654c572dc1b2593d",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/drawbridge-down/front-tall-1.webp",
+      "bytes": 89774,
+      "sha256": "a19de172fdbb6a5a3e4bd28657682fbeffce5dfcf9307dde2e5e18bd701be7e6",
+      "w": 1082,
+      "h": 1100
+     },
+     "frontWide": {
+      "path": "wallpapers/drawbridge-down/front-wide-1.webp",
+      "bytes": 110428,
+      "sha256": "23df32523dc79a24254dafbd15c3196fff7c044668caedd274296bca327f68c5",
+      "w": 2200,
+      "h": 657
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/drawbridge-down/tall-3.webp",
+      "bytes": 122578,
+      "sha256": "364c0b9e6436cfdf65be8d8abce2fada12c12bd90d5a963969c9d2481c3dbe67",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/drawbridge-down/wide-3.webp",
+      "bytes": 134108,
+      "sha256": "4591d0212c92dff2fc20518b7bf1fc00bd87c6b091868c12dab6eaa7e5f5fd3e",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/drawbridge-down/front-tall-3.webp",
+      "bytes": 71170,
+      "sha256": "e782bc726613ca17a48c9a4cca529a707f3864f2a4de549f26363f9b39944625",
+      "w": 1082,
+      "h": 1100
+     },
+     "frontWide": {
+      "path": "wallpapers/drawbridge-down/front-wide-3.webp",
+      "bytes": 77690,
+      "sha256": "334a3ca757ec42da58684b1079167e369752c172bef9e3f026521a4d2df17663",
+      "w": 2200,
+      "h": 657
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/drawbridge-down/depth-tall.webp",
+     "bytes": 1704,
+     "sha256": "fd9bba4a2deb966d173dfab475ac1b162c5a9db6fb53b2c7721039d12b58faba",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/drawbridge-down/depth-wide.webp",
+     "bytes": 2938,
+     "sha256": "10ccb7270de2261d008796883f9d65d5a01e7716863c583f07b1e3d1f04c3a86",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2197
+    ],
+    "wide": [
+     0.5,
+     0.2191
+    ]
+   }
+  },
+  {
    "id": "eiderdown-hills",
    "name": "Eiderdown Hills",
    "kind": "scene",
