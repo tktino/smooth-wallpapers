@@ -114,41 +114,36 @@ def blur(v, r):
     return v
 
 
-def spark(col, X, Y, x, y, r=5.):
-    """A small sharp star of light."""
-    dx, dy = np.abs(X - x), np.abs(Y - y); s = np.clip(1 - (dx / r) ** .55 - (dy / r) ** .55, 0, 1) ** .8 + np.exp(-(dx * dx + dy * dy) / (r * .20) ** 2) + .22 * np.exp(-(dx * dx + dy * dy) / (r * .55) ** 2); col += (255 - col) * np.clip(s, 0, 1)[..., None]
-
-
-# ---------------------------------------------------------------- the things; each returns its stones and where the sparks are
+# ---------------------------------------------------------------- the things; each returns its stones, from the back to the front
 S_ = Stone
 def phone():                                                      # a receiver: an aquamarine grip between two emeralds
     P = arc(28, 26, 58, 168, 279, 8); a, b = P[0], P[-1]
-    return [S_(band(P, (6, 8.5, 10.5, 11, 11, 10.5, 8.5, 6)), "aqua"), S_(turn(bx(-13, -15, 20, 15, 7), 8, (0, 0)) + (-24, 34), "emerald"), S_(turn(bx(-15, -13, 15, 20, 7), -8, (0, 0)) + (34, -24), "emerald")], [(-31, 42, 5.5), (-20, -14, 4)]
+    return [S_(band(P, (6, 8.5, 10.5, 11, 11, 10.5, 8.5, 6)), "aqua"), S_(turn(bx(-13, -15, 20, 15, 7), 8, (0, 0)) + (-24, 34), "emerald"), S_(turn(bx(-15, -13, 15, 20, 7), -8, (0, 0)) + (34, -24), "emerald")]
 def messages():                                                   # a sapphire bubble with three rock crystals in it
-    return [S_(cut([(-47, 36), (47, 36), (47, -24), (-6, -24), (-31, -46), (-28, -24), (-47, -24)], (11, 11, 11, 3, 3, 3, 11)), "sapphire")] + [S_(ng(x, 6, 8.6), "crystal") for x in (-24, 0, 24)], [(-34, 27, 5.5)]
+    return [S_(cut([(-47, 36), (47, 36), (47, -24), (-6, -24), (-31, -46), (-28, -24), (-47, -24)], (11, 11, 11, 3, 3, 3, 11)), "sapphire")] + [S_(ng(x, 6, 8.6), "crystal") for x in (-24, 0, 24)]
 def camera():                                                     # smoky quartz, an aquamarine as its lens, a small ruby
-    return [S_(cut([(-48, 22), (-24, 22), (-16, 35), (16, 35), (24, 22), (48, 22), (48, -34), (-48, -34)], (8, 3, 5, 5, 3, 8, 8, 8)), "smoky"), S_(ng(0, -5, 25, 10), "aqua"), S_(ng(35, 10, 6.4), "ruby")], [(-9, 6, 6), (-39, 13, 3.8)]
+    return [S_(cut([(-48, 22), (-24, 22), (-16, 35), (16, 35), (24, 22), (48, 22), (48, -34), (-48, -34)], (8, 3, 5, 5, 3, 8, 8, 8)), "smoky"), S_(ng(0, -5, 25, 10), "aqua"), S_(ng(35, 10, 6.4), "ruby")]
 def maps():                                                       # a ruby pin with a rock crystal, on an emerald
-    t = arc(0, 18, 31, 212, -32, 8); return [S_(cut([(-44, -34), (-28, -20), (28, -20), (44, -34), (26, -47), (-26, -47)], 4), "emerald"), S_(np.vstack([t, [(3.5, -34), (-3.5, -34)]]), "ruby"), S_(ng(0, 19, 11.5), "crystal")], [(-16, 35, 5.5)]
+    t = arc(0, 18, 31, 212, -32, 8); return [S_(cut([(-44, -34), (-28, -20), (28, -20), (44, -34), (26, -47), (-26, -47)], 4), "emerald"), S_(np.vstack([t, [(3.5, -34), (-3.5, -34)]]), "ruby"), S_(ng(0, 19, 11.5), "crystal")]
 def clock():                                                      # a citrine ring round a rock crystal, two sapphire hands
-    return [S_(ng(0, 0, 49, 12), "citrine"), S_(ng(0, 0, 34, 12), "crystal"), S_(cut([(-4.6, -5), (4.2, -5), (4.2, -3.6), (22, -14), (26, -7), (4.2, 5.5), (4.2, 26), (-4.6, 26)], 1.6), "sapphire", lean=(.8, .4))], [(-28, 31, 6), (17, -28, 3.5)]
+    return [S_(ng(0, 0, 49, 12), "citrine"), S_(ng(0, 0, 34, 12), "crystal"), S_(cut([(-4.6, -5), (4.2, -5), (4.2, -3.6), (22, -14), (26, -7), (4.2, 5.5), (4.2, 26), (-4.6, 26)], 1.6), "sapphire", lean=(.8, .4))]
 def music():                                                      # two rubies on a sapphire beam
-    return [S_(cut([(-27, 38), (43, 48), (43, -18), (33, -18), (33, 27), (-17, 20), (-17, -30), (-27, -30)], (4, 4, 2, 2, 3, 3, 2, 2)), "sapphire"), S_(turn(ng(-30, -31, 17.5, 8, ry=14.5), 14, (-30, -31)), "ruby"), S_(turn(ng(29, -20, 17.5, 8, ry=14.5), 14, (29, -20)), "ruby")], [(-36, -24, 4.5), (-17, 34, 4)]
-def weather():                                                    # a citrine sun behind an aquamarine cloud
-    t = np.arange(16) * math.pi / 8; r = np.where(np.arange(16) % 2, 24, 35); sun = np.c_[13 + r * np.cos(t), 16 + r * np.sin(t)]
-    return [S_(sun, "citrine"), S_(cut([(-48, -22), (-46, -8), (-31, 1), (-26, 14), (-8, 20), (9, 13), (15, 1), (30, 0), (41, -9), (42, -24), (32, -36), (-36, -36)], 3), "aqua")], [(-15, 11, 5), (4, 34, 4)]
+    return [S_(cut([(-27, 38), (43, 48), (43, -18), (33, -18), (33, 27), (-17, 20), (-17, -30), (-27, -30)], (4, 4, 2, 2, 3, 3, 2, 2)), "sapphire"), S_(turn(ng(-30, -31, 17.5, 8, ry=14.5), 14, (-30, -31)), "ruby"), S_(turn(ng(29, -20, 17.5, 8, ry=14.5), 14, (29, -20)), "ruby")]
+def weather():                                                    # a citrine sun, a disk with twelve slim rays, behind an aquamarine cloud
+    sun = [(18 + r * math.cos(c) - w * math.sin(c), 22 + r * math.sin(c) + w * math.cos(c)) for i in range(12) if i != 9 for c in [math.radians(30 * i + 15)] for r, w in ((19, -2.7), (32, -1.5), (32, 1.5), (19, 2.7))]
+    return [S_(sun, "citrine", step=(.16, .20)), S_(ng(18, 22, 15, 10), "citrine"), S_(cut([(-48, -22), (-46, -8), (-31, 1), (-26, 14), (-8, 20), (9, 13), (15, 1), (30, 0), (41, -9), (42, -24), (32, -36), (-36, -36)], 3), "aqua")]
 def settings():                                                   # an amethyst gear with a citrine heart
     P = []
     for i in range(8): P += [(r * math.cos(q), r * math.sin(q)) for r, o in ((36, -17), (49, -11), (49, 11), (36, 17)) for q in [math.radians(45 * i + 22.5 + o)]]
-    return [S_(P, "amethyst", step=(.17, .22)), S_(ng(0, 0, 17), "citrine")], [(-21, 25, 5.5), (-7, 7, 3.5)]
+    return [S_(P, "amethyst", step=(.17, .22)), S_(ng(0, 0, 17), "citrine")]
 def home():                                                       # a ruby roof over a citrine house, a smoky door
-    return [S_(bx(19, 14, 31, 42, 2.5), "smoky"), S_(cut([(-36, -45), (36, -45), (36, 4), (0, 33), (-36, 4)], (5, 5, 1, 1, 1)), "citrine"), S_(cut([(-50, 4), (0, 47), (50, 4), (42, -5), (0, 27), (-42, -5)], (3, 7, 3, 3, 3, 3)), "ruby"), S_(cut([(-11, -46), (11, -46), (11, -10), (0, -4), (-11, -10)], (1, 1, 3, 3, 3)), "smoky")], [(-15, 30, 5), (-27, -14, 4)]
+    return [S_(bx(19, 14, 31, 42, 2.5), "smoky"), S_(cut([(-36, -45), (36, -45), (36, 4), (0, 33), (-36, 4)], (5, 5, 1, 1, 1)), "citrine"), S_(cut([(-50, 4), (0, 47), (50, 4), (42, -5), (0, 27), (-42, -5)], (3, 7, 3, 3, 3, 3)), "ruby"), S_(cut([(-11, -46), (11, -46), (11, -10), (0, -4), (-11, -10)], (1, 1, 3, 3, 3)), "smoky")]
 def pets():                                                       # a cat from behind: smoky quartz, an emerald collar
-    return [S_(band([(17, -38), (36, -40), (45, -29), (43, -13), (34, -6)], (6, 6.4, 6.2, 5.6, 4)), "citrine"), S_(cut([(-15, 10), (15, 10), (25, -14), (29, -46), (-29, -46), (-25, -14)], (4, 4, 3, 7, 7, 3)), "smoky"), S_(cut([(-23, 49), (-10, 38), (10, 38), (23, 49), (26, 25), (15, 9), (-15, 9), (-26, 25)], (2, 2, 2, 2, 4, 4, 4, 4)), "smoky"), S_(cut([(-17, 11), (17, 11), (19, 2.5), (-19, 2.5)], 2), "emerald")], [(-14, 30, 4.6), (-13, -14, 4)]
+    return [S_(band([(17, -38), (36, -40), (45, -29), (43, -13), (34, -6)], (6, 6.4, 6.2, 5.6, 4)), "citrine"), S_(cut([(-15, 10), (15, 10), (25, -14), (29, -46), (-29, -46), (-25, -14)], (4, 4, 3, 7, 7, 3)), "smoky"), S_(cut([(-23, 49), (-10, 38), (10, 38), (23, 49), (26, 25), (15, 9), (-15, 9), (-26, 25)], (2, 2, 2, 2, 4, 4, 4, 4)), "smoky"), S_(cut([(-17, 11), (17, 11), (19, 2.5), (-19, 2.5)], 2), "emerald")]
 def coffee():                                                     # an emerald cup on an amethyst, steam of rock crystal
-    return [S_(cut([(-9, 13), (-15, 25), (-7, 33), (-12, 47), (-3, 47), (3, 33), (-5, 25), (0, 13)], 2), "crystal", lean=(.7, .3)), S_(cut([(8, 13), (2, 23), (10, 31), (6, 41), (14, 41), (19, 31), (11, 23), (17, 13)], 2), "crystal", lean=(.7, .3)), S_(cut([(24, 8), (42, 8), (49, 0), (47, -13), (36, -21), (20, -21)], 3), "emerald", holes=[cut([(24, 0), (37, 0), (41, -4), (39, -9), (33, -13), (22, -13)], 1.5)]), S_(cut([(-35, 14), (31, 14), (26, -15), (13, -34), (-17, -34), (-30, -15)], (4, 4, 4, 5, 5, 4)), "emerald"), S_(cut([(-46, -35), (42, -35), (30, -46), (-34, -46)], 3), "amethyst")], [(-22, 6, 5)]
+    return [S_(cut([(-9, 13), (-15, 25), (-7, 33), (-12, 47), (-3, 47), (3, 33), (-5, 25), (0, 13)], 2), "crystal", lean=(.7, .3)), S_(cut([(8, 13), (2, 23), (10, 31), (6, 41), (14, 41), (19, 31), (11, 23), (17, 13)], 2), "crystal", lean=(.7, .3)), S_(cut([(24, 8), (42, 8), (49, 0), (47, -13), (36, -21), (20, -21)], 3), "emerald", holes=[cut([(24, 0), (37, 0), (41, -4), (39, -9), (33, -13), (22, -13)], 1.5)]), S_(cut([(-35, 14), (31, 14), (26, -15), (13, -34), (-17, -34), (-30, -15)], (4, 4, 4, 5, 5, 4)), "emerald"), S_(cut([(-46, -35), (42, -35), (30, -46), (-34, -46)], 3), "amethyst")]
 def flights():                                                    # a rock crystal body, sapphire wings, a ruby tail
-    t = lambda P: turn(P, -42); return [S_(t([(-6, 17), (-50, -11), (-50, -20), (-6, -6), (6, -6), (50, -20), (50, -11), (6, 17)]), "sapphire"), S_(t([(-4, -31), (-20, -42), (-20, -49), (20, -49), (20, -42), (4, -31)]), "ruby"), S_(t(cut([(0, 54), (8, 40), (8, -30), (4, -51), (-4, -51), (-8, -30), (-8, 40)], (3, 3, 3, 1, 1, 3, 3))), "crystal")], [(22, 27, 5), (-22, 24, 4)]
+    t = lambda P: turn(P, -42); return [S_(t([(-6, 17), (-50, -11), (-50, -20), (-6, -6), (6, -6), (50, -20), (50, -11), (6, 17)]), "sapphire"), S_(t([(-4, -31), (-20, -42), (-20, -49), (20, -49), (20, -42), (4, -31)]), "ruby"), S_(t(cut([(0, 54), (8, 40), (8, -30), (4, -51), (-4, -51), (-8, -30), (-8, 40)], (3, 3, 3, 1, 1, 3, 3))), "crystal")]
 
 
 THINGS = {j: globals()[j] for j in icons.JOBS if j in globals() and getattr(globals()[j], "__module__", "") == __name__}
@@ -156,7 +151,7 @@ THINGS = {j: globals()[j] for j in icons.JOBS if j in globals() and getattr(glob
 
 @lru_cache(8)
 def big(job, k=12):
-    stones, sparks = THINGS[job](); col, alpha, X, Y = cutter(stones, k); [spark(col, X, Y, *q) for q in sparks]; im = Image.fromarray(np.dstack([col.clip(0, 255), alpha * 255]).round().astype(np.uint8), "RGBA"); a = alpha > .04; y, x = np.nonzero(a); b = (x.min(), y.min(), x.max(), y.max()); assert min(b[:2]) > 0 and max(b[2:]) < len(a) - 1, f"{job}: too large"
+    col, alpha, X, Y = cutter(THINGS[job](), k); im = Image.fromarray(np.dstack([col.clip(0, 255), alpha * 255]).round().astype(np.uint8), "RGBA"); a = alpha > .04; y, x = np.nonzero(a); b = (x.min(), y.min(), x.max(), y.max()); assert min(b[:2]) > 0 and max(b[2:]) < len(a) - 1, f"{job}: too large"
     r = max(b[2] - b[0], b[3] - b[1]) / 2 * 108 / 100; m = im.crop(tuple(round(v) for v in ((b[0] + b[2]) / 2 - r, (b[1] + b[3]) / 2 - r, (b[0] + b[2]) / 2 + r, (b[1] + b[3]) / 2 + r))); return premult(m, 864)
 def premult(im, px): a = np.asarray(im, F4); a = np.dstack([a[..., :3] * a[..., 3:] / 255, a[..., 3]]); a = np.stack([np.asarray(Image.fromarray(a[..., i]).resize((px, px), Image.BOX if im.width >= 2 * px else Image.LANCZOS)) for i in range(4)], -1); return Image.fromarray(np.dstack([a[..., :3] / np.maximum(a[..., 3:], 1) * 255, a[..., 3]]).clip(0, 255).round().astype(np.uint8), "RGBA")
 def draw(job, px=432, dark=0): return big(job).resize((px, px), Image.LANCZOS)
