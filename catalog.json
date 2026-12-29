@@ -775,6 +775,148 @@
    }
   },
   {
+   "id": "down-to-the-bay",
+   "name": "Down to the Bay",
+   "kind": "scene",
+   "category": "nature",
+   "about": "A gap between two dunes with tall grass, and quiet water behind it. First light by day, a few stars by night.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "dunes",
+    "beach",
+    "sea",
+    "bay",
+    "grass",
+    "sand",
+    "sunrise",
+    "stars",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#BF9B86",
+    "#355D82",
+    "#D7AC92",
+    "#7A7D80"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/down-to-the-bay/preview/thumb.webp",
+     "bytes": 5320,
+     "sha256": "d349cbe3ef2f022e73cd28839ade8e469e5b78b358db070fc2926697e0ed0a4e",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/down-to-the-bay/preview/tall.webp",
+     "bytes": 40298,
+     "sha256": "fafe8f73042343b054accdc8850636f258416c512455db1f25a7285c79898388",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/down-to-the-bay/preview/wide.webp",
+     "bytes": 39018,
+     "sha256": "7ed6a74bf6ec333627a156353d9d810dc7d4fbf98958abe53d6e90f727aea88d",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/down-to-the-bay/tall-1.webp",
+      "bytes": 288326,
+      "sha256": "d96024d3bc17d9ac0e25d2304364d1ec503212bf544701117e59806f6a897f14",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/down-to-the-bay/wide-1.webp",
+      "bytes": 393580,
+      "sha256": "5918ab81fc63167f60c9a2ad0d9566f4140aa423d14bb7e3faf8aadb8457854e",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/down-to-the-bay/front-tall-1.webp",
+      "bytes": 158314,
+      "sha256": "5d3763671ae3c4a73b2b2a8fd461bbb7ede2ca37b0c66dd01ef551ca2c03d92b",
+      "w": 1082,
+      "h": 1095
+     },
+     "frontWide": {
+      "path": "wallpapers/down-to-the-bay/front-wide-1.webp",
+      "bytes": 337460,
+      "sha256": "be76d2d0a7537e3ad80fbdff3b3838bedeba4d86c8b271afe4c6158676a0bbb6",
+      "w": 2200,
+      "h": 655
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/down-to-the-bay/tall-3.webp",
+      "bytes": 92736,
+      "sha256": "5716a3f2856fea838e29fe1744f05bcb1ea08aa93c0331ca6922ebc82b22ff41",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/down-to-the-bay/wide-3.webp",
+      "bytes": 154836,
+      "sha256": "74b7099353106f0afd23ea6dd332db749a8c22cef89796a8907015ae311672a1",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/down-to-the-bay/front-tall-3.webp",
+      "bytes": 118502,
+      "sha256": "b28fc2de23d8feae91d3e9dd39f11e4ee943583700420d3c3f1db8270a756f57",
+      "w": 1082,
+      "h": 1095
+     },
+     "frontWide": {
+      "path": "wallpapers/down-to-the-bay/front-wide-3.webp",
+      "bytes": 252728,
+      "sha256": "1730d7732a42de36198f4ef02f9fcbf06f02a8425101a8465d0351679a6d2986",
+      "w": 2200,
+      "h": 655
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/down-to-the-bay/depth-tall.webp",
+     "bytes": 1430,
+     "sha256": "253092731bc82e1df10712b10f495f141e7647d640ca2f9d8ebeebb27cbeb6df",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/down-to-the-bay/depth-wide.webp",
+     "bytes": 3276,
+     "sha256": "1ad15eee44b6a6debd9fdbe711c9c24f50fb6f64be95cae3d8532ebe13ea7999",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2176
+    ],
+    "wide": [
+     0.5,
+     0.2176
+    ]
+   }
+  },
+  {
    "id": "drawbridge-down",
    "name": "Drawbridge Down",
    "kind": "scene",

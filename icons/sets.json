@@ -3461,6 +3461,48 @@
      "solid": 0.8
     }
    }
+  },
+  {
+   "id": "soft-plastic",
+   "name": "Soft Plastic",
+   "about": "Small solid things of matte plastic and paper, white and gray with one clear color each, all seen from the same side.",
+   "tags": [
+    "plastic",
+    "matte",
+    "solid",
+    "white",
+    "orange",
+    "tilted",
+    "soft shadow",
+    "friendly",
+    "everyday"
+   ],
+   "colors": [
+    "#FCFCFA",
+    "#CDD1D6",
+    "#F5822A",
+    "#3B8FDD",
+    "#82BA36",
+    "#FCC636",
+    "#DD4434"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

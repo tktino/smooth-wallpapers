@@ -239,13 +239,13 @@ Small pictures of big pixels, always moving.
 
 Water, gardens and creatures that take their time.
 
-| **One Quiet Lily** | **Coral Reef** | **Butterfly Garden** | **Panda Snack** |
+| **Down to the Bay** | **One Quiet Lily** | **Coral Reef** | **Butterfly Garden** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/one-quiet-lily/preview/tall.webp" width="200" alt="One Quiet Lily"> | <img src="wallpapers/coral-reef/preview/motion.webp" width="200" alt="Coral Reef"> | <img src="wallpapers/butterfly-garden/preview/motion.webp" width="200" alt="Butterfly Garden"> | <img src="wallpapers/panda-snack/preview/motion.webp" width="200" alt="Panda Snack"> |
-| A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it. | A sea turtle glides over a bright reef. | Two butterflies, and more flowers than they can visit. | Bamboo for breakfast. Bamboo for lunch. |
-|  | <img src="wallpapers/coral-reef/preview/thumb-night.webp" width="100" alt="Coral Reef, night"> | <img src="wallpapers/butterfly-garden/preview/thumb-night.webp" width="100" alt="Butterfly Garden, night"> | <img src="wallpapers/panda-snack/preview/thumb-night.webp" width="100" alt="Panda Snack, night"> |
+| <img src="wallpapers/down-to-the-bay/preview/tall.webp" width="200" alt="Down to the Bay"> | <img src="wallpapers/one-quiet-lily/preview/tall.webp" width="200" alt="One Quiet Lily"> | <img src="wallpapers/coral-reef/preview/motion.webp" width="200" alt="Coral Reef"> | <img src="wallpapers/butterfly-garden/preview/motion.webp" width="200" alt="Butterfly Garden"> |
+| A gap between two dunes with tall grass, and quiet water behind it. First light by day, a few stars by night. | A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it. | A sea turtle glides over a bright reef. | Two butterflies, and more flowers than they can visit. |
+|  |  | <img src="wallpapers/coral-reef/preview/thumb-night.webp" width="100" alt="Coral Reef, night"> | <img src="wallpapers/butterfly-garden/preview/thumb-night.webp" width="100" alt="Butterfly Garden, night"> |
 
-[See all 11](gallery/nature.md)
+[See all 12](gallery/nature.md)
 
 ### Hobbies and wonders
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Ninety-eight sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Ninety-nine sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in two looks: loose and in gold.
 
@@ -758,6 +758,10 @@ Ninety-eight sets, 61 icons in each. Every app is a thing of its own, not a sign
 **Forest Finds**: found on a walk in the woods: a camera of bark, a clock from a slice of branch, a car of moss.
 
 <img src="docs/icons/forest-finds.webp" width="760" alt="61 things put together from what lies on the forest floor">
+
+**Soft Plastic**: small solid things of matte plastic and paper, white and gray with one clear color each, all seen from the same side.
+
+<img src="docs/icons/soft-plastic.webp" width="760" alt="61 small things of matte plastic and paper">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

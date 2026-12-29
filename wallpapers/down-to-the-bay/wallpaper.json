@@ -1,0 +1,50 @@
+{
+  "id": "down-to-the-bay",
+  "name": "Down to the Bay",
+  "kind": "scene",
+  "category": "nature",
+  "about": "A gap between two dunes with tall grass, and quiet water behind it. First light by day, a few stars by night.",
+  "added": "2026-12-29",
+  "tags": [
+    "dunes",
+    "beach",
+    "sea",
+    "bay",
+    "grass",
+    "sand",
+    "sunrise",
+    "stars",
+    "calm",
+    "day and night"
+  ],
+  "lights": [
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp",
+      "frontTall": "front-tall-1.webp",
+      "frontWide": "front-wide-1.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp",
+      "frontTall": "front-tall-3.webp",
+      "frontWide": "front-wide-3.webp"
+    }
+  ],
+  "peak": {
+    "tall": [
+      0.5,
+      0.2176
+    ],
+    "wide": [
+      0.5,
+      0.2176
+    ]
+  },
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

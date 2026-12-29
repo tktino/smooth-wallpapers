@@ -676,6 +676,13 @@ def clear(s, night, dock):
     s.line("#3B4752" if not night else "#C6D3E4", 0, .55, .55 if not night else .38)
 
 
+def molded(s, night, dock):
+    """A plate of matte plastic from a mold: a round shoulder, light above and gray below, and one fine groove inside it. Nothing else, so that the card stays calm."""
+    k = 1 if not night else .0; lit = np.clip(.5 + .55 * s.up + .30 * s.left, 0, 1); inside = soft(s.e * 3); round_ = np.clip(1 - s.e / 3.4, 0, 1) ** 1.6
+    s.lay("#8D949D" if not night else "#0C0F14", inside * round_ * (1 - lit) * (.62 if not night else .75)); s.lay("#FFFFFF" if not night else "#8593A6", inside * round_ * lit * (.95 if not night else .60))
+    s.line("#9AA1AA" if not night else "#07090C", 0, .5, .55); s.line("#A9AFB7" if not night else "#0E1217", 4.6, .75, .60); s.line("#FFFFFF" if not night else "#566274", 5.35, .55, .85 if not night else .45)
+
+
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
     "pastel-street": ("pastel-corner", awning, 0, 20, 22, "Nunito", "Smooth", "Pastel Street", "Four shops, one bench, and time for a cake.", ("#2E2456", "#F4F0FF", "#B8324F"), ("#F5ECFF", "#2A2150", "#FFB0A0")),
@@ -737,6 +744,7 @@ OF = {
     "warm-inside": ("puffer", quilted, 0, 24, 24, "Nunito", "Soft", "Warm Inside", "Plump quilted nylon, and a lit tent in the snow.", ("#1D2740", "#F8F0E3", "#C2470C"), ("#F6ECDD", "#16213F", "#FFA25C")),
     "light-left-on": ("palette-knife", impasto, 0, 24, 24, "Lora", "Soft", "Light Left On", "Thick paint, long furrows and one window that waits for you.", ("#2A1D22", "#FBF1DD", "#B23A1C"), ("#F6ECDD", "#1A1D42", "#F5B84A")),
     "boots-by-the-door": ("forest-finds", birchen, 0, 24, 24, "Nunito", "Soft", "Boots by the Door", "Full pockets, muddy boots, a good day.", ("#26301A", "#F5EEDC", "#A82C1E"), ("#F0EAD8", "#142420", "#F0B94A")),
+    "down-to-the-bay": ("soft-plastic", molded, 0, 26, 21, "Nunito", "Smooth", "Down to the Bay", "Shoes in one hand, and nobody here yet.", ("#2A313B", "#F6F6F3", "#B04A08"), ("#F1F3F6", "#262C35", "#FFA65C")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

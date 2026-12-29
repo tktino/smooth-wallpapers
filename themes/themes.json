@@ -54,7 +54,8 @@
     "past-bedtime",
     "warm-inside",
     "light-left-on",
-    "boots-by-the-door"
+    "boots-by-the-door",
+    "down-to-the-bay"
    ]
   },
   {
@@ -135,7 +136,8 @@
     "lamplit-landing",
     "the-way-over",
     "one-quiet-lily",
-    "clear-desk"
+    "clear-desk",
+    "down-to-the-bay"
    ]
   },
   {
@@ -172,7 +174,8 @@
     "eiderdown-hills",
     "the-way-over",
     "hive-hour",
-    "one-quiet-lily"
+    "one-quiet-lily",
+    "down-to-the-bay"
    ]
   },
   {
@@ -7090,6 +7093,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 24
+    }
+   }
+  },
+  {
+   "id": "down-to-the-bay",
+   "name": "Down to the Bay",
+   "kind": "scene",
+   "about": "Shoes in one hand, and nobody here yet.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "down-to-the-bay",
+   "icons": "soft-plastic",
+   "shape": "Smooth",
+   "font": "Nunito",
+   "corner": 26,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/down-to-the-bay/preview/day.webp",
+     "bytes": 61490,
+     "sha256": "368dbd5742edc9a0ef315a081653ce3a30dec4a70790206655385d352e26ad57",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/down-to-the-bay/preview/night.webp",
+     "bytes": 42056,
+     "sha256": "bd5773472d4f68c0ac12094dbdd887832c2cdae4248385bbabe0d2d1613fb1f5",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/down-to-the-bay/day/border.webp",
+     "bytes": 9540,
+     "sha256": "1aa94918696f26173e274ae1c3b0e89bbdc13af2c96d7fa6f4a9f6d568aaa9e8",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/down-to-the-bay/day/dock.webp",
+     "bytes": 11816,
+     "sha256": "e88d50f1e0760ab4b6092830f8b20bf34ee988aec961bf860e390e39d7648671",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/down-to-the-bay/day/plate-0.webp",
+     "bytes": 1074,
+     "sha256": "e2269e240048351d775bfe938a59632e787ffe0fd01d030d800336e10c075954",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/down-to-the-bay/day/plate-1.webp",
+     "bytes": 1134,
+     "sha256": "abe93f09dc21c3d924271fe0a9236646f27e43b935a13b6fe52879a902ff6e53",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/down-to-the-bay/day/plate-2.webp",
+     "bytes": 1250,
+     "sha256": "5f5f84711baa26b063424b5df9327563cee15e913408731b8dac9375c4d82d2f",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/down-to-the-bay/day/tile.webp",
+     "bytes": 44,
+     "sha256": "19649e4f481d319bbc9f1ec02c812edc3e1e1d473c29b2b8aaa0e027da2ef023",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/down-to-the-bay/night/border.webp",
+     "bytes": 10074,
+     "sha256": "b256123aac566a05297739e6b409cd158b87f8ec687850e1e754a358925c5c7e",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/down-to-the-bay/night/dock.webp",
+     "bytes": 12028,
+     "sha256": "a35aa7ed279e8e2e41e4a43aeee6badcb386774536038749504f6cf7bed0b17d",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/down-to-the-bay/night/plate-0.webp",
+     "bytes": 732,
+     "sha256": "bdd8556f812ba344f9302e7027cca28409e91223dee81a1cee869c70e80c0ea0",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/down-to-the-bay/night/plate-1.webp",
+     "bytes": 858,
+     "sha256": "4cd0d0499e8583d3b4facb2290cb1465db9064f77e509cf0712cf21169f94b74",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/down-to-the-bay/night/plate-2.webp",
+     "bytes": 824,
+     "sha256": "12761b408f9a87b9697780da37885ba0906eb6ffd4fa2e2f2bc4edd910eb5ad8",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/down-to-the-bay/night/tile.webp",
+     "bytes": 44,
+     "sha256": "a472a98f623196583daa9cc905917c635f07ceb38e95ca8c3d0582b61c959dcc",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 49418,
+   "day": {
+    "ink": "#2A313B",
+    "panel": "#F6F6F3",
+    "accent": "#B04A08",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#2A313B",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 78,
+     "inset": 21
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 21
+    }
+   },
+   "night": {
+    "ink": "#F1F3F6",
+    "panel": "#262C35",
+    "accent": "#FFA65C",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F1F3F6",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 78,
+     "inset": 21
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 21
     }
    }
   },
