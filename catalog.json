@@ -635,6 +635,110 @@
    }
   },
   {
+   "id": "passing-lights",
+   "name": "Passing Lights",
+   "kind": "live",
+   "category": "calm",
+   "about": "Small lights run through the joints of a tiled floor. They turn at every corner, and now and then two of them meet.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "light",
+    "lines",
+    "tiles",
+    "calm",
+    "colorful",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#14152C",
+    "#181731",
+    "#0F1227",
+    "#0B0E21"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/passing-lights/preview/thumb.webp",
+     "bytes": 2326,
+     "sha256": "11027f9c77bd9cee76789c774f61aedad9ee4e438380337a4b530659c5399521",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/passing-lights/preview/tall.webp",
+     "bytes": 9970,
+     "sha256": "3b9ad489ffe8ad1f5925a8ed3b1ed4e628d0515405cfee9763e5f1939b64b7b0",
+     "w": 648,
+     "h": 1404
+    },
+    "wide": {
+     "path": "wallpapers/passing-lights/preview/wide.webp",
+     "bytes": 7482,
+     "sha256": "896de42aac1280fa35ab5ae7fc56b1d84f53b5a57d31260347559e6d853084b3",
+     "w": 1018,
+     "h": 648
+    },
+    "motion": {
+     "path": "wallpapers/passing-lights/preview/motion.webp",
+     "bytes": 157580,
+     "sha256": "d4f930040a993e4665370d94a9f6ce9f53efd4554d95e031051de98beab22276",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "night",
+   "versions": [
+    {
+     "when": {
+      "light": "day"
+     },
+     "live": {
+      "path": "wallpapers/passing-lights/live-day.json",
+      "bytes": 162983,
+      "sha256": "01c765390328061596cf62f91e490143638a4df1210a708a2d8c3e673d7ac287"
+     },
+     "thumb": {
+      "path": "wallpapers/passing-lights/preview/thumb-day.webp",
+      "bytes": 3262,
+      "sha256": "2dcf11a01363ffad0b123ac31e415f4274b3ea2ccfccfca114e50173a8c91085",
+      "w": 216,
+      "h": 468
+     },
+     "tall": {
+      "path": "wallpapers/passing-lights/preview/tall-day.webp",
+      "bytes": 11966,
+      "sha256": "210a4284b16a2983bf5118dc80c005f3708c146e201799c5115670e0c8275cc5",
+      "w": 648,
+      "h": 1404
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/passing-lights/live.json",
+     "bytes": 162983,
+     "sha256": "7bff86e5a84b4c83833d6bd7e20228fb3189ec848e6a5809c81cd63fab3c4327"
+    },
+    "tall": {
+     "path": "wallpapers/passing-lights/still-tall.webp",
+     "bytes": 32594,
+     "sha256": "42e5520363d8110f9844c521a146f76175b9523206e004f9b7bde5822d60804a",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/passing-lights/still-wide.webp",
+     "bytes": 29022,
+     "sha256": "627abee35f2779de2e89f3b8fabc7f6366e16f02a55874a58d4af33c8dd2cae5",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
    "id": "red-rowboat",
    "name": "Red Rowboat",
    "kind": "scene",

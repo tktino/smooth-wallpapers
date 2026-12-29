@@ -1,0 +1,12 @@
+{
+  "id": "passing-lights",
+  "name": "Passing Lights",
+  "kind": "live",
+  "category": "calm",
+  "about": "Small lights run through the joints of a tiled floor. They turn at every corner, and now and then two of them meet.",
+  "added": "2026-12-29",
+  "tags": ["light", "lines", "tiles", "calm", "colorful", "day and night"],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "night"
+}
