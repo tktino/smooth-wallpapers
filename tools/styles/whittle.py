@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFilter
 from glazier import F, K, N, rgb, step, dice, cloudy, path, arc, disc, box, turned, joined, soft
 from needle import Sewn, even, L
 
-ROSE, PEACH, BUTTER, MINT, SKY, LILAC, CREAM, OAT, COTTON = "#F597AC", "#F9B286", "#F3D478", "#86D6B2", "#86BDEE", "#B79AEA", "#F8E4CC", "#C98F5C", "#FFF9EC"
+ROSE, PEACH, BUTTER, MINT, SKY, LILAC, CREAM, OAT, COTTON = "#F597AC", "#F9B286", "#F3D478", "#7ED0AA", "#86BDEE", "#B79AEA", "#F8E4CC", "#C98F5C", "#FFF9EC"
 LN = L / np.linalg.norm(L); Q = 4                    # the shape of a body is worked out on a grid four times as coarse
 
 
@@ -20,6 +20,12 @@ def away(p, xx, yy):
     return np.sqrt(best)
 
 
+def uneven(pts, by, no):
+    """An outline as a knife leaves it: short straight chips, one after the other."""
+    p = even(pts, 1.1, True); n = len(p); size = min(np.ptp(p[:, 0]), np.ptp(p[:, 1])); by = by * min(1., size / 34); s = np.arange(n) * 1.1; k = max(5, round(n * 1.1 / 17)); at = np.sort([(i + .7 * (dice(i, no, 33) - .5)) * n * 1.1 / k for i in range(k)]); z = np.array([dice(i, no, 31) * 2 - 1.1 for i in range(k)]); w = np.interp(s, at, z, period=n * 1.1)
+    t = np.roll(p, -1, 0) - np.roll(p, 1, 0); t /= np.maximum(np.hypot(*t.T), 1e-6)[:, None]; return p + np.stack([t[:, 1], -t[:, 0]], 1) * (w * by)[:, None]
+
+
 def smooth(a, n):
     for _ in range(n): q = np.pad(a, 1, mode="edge"); q = (q[:-2] + 2 * q[1:-1] + q[2:]) / 4; a = (q[:, :-2] + 2 * q[:, 1:-1] + q[:, 2:]) / 4
     return a
@@ -31,9 +37,9 @@ def big(a, shape): return np.asarray(Image.fromarray(a.astype(F)).resize((shape[
 class Soap(Sewn):
     count = 0
 
-    def bar(s, pts, color, two=None, high=1., cut=15., deep=26., holes=(), cuts=(), wood=False, worn=1.5, tilt=.42, ang=20, shade=.55, glow=1., seed=None):
-        """A carved body. two: a second color marbled into it; cut: how large the knife's flats are; deep: from how far in it is rounded; cuts: (line, width) carved into it; wood: turned wood in place of soap."""
-        s.count += 1; no = seed or s.count; p = path(pts); sl, a = s.cut(p, 1); m = s.mask(p, sl, a)
+    def bar(s, pts, color, two=None, high=1., cut=15., deep=26., holes=(), cuts=(), wood=False, worn=1.5, tilt=.42, ang=20, shade=.55, glow=1., rough=.62, seed=None):
+        """A carved body. two: a second color in one or two thin veins; rough: how uneven the knife left the outline; cut: how large the knife's flats are; deep: from how far in it is rounded; cuts: (line, width) carved into it; wood: turned wood in place of soap."""
+        s.count += 1; no = seed or s.count; p = path(pts) if wood or not rough else uneven(pts, rough, no); sl, a = s.cut(p, 1); m = s.mask(p, sl, a)
         for h in holes: m = m * (1 - s.mask(h, sl, a))
         m = step(.40, .60, soft(m, worn * .55)); s.under(m, sl, 1.1, 1.3, shade) if s.A.any() and shade else None
         yy, xx = np.mgrid[sl[0], sl[1]].astype(F) / K; H, W = m.shape; hq, wq = -(-H // Q), -(-W // Q); gy, gx = np.mgrid[0:hq, 0:wq].astype(F); gx, gy = (gx + .5) * W / wq / K + a[0] / K, (gy + .5) * H / hq / K + a[1] / K
@@ -56,10 +62,13 @@ class Soap(Sewn):
             g = np.maximum(g, np.clip(soft(np.asarray(im, F) / 255, w * .16), 0, 1))
         gy2, gx2 = np.gradient(-g * 1.1, 1 / K); dy, dx = big(ly, m.shape) + gy2, big(lx, m.shape) + gx2; nn = np.stack([-dx, -dy, np.full_like(dx, .92)], -1); nn /= np.linalg.norm(nn, axis=-1, keepdims=True); f = nn @ LN; ha = LN + [0, 0, 1]; ha = ha / np.linalg.norm(ha); sp = np.clip(nn @ ha, 0, 1)
         r = math.radians(ang); u, v = xx * math.cos(r) + yy * math.sin(r), -xx * math.sin(r) + yy * math.cos(r); c = rgb(color) * np.ones(m.shape + (1,), F)
-        if two: w = v + 26 * cloudy(u, v, 34, no) + 8 * cloudy(u, v, 13, no + 1); w = np.sin(w * .17 + no) * .5 + .5; w = step(.42, .86, w + .3 * cloudy(u, v, 16, no + 2)) * .85; c = c * (1 - w[..., None]) + rgb(two) * w[..., None]
+        if two:                                           # one or two veins that swirl, swell and fade
+            w = v + .30 * W / K * cloudy(u, v, 30, no) + 6 * cloudy(u, v, 11, no + 1); lo, hi = np.percentile(w, 20), np.percentile(w, 80); vein = np.zeros_like(w)
+            for q, z in ((.30, 1.), (.78, .62)): b = (w - lo) / max(hi - lo, 1e-3) - q; wide = (.020 + .075 * np.clip(.5 + .9 * cloudy(u, v, 15, no + 5 + int(q * 9)), 0, 1)) * (30 / max(H / K, 30)) * 1.5; vein = np.maximum(vein, z * np.exp(-(b / wide) ** 2) * np.clip(.62 + 1.1 * cloudy(u, v, 21, no + 9 + int(q * 9)), 0, 1))
+            c = c * (1 - .92 * vein[..., None]) + rgb(two) * .92 * vein[..., None]
         if wood: w = cloudy(u * .16, v * 1.3, 1.5, no) + .6 * cloudy(u * .3, v * 3, 1.2, no + 1); c = c * (1 + .20 * w)[..., None]
-        f = np.clip((f + .10) / 1.02, 0, 1); f = f * f * (3 - 2 * f) * .55 + f * .45; dark, lit = (c ** 2.2 * .90 if wood else .80 * c ** 1.9 + .10 * c), (c ** .5 if wood else c ** .62); mid = c * 1.02; k = f[..., None]; t = np.where(k < .62, dark + (mid - dark) * (k / .62), mid + (lit - mid) * ((k - .62) / .38))
-        if not wood: thin = np.clip(np.exp(-np.clip(big(d, m.shape), 0, 99) / 2.3) * 1.15, 0, 1) * glow; q = c ** 1.55; t = t * (1 - .8 * thin[..., None]) + .8 * thin[..., None] * (q * .50 + .56 * q / np.maximum(q.max(-1, keepdims=True), .1)); t = t * (1 + .05 * cloudy(u * .12, v, 1.6, no))[..., None] + (.16 * ridge * (1 - g))[..., None]
+        f = np.clip((f + .10) / 1.02, 0, 1); f = f * f * (3 - 2 * f) * .55 + f * .45; dark, lit = (c ** 2.2 * .90 if wood else .80 * c ** 1.9 + .10 * c), (c ** .5 if wood else c ** .72); mid = c * 1.02; k = f[..., None]; t = np.where(k < .62, dark + (mid - dark) * (k / .62), mid + (lit - mid) * ((k - .62) / .38))
+        if not wood: thin = np.clip(np.exp(-np.clip(big(d, m.shape), 0, 99) / 3.3) * 1.25, 0, 1) * glow; q = c ** 1.55; t = t * (1 - .8 * thin[..., None]) + .8 * thin[..., None] * (q * .46 + .64 * q / np.maximum(q.max(-1, keepdims=True), .1)); t = t * (1 + .05 * cloudy(u * .12, v, 1.6, no))[..., None] + (.30 * ridge * (1 - g))[..., None]
         t = t * (1 - g[..., None]) + g[..., None] * c ** 3.2 * .74 * (.7 + .5 * f)[..., None]; t = t + (.30 * sp ** 26 * (1 - g))[..., None]; s.C[sl] = s.C[sl] * (1 - m[..., None]) + t * m[..., None]; s.A[sl] = np.maximum(s.A[sl], m); return s
 
     # -- what lies about
