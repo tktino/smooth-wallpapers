@@ -4,7 +4,7 @@
 # parts of a tall screen's height where things stand: four rows and the dock
 SHELVES = (.420, .531, .642, .753, .883)
 
-K = dict(hero=(0, 2.0, .22), eye=2.35, tall=4.15, wide=4.2, sun=(-.12, .22, .97), window={}, turns=False)
+K = dict(hero=(0, 2.0, .22), eye=2.35, tall=4.15, wide=4.2, sun=(-.34, .46, .82), window={}, turns=False)
 
 PLANKS = """
     float level[5] = {1.46, 1.00, 0.54, 0.08, -0.46};

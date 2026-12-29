@@ -5,7 +5,7 @@ from interiors import room
 # parts of the height where things stand: four rows and the dock
 SHELVES = (.420, .531, .642, .753, .883)
 
-room("window-shelves", hero=(0, 2.0, .22), eye=2.35, tall=4.15, wide=4.2, sun=(-.12, .22, .97), window={}, turns=False,
+room("window-shelves", hero=(0, 2.0, .22), eye=2.35, tall=4.15, wide=4.2, sun=(-.34, .46, .82), window={}, turns=False,
     shape="""
     ADD(p.z, 1)
     ADD(p.y + .78, 2)
