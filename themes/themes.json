@@ -33,7 +33,8 @@
     "red-rowboat",
     "ripple-pond",
     "sixteen-colors",
-    "office-blue"
+    "office-blue",
+    "after-the-shears"
    ]
   },
   {
@@ -65,7 +66,8 @@
     "slow-parade",
     "paper-fleet",
     "ripple-pond",
-    "sixteen-colors"
+    "sixteen-colors",
+    "after-the-shears"
    ]
   },
   {
@@ -91,7 +93,8 @@
     "shingle-bay",
     "red-rowboat",
     "ripple-pond",
-    "office-blue"
+    "office-blue",
+    "after-the-shears"
    ]
   },
   {
@@ -12768,6 +12771,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 18
+    }
+   }
+  },
+  {
+   "id": "after-the-shears",
+   "name": "After the Shears",
+   "kind": "scene",
+   "about": "The gardener went in for tea, and the hare kept still.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "after-the-shears",
+   "icons": "topiary",
+   "shape": "Leaf",
+   "font": "Lora",
+   "corner": 25,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/after-the-shears/preview/day.webp",
+     "bytes": 111784,
+     "sha256": "78e014f922b98885fdcd39e74aff5f40fa61cc273cd1bd1f10e9914363ce2993",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/after-the-shears/preview/night.webp",
+     "bytes": 94282,
+     "sha256": "218121b03360729b3d17fe521efc6b7232009c16b37e08c035463e063af9b0d4",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/after-the-shears/day/border.webp",
+     "bytes": 34834,
+     "sha256": "f9f56f579e855a7b3f7311523c647fa9b0e327233007b5b3e8d0830c01475af8",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/after-the-shears/day/dock.webp",
+     "bytes": 40570,
+     "sha256": "e618664308f724598c11fe9c83a68c147a796f2fe2d0238516030911e645a633",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/after-the-shears/day/plate-0.webp",
+     "bytes": 1706,
+     "sha256": "a4cde6609fc9c5243374ed5acd3051e28ba5f46330b36dd73dda9608f02fede4",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/after-the-shears/day/plate-1.webp",
+     "bytes": 1548,
+     "sha256": "87c3e1a82388fb5c394a3e2bebc778011d941f7b9588a20516ec8aff97d88a9d",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/after-the-shears/day/plate-2.webp",
+     "bytes": 1396,
+     "sha256": "70c722d5460f784f263f57485717b119dd966eb29659de7b4918e032c6c9aa69",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/after-the-shears/day/tile.webp",
+     "bytes": 44,
+     "sha256": "3cde0bdf2587d370eb19574dd9e3c30aaaab9667aa36331a371994bce704c4ed",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/after-the-shears/night/border.webp",
+     "bytes": 33208,
+     "sha256": "494295383205175bf7e1ad5f7629d17862bfa1d713e9e5bce955aab15769c734",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/after-the-shears/night/dock.webp",
+     "bytes": 39372,
+     "sha256": "b13c39d407bef7d448c476cbbe4a575dcad4c37eafcffaba59aff37826f04bfa",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/after-the-shears/night/plate-0.webp",
+     "bytes": 662,
+     "sha256": "30e6a9e487fa9a869feb9740f8ccfd33a7f77c057e94ce5e39754109655ef679",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/after-the-shears/night/plate-1.webp",
+     "bytes": 610,
+     "sha256": "063a70e76c68a89af7283f82cb957970ec89867113d32bb69ef8f41994429649",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/after-the-shears/night/plate-2.webp",
+     "bytes": 754,
+     "sha256": "990b2f645161a62a5d601259bff72895bb93078138055ddab7f790f4b4cc9d42",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/after-the-shears/night/tile.webp",
+     "bytes": 44,
+     "sha256": "d8b03b00ebea115fff715ef988e040c92d58c2bb8cc21df658f0ad65bc1e04ce",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 154748,
+   "day": {
+    "ink": "#1E3420",
+    "panel": "#FAF6E6",
+    "accent": "#9E3F26",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#1E3420",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 75,
+     "inset": 22
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 22
+    }
+   },
+   "night": {
+    "ink": "#F1EBD4",
+    "panel": "#152238",
+    "accent": "#F2C25E",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F1EBD4",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 75,
+     "inset": 22
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 22
     }
    }
   }

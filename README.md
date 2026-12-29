@@ -297,12 +297,12 @@ One color, one large shape, and light that moves through the day.
 
 One place, one craft, and the light it was made for.
 
-| **Red Rowboat** | **Ripple Pond** | **Behind the Dial** | **Blocks and Thread** |
+| **After the Shears** | **Red Rowboat** | **Ripple Pond** | **Behind the Dial** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/red-rowboat/preview/tall.webp" width="200" alt="Red Rowboat"> | <img src="wallpapers/ripple-pond/preview/tall.webp" width="200" alt="Ripple Pond"> | <img src="wallpapers/behind-the-dial/preview/tall.webp" width="200" alt="Behind the Dial"> | <img src="wallpapers/blocks-and-thread/preview/tall.webp" width="200" alt="Blocks and Thread"> |
-| A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be. | A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry. | The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow. | Painted wooden blocks stand like a small town, with one thread laid and sewn around them. |
+| <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/red-rowboat/preview/tall.webp" width="200" alt="Red Rowboat"> | <img src="wallpapers/ripple-pond/preview/tall.webp" width="200" alt="Ripple Pond"> | <img src="wallpapers/behind-the-dial/preview/tall.webp" width="200" alt="Behind the Dial"> |
+| A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be. | A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry. | The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow. |
 
-[See all 34](gallery/made-by-hand.md)
+[See all 35](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Seventy-seven sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Seventy-eight sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in three looks: loose, on color, and in gold.
 
@@ -670,6 +670,10 @@ Seventy-seven sets, 61 icons in each. Every app is a thing of its own, not a sig
 **Drawn, on Dark**: colored chalk on broken slate, drawn by lamplight. The light is chalk, the shadow is left to the stone.
 
 <img src="docs/icons/drawn-night.webp" width="760" alt="61 things in colored chalk on pieces of broken slate">
+
+**Topiary**: things clipped from box, yew and privet, with roses and daisies wherever some color is wanted.
+
+<img src="docs/icons/topiary.webp" width="760" alt="61 things clipped from hedge plants, with roses and daisies">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 
