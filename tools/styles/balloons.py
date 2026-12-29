@@ -264,6 +264,7 @@ def tied(color, *shapes, at=(54, 98), way=180, size=.9, tape=ROSE, wind=5, long=
 
 
 BEIGE, BROWN, CREAM = "#F2D2A4", "#B4622F", "#FBE3A6"
+def smile(x, y, w, h): return [(x + w * k / 8, y + h * (1 - (k / 8) ** 2)) for k in range(-8, 9)]
 def rounded(l, t, r, b, c): return [(x + c * math.cos(math.radians(v)), y + c * math.sin(math.radians(v))) for x, y, s in ((r - c, b - c, 0), (l + c, b - c, 90), (l + c, t + c, 180), (r - c, t + c, 270)) for v in range(s, s + 91, 9)]
 
 
@@ -344,9 +345,10 @@ def health():
 
 
 def contacts():
-    """A birthday rosette, its middle left empty."""
-    o = [(54 + (39 + 3.4 * math.cos(14 * a)) * math.sin(a), 42 - (39 + 3.4 * math.cos(14 * a)) * math.cos(a)) for a in np.linspace(0, math.tau, 336, endpoint=False)]; t = lambda s: [(54 + s * 6, 66), (54 + s * 30, 62), (54 + s * 40, 106), (54 + s * 27, 99), (54 + s * 16, 110)]
-    return [Balloon(SKY, t(-1), folds=.7), Balloon(SKY, t(1), folds=.7), Balloon(ORANGE, o, welds=[(disc(54, 42, 25), 1.4)], prints=[(WHITE, disc(54, 42, 24.5))])]
+    """A round head with curly hair and a friendly face."""
+    hair = [disc(54 + 34 * math.cos(math.radians(a)), 46 + 33 * math.sin(math.radians(a)), 13.5) for a in range(150, 391, 30)]
+    face = smooth((25, 50), (28, 38), (40, 34), (52, 27), (66, 35), (80, 38), (83, 50), (79, 70), (67, 83), (54, 87), (41, 83), (29, 70))
+    return tied("#B4552E", disc(54, 50, 36, 37), *hair, at=(54, 86), tape=TEAL, long=18, folds=.7, prints=[("#FFD3AE", face), *[(INK, disc(x, 55, 3.6, 4.6)) for x in (42, 66)], *[(WHITE, disc(x, 53.4, 1.2)) for x in (43, 67)], *[("#F58F86", disc(x, 66, 5.4, 4)) for x in (35, 73)], (INK, smile(54, 67, 10, 6.5), 3), *[("#8E3E1E", smile(x, 46, 5, -2.6), 2.4) for x in (42, 66)]])
 
 
 def wallet():
@@ -418,9 +420,9 @@ def podcasts():
 
 
 def radio():
-    """A boombox."""
-    h = [(24, 34), (24, 13), (84, 13), (84, 34)]; sp = [(q, disc(x, 62, r)) for x in (26, 82) for q, r in ((INK, 18), (SILVER, 13), (INK, 6))]
-    return tied(VIOLET, rounded(1, 28, 107, 92, 9), lines=[(h, 10)], at=(54, 91), tape=GOLD, welds=[(disc(26, 62, 19), 1.2), (disc(82, 62, 19), 1.2)], prints=[*sp, (CREAM, rounded(45, 54, 63, 70, 3)), (GOLD, [(47, 42), (61, 42)], 5), (ROSE, disc(49, 80, 3.4)), (SKY, disc(59, 80, 3.4))])
+    """A table radio: one large speaker, dial and buttons beside it."""
+    b = rounded(3, 24, 105, 90, 11); sp = disc(36, 57, 24)
+    return tied(VIOLET, b, lines=[([(84, 28), (97, 4)], 5.5)], cut=(), at=(54, 89), tape=GOLD, long=16, welds=[(sp, 1.4)], prints=[(INK, disc(36, 57, 23.6)), (SILVER, disc(36, 57, 17)), (INK, disc(36, 57, 6.5)), (CREAM, rounded(66, 33, 98, 52, 4)), *[(INK, [(x, 38), (x, 43)], 1.8) for x in (72, 78, 90)], (RED, [(84, 35.5), (84, 49.5)], 2.4), (GOLD, disc(74, 66, 7)), (INK, [(74, 66), (77.5, 61.5)], 2.2), *[(c, [(88, y), (96, y)], 5) for c, y in ((RED, 62), (TEAL, 71))], (CREAM, [(69, 81), (96, 81)], 3)])
 
 
 def tv():
@@ -502,11 +504,10 @@ def home():
 
 
 def people():
-    """Two star figures, arm in arm."""
-    def one(c, x, y, t, tape, wind):
-        f = lambda q: moved(q, x, y, 1, t); ends = [(0, -25), (25, -7), (15, 27), (-15, 27), (-25, -7)]; b = f([(0, 12)])[0]; n = f([(0, 17)])[0]
-        return tied(c, f(smooth((0, -22), (12, -12), (18, -4), (14, 10), (9, 17), (0, 14), (-9, 17), (-14, 10), (-18, -4), (-12, -12))), f(disc(0, -22, 12)), lines=[(f([(0, 0), e]), 17) for e in ends], at=n, tape=tape, wind=wind, long=30, prints=[(INK, f(disc(-4.4, -23, 2.5))), (INK, f(disc(4.4, -23, 2.5))), (INK, f(smooth((-4.6, -16.5), (0, -13.6), (4.6, -16.5), closed=False)), 2.4)], folds=.55)
-    return [*one(GREEN, 28, 36, -8, ROSE, 5), *one(ORANGE, 80, 42, 8, SKY, -5)]
+    """A tall one in blue and a short one in a red dress, hand in hand."""
+    tall = tied(BLUE, disc(29, 18, 16, 17), smooth((17, 36), (41, 36), (44, 52), (42, 70), (16, 70), (14, 52)), lines=[([(20, 42), (7, 62)], 12), ([(38, 42), (54, 62)], 12), ([(22, 68), (20, 91)], 13), ([(36, 68), (38, 91)], 13)], at=(20, 95), tape=GOLD, long=11, wind=4, folds=.6, prints=[("#C98A5E", disc(29, 20, 19, 17)), (INK, smooth((10, 22), (15, 14), (24, 12), (36, 13), (43, 22), (50, 8), (29, -6), (8, 8))), *[(INK, disc(x, 20, 1.9)) for x in (23, 35)], (INK, smile(29, 26, 5, 3), 2), ("#C98A5E", disc(5, 65, 6.5)), ("#C98A5E", disc(55, 64, 6.5)), (GREEN, [(8, 67), (50, 67), (50, 100), (8, 100)]), (GOLD, [(10, 50), (48, 50)], 5), (WHITE, [(10, 97), (48, 97)], 8)])
+    small = tied(RED, disc(79, 38, 15, 15), disc(62, 30, 7.5), disc(96, 30, 7.5), smooth((71, 52), (87, 52), (99, 82, 1), (59, 82, 1)), lines=[([(72, 56), (56, 63)], 11), ([(86, 56), (101, 68)], 11), ([(72, 80), (72, 93)], 11), ([(86, 80), (86, 93)], 11)], at=(86, 97), tape=TEAL, long=10, wind=4, folds=.6, prints=[(GOLD, disc(79, 34, 28, 19)), ("#FFD3AE", smooth((66, 38), (71, 33), (79, 31), (87, 33), (92, 38), (91, 48), (79, 54), (67, 48))), *[(INK, disc(x, 40, 1.9)) for x in (74, 84)], (INK, smile(79, 45.5, 4.2, 2.6), 2), ("#FFD3AE", disc(103, 70, 6.5)), ("#FFD3AE", disc(55, 63, 6)), (WHITE, [(57, 77), (101, 77)], 4), ("#FFD3AE", [(60, 83), (98, 83), (98, 91), (60, 91)]), (VIOLET, [(60, 91), (98, 91), (98, 102), (60, 102)])])
+    return [*tall, *small]
 
 
 def plants():
