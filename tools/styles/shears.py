@@ -52,9 +52,9 @@ class Hedge(Soap):
         if sh is not None: C = C * sh[k]
         s.C[q] = C * (1 - m) + (c[k] if c.ndim == 3 else c) * m; s.A[q] = np.maximum(s.A[q], m[..., 0])
 
-    def bush(s, pts, color, high=1., deep=20., plane=0, holes=(), cuts=(), bloom=None, rough=.22, twigs=0, shade=.62, leaf=None, grow=1., fall=.30):
+    def bush(s, pts, color, high=1., deep=20., plane=0, holes=(), cuts=(), bloom=None, rough=.22, twigs=0, shade=.62, leaf=None, grow=1., fall=.30, lift=0.):
         """A clipped form. The light lies on the form first, the leaves follow it. plane: a flat face with clipped edges that are so wide, in place of something round; cuts: (line, width) clipped into it as a groove;
-        bloom: (kind, color, size, how much of it is covered); twigs: how many stick out; grow: larger or smaller leaves; fall: how much darker it gets toward the ground."""
+        bloom: (kind, color, size, how much of it is covered); twigs: how many stick out; grow: larger or smaller leaves; lift: more light on flowers in the shade; fall: how much darker it gets toward the ground."""
         s.count += 1; no = s.count; size, slim = LEAF.get(color, (2.4, .55)); size = (leaf or size) * grow; p = uneven(pts, rough, no); sl, a = s.cut(p, 2); m = s.mask(p, sl, a)
         for h in holes: m = m * (1 - s.mask(h, sl, a))
         if s.A.any() and shade: s.under(m, sl, 1.6, 1.8, shade)
@@ -65,6 +65,7 @@ class Hedge(Soap):
         f = np.clip(f * .98 + .10, 0, 1.05) * (1 + fall * (.45 - (gy - gy.min()) / max(np.ptp(gy), 1))) + .07 * cloudy(gx, gy, 9, no); g = np.zeros_like(f)
         for line, w in cuts: g = np.maximum(g, step(w * .62, w * .30, away_line(line, gx, gy)))
         f = np.clip(f * (1 - .7 * g), 0, 1.1); c = rgb(color); cool, warm = c * np.array([.24, .34, .50], F), np.clip(c * np.array([1.24, 1.22, 1.16], F) + np.array([.10, .10, .07], F), 0, 1)
+        if color in (COPPER, YEW): cool, c, warm = cool * (1.5 if color == YEW else 1.15), c * 1.10, np.clip(warm * 1.13, 0, 1)      # dark leaves need more light where it falls
         def tone(l): l = np.clip(l, 0, 1)[..., None]; q = np.where(l < .55, cool + (c - cool) * l / .55, c + (warm - c) * (l - .55) / .45); return q
         base = m * step(size * .16, size * .60, big(d, m.shape)); F2 = big(f, m.shape); s.C[sl] = s.C[sl] * (1 - base[..., None]) + tone(F2) * .30 * base[..., None] * np.array([.8, .95, 1.], F); s.A[sl] = np.maximum(s.A[sl], base); kinds = leaves(round(size, 2), slim); along = np.arctan2(dx, -dy)
         def paint(gap, seed, up, spread, least=-9., share=1., aligned=0., glint=0.):
@@ -82,7 +83,7 @@ class Hedge(Soap):
                 for i in range(n1):
                     x, y = gx.min() + (i + .5 * (j % 2) + .55 * (dice(i, j, no + 50) - .5)) * gap, gy.min() + (j + .55 * (dice(i, j, no + 51) - .5)) * gap * .88; kx, ky = int(np.clip((x - gx.min()) * px, 0, wq - 1)), int(np.clip((y - gy.min()) * py, 0, hq - 1))
                     if d[ky, kx] > r * .5 and g[ky, kx] < .4 and cloudy(np.array(x), np.array(y), r * 2.3, no + 3) * .75 + .5 < much * 1.0 + .12 * (dice(i, j, no + 54) - .5): q.append((dice(i, j, no + 52), x, y, f[ky, kx], int(dice(i, j, no + 53) * 9)))
-            for _, x, y, l, w in sorted(q): s.bloom(x, y, r * (.84 + .28 * (w % 4) / 3), kind, col, w, .58 + .50 * min(max(l, 0), 1))
+            for _, x, y, l, w in sorted(q): s.bloom(x, y, r * (.84 + .28 * (w % 4) / 3), kind, col, w, .58 + lift + (.50 - lift) * min(max(l, 0), 1))
         return s
 
     def bloom(s, x, y, r, kind="rose", color=RED, way=0, light=1.):
@@ -108,6 +109,10 @@ class Hedge(Soap):
         s.C[sl] = s.C[sl] * (1 - m[..., None]) + C * m[..., None]; s.A[sl] = np.maximum(s.A[sl], m); return s
 
     def pot(s, x, y0, y1, w, color=CLAY): d = w * .74; s.round_(joined([(x - w / 2 + 1, y0 + 4), (x + w / 2 - 1, y0 + 4)], [(x + d / 2, y1 - 1)], arc(x, y1 - 1, d / 2, 0, 180, 2)), color); return s.round_(joined(arc(x, y0 + 5, w / 2 + 1.5, 0, 180, 1.8), arc(x, y0, w / 2 + 1.5, 180, 360, 1.8)), color)
+    def stone(s, x, y0, y1, w, color="#DDCBA4"):
+        """A foot of old stone, turned."""
+        z = (y1 - y0) / 4; d = w * .62; f = lambda y, r, h: s.round_(joined(arc(x, y + h, r, 0, 180, 1.6), arc(x, y, r, 180, 360, 1.6)), color); f(y1 - z - .5, w / 2, z * .6); s.round_([(x - d / 2, y0 + z), (x + d / 2, y0 + z), (x + d / 2 + 1.5, y1 - z), (x - d / 2 - 1.5, y1 - z)], color); return f(y0 + 1, w / 2 - 1, z * .6)
+    def lawn(s, x0, x1, y=106, h=11): m = (x0 + x1) / 2; return s.bush(f"M{x0} {y}C{x0 + 2} {y - h * .8} {m - (m - x0) * .5} {y - h} {m} {y - h}C{m + (x1 - m) * .5} {y - h} {x1 - 2} {y - h * .8} {x1} {y}Z", BOX, deep=h * .7, grow=.85)
     def tub(s, x0, x1, y0, y1): return s.round_(joined([(x0, y0), (x1, y0)], [(x1 - 3, y1 - 1)], arc((x0 + x1) / 2, y1 - 1, (x1 - x0) / 2 - 3, 0, 180, 1.8)), "#B98350", stripes=11, bands=((y0 + (y1 - y0) * .24, 2, "#6E7684"), (y0 + (y1 - y0) * .74, 2, "#6E7684")))
     def trough(s, x0, x1, y0, y1): s.bar(box(x0 + 2, y0 + 1, x1 - 2, y1), CLAY, wood=True, deep=5, ang=0); return s.bar(box(x0, y0, x1, y0 + 5), CLAY, wood=True, deep=3, ang=0)
 
