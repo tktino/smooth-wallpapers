@@ -403,9 +403,9 @@ Seventy-two sets, 61 icons in each. Every app is a thing of its own, not a sign 
 
 <img src="docs/icons/toy-shelf.webp" width="760" alt="61 round, colorful icons with soft shadows">
 
-**Pastel Shelf**: the round things of Toy Shelf in milky pastel, soft and quiet.
+**Pastel Shelf**: little things carved from pastel soap, with glowing edges and a bit of foam.
 
-<img src="docs/icons/pastel-shelf.webp" width="760" alt="61 round icons in pastel with soft shadows">
+<img src="docs/icons/pastel-shelf.webp" width="760" alt="61 things carved from pastel soap">
 
 **Glass Shelf**: things of violet and blue glass, with a small warm light inside.
 

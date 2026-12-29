@@ -343,20 +343,20 @@
   {
    "id": "pastel-shelf",
    "name": "Pastel Shelf",
-   "about": "The round things of Toy Shelf in milky pastel, soft and quiet.",
+   "about": "Little things carved from pastel soap, with glowing edges and a bit of foam: a harp, a pelican, a dog in his bath.",
    "tags": [
-    "round",
+    "soap",
+    "carved",
     "pastel",
-    "soft",
-    "light and shadow"
+    "soft"
    ],
    "colors": [
-    "#F29AA3",
-    "#F6C08F",
-    "#F3E08F",
-    "#86DDB5",
-    "#9DB8F2",
-    "#C6A2EE"
+    "#F597AC",
+    "#F9B286",
+    "#F3D478",
+    "#7ED0AA",
+    "#86BDEE",
+    "#B79AEA"
    ],
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
@@ -365,14 +365,14 @@
     "drawn": "all",
     "halo": {
      "width": 1.2,
-     "solid": 0.75
+     "solid": 0.95
     }
    },
    "night": {
     "drawn": "all",
     "halo": {
      "width": 1.2,
-     "solid": 0.75
+     "solid": 0.95
     }
    }
   },

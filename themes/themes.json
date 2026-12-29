@@ -1938,15 +1938,15 @@
    "preview": {
     "day": {
      "path": "themes/liquid-chrome/preview/day.webp",
-     "bytes": 40148,
-     "sha256": "a49842782d218a5e138ead196338612f71b835a9d22780daf13a04ee45a25c55",
+     "bytes": 46244,
+     "sha256": "b13e87e15a465e47c71ba526105ab0fb51da8830ac5270b51940010a03de1777",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/liquid-chrome/preview/night.webp",
-     "bytes": 37498,
-     "sha256": "357dfc9ad6c7188622fb965148508594eb10e06113ac8543c8e612c73b87e3df",
+     "bytes": 43342,
+     "sha256": "40cf04de87d9d61e8921ac02e968e3b59f6c42cef8b65551350c6255710e2371",
      "w": 540,
      "h": 1170
     }
@@ -2133,15 +2133,15 @@
    "preview": {
     "day": {
      "path": "themes/shell-room/preview/day.webp",
-     "bytes": 45874,
-     "sha256": "e73a733701c0f1b7eed47b541e1040049bf0fc09669e529572d753faa6f89d9d",
+     "bytes": 52252,
+     "sha256": "8259f2a3047bbe3b56885775b5096bef32661051bd71fee7232b1408a455b589",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/shell-room/preview/night.webp",
-     "bytes": 45272,
-     "sha256": "a137ffda1c686c30c38b94f4da4877c260cf281e5f87cb5f11a639972a9904fd",
+     "bytes": 50554,
+     "sha256": "e60c1db97d161d670a6be207dd8c611ca86c332a9843e780f24c568475365959",
      "w": 540,
      "h": 1170
     }

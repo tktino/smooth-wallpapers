@@ -639,7 +639,7 @@ Things of a street, built of thick glazed tiles in cobalt, sea green, honey and 
 Toy Shelf	Spielzeugregal
 Round things in bright colors, each with real light and a soft shadow of its own.	Runde Dinge in kräftigen Farben, jedes mit echtem Licht und einem eigenen weichen Schatten.
 Pastel Shelf	Pastellregal
-The round things of Toy Shelf in milky pastel, soft and quiet.	Die runden Dinge aus dem Spielzeugregal in milchigem Pastell, sanft und leise.
+Little things carved from pastel soap, with glowing edges and a bit of foam: a harp, a pelican, a dog in his bath.	Kleine Dinge aus pastellfarbener Seife geschnitzt, mit leuchtenden Kanten und etwas Schaum: eine Harfe, ein Pelikan, ein Hund in der Wanne.
 Glass Shelf	Glasregal
 Things of violet and blue glass, with a small warm light inside.	Dinge aus violettem und blauem Glas, mit einem kleinen warmen Licht darin.
 Veined stone, soft pink, and one red lamp.	Geäderter Stein, sanftes Rosa und eine rote Lampe.
@@ -1533,7 +1533,7 @@ Things of a street, built of thick glazed tiles in cobalt, sea green, honey and 
 Toy Shelf	Étagère à jouets
 Round things in bright colors, each with real light and a soft shadow of its own.	Des objets tout ronds aux couleurs vives, chacun avec une vraie lumière et son ombre douce.
 Pastel Shelf	Étagère pastel
-The round things of Toy Shelf in milky pastel, soft and quiet.	Les objets ronds de l’étagère à jouets en pastel laiteux, tout en douceur.
+Little things carved from pastel soap, with glowing edges and a bit of foam: a harp, a pelican, a dog in his bath.	De petits objets sculptés dans du savon pastel, aux bords lumineux, avec un peu de mousse : une harpe, un pélican, un chien au bain.
 Glass Shelf	Étagère de verre
 Things of violet and blue glass, with a small warm light inside.	Des objets en verre violet et bleu, avec une petite lumière chaude à l’intérieur.
 Veined stone, soft pink, and one red lamp.	De la pierre veinée, un rose doux et une lampe rouge.
@@ -2434,7 +2434,7 @@ Things of a street, built of thick glazed tiles in cobalt, sea green, honey and 
 Toy Shelf	Estante de juguetes
 Round things in bright colors, each with real light and a soft shadow of its own.	Objetos redondeados de colores vivos, cada uno con luz real y su propia sombra suave.
 Pastel Shelf	Estante pastel
-The round things of Toy Shelf in milky pastel, soft and quiet.	Los objetos redondeados del estante de juguetes en tonos pastel lechosos, suaves y serenos.
+Little things carved from pastel soap, with glowing edges and a bit of foam: a harp, a pelican, a dog in his bath.	Cositas talladas en jabón pastel, con bordes luminosos y un poco de espuma: un arpa, un pelícano, un perro en el baño.
 Glass Shelf	Estante de cristal
 Things of violet and blue glass, with a small warm light inside.	Objetos de cristal violeta y azul, con una pequeña luz cálida dentro.
 Veined stone, soft pink, and one red lamp.	Piedra veteada, rosa suave y una lámpara roja.
@@ -3353,7 +3353,7 @@ Things of a street, built of thick glazed tiles in cobalt, sea green, honey and 
 Toy Shelf	おもちゃの棚
 Round things in bright colors, each with real light and a soft shadow of its own.	まるみのある、色あざやかなものたち。ひとつひとつに本物の光とやわらかな影があります。
 Pastel Shelf	パステルの棚
-The round things of Toy Shelf in milky pastel, soft and quiet.	「おもちゃの棚」のまるいものたちを、ミルクのようなパステルカラーで。やさしく、静かに。
+Little things carved from pastel soap, with glowing edges and a bit of foam: a harp, a pelican, a dog in his bath.	パステルカラーの石けんを彫った小さなもの。ふちは光を通し、泡も少し。ハープ、ペリカン、おふろの犬。
 Glass Shelf	ガラスの棚
 Things of violet and blue glass, with a small warm light inside.	紫と青のガラスでできたものたち。中に小さなあたたかい明かりがともっています。
 Veined stone, soft pink, and one red lamp.	筋の入った石と、やわらかなピンクと、赤いランプがひとつ。
@@ -4272,7 +4272,7 @@ Things of a street, built of thick glazed tiles in cobalt, sea green, honey and 
 Toy Shelf	장난감 선반
 Round things in bright colors, each with real light and a soft shadow of its own.	둥글둥글하고 색이 선명한 물건들. 하나하나 진짜 빛과 부드러운 그림자가 있어요.
 Pastel Shelf	파스텔 선반
-The round things of Toy Shelf in milky pastel, soft and quiet.	장난감 선반의 둥근 물건들을 우윳빛 파스텔로. 부드럽고 차분해요.
+Little things carved from pastel soap, with glowing edges and a bit of foam: a harp, a pelican, a dog in his bath.	파스텔색 비누를 깎아 만든 작은 물건들. 은은하게 빛나는 가장자리와 약간의 거품. 하프, 펠리컨, 목욕하는 강아지.
 Glass Shelf	유리 선반
 Things of violet and blue glass, with a small warm light inside.	보랏빛과 푸른빛 유리로 만든 물건들. 안에 작고 따뜻한 불빛이 있어요.
 Veined stone, soft pink, and one red lamp.	결이 있는 돌, 은은한 분홍, 그리고 붉은 램프 하나.
