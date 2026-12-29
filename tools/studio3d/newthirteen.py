@@ -91,8 +91,8 @@ THINGS = {
 """, ""),
     "paperplane": ("""
     float3 q = turnz(turny(turnx(p, 1.05), .40), .42);
-    for (int i = 0; i < 2; i++) { float s = i == 0 ? -1.0 : 1.0; float3 c = turnz(q, .20 * s); float wing = max(max(abs(c.y) - .022, s * -c.z), (s * c.z - (.78 - c.x) * .46) * .9); wing = max(wing, max(c.x - .86, -c.x - .72)); ADD(wing, 71) }
-    ADD(max(max(abs(q.z) - .024, q.y), max((-q.y - (.86 - q.x) * .24) * .9, max(q.x - .86, -q.x - .68))), 105)
+    for (int i = 0; i < 2; i++) { float s = i == 0 ? -1.0 : 1.0; float3 c = turnz(q, .20 * s); float wing = max(max(abs(c.y) - .022, s * -c.z), (s * c.z - (.78 - c.x) * .46) * .9); wing = max(wing, max(c.x - .86, -c.x - .72)); ADD(wing, 105) }
+    ADD(max(max(abs(q.z) - .024, q.y), max((-q.y - (.86 - q.x) * .24) * .9, max(q.x - .86, -q.x - .68))), 71)
 """, ""),
     "binoculars": ("""
     float3 q = turny(turnx(p, .30), .40);
