@@ -3092,15 +3092,15 @@
    "preview": {
     "day": {
      "path": "themes/onyx-glow/preview/day.webp",
-     "bytes": 49392,
-     "sha256": "28360e1fe6bc6796848b9c0b947a484ba7988860a8cb5b5a8b160229f48864e9",
+     "bytes": 59030,
+     "sha256": "938e39a1f1095d1f6aaa0ab0426c82e47270448254d0dc9a899b0b7f482fc6b0",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/onyx-glow/preview/night.webp",
-     "bytes": 44750,
-     "sha256": "4c6deb5e10b0b99e4d9eeeaaece1459a503284cd2d23069bffc26bbc739ff544",
+     "bytes": 56246,
+     "sha256": "3cfb9b8e92f1f3b6b8d8eb30f169b49b1fc64c1a05825ca1dfda273047ac26f1",
      "w": 540,
      "h": 1170
     }
