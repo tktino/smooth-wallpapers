@@ -404,6 +404,37 @@ def raised(s, night, dock):
     s.lay(a[0], (k == 0) & lit); s.lay(a[3], (k == 0) & ~lit); s.lay(a[1], (k == 1) & lit); s.lay(a[2], (k == 1) & ~lit); s.lay(face, (k == 2) | (k == 3)); s.lay(a[2], (k == 4) & lit); s.lay(a[0] if not night else a[1], (k == 4) & ~lit)
 
 
+def hedge(s, night, dock):
+    """A clipped hedge around the card: small leaves of box in three layers, and a daisy now and then. Along the edges it repeats after 24 units."""
+    g = np.random.default_rng(29); r = s.r; far = np.pi / 2 * r; spots = []
+    def at(k, u, e):                                    # the place u along side k and its corner, e inside; and the direction of the edge there
+        if u < 104 - 2 * r:
+            x, y, t = r + u, e, 0.0
+        else:
+            t = (u - (104 - 2 * r)) / r; x, y = 104 - r + (r - e) * np.sin(t), r - (r - e) * np.cos(t)
+        for _ in range(k):
+            x, y = 104 - y, x
+        return x, y, t + k * np.pi / 2
+    for k in range(4):
+        for layer, (many, lo, hi) in enumerate(((46, .4, 5.9), (44, .5, 5.2), (34, .7, 4.6))):
+            part = [(b, e, *g.random(3)) for b, e in zip((np.arange(many) + g.random(many) * .8) * 24 / many, g.uniform(lo, hi, many))]; n = round(many * far / 24)
+            all_ = [(layer, i / many, b - r % 24 + 24 * j, *q) for i, (b, *q) in enumerate(part) for j in range(-1, 6)]; all_ = [q for q in all_ if 0 <= q[2] < 104 - 2 * r]
+            all_ += [(layer, i / n, 104 - 2 * r + (i + g.random() * .8) * far / n, g.uniform(lo, hi), *g.random(3)) for i in range(n)]; spots += [(o[:2], at(k, *o[2:4]), o[4:], layer, o[3]) for o in all_]
+    s.lay("#0B1A10" if not night else "#050E16", soft((6.4 - s.e) * 1.1) * soft(s.e * 3) * .30); s.lay("#17351C" if not night else "#0E2430", soft((5.2 - s.e) * 2.2) * soft(s.e * 3))
+    low, high = [rgb(c) for c in (("#2E6530", "#8DBB4E") if not night else ("#1F4550", "#5E8E92"))]
+    def patch(x, y, w):
+        a, b = max(0, int((y - w) * 3)), max(0, int((x - w) * 3)); z = np.s_[a:int((y + w) * 3) + 2, b:int((x + w) * 3) + 2]; q = Sheet.__new__(Sheet); q.x, q.y, q.c, q.a = s.x[z] - x, s.y[z] - y, s.c[z], s.a[z]; return z, q
+    for _, (x, y, t), (turn, tone, size), layer, e in sorted(spots, key=lambda o: o[0]):
+        z, q = patch(x, y, 3.2); t = t + (turn - .5) * 2.4 * np.clip(.3 + e * .3, 0, 1); ca, sa = np.cos(t), np.sin(t); p, w = q.x * ca + q.y * sa, q.y * ca - q.x * sa; long = 1.45 + .55 * size
+        d = np.abs(w) - (.40 + .28 * long) * np.clip(1 - (p / long) ** 2, 0, 1); a = soft(-d * 3) * (np.abs(p) < long)
+        q.lay("#06120A", soft((.35 - d) * 2) * (np.abs(p) < long + .3) * .30); light = np.clip(.10 + .22 * layer + .30 * tone - .16 * (q.x + q.y) + (.16 if w.size else 0) * np.sign(w * (ca + sa)) - .035 * e, 0, 1)[..., None]
+        q.lay(low * (1 - light) + high * light, a); q.lay(high, soft((.13 - np.abs(w)) * 3) * a * .45); s.c[z], s.a[z] = q.c, q.a
+    for k in range(4):
+        for u, e in ((104 - 2 * r + far * .30, 3.0), (104 - 2 * r + far * .78, 3.6)):
+            x, y, t = at(k, u, e); z, q = patch(x, y, 3.4); d = np.hypot(q.x, q.y); v = np.arctan2(q.y, q.x) + k; petal = 2.15 * (.62 + .38 * np.abs(np.cos(v * 5.5)) ** .6) - d
+            q.lay("#06120A", soft((petal + .5) * 1.6) * .4); white = rgb("#FFFDF4" if not night else "#C9D6DC"); q.lay(white * np.clip(1.02 - .05 * (q.x + q.y) - .20 * (d < 1.0), 0, 1)[..., None], soft(petal * 3)); q.lay("#F2B632" if not night else "#C79A3E", soft((.82 - d) * 3)); q.lay("#FFE48A" if not night else "#E8C66C", soft((.36 - np.hypot(q.x + .2, q.y + .2)) * 3) * .8); s.c[z], s.a[z] = q.c, q.a
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -453,6 +484,7 @@ OF = {
     "red-rowboat": ("watercolor", wash, 0, 25, 24, "Lora", "Soft", "Red Rowboat", "The paint is still wet. So is the river.", ("#17343A", "#FBF6EA", "#B23A2C"), ("#F3EBD9", "#142440", "#F2B25E")),
     "ripple-pond": ("crochet", shells, 0, 25, 24, "Nunito", "Soft", "Ripple Pond", "Somebody made this pond on a rainy weekend.", ("#17363C", "#FBF4E4", "#B53A2A"), ("#F4EAD4", "#122A44", "#F0B24C")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
+    "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "office-blue": ("office-blue", glints, 6, 16, 20, "Inter", "Soft", "Office Blue", "The meeting is over. The sea is still there.", ("#16294F", "#F1F5FA", "#1F4F9C"), ("#EAF1FC", "#13224A", "#FFD98A")),
 }
 

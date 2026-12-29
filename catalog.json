@@ -37928,6 +37928,149 @@
      "h": 280
     }
    }
+  },
+  {
+   "id": "after-the-shears",
+   "name": "After the Shears",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "garden",
+    "topiary",
+    "hedge",
+    "hare",
+    "bird",
+    "leaves",
+    "sunset",
+    "moon",
+    "lantern",
+    "fireflies",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#163724",
+    "#476598",
+    "#30513A",
+    "#C2B3A0"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/after-the-shears/preview/thumb.webp",
+     "bytes": 19568,
+     "sha256": "27e8f17d1286cde9e6ee28223ad0c9fa90bff0fabc1cc8d4f96f222b8b55a042",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/after-the-shears/preview/tall.webp",
+     "bytes": 112114,
+     "sha256": "9759fc29b03cfc426e91da328922a95ad6d4046d9dfbb67da686707bcd64e855",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/after-the-shears/preview/wide.webp",
+     "bytes": 93148,
+     "sha256": "254eacb772e2184c28118e2f77a9aaf103ff1abff68d733dd0c2494af82e124b",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/after-the-shears/tall-1.webp",
+      "bytes": 516600,
+      "sha256": "944dbaae8b7d3af9833cf31d86b2f0d99f3370ab74b24c34deaa9db28d987e22",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/after-the-shears/wide-1.webp",
+      "bytes": 633378,
+      "sha256": "f6882d8fb1e56298ab3ee903323edb16c92095ba9a4127dbfdcaa01f5aff9646",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/after-the-shears/front-tall-1.webp",
+      "bytes": 107068,
+      "sha256": "4325ccbf5b335af4c9c5958e8876cd3c3dd9eb63c762c17b1229595620acd89d",
+      "w": 1082,
+      "h": 1096
+     },
+     "frontWide": {
+      "path": "wallpapers/after-the-shears/front-wide-1.webp",
+      "bytes": 129140,
+      "sha256": "0a890b5fcfd2dad853c4594412db29d478cde837cb4a62cde6198e6254b724e8",
+      "w": 2200,
+      "h": 655
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/after-the-shears/tall-3.webp",
+      "bytes": 370180,
+      "sha256": "5301dc7f00ab36857da22b228ba208cf1b4adf149d93cf752067242c996eaf24",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/after-the-shears/wide-3.webp",
+      "bytes": 440006,
+      "sha256": "1690922281661d30a0e39a1e240145cd1f5e5ca27f59ec5126e7e02c0af4f326",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/after-the-shears/front-tall-3.webp",
+      "bytes": 82960,
+      "sha256": "159a1d9c9d3998941ba0c2e691d9894988de1df9010469a0d68b49804345c02f",
+      "w": 1082,
+      "h": 1096
+     },
+     "frontWide": {
+      "path": "wallpapers/after-the-shears/front-wide-3.webp",
+      "bytes": 100380,
+      "sha256": "b507576021e9751bede4d245b4016ee76c411b5dc6febb91f099f82074eaff1e",
+      "w": 2200,
+      "h": 655
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/after-the-shears/depth-tall.webp",
+     "bytes": 2030,
+     "sha256": "ed158ff64d119287778cf990b0716a863bb07f08ea17c42a65c4954223326e7b",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/after-the-shears/depth-wide.webp",
+     "bytes": 3212,
+     "sha256": "26b484e6a9b7fb86406d126067be5692079308142ccfe18b8757aa13c04ad9ec",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2178
+    ],
+    "wide": [
+     0.5,
+     0.2178
+    ]
+   }
   }
  ]
 }
