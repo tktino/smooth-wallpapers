@@ -26,6 +26,24 @@ room("book-nook", hero=(0, 2.0, .22), eye=2.35, tall=4.0, wide=3.4, sun=(-.55, .
         float side = (i % 2 == 0) ? 1.0 : -1.0;
         ADD(rod(p, float3(x, y + .085, .52), float3(x0 + .07 * sin((t + 1.0) * .9 + float(v)), y, .52), .011), 16)
         ADD(egg(p - float3(x + side * .065, y, .54), float3(.070, .040, .022)), 16) } }
+    for (int r = 0; r < 3; r++) { float y = 3.30 - .105 * float(r); float z = .50 + .055 * float(r);                      // a roof of single tiles
+      float x = p.x + (r % 2 == 0 ? 0.0 : .085); x = x - .17 * floor(x / .17 + .5); float2 q = float2(x, p.y - y);
+      float tile = min(box2(q - float2(0, .06), float2(.078, .06), .012), length(q) - .078); ADD(push(tile, p.z - z, .028, .016), 20) }
+    for (int b = 0; b < 6; b++) {                                                                                          // bushes of single leaves
+      float3 at = b == 0 ? float3(-.84, 2.98, .55) : (b == 1 ? float3(.86, 3.02, .55) : (b == 2 ? float3(-.80, -.62, .42) : (b == 3 ? float3(.84, -.64, .46) : (b == 4 ? float3(-1.45, 2.30, .25) : float3(1.45, .80, .25)))));
+      float3 r = b < 2 ? float3(.34, .26, .20) : float3(.24, .22, .18); float3 c = p - at; float o = length(c / r);
+      if (o < 1.30) { float3 cell = floor(c / .082); float3 f = c - (cell + .5) * .082; float turn = 6.28 * h1(cell + float(b));
+        float2 t = rot(float2(f.x, f.y), turn); float leaf = egg(float3(t.x, t.y, f.z), float3(.043, .024, .016));
+        int tone = h1(cell + 7.0) > .5 ? 16 : 15; ADD(max(leaf, (o - 1.0) * .18) * .6, tone) }
+      else ADD((o - 1.15) * .16, 16) }
+    for (int i = 0; i < 40; i++) { float t = float(i); float3 at = float3((h1(float3(t, 1, 2)) - .5) * 2.0, -.75 + 3.9 * h1(float3(t, 3, 4)), .30 + .5 * h1(float3(t, 5, 6)));
+      if (i % 4 != 0) at.x = (at.x < 0.0 ? -1.0 : 1.0) * (.72 + .28 * abs(at.x));                                           // glints, mostly at the sides
+      ADD(ball(p - at, .007 + .006 * h1(float3(t, 7, 8))), 19) }
+    { float3 c = p - float3(-.24, -.72, .46); ADD(egg(c, float3(.14, .11, .12)), 21) ADD(rod(c, float3(.10, -.02, 0), float3(.23, .08, 0), .022), 21) ADD(ringy(float3(c.x + .14, c.z, c.y), .065, .018), 21) ADD(ball(c - float3(0, .125, 0), .030), 4) }
+    for (int i = 0; i < 2; i++) { float3 c = p - float3(.02 + .24 * float(i), -.79, .52 - .06 * float(i)); ADD(cyl(c, .065, .055, .02), 21) ADD(ringy(c - float3(0, .055, 0), .060, .010), 4) }
+    for (int i = 0; i < 3; i++) { ADD(box(p - float3(-.56, -.81 + .068 * float(i), .40), float3(.15 - .02 * float(i), .030, .10), .012), 11 + (i * 2) % 4) }
+    for (int i = 0; i < 3; i++) { float3 c = p - float3(.50 + .10 * float(i), -.79 - (i == 1 ? -.03 : 0.0), .48); float tall = i == 1 ? .085 : .055; ADD(cyl(c, .036, tall, .012), 22) ADD(egg(c - float3(0, tall + .045, 0), float3(.018, .038, .018)), 19) }
+    for (int i = 0; i < 2; i++) { float3 c = p - float3(.93 - .10 * float(i), -.80 + .02 * float(i), .62); ADD(cyl(c, .022, .045, .01), 21) ADD(max(egg(c - float3(0, .05, 0), float3(.062, .048, .062)), .04 - c.y), 20) }
     """, look="""
     if (id < 1.5) m = plaster(p, lin(0x56678C), .7);
     else if (id < 2.5) m = boards(p, lin(0x4A2A18), lin(0x6E4226), .22);
@@ -39,6 +57,11 @@ room("book-nook", hero=(0, 2.0, .22), eye=2.35, tall=4.0, wide=3.4, sun=(-.55, .
     else if (id < 12.5) m = lacquer(lin(0x4E8A55), .25);
     else if (id < 13.5) m = lacquer(lin(0xD9A23A), .25);
     else if (id < 14.5) m = lacquer(lin(0x7A62A8), .25);
-    else m = lacquer(lin(0x5FA84A), .18);
+    else if (id < 15.5) m = lacquer(lin(0x8CCB52), .2);
+    else if (id < 16.5) m = lacquer(lin(0x3F8F3C), .2);
+    else if (id < 19.5) { m = shine(lin(0xFFD27A)); m.glow = float3(1.6, 1.05, .45); }
+    else if (id < 20.5) { m = lacquer(lin(0xB4432C), .3); m.col *= .85 + .3 * noise(p * 14.0); }
+    else if (id < 21.5) m = lacquer(lin(0xEDE3CF), .05);
+    else m = lacquer(lin(0xB0302A), .1);
     """, lamp=[((0, 2.50, .75), .22, (.90, .62, .30)), ((-1.3, .9, 1.6), .25, (.80, .52, .28))],
     lights={0: dict(lamp=6.0), 1: dict(lamp=4.0), 2: dict(lamp=16.0), 3: dict(lamp=22.0, power=.30, room=(.022, .028, .055), much=.22)})
