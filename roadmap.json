@@ -445,6 +445,11 @@
      "t": "Choose whether a tap opens the dock too",
      "s": "next",
      "who": "app"
+    },
+    {
+     "t": "The dock slides off the screen whole, never sliced at the gesture bar",
+     "s": "next",
+     "who": "app"
     }
    ]
   },
