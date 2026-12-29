@@ -28,7 +28,7 @@ THINGS = {
 """, ""),
     "trafficlight": ("""
     float3 q = turny(p, .46); q.z += .22;
-    ADD(bar_(q, float3(0, -.82, 0), float3(0, -.60, 0), .22, .22), 86) ADD(egg(q - float3(0, -.86, 0), float3(.50, .13, .36)), 92)
+    ADD(bar_(q, float3(0, -.68, 0), float3(0, -.60, 0), .22, .22), 86) ADD(egg(q - float3(0, -.86, 0), float3(.50, .13, .36)), 92)
     ADD(box(q - float3(0, .18, 0), float3(.52, .80, .24), .18), 14)
     for (int i = 0; i < 3; i++) { float y = .68 - .50 * float(i); int c = i == 0 ? 106 : (i == 1 ? 104 : 108); ADD(egg(q - float3(0, y, .23), float3(.245, .220, .13)), c)
       { float3 s = q - float3(0, y + .03, .31); ADD(max(both(abs(length(s.xy) - .272) - .036, abs(s.z) - .13, .012), -s.y) * .9, 14) } }
