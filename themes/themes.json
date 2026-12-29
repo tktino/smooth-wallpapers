@@ -9150,20 +9150,20 @@
    "icons": "office-blue",
    "shape": "Soft",
    "font": "Inter",
-   "corner": 16,
+   "corner": 8,
    "needs": 1,
    "preview": {
     "day": {
      "path": "themes/office-blue/preview/day.webp",
-     "bytes": 53742,
-     "sha256": "75ccc270a39cd00f7fc24b8da33cf7086d3cc1c9b43e28eded3528444d123006",
+     "bytes": 58680,
+     "sha256": "35d0bbadcacbd43eb35c820b1bf214773f470bf47ea14f1371fc92a8453d92b0",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/office-blue/preview/night.webp",
-     "bytes": 48248,
-     "sha256": "84db279e77766e546006caa21f84a38810d4fb9db75279b0521ed6c86c947868",
+     "bytes": 53520,
+     "sha256": "56417a536dd92c2ca5284d33f77516750550a50144c7b0bd292df89e0dadf047",
      "w": 540,
      "h": 1170
     }
@@ -9171,36 +9171,36 @@
    "files": {
     "day/border.webp": {
      "path": "themes/office-blue/day/border.webp",
-     "bytes": 378,
-     "sha256": "dfc6503e8c2567332345fcc5bb4a563fcdfaba0f1fd3914305cb39508e83a2dc",
+     "bytes": 400,
+     "sha256": "81158858c2edde6717010f38c6f16da4c658246fbc8637954794a3180464b271",
      "w": 312,
      "h": 312
     },
     "day/dock.webp": {
      "path": "themes/office-blue/day/dock.webp",
-     "bytes": 594,
-     "sha256": "8a8a863b9acbb0dc87f8bc227714d5831690c56925e5e6f1051b229480dcd55e",
+     "bytes": 496,
+     "sha256": "0a68798eb7034ab8c6380388806ba7d270f27df8d7b3b7f634840ae4e0df067b",
      "w": 312,
      "h": 312
     },
     "day/plate-0.webp": {
      "path": "themes/office-blue/day/plate-0.webp",
-     "bytes": 1694,
-     "sha256": "bf6719642d0e005ce89980d32b4a7b4631c073a11823f3abafa267cfaad0d0bc",
+     "bytes": 298,
+     "sha256": "8d49617639e86753e6d2034e7bf4ec84d6991a0d3345a0471c98ca091f333f36",
      "w": 432,
      "h": 432
     },
     "day/plate-1.webp": {
      "path": "themes/office-blue/day/plate-1.webp",
-     "bytes": 1672,
-     "sha256": "556dffee8571ac16cf6e93d73fa1cf8249d400efc890273831e54d835b7ee859",
+     "bytes": 324,
+     "sha256": "502ceca923436fca8fbc3fac91622870b16fa981a2187d5ef6be7b1157e66209",
      "w": 432,
      "h": 432
     },
     "day/plate-2.webp": {
      "path": "themes/office-blue/day/plate-2.webp",
-     "bytes": 1454,
-     "sha256": "bcdb0cb502e33eeb15164e3cac702846989221d8c60fdfc67b8d0f7102695453",
+     "bytes": 336,
+     "sha256": "c339c6c71941b4f01a6936377d4a5270efd06e94c919a7145a01db9ee91c05b2",
      "w": 432,
      "h": 432
     },
@@ -9213,36 +9213,36 @@
     },
     "night/border.webp": {
      "path": "themes/office-blue/night/border.webp",
-     "bytes": 388,
-     "sha256": "86bc3b90fe6e43b75b762059bf78083c3e939bd7ffcd524ed5bade7a062ae7d5",
+     "bytes": 374,
+     "sha256": "5368540185da9ca8aac61815d1a004398cd3e6fae0808e79f90465eb4988eab7",
      "w": 312,
      "h": 312
     },
     "night/dock.webp": {
      "path": "themes/office-blue/night/dock.webp",
-     "bytes": 604,
-     "sha256": "20ae99d9a3c314fcc85f41145d7dc411ef794a3e0c32c7a66111b8c558ce871d",
+     "bytes": 476,
+     "sha256": "5df32da1b23d0ec65109d4e9b5d02d648190095bb23557b29c60abbe3955dfca",
      "w": 312,
      "h": 312
     },
     "night/plate-0.webp": {
      "path": "themes/office-blue/night/plate-0.webp",
-     "bytes": 708,
-     "sha256": "6018a2423c230cea43436834e6953187352d4efcc7efd8d7bb321457a2e7bddf",
+     "bytes": 292,
+     "sha256": "a76f3440ecd7cf6ebadb87264a73a8186763bbdbacd50c5728c870ea5bdc5732",
      "w": 432,
      "h": 432
     },
     "night/plate-1.webp": {
      "path": "themes/office-blue/night/plate-1.webp",
-     "bytes": 730,
-     "sha256": "5c16a1e574be939d733f6f18a5f9a99cfbee344fbddd817cb300d266315c2604",
+     "bytes": 318,
+     "sha256": "837af3a802118d10670ac34ca8f213815292febab7fc9b160bab0e958b8044c9",
      "w": 432,
      "h": 432
     },
     "night/plate-2.webp": {
      "path": "themes/office-blue/night/plate-2.webp",
-     "bytes": 816,
-     "sha256": "7304a86dd96a7222fb04f9f9de7067039c71972a1384c56c92b818e4025fc4ff",
+     "bytes": 328,
+     "sha256": "3a2726b45fce1e1975d5fc4b3c86adcd7bbd77119b48e2c985b8b0fad577e580",
      "w": 432,
      "h": 432
     },
@@ -9254,7 +9254,7 @@
      "h": 48
     }
    },
-   "bytes": 9126,
+   "bytes": 3730,
    "day": {
     "ink": "#16294F",
     "panel": "#F1F5FA",
@@ -9272,7 +9272,7 @@
      "tile": "day/tile.webp",
      "border": "day/border.webp",
      "slice": 120,
-     "corner": 48,
+     "corner": 24,
      "inset": 20
     },
     "dock": {
@@ -9300,7 +9300,7 @@
      "tile": "night/tile.webp",
      "border": "night/border.webp",
      "slice": 120,
-     "corner": 48,
+     "corner": 24,
      "inset": 20
     },
     "dock": {

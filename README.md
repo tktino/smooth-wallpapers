@@ -663,9 +663,9 @@ Eighty-four sets, 61 icons in each. Every app is a thing of its own, not a sign 
 
 <img src="docs/icons/sixteen-colors.webp" width="760" alt="61 pixel pictures in sixteen colors: a telephone with its handset lifted, a filing cabinet, a red alarm clock, a globe on its foot">
 
-**Office Blue**: cool blues, cream and silver, 32 dots wide, with a dotted shadow.
+**Office Blue**: clear blues, silver and gold, 32 dots wide, with every shade mixed from fine dots.
 
-<img src="docs/icons/office-blue.webp" width="760" alt="61 pixel pictures in blue, cream and silver: a paper plane, an open letter, ring binders, a wristwatch, a brass bell">
+<img src="docs/icons/office-blue.webp" width="760" alt="61 pixel pictures in clear colors: ring binders, a calculator with green digits, two dictionaries, a strip of film behind a photo">
 
 **Drawn, on Dark**: colored chalk on broken slate, drawn by lamplight. The light is chalk, the shadow is left to the stone.
 
