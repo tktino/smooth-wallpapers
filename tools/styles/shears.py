@@ -4,8 +4,9 @@ from functools import lru_cache
 from whittle import *
 from whittle import uneven, away, big, smooth
 
-BOX, YEW, OLIVE, COPPER, GOLD, LIME, PLUM = "#5FB03C", "#36945C", "#AECDBB", "#C0563A", "#F0C63A", "#A6D644", "#A0446E"
-PINK, RED, WHITE, BLUE, LAVENDER, ORANGE, SUN, CLAY, BARK = "#F27FA6", "#DE2F3C", "#FFFBF2", "#6FA4EE", "#9A78DC", "#F58A2C", "#FBCB34", "#CC6E48", "#8A6038"
+BOX, YEW, OLIVE, COPPER, PRIVET = "#5C8246", "#2F6455", "#97A79B", "#6E3543", "#9FA662"
+PINK, RED, WHITE, BLUE, LAVENDER, ORANGE, SUN, CLAY, BARK = "#F27FA6", "#DE2F3C", "#FFFBF2", "#5E97EE", "#9468DC", "#F5862A", "#FBCB34", "#B9694A", "#7E5C3A"
+LEAF = {BOX: (2.3, .62), YEW: (2.3, .40), OLIVE: (3.5, .27), COPPER: (2.7, .62), PRIVET: (2.5, .52)}      # length and slimness
 TURNS, LARGE = 20, 3
 
 
@@ -17,8 +18,8 @@ def leaves(size, slim):
         z = size * K * (.80 + .2 * k); n = int(z / 2 + 4)
         for a in range(TURNS):
             t = 2 * math.pi * a / TURNS; y, x = np.mgrid[-n:n + 1, -n:n + 1].astype(F); u, v = (x * math.cos(t) + y * math.sin(t)) / (z / 2), (-x * math.sin(t) + y * math.cos(t)) / (z / 2); w = slim * np.clip(1 - u * u, 0, 1) ** .9 * (1 - .34 * u); e = (w - np.abs(v)) * z / 2; m = np.clip(e + .5, 0, 1) * (np.abs(u) < 1)
-            side = math.copysign(1, L[0] * -math.sin(t) + L[1] * math.cos(t)); lit = .17 * np.tanh(v * 9 * side) + .16 * np.exp(-(v / .05) ** 2) - .15 * np.clip(1 - e / 2.2, 0, 1) - .10 * u
-            sh = np.roll(np.asarray(Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.6)), F) / 255, (2, 2), (0, 1)); out.append((m[..., None], lit[..., None], (1 - .50 * sh)[..., None], n))
+            side = math.copysign(1, L[0] * -math.sin(t) + L[1] * math.cos(t)); lit = .10 * np.tanh(v * 7 * side) + .07 * np.exp(-(v / .07) ** 2) - .07 * np.clip(1 - e / 1.8, 0, 1)
+            sh = np.roll(np.asarray(Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.6)), F) / 255, (2, 2), (0, 1)); out.append((m[..., None], lit[..., None], (1 - .42 * sh)[..., None], n))
     return out
 
 
@@ -26,12 +27,18 @@ def leaves(size, slim):
 def flower(kind, r, color, way):
     """One flower seen from above: its colors and how much it covers."""
     z = r * K; n = int(z * 1.12 + 3); y, x = np.mgrid[-n:n + 1, -n:n + 1].astype(F); x, y = x / z, y / z; q = np.hypot(x, y); t = np.arctan2(y, x) + way * 1.37; c = rgb(color); one = np.ones(q.shape + (1,), F); light = np.clip(.62 - .42 * x - .5 * y, 0, 1.2)
-    if kind == "rose":
-        edge = .93 + .07 * np.cos(5 * t); turn = np.mod(q * 3.3 - t / 2 / np.pi * 1. + .16 * np.sin(3 * t), 1); v = .16 + 1.0 * turn ** .7 * step(1, .90, turn) - .22 * step(.4, 0, q); a = np.clip((edge - q) * z + .5, 0, 1); C = (c ** 2.4 * .50) * (1 - v[..., None]) + (c * .60 + .40 * c ** .40) * v[..., None]; C = C * (.74 + .42 * light)[..., None]
-    elif kind == "daisy":
-        p = np.abs(np.mod(t * 11 / 2 / np.pi, 1) - .5) * 2; a = np.clip((.98 - .20 * p ** 3 - q) * z + .5, 0, 1) * np.clip(1.25 - np.clip(p - .74, 0, 1) * 4 * step(.3, .6, q), 0, 1); C = c * one * (.78 + .24 * light - .22 * p ** 4)[..., None]; k = np.clip((.31 - q) * z + .5, 0, 1)[..., None]; C = C * (1 - k) + rgb(SUN) * (.70 + .45 * light)[..., None] * k
-    elif kind == "four":                                  # small ones with four petals, as in a ball of hydrangea
-        p = np.abs(np.cos(2 * t)); a = np.clip((.52 + .46 * p ** .6 - q) * z + .5, 0, 1); C = c * one * (.72 + .36 * light - .16 * (1 - p) ** 2)[..., None]; k = np.clip((.15 - q) * z + .5, 0, 1)[..., None]; C = C * (1 - k) + (.6 * rgb(SUN) + .4) * k
+    if kind == "rose":                                    # petals that lie over each other, from the outside in; the heart is dark, the rims are light
+        a = np.zeros_like(q); C = np.zeros(q.shape + (3,), F); deep, rim = c ** 2.6 * .42, c * .42 + .58 * c ** .35
+        for ring, (m, far, big_, up) in enumerate(((6, .52, .47, 1.), (5, .37, .42, .96), (4, .23, .35, .88), (3, .11, .25, .74))):
+            for k in range(m):
+                w = 2 * np.pi * (k + .5 * ring) / m + way * 1.3 + .25 * (dice(k, ring, way) - .5); z_ = big_ * (.94 + .14 * dice(k, ring, way + 9)); X, Y = x - far * math.cos(w), y - far * math.sin(w); u, v = X * math.cos(w) + Y * math.sin(w), -X * math.sin(w) + Y * math.cos(w); d = np.hypot(u * 1.12, v * .92) / z_
+                e = np.clip((1 - d) * z_ * z + .5, 0, 1); sh = np.clip(1.22 - np.hypot((u + .05) * 1.0, v * .9) / z_, 0, .3) / .3; C *= (1 - .34 * sh * (1 - e))[..., None]; f = np.clip(.5 + .5 * u / z_, 0, 1) ** 1.2; f = np.clip(f * up * (.72 + .46 * light) + .22 * step(.80, .97, d) * step(-.2, .5, u / z_), 0, 1); C = C * (1 - e[..., None]) + (deep + (rim - deep) * f[..., None]) * e[..., None]; a = np.maximum(a, e)
+        k = step(.13, .03, q)[..., None]; C = C * (1 - .7 * k) + deep * .5 * .7 * k
+    elif kind == "daisy":                                 # each leans another way, no two petals are quite alike
+        lean = way * 1.1; s_, o_ = math.sin(lean), math.cos(lean); U, V = x * o_ + y * s_, (-x * s_ + y * o_) / (.74 + .05 * (way % 5)); q2, t2 = np.hypot(U, V), np.arctan2(V, U) + way; k = np.floor(t2 * 12 / 2 / np.pi); p = np.abs(np.mod(t2 * 12 / 2 / np.pi, 1) - .5) * 2; far = .98 - .16 * dice(np.mod(k, 12), way, 3)
+        a = np.clip((far - .22 * p ** 3 - q2) * z + .5, 0, 1) * np.clip(1.25 - np.clip(p - .72, 0, 1) * 4 * step(.3, .6, q2), 0, 1); C = c * one * (.74 + .22 * light - .20 * p ** 4 - .14 * step(.62, .28, q2) + .08 * (dice(np.mod(k, 12), way, 4) - .5))[..., None]; hx, hy = x + .05 * s_, y - .05 * o_; h = np.hypot(hx, hy); k = np.clip((.30 - h) * z + .5, 0, 1)[..., None]; C = C * (1 - .3 * step(.42, .28, h)[..., None]) * (1 - k) + rgb("#F2B21E") * (.62 + .5 * light)[..., None] * k
+    elif kind == "four":                                  # small ones with four petals
+        s_, o_ = math.sin(way), math.cos(way); U, V = x * o_ + y * s_, (-x * s_ + y * o_) / (.80 + .06 * (way % 4)); q2 = np.hypot(U, V); p = np.abs(np.cos(2 * np.arctan2(V, U))); a = np.clip((.40 + .56 * p ** .55 - q2) * z + .5, 0, 1); C = c * one * (.60 + .34 * light + .12 * step(.4, .9, q2) - .22 * (1 - p) ** 2)[..., None]; k = np.clip((.15 - q2) * z + .5, 0, 1)[..., None]; C = C * (1 - k) + (.6 * rgb(SUN) + .4) * k
     else:                                                 # berry
         a = np.clip((.94 - q) * z + .5, 0, 1); C = c * one * (.42 + .72 * light)[..., None] + (step(.30, .10, np.hypot(x + .34, y + .38)) * .85)[..., None]
     return a[..., None], C, n
@@ -45,35 +52,37 @@ class Hedge(Soap):
         if sh is not None: C = C * sh[k]
         s.C[q] = C * (1 - m) + (c[k] if c.ndim == 3 else c) * m; s.A[q] = np.maximum(s.A[q], m[..., 0])
 
-    def bush(s, pts, color, high=1., deep=20., leaf=3.7, slim=.60, holes=(), cuts=(), bloom=None, rough=.35, twigs=2, thick=1., shade=.62, lumps=.16):
-        """A clipped form. cuts: (line, width) clipped into it as a groove; bloom: (kind, color, size, how much of it is covered) for flowers; twigs: how many stick out."""
-        s.count += 1; no = s.count; p = uneven(pts, rough, no); sl, a = s.cut(p, 2); m = s.mask(p, sl, a)
+    def bush(s, pts, color, high=1., deep=20., plane=0, holes=(), cuts=(), bloom=None, rough=.22, twigs=0, shade=.62, leaf=None, grow=1., fall=.30):
+        """A clipped form. The light lies on the form first, the leaves follow it. plane: a flat face with clipped edges that are so wide, in place of something round; cuts: (line, width) clipped into it as a groove;
+        bloom: (kind, color, size, how much of it is covered); twigs: how many stick out; grow: larger or smaller leaves; fall: how much darker it gets toward the ground."""
+        s.count += 1; no = s.count; size, slim = LEAF.get(color, (2.4, .55)); size = (leaf or size) * grow; p = uneven(pts, rough, no); sl, a = s.cut(p, 2); m = s.mask(p, sl, a)
         for h in holes: m = m * (1 - s.mask(h, sl, a))
-        if s.A.any() and shade: s.under(m, sl, 1.5, 1.7, shade)
-        H, W = m.shape; hq, wq = -(-H // Q), -(-W // Q); gy, gx = np.mgrid[0:hq, 0:wq].astype(F); gx, gy = (gx + .5) * W / wq / K + a[0] / K, (gy + .5) * H / hq / K + a[1] / K
+        if s.A.any() and shade: s.under(m, sl, 1.6, 1.8, shade)
+        H, W = m.shape; hq, wq = -(-H // Q), -(-W // Q); gy, gx = np.mgrid[0:hq, 0:wq].astype(F); gx, gy = (gx + .5) * W / wq / K + a[0] / K, (gy + .5) * H / hq / K + a[1] / K; px, py = wq * K / W, hq * K / H
         ins = np.asarray(Image.fromarray((m * 255).astype(np.uint8)).resize((wq, hq), Image.BOX), F) / 255; d = away(p, gx, gy)
         for h in holes: d = np.minimum(d, away(h, gx, gy))
-        d = np.where(ins > .5, d, -d); R = min(deep, max(d.max(), 1)); t = np.clip(d / R, 0, 1); body = smooth(R * .66 * high * (1 - (1 - t) ** 2.3), 3); dy, dx = np.gradient(body); dy, dx = dy / (H / hq / K), dx / (W / wq / K); f = (-dx * LN[0] - dy * LN[1] + .85 * LN[2]) / np.sqrt(dx * dx + dy * dy + .72)
-        f = np.clip((f + .06) / 1.0, 0, 1) + lumps * 1.4 * cloudy(gx, gy, 8, no) + lumps * .8 * cloudy(gx, gy, 4, no + 1) - .30 * np.exp(-np.clip(d, 0, 99) / 1.6) * step(-.2, .6, (gx - gx.mean()) / max(np.ptp(gx), 1) + (gy - gy.mean()) / max(np.ptp(gy), 1)); g = np.zeros_like(f)
+        d = np.where(ins > .5, d, -d); R = min(plane or deep, max(d.max(), 1)); t = np.clip(d / R, 0, 1); body = smooth(R * high * (1.05 * t if plane else .74 * np.sqrt(np.clip(1 - (1 - t) ** 2, 0, 1))), 4 if plane else 6); dy, dx = np.gradient(body); dy, dx = dy * py, dx * px; k = np.sqrt(dx * dx + dy * dy + .8); f = (-dx * L[0] * 1.02 - dy * L[1] * 1.12 + .80 * L[2]) / k
+        f = np.clip(f * .98 + .10, 0, 1.05) * (1 + fall * (.45 - (gy - gy.min()) / max(np.ptp(gy), 1))) + .07 * cloudy(gx, gy, 9, no); g = np.zeros_like(f)
         for line, w in cuts: g = np.maximum(g, step(w * .62, w * .30, away_line(line, gx, gy)))
-        f = f * (1 - .72 * g); c = rgb(color); dark, lit = c ** 1.9 * .34, np.clip(c ** .62 * .90 + .16 * np.array([.95, 1., .55], F), 0, 1); base = m * step(-.1, .9, big(d, m.shape)); s.C[sl] = s.C[sl] * (1 - base[..., None]) + dark * .8 * base[..., None]; s.A[sl] = np.maximum(s.A[sl], base)
-        kinds = leaves(leaf, slim)
-        def paint(gap, seed, up, least=-9., share=1.):
+        f = np.clip(f * (1 - .7 * g), 0, 1.1); c = rgb(color); cool, warm = c * np.array([.24, .34, .50], F), np.clip(c * np.array([1.24, 1.22, 1.16], F) + np.array([.10, .10, .07], F), 0, 1)
+        def tone(l): l = np.clip(l, 0, 1)[..., None]; q = np.where(l < .55, cool + (c - cool) * l / .55, c + (warm - c) * (l - .55) / .45); return q
+        base = m * step(size * .16, size * .60, big(d, m.shape)); F2 = big(f, m.shape); s.C[sl] = s.C[sl] * (1 - base[..., None]) + tone(F2) * .30 * base[..., None] * np.array([.8, .95, 1.], F); s.A[sl] = np.maximum(s.A[sl], base); kinds = leaves(round(size, 2), slim); along = np.arctan2(dx, -dy)
+        def paint(gap, seed, up, spread, least=-9., share=1., aligned=0., glint=0.):
             n1, n2 = int(np.ptp(gx) / gap) + 2, int(np.ptp(gy) / gap) + 2; i, j = np.meshgrid(np.arange(n1), np.arange(n2)); i, j = i.ravel(), j.ravel(); order = np.argsort(dice(i, j, seed + 5)); i, j = i[order], j[order]
-            x, y = gx.min() + (i + dice(i, j, seed)) * gap, gy.min() + (j + dice(i, j, seed + 1)) * gap; kx, ky = np.clip(((x - gx.min()) / (W / wq / K)).astype(int), 0, wq - 1), np.clip(((y - gy.min()) / (H / hq / K)).astype(int), 0, hq - 1); D, f0, g0 = d[ky, kx], f[ky, kx], g[ky, kx]; r0, r1, r2 = dice(i, j, seed + 2), dice(i, j, seed + 3), dice(i, j, seed + 4)
-            for q in np.nonzero((D > .25 * leaf * .6) & (f0 > least) & (r2 < share * (1 - .75 * g0)))[0]:
-                l = f0[q] + up + .26 * (r1[q] - .5); col = dark + (c - dark) * min(max(l, 0) / .58, 1) if l < .58 else c + (lit - c) * min((l - .58) / .52, 1); col = col * (1 + .10 * np.array([r0[q] - .5, .4 * (r2[q] - .5), -(r0[q] - .5)], F)); m_, v, sh, n = kinds[int(r0[q] * TURNS) % TURNS + TURNS * int(r1[q] * LARGE)]; s.put(x[q], y[q], m_, np.clip(col * (1 + 1.5 * v), 0, 1), n, sh)
-        paint(leaf * .50 / thick, no * 17, -.20); paint(leaf * .52 / thick, no * 17 + 6, .06); paint(leaf * .62 / thick, no * 17 + 12, .22, .40, .8)
+            x, y = gx.min() + (i + dice(i, j, seed)) * gap, gy.min() + (j + dice(i, j, seed + 1)) * gap; kx, ky = np.clip(((x - gx.min()) * px).astype(int), 0, wq - 1), np.clip(((y - gy.min()) * py).astype(int), 0, hq - 1); D, f0, g0 = d[ky, kx], f[ky, kx], g[ky, kx]; r0, r1, r2, r3 = (dice(i, j, seed + k) for k in (2, 3, 4, 6)); steep = np.clip(np.hypot(dx, dy)[ky, kx] * 1.6, 0, 1)
+            way = np.where(r3 < aligned * steep, along[ky, kx] + (r0 - .5) * 1.1, r0 * 2 * np.pi); col = tone(f0 + up + spread * (r1 - .5)) * (1 + .13 * np.stack([r2 - .5, .3 * (r0 - .5), .5 - r2], -1)); sky = (dice(i, j, seed + 7) < glint) & (f0 > .45); col = np.where(sky[:, None], col * .55 + .45 * np.array([.74, .86, .96], F) * np.clip(f0, 0, 1)[:, None], col)
+            for q in np.nonzero((D > size * .20) & (f0 > least) & (r2 < share * (1 - .85 * g0)))[0]: m_, v, sh, n = kinds[int(way[q] / 2 / np.pi * TURNS) % TURNS + TURNS * int(r1[q] * LARGE)]; s.put(x[q], y[q], m_, np.clip(col[q] * (1 + 1.3 * v), 0, 1), n, sh)
+        paint(size * .56, no * 17, -.22, .16); paint(size * .60, no * 17 + 8, -.03, .20, share=.86, aligned=.5); paint(size * .80, no * 17 + 16, .13, .20, .34, .62, .8, .10)
         for k in range(twigs):                            # a few grew since the last clipping
-            up = p[p[:, 1] < np.percentile(p[:, 1], 45)]; e = up[int(dice(k, no, 41) * len(up))]; o = e - p.mean(0); o = o / max(np.hypot(*o), 1e-6); o = turned([o], (dice(k, no, 42) - .5) * 70, (0, 0))[0]
-            for z in range(3): m_, v, sh, n = kinds[int(np.degrees(np.arctan2(o[1], o[0]) + (z - 1) * .7) / 360 * TURNS) % TURNS + TURNS * 2]; w = e + o * (.5 + .9 * z); s.put(w[0], w[1], m_, np.clip((c + (lit - c) * .5) * (1 + 1.5 * v), 0, 1), n, sh)
+            up = p[p[:, 1] < np.percentile(p[:, 1], 35)]; e = up[int(dice(k, no, 41) * len(up))]; o = e - p.mean(0); o = o / max(np.hypot(*o), 1e-6); o = turned([o], (dice(k, no, 42) - .5) * 50, (0, 0))[0]; s.stem([e - o * 1.5, e + o * 4.4], .7)
+            for z in range(5): m_, v, sh, n = kinds[int((np.arctan2(o[1], o[0]) + (-1) ** z * .8 * (z < 4)) / 2 / np.pi * TURNS) % TURNS + TURNS * 2]; w = e + o * (.8 + 1.05 * z) + np.array([-o[1], o[0]]) * (-1) ** z * .9 * (z < 4); s.put(w[0], w[1], m_, np.clip(warm * .95 * (1 + 1.3 * v), 0, 1), n, sh)
         if bloom:
-            kind, col, r, much = bloom; gap = r * 1.62 / math.sqrt(max(much, .05)); q = []; n1, n2 = int(np.ptp(gx) / gap) + 2, int(np.ptp(gy) / gap) + 2
+            kind, col, r, much = bloom; gap = r * 1.72 / math.sqrt(max(much, 1)); q = []; n1, n2 = int(np.ptp(gx) / gap) + 2, int(np.ptp(gy) / gap / .88) + 2
             for j in range(n2):
                 for i in range(n1):
-                    x, y = gx.min() + (i + .5 * (j % 2) + .5 * (dice(i, j, no + 50) - .5)) * gap, gy.min() + (j + .5 * (dice(i, j, no + 51) - .5)) * gap * .9; kx, ky = int(np.clip((x - gx.min()) / (W / wq / K), 0, wq - 1)), int(np.clip((y - gy.min()) / (H / hq / K), 0, hq - 1))
-                    if d[ky, kx] > r * .42 and g[ky, kx] < .4: q.append((dice(i, j, no + 52), x, y, f[ky, kx], int(dice(i, j, no + 53) * 7)))
-            for _, x, y, l, w in sorted(q): s.bloom(x, y, r * (.88 + .2 * (w % 3) / 2), kind, col, w, .68 + .44 * min(max(l, 0), 1))
+                    x, y = gx.min() + (i + .5 * (j % 2) + .55 * (dice(i, j, no + 50) - .5)) * gap, gy.min() + (j + .55 * (dice(i, j, no + 51) - .5)) * gap * .88; kx, ky = int(np.clip((x - gx.min()) * px, 0, wq - 1)), int(np.clip((y - gy.min()) * py, 0, hq - 1))
+                    if d[ky, kx] > r * .5 and g[ky, kx] < .4 and cloudy(np.array(x), np.array(y), r * 2.3, no + 3) * .75 + .5 < much * 1.0 + .12 * (dice(i, j, no + 54) - .5): q.append((dice(i, j, no + 52), x, y, f[ky, kx], int(dice(i, j, no + 53) * 9)))
+            for _, x, y, l, w in sorted(q): s.bloom(x, y, r * (.84 + .28 * (w % 4) / 3), kind, col, w, .58 + .50 * min(max(l, 0), 1))
         return s
 
     def bloom(s, x, y, r, kind="rose", color=RED, way=0, light=1.):
