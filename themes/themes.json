@@ -32,7 +32,8 @@
     "paper-fleet",
     "red-rowboat",
     "ripple-pond",
-    "sixteen-colors"
+    "sixteen-colors",
+    "office-blue"
    ]
   },
   {
@@ -89,7 +90,8 @@
     "plant-press",
     "shingle-bay",
     "red-rowboat",
-    "ripple-pond"
+    "ripple-pond",
+    "office-blue"
    ]
   },
   {
@@ -121,7 +123,8 @@
     "slow-parade",
     "shingle-bay",
     "paper-fleet",
-    "red-rowboat"
+    "red-rowboat",
+    "office-blue"
    ]
   },
   {
@@ -8241,6 +8244,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 23
+    }
+   }
+  },
+  {
+   "id": "office-blue",
+   "name": "Office Blue",
+   "kind": "scene",
+   "about": "The meeting is over. The sea is still there.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "far-light",
+   "icons": "office-blue",
+   "shape": "Soft",
+   "font": "Inter",
+   "corner": 16,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/office-blue/preview/day.webp",
+     "bytes": 53742,
+     "sha256": "75ccc270a39cd00f7fc24b8da33cf7086d3cc1c9b43e28eded3528444d123006",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/office-blue/preview/night.webp",
+     "bytes": 48248,
+     "sha256": "84db279e77766e546006caa21f84a38810d4fb9db75279b0521ed6c86c947868",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/office-blue/day/border.webp",
+     "bytes": 378,
+     "sha256": "dfc6503e8c2567332345fcc5bb4a563fcdfaba0f1fd3914305cb39508e83a2dc",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/office-blue/day/dock.webp",
+     "bytes": 594,
+     "sha256": "8a8a863b9acbb0dc87f8bc227714d5831690c56925e5e6f1051b229480dcd55e",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/office-blue/day/plate-0.webp",
+     "bytes": 1694,
+     "sha256": "bf6719642d0e005ce89980d32b4a7b4631c073a11823f3abafa267cfaad0d0bc",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/office-blue/day/plate-1.webp",
+     "bytes": 1672,
+     "sha256": "556dffee8571ac16cf6e93d73fa1cf8249d400efc890273831e54d835b7ee859",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/office-blue/day/plate-2.webp",
+     "bytes": 1454,
+     "sha256": "bcdb0cb502e33eeb15164e3cac702846989221d8c60fdfc67b8d0f7102695453",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/office-blue/day/tile.webp",
+     "bytes": 44,
+     "sha256": "b90fccd35e1a5408531737e484b9fa004546bf3e4f1ee57918c4832fd64de877",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/office-blue/night/border.webp",
+     "bytes": 388,
+     "sha256": "86bc3b90fe6e43b75b762059bf78083c3e939bd7ffcd524ed5bade7a062ae7d5",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/office-blue/night/dock.webp",
+     "bytes": 604,
+     "sha256": "20ae99d9a3c314fcc85f41145d7dc411ef794a3e0c32c7a66111b8c558ce871d",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/office-blue/night/plate-0.webp",
+     "bytes": 708,
+     "sha256": "6018a2423c230cea43436834e6953187352d4efcc7efd8d7bb321457a2e7bddf",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/office-blue/night/plate-1.webp",
+     "bytes": 730,
+     "sha256": "5c16a1e574be939d733f6f18a5f9a99cfbee344fbddd817cb300d266315c2604",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/office-blue/night/plate-2.webp",
+     "bytes": 816,
+     "sha256": "7304a86dd96a7222fb04f9f9de7067039c71972a1384c56c92b818e4025fc4ff",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/office-blue/night/tile.webp",
+     "bytes": 44,
+     "sha256": "cecca8672754c060d743afc5d9e8215e12bcb9d8e8b7669e52124936dc58f66d",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 9126,
+   "day": {
+    "ink": "#16294F",
+    "panel": "#F1F5FA",
+    "accent": "#1F4F9C",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#16294F",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 48,
+     "inset": 20
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 20
+    }
+   },
+   "night": {
+    "ink": "#EAF1FC",
+    "panel": "#13224A",
+    "accent": "#FFD98A",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#EAF1FC",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 48,
+     "inset": 20
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 20
     }
    }
   },
