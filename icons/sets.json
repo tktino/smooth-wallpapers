@@ -29,27 +29,39 @@
   {
    "id": "drawn-night",
    "name": "Drawn, on Dark",
-   "about": "The drawings on dark tiles, with the light on.",
+   "about": "Colored chalk on broken slate, drawn by lamplight: the light is chalk, the shadow is left to the stone.",
    "tags": [
+    "chalk",
+    "slate",
+    "lamplight",
     "drawn",
     "dark",
-    "night",
-    "tiles"
+    "colorful"
    ],
    "colors": [
-    "#2C3047",
-    "#171A2A",
-    "#5B8CFF",
-    "#FFD84D"
+    "#262D37",
+    "#E8503F",
+    "#FBCF4B",
+    "#4C86E0",
+    "#3DB8AE",
+    "#A3AFBC"
    ],
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "day": {
-    "look": "night"
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
    },
    "night": {
-    "look": "night"
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
    }
   },
   {
