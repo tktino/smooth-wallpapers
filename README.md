@@ -239,13 +239,13 @@ Small pictures of big pixels, always moving.
 
 Water, gardens and creatures that take their time.
 
-| **Coral Reef** | **Butterfly Garden** | **Panda Snack** | **Koi** |
+| **One Quiet Lily** | **Coral Reef** | **Butterfly Garden** | **Panda Snack** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/coral-reef/preview/motion.webp" width="200" alt="Coral Reef"> | <img src="wallpapers/butterfly-garden/preview/motion.webp" width="200" alt="Butterfly Garden"> | <img src="wallpapers/panda-snack/preview/motion.webp" width="200" alt="Panda Snack"> | <img src="wallpapers/koi/preview/motion.webp" width="200" alt="Koi"> |
-| A sea turtle glides over a bright reef. | Two butterflies, and more flowers than they can visit. | Bamboo for breakfast. Bamboo for lunch. | Three koi circle under lily pads, seen from above. |
-| <img src="wallpapers/coral-reef/preview/thumb-night.webp" width="100" alt="Coral Reef, night"> | <img src="wallpapers/butterfly-garden/preview/thumb-night.webp" width="100" alt="Butterfly Garden, night"> | <img src="wallpapers/panda-snack/preview/thumb-night.webp" width="100" alt="Panda Snack, night"> | <img src="wallpapers/koi/preview/thumb-night.webp" width="100" alt="Koi, night"> |
+| <img src="wallpapers/one-quiet-lily/preview/tall.webp" width="200" alt="One Quiet Lily"> | <img src="wallpapers/coral-reef/preview/motion.webp" width="200" alt="Coral Reef"> | <img src="wallpapers/butterfly-garden/preview/motion.webp" width="200" alt="Butterfly Garden"> | <img src="wallpapers/panda-snack/preview/motion.webp" width="200" alt="Panda Snack"> |
+| A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it. | A sea turtle glides over a bright reef. | Two butterflies, and more flowers than they can visit. | Bamboo for breakfast. Bamboo for lunch. |
+|  | <img src="wallpapers/coral-reef/preview/thumb-night.webp" width="100" alt="Coral Reef, night"> | <img src="wallpapers/butterfly-garden/preview/thumb-night.webp" width="100" alt="Butterfly Garden, night"> | <img src="wallpapers/panda-snack/preview/thumb-night.webp" width="100" alt="Panda Snack, night"> |
 
-[See all 10](gallery/nature.md)
+[See all 11](gallery/nature.md)
 
 ### Hobbies and wonders
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Eighty-nine sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Ninety sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in two looks: loose and in gold.
 
@@ -722,6 +722,10 @@ Eighty-nine sets, 61 icons in each. Every app is a thing of its own, not a sign 
 **Balsa Glider**: light frames of balsa wood covered with colored tissue, so the light shines through: a camera, a dog, a teacup.
 
 <img src="docs/icons/balsa-glider.webp" width="760" alt="61 things built from balsa strips and colored tissue">
+
+**Pocket Gloss**: rounded squares under glass, each with one whole picture in it: a balloon over fields, a leather wallet, a brass bell.
+
+<img src="docs/icons/pocket-gloss.webp" width="760" alt="61 rounded squares, each filled to the edge by one picture">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

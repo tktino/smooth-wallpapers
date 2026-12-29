@@ -1,0 +1,70 @@
+{
+  "id": "one-quiet-lily",
+  "name": "One Quiet Lily",
+  "kind": "scene",
+  "about": "Clear water, one flower, and nothing in the way.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "one-quiet-lily",
+  "icons": "pocket-gloss",
+  "shape": "Soft",
+  "font": "Inter",
+  "corner": 22,
+  "day": {
+    "ink": "#12323A",
+    "panel": "#F3F8F7",
+    "accent": "#B02E66",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#12323A",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 66,
+      "inset": 20
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 20
+    }
+  },
+  "night": {
+    "ink": "#EAF2F3",
+    "panel": "#13232F",
+    "accent": "#F7A3C4",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#EAF2F3",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 66,
+      "inset": 20
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 20
+    }
+  }
+}

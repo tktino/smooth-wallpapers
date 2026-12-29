@@ -964,6 +964,11 @@ Light frames of balsa wood covered with colored tissue, so the light shines thro
 One More Flight	Noch ein Flug
 A glider of balsa and tissue crosses the meadow with the last sun in its wing. By night the moon shines through.	Ein Gleiter aus Balsa und Papier zieht über die Wiese, die letzte Sonne im Flügel. Nachts scheint der Mond hindurch.
 Dinner is ready, and you say: just one more.	Das Essen ist fertig, und du sagst: nur noch einmal.
+Pocket Gloss	Hochglanz
+Rounded squares under glass, each with one whole picture in it: a balloon over fields, a leather wallet, a brass bell.	Abgerundete Quadrate wie unter Glas, in jedem ein ganzes Bild: ein Ballon über Feldern, eine Lederbörse, eine Messingglocke.
+One Quiet Lily	Eine stille Seerose
+A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it.	Eine Seerose auf stillem, dunklem Wasser. Nachts schließt sie sich halb, und neben ihr liegt der Mond in Streifen.
+Clear water, one flower, and nothing in the way.	Klares Wasser, eine Blüte, und nichts steht im Weg.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1934,6 +1939,11 @@ Light frames of balsa wood covered with colored tissue, so the light shines thro
 One More Flight	Encore un vol
 A glider of balsa and tissue crosses the meadow with the last sun in its wing. By night the moon shines through.	Un planeur de balsa et de papier survole le pré, le dernier soleil dans l’aile. La nuit, la lune brille à travers.
 Dinner is ready, and you say: just one more.	Le dîner est prêt, et tu dis : encore une fois, une seule.
+Pocket Gloss	Vernis de poche
+Rounded squares under glass, each with one whole picture in it: a balloon over fields, a leather wallet, a brass bell.	Des carrés arrondis comme sous verre, chacun avec une image entière : une montgolfière sur les champs, un portefeuille en cuir, une cloche en laiton.
+One Quiet Lily	Un nénuphar tranquille
+A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it.	Un nénuphar sur une eau calme et sombre. La nuit, il se referme à demi, et la lune se couche en bandes à côté de lui.
+Clear water, one flower, and nothing in the way.	De l’eau claire, une fleur, et rien qui gêne.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2912,6 +2922,11 @@ Light frames of balsa wood covered with colored tissue, so the light shines thro
 One More Flight	Un vuelo más
 A glider of balsa and tissue crosses the meadow with the last sun in its wing. By night the moon shines through.	Un planeador de balsa y papel cruza el prado con el último sol en el ala. De noche, la luna brilla a través de él.
 Dinner is ready, and you say: just one more.	La cena está lista y tú dices: solo una vez más.
+Pocket Gloss	Brillo de bolsillo
+Rounded squares under glass, each with one whole picture in it: a balloon over fields, a leather wallet, a brass bell.	Cuadrados redondeados como bajo cristal, cada uno con una imagen entera: un globo sobre los campos, una cartera de cuero, una campana de latón.
+One Quiet Lily	Un nenúfar tranquilo
+A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it.	Un nenúfar sobre agua quieta y oscura. De noche se cierra a medias, y la luna se tiende en franjas a su lado.
+Clear water, one flower, and nothing in the way.	Agua clara, una flor y nada que estorbe.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3908,6 +3923,11 @@ Light frames of balsa wood covered with colored tissue, so the light shines thro
 One More Flight	もう一回だけ
 A glider of balsa and tissue crosses the meadow with the last sun in its wing. By night the moon shines through.	バルサと薄紙のグライダーが、翼に夕日を透かして草原を渡ります。夜は月の光が透けます。
 Dinner is ready, and you say: just one more.	ごはんだよ、と呼ばれても、あと一回だけ。
+Pocket Gloss	ポケットグロス
+Rounded squares under glass, each with one whole picture in it: a balloon over fields, a leather wallet, a brass bell.	ガラスの下にあるような角の丸い四角。ひとつひとつが一枚の絵です。畑の上の気球、革の財布、真ちゅうのベル。
+One Quiet Lily	静かな睡蓮
+A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it.	静かな暗い水に浮かぶ睡蓮。夜は半分閉じて、そばの水面に月が帯になって映ります。
+Clear water, one flower, and nothing in the way.	澄んだ水と、花がひとつ。じゃまなものは何もありません。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4904,3 +4924,8 @@ Light frames of balsa wood covered with colored tissue, so the light shines thro
 One More Flight	한 번만 더
 A glider of balsa and tissue crosses the meadow with the last sun in its wing. By night the moon shines through.	발사나무와 종이로 만든 글라이더가 날개에 마지막 햇빛을 담고 풀밭을 건너요. 밤에는 달빛이 비쳐요.
 Dinner is ready, and you say: just one more.	저녁 먹으라는 소리에 이렇게 말해요. 딱 한 번만 더.
+Pocket Gloss	포켓 글로스
+Rounded squares under glass, each with one whole picture in it: a balloon over fields, a leather wallet, a brass bell.	유리 아래 놓인 듯한 둥근 사각형마다 그림이 하나씩. 들판 위의 열기구, 가죽 지갑, 놋쇠 종.
+One Quiet Lily	고요한 수련
+A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it.	고요하고 어두운 물 위의 수련. 밤이면 반쯤 닫히고, 그 곁에 달빛이 띠처럼 누워요.
+Clear water, one flower, and nothing in the way.	맑은 물과 꽃 한 송이, 거치적거리는 것은 없어요.

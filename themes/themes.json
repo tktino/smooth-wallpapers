@@ -45,7 +45,8 @@
     "whale-town",
     "the-garden-kiln",
     "long-shadow",
-    "one-more-flight"
+    "one-more-flight",
+    "one-quiet-lily"
    ]
   },
   {
@@ -117,7 +118,8 @@
     "office-blue",
     "after-the-shears",
     "lamplit-landing",
-    "the-way-over"
+    "the-way-over",
+    "one-quiet-lily"
    ]
   },
   {
@@ -153,7 +155,8 @@
     "office-blue",
     "eiderdown-hills",
     "the-way-over",
-    "hive-hour"
+    "hive-hour",
+    "one-quiet-lily"
    ]
   },
   {
@@ -178,7 +181,8 @@
     "whale-town",
     "the-garden-kiln",
     "long-shadow",
-    "one-more-flight"
+    "one-more-flight",
+    "one-quiet-lily"
    ]
   },
   {
@@ -10020,6 +10024,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 24
+    }
+   }
+  },
+  {
+   "id": "one-quiet-lily",
+   "name": "One Quiet Lily",
+   "kind": "scene",
+   "about": "Clear water, one flower, and nothing in the way.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "one-quiet-lily",
+   "icons": "pocket-gloss",
+   "shape": "Soft",
+   "font": "Inter",
+   "corner": 22,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/one-quiet-lily/preview/day.webp",
+     "bytes": 59544,
+     "sha256": "2f82215ca73923887302bdcc05016a581a41d52b6caf7360c6a02b7ebc6a5c9a",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/one-quiet-lily/preview/night.webp",
+     "bytes": 51678,
+     "sha256": "8b219750c4166ad0f65620883624dc99143ac8f28a33da454f06843ca640059d",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/one-quiet-lily/day/border.webp",
+     "bytes": 4196,
+     "sha256": "4fae888882182e15d70bdf1508817903607a775e3f344b8152cdd534224df17c",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/one-quiet-lily/day/dock.webp",
+     "bytes": 5482,
+     "sha256": "a7aa02761bccfdf0e55fa1f6264b93f8f8ffeccb98de916c9a1ece4399e0cd55",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/one-quiet-lily/day/plate-0.webp",
+     "bytes": 1084,
+     "sha256": "6d6dd7fe4171c7ae334aa799cb9e4b2b3d46fe5f33520a5baff58bb5ca564323",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/one-quiet-lily/day/plate-1.webp",
+     "bytes": 1108,
+     "sha256": "6be10acc1619e1787626fa6a383f3d14e465c145fb69de69397982f7b975fb56",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/one-quiet-lily/day/plate-2.webp",
+     "bytes": 1220,
+     "sha256": "c928dc0cb4991914cb98ffa19e457b72b1a7c1623fcf2587d47a7b28d148cea7",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/one-quiet-lily/day/tile.webp",
+     "bytes": 44,
+     "sha256": "f6c9e3589653ca0b3337e19d9a7242d0b56d7885cf59ba7fb2e2bf88d115bb24",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/one-quiet-lily/night/border.webp",
+     "bytes": 3554,
+     "sha256": "38f5e11b24b0f9ce6c9a0af82d2db3a3882e092b299292189b8e46a75b28f093",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/one-quiet-lily/night/dock.webp",
+     "bytes": 5074,
+     "sha256": "b0f17c0378927ba5c943cd677321a8d2c6f5ec8a4d98325b6616c618ef6514f6",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/one-quiet-lily/night/plate-0.webp",
+     "bytes": 652,
+     "sha256": "4b89ac486eb7ccfcdfd3882550b9406647889e2fb142017409c33784d03cf6a6",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/one-quiet-lily/night/plate-1.webp",
+     "bytes": 740,
+     "sha256": "db7de916317c272a689f4511aac7372903db9e5af7017fe631eefdd31e95a24c",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/one-quiet-lily/night/plate-2.webp",
+     "bytes": 788,
+     "sha256": "5b18f1740b3080b378f834c60127ed76c7f5301443a3b56ac647ba21ae0f870d",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/one-quiet-lily/night/tile.webp",
+     "bytes": 44,
+     "sha256": "b1ad605ecd49300f3606500a0080e4004409a9999af9490fcf8e5b23c9fa975d",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 23986,
+   "day": {
+    "ink": "#12323A",
+    "panel": "#F3F8F7",
+    "accent": "#B02E66",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#12323A",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 66,
+     "inset": 20
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 20
+    }
+   },
+   "night": {
+    "ink": "#EAF2F3",
+    "panel": "#13232F",
+    "accent": "#F7A3C4",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#EAF2F3",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 66,
+     "inset": 20
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 20
     }
    }
   },
