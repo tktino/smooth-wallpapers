@@ -158,3 +158,6 @@ CLAY = {
 }
 
 WORLDS = {"real": (REAL_HEAD + real.HEAD + real2.HEAD + real3.HEAD + real4.HEAD + real5.HEAD, {**REAL, **real.REAL, **real2.REAL, **real3.REAL, **real4.REAL, **real5.REAL}), "clay": (CLAY_HEAD, CLAY)}
+
+# Things whose glass (id 20) lets the ground through, and how much of the glass is left
+CLEAR = {"Cloud": .30}

@@ -10,12 +10,12 @@ REAL = {
     # A small cotton cloud under a glass bell
     "Cloud": ("""
     float3 q = p + float3(0, .10, 0); float r = length(q.xz);
-    ADD(cyl(q + float3(0, .74, 0), .70, .065, .03), 10) ADD(cyl(q + float3(0, .65, 0), .63, .035, .02), 10)
-    { float y = max(q.y - .28, 0.0); float shell = abs(length(float3(q.x, y, q.z)) - .575) - .012; ADD(max(shell, -q.y - .62), 20) } ADD(length(q - float3(0, .91, 0)) - .062, 20) ADD(length(float2(r - .580, q.y + .60)) - .022, 11)
-    { float3 c = q - float3(0, .12, 0); ADD((puff(c / 1.28) * 1.28 - .016 * fbm(c * 9)) * .8, 12) } ADD(rod(q, float3(0, -.62, 0), float3(0, .0, 0), .014), 11)
-    for (int i = 0; i < 5; i++) { float t = float(i) - 2; ADD(egg(q - float3(.13 * t, -.24 - .11 * fmod(t + 4, 2) , .06 * sin(t * 2)), float3(.026, .042, .026)), 13) }
+    ADD(cyl(q + float3(0, .74, 0), .86, .065, .03), 10) ADD(cyl(q + float3(0, .65, 0), .79, .035, .02), 10)
+    { float y = max(q.y - .14, 0.0); float shell = abs(length(float3(q.x, y, q.z)) - .735) - .006; ADD(max(shell, -q.y - .62), 20) } ADD(length(q - float3(0, .91, 0)) - .062, 20) ADD(length(float2(r - .740, q.y + .60)) - .022, 11)
+    { float3 c = q - float3(0, .16, 0); ADD((puff(c / 1.72) * 1.72 - .016 * fbm(c * 9)) * .8, 12) } ADD(rod(q, float3(0, -.62, 0), float3(0, .0, 0), .014), 11)
+    for (int i = 0; i < 5; i++) { float t = float(i) - 2; ADD(egg(q - float3(.19 * t, -.27 - .13 * fmod(t + 4, 2) , .06 * sin(t * 2)), float3(.046, .074, .046)), 13) }
 """, """
-    if (id > 19.5) m = glassy(float3(.96, .99, 1)); else if (id < 10.5) m = lacquer(lin(0x123A78), .07); else if (id < 11.5) m = steel(lin(0xE2B45C), .12); else if (id < 12.5) { m.col = float3(.93, .94, .95) * (1 + .05 * fbm(p * 14)); m.glow = float3(.16, .17, .18); m.rough = 1; m.sheen = float3(.16); m.bs = 46; m.bh = .006; } else { m = lacquer(lin(0x1E78C8), .03); }
+    if (id > 19.5) m = glassy(float3(.52, .80, 1)); else if (id < 10.5) m = lacquer(lin(0xB8842A), .07); else if (id < 11.5) m = steel(lin(0xE2B45C), .12); else if (id < 12.5) { m.col = float3(.93, .94, .95) * (1 + .05 * fbm(p * 14)); m.glow = float3(.55, .56, .57); m.rough = 1; m.sheen = float3(.16); m.bs = 46; m.bh = .006; } else { m = lacquer(lin(0x1E78C8), .03); }
 """),
     # A narrow brick house from the corner, slate roof, lit windows
     "Home": ("""
@@ -85,7 +85,7 @@ REAL = {
     float3 a = abs(b); float top = max(a.x, max(a.y, a.z)); float2 f = a.z >= top ? b.xy / b.z : a.x >= top ? b.yz / b.x : b.zx / b.y; float edge = 1 - max(abs(f.x), abs(f.y)); float seam = min(edge * .72, abs(abs(f.y) - .345) * .72); ADD((r - .90 + .026 * exp(-seam * seam * 1900)) * .9, 10)
     if (b.z > 0) { float3 s = float3(b.x / b.z, b.y / b.z, r - .90); ADD(max(max(abs(s.y) - .016, abs(s.x) - .36), abs(s.z) - .012) * .6, 12) float k = clamp(round(s.x / .125), -2.0, 2.0); float2 e = float2(s.x - k * .125, s.y); ADD(max(length(float2(e.x + .18 * e.y, s.z - .012 + .9 * e.y * e.y)) - .021, abs(e.y) - .105) * .6, 11) ADD(length(float3(e.x + .18 * e.y, abs(e.y) - .105, s.z)) * .6 - .013, 12) }
 """, """
-    if (id < 10.5) { float3 d = normalize(p); float3 b = float3(rot(d.xy, .35), d.z); b = float3(rot(b.xz, .55).x, b.y, rot(b.xz, .55).y); b = float3(b.x, rot(b.yz, .38)); float3 a = abs(b); float top = max(a.x, max(a.y, a.z)); float2 f = a.z >= top ? b.xy / b.z : a.x >= top ? b.yz / b.x : b.zx / b.y; float k = a.z >= top ? 1 : a.x >= top ? 2 : 3; float v = noise(float3(k * 7, floor((f.y + 1.035) / .69) * 5, 2)); m = leather(p * 2.6, 0xB4652A); m.col = m.col * (.95 + .35 * v); float edge = min(1 - max(abs(f.x), abs(f.y)), abs(abs(f.y) - .345)); m.col = m.col * (.40 + .60 * smoothstep(.0, .05, edge)); float st = abs(edge - .045); if (st < .007 && fract((abs(f.y) > .95 ? f.x : f.x) * 17) < .6) m.col = lin(0xE8D6B0); }
+    if (id < 10.5) { float3 d = normalize(p); float3 b = float3(rot(d.xy, .35), d.z); b = float3(rot(b.xz, .55).x, b.y, rot(b.xz, .55).y); b = float3(b.x, rot(b.yz, .38)); float3 a = abs(b); float top = max(a.x, max(a.y, a.z)); float2 f = a.z >= top ? b.xy / b.z : a.x >= top ? b.yz / b.x : b.zx / b.y; float k = a.z >= top ? 1 : a.x >= top ? 2 : 3; float v = noise(float3(k * 7, floor((f.y + 1.035) / .69) * 5, 2)); m = leather(p * 2.6, 0xA85A24); m.col = lin(0xA85A24) * (.86 + .10 * fbm(p * 5) + .05 * grain(p * 2.6)) * (.90 + .30 * v); m.col = mix(m.col, lin(0xC98A54), .45 * smoothstep(.15, .6, fbm(p * 2.3 + 4))); m.coatrough = .30; m.bs = 34; m.bh = .0012; float edge = min(1 - max(abs(f.x), abs(f.y)), abs(abs(f.y) - .345)); m.col = m.col * (.40 + .60 * smoothstep(.0, .05, edge)); float st = abs(edge - .045); if (st < .007 && fract((abs(f.y) > .95 ? f.x : f.x) * 17) < .6) m.col = lin(0xE8D6B0); }
     else if (id < 11.5) { m = cloth(p, float3(.80, .76, .66)); } else m = black(.5);
 """),
     # A briefcase of dark green leather, two brass locks

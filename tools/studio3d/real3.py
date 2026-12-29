@@ -3,7 +3,6 @@
 HEAD = """
 static Look printed(float3 p, float2 s, uint c, float n) { Look m = paper(p, c); float r = fract(s.y * n); float word = noise(float3(floor(s.x * 40), floor(s.y * n) * 7, 1)); if (r > .28 && r < .72 && word > -.32) m.col = m.col * .34; return m; }
 static float2 spin(float2 p, float n, float o) { float s = 6.28319 / n; float a = atan2(p.y, p.x); return rot(p, round((a - o) / s) * s + o); }
-static Look china(float3 c) { Look m; m.col = c; m.coat = 1; m.coatrough = .025; m.rough = .6; return m; }
 """
 
 REAL = {

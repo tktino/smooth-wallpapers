@@ -96,9 +96,23 @@ def make(name, n=1024, spp=1024):
     at = ((x[0] + x[-1] + 1) / 2 * p - 1.7, 1.7 - (y[0] + y[-1] + 1) / 2 * p)
     c, s = shoot(name, [(n, spp, size, at, False), (n, max(spp // 4, 64), size, at, True)])
     k = np.clip(c[..., 3:], 0, 1)
+    clear = getattr(crafted, "CLEAR", {}).get(name) if WORLD == "real" else None
+    if clear:                                                       # seen again without its glass: where only glass stands, the ground shines through
+        things = crafted.WORLDS[WORLD][1]; whole = things[name]
+        things[name] = (whole[0].replace(", 20)", " + 9.0, 20)"), whole[1])
+        try:
+            bare = np.clip(shoot(name, [(n, 64, size, at, False)])[0][..., 3:], 0, 1)
+        finally:
+            things[name] = whole
+        solid = bare + (1 - bare) * clear                           # its highlights and its edge stay
+        l = c[..., :3].mean(-1, keepdims=True); l0 = np.median(l[(k > .9) & (bare < .1)]); edge = np.asarray(Image.fromarray((k[..., 0] * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(n / 130)), F)[..., None] / 255
+        shine = np.clip((l - l0 * 1.12) / (l0 * .5), 0, 1); rim = np.clip((1 - edge) * 2.0, 0, 1)
+        thin = np.maximum(solid, np.maximum(shine, rim * .8) * (1 - bare))
     back = c[:4, :4, :3].mean((0, 1))                               # what is seen where nothing stands; it is taken out of the edges
     col = np.where(k > .004, (c[..., :3] - (1 - k) * back) / np.maximum(k, .004), 0)
     rgb = film(np.maximum(col, 0)) ** (1 / 2.2)
+    if clear:
+        k = k * np.clip(thin, 0, 1)
     im = Image.fromarray((np.concatenate([rgb, k], -1) * 255 + .5).astype(np.uint8), "RGBA")
     l = s[..., :3].mean(-1)
     l = np.asarray(Image.fromarray((np.clip(l / np.percentile(l, 98), 0, 1) * 255 + .5).astype(np.uint8)).filter(ImageFilter.GaussianBlur(n / 90)), F) / 255

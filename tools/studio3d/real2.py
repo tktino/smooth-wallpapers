@@ -10,6 +10,7 @@ static float lands(float2 g) { float d = min(land(g, float2(-103, 47), float2(27
     d = min(d, min(land(g, float2(10, 49), float2(13, 5)), min(land(g, float2(30, 54), float2(20, 9)), land(g, float2(-4, 40), float2(5.5, 4))))); d = min(d, min(land(g, float2(-2, 54), float2(3, 4.5)), min(land(g, float2(16, 63), float2(7, 7)), land(g, float2(13, 42), float2(2.6, 5)))));
     d = min(d, min(land(g, float2(85, 58), float2(60, 14)), min(land(g, float2(62, 33), float2(22, 9)), land(g, float2(46, 24), float2(9, 9))))); return min(d, min(land(g, float2(78, 21), float2(8, 12)), land(g, float2(105, 34), float2(22, 14)))); }
 static float bars(float x, float n) { return abs(fract(x * n) - .5) / n; }
+static Look china(float3 c) { Look m; m.col = c; m.coat = 1; m.coatrough = .025; m.rough = .6; return m; }
 static Look rubber(uint c) { Look m; m.col = lin(c); m.rough = .85; m.coat = .22; m.coatrough = .48; return m; }
 """
 
@@ -112,11 +113,16 @@ REAL = {
     "Food": ("""
     float3 q = tip(p, .80);
     { float r = length(q.xz); float y = .055 * smoothstep(.36, .46, r) + .035 * smoothstep(.44, .66, r); float d = max((abs(q.y - y) - .020) * .85, r - .665); ADD(smin(d, length(float2(r - .655, q.y - .088)) - .022, .02), 10) ADD(abs(length(float2(r - .36, q.y + .03))) - .025, 10) }
+    { float3 e = q - float3(-.07, .045, .03); float a = atan2(e.z, e.x); float R = .365 + .035 * sin(a * 3 + .6) + .022 * sin(a * 5 + 2) + .010 * sin(a * 9); ADD(max(length(e.xz) - R, abs(e.y) - .034 + .020 * smoothstep(-.07, .0, length(e.xz) - R)) * .7 - .006, 13) ADD(egg(e - float3(-.02, .030, .0), float3(.165, .110, .165)), 14) }
+    for (int i = 0; i < 2; i++) { float3 e = q - (i == 0 ? float3(.36, .115, -.20) : float3(.40, .100, .12)); e = i == 0 ? tip(e, .35) : float3(rot(e.xy, -.30), e.z); ADD(both(length(e) - .150, e.y - .035, .012), 15 + i) }
     { float3 f = (q - float3(-.87, .03, 0)) / float3(1.30, 1.4, 1.12); float bend = .05 * smoothstep(.0, -.55, f.z) - .04 * smoothstep(-.35, -.65, f.z); f.y = f.y - bend; float shaft = push(box2(float2(f.x, f.z - .28), float2(.030 + .030 * smoothstep(.1, .55, f.z), .42), .03), f.y, .018, .012);
       float head = push(box2(float2(f.x, f.z + .27), float2(.112, .130), .07), f.y, .016, .010); float x = clamp(round((f.x + .087) / .058), 0.0, 3.0) * .058 - .087; float tine = push(box2(float2(f.x - x, f.z + .50), float2(.017, .170), .012), f.y, .014, .008); ADD(min(smin(shaft, head, .06), tine) * .85, 11) }
     { float3 k = (q - float3(.87, .03, 0)) / float3(1.30, 1.4, 1.12); float grip = push(box2(float2(k.x, k.z - .38), float2(.050, .33), .045), k.y, .028, .020); float blade = both(box2(float2(k.x, k.z + .32), float2(.085, .40), .02), length(float2(k.x + .55, k.z + .12)) - .640, .05); ADD(min(push(blade, k.y, .011, .006), smin(grip, cyl((k - float3(0, 0, .06)).xzy, .035, .04, .01), .03)) * .9, 11) }
 """, """
-    if (id < 10.5) { float r = length(tip(p, .80).xz); m = lacquer(float3(.66, .66, .65), .03); if (abs(r - .600) < .017 || abs(r - .565) < .005) m.col = lin(0x0E3F8C); } else m = steel(lin(0xE4E4E2), .10);
+    if (id < 10.5) { float r = length(tip(p, .80).xz); m = lacquer(float3(.66, .66, .65), .03); if (abs(r - .600) < .017 || abs(r - .565) < .005) m.col = lin(0x0E3F8C); } else if (id < 12.5) m = steel(lin(0xE4E4E2), .10);
+    else if (id < 13.5) { m = china(float3(.80, .79, .75)); m.coat = .7; m.coatrough = .16; float3 q = tip(p, .80) - float3(-.07, .045, .03); float a = atan2(q.z, q.x); float R = .365 + .035 * sin(a * 3 + .6) + .022 * sin(a * 5 + 2) + .010 * sin(a * 9); float k = smoothstep(-.035, .012, length(q.xz) - R + .02 * noise(p * 14)); m.col = mix(m.col, lin(0xB8742A), k * .75); }
+    else if (id < 14.5) { m = china(lin(0xE88A06)); m.coatrough = .07; }
+    else { float3 e = tip(p, .80) - (id < 15.5 ? float3(.36, .115, -.20) : float3(.40, .100, .12)); float3 l = id < 15.5 ? tip(e, .35) : float3(rot(e.xy, -.30), e.z); m = china(lin(0xB81A10)); m.coatrough = .05; if (l.y > .024) { float r = length(l.xz), t = atan2(l.z, l.x); m.col = lin(0xC23A22); float cell = abs(fract(t * 5 / 6.28319) - .5); if (r > .045 && r < .118 && cell < .34) { m.col = lin(0xD8562A); if (length(float2((cell - .17) * r * 2.4, r - .085)) < .016) m.col = lin(0xF0C870); } } }
 """),
     # An airliner of polished aluminum on its stand, the tail red
     "Flights": ("""
