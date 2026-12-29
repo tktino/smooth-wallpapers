@@ -1,10 +1,12 @@
 """Sixteen more rooms, each a different place, seen as the icons are seen. Icons stand on shelves or on footings. IDS lists them."""
 from shelves_kit import *
 
-IDS = []
+IDS, PLAIN = [], []
 def make(name, *a, **k):
     IDS.append(name + "-room")
     build(name + "-room", *a, **k)
+    PLAIN.append(name + "-plain")                              # an ordinary wallpaper: no footing, any grid
+    build(name + "-plain", *a, **{**k, "foot": "none"})
 
 make("glasshouse", wall("tiles", 0x9DC4B4, 0xE8F0E4), checks(0xC98A62, 0xB07050), (0x3E78AE, 0x285C94), (0x243A5A, 0x0C1230), "clouds", "arch", "pipe", "pots", "vines",
      [pot(-.68), pot(-.34, .66), barrel(.66, 5), mug(.20, 11), lantern(.40)], {4: paint_(0xEDE8DA), 7: paint_(0x3F6E58, .3), 5: woody(0x7A5A34, 0xA88250)}, glow=.40, foot="saucers")

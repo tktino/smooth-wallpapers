@@ -12,6 +12,7 @@ WINDOWS = {"round": "length(c) - .50", "square": "box2(c, float2(.50, .43), .12)
 # ---- what an icon stands on. All share the heights and the four places; the top of a footing is c.y = 0.
 # A footing is its own part, one for each icon, so the app can put it under any grid.
 FOOT = {
+    "none": "",
     "steps": "ADD(box(c - float3(0, -.055, 0), float3(.204, .055, .17), .022), 5)",
     "stones": "ADD(egg(c - float3(0, -.062, 0), float3(.182, .064, .17)), 5)",
     "clouds": "ADD(egg(c - float3(0, -.055, 0), float3(.150, .056, .13)), 5) for (int e = -1; e <= 1; e += 2) ADD(egg(c - float3(.105 * float(e), -.058, .02), float3(.085, .048, .10)), 5)",
@@ -134,7 +135,7 @@ def build(ident, wall_, floor_, day, night, decor, window, post, good, top, thin
     """glow: where along the floor the small night light stands."""
     d = WINDOWS[window]
     shape = ("\n    ADD(p.z, 1)\n    ADD(p.y + .78, 2)\n    { float2 c = p.xy - float2(0, 2.50); float w = %s; ADD(push(w, p.z, .030, .015), 3) ADD(push(abs(w - .045) - .055, p.z - .02, .060, .022), 4) }\n" % d
-             + (footing(foot) if foot else PLANKS + posts(post) + goods(good)) + "    " + TOPS[top] + "\n" + "".join(things))
+             + (footing(foot) + (posts(post) if foot == "none" else "") if foot else PLANKS + posts(post) + goods(good)) + "    " + TOPS[top] + "\n" + "".join(things))
     mats = {**BASE, **(colors or {})}
     look = "\n    if (id < 1.5) %s\n    else if (id < 2.5) %s\n    else if (id < 3.5) %s\n" % (wall_, floor_, sky(day, night, decor))
     for i in [x for x in sorted(mats) if x != 19]:
