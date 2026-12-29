@@ -543,6 +543,18 @@ def glaze(s, night, dock):
     s.lay("#DCE9FF", inside * np.clip(1 - np.abs(s.e - 1.55) / .55, 0, 1) * np.clip(.35 + .5 * (s.up + s.left) + .25 * np.sin(2 * t + .6), 0, 1) * k)
 
 
+def chips(s, night, dock):
+    """A curb of polished cement with chips of stone in it, and a thin brass strip along its inner side."""
+    v = around(s, 24, 3.2) % 24; k = 1 if not night else .72; inside = soft(s.e * 3); w = 6.8; brass = 5.5
+    s.lay("#0C0A10", np.exp(-(np.maximum(s.e - w, 0) / 1.1) ** 1.4) * inside * .32); body = inside * soft((w - s.e) * 3)
+    s.lay(np.clip(rgb("#E9DDCB") * k * (1 + .12 * (s.up + s.left) - .10 * np.exp(-s.e / .8))[..., None], 0, 1), body)
+    for a, e, r, turn, c in ((2.0, 1.9, 1.15, .4, "#A8371F"), (5.6, 3.9, .90, 1.3, "#2A5DB0"), (8.4, 1.5, .75, 2.2, "#E8A92E"), (11.3, 3.3, 1.25, .9, "#1F7A5C"), (14.9, 1.7, .95, 2.8, "#C9A98F"), (17.2, 4.1, .70, .2, "#E8644A"), (19.6, 2.2, 1.20, 1.7, "#24305E"), (22.5, 4.0, .80, 2.5, "#7C3A66")):
+        x = (v - a + 12) % 24 - 12; y = s.e - e; p = x * np.cos(turn) + y * np.sin(turn); q = -x * np.sin(turn) + y * np.cos(turn); far = np.maximum.reduce([np.abs(p) * .92, np.abs(q) * 1.25, np.abs(p + q) * .80])
+        s.lay(np.clip(rgb(c) * k * .96, 0, 1), body * soft((r - far) * 4))
+    u = (s.e - (brass + .55)) / .75; s.lay("#3B2410", body * soft((1.15 - np.abs(u)) * 3) * .55)
+    s.lay(np.clip(rgb("#D9A441") * k * (1.05 - .30 * u + .22 * (s.up + s.left))[..., None], 0, 1), body * soft((1 - np.abs(u)) * 3))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -594,6 +606,7 @@ OF = {
     "one-leg-up": ("fuzzy-wire", twist, 0, 24, 24, "Nunito", "Pebble", "One Leg Up", "Bend it, twist it, roll it up. The flamingo took all afternoon.", ("#331332", "#FCEDDD", "#B81F5C"), ("#F9E9DF", "#291731", "#FF8DB5")),
     "whale-town": ("rainbow-scratch", scratch, 0, 24, 24, "Nunito", "Soft", "Whale Town", "Scratch the dark away. The color was there all along.", ("#241A16", "#FBF1E2", "#B4235E"), ("#F6EEE4", "#1C1A20", "#FFC94A")),
     "the-garden-kiln": ("stoneware", glaze, 0, 24, 24, "Nunito", "Pebble", "The Garden Kiln", "Clay, glaze and a warm kiln in the garden.", ("#33221A", "#FAEFD8", "#1F4FA8"), ("#F6EAD2", "#1A2436", "#F0B050")),
+    "long-shadow": ("terrazzo", chips, 0, 24, 24, "Lora", "Soft", "Long Shadow", "From above you see a hat. The shadow tells the rest.", ("#2C1A18", "#FAF1E4", "#A8371F"), ("#F6ECDD", "#18203F", "#F2B84B")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

@@ -955,6 +955,10 @@ Little pots and things of speckled clay under thick shiny glaze: a mug, a dachsh
 The Garden Kiln	Der Brennofen im Garten
 A small brick kiln in a garden, with glazed pots on a plank. At night it is being fired, and it glows round its door.	Ein kleiner Brennofen aus Ziegeln in einem Garten, davor glasierte Töpfe auf einem Brett. Nachts brennt darin das Feuer, und rund um die Tür glüht es.
 Clay, glaze and a warm kiln in the garden.	Ton, Glasur und ein warmer Ofen im Garten.
+Cast from polished cement with chips of stone and glass and thin brass strips: a tram, a record, a cat.	Aus poliertem Zement mit Splittern aus Stein und Glas, dazwischen feine Messingstreifen: Tram, Schallplatte, Katze.
+Long Shadow	Langer Schatten
+Someone rides across the square with a cat in the basket. By day the sun draws the shadow, at night the moon.	Jemand fährt mit einer Katze im Korb über den Platz. Am Tag zeichnet die Sonne den Schatten, nachts der Mond.
+From above you see a hat. The shadow tells the rest.	Von oben sieht man einen Hut. Den Rest erzählt der Schatten.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1916,6 +1920,10 @@ Little pots and things of speckled clay under thick shiny glaze: a mug, a dachsh
 The Garden Kiln	Le four du jardin
 A small brick kiln in a garden, with glazed pots on a plank. At night it is being fired, and it glows round its door.	Un petit four de briques dans un jardin, avec des pots émaillés sur une planche. La nuit, il chauffe et rougeoie autour de sa porte.
 Clay, glaze and a warm kiln in the garden.	De l’argile, de l’émail et un four bien chaud au jardin.
+Cast from polished cement with chips of stone and glass and thin brass strips: a tram, a record, a cat.	Coulés en ciment poli, éclats de pierre et de verre, fins filets de laiton : un tramway, un disque, un chat.
+Long Shadow	Ombre longue
+Someone rides across the square with a cat in the basket. By day the sun draws the shadow, at night the moon.	Quelqu’un traverse la place à vélo, un chat dans le panier. Le jour, le soleil dessine l’ombre ; la nuit, la lune.
+From above you see a hat. The shadow tells the rest.	D’en haut, on voit un chapeau. L’ombre raconte le reste.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2884,6 +2892,11 @@ Little pots and things of speckled clay under thick shiny glaze: a mug, a dachsh
 The Garden Kiln	El horno del jardín
 A small brick kiln in a garden, with glazed pots on a plank. At night it is being fired, and it glows round its door.	Un pequeño horno de ladrillo en un jardín, con vasijas esmaltadas sobre una tabla. De noche está encendido y brilla alrededor de su puerta.
 Clay, glaze and a warm kiln in the garden.	Barro, esmalte y un horno caliente en el jardín.
+Terrazzo	Terrazo
+Cast from polished cement with chips of stone and glass and thin brass strips: a tram, a record, a cat.	De cemento pulido con trocitos de piedra y vidrio y finas tiras de latón: un tranvía, un disco, un gato.
+Long Shadow	Sombra larga
+Someone rides across the square with a cat in the basket. By day the sun draws the shadow, at night the moon.	Alguien cruza la plaza en bici con un gato en la cesta. De día el sol dibuja la sombra; de noche, la luna.
+From above you see a hat. The shadow tells the rest.	Desde arriba se ve un sombrero. La sombra cuenta el resto.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3870,6 +3883,11 @@ Little pots and things of speckled clay under thick shiny glaze: a mug, a dachsh
 The Garden Kiln	庭の窯
 A small brick kiln in a garden, with glazed pots on a plank. At night it is being fired, and it glows round its door.	庭にある小さなれんがの窯と、板に並んだ釉薬の器。夜は火が入り、扉のまわりが赤く光ります。
 Clay, glaze and a warm kiln in the garden.	土と釉薬、そして庭のあたたかな窯。
+Terrazzo	テラゾー
+Cast from polished cement with chips of stone and glass and thin brass strips: a tram, a record, a cat.	石やガラスのかけらを散らした磨きセメントに、細い真鍮の線。路面電車、レコード、ねこ。
+Long Shadow	長い影
+Someone rides across the square with a cat in the basket. By day the sun draws the shadow, at night the moon.	かごにねこを乗せて、だれかが広場を自転車で横切ります。昼は太陽が、夜は月が影を描きます。
+From above you see a hat. The shadow tells the rest.	上から見えるのは帽子だけ。あとは影が教えてくれます。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4856,3 +4874,8 @@ Little pots and things of speckled clay under thick shiny glaze: a mug, a dachsh
 The Garden Kiln	정원의 가마
 A small brick kiln in a garden, with glazed pots on a plank. At night it is being fired, and it glows round its door.	정원의 작은 벽돌 가마와 널빤지에 놓인 유약 바른 그릇들. 밤이면 불을 지펴 문 둘레가 빨갛게 빛나요.
 Clay, glaze and a warm kiln in the garden.	흙과 유약, 그리고 정원의 따뜻한 가마.
+Terrazzo	테라초
+Cast from polished cement with chips of stone and glass and thin brass strips: a tram, a record, a cat.	돌과 유리 조각을 섞어 매끈하게 간 시멘트와 가는 황동 선. 전차, 레코드판, 고양이.
+Long Shadow	긴 그림자
+Someone rides across the square with a cat in the basket. By day the sun draws the shadow, at night the moon.	누군가 바구니에 고양이를 태우고 광장을 가로질러요. 낮에는 해가, 밤에는 달이 그림자를 그려요.
+From above you see a hat. The shadow tells the rest.	위에서 보면 모자 하나. 나머지는 그림자가 말해 줘요.

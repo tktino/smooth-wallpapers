@@ -43,7 +43,8 @@
     "drawbridge-down",
     "one-leg-up",
     "whale-town",
-    "the-garden-kiln"
+    "the-garden-kiln",
+    "long-shadow"
    ]
   },
   {
@@ -84,7 +85,8 @@
     "drawbridge-down",
     "one-leg-up",
     "whale-town",
-    "the-garden-kiln"
+    "the-garden-kiln",
+    "long-shadow"
    ]
   },
   {
@@ -172,7 +174,8 @@
     "drawbridge-down",
     "one-leg-up",
     "whale-town",
-    "the-garden-kiln"
+    "the-garden-kiln",
+    "long-shadow"
    ]
   },
   {
@@ -8962,6 +8965,180 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 78,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   }
+  },
+  {
+   "id": "long-shadow",
+   "name": "Long Shadow",
+   "kind": "scene",
+   "about": "From above you see a hat. The shadow tells the rest.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "long-shadow",
+   "icons": "terrazzo",
+   "shape": "Soft",
+   "font": "Lora",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/long-shadow/preview/day.webp",
+     "bytes": 67492,
+     "sha256": "13a0ab720ebce6f29a953b19037c17a99d0db6b12984b519d609acfab19c8263",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/long-shadow/preview/night.webp",
+     "bytes": 62782,
+     "sha256": "ad13bbb575248ce372025721243ec11c14a274feb3fb6661b801d75253af0675",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/long-shadow/day/border.webp",
+     "bytes": 17058,
+     "sha256": "878e747d06192aeca9954bb94118ce3dc509e99bd4445bf0e051840598f93c02",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/long-shadow/day/dock.webp",
+     "bytes": 22390,
+     "sha256": "299f3fd7cca534d031c044a35d429972c5a5b3d30d4d361fde8af76ec3a7d75f",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/long-shadow/day/plate-0.webp",
+     "bytes": 1494,
+     "sha256": "5b1daee13ced4452f0cc2d83084077aacd3c0090f163680d63e6a09c2e19af75",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/long-shadow/day/plate-1.webp",
+     "bytes": 1840,
+     "sha256": "b2aecc6d4a848d8aaeea7f7e214c799cc65cc3af03802b8bfccc6523549d3aa4",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/long-shadow/day/plate-2.webp",
+     "bytes": 1624,
+     "sha256": "a1ec5062a1d67b18a4628fc7cc99ee5300b00f8cc86139d2db46dd43c0b7f9a0",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/long-shadow/day/tile.webp",
+     "bytes": 44,
+     "sha256": "269a89c52e8677d34fa018fddd4c9373443ac20bfaff27e94d4308e77592c727",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/long-shadow/night/border.webp",
+     "bytes": 16090,
+     "sha256": "1bfe19d53eeabff8559c3127c66c34829515514e357631f679d624e86088a87f",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/long-shadow/night/dock.webp",
+     "bytes": 20872,
+     "sha256": "7f83f77a252445526ef2f197f5277b454fe2a2a2d3228308545217680415692c",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/long-shadow/night/plate-0.webp",
+     "bytes": 734,
+     "sha256": "0c99492fd3054b249da21fc833ef30bcd0a05f796e371921362d59a74a85beb6",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/long-shadow/night/plate-1.webp",
+     "bytes": 794,
+     "sha256": "6bcd687e947664bf1bb391e7544f9850e32d765234a9e854bcca754059414535",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/long-shadow/night/plate-2.webp",
+     "bytes": 728,
+     "sha256": "52726b8311f8643a1a40b898038f530554d49dd4fa721e6ea8bcc0e1c6f75e8b",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/long-shadow/night/tile.webp",
+     "bytes": 44,
+     "sha256": "725786c68cf62187bbe7cb7430f84ea1c07982de159d672e133bcaeef7da6cdb",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 83712,
+   "day": {
+    "ink": "#2C1A18",
+    "panel": "#FAF1E4",
+    "accent": "#A8371F",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#2C1A18",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F6ECDD",
+    "panel": "#18203F",
+    "accent": "#F2B84B",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F6ECDD",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
      "inset": 24
     },
     "dock": {

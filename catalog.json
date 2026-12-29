@@ -1203,6 +1203,148 @@
    }
   },
   {
+   "id": "long-shadow",
+   "name": "Long Shadow",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Someone rides across the square with a cat in the basket. By day the sun draws the shadow, at night the moon.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "shadow",
+    "bicycle",
+    "cat",
+    "square",
+    "terrazzo",
+    "evening",
+    "red",
+    "blue",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#7F352D",
+    "#92422E",
+    "#9D4A34",
+    "#3F1712"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/long-shadow/preview/thumb.webp",
+     "bytes": 4562,
+     "sha256": "97686e62c83381ee2858ea66ae77f35affde269ad234e8381242d48fb69f726c",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/long-shadow/preview/tall.webp",
+     "bytes": 20360,
+     "sha256": "ba61c5e16c4421665b0bebc3733b7aad51ab945fdc7872012410d5ad2ec206fb",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/long-shadow/preview/wide.webp",
+     "bytes": 19928,
+     "sha256": "e15cc30d8dc5ddd68f3eff7c395f4ff41c63006e7c8b775336b0f68bedf961f2",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/long-shadow/tall-1.webp",
+      "bytes": 107798,
+      "sha256": "ce095f1a5dd6aa696fe06f09399cfe663c0b4c3dbc6dab66e2c40a0604b41f51",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/long-shadow/wide-1.webp",
+      "bytes": 142238,
+      "sha256": "7c66fce41bbdfd12c61b4eab49c39860514fe92191a98b77c2162e1123e21f03",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/long-shadow/front-tall-1.webp",
+      "bytes": 13264,
+      "sha256": "5528c2428e307e82c85eca0fcef1e0574523370f529cd58a5f40c39b136665d4",
+      "w": 1082,
+      "h": 1093
+     },
+     "frontWide": {
+      "path": "wallpapers/long-shadow/front-wide-1.webp",
+      "bytes": 23796,
+      "sha256": "7b74f64b0f520f1069be041c65bb87b5865cbf0bfe3b4885111ec6e74ca055e9",
+      "w": 2200,
+      "h": 686
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/long-shadow/tall-3.webp",
+      "bytes": 71452,
+      "sha256": "20576860db318a6bbbd52e041d907b93ad82ab7f6f76b214737a691b6dca73d3",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/long-shadow/wide-3.webp",
+      "bytes": 97420,
+      "sha256": "bd2e6d4451617750a465c1d532b34f8d64432148992745f9de89854000dc02e2",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/long-shadow/front-tall-3.webp",
+      "bytes": 12292,
+      "sha256": "a1f579d9654cfc748933252d075dc81c84f21d59c240e197b39d21850adde642",
+      "w": 1082,
+      "h": 1093
+     },
+     "frontWide": {
+      "path": "wallpapers/long-shadow/front-wide-3.webp",
+      "bytes": 22628,
+      "sha256": "6c18e7424ec904e24de443627c414e478cb8df60b98ab89c57afcfaf7bda8754",
+      "w": 2200,
+      "h": 686
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/long-shadow/depth-tall.webp",
+     "bytes": 610,
+     "sha256": "1be6016473898480b2bed3580140a0b50c95e849fc9174c352c180ea5d2ce843",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/long-shadow/depth-wide.webp",
+     "bytes": 1170,
+     "sha256": "480d9cf9594ea60612cbfad4237450cefca389805f022be3986dd3846a1f472c",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2165
+    ],
+    "wide": [
+     0.5,
+     0.24
+    ]
+   }
+  },
+  {
    "id": "one-leg-up",
    "name": "One Leg Up",
    "kind": "scene",
