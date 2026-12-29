@@ -93,8 +93,9 @@ THINGS = {
     float3 q = turny(turnx(p, .20), .18);
     for (int i = 0; i < 2; i++) { float3 at = i == 0 ? float3(-.36, .10, -.14) : float3(.40, -.04, .16); float3 g = turnz(q - at, i == 0 ? .34 : -.42); int c = i == 0 ? 31 : 72;
       { float t = clamp((g.y + .56) / 1.08, 0.0, 1.0); float wide = mix(.20, .31, t); float deep = mix(.21, .055, t); float body = max((length(float2(g.x / wide, g.z / deep)) - 1.0) * deep, abs(g.y + .02) - .54); ADD(body * .7, 86) ADD(max(body - .012, abs(g.y - .02) - .22) * .7, c) }
-      ADD(box(g - float3(0, .57, 0), float3(.32, .060, .055), .025), 86) ADD(cyl(g - float3(0, -.64, 0), .11, .060, .02), 86) ADD(cyl(g - float3(0, -.78, 0), .17, .095, .035), c) }
-    ADD(egg(q - float3(-.52, -.84, .46), float3(.40, .11, .22)), 104) ADD(egg(q - float3(-.30, -.80, .48), float3(.20, .14, .16)), 104)
+      ADD(box(g - float3(0, .57, 0), float3(.32, .060, .055), .025), 86) ADD(cyl(g - float3(0, -.64, 0), .11, .060, .02), 86) if (i == 0) { ADD(cyl(g - float3(0, -.78, 0), .17, .095, .035), c) } }
+    ADD(bar_(q, float3(.11, -.68, .17), float3(-.04, -.83, .34), .065, .075), 72) ADD(egg(q - float3(-.26, -.86, .42), float3(.38, .095, .22)), 72) ADD(egg(q - float3(-.08, -.83, .36), float3(.17, .11, .14)), 72)
+    ADD(cyl(q - float3(.74, -.82, .42), .17, .095, .035), 72)
 """, ""),
     "armillary": ("""
     float3 q = turny(p, .24);
