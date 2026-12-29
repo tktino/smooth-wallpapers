@@ -32,7 +32,8 @@
     "paper-fleet",
     "red-rowboat",
     "ripple-pond",
-    "after-the-shears"
+    "after-the-shears",
+    "lamplit-landing"
    ]
   },
   {
@@ -64,7 +65,8 @@
     "slow-parade",
     "paper-fleet",
     "ripple-pond",
-    "after-the-shears"
+    "after-the-shears",
+    "lamplit-landing"
    ]
   },
   {
@@ -90,7 +92,8 @@
     "shingle-bay",
     "red-rowboat",
     "ripple-pond",
-    "after-the-shears"
+    "after-the-shears",
+    "lamplit-landing"
    ]
   },
   {
@@ -7894,6 +7897,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 23
+    }
+   }
+  },
+  {
+   "id": "lamplit-landing",
+   "name": "Lamplit Landing",
+   "kind": "scene",
+   "about": "An evening by the lake, lit by paper lanterns.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "lamplit-landing",
+   "icons": "paper-lanterns",
+   "shape": "Circle",
+   "font": "Nunito",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/lamplit-landing/preview/day.webp",
+     "bytes": 64734,
+     "sha256": "5a7d761f01a4d7cc7cf4b71c1d3aa0d930b815915ad569b341efe7536b4fa30a",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/lamplit-landing/preview/night.webp",
+     "bytes": 60262,
+     "sha256": "13021892e0a5ba707e024399bc4979c78af23ad120c50a4849627fc650387ecc",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/lamplit-landing/day/border.webp",
+     "bytes": 22010,
+     "sha256": "cde9ddca935dc2d5571ee52afcb35179631529709cd82763e4f2e57628a2b450",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/lamplit-landing/day/dock.webp",
+     "bytes": 28514,
+     "sha256": "99791111bc8dec941e90fded8294007cb59d6fbc2dfb2dc9da869cd21136a5f1",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/lamplit-landing/day/plate-0.webp",
+     "bytes": 1434,
+     "sha256": "cab21282f00d0a6e5c12cb899045538c7b95ae924647f88fd10ddc783ac50670",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/lamplit-landing/day/plate-1.webp",
+     "bytes": 1494,
+     "sha256": "cdde543dfaa46c039bf2bcb80363ed24d8a971c54961e9c43af2c1c86ed98b0f",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/lamplit-landing/day/plate-2.webp",
+     "bytes": 1516,
+     "sha256": "5f8df75f1d90b69c5b54795a920cafd60837609eb99fe9328f3f4ffa451a888e",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/lamplit-landing/day/tile.webp",
+     "bytes": 44,
+     "sha256": "f6524fc789d059945cf4ef20d4d3cea1adaf365d6ffaa87f73fed4923c611572",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/lamplit-landing/night/border.webp",
+     "bytes": 21318,
+     "sha256": "4e809248dd01a794c9124252c338e580825fa6c21fc59d052b11b3c2e06c1747",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/lamplit-landing/night/dock.webp",
+     "bytes": 27170,
+     "sha256": "759558ddc1863a11315180db19b94a7bbade3f5c4d8b7887520470a6da380f53",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/lamplit-landing/night/plate-0.webp",
+     "bytes": 702,
+     "sha256": "1bd4db3c15c66d43732f0c0e722abe53e817e3d8359d9bf16d9f220d0e062896",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/lamplit-landing/night/plate-1.webp",
+     "bytes": 670,
+     "sha256": "214757f7a4c4854eda077b9cb65f69951f2c05577f6d17649dc47c9548e2734e",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/lamplit-landing/night/plate-2.webp",
+     "bytes": 708,
+     "sha256": "af12fe797b0982fc71ae233d7c768b727cf92f7b3acd9a5b928ba07f2d53f8a4",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/lamplit-landing/night/tile.webp",
+     "bytes": 44,
+     "sha256": "0ffa861b52e8359def9b4b675b7349fd8b0e0fa8fda9bc9f2bba07d97af8e79e",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 105624,
+   "day": {
+    "ink": "#3A2214",
+    "panel": "#FFF2D2",
+    "accent": "#B23A1E",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#3A2214",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#FFEBC8",
+    "panel": "#1B1D3C",
+    "accent": "#FFB84D",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#FFEBC8",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
     }
    }
   },

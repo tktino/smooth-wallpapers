@@ -492,6 +492,149 @@
    }
   },
   {
+   "id": "lamplit-landing",
+   "name": "Lamplit Landing",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Paper lanterns set down on a wooden landing, and the lake holds their light. At night they are all that shines.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "lanterns",
+    "paper",
+    "lake",
+    "water",
+    "landing",
+    "reflection",
+    "evening",
+    "warm light",
+    "boat",
+    "hills",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#234657",
+    "#3E5F6F",
+    "#8B7261",
+    "#CAA671"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/lamplit-landing/preview/thumb.webp",
+     "bytes": 5610,
+     "sha256": "da6e78fcfc6354867e59df1131693995001dbc52d25e6db67b4326854621d4cb",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/lamplit-landing/preview/tall.webp",
+     "bytes": 23034,
+     "sha256": "bb60f4044e40f9b3fcc7ec28c5cfbc4f45ef69526324888c88bda6073d4a92db",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/lamplit-landing/preview/wide.webp",
+     "bytes": 28548,
+     "sha256": "aadaa6676ba05de6f999dc336dccd6bdca06b470fa44d4ad74edc2485f5298d8",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/lamplit-landing/tall-1.webp",
+      "bytes": 92624,
+      "sha256": "68acf6b36f6b05cf1aa933acf0aa58c9f4ae40540de28e540edee68f9df43ebd",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/lamplit-landing/wide-1.webp",
+      "bytes": 152928,
+      "sha256": "3d944f93e3a3795f8889dd27fe45d41d422f84ceed7f4044700f2517a4b7c139",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/lamplit-landing/front-tall-1.webp",
+      "bytes": 51826,
+      "sha256": "02b02375357923966b1debba718be2fac2f801c582099d75e79913e46f20354f",
+      "w": 1082,
+      "h": 1116
+     },
+     "frontWide": {
+      "path": "wallpapers/lamplit-landing/front-wide-1.webp",
+      "bytes": 78084,
+      "sha256": "13343740d16c1bb1bdb19ae1ea41394123c8d5b05946684ea914d9f951e3842f",
+      "w": 2200,
+      "h": 650
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/lamplit-landing/tall-3.webp",
+      "bytes": 78800,
+      "sha256": "c5e0a6d93e492cf3f2c52bb084f03e286f12a543180f388fefaa42240588b12c",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/lamplit-landing/wide-3.webp",
+      "bytes": 129134,
+      "sha256": "26ba85cc48340bef6d4bf91029c18fa1252cc3928bc7b33f7ab9bd37725080ad",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/lamplit-landing/front-tall-3.webp",
+      "bytes": 49718,
+      "sha256": "a04e5b58387adc552f15f3930e9047a5d211b78281c9fd7acc19686cec979b48",
+      "w": 1082,
+      "h": 1116
+     },
+     "frontWide": {
+      "path": "wallpapers/lamplit-landing/front-wide-3.webp",
+      "bytes": 76368,
+      "sha256": "3fde77c052d2348da1a51ab9acf8be6c40efd69d27493fc4ea57853e8b1a67a8",
+      "w": 2200,
+      "h": 650
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/lamplit-landing/depth-tall.webp",
+     "bytes": 2252,
+     "sha256": "38c5ff32fefb59df50326bee754eaaefe57750247dab8ab081455c42bd14bea0",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/lamplit-landing/depth-wide.webp",
+     "bytes": 4550,
+     "sha256": "0bae54add9670753369b76cf70b76454cfc2403cba8c1b87bdfd16ca2af31e98",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2265
+    ],
+    "wide": [
+     0.5,
+     0.214
+    ]
+   }
+  },
+  {
    "id": "red-rowboat",
    "name": "Red Rowboat",
    "kind": "scene",
