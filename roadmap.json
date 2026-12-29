@@ -395,6 +395,33 @@
    ]
   },
   {
+   "name": "1.60",
+   "title": "One smooth swipe",
+   "state": "now",
+   "items": [
+    {
+     "t": "Home, Search and All apps in one motion that stays under your finger",
+     "s": "now",
+     "who": "app"
+    },
+    {
+     "t": "Let go or catch it at any moment, without a jump",
+     "s": "now",
+     "who": "app"
+    },
+    {
+     "t": "Looked at 120 pictures a second, before and after",
+     "s": "now",
+     "who": "amd"
+    },
+    {
+     "t": "Typing \"30 min a day\" with an app sets the limit, and three smaller mends",
+     "s": "now",
+     "who": "app"
+    }
+   ]
+  },
+  {
    "name": "2.0",
    "title": "Your photo, your whole home",
    "state": "next",
