@@ -57,7 +57,7 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | Line with a Lamp | A fine open line, a few of them lit in violet | `icons/line-with-a-lamp/` |
 | Broken Line | One outline with one or two gaps | `icons/broken-line/` |
 | A Folder for Each | One pale blue folder, the sign cut into its corner | `icons/folder-for-each/` |
-| Little Stones | Small cut stones in pale mortar, laid along the shape | `icons/little-stones/` |
+| Little Stones | Things laid from round pebbles, sea glass, slate and driftwood, with nothing in between | `icons/little-stones/` |
 | Sewn On | Embroidered patches with a thick rim in the shape of the thing | `icons/sewn-on/` |
 | Blue Brushwork | White glaze with quick strokes of blue | `icons/blue-brushwork/` |
 | Loud Dots | Thick black ink, loud colors, printed dots in the shade | `icons/loud-dots/` |

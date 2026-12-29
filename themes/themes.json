@@ -29,7 +29,8 @@
     "felt-garden",
     "slow-parade",
     "shingle-bay",
-    "paper-fleet"
+    "paper-fleet",
+    "red-rowboat"
    ]
   },
   {
@@ -82,7 +83,8 @@
     "uncharted-island",
     "let-go",
     "plant-press",
-    "shingle-bay"
+    "shingle-bay",
+    "red-rowboat"
    ]
   },
   {
@@ -113,7 +115,8 @@
     "felt-garden",
     "slow-parade",
     "shingle-bay",
-    "paper-fleet"
+    "paper-fleet",
+    "red-rowboat"
    ]
   },
   {
@@ -3281,15 +3284,15 @@
    "preview": {
     "day": {
      "path": "themes/pool-house/preview/day.webp",
-     "bytes": 48520,
-     "sha256": "8cfff20ac5c3dd95b8f29d2c1499e5152966b9ae1f2ede971e5116f3b49cb923",
+     "bytes": 48494,
+     "sha256": "79fa4af705ec8934b7b46c8440264d44c84389075d706a2c2be2893fc1dc46aa",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/pool-house/preview/night.webp",
-     "bytes": 47682,
-     "sha256": "5d89e63ba9c2b3715e8562021f2413386aecb584cc85a71ef420befd71cb3bd1",
+     "bytes": 47704,
+     "sha256": "7c97259528c39914db745e6bd1fcc978dd5eb9b5e505dcafd37827fe1a287ea8",
      "w": 540,
      "h": 1170
     }
@@ -8775,15 +8778,15 @@
    "preview": {
     "day": {
      "path": "themes/pebble-fish/preview/day.webp",
-     "bytes": 108076,
-     "sha256": "db368a5b9ba1e3bb4f3fe583708990f7f93e2285be8aa387f554fbb3d3b5bee0",
+     "bytes": 99712,
+     "sha256": "b59403c93605b3a7ce541600d1bf7b1f3ce8ca2dad137d6c8f3e253e1f07d2e1",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/pebble-fish/preview/night.webp",
-     "bytes": 102142,
-     "sha256": "ec5569f01074f91e5d15eb015b61d14935ef34f93d0e56da936899629e675e8e",
+     "bytes": 93192,
+     "sha256": "a15743dabfc38440deedf6e7dcd4f44d51f101a789384c3c21128aa1d978778d",
      "w": 540,
      "h": 1170
     }
@@ -9269,6 +9272,180 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   }
+  },
+  {
+   "id": "red-rowboat",
+   "name": "Red Rowboat",
+   "kind": "scene",
+   "about": "The paint is still wet. So is the river.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "red-rowboat",
+   "icons": "watercolor",
+   "shape": "Soft",
+   "font": "Lora",
+   "corner": 25,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/red-rowboat/preview/day.webp",
+     "bytes": 95686,
+     "sha256": "9dccfc25c3c2dde47320f52b3a705ef4eacb315d62dcee3244e8e4c183eecfbd",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/red-rowboat/preview/night.webp",
+     "bytes": 81056,
+     "sha256": "eb489e286740634977844c0a15b27bbf4eee7d99cac7e1775bb5460c7bcbed99",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/red-rowboat/day/border.webp",
+     "bytes": 32388,
+     "sha256": "6a8a0241f2b828f92d9d952210895399c03c65ba208436eaf7730f77426fb32b",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/red-rowboat/day/dock.webp",
+     "bytes": 31832,
+     "sha256": "18ba35311078c4ab8d8851dee948bae5615c1d6057355f1661f80a4d31a1b91c",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/red-rowboat/day/plate-0.webp",
+     "bytes": 1600,
+     "sha256": "d79781b0e90e60d50440b8f16ddcd3d4b10b549c419ad85ddf5a43577979e9a6",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/red-rowboat/day/plate-1.webp",
+     "bytes": 1812,
+     "sha256": "e8064aa3b789ea6db4eee0117118e509233dc92158d164a54fd5e952f0cfd38a",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/red-rowboat/day/plate-2.webp",
+     "bytes": 1496,
+     "sha256": "0206763bde6ebea822c831f5d8e2fbd5efb42380ecdfea424fc4cb62ad52b22b",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/red-rowboat/day/tile.webp",
+     "bytes": 44,
+     "sha256": "6e52f2bdec00669e7321c78f97e85f8ed9a9125b39292db6c9fbb96ac829847a",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/red-rowboat/night/border.webp",
+     "bytes": 31380,
+     "sha256": "179bd9f95867686c4da3c1d4e4f1c6b475ebcaf2f84303c38652b7550810339b",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/red-rowboat/night/dock.webp",
+     "bytes": 30888,
+     "sha256": "961318fa795757b8b8ec074b79b157a9684a84838ef26d350301866d7b74f99b",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/red-rowboat/night/plate-0.webp",
+     "bytes": 714,
+     "sha256": "4ff966324d5f2c69d5d39682369a807ccbbfe52632eb24834dbad688e8aa92c4",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/red-rowboat/night/plate-1.webp",
+     "bytes": 730,
+     "sha256": "d8f668f035590a5afd549f4bb29263f8634578457a4d0133cdf47f74b6a750e9",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/red-rowboat/night/plate-2.webp",
+     "bytes": 750,
+     "sha256": "895a8c76dd71a1de0c3d695b93ab20b165e9cabd7a028b8cb7bd951e3fafcaf3",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/red-rowboat/night/tile.webp",
+     "bytes": 44,
+     "sha256": "6d18e2c80336d8ccc390cfb512ed0787180c8523be762b6254ff879ed22fde96",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 133678,
+   "day": {
+    "ink": "#17343A",
+    "panel": "#FBF6EA",
+    "accent": "#B23A2C",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#17343A",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 75,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F3EBD9",
+    "panel": "#142440",
+    "accent": "#F2B25E",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F3EBD9",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 75,
      "inset": 24
     },
     "dock": {

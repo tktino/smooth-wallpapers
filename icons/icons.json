@@ -1620,13 +1620,13 @@
    "preview": {
     "day": {
      "path": "icons/watercolor/preview/day.webp",
-     "bytes": 44304,
-     "sha256": "b9b955771fe6c29af5afe1bc504b935b97d74dbda12e4c8fce2197d601cf6482"
+     "bytes": 44274,
+     "sha256": "4373fbf4ad5dbfbe08a491ee3a7e2a298679f16eb55a018e96627da6fb709c7c"
     },
     "night": {
      "path": "icons/watercolor/preview/night.webp",
-     "bytes": 44108,
-     "sha256": "75182d731c3d979a27d64eab67b92d6559eadac132019c5ba7cddb1b4edbf572"
+     "bytes": 44094,
+     "sha256": "737929ef5a7457f995703d6e1fd3bf63678905d56b081f9c8a180c301574290d"
     }
    },
    "files": {
@@ -1657,8 +1657,8 @@
     },
     "calendar.webp": {
      "path": "icons/watercolor/calendar.webp",
-     "bytes": 27658,
-     "sha256": "e62a779657833f6e16479d8037af6e6a595cb8eef4221aea76bf0ab8ad094f46"
+     "bytes": 27620,
+     "sha256": "5e7d1effe92c6d99d4ca8ffb3b6b346f0f5e6d9278512ea1280d469a7b97c05b"
     },
     "calm.webp": {
      "path": "icons/watercolor/calm.webp",
@@ -1936,7 +1936,7 @@
      "sha256": "36eda012d01288780f77f85f45e610c6659e2dec8e315f3786165c5381e6bfb2"
     }
    },
-   "bytes": 2041308,
+   "bytes": 2041270,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -25710,345 +25710,344 @@
   {
    "id": "little-stones",
    "name": "Little Stones",
-   "about": "Every app laid from small stones, with pale mortar in between.",
+   "about": "Beach finds laid into things: round pebbles, sea glass, a bit of slate and driftwood.",
    "tags": [
-    "mosaic",
+    "pebbles",
+    "beach",
     "stone",
     "handmade",
-    "warm",
     "colorful"
    ],
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-28",
    "colors": [
-    "#C8402F",
-    "#E0A233",
-    "#2E9C98",
-    "#2F6FB8",
-    "#F6EDDC"
+    "#B23A2E",
+    "#E9DEC6",
+    "#2F5AA8",
+    "#2F9C86"
    ],
    "needs": 1,
    "preview": {
     "day": {
      "path": "icons/little-stones/preview/day.webp",
-     "bytes": 58990,
-     "sha256": "bbe21152967c78fc3ab37776cf4ef05e54bc62a5e926f627deb7f1ca5a85a40e"
+     "bytes": 41340,
+     "sha256": "fd2b35e0e4944395c8ee5a5acea12820b08f62f0f204e1c0ddcae60a7339dde8"
     },
     "night": {
      "path": "icons/little-stones/preview/night.webp",
-     "bytes": 57830,
-     "sha256": "9bde72f247490d81a41b79503dcef0c3153eda4d3597e55b1574432eeacf312f"
+     "bytes": 41272,
+     "sha256": "69404c3996ab5207755957bb98915042590a199d96e1afe3b84cf4e3e86d009b"
     }
    },
    "files": {
     "assistant.webp": {
      "path": "icons/little-stones/assistant.webp",
-     "bytes": 29830,
-     "sha256": "92e2424668422b25d4737cebcc999a878c4bbb133d61692fe967d012774a760c"
+     "bytes": 34876,
+     "sha256": "46299aa7c04ea0e54fa768901dd2249c401a63e83afbe242f91ca2b0aad075b9"
     },
     "bank.webp": {
      "path": "icons/little-stones/bank.webp",
-     "bytes": 27902,
-     "sha256": "eda86c1c27449d9aaf52e702a60e118cef6820e4c754af92678c1b14ef6b01ec"
+     "bytes": 37412,
+     "sha256": "d82c47da8af00c4d4192cb6d49bbf988645d3fc8c04d2108f3ce9254df9d55e1"
     },
     "books.webp": {
      "path": "icons/little-stones/books.webp",
-     "bytes": 34774,
-     "sha256": "f2ef848716e7261c633c5218994fe41f48b52d3e2450749a04a487ccb683d2ec"
+     "bytes": 32028,
+     "sha256": "8bd428b688d3573aebf54d14a1ebaeb046a96428fc3da25a0f74c41fd4a94980"
     },
     "browser.webp": {
      "path": "icons/little-stones/browser.webp",
-     "bytes": 34838,
-     "sha256": "99efb6c69235ca97d747b33b45be4323f56cb3bacfc733a6885c64982cb647ae"
+     "bytes": 45290,
+     "sha256": "a288875b2a2b5d3da90e1aff074478d68089d014eab56b7fe83e1b585135c884"
     },
     "calculator.webp": {
      "path": "icons/little-stones/calculator.webp",
-     "bytes": 27804,
-     "sha256": "03d7a40339dfbb795a5b6c5c3341fda7215019d21592a318e230cbf920d99d2c"
+     "bytes": 40838,
+     "sha256": "49e209bc8c3a7b0670ae0d5bc8b7c62fdf202f2c7bb47c59acf97f5185601410"
     },
     "calendar.webp": {
      "path": "icons/little-stones/calendar.webp",
-     "bytes": 35048,
-     "sha256": "e9c52e9095c29faac745bae87e733020e1c539e7cbab9881d50b48f8a904aee7"
+     "bytes": 29492,
+     "sha256": "85d9df597a183b4e3d3c34bb4e5d3cde195bca7331f1cd997a9f305fb7e99d57"
     },
     "calm.webp": {
      "path": "icons/little-stones/calm.webp",
-     "bytes": 28594,
-     "sha256": "0cbc1c12c288c288b6fa248a3c2666105301c5698a76bc7fec8a9e128eea2633"
+     "bytes": 22548,
+     "sha256": "055ac27a769b86163c5d0de9373c1aa3cd3ace3d37a5aa8a55032cbec04167df"
     },
     "camera.webp": {
      "path": "icons/little-stones/camera.webp",
-     "bytes": 33956,
-     "sha256": "c6be7152c341d184631fbd779ba92f7e21b665d9218888dbff3081d4df5ea30c"
+     "bytes": 39912,
+     "sha256": "2813dbb404e3160d109c439d1e75fb5ace8dd4c5c2ee4f6f51e3c30e51439553"
     },
     "car.webp": {
      "path": "icons/little-stones/car.webp",
-     "bytes": 26532,
-     "sha256": "d9855c59fb12872b1e12803489339327c71593e4bfd3e31aef495220a2b8961b"
+     "bytes": 33176,
+     "sha256": "446289861bfc45a5564ab2133269778c5a151603ecd16d049e02a59a82fe1dd2"
     },
     "clock.webp": {
      "path": "icons/little-stones/clock.webp",
-     "bytes": 36170,
-     "sha256": "93488061c1bd076810adedffb49ee89c7be44e9b5669e21c186426712fafafb6"
+     "bytes": 32550,
+     "sha256": "8b41cb4261c08f4e962018f363f9aa4a948a674f3e2f1466f8428e57f3cefe86"
     },
     "cloud.webp": {
      "path": "icons/little-stones/cloud.webp",
-     "bytes": 24256,
-     "sha256": "d2627264b1a42af075a30081242ab7e189005f7ce7f518392d323eb761192bd5"
+     "bytes": 29638,
+     "sha256": "591cb1d20417f125d2bc711fc476e9881b12006092c7a136ef8ac378362ee43b"
     },
     "coffee.webp": {
      "path": "icons/little-stones/coffee.webp",
-     "bytes": 28010,
-     "sha256": "21bf64a10fc3de6708fd6f43355d09e400378391cbf41abe5b4e1bb3eff64041"
+     "bytes": 35106,
+     "sha256": "af9e2e5c756696572236cdd50ce78698353ddca6d15622dc2dee541181ec382c"
     },
     "compass.webp": {
      "path": "icons/little-stones/compass.webp",
-     "bytes": 35648,
-     "sha256": "1df82e155841a6d2063fcf148d78995a9bf971526495126ba759d43d4313b1b7"
+     "bytes": 19418,
+     "sha256": "833a5e4186aa0a3a87d7ab70b63852fe6acf86615681eb27f4f6443c114d3cf8"
     },
     "contacts.webp": {
      "path": "icons/little-stones/contacts.webp",
-     "bytes": 39786,
-     "sha256": "b17668220b5b1d6b0619bf34e7ce41f6b086f5de02674c74fb9a7aec7ee59b7d"
+     "bytes": 39308,
+     "sha256": "9de5b855519e62cb65ec90b1fc99e0d623984ae0c98613937a013313855c407b"
     },
     "downloads.webp": {
      "path": "icons/little-stones/downloads.webp",
-     "bytes": 22658,
-     "sha256": "fdcf61da0f07cab95fc6204b6bddd46d22c54d70e1a8d698cbafcd904cd3b46b"
+     "bytes": 26222,
+     "sha256": "54e64127e6db66fcff85cfe4314be03539d2975b94bbd9abadd1fe805616fa42"
     },
     "drawing.webp": {
      "path": "icons/little-stones/drawing.webp",
-     "bytes": 32352,
-     "sha256": "b408eeae99bf668e276c2af49518494a96d1119e1e7bedb45c791bed32d83af8"
+     "bytes": 33936,
+     "sha256": "1899ad758969516084f2ac4461770b71e2c384ef323b95d284fe11b239889da2"
     },
     "files.webp": {
      "path": "icons/little-stones/files.webp",
-     "bytes": 30398,
-     "sha256": "5f1a5a3fa8d8c6d75ecfb4ca12e75a751b6864e3992d5ec24976c93e0e61ef1c"
+     "bytes": 34782,
+     "sha256": "dcd5485f57e14d583b9450e5775548040943a17b1eaccfb6c2567cb3c13b27cf"
     },
     "fitness.webp": {
      "path": "icons/little-stones/fitness.webp",
-     "bytes": 19846,
-     "sha256": "04ff95c482d2b5a503f6f3e47a57a2831430cd49bb37491a35a0a9e1de36d963"
+     "bytes": 22972,
+     "sha256": "45c3f40cac0a83523fe40a373b08d81702719f30f626b9617ae9d0c971233243"
     },
     "flashlight.webp": {
      "path": "icons/little-stones/flashlight.webp",
-     "bytes": 19420,
-     "sha256": "061f8f4fa470f67e31d430163363708e5960a43754409ed8afb369cc8e2c8d83"
+     "bytes": 23408,
+     "sha256": "91bd938c278958d00fea0929d77a20448db3706ead58a6c20f625dfaaa44175b"
     },
     "flights.webp": {
      "path": "icons/little-stones/flights.webp",
-     "bytes": 27872,
-     "sha256": "192f87c13d2815b420df4b4ae325ea46aa552dd6434f8db29e0aad0e394b3b16"
+     "bytes": 24756,
+     "sha256": "5db17d3e1d64f27f3649b2fba659b564b4ffac6e2c83ed55f499869b1f8912d4"
     },
     "food.webp": {
      "path": "icons/little-stones/food.webp",
-     "bytes": 24482,
-     "sha256": "997e3f01e06a9aff228e89fb1b61d504cab353bae0d45c862871e318d71d03ae"
+     "bytes": 30864,
+     "sha256": "eed8febc3a0ba63cc0410f87a5126f0c5780ef336a69fb27ba17c82cc9705c6b"
     },
     "games.webp": {
      "path": "icons/little-stones/games.webp",
-     "bytes": 25804,
-     "sha256": "8dbd385e1d9d17cd098b34a372a2b269b754970cb9c9c101a2d2938c8339e0de"
+     "bytes": 44884,
+     "sha256": "4c2fcbab481159e5ccf74d730ed30dfd3b3f7ab7d381dd0bd3ab1ae837d3f495"
     },
     "gifts.webp": {
      "path": "icons/little-stones/gifts.webp",
-     "bytes": 36402,
-     "sha256": "87bba880f3add2bb19ff14b17b77429f220421b0c33004c0d41044b1022a7a47"
+     "bytes": 35864,
+     "sha256": "fd461e9a3128301641531c1ecf00b8540759965d04db3339f648d0e679eb218c"
     },
     "health.webp": {
      "path": "icons/little-stones/health.webp",
-     "bytes": 26510,
-     "sha256": "583b7845fc67bbe6b0eab84ec10aa2912d249a00d581801e95b7820a2665d44a"
+     "bytes": 37418,
+     "sha256": "d423c5bd174e7ef18993ebdf5c5a769d97d99678f91df153b994d89175045491"
     },
     "home.webp": {
      "path": "icons/little-stones/home.webp",
-     "bytes": 27708,
-     "sha256": "b8ecb861940213662ee3d4628f21e66262c59c79e2c1653feda7bbc949b2cdb1"
+     "bytes": 35316,
+     "sha256": "60a06d61c6c088d78d2bf51f50f2d7d4a79fd070e2e80ff1a6c1bb07444ceaa1"
     },
     "mail.webp": {
      "path": "icons/little-stones/mail.webp",
-     "bytes": 32014,
-     "sha256": "f138c81a72b36ee6df0fc6588b17b7dda805b6b2677362088de241381b3d180f"
+     "bytes": 34808,
+     "sha256": "af8c319e0a9265ad1d08d8f8e0f66fb8b4fd4b933da5dd8e3c18fabfb70698be"
     },
     "maps.webp": {
      "path": "icons/little-stones/maps.webp",
-     "bytes": 32296,
-     "sha256": "388ff3b05730dd5cd48bc1782f5459432fc2eea80d48e7ddee797bf044d3a2d6"
+     "bytes": 31384,
+     "sha256": "763d29f98367896bdd94b213a8a6224fe65c0625524addb6eeeb9e21a8630242"
     },
     "meetings.webp": {
      "path": "icons/little-stones/meetings.webp",
-     "bytes": 30982,
-     "sha256": "0f52fd657a3d4ffaea2fbaddc8de915c1e3c78dfb3d5ceb587c6d55f02dd5707"
+     "bytes": 30984,
+     "sha256": "e727c86222e1de87013580f13df910fa3a0a95505cb07a0d67dc67c93a65286a"
     },
     "messages.webp": {
      "path": "icons/little-stones/messages.webp",
-     "bytes": 33070,
-     "sha256": "8d7ab110fc5be85796ac6dc88323e659161420ad35ed5318de11cbc7f23e0aec"
+     "bytes": 19672,
+     "sha256": "404a65e5f163867ebccaad11b6e3626dd768ba295de37b9eb8eba5bd830dcd3d"
     },
     "music.webp": {
      "path": "icons/little-stones/music.webp",
-     "bytes": 25744,
-     "sha256": "3018b88ae505537f4eefbc708cddc892d321a3b430c8402c03e2a7c3db2be7ac"
+     "bytes": 29186,
+     "sha256": "e6b1327093c6fa22a2e2b39713ae25d8a5afe33306290dc121baa55f1d757195"
     },
     "news.webp": {
      "path": "icons/little-stones/news.webp",
-     "bytes": 36108,
-     "sha256": "0a933bdeb33ccc70446bac9ec50c23a4d10fae010f98709744fcf121d0dc70f9"
+     "bytes": 25598,
+     "sha256": "584fc41e3c81463b2ed6358bbff3d5750fd97532cd80e39771a91e9e6c4995eb"
     },
     "notes.webp": {
      "path": "icons/little-stones/notes.webp",
-     "bytes": 31654,
-     "sha256": "e89b2f4f9eb2c7fab6072531ccb8830f402336f061141cbe219ec2075e4400ac"
+     "bytes": 21012,
+     "sha256": "18dfeef7e96b255f0388a60a3d79fd9d39ee522ac7d29de9529b84862258fd84"
     },
     "passwords.webp": {
      "path": "icons/little-stones/passwords.webp",
-     "bytes": 21550,
-     "sha256": "e0c34c135a3e42c3e0b9cac8db42220272624e77d2e8096f057adb1c325f8f99"
+     "bytes": 23902,
+     "sha256": "237708c9717e09dc01c4b0c617c79a82b65989756468603176d7a56240605204"
     },
     "people.webp": {
      "path": "icons/little-stones/people.webp",
-     "bytes": 29710,
-     "sha256": "cb8cb993d39fad0870daeae5e23964afb93bd195cfa8eeca2e94d9480707f58c"
+     "bytes": 25460,
+     "sha256": "dcbca8e63378e0707ef9e1ce4e0cdda121f7cf537f993dc22ee469f315a0a939"
     },
     "pets.webp": {
      "path": "icons/little-stones/pets.webp",
-     "bytes": 38118,
-     "sha256": "89b269f74e86e86c58f61b4db8093b45fc366bbe4010366274b75ed4f0149797"
+     "bytes": 32462,
+     "sha256": "5e1545664e84a4c2fe862031d025d8573eb3ee1346557627ea134e181970d327"
     },
     "phone.webp": {
      "path": "icons/little-stones/phone.webp",
-     "bytes": 32380,
-     "sha256": "81bbee2c9dddb87519980991498f8af11565ac17f0882860f79576243fcb47ad"
+     "bytes": 41226,
+     "sha256": "32b751f37186cc7893a905ccfea4d7c109b168f8e5b5bcfc3dc5f4e47370b246"
     },
     "photos.webp": {
      "path": "icons/little-stones/photos.webp",
-     "bytes": 38556,
-     "sha256": "f7a924e40200da7c67bca8567083b68b55332961e036e201c8b27659efa07a73"
+     "bytes": 43198,
+     "sha256": "3d343aef671be434012f854dcc662f7b307db10dbc12e3687f9bc138237410d9"
     },
     "plants.webp": {
      "path": "icons/little-stones/plants.webp",
-     "bytes": 28456,
-     "sha256": "5e56a5b811c5546b7a0470109ec7f5abb4f79bc661bfa179d2d7b89660aa3ad8"
+     "bytes": 29390,
+     "sha256": "a0e4e3a184b276a4c02ae7fe3027937fa7802beb20d187453f2c5fefbebda718"
     },
     "podcasts.webp": {
      "path": "icons/little-stones/podcasts.webp",
-     "bytes": 26630,
-     "sha256": "149977027b39a85de9b0e27e71c46a3af951e630c83de1b7d46ad590f035779f"
+     "bytes": 23294,
+     "sha256": "2dac079a718d9940821edbfea483dd135cf73fff0a8afe9811199eab15527e12"
     },
     "radio.webp": {
      "path": "icons/little-stones/radio.webp",
-     "bytes": 33706,
-     "sha256": "3d4b8a93b867dfde3b17579c63187a3fb361566b1bc849c781c563011c8cd7f5"
+     "bytes": 35300,
+     "sha256": "662259c0cbf9ff73fc89784522f6e6a0db819ffa68045b7fc237c4595ad81484"
     },
     "recipes.webp": {
      "path": "icons/little-stones/recipes.webp",
-     "bytes": 28134,
-     "sha256": "b465cfa7cb3a3a0f2b5dd3697eecead487bd87554e8184355e92bfd26ce2f485"
+     "bytes": 28640,
+     "sha256": "63218b3af59bbc778e5fc98fc7253e03125cca3ebad01ca5ba0f33421c95f5f4"
     },
     "recorder.webp": {
      "path": "icons/little-stones/recorder.webp",
-     "bytes": 22838,
-     "sha256": "a88ae333f9975a2879cd5c56421872188897a01ab968e4cf571939ddffda0ebb"
+     "bytes": 31650,
+     "sha256": "2ca9b9dd56968e6c2a3b475b869faf7d11e82c54fc04bf463455405bd3016b59"
     },
     "scanner.webp": {
      "path": "icons/little-stones/scanner.webp",
-     "bytes": 32950,
-     "sha256": "e9fbdfabb6871f5f2c9e49570a0c46b0d425339dc218dbc710380d3712d4b4e2"
+     "bytes": 21500,
+     "sha256": "83c2612c4bac503f0fd533952e6493721e39a96b0c709523e32aa8a639d6ec24"
     },
     "school.webp": {
      "path": "icons/little-stones/school.webp",
-     "bytes": 24492,
-     "sha256": "fc24739a8d579c01c95f67a09cf90815dee9f6967d938478a7ff2ec75d3aa56e"
+     "bytes": 30896,
+     "sha256": "3fc8de50a37dece7f64c9cbae39d5816efdd2b63467c1598308ca7dedd7db6fd"
     },
     "search.webp": {
      "path": "icons/little-stones/search.webp",
-     "bytes": 29084,
-     "sha256": "68cc4296e1d97eb7bb592d0e0e20bf428135826a90edabd680906c8698b86cda"
+     "bytes": 21350,
+     "sha256": "031d9eba178789741b7ffd38f39de54de16bac71775578027d40dfe78007c033"
     },
     "security.webp": {
      "path": "icons/little-stones/security.webp",
-     "bytes": 36470,
-     "sha256": "5168b6a162293090ce40dd75241839aa1f211d476d9f45f74bcab4655256a4bc"
+     "bytes": 25838,
+     "sha256": "c9b1cc15996d977c339a648c68bdc4c6ce4856662675aa26b72831fe214c221b"
     },
     "settings.webp": {
      "path": "icons/little-stones/settings.webp",
-     "bytes": 30916,
-     "sha256": "a30dd99b901a7b92d26bef8ec123edaeabc4bdf0cbeb8f7941f49a34722c73eb"
+     "bytes": 30540,
+     "sha256": "fb54908dd8ed633178cbac8915e6b17a50f223e0b995e4ef74562c6e5ec685c5"
     },
     "shopping.webp": {
      "path": "icons/little-stones/shopping.webp",
-     "bytes": 30570,
-     "sha256": "a64f2455619942debcf807c9e5910f9edbe07065895258eb0394896a1fe04e84"
+     "bytes": 39360,
+     "sha256": "26d3d6cb87250586e8cd88b92421ed4e79f00210d6c4139ae308bb7561d37c56"
     },
     "sleep.webp": {
      "path": "icons/little-stones/sleep.webp",
-     "bytes": 38500,
-     "sha256": "aa7e58ce876cd577d8cedd8c4719a73af1407a4dbb0eb9c918810acde477f89b"
+     "bytes": 27676,
+     "sha256": "c8dfd99ff3375700db464aa0059575d6b31029ff195d1071fb180cee18bcbc9f"
     },
     "sports.webp": {
      "path": "icons/little-stones/sports.webp",
-     "bytes": 32932,
-     "sha256": "c0c08b306dc35f1ba53f862ef20df4f2850d2f4c794bf5405601fe3739871228"
+     "bytes": 43832,
+     "sha256": "9619026f28cb27a5fc3447a8d4c6777b27da39d965adfa515957dde25519b2b3"
     },
     "store.webp": {
      "path": "icons/little-stones/store.webp",
-     "bytes": 33426,
-     "sha256": "345b2861f915e3b49abb4bf6d51ca89658410b6effe80000f366910bed9b9803"
+     "bytes": 38070,
+     "sha256": "ddda1597aa3b6a57c9a93a7344b363fde63ed1a39f2a450e2a3cb24f44602fb4"
     },
     "tasks.webp": {
      "path": "icons/little-stones/tasks.webp",
-     "bytes": 35174,
-     "sha256": "e87d91c123421f1881675d93ca3cfe4d81f46e21176e8c3422bf42235431b922"
+     "bytes": 21290,
+     "sha256": "c5bfe1267d43cb708f24d771fbdbebddf543b728234fd5b908ecf7968d6ee9fd"
     },
     "tickets.webp": {
      "path": "icons/little-stones/tickets.webp",
-     "bytes": 20904,
-     "sha256": "862d447492d787a781b1c724def61850138d69b6505d613482ff0035e605f0a3"
+     "bytes": 33562,
+     "sha256": "4e52f5a8385ec9113f16a6de610955e725cb9c4594a1c5d1058c0601d75154d9"
     },
     "train.webp": {
      "path": "icons/little-stones/train.webp",
-     "bytes": 27626,
-     "sha256": "ad5424c24e74cda604454c096324d757414d811b8a6683481d7dfd993698413f"
+     "bytes": 37776,
+     "sha256": "44768ab8158ecba3db96217e74e632c531d228f2dda850f7297c013ebe831337"
     },
     "translate.webp": {
      "path": "icons/little-stones/translate.webp",
-     "bytes": 31872,
-     "sha256": "05014b3a0c8b5ce793b8b918f1329a79f7504c54fd4bed2d6ec727294af38e95"
+     "bytes": 24814,
+     "sha256": "968c097a1e811282b95a1dfdfa2a09ba8cb474e61a150578f86548184e7baaae"
     },
     "travel.webp": {
      "path": "icons/little-stones/travel.webp",
-     "bytes": 34158,
-     "sha256": "f34e0a1847d4ae7bba158442971748044df4d9408e91dd4deb4ad29a4b5e17f9"
+     "bytes": 32234,
+     "sha256": "8124989982625c0989c542f743bb12748462752c8591cec05bf49240b1a856fe"
     },
     "tv.webp": {
      "path": "icons/little-stones/tv.webp",
-     "bytes": 33812,
-     "sha256": "b907f117a46d125c85d2a6c742195e188a9596ddec7e80f4ce9ebc944d213ef9"
+     "bytes": 30330,
+     "sha256": "3d21ab1cd592176ba7e5d4456404809c77782fbb1b84763789f6a0b524745c02"
     },
     "video.webp": {
      "path": "icons/little-stones/video.webp",
-     "bytes": 36322,
-     "sha256": "3d2ace7c6396a20a133d4ab9c2cdd29c7ef55dfafdecc7e0c49cf1cf3a9ed8cd"
+     "bytes": 30046,
+     "sha256": "40f0a209a14cfd2f9719d3644e73e9718ac4177bfd42fa517da7e5324c348611"
     },
     "wallet.webp": {
      "path": "icons/little-stones/wallet.webp",
-     "bytes": 32636,
-     "sha256": "dde326bd55eb72cfd8b0398d639f1cecf69f7c3cb552d45bbf143d106f1e8067"
+     "bytes": 33926,
+     "sha256": "20c375eb1c587f5caea8296b29f73363083230fcfbf1341d76e38ad1e88d77af"
     },
     "weather.webp": {
      "path": "icons/little-stones/weather.webp",
-     "bytes": 29046,
-     "sha256": "2aa1128d8d71f88ed422f211090d8b4c8b09430ec87f7076d96e0fc0643dbfe0"
+     "bytes": 25942,
+     "sha256": "25087e14ab29954491c0012f94ac91a1b0293f043005107600c38c85d348f8df"
     },
     "work.webp": {
      "path": "icons/little-stones/work.webp",
-     "bytes": 31902,
-     "sha256": "1832937ce9f567db1260d6b5fe1de8ecad46d8a77454c79b603828d40fff18b3"
+     "bytes": 38536,
+     "sha256": "1f44cc1fc56ef6cb5fd3ab686596a23a12c70d6430d5b38d0e8119bda3c98879"
     }
    },
-   "bytes": 1861338,
+   "bytes": 1916698,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",

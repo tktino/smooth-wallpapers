@@ -1684,20 +1684,19 @@
   {
    "id": "little-stones",
    "name": "Little Stones",
-   "about": "Every app laid from small stones, with pale mortar in between.",
+   "about": "Beach finds laid into things: round pebbles, sea glass, a bit of slate and driftwood.",
    "tags": [
-    "mosaic",
+    "pebbles",
+    "beach",
     "stone",
     "handmade",
-    "warm",
     "colorful"
    ],
    "colors": [
-    "#C8402F",
-    "#E0A233",
-    "#2E9C98",
-    "#2F6FB8",
-    "#F6EDDC"
+    "#B23A2E",
+    "#E9DEC6",
+    "#2F5AA8",
+    "#2F9C86"
    ],
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",

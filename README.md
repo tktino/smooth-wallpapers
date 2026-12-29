@@ -297,12 +297,12 @@ One color, one large shape, and light that moves through the day.
 
 One place, one craft, and the light it was made for.
 
-| **Behind the Dial** | **Blocks and Thread** | **Blue Cup** | **Curled Garden** |
+| **Red Rowboat** | **Behind the Dial** | **Blocks and Thread** | **Blue Cup** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/behind-the-dial/preview/tall.webp" width="200" alt="Behind the Dial"> | <img src="wallpapers/blocks-and-thread/preview/tall.webp" width="200" alt="Blocks and Thread"> | <img src="wallpapers/blue-cup/preview/tall.webp" width="200" alt="Blue Cup"> | <img src="wallpapers/curled-garden/preview/tall.webp" width="200" alt="Curled Garden"> |
-| The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow. | Painted wooden blocks stand like a small town, with one thread laid and sewn around them. | A white cup from near with three strokes of blue, in the shade of a blue room. | A garden of rolled paper on dark plum card, with a round flower below the clock. |
+| <img src="wallpapers/red-rowboat/preview/tall.webp" width="200" alt="Red Rowboat"> | <img src="wallpapers/behind-the-dial/preview/tall.webp" width="200" alt="Behind the Dial"> | <img src="wallpapers/blocks-and-thread/preview/tall.webp" width="200" alt="Blocks and Thread"> | <img src="wallpapers/blue-cup/preview/tall.webp" width="200" alt="Blue Cup"> |
+| A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be. | The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow. | Painted wooden blocks stand like a small town, with one thread laid and sewn around them. | A white cup from near with three strokes of blue, in the shade of a blue room. |
 
-[See all 32](gallery/made-by-hand.md)
+[See all 33](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -563,9 +563,9 @@ Seventy-two sets, 61 icons in each. Every app is a thing of its own, not a sign 
 
 <img src="docs/icons/folder-for-each.webp" width="760" alt="61 pale blue folders, each with its own sign">
 
-**Little Stones**: every app laid from small stones, with pale mortar in between.
+**Little Stones**: beach finds laid into things, from round pebbles, sea glass, a bit of slate and driftwood.
 
-<img src="docs/icons/little-stones.webp" width="760" alt="61 icons laid as small stone mosaics">
+<img src="docs/icons/little-stones.webp" width="760" alt="61 things laid from beach pebbles, sea glass and driftwood">
 
 **Sewn On**: embroidered patches with a thick rim, as on a favorite jacket.
 

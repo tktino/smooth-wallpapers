@@ -370,6 +370,16 @@ def pennants(s, night, dock):
     s.lay("#0A1420", soft((4.0 - s.e) * 1.2) * .26); s.lay("#F6EAD0" if not night else "#B7A98C", band); s.lay("#FFFFFF", soft((.5 - np.abs(s.e - .6)) * 3) * .5); s.lay("#6A5030", soft((.35 - np.abs(s.e - 2.6)) * 3) * .28)
 
 
+def wash(s, night, dock):
+    """One stroke of a wet brush around the card: a little uneven, darker where it dried at its two edges, with deeper pools of color in it."""
+    v = around(s, 24, 4.0); w = lambda k, p: np.sin(v * 2 * np.pi * k / 24 + p); a = 1.5 + .16 * w(1, .4) + .13 * w(3, 1.1) + .10 * w(5, 2.0); b = 7.2 + .22 * w(1, 2.2) + .18 * w(2, .3) + .14 * w(4, 1.7) + .10 * w(7, .8)
+    n = np.random.default_rng(11).normal(0, 1, s.e.shape); g = n
+    for _ in range(16): n = sum(np.roll(n, (i, j), (0, 1)) for i in (-1, 0, 1) for j in (-1, 0, 1)) / 9
+    for _ in range(2): g = sum(np.roll(g, (i, j), (0, 1)) for i in (-1, 0, 1) for j in (-1, 0, 1)) / 3
+    n, g = n / n.std(), g / g.std(); d = np.minimum(s.e - a, b - s.e); m = soft(d * 2.4); c, r = (rgb("#2C8289"), rgb("#2F5F9A")) if not night else (rgb("#4C86B8"), rgb("#6E7CC0")); k = np.clip(.42 + .30 * n, 0, 1)[..., None]; c = c * (1 - k) + r * k
+    s.lay(np.clip(c, 0, 1), m * np.clip(.60 + .13 * n + .06 * g, 0, 1)); s.lay(np.clip(c * (.62 if not night else 1.2), 0, 1), m * np.exp(-((d - .42) / .42) ** 2) * .60)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -416,6 +426,7 @@ OF = {
     "slow-parade": ("modeling-clay", balls, 0, 25, 24, "Nunito", "Pebble", "Slow Parade", "They will be there by spring.", ("#1E2C48", "#FBF4E2", "#C22F28"), ("#F8EED8", "#14264A", "#F3C650")),
     "shingle-bay": ("little-town", shingles, 0, 25, 24, "Lora", "Soft", "Shingle Bay", "Everybody here knows when the bakery opens.", ("#2A1E18", "#FBF1DC", "#A83A22"), ("#F8EACB", "#1A2238", "#F6BE5A")),
     "paper-fleet": ("folded-paper", pennants, 0, 25, 24, "Nunito", "Soft", "Paper Fleet", "The captain says it will not rain.", ("#14304A", "#FBF4E2", "#C42A30"), ("#F6EDD8", "#0F2A48", "#F5C750")),
+    "red-rowboat": ("watercolor", wash, 0, 25, 24, "Lora", "Soft", "Red Rowboat", "The paint is still wet. So is the river.", ("#17343A", "#FBF6EA", "#B23A2C"), ("#F3EBD9", "#142440", "#F2B25E")),
 }
 
 

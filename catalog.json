@@ -1,7 +1,7 @@
 {
  "format": 1,
  "home": "https://raw.githubusercontent.com/tktino/smooth-wallpapers/main/",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "categories": [
   {
    "id": "living",
@@ -348,6 +348,147 @@
   }
  ],
  "wallpapers": [
+  {
+   "id": "red-rowboat",
+   "name": "Red Rowboat",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "watercolor",
+    "river",
+    "rowboat",
+    "jetty",
+    "reeds",
+    "hills",
+    "morning",
+    "moon",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#326E75",
+    "#214664",
+    "#729282",
+    "#BEC3AC"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/red-rowboat/preview/thumb.webp",
+     "bytes": 9870,
+     "sha256": "875985a165022978034770722f8e5a339337a7014be026b27cbe3c3518c9e2a1",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/red-rowboat/preview/tall.webp",
+     "bytes": 50142,
+     "sha256": "51cae5f0a3738807cfd7be2ce75669bab9770a50c7bb6b33d6c46094d4671d35",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/red-rowboat/preview/wide.webp",
+     "bytes": 44038,
+     "sha256": "a60f4d9a243b41e2a4a412d790e6026a1c295cc7ab179c135805c62613e888da",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/red-rowboat/tall-1.webp",
+      "bytes": 213436,
+      "sha256": "1c627c2f2f0e2f23a95c175668b4b58489804548fe843d43025f7efdc73e56cf",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/red-rowboat/wide-1.webp",
+      "bytes": 256120,
+      "sha256": "837e8de2cb634a4e2bd3df61b5f8e5316237a9baf39ce2223dc512d519e2c834",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/red-rowboat/front-tall-1.webp",
+      "bytes": 76696,
+      "sha256": "c6bf6e0aa836bd76ac80a593fc210bf08c217ae6a0fc4f169773001d94413d2a",
+      "w": 1082,
+      "h": 1257
+     },
+     "frontWide": {
+      "path": "wallpapers/red-rowboat/front-wide-1.webp",
+      "bytes": 88136,
+      "sha256": "2e2177b276a084ee713032767732b236df552552f74dd2c38b34761d60b9b761",
+      "w": 2200,
+      "h": 786
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/red-rowboat/tall-3.webp",
+      "bytes": 164904,
+      "sha256": "4f8b5cfebc5a3929f4600ddc510a519fa5c21f68379f05d5e8635a45b432a2ea",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/red-rowboat/wide-3.webp",
+      "bytes": 202964,
+      "sha256": "c6d0d132d6d980cc33b4cb472ebfd8c1541dac82aeb02d27d1e56f65303af1d4",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/red-rowboat/front-tall-3.webp",
+      "bytes": 68852,
+      "sha256": "05c1cd15bfe9226f46599f243bbac54b4ca1a3e9c3b808f4a832661cdeb2b88b",
+      "w": 1082,
+      "h": 1257
+     },
+     "frontWide": {
+      "path": "wallpapers/red-rowboat/front-wide-3.webp",
+      "bytes": 80360,
+      "sha256": "0eb359690164853f90ef03a16674a66b2ad3a88c54382cb5b6b6b3b058a7458b",
+      "w": 2200,
+      "h": 786
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/red-rowboat/depth-tall.webp",
+     "bytes": 1110,
+     "sha256": "558d96d7c8544db180240663ca2fb2345eda291e10efa21cb1e9804bbb4e4f30",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/red-rowboat/depth-wide.webp",
+     "bytes": 1918,
+     "sha256": "84346fd46d890d55a488d98df81318466eb458a0953775c5f874921a4f6ca468",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.267
+    ],
+    "wide": [
+     0.5,
+     0.292
+    ]
+   }
+  },
   {
    "id": "front-desk",
    "name": "Front Desk",

@@ -777,7 +777,7 @@ Sixteen sunrises a day, and all of them yours.	Sechzehn Sonnenaufgänge am Tag, 
 Folded paper, oak, and a light you can sleep beside.	Gefaltetes Papier, Eiche und ein Licht, neben dem man schlafen kann.
 Blown glass with a small fire inside.	Geblasenes Glas mit einem kleinen Feuer darin.
 Little Stones	Kleine Steine
-Every app laid from small stones, with pale mortar in between.	Jede App aus kleinen Steinen gelegt, mit hellem Mörtel dazwischen.
+Beach finds laid into things: round pebbles, sea glass, a bit of slate and driftwood.	Strandfunde, zu Dingen gelegt: runde Kiesel, Meerglas, ein Stück Schiefer und Treibholz.
 Sewn On	Aufgenäht
 Embroidered patches with a thick rim, as on a favorite jacket.	Gestickte Aufnäher mit dickem Rand, wie auf der Lieblingsjacke.
 Blue Brushwork	Blauer Pinselstrich
@@ -886,6 +886,9 @@ Every app is folded from strong colored paper: straight creases, flat planes and
 Paper Fleet	Papierflotte
 Three folded paper boats on a sea of creased paper; by night there is light in their sails and a folded moon above.	Drei gefaltete Papierboote auf einem Meer aus geknicktem Papier; nachts leuchten ihre Segel, darüber steht ein gefalteter Mond.
 The captain says it will not rain.	Der Kapitän sagt, es regnet nicht.
+Red Rowboat	Rotes Ruderboot
+A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be.	Ein rotes Ruderboot am Steg, Hügel in drei Lasuren und ein Fluss, der es nicht eilig hat.
+The paint is still wet. So is the river.	Die Farbe ist noch nass. Der Fluss auch.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1669,7 +1672,7 @@ Sixteen sunrises a day, and all of them yours.	Seize levers de soleil par jour, 
 Folded paper, oak, and a light you can sleep beside.	Du papier plié, du chêne, et une lumière près de laquelle dormir.
 Blown glass with a small fire inside.	Du verre soufflé avec un petit feu dedans.
 Little Stones	Petites pierres
-Every app laid from small stones, with pale mortar in between.	Chaque appli en petites pierres, avec un mortier pâle entre elles.
+Beach finds laid into things: round pebbles, sea glass, a bit of slate and driftwood.	Trouvailles de plage devenues objets : galets ronds, verre de mer, un peu d’ardoise et de bois flotté.
 Sewn On	Cousu dessus
 Embroidered patches with a thick rim, as on a favorite jacket.	Des écussons brodés au bord épais, comme sur la veste préférée.
 Blue Brushwork	Coups de pinceau bleus
@@ -1778,6 +1781,9 @@ Every app is folded from strong colored paper: straight creases, flat planes and
 Paper Fleet	Flotte de papier
 Three folded paper boats on a sea of creased paper; by night there is light in their sails and a folded moon above.	Trois bateaux en papier plié sur une mer de papier froissé ; la nuit, leurs voiles s’éclairent sous une lune pliée.
 The captain says it will not rain.	Le capitaine dit qu’il ne pleuvra pas.
+Red Rowboat	Barque rouge
+A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be.	Une barque rouge au ponton, des collines en trois lavis et une rivière qui a tout son temps.
+The paint is still wet. So is the river.	La peinture est encore fraîche. La rivière aussi.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2568,7 +2574,7 @@ Sixteen sunrises a day, and all of them yours.	Dieciséis amaneceres al día, y 
 Folded paper, oak, and a light you can sleep beside.	Papel plegado, roble y una luz junto a la que dormir.
 Blown glass with a small fire inside.	Vidrio soplado con un pequeño fuego dentro.
 Little Stones	Piedrecitas
-Every app laid from small stones, with pale mortar in between.	Cada app hecha de piedrecitas, con mortero claro entre ellas.
+Beach finds laid into things: round pebbles, sea glass, a bit of slate and driftwood.	Hallazgos de playa hechos figuras: guijarros redondos, vidrio de mar, algo de pizarra y madera flotante.
 Sewn On	Cosido encima
 Embroidered patches with a thick rim, as on a favorite jacket.	Parches bordados de borde grueso, como en tu chaqueta favorita.
 Blue Brushwork	Pinceladas azules
@@ -2677,6 +2683,9 @@ Every app is folded from strong colored paper: straight creases, flat planes and
 Paper Fleet	Flota de papel
 Three folded paper boats on a sea of creased paper; by night there is light in their sails and a folded moon above.	Tres barcos de papel sobre un mar de papel plegado; de noche hay luz en sus velas y una luna plegada en lo alto.
 The captain says it will not rain.	El capitán dice que no lloverá.
+Red Rowboat	Barca roja
+A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be.	Una barca roja en el muelle, colinas en tres aguadas y un río que no tiene prisa.
+The paint is still wet. So is the river.	La pintura sigue húmeda. El río también.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3484,7 +3493,7 @@ Sixteen sunrises a day, and all of them yours.	一日に十六回の日の出、
 Folded paper, oak, and a light you can sleep beside.	折り紙とオーク、そばで眠れるあかり。
 Blown glass with a small fire inside.	小さな火を抱いた吹きガラス。
 Little Stones	小さな石
-Every app laid from small stones, with pale mortar in between.	どのアプリも小さな石を並べたもの。すき間は明るい目地です。
+Beach finds laid into things: round pebbles, sea glass, a bit of slate and driftwood.	浜辺で拾ったものを並べて。丸い小石、シーグラス、石板のかけら、流木。
 Sewn On	縫いつけ
 Embroidered patches with a thick rim, as on a favorite jacket.	お気に入りのジャケットのような、縁の厚い刺繍ワッペン。
 Blue Brushwork	青い筆づかい
@@ -3593,6 +3602,9 @@ Every app is folded from strong colored paper: straight creases, flat planes and
 Paper Fleet	紙の船団
 Three folded paper boats on a sea of creased paper; by night there is light in their sails and a folded moon above.	折り目の海に浮かぶ三そうの紙の船。夜は帆に明かりがともり、空には折り紙の月。
 The captain says it will not rain.	船長いわく、雨は降らない。
+Red Rowboat	赤い小舟
+A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be.	桟橋につながれた赤い小舟、三度の淡い塗りで描いた丘、急がない川。
+The paint is still wet. So is the river.	絵の具はまだ乾いていない。川もまだ。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4400,7 +4412,7 @@ Sixteen sunrises a day, and all of them yours.	하루에 열여섯 번의 해돋
 Folded paper, oak, and a light you can sleep beside.	접은 종이, 참나무, 곁에 두고 잠들 수 있는 불빛.
 Blown glass with a small fire inside.	작은 불을 품은 유리.
 Little Stones	작은 돌
-Every app laid from small stones, with pale mortar in between.	앱마다 작은 돌을 놓아 만들고, 사이는 밝은 줄눈으로 메웠습니다.
+Beach finds laid into things: round pebbles, sea glass, a bit of slate and driftwood.	바닷가에서 주운 것들로 만든 물건들. 둥근 조약돌, 바다 유리, 슬레이트 조각, 떠내려온 나무.
 Sewn On	꿰매 붙인 것
 Embroidered patches with a thick rim, as on a favorite jacket.	아끼는 재킷에 붙인 것처럼, 테두리가 도톰한 자수 패치.
 Blue Brushwork	푸른 붓질
@@ -4509,3 +4521,6 @@ Every app is folded from strong colored paper: straight creases, flat planes and
 Paper Fleet	종이 함대
 Three folded paper boats on a sea of creased paper; by night there is light in their sails and a folded moon above.	접힌 종이 바다 위의 종이배 세 척. 밤이면 돛에 불이 켜지고 종이로 접은 달이 떠요.
 The captain says it will not rain.	선장님 말씀이, 비는 안 온대요.
+Red Rowboat	빨간 나룻배
+A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be.	선착장에 매인 빨간 나룻배, 세 번 옅게 칠한 언덕, 서두르지 않는 강.
+The paint is still wet. So is the river.	물감이 아직 안 말랐어요. 강도 마찬가지고요.
