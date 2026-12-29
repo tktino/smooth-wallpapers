@@ -75,7 +75,7 @@ THINGS = {
       float wid = .50 * (.56 + .44 * smoothstep(-.62, .22, q.y)); float d2 = (length(float2(q.x / wid, q.y / .64)) - 1) * min(wid, .60);
       float zz = q.z - .20 * max(1 - (q.x * q.x) / .28 - (q.y * q.y) / .70, 0.0);
       float2 e = float2(abs(q.x) - .185, q.y - .13); e = rot(e, i == 0 ? .35 : -.34); float eye = length(e * float2(1, 1.8)) - .135;
-      float2 mo = float2(q.x, q.y + .27); float bend = mo.y + (i == 0 ? -1.0 : 1.0) * 1.35 * (mo.x * mo.x - .045); float mouth = max(abs(mo.x) - .24, abs(bend) - .085 * clamp(1 - mo.x * mo.x * 13, 0.0, 1.0) - .014);
+      float2 mo = float2(q.x, q.y + (i == 0 ? .27 : .34)); float bend = mo.y + (i == 0 ? -1.0 : 1.0) * 1.35 * (mo.x * mo.x - .045); float mouth = max(abs(mo.x) - .24, abs(bend) - .085 * clamp(1 - mo.x * mo.x * 13, 0.0, 1.0) - .014);
       float plate = both(both(both(d2, abs(zz) - .040, .02), -eye, .02), -mouth, .02); ADD(plate * .7, clay)
       ADD((length(float2(d2, zz)) - .062) * .7, clay)
       ADD((length(float2(eye, zz - .02)) - .030) * .6, clay) ADD((length(float2(mouth, zz - .02)) - .028) * .6, clay)
