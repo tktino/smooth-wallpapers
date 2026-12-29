@@ -12,21 +12,21 @@ static Look enamel(uint c) { Look m; m.col = lin(c); m.coat = 1; m.coatrough = .
 static Look paper(float3 p, uint c) { Look m; m.col = lin(c) * (.97 + .06 * noise(p * 40)); m.rough = .8; m.coat = .30; m.coatrough = .40; return m; }
 static Look brass() { Look m = steel(lin(0xC08A2E), .16); m.glow = lin(0xC08A2E) * .10; return m; }
 static Look other(int k, float3 p) { Look m = enamel(0x808080);
-    if (k == 20) m = paper(p, 0x9C0E0C);                                    // red carton
+    if (k == 20) { m = paper(p, 0x8E0B0A); m.coat = .10; m.coatrough = .55; m.rough = .95; }                                    // red carton
     else if (k == 21) m = paper(p, 0xC9B994);                               // cream paper
-    else if (k == 22) { m.col = lin(0x8A5A24) * (.85 + .3 * noise(float3(p.x * 4, p.y * 40, p.z * 40))); m.coat = .6; m.coatrough = .2; }   // lacquered wood
+    else if (k == 22) { m.col = lin(0x8A5A24) * (.85 + .3 * noise(float3(rot(float2(rot(p.xz, .30).x, p.y) - float2(.02, -.22), -.95) * float2(3, 55), 0))); m.coat = .6; m.coatrough = .2; }   // lacquered wood
     else if (k == 23) m = enamel(0xD18F00);                                 // taxi yellow
     else if (k == 24) { m.col = float3(.004, .008, .018); m.coat = 1; m.coatrough = .01; m.glow = float3(.015, .035, .075) * smoothstep(.0, .5, p.y); }   // window glass
     else if (k == 25) { m.col = float3(.010, .010, .012); m.rough = .75; m.coat = .2; m.coatrough = .5; }   // rubber
     else if (k == 26) { float3 q = cab(p); float c = fmod(floor(q.x / .085) + floor((q.y + .2) / .085) + 100.0, 2.0); m = enamel(c < .5 ? 0x0B0B0C : 0xE8E4DA); }  // checks
     else if (k == 27) { m = enamel(0xFFE9A8); m.glow = float3(.55, .45, .20); }                              // a lamp that is on
-    else if (k == 28) m = enamel(0x072A8C);                                 // cobalt
+    else if (k == 28) m = enamel(0x051C66);                                 // cobalt
     else if (k == 29) m = brass();
-    else if (k == 30) m = enamel(0x2E1284);                                 // violet slate
+    else if (k == 30) m = enamel(0x200C60);                                 // violet slate
     else if (k == 31) { float2 a = p.xy; float c = fract((a.x + a.y * .9) / .42); m = enamel(c < .5 ? 0x0B0B10 : 0xE6E2D8); }   // stripes
     else if (k == 32) { float c = fract((lid(p.xy).x + lid(p.xy).y * .9) / .42); m = enamel(c < .5 ? 0x0B0B10 : 0xE6E2D8); }
     else if (k == 33) m = enamel(0xD9D4C8);                                 // white paint
-    else if (k == 34) m = enamel(0x045A5C);                                 // turquoise glaze
+    else if (k == 34) { m = enamel(0x045A5C); m.coatrough = .17; }                                 // turquoise glaze
     else if (k == 35) m = enamel(0xC4B393);                                 // cream glaze
     return m; }
 static Look stuff(float id, float3 p, float3 n) { Look m; int k = int(id + .5);
@@ -72,11 +72,11 @@ THINGS = {
 """, ""),
     # A takeaway carton with a wire handle, chopsticks held by its paper sleeve
     "delivery": ("""
-    float2 a = rot(p.xz, .30); float3 q = float3(a.x, p.y, a.y); float w = .50 + .12 * clamp((q.y + .75) / 1.2, 0.0, 1.0);
-    ADD(both(both(abs(q.x) - w, abs(q.z) - w * .78, .05), abs(q.y + .17) - .60, .05) * .95, 20)
+    float2 a = rot(p.xz, .30); float3 q = float3(a.x, p.y, a.y); float wide = .50 + .12 * clamp((q.y + .75) / 1.2, 0.0, 1.0);
+    { float body = both(both(abs(q.x) - wide, abs(q.z) - wide * .78, .05), abs(q.y + .17) - .60, .05); float fold = both(abs(abs(q.x) - wide + .09) - .007, wide * .78 - .012 - q.z, .004); ADD(both(body, -fold, .006) * .9, 20) }
     ADD(both(box(q - float3(0, .54, 0), float3(.61, .13, .47), .02), (abs(q.z) + (q.y - .42) * 1.7 - .49) * .5, .02), 20)
     ADD(box(q - float3(0, .69, 0), float3(.56, .05, .045), .02), 20)
-    ADD(both(both(abs(q.x) - w - .014, abs(q.z) - w * .78 - .014, .05), abs(q.y + .24) - .20, .02) * .95, 21)
+    ADD(both(both(abs(q.x) - wide - .014, abs(q.z) - wide * .78 - .014, .05), abs(q.y + .24) - .20, .02) * .95, 21)
     { float e = oval(q.xy - float2(0, .14), float2(.72, .80)); ADD(max((length(float2(e, q.z)) - .030), .14 - q.y) * .9, 12) }
     { float3 r = float3(abs(q.x) - .65, q.y - .14, q.z); ADD(push(length(r.yz) - .075, r.x, .06, .02), 12) }
     { float2 b = rot(q.xy - float2(.02, -.22), -.95); float z = q.z - .49;
@@ -95,20 +95,21 @@ THINGS = {
     ADD(push(box2(q.xy - float2(0, -.155), float2(.36, .085), .01), q.z, .475, .004), 26)
     { float3 w = float3(abs(q.x) - .62, q.y + .40, az - .43); ADD(length(float2(length(w.xy) - .150, w.z * .9)) - .090, 25) ADD(disc(w - float3(0, 0, .045), .105, .045, .03), 12) ADD(egg(w - float3(0, 0, .09), float3(.045, .045, .03)), 12) }
     ADD(box(float3(abs(q.x) - 1.02, q.y + .33, q.z), float3(.055, .055, .45), .045), 12)
-    { float3 h = float3(q.x - 1.005, q.y + .11, az - .28); ADD(push(length(h.yz) - .095, h.x, .030, .02), 12) ADD(egg(h - float3(.02, 0, 0), float3(.045, .072, .072)), 27) }
+    { float3 o = float3(q.x - 1.005, q.y + .11, az - .28); ADD(push(length(o.yz) - .095, o.x, .030, .02), 12) ADD(egg(o - float3(.02, 0, 0), float3(.045, .072, .072)), 27) }
     ADD(box(q - float3(-.10, .50, 0), float3(.11, .035, .25), .02), 12) ADD(box(q - float3(-.10, .61, 0), float3(.14, .095, .23), .08), 27)
 """, ""),
     # A safe: cobalt enamel, a brass wheel on its door, a lock dial
     "bank": ("""
     ADD(box(p - float3(0, .03, -.04), float3(.80, .76, .48), .13), 28)
     ADD(push(box2(p.xy - float2(.02, .03), float2(.60, .57), .09), p.z - .46, .050, .025), 28)
-    { float3 h = float3(p.x + .62, abs(p.y - .03) - .32, p.z - .50); ADD(cyl(h, .060, .13, .03), 29) }
+    { float3 o = float3(p.x + .62, abs(p.y - .03) - .32, p.z - .50); ADD(cyl(o, .060, .13, .03), 29) }
     { float3 w = p - float3(.13, -.08, .66); ADD(hoop(w, .30, .048), 29)
       for (int i = 0; i < 3; i++) { float2 b = rot(w.xy, 1.0472 * float(i) + .26); ADD(max(length(float2(b.y, w.z)) - .032, abs(b.x) - .30), 29)
         ADD(length(float3(abs(b.x) - .37, b.y, w.z)) - .058, 29) }
       ADD(disc(w, .095, .060, .03), 29) ADD(disc(w + float3(0, 0, .09), .055, .08, .01), 12) }
     { float3 d = p - float3(-.29, .34, .53); ADD(disc(d, .125, .035, .015), 12) ADD(disc(d - float3(0, 0, .04), .075, .035, .02), 29) ADD(box(d - float3(0, .045, .078), float3(.012, .03, .008), .005), 25) }
-    ADD(box(float3(abs(p.x) - .55, p.y + .80, p.z + .04), float3(.13, .09, .38), .04), 12)
+    ADD(box(float3(abs(p.x) - .55, p.y + .80, abs(p.z + .04) - .28), float3(.13, .09, .12), .05), 12)
+    ADD(push(abs(box2(p.xy - float2(.02, .03), float2(.615, .585), .10)) - .011, p.z - .445, .012, .006), 25)
 """, ""),
     # A clapperboard, its stick raised
     "video": ("""
@@ -116,13 +117,13 @@ THINGS = {
     ADD(push(box2(p.xy - float2(0, -.17), float2(.74, .022), .02), p.z - .100, .008, .004), 33)
     ADD(push(box2(p.xy - float2(.08, -.44), float2(.022, .25), .02), p.z - .100, .008, .004), 33)
     ADD(push(box2(p.xy - float2(0, .47), float2(.86, .115), .035), p.z, .125, .035), 31)
-    { float2 b = lid(p.xy); ADD(push(box2(b - float2(.82, .125), float2(.88, .115), .035), p.z, .125, .035), 32) }
-    { float3 h = p - float3(-.80, .59, .0); ADD(disc(h - float3(0, 0, .12), .17, .045, .025), 29) ADD(disc(h - float3(0, 0, .175), .060, .025, .012), 12) }
+    { float2 b = lid(p.xy); ADD(push(box2(b - float2(.84, .045), float2(.86, .112), .035), p.z, .125, .035), 32) }
+    { float3 o = p - float3(-.80, .59, .0); ADD(disc(o - float3(0, 0, .12), .17, .045, .025), 29) ADD(disc(o - float3(0, 0, .175), .060, .025, .012), 12) }
 """, ""),
     # Two glazed speech bubbles, the answer in front, three dots in it
     "chat": ("""
     { float d = smin(box2(p.xy - float2(-.18, .20), float2(.76, .56), .40), tri2(p.xy, float2(-.74, -.12), float2(-.32, -.32), float2(-.86, -.70)) - .035, .10); ADD(push(d, p.z + .14, .17, .15) * .9, 34) }
-    { float d = smin(box2(p.xy - float2(.34, -.28), float2(.58, .40), .32), tri2(p.xy, float2(.82, -.48), float2(.46, -.62), float2(.92, -.92)) - .03, .08); ADD(push(d, p.z - .24, .14, .12) * .9, 35) }
-    { float3 o = float3(p.x - .34 - clamp(round((p.x - .34) / .24), -1.0, 1.0) * .24, p.y + .28, p.z - .385); ADD(length(o) - .078, 34) }
+    { float d = smin(box2(p.xy - float2(.42, -.36), float2(.58, .40), .32), tri2(p.xy, float2(.90, -.56), float2(.54, -.70), float2(1.00, -1.00)) - .03, .08); ADD(push(d, p.z - .24, .14, .12) * .9, 35) }
+    { float3 o = float3(p.x - .42 - clamp(round((p.x - .42) / .24), -1.0, 1.0) * .24, p.y + .36, p.z - .385); ADD(length(o) - .078, 34) }
 """, ""),
 }
