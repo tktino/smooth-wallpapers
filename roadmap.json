@@ -327,6 +327,29 @@
    ]
   },
   {
+   "name": "1.59.4",
+   "title": "The dock in your hands",
+   "state": "next",
+   "items": [
+    {
+     "t": "Choose the dock's shape and how round its corners are",
+     "s": "next"
+    },
+    {
+     "t": "Set its width, its height and its distance from the bottom",
+     "s": "next"
+    },
+    {
+     "t": "Set the room inside it and the space between apps",
+     "s": "next"
+    },
+    {
+     "t": "Pull its edges with a finger and see it change at once",
+     "s": "next"
+    }
+   ]
+  },
+  {
    "name": "2.0",
    "title": "Finds the app behind the ads",
    "state": "later",
