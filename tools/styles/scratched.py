@@ -251,8 +251,7 @@ def passwords(s):
 
 
 def security(s):
-    h = path("M59 5C74 15 92 18 108 18C110 60 100 94 59 114C18 94 8 60 10 18C26 18 44 15 59 5Z"); s.piece(h, follow(8.6, 5.)); i = (h - (59, 58)) * .84 + (59, 58)
-    for b, m in ((box(0, 0, 59, 56), scales(14, 0, 5)), (box(59, 0, 118, 56), wide(-40, .1)), (box(0, 56, 59, 118), hatch(-45, 6.2, 4.4)), (box(59, 56, 118, 118), waves(0, 6.4, 4.6, 1.8, 16))): s.piece(b, m, clip=i)
+    c = (59, 43); s.piece(joined([(22, 60)], arc(*c, 37, 180, 360), [(96, 60), (80, 60)], arc(*c, 21, 360, 180), [(38, 60)]), rings(*c, 6.2, 4.4)); s.piece(rr(9, 52, 109, 114, 11), scales(17, 0, 5)); s.piece(disc(59, 83, 17.5), wide(-35, .05), gap=2.); s.dot(59, 78, 5., True); s.stroke([(59, 79), (59, 91)], 5., True, False)
 
 
 def assistant(s):
