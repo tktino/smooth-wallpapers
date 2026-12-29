@@ -211,15 +211,15 @@
    "preview": {
     "day": {
      "path": "themes/cobalt-room/preview/day.webp",
-     "bytes": 50582,
-     "sha256": "62e63300af482e7678f96fce82c86e1048e8ed429e35293a1f6dc003fe298486",
+     "bytes": 58830,
+     "sha256": "cf984473a8d18f70b63f36b3e1081750a346452c6c06d0ad8000a33d0c0074be",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/cobalt-room/preview/night.webp",
-     "bytes": 45674,
-     "sha256": "329ea186928784f871722d23753725e1918af30f721b1482b64d65de055d6e54",
+     "bytes": 54408,
+     "sha256": "be09d5537a92298b5ded845c4231d20e8acc966a27cfe567937c1c8c8f2791d0",
      "w": 540,
      "h": 1170
     }

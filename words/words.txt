@@ -623,7 +623,7 @@ Every app is a thing of its own, in its own colors, with no plate behind it.	Jed
 Drawn, on Dark	Gezeichnet, auf Dunkel
 Colored chalk on broken slate, drawn by lamplight: the light is chalk, the shadow is left to the stone.	Farbige Kreide auf gebrochenem Schiefer, im Lampenlicht gezeichnet: Das Licht ist Kreide, der Schatten bleibt dem Stein.
 Drawn, on Color	Gezeichnet, auf Farbe
-White drawings with a little gold, each on a tile in its own color.	Weiße Zeichnungen mit ein wenig Gold, jede auf einer Kachel in eigener Farbe.
+Thick, matte paint on torn paper in strong colors: a dial telephone, a great wave, a coffee pot, a weathercock.	Dicke, matte Farbe auf gerissenem, kräftig buntem Papier: Wählscheibentelefon, große Welle, Kaffeekanne, Wetterhahn.
 Drawn, in Gold	Gezeichnet, in Gold
 The drawings in cream and gold. Deeper by day, brighter at night.	Die Zeichnungen in Creme und Gold. Am Tag tiefer, in der Nacht heller.
 Enamel	Emaille
@@ -1529,7 +1529,7 @@ Every app is a thing of its own, in its own colors, with no plate behind it.	Cha
 Drawn, on Dark	Dessiné, sur fond sombre
 Colored chalk on broken slate, drawn by lamplight: the light is chalk, the shadow is left to the stone.	Craie de couleur sur ardoise brisée, dessinée à la lampe : la lumière est à la craie, l’ombre est laissée à la pierre.
 Drawn, on Color	Dessiné, sur couleur
-White drawings with a little gold, each on a tile in its own color.	Des dessins blancs avec un peu d’or, chacun sur un carreau de sa couleur.
+Thick, matte paint on torn paper in strong colors: a dial telephone, a great wave, a coffee pot, a weathercock.	Peinture épaisse et mate sur papier déchiré aux couleurs vives : téléphone à cadran, grande vague, cafetière, girouette.
 Drawn, in Gold	Dessiné, en or
 The drawings in cream and gold. Deeper by day, brighter at night.	Les dessins en crème et or. Plus profonds le jour, plus clairs la nuit.
 Enamel	Émail
@@ -2442,7 +2442,7 @@ Every app is a thing of its own, in its own colors, with no plate behind it.	Cad
 Drawn, on Dark	Dibujado, sobre oscuro
 Colored chalk on broken slate, drawn by lamplight: the light is chalk, the shadow is left to the stone.	Tiza de colores sobre pizarra rota, dibujada a la luz de una lámpara: la luz es tiza y la sombra queda para la piedra.
 Drawn, on Color	Dibujado, sobre color
-White drawings with a little gold, each on a tile in its own color.	Dibujos blancos con un poco de oro, cada uno sobre una placa de su color.
+Thick, matte paint on torn paper in strong colors: a dial telephone, a great wave, a coffee pot, a weathercock.	Pintura espesa y mate sobre papel rasgado de colores vivos: teléfono de disco, una gran ola, cafetera y veleta.
 Drawn, in Gold	Dibujado, en oro
 The drawings in cream and gold. Deeper by day, brighter at night.	Los dibujos en crema y oro. Más intensos de día, más claros de noche.
 Enamel	Esmalte
@@ -3373,7 +3373,7 @@ Every app is a thing of its own, in its own colors, with no plate behind it.	ア
 Drawn, on Dark	ドローイング、ダーク
 Colored chalk on broken slate, drawn by lamplight: the light is chalk, the shadow is left to the stone.	割れた石板に色チョークで、ランプの明かりをたよりに描きました。光はチョーク、影は石のままです。
 Drawn, on Color	ドローイング、カラー
-White drawings with a little gold, each on a tile in its own color.	金を少し添えた白いドローイング。タイルの色はひとつずつ違います。
+Thick, matte paint on torn paper in strong colors: a dial telephone, a great wave, a coffee pot, a weathercock.	鮮やかな色の紙をちぎり、つや消しの絵の具を厚く塗りました。ダイヤル式電話、大きな波、コーヒーポット、風見鶏。
 Drawn, in Gold	ドローイング、ゴールド
 The drawings in cream and gold. Deeper by day, brighter at night.	クリーム色と金のドローイング。昼は深く、夜は明るく。
 Enamel	ホーロー
@@ -4304,7 +4304,7 @@ Every app is a thing of its own, in its own colors, with no plate behind it.	앱
 Drawn, on Dark	그린 아이콘, 어두운 판
 Colored chalk on broken slate, drawn by lamplight: the light is chalk, the shadow is left to the stone.	깨진 석판 위에 색분필로, 등불 아래에서 그렸어요. 빛은 분필로, 그림자는 돌에 맡겼어요.
 Drawn, on Color	그린 아이콘, 색깔 판
-White drawings with a little gold, each on a tile in its own color.	금빛을 살짝 더한 하얀 그림, 저마다 다른 색 타일 위에.
+Thick, matte paint on torn paper in strong colors: a dial telephone, a great wave, a coffee pot, a weathercock.	선명한 색종이를 찢어 무광 물감을 두껍게 칠했어요. 다이얼 전화기, 큰 파도, 커피 주전자, 수탉 풍향계.
 Drawn, in Gold	그린 아이콘, 금빛
 The drawings in cream and gold. Deeper by day, brighter at night.	크림색과 금빛 그림. 낮에는 더 깊게, 밤에는 더 밝게.
 Enamel	법랑
