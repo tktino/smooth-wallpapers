@@ -1,0 +1,238 @@
+"""Woven Willow: every app a thing that a basket maker has bent. Round rods go over and under thick stakes, row upon row round the form; rims are plaited of three, handles wrapped.
+Nothing here is a pattern on a shape: each rod is laid in space, so the outline, the dark between the rows and the light on every rod come from the rods themselves.
+Plain weave, plain twill and a plain plait only.
+  python3 -W ignore tools/styles/try.py willow <picture.png>"""
+from functools import lru_cache
+from PIL import Image, ImageDraw
+from pen import *
+from mosaic import edt, soft, step
+from crochet import Work, smooth, even, unit, line, tilted, cushion, oval
+import icons
+
+C_ = dict(white="#F3E3BF", honey="#DDA04A", brown="#8E4B2B", blue="#2F6FB0", green="#4E8B45", red="#D64A32", yellow="#F0BE3C", dark="#2B1A14", ink="#3A231B", cloth="#F6EFE0", leather="#7A4123", wood="#C98D50", steel="#9FB0BC", rose="#E9A08C", sky="#7FB4D8")
+hue = lambda c: np.array([int(C_.get(c, c).lstrip("#")[i:i + 2], 16) / 255 for i in (0, 2, 4)], np.float32) ** 2.2 if isinstance(c, str) else np.asarray(c, np.float32)
+SUN = unit(np.array([-.50, -.62, .66])).astype(np.float32); ROW = 8.                 # how high a row is
+V = lambda *v: np.array(v, float)
+
+
+def frame(turn, tilt):
+    ct, st, cz, sz = (f(math.radians(v)) for v in (tilt, turn) for f in (math.cos, math.sin)); return np.array([[cz, -sz, 0], [sz, cz, 0], [0, 0, 1]]) @ np.array([[1, 0, 0], [0, ct, st], [0, -st, ct]])
+
+
+class Basket(Work):
+    """On the table, seen from above. x to the right, y down, z toward us."""
+    def limb(s, p, q, r0, r1, c, grain, ends=(1, 1), wet=.5):
+        """A straight piece of a rod; only at its real ends it is round."""
+        k = s.k; x0, y0, x1, y1 = ((v + s.o) * k for v in (p[0], p[1], q[0], q[1])); R = max(r0, r1) * k; a, b = max(0, int(min(y0, y1) - R)), min(s.h, int(max(y0, y1) + R) + 2); e, f_ = max(0, int(min(x0, x1) - R)), min(s.w, int(max(x0, x1) + R) + 2)
+        if a >= b or e >= f_: return
+        X = np.arange(e, f_, dtype=np.float32)[None] - x0; Y = np.arange(a, b, dtype=np.float32)[:, None] - y0; dx, dy = x1 - x0, y1 - y0; L = math.sqrt(dx * dx + dy * dy) + 1e-3; ux, uy = dx / L, dy / L; l = L / k; steep = l < .45 * abs(q[2] - p[2]); ends = (1, 1) if steep else ends; al = (X * ux + Y * uy) / k; si = (X * -uy + Y * ux) / k; t = np.clip(al / l, 0, 1); r = r0 + (r1 - r0) * t; past = np.where(al < 0, al, np.where(al > l, al - l, 0))
+        cap = np.where(al < 0, ends[0], np.where(al > l, ends[1], 0)) > 0; out = np.where(cap, past, 0); dd = si * si + out * out; m = (dd < r * r) & (cap | (np.abs(past) < .16 * r)); h = np.sqrt(np.maximum(r * r - dd, 0)); z = p[2] + t * (q[2] - p[2]) + h; sl = (slice(a, b), slice(e, f_)); m &= z > s.z[sl]
+        if not m.any(): return
+        z, h, r, si, out = z[m], h[m], r[m], si[m], out[m]; side = si / r; v = out / r - np.clip((q[2] - p[2]) / max(l, .3), -.9, .9) * h / r; n = np.stack([-uy * side + ux * v, ux * side + uy * v, h / r], -1); g = np.interp(side, np.linspace(-1, 1, len(grain)), grain)
+        s.z[sl][m] = z; s.n[sl][m] = unit(n); s.c[sl][m] = c * (1 + g)[:, None]; s.wet[sl][m] = wet
+
+    def rod(s, P, r, c, cut=False, wet=.5, vary=.10):
+        """A rod along points in space. r: how thick, or a list from start to end; c: a color, or one for each point; cut: its ends show pale wood."""
+        P = np.asarray(P, float); P = np.c_[P, np.zeros(len(P))] if P.shape[1] == 2 else P; n = len(P); R = np.interp(np.linspace(0, 1, n), np.linspace(0, 1, len(r)), r) if isinstance(r, (list, tuple)) else np.full(n, float(r)); many = isinstance(c, list); f0 = s.g.uniform(1 - vary, 1 + vary); grain = s.g.normal(0, .06, 15); along = 1 + .07 * np.interp(np.arange(n), np.linspace(0, n, max(3, n // 9 + 2)), s.g.normal(0, 1, max(3, n // 9 + 2)))
+        D = np.diff(P, axis=0); D = unit(D); sharp = np.r_[True, (D[1:] * D[:-1]).sum(1) < .95, True]
+        for i in range(n - 1):
+            q = c[i] if many else c
+            if q is not None: s.limb(P[i], P[i + 1], R[i], R[i + 1], hue(q) * f0 * along[i], grain, (sharp[i] or (many and c[i - 1] is None), sharp[i + 1] or (many and c[i + 1] is None)), wet=wet)
+        if cut:
+            for i, j in ((0, 1), (n - 1, n - 2)): d = unit(P[i] - P[j]); a = P[i] + d * R[i] * .55 + V(0, 0, R[i] * .5); s.limb(a, a + V(.01, 0, 0), R[i] * .74, R[i] * .74, hue("#EBCB94"), grain, wet=0.)
+
+    def pair(s, P, A, rw, c):
+        """A weaver: two slim rods side by side; A: the way across, from row to row."""
+        for z in (-1, 1): s.rod(P + A * (z * .49 * rw + s.g.normal(0, .035 * rw)), .53 * rw, c)
+
+    def bent(s, d, r, c, z=0, **k):
+        """A rod along a soft line; z: a height or a list."""
+        q = line(d) if isinstance(d, str) else smooth(d, 10); p, _, _ = even(q, 1.6); Z = np.interp(np.linspace(0, 1, len(p)), np.linspace(0, 1, len(z)), z) if isinstance(z, (list, tuple)) else np.full(len(p), float(z)); s.rod(np.c_[p[:, :2], Z], r, c, **k)
+
+    # ---- woven round an axis
+    def rev(s, prof, c, at=(54, 54, 0), turn=0, tilt=0, n=14, row=ROW, deep=1., wide=1., inner=None, stake=None, curve=True, spin=0., over=1, core=True):
+        """prof: (radius, height) from the top down; tilt: the top comes toward us; n: how many stakes, an even number; c: a color, or what gives one for a row, the angle in it (0 to 1) and the place;
+        inner: the color inside, where the thing is open and one looks into it; over: 2 for twill."""
+        q = smooth(prof, 14) if curve else np.array(prof, float); q[:, 0] = np.maximum(q[:, 0], .3); p, d, g = even(q, row); M = frame(turn, tilt); at = V(*at); rw = .485 * g; fine = 8; m = n * fine; T = 2 * np.pi * (np.arange(m + 1) / m + spin); cc, ss = np.cos(T), np.sin(T)
+        def ring_at(r, y, dr, dy): P = np.stack([r * cc * wide, np.full(m + 1, y), r * ss * deep], -1) @ M.T + at; N = unit(np.stack([dy * cc / wide, np.full(m + 1, -dr), dy * ss / deep], -1) @ M.T); return P, N
+        pale = stake or (lambda j, t, P: (c(j, t, P) if callable(c) else c)); K_ = np.arange(m + 1) / fine
+        for j in range(len(p)):
+            P, N = ring_at(*p[j], *d[j]); r = p[j][0]; flat = min(1, 2 * math.pi * r * (wide + deep) / 2 / n / (1.15 * g)); amp = .62 * rw * step(.18, .8, flat); wave = np.cos(np.pi * (K_ + j)) if over == 1 else np.clip(1.5 * np.cos(np.pi * (K_ + j) / 2 + .8), -1, 1); Q = P + N * (amp * wave)[:, None]; back = N[:, 2] < -.12
+            if inner is None and back.all(): continue
+            col = [(None if inner is None else hue(inner if not callable(inner) else inner(j, t, P[i])) * .74) if back[i] else hue(c(j, t, P[i]) if callable(c) else c) for i, t in enumerate(np.arange(m + 1) / m)]
+            T_ = np.gradient(P, axis=0); A = unit(np.cross(unit(T_), N)); s.pair(Q, A, rw, col); O = P - N * [1.7 * rw] if inner is None else P - N * np.where(back, 1.3, 1.5)[:, None] * rw * [1, 1, 0] - np.where(back, 2.6, 1.2)[:, None] * rw * V(0, 0, 1); s.rod(O, rw * 1.2, [None if (back[i] and inner is None) else hue("dark") * .55 for i in range(m + 1)], wet=0) if core and (inner is None or j > 1) else None
+        for i in range(n):
+            t = 2 * math.pi * (i / n + spin); a, b = math.cos(t), math.sin(t); pts = []; cs = []
+            for j in np.linspace(0, len(p) - 1, 4 * len(p)):
+                r, y = (np.interp(j, np.arange(len(p)), p[:, v]) for v in (0, 1)); dr, dy = (np.interp(j, np.arange(len(p)), d[:, v]) for v in (0, 1)); N = unit(M @ V(dy * a / wide, -dr, dy * b / deep)); pts.append(M @ V(r * a * wide, y, r * b * deep) + at); bk = N[2] < -.12; space = 2 * math.pi * r / n
+                cs.append(None if (bk and inner is None) or space < .62 * g else (hue(inner) * .74 if bk and not callable(inner) else hue(stake if stake else (c(int(round(j)), i / n, pts[-1]) if callable(c) else c)) * (.74 if bk else .90)))
+            s.rod(pts, .40 * g, cs)
+        return M
+
+    def ball(s, x, y, r, c, z=0, tall=1., **k): return s.rev([(r * math.sin(t), -r * tall * math.cos(t)) for t in np.linspace(.12, math.pi - .12, 15)], c, (x, y, z), curve=False, **k)
+
+    def disc(s, x, y, r, c, z=0, up=3., turn=0, tilt=90, **k): return s.rev([(r * t, -up * math.sqrt(max(0, 1 - t ** 4))) for t in np.linspace(.06, 1, 14)], c, (x, y, z), turn, tilt, curve=False, **k)
+
+    def hoop(s, r, y, c, th=4., at=(54, 54, 0), turn=0, tilt=0, deep=1., wide=1.):
+        """The plaited rim round a form woven with the same place, turn and tilt; r, y: its radius and height there."""
+        M = frame(turn, tilt); r = r + .22 * th; q = np.stack([V(r * math.cos(t) * wide, y, r * math.sin(t) * deep) for t in np.linspace(0, 2 * math.pi, 97)[:-1]]) @ M.T + V(*at) + M @ V(0, -.25 * th, 0) + V(0, 0, .3 * th); s.plait(q, th, c, closed=True, up=M @ V(0, -.8, .6) + V(0, 0, .5))
+
+    def tube(s, d, R, c, z=0, n=8, row=ROW, stake=None):
+        """Woven round a bent line. R: how thick, or a list."""
+        q = smooth(d, 12); p, t, g = even(q, row); m_ = len(p); lie = lambda v: np.interp(np.linspace(0, 1, m_), np.linspace(0, 1, len(v)), v) if isinstance(v, (list, tuple)) else np.full(m_, float(v)); R, Z = lie(R), lie(z); rw = .485 * g; fine = 6; m = n * fine; A = 2 * np.pi * np.arange(m + 1) / m
+        at = lambda j, a, off: np.stack([p[j][0] - t[j][1] * np.cos(a) * (R[j] + off), p[j][1] + t[j][0] * np.cos(a) * (R[j] + off), Z[j] + np.sin(a) * (R[j] + off)], -1)
+        for j in range(m_): q = c(j, 0, p[j]) if callable(c) else c; s.pair(at(j, A, .62 * rw * np.cos(np.pi * (A * n / 2 / np.pi + j))), V(*t[j][:2], 0), rw, q); s.rod(at(j, A, -2.1 * rw), rw * 1.2, hue("dark") * .55, wet=0)
+        for i in range(n): a = 2 * math.pi * i / n; s.rod([at(j, np.array([a]), 0.)[0] for j in range(m_)], .40 * g, [hue(stake or (c(j, 0, p[j]) if callable(c) else c)) * .9 for j in range(m_)])
+
+    # ---- woven flat
+    def slab(s, d, c, up=6., z=0, lean=0., row=ROW, gap=None, edge=None, th=3.6, r=None, over=1, stake=None):
+        """A flat, plump piece of any outline. c: a color or what gives one at x, y; edge: the color, or the three, of its plaited rim (False: none)."""
+        q = line(d); z = s.under(*(.9 * q.min(0) + .1 * q.max(0)), *(.1 * q.min(0) + .9 * q.max(0))) if z == "on" else z; gap = gap or 1.7 * row; k = 3; o = q.min(0) - 4; e_ = np.ceil((q.max(0) - o + 4) * k).astype(int); im = Image.new("L", tuple(e_)); ImageDraw.Draw(im).polygon([tuple(v) for v in (q - o) * k], fill=255); far = edt(np.asarray(im) > 0) / k; r = r or min(1.9 * up, far.max()); hi = up * np.sqrt(np.maximum(0, 1 - (1 - np.clip(far / r, 0, 1)) ** 2)); hi = soft(hi, 2)
+        cs, sn = math.cos(math.radians(lean)), math.sin(math.radians(lean)); mid = (q.min(0) + q.max(0)) / 2; ro = np.linalg.norm(q.max(0) - q.min(0)) / 2; rw = .485 * row; N_, M_ = int(ro / row) + 2, int(ro / gap) + 2; fine = 6
+        def place(u, v): x, y = mid[0] + u * cs - v * sn, mid[1] + u * sn + v * cs; a, b = int((x - o[0]) * k), int((y - o[1]) * k); ok = 0 <= a < e_[0] and 0 <= b < e_[1] and far[b, a] > (.5 * th if edge is not False else .6); return x, y, (z + hi[b, a] if ok else 0), ok
+        for j in range(-N_, N_ + 1):
+            pts, col = [], []
+            for i in range(-M_ * fine, M_ * fine + 1):
+                u = i / fine * gap; x, y, h, ok = place(u, j * row); w = math.cos(math.pi * (i / fine + j)) if over == 1 else max(-1, min(1, 1.5 * math.cos(math.pi * (i / fine + j) / 2 + .8)))
+                if ok: pts.append((x, y, h + .62 * rw * w)); a, b, _, _ = place(round(i / fine) * gap, j * row); col.append(c(a, b) if callable(c) else c)
+                if (not ok or i == M_ * fine) and pts: s.pair(np.array(pts), V(-sn, cs, 0), rw, col) if len(pts) > 1 else None; pts, col = [], []
+        for i in range(-M_, M_ + 1):
+            pts, col = [], []
+            for j in range(-N_ * 5, N_ * 5 + 1):
+                x, y, h, ok = place(i * gap, j / 5 * row)
+                if ok: pts.append((x, y, h)); a, b, _, _ = place(i * gap, round(j / 5) * row); col.append(hue(stake or (c(a, b) if callable(c) else c)) * .9)
+                if (not ok or j == N_ * 5) and pts: s.rod(pts, .42 * row, col) if len(pts) > 1 else None; pts, col = [], []
+        s.lay(np.asarray(im) > 0, hi - 1.5 * rw, o, k, z, hue("dark") * .55, 0)
+        if edge is not False: s.plait(np.c_[q[:-1] if np.allclose(q[0], q[-1]) else q, np.full(len(q) - np.allclose(q[0], q[-1]), z + 3)], th, edge or (c if not callable(c) else "honey"), closed=True)
+
+    def lay(s, on, hi, o, k, z, c, wet, tex=None):
+        """Puts a drawn height field on the table."""
+        f_ = s.k / k; e = (round(on.shape[1] * f_), round(on.shape[0] * f_)); m = np.asarray(Image.fromarray(np.uint8(on * 255)).resize(e, Image.BILINEAR)) > 127; h = np.asarray(Image.fromarray(hi.astype(np.float32)).resize(e, Image.BICUBIC)); h = soft(h, 2); ys, xs = np.nonzero(m); Y, X = ys + round((o[1] + s.o) * s.k), xs + round((o[0] + s.o) * s.k); ok = (Y >= 0) & (X >= 0) & (Y < s.h) & (X < s.w); Y, X, ys, xs = Y[ok], X[ok], ys[ok], xs[ok]; h2 = h if tex is None else h + tex[:h.shape[0], :h.shape[1]]; gy, gx = np.gradient(h2, 1 / s.k); low = s.z[Y, X] < z + h[ys, xs]; Y, X, ys, xs = Y[low], X[low], ys[low], xs[low]
+        s.z[Y, X] = z + h[ys, xs]; s.n[Y, X] = unit(np.stack([-gx[ys, xs], -gy[ys, xs], np.ones(len(ys))], -1)); s.c[Y, X] = c; s.wet[Y, X] = wet
+
+    def sheet(s, d, c, up=2., z=0, kind="cloth", r=None):
+        """Cotton cloth, leather or wood, cut to any outline."""
+        q = line(d); z = s.under(*(.85 * q.min(0) + .15 * q.max(0)), *(.15 * q.min(0) + .85 * q.max(0))) if z == "on" else z; k = 4; o = q.min(0) - 2; e = np.ceil((q.max(0) - o + 2) * k).astype(int); im = Image.new("L", tuple(e)); ImageDraw.Draw(im).polygon([tuple(v) for v in (q - o) * k], fill=255); far = edt(np.asarray(im) > 0) / k; r = r or min(1.6 * up, far.max()); hi = up * np.sqrt(np.maximum(0, 1 - (1 - np.clip(far / r, 0, 1)) ** 2)); a, b = e[1] * s.k // k + 2, e[0] * s.k // k + 2; Y, X = np.mgrid[0:a, 0:b] / s.k
+        tex = .05 * (np.sin(X * 2 * np.pi / .95) + np.sin(Y * 2 * np.pi / .95)) + .30 * soft(s.g.normal(0, 1, (a, b)), 9) * 9 * .35 if kind == "cloth" else .10 * soft(s.g.normal(0, 1, (a, b)), 2) * 3 if kind == "leather" else np.zeros((a, b)) if kind == "glass" else .05 * np.sin(Y * 5 + 2 * soft(s.g.normal(0, 1, (a, b)), 14) * 14); s.lay(np.asarray(im) > 0, hi, o, k, z, hue(c), dict(cloth=0, leather=.35, wood=.3, glass=1.)[kind], tex.astype(np.float32))
+
+    # ---- plaits, wrapping, small things
+    def plait(s, P, r, c, closed=False, up=(0, 0, 1)):
+        """Three rods, one over the other. c: a color, or three."""
+        P = np.asarray(P, float); P = np.c_[P, np.zeros(len(P))] if P.shape[1] == 2 else P; p, t, g = even(P, .20 * r, closed); long = g * len(p); turns = max(1, round(long / (5.2 * r))); th = 2 * np.pi * turns * np.arange(len(p)) / len(p); up = unit(np.asarray(up, float)); O = unit(np.cross(t, up)); N = unit(np.cross(O, t)); c = [c] * 3 if not isinstance(c, (tuple, list)) else c
+        for i in range(3): a = th + 2 * np.pi * i / 3; q = p + O * (.74 * r * np.sin(a))[:, None] + N * (.42 * r * np.sin(2 * a))[:, None]; s.rod(np.r_[q, q[:1]] if closed else q, .56 * r, c[i], vary=.05)
+
+    def wrap(s, d, r, c, z=0, th=1.5, core=None):
+        """A handle: a thin rod wound tightly round a thick one. c: a color, or what gives one for a turn."""
+        q = smooth(d, 12) if not isinstance(d, str) else line(d); p, t, g = even(q, 1.9 * th); m = len(p); Z = np.interp(np.linspace(0, 1, m), np.linspace(0, 1, len(z)), z) if isinstance(z, (list, tuple)) else np.full(m, float(z)); a = np.radians(np.linspace(-115, 115, 13)); s.rod(np.c_[p, Z], r - .3, core or hue("dark"), wet=0)
+        for j in range(m): x = np.stack([p[j][0] - t[j][1] * np.sin(a) * r + t[j][0] * a / 2 * th, p[j][1] + t[j][0] * np.sin(a) * r + t[j][1] * a / 2 * th, Z[j] + np.cos(a) * r], -1); s.rod(x, th, c(j) if callable(c) else c, vary=.05)
+
+    def bead(s, x, y, r, c="dark", wet=1., z=None): z = z if z is not None else s.top(x, y); s.limb(V(x, y, z), V(x + .01, y, z), r, r, hue(c), np.zeros(3), wet=wet)
+
+    # ---- light
+    def light(s):
+        k, on = s.k, s.z > -90; z = np.where(on, s.z, -4.); bl = lambda a, r: soft(a, max(1, round(r * k))); dent = np.clip(bl(z, 1.1) - z, 0, 3) * .30 + np.clip(np.where(on, bl(z, 4.) - z, 0), 0, 8) * .085; shut = np.zeros_like(z); f_ = np.hypot(SUN[0], SUN[1])
+        for v in (1.2, 2, 3, 4.2, 5.6, 7.2, 9, 11, 13.5, 16, 20):
+            dx, dy = round(-SUN[0] / f_ * v * k), round(-SUN[1] / f_ * v * k); t = np.full_like(z, -99.); t[dy:, dx:] = s.z[:s.h - dy, :s.w - dx]; shut = np.maximum(shut, np.clip((t - z - v * SUN[2] / f_) / (.6 + .22 * v), 0, 1))
+        shut = bl(shut, .45); n = s.n; d = np.clip((n @ SUN + .22) / 1.22, 0, 1); sky = .5 - .5 * n[..., 1]; lit = (1.06 * d * (1 - .74 * shut) + .20 + .15 * sky) * np.exp(-1.5 * dent); g = s.g.normal(0, 1, z.shape).astype(np.float32); c = s.c * (np.array([1.06, 1.0, .92]) * lit[..., None] + np.array([-.02, 0, .035]) * (1 - np.clip(lit, 0, 1))[..., None]).clip(.02)
+        hw = unit(SUN + V(0, 0, 1)).astype(np.float32); q = np.clip(n @ hw, 0, 1); c += (s.wet * (.20 * q ** 14 + .30 * q ** 70) * (1 - .8 * shut) * np.exp(-1.2 * dent))[..., None] * (.55 + .45 * np.sqrt(s.c)); return np.clip(c * (1 + .05 * soft(g, 1))[..., None], 0, 1) ** (1 / 2.2), on
+
+    def picture(s): c, on = s.light(); a = np.clip(soft(on.astype(np.float32), 1) * 1.8 - .5, 0, 1) * on; return Image.fromarray(np.dstack([np.uint8(c * 255 + .5), np.uint8(a * 255 + .5)]))
+
+
+# ---- The things. s: the table; every one is laid from the back to the front, though the rods find their own depth.
+def bands(*c): return lambda j, t, P: c[min(j, len(c) - 1)]
+
+
+def phone(s):                                                # a receiver, off the hook
+    t = lambda q: tilted(q, -38, (54, 46)); a, b = t([(12, 50)])[0], t([(96, 50)])[0]
+    s.bent([(a[0] + 8, a[1] + 4), (44, 84), (38, 96), (54, 88), (52, 102), (68, 92), (67, 106), (83, 95), (84, 108), (99, 97), (106, 104)], 2.6, "brown", z=-6, cut=True)
+    s.tube(t([(10, 44), (20, 33), (36, 27), (54, 25.5), (72, 27), (88, 33), (98, 44)]), [10, 10.4, 9.6, 9.2, 9.6, 10.4, 10], "yellow", z=4, n=8, row=7.6)
+    for q in (a, b): k = dict(turn=142, tilt=30); s.rev([(17.5, -13), (18, -6), (15, 4), (8, 10)], bands("red", "red", "red", "yellow"), (*q, 6), n=14, row=6.6, **k); c = frame(142, 30) @ V(0, -13, 0); s.disc(q[0] + c[0], q[1] + c[1], 16.5, "honey", z=7 + c[2], up=2.4, n=10, row=6, **{"turn": 142, "tilt": 30}); s.hoop(17.5, -13, "white", 3.4, (*q, 6), **k)
+
+
+def messages(s):                                             # a dove with a note
+    s.slab(smooth([(60, 56), (46, 34), (42, 8), (47, -8), (60, 2), (70, 18), (76, 38), (74, 58), (60, 56)], 6), "blue", 4, z=-14, lean=-78, row=7, edge="white", th=3)
+    s.slab(smooth([(80, 66), (98, 62), (114, 66), (109, 75), (114, 86), (98, 86), (80, 78), (80, 66)], 6), "blue", 4, z=-4, lean=6, row=6.8, edge="white", th=3)
+    s.rev([(2, -40), (9, -32), (15, -18), (17, -2), (14, 14), (8, 30), (4, 40)], "white", (54, 66, 0), turn=-82, n=12, row=7.4); s.ball(18, 50, 13, "white", z=6, n=10, row=6.4)
+    s.slab(smooth([(44, 70), (44, 48), (56, 26), (74, 8), (90, 0), (96, 6), (94, 28), (86, 50), (72, 68), (56, 76), (44, 70)], 6), "blue", 5, z=17, lean=-56, row=7, edge="white", th=3.2)
+    s.rod([(9, 52, 12), (-3, 56, 12)], [4.4, 1.5], "yellow"); s.sheet(tilted(cushion(-18, 55, 7, 74, 1.4), 12, (-5, 62)), "cloth", 1.6, z=14); s.bent([(-17, 58), (-7, 67), (6, 62)], 1.1, "red", z=16.6); s.bead(17, 45, 3, "dark", 1, z=19)
+
+
+def mail(s):                                                 # the postman's pannier, shut like an envelope
+    s.sheet(np.r_[smooth([(14, 50), (18, 16), (54, 0), (90, 16), (94, 50)], 12), smooth([(86, 50), (82, 22), (54, 8), (26, 22), (22, 50)], 12)], "leather", 2, z=-3, kind="leather")
+    s.slab(cushion(8, 34, 100, 100, 12), "honey", 13, z=-2, edge="honey", th=4.4); s.slab("M8 34L100 34Q99 44 90 50L60 72Q54 76 48 72L18 50Q9 44 8 34Z", "red", 7, z=11, row=7.4, edge="white", th=3.8)
+    s.sheet(cushion(48, 64, 60, 90, 4), "leather", 1.6, z=21, kind="leather"); s.rod([(46, 82, 25), (62, 82, 25)], 3.2, "wood", cut=True)
+
+
+def camera(s):
+    s.sheet(np.r_[smooth([(12, 44), (14, 16), (54, 4), (94, 16), (96, 44)], 12), smooth([(90, 44), (86, 22), (54, 11), (22, 22), (18, 44)], 12)], "leather", 2, z=-4, kind="leather")
+    s.slab(cushion(34, 20, 74, 48, 6), "white", 8, z=-2, edge="white"); s.rod([(20, 36, 4), (20, 27, 4)], 5.4, "red"); s.slab(cushion(4, 34, 104, 96, 12), lambda x, y: "white" if y < 47 else "blue", 11, z=-1, edge="white", th=4.2)
+    s.rev([(25, -10), (24, 0), (20, 8)], "honey", (54, 67, 12), tilt=82, n=18, row=7, inner="honey"); s.sheet(oval(54, 67, 19, 19), "#1B3556", 5, z=17, kind="glass", r=19); s.hoop(25, -11, ("honey", "honey", "white"), 4.6, (54, 67, 12), tilt=82); s.bead(47.5, 60, 3, "white", .6, z=21); s.bead(60, 73, 1.5, "sky", .6, z=21)
+
+
+def browser(s):                                              # the globe
+    s.rev([(5, -8), (6, 0), (12, 6), (22, 10), (23, 13)], "brown", (54, 98, -6), tilt=14, n=12, row=6); s.hoop(23, 14, "honey", 3.4, (54, 98, -6), tilt=14)
+    s.plait([(54 + 46 * math.cos(t), 46 + 46 * math.sin(t), -2) for t in np.radians(np.linspace(-62, 118, 70))], 4.6, "honey")
+    def land(j, t, P): x, y = P[0] - 54, P[1] - 46; return "green" if (x + 16) ** 2 / 210 + (y + 17) ** 2 / 130 < 1 or (x + 5) ** 2 / 80 + (y - 14) ** 2 / 260 < 1 or (x - 27) ** 2 / 90 + (y + 6) ** 2 / 190 < 1 else "blue"
+    s.ball(54, 46, 38, land, z=0, n=20, row=7.4, turn=24, inner=None); a, b = (V(*(54 + z * 43 * math.sin(math.radians(24)), 46 - z * 43 * math.cos(math.radians(24)), 6)) for z in (1, -1)); [s.bead(q[0], q[1], 4.4, "wood", .4, z=4) for q in (a, b)]
+
+
+def photos(s):                                               # a hill, the sky and the sun
+    s.bent([(28, 22), (54, 1), (80, 22)], 1.7, "brown", z=-2); s.bead(54, 1, 4.6, "wood", .4, z=1)
+    def view(x, y): return "green" if y > 78 - 20 * math.exp(-((x - 32) / 21) ** 2) - 4 * (x > 70) else "blue" if y < 78 else "green"
+    s.slab(oval(54, 60, 47, 40), view, 7, row=7.2, gap=9.6, edge=("honey", "honey", "white"), th=6); s.disc(71, 44, 12, "yellow", z=8, up=3, n=10, row=6)
+
+
+def calendar(s):                                             # the twelfth
+    s.bent([(26, 20), (54, 0), (82, 20)], 1.9, "brown", z=-2); s.bead(54, 0, 5, "wood", .4, z=1); s.slab(cushion(10, 16, 98, 104, 9), lambda x, y: "red" if y < 42 else "white", 8, z=-1, edge="honey", th=4.6)
+    s.sheet(cushion(24, 46, 84, 94, 3), "cloth", 2, z=13)
+    s.bent("M34 60L42 54V86", 3.3, "brown", z=17); s.bent([(53, 61), (57, 54.5), (65, 53.5), (71, 59), (69, 67), (60, 77), (54, 85.4), (63, 85.6), (74, 85.4)], 3.3, "brown", z=17)
+
+
+def music(s):                                                # a gramophone
+    s.slab(cushion(14, 76, 92, 106, 6), "honey", 9, z=0, edge="brown", th=3.8); s.disc(50, 74, 34, "brown", z=0, up=2, tilt=16, n=18, row=6.4); s.rod([(92, 90, 4), (104, 90, 4), (104, 98, 4)], 2, "wood"); s.rod([(104, 98, 6), (104, 104, 6)], 3.2, "red")
+    s.tube([(80, 72), (88, 62), (82, 50), (70, 46)], [5, 5.4, 6, 7], "brown", z=[6, 6, 6, 6], n=6, row=6)
+    k = dict(turn=-32, tilt=58); at = (62, 48, 8); s.rev([(43, -34), (36, -25), (24, -10), (13, 4), (7, 16)], "blue", at, n=22, inner="blue", stake="white", core=False, **k); s.hoop(43.5, -35, ("white", "yellow", "white"), 4.6, at, **k)
+
+
+def weather(s):                                              # a sun with a cloud before it
+    for i in range(12): t = 2 * math.pi * i / 12 + .13; a, b = (V(46 + r * math.cos(t), 44 + r * math.sin(t), 0) for r in (32, 50 if i % 2 else 46)); s.rod([a, b], [4.6, 3.6], ("red", "yellow")[i % 2], cut=True)
+    s.disc(46, 44, 31, "yellow", z=0, up=9, n=16, row=7.4); s.hoop(31, 0, "honey", 4, (46, 44, 4), tilt=90)
+    for x, y in ((56, 104), (73, 110), (90, 104)): s.bent([(x, 84), (x, y - 8)], .9, "brown", z=2); s.rod([(x, y - 9, 4), (x, y, 4)], [1.6, 5.4], "blue")
+    s.slab(smooth([(44, 88), (36, 78), (44, 66), (54, 66), (60, 52), (76, 48), (90, 56), (93, 68), (104, 72), (106, 84), (96, 91), (70, 92), (44, 88)], 6), "white", 9, z=12, row=7.2, edge="white", th=3.6)
+
+
+def settings(s):                                             # the tool basket
+    s.rod([(32, 60, -4), (22, 10, -4)], 4, "wood"); s.sheet(tilted([(4, 2), (30, 0), (40, 4), (40, 16), (30, 18), (4, 17), (4, 2)], -11, (22, 10)), "steel", 4, z=-3, kind="leather")
+    s.rod([(76, 60, -4), (81, 34, -4)], 2.2, "steel", wet=1); s.rod([(80, 38, -3), (86, 8, -3)], [5, 6.4], "red"); s.wrap([(18, 58), (26, 32), (54, 20), (82, 32), (90, 58)], 4, "leather", z=[0, 6, 10, 6, 0], th=1.9)
+    at = (54, 78, 0); s.rev([(46, -20), (44, -6), (39, 10), (33, 22), (20, 25)], bands("green", "green", "yellow", "green", "green", "green", "green"), at, tilt=20, deep=.62, n=22, inner="green"); s.hoop(47, -21, ("yellow", "honey", "honey"), 4.8, at, tilt=20, deep=.62)
+
+
+def coffee(s):                                               # hot
+    for x, q in ((40, 0), (58, 6)): s.bent([(x, 34 - q), (x + 8, 24 - q), (x - 3, 13 - q), (x + 6, 1 - q)], [3.6, 3.2, 1.8], "white", z=0)
+    s.wrap([(74, 54), (92, 50), (102, 62), (96, 80), (74, 88)], 5, "honey", z=2, th=2.1); at = (46, 68, 0); s.rev([(33, -30), (36, -14), (36, 4), (31, 22), (24, 30), (12, 32)], bands("brown", "brown", "brown", "blue", "blue", "brown", "brown", "brown"), at, tilt=24, n=16, inner="brown"); M = frame(0, 24); q = M @ V(0, -23, 0) + at
+    s.sheet(oval(q[0], q[1], 31, 31 * math.sin(math.radians(24))), "#4A2413", 1, z=q[2], kind="leather"); s.hoop(33.5, -31, "honey", 4.6, at, tilt=24)
+
+
+def pets(s):                                                 # the cat is in
+    s.rev([(5, -46), (22, -42), (37, -29), (45, -10), (47, 10), (45, 28), (41, 38)], lambda j, t, P: "honey" if P[1] > 34 else "green", (54, 56, -34), n=22); s.hoop(43, 40, "honey", 5, (54, 56, -30), tilt=10)
+    s.sheet(oval(54, 64, 31, 31), hue("dark") * .5, 1, z=16.4, kind="cloth"); s.plait(np.c_[np.array(oval(54, 64, 32, 32, 60))[:-1], np.full(60, 16.)], 5, ("honey", "white", "honey"), closed=True)
+    s.sheet(smooth([(28, 84), (40, 78), (54, 80), (70, 78), (80, 84), (72, 94), (54, 97), (36, 94), (28, 84)], 6), "red", 5, z=14)
+    for z in (-1, 1): s.slab([(54 + z * 6, 50), (54 + z * 21, 36), (54 + z * 22, 60), (54 + z * 6, 50)], "white", 3, z=20, row=5, edge="white", th=2.4)
+    s.rev([(22 * math.sin(t), -18 * math.cos(t)) for t in np.linspace(.12, math.pi - .12, 13)], "white", (54, 65, 12), n=14, row=6, curve=False, deep=.7)
+    for z in (-1, 1): s.bead(54 + z * 9, 62, 4, "yellow", .5, z=26); s.bead(54 + z * 9, 62, 2.2, "dark", 1, z=29); s.rod([(54 + z * 13, 87, 20), (54 + z * 13, 91, 21)], 5.4, "white")
+    s.bead(54, 69.6, 2.8, "rose", .4, z=28); s.bent([(47, 74), (51, 76.4), (54, 73.4), (57, 76.4), (61, 74)], .9, "brown", z=30)
+
+
+THINGS = {j: globals()[j] for j in icons.JOBS if j in globals() and callable(globals()[j])}
+
+
+@lru_cache(8)
+def big(job):
+    """Laid on a table with room, then into the middle of its picture."""
+    s = Basket(seed=1 + sum(map(ord, job)) % 97, pad=27); THINGS[job](s); im = s.picture(); y, x = np.nonzero(s.z > -90); a, b, c, d = x.min(), y.min(), x.max(), y.max(); assert min(a, b) > 0 and c < s.w - 1 and d < s.h - 1, f"{job}: runs off the table"
+    r = max(c - a, d - b) / 2 * 108 / 100; return im.crop(tuple(round(v) for v in ((a + c) / 2 - r, (b + d) / 2 - r, (a + c) / 2 + r, (b + d) / 2 + r))).resize((864, 864), Image.LANCZOS)
+def draw(job, px=432, dark=0): return big(job).resize((px, px), Image.LANCZOS)
+
+
+STYLE = dict(name="Woven Willow", halo=dict(width=1.2, solid=.95), has=tuple(THINGS), draw=draw)
