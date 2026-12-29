@@ -26,7 +26,7 @@ static Look four_(int k, float3 p, float3 n) { Look m = shiny(0x808080);
     else if (k == 89) { m = dull(p, 0xEDE6D4); float2 q = rot(p.xy - float2(.10, .18), .22) / float2(.36, .27); if (abs(q.x) < 1 && abs(q.y) < 1) m.col = view_(0, q); m.coat = .7; m.coatrough = .1; }   // the print
     else if (k == 94) m = dull(p, 0xE8A80E);                      // plain yellow
     else if (k == 95) { m = dull(p * 3, 0xD9C9A4); m.col *= .84 + .16 * abs(sin(p.x * 80)) + .16 * abs(sin(p.y * 80)); }   // linen
-    else if (k == 96) { float c = smoothstep(.0, .5, .5 - length((p.xy - float2(-.22, .36)) * float2(1.0, 2.0))) + smoothstep(.0, .5, .42 - length((p.xy - float2(.24, .08)) * float2(1.0, 1.8))); m = shiny(0x102030, .01); m.glow = mix(mix(lin(0xBFE4FF), lin(0x3F86D8), smoothstep(-.3, .7, p.y)), float3(.95), clamp(c * 2.0, 0.0, 1.0)) * .55; }   // bright sky in the glass
+    else if (k == 96) { float c = smoothstep(.0, .5, .5 - length((p.xy - float2(-.22, .36)) * float2(1.0, 2.0))) + smoothstep(.0, .5, .42 - length((p.xy - float2(.24, .08)) * float2(1.0, 1.8))); m = shiny(0x102030, .01); m.glow = mix(mix(lin(0xBFE4FF), lin(0x3F86D8), smoothstep(-.3, .7, p.y)), float3(1.5), clamp(c * 2.0, 0.0, 1.0)) * .55; }   // bright sky in the glass
     else if (k == 92) { m = dull(p * 3, 0x55585E); m.col *= .60 + .80 * noise(p * 26); }   // stone
     else if (k == 93) { m = dull(p * 3, 0x3E2414); }   // lapel
     else if (k == 90) { m = shiny(0xE6DCEC, .05); m.glow = room(n, .16); }   // pearl
@@ -78,7 +78,7 @@ THINGS = {
       ADD(max(max(body - .055, r.y + .27), -(r.y + .42)) * .7, 10)
       ADD(max(max(body - .045, r.y + .40), -(r.y + .47)) * .7, 14)
       ADD(ringy(q - float3(-.58, .26, 0), .215, .042) * .9, 71)
-      float2 k = rot(float2(r.x + .10, r.y + .10), -.42); ADD(max(max(both(body - .016, abs(k.y) - .060, .012), -k.x - .56), -(r.y + .28)) * .8, 94) }
+      float2 k = rot(float2(r.x + .10, r.y + .10), -.42); ADD(max(max(both(body - .016, abs(k.y) - .060, .012), -k.x - .56), max(-(r.y + .28), r.y - .06)) * .8, 94) }
     for (int i = 0; i < 4; i++) { float t = float(i); float x = -.24 + .14 * t; float y = .165 - .060 * t; ADD(bar_(q, float3(x, y, -.10), float3(x + .05, y - .015, .26), .026, .026), 71) }
 """, ""),
     "dummy": (TILT % (".10", ".30") + """
