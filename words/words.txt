@@ -922,6 +922,11 @@ Cut from warm paper with scissors, two or three pieces each and a few strokes of
 The Way Over	Der Weg hinüber
 Paper hills, one path over the top, and a small house far away. At night its window is lit.	Hügel aus Papier, ein Weg über die Kuppe und weit weg ein kleines Haus. Nachts leuchtet sein Fenster.
 A few sheets of warm paper, one brush, no hurry.	Ein paar Bogen warmes Papier, ein Pinsel, keine Eile.
+Woven Willow	Weidengeflecht
+Woven from willow rods, some of them dyed: a camera with a braided rim, a bird with a letter, a pot with a lid.	Aus Weidenruten geflochten, manche gefärbt: eine Kamera mit Zopfrand, ein Vogel mit Brief, ein Topf mit Deckel.
+Hive Hour	Bienenstunde
+A hive woven of willow in an apple orchard. By day the bees come home, by night a lantern burns.	Ein Bienenkorb aus Weide in einem Apfelgarten. Tags kehren die Bienen heim, nachts brennt eine Laterne.
+An orchard, a basket of apples, and the bees on their way home.	Ein Obstgarten, ein Korb Äpfel und die Bienen auf dem Heimweg.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1850,6 +1855,11 @@ Cut from warm paper with scissors, two or three pieces each and a few strokes of
 The Way Over	Par-delà la colline
 Paper hills, one path over the top, and a small house far away. At night its window is lit.	Des collines de papier, un chemin qui passe la crête et une petite maison au loin. La nuit, sa fenêtre est éclairée.
 A few sheets of warm paper, one brush, no hurry.	Quelques feuilles de papier chaud, un pinceau, rien ne presse.
+Woven Willow	Osier tressé
+Woven from willow rods, some of them dyed: a camera with a braided rim, a bird with a letter, a pot with a lid.	Tressé en brins d’osier, certains teints : un appareil photo au bord natté, un oiseau et sa lettre, une marmite.
+Hive Hour	L’heure de la ruche
+A hive woven of willow in an apple orchard. By day the bees come home, by night a lantern burns.	Une ruche tressée en osier dans un verger de pommiers. Le jour, les abeilles rentrent ; la nuit, une lanterne brûle.
+An orchard, a basket of apples, and the bees on their way home.	Un verger, un panier de pommes, et les abeilles qui rentrent.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2785,6 +2795,11 @@ Cut from warm paper with scissors, two or three pieces each and a few strokes of
 The Way Over	El camino al otro lado
 Paper hills, one path over the top, and a small house far away. At night its window is lit.	Colinas de papel, un camino que pasa la cima y una casita a lo lejos. De noche, su ventana está encendida.
 A few sheets of warm paper, one brush, no hurry.	Unas hojas de papel cálido, un pincel y ninguna prisa.
+Woven Willow	Mimbre trenzado
+Woven from willow rods, some of them dyed: a camera with a braided rim, a bird with a letter, a pot with a lid.	Tejido con varas de mimbre, algunas teñidas: una cámara con borde trenzado, un pájaro con una carta, una olla.
+Hive Hour	La hora de la colmena
+A hive woven of willow in an apple orchard. By day the bees come home, by night a lantern burns.	Una colmena tejida de mimbre en un huerto de manzanos. De día vuelven las abejas, de noche arde un farol.
+An orchard, a basket of apples, and the bees on their way home.	Un huerto, una cesta de manzanas y las abejas de vuelta a casa.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3738,6 +3753,11 @@ Cut from warm paper with scissors, two or three pieces each and a few strokes of
 The Way Over	丘の向こうへ
 Paper hills, one path over the top, and a small house far away. At night its window is lit.	紙の丘、頂を越える一本の道、遠くに小さな家。夜は窓に灯りがともります。
 A few sheets of warm paper, one brush, no hurry.	あたたかな紙を数枚、筆を一本、急がずに。
+Woven Willow	柳の編みもの
+Woven from willow rods, some of them dyed: a camera with a braided rim, a bird with a letter, a pot with a lid.	柳の枝で編みました。染めた枝もまじります。縁を三つ編みにしたカメラ、手紙を運ぶ鳥、ふたつきの鍋。
+Hive Hour	蜜蜂の時間
+A hive woven of willow in an apple orchard. By day the bees come home, by night a lantern burns.	りんご園にある、柳で編んだ蜂の巣箱。昼は蜜蜂が帰り、夜はランタンが灯ります。
+An orchard, a basket of apples, and the bees on their way home.	果樹園と、りんごのかごと、家路につく蜜蜂たち。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4691,3 +4711,8 @@ Cut from warm paper with scissors, two or three pieces each and a few strokes of
 The Way Over	언덕 너머로
 Paper hills, one path over the top, and a small house far away. At night its window is lit.	종이 언덕, 꼭대기를 넘는 길 하나, 멀리 작은 집. 밤이면 창에 불이 켜져요.
 A few sheets of warm paper, one brush, no hurry.	따뜻한 종이 몇 장, 붓 하나, 서두를 것 없이.
+Woven Willow	버들 엮기
+Woven from willow rods, some of them dyed: a camera with a braided rim, a bird with a letter, a pot with a lid.	버들가지로 엮고 몇 가닥은 물을 들였어요. 테두리를 땋은 카메라, 편지를 문 새, 뚜껑 있는 냄비.
+Hive Hour	벌집의 시간
+A hive woven of willow in an apple orchard. By day the bees come home, by night a lantern burns.	사과밭에 놓인 버들 벌집. 낮에는 벌들이 돌아오고 밤에는 등불이 켜져요.
+An orchard, a basket of apples, and the bees on their way home.	과수원, 사과 한 바구니, 그리고 집으로 돌아가는 벌들.

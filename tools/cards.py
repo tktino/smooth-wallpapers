@@ -484,6 +484,18 @@ def snips(s, night, dock):
         q = u / (half * .72); thick = .56 * np.clip(1 - np.abs(q) ** 3, 0, 1) * (1 - .35 * np.clip(q, 0, 1)); s.lay("#2E231D" if ink or not night else "#EBD9B4", body * soft((thick - np.abs(s.e - 3.1 + .28 * np.sin(2.4 * q))) * 4) * soft((1 - np.abs(q)) * 8) * (.95 if ink else .80))
 
 
+def plait(s, night, dock):
+    """A braided rim of willow: two rows of rods that lean into each other, every fourth one dyed blue."""
+    v = around(s, 24, 3.2); k = 1 if not night else .72; w = 6.3; o = s.e - w / 2
+    s.lay("#0C1018", np.exp(-(np.maximum(s.e - w, 0) / 1.1) ** 1.4) * soft(s.e * 3) * .40); s.lay("#3A2010", soft(s.e * 3) * soft((w - .5 - s.e) * 3))
+    for side in (1, -1):
+        for i in range(4):
+            u = (v - 6 * i - (3 if side < 0 else 0) + 12) % 24 - 12; y = o - side * w * .235; a = side * .52; p, q = u * np.cos(a) + y * np.sin(a), -u * np.sin(a) + y * np.cos(a)
+            d = 1 - (np.abs(p / 3.7) ** 2.6 + np.abs(q / 1.42) ** 2.2) ** (1 / 2.2); on = soft(d * 5) * soft(s.e * 4) * soft((w - s.e) * 4); s.lay("#241208", soft((d + .22) * 4) * soft(s.e * 4) * soft((w - s.e) * 4) * .55)
+            c = rgb("#2C66B0" if i == 1 else ("#D9A04A" if (i + side) % 2 else "#C98A35")); lit = np.clip(.70 + .42 * np.clip(d, 0, 1) - .16 * (q / 1.42) * np.sign(s.up + s.left + .01) - .05 * (s.up + s.left), 0, 1.3) * k
+            s.lay(np.clip(c * lit[..., None], 0, 1), on); s.lay("#FFF1CF", on * soft((.24 - np.abs(q + .42)) * 4) * soft((2.2 - np.abs(p)) * 2) * .42 * k)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -538,6 +550,7 @@ OF = {
     "wire-wings": ("strung-beads", strand, 0, 24, 24, "Lora", "Circle", "Wire Wings", "Somebody had patience, wire and a jar of glass beads.", ("#12323A", "#FBF3E0", "#0B6A6E"), ("#EAF1FA", "#152040", "#F2C14E")),
     "eiderdown-hills": ("patchwork", binding, 0, 24, 24, "Nunito", "Soft", "Eiderdown Hills", "A countryside sewn from scraps, soft as a quilt.", ("#26304E", "#FDF4DF", "#B5302B"), ("#F6EDD8", "#18233F", "#F2BE55")),
     "the-way-over": ("clay-and-paper", snips, 0, 24, 24, "Lora", "Pebble", "The Way Over", "A few sheets of warm paper, one brush, no hurry.", ("#33251D", "#F6EBD3", "#A6401F"), ("#F3E8D2", "#2A2023", "#E9A05F")),
+    "hive-hour": ("woven-willow", plait, 0, 24, 24, "Nunito", "Circle", "Hive Hour", "An orchard, a basket of apples, and the bees on their way home.", ("#33221A", "#FBF1D9", "#1F569E"), ("#F6ECD4", "#17251F", "#EDB24A")),
     "office-blue": ("office-blue", glints, 6, 16, 20, "Inter", "Soft", "Office Blue", "The meeting is over. The sea is still there.", ("#16294F", "#F1F5FA", "#1F4F9C"), ("#EAF1FC", "#13224A", "#FFD98A")),
 }
 

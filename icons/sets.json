@@ -2820,6 +2820,46 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "woven-willow",
+   "name": "Woven Willow",
+   "about": "Woven from willow rods, some of them dyed: a camera with a braided rim, a bird with a letter, a pot with a lid.",
+   "tags": [
+    "willow",
+    "woven",
+    "basket",
+    "wicker",
+    "braided",
+    "colorful",
+    "handmade"
+   ],
+   "colors": [
+    "#C98A35",
+    "#EFE3C2",
+    "#8A4B2A",
+    "#2C66B0",
+    "#D8452F",
+    "#3F8A3C",
+    "#F0C02E"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }
