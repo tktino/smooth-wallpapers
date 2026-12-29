@@ -435,6 +435,18 @@ def hedge(s, night, dock):
             q.lay("#06120A", soft((petal + .5) * 1.6) * .4); white = rgb("#FFFDF4" if not night else "#C9D6DC"); q.lay(white * np.clip(1.02 - .05 * (q.x + q.y) - .20 * (d < 1.0), 0, 1)[..., None], soft(petal * 3)); q.lay("#F2B632" if not night else "#C79A3E", soft((.82 - d) * 3)); q.lay("#FFE48A" if not night else "#E8C66C", soft((.36 - np.hypot(q.x + .2, q.y + .2)) * 3) * .8); s.c[z], s.a[z] = q.c, q.a
 
 
+def cane(s, night, dock):
+    """The frame of a lantern: a rod of split cane with a joint every twelve units, tied with thread, and the glow of the flame on the paper beside it."""
+    v = around(s, 12, 2.4); u = (v % 12) - 6; e = s.e; inside = soft(e * 3)
+    s.lay("#FFB02E" if not night else "#FF9A3C", np.exp(-(np.maximum(e - 3.4, 0) / 3.6) ** 1.3) * (e > 2) * (.50 if not night else .55)); s.lay("#E8452C", np.exp(-(np.maximum(e - 3.4, 0) / 1.5) ** 1.4) * (e > 2) * .34)
+    thick = 1.72 + .26 * np.exp(-(np.abs(u) / .55) ** 2); d = np.abs(e - 2.1) - thick; a = soft(-d * 3) * inside; s.lay("#1A0E08", soft((.7 - d) * 1.6) * inside * .32)
+    k = np.clip((e - 2.1) / thick, -1, 1); side = np.sqrt(1 - k * k * .92); lit = np.clip(.16 + .74 * side - .30 * k * (s.up + s.left) * -1 * .7, 0, 1.15); c = rgb("#C98F4C" if not night else "#8A6040")
+    grain = .05 * np.sin(e * 9.0 + np.sin(v * np.pi / 6) * .8) + .03 * np.sin(e * 17.0); s.lay(np.clip(c * (lit * 1.32 + grain)[..., None], 0, 1), a)
+    s.lay("#5A3318", a * np.exp(-((np.abs(u) - .42) / .22) ** 2) * .7); s.lay("#FFE2A8" if not night else "#D9A870", a * np.exp(-(u / .26) ** 2) * .5 * side)
+    w = np.abs(np.abs(u) - 6); tie = soft((.95 - w) * 3) * soft((2.15 - np.abs(e - 2.1)) * 3) * inside; red = rgb("#C8402E" if not night else "#A8382E")
+    s.lay("#1A0E08", soft((1.3 - w) * 2) * soft((2.4 - np.abs(e - 2.1)) * 2) * inside * .35); s.lay(np.clip(red * (.70 + .45 * side * (.72 + .28 * np.cos(w * 9.2)))[..., None], 0, 1), tie)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -484,6 +496,7 @@ OF = {
     "red-rowboat": ("watercolor", wash, 0, 25, 24, "Lora", "Soft", "Red Rowboat", "The paint is still wet. So is the river.", ("#17343A", "#FBF6EA", "#B23A2C"), ("#F3EBD9", "#142440", "#F2B25E")),
     "ripple-pond": ("crochet", shells, 0, 25, 24, "Nunito", "Soft", "Ripple Pond", "Somebody made this pond on a rainy weekend.", ("#17363C", "#FBF4E4", "#B53A2A"), ("#F4EAD4", "#122A44", "#F0B24C")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
+    "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),
     "sixteen-colors": ("sixteen-colors", netted, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#10102A", "#E9ECEA", "#000080"), ("#F2F4FF", "#0C0C38", "#FFE14A")),
     "office-blue": ("office-blue", glints, 6, 16, 20, "Inter", "Soft", "Office Blue", "The meeting is over. The sea is still there.", ("#16294F", "#F1F5FA", "#1F4F9C"), ("#EAF1FC", "#13224A", "#FFD98A")),
 }
