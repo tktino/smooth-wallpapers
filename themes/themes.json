@@ -46,7 +46,8 @@
     "the-garden-kiln",
     "long-shadow",
     "one-more-flight",
-    "one-quiet-lily"
+    "one-quiet-lily",
+    "stay-a-little-longer"
    ]
   },
   {
@@ -89,7 +90,8 @@
     "whale-town",
     "the-garden-kiln",
     "long-shadow",
-    "one-more-flight"
+    "one-more-flight",
+    "stay-a-little-longer"
    ]
   },
   {
@@ -182,7 +184,8 @@
     "the-garden-kiln",
     "long-shadow",
     "one-more-flight",
-    "one-quiet-lily"
+    "one-quiet-lily",
+    "stay-a-little-longer"
    ]
   },
   {
@@ -12626,6 +12629,180 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 75,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   }
+  },
+  {
+   "id": "stay-a-little-longer",
+   "name": "Stay a Little Longer",
+   "kind": "scene",
+   "about": "A pocket knife, a piece of wood, and nowhere else to be.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "stay-a-little-longer",
+   "icons": "whittled-wood",
+   "shape": "Soft",
+   "font": "Nunito",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/stay-a-little-longer/preview/day.webp",
+     "bytes": 49706,
+     "sha256": "eee92c498756242f620d3d2c4f4070c356685ceb25f0df875deb6c978e1a395e",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/stay-a-little-longer/preview/night.webp",
+     "bytes": 47534,
+     "sha256": "afed27bd84d36b73dcc24df2e33e85a90bad45e287cee0aaab16747ca6791e08",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/stay-a-little-longer/day/border.webp",
+     "bytes": 22944,
+     "sha256": "1a51f6bed8e2798eaad1078376ed02bf3281492870b08b1c36b5b96ddc1a90bd",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/stay-a-little-longer/day/dock.webp",
+     "bytes": 27484,
+     "sha256": "44a778da7465e4bb947d08b3189132d9a9f5f1e60bd4d9b3be87d31ec7330db9",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/stay-a-little-longer/day/plate-0.webp",
+     "bytes": 1458,
+     "sha256": "621926c9df156714c3723e245cadf43356d061249239ead19c2fbc66acb8a4d8",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/stay-a-little-longer/day/plate-1.webp",
+     "bytes": 1356,
+     "sha256": "cb91a882979e9f8c4e3ddf786127d98319152fdbf491266cc1dfa381078de8c5",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/stay-a-little-longer/day/plate-2.webp",
+     "bytes": 1420,
+     "sha256": "b6b7e65a6cd42de13a3f3f259a2f8d973a61978e95879378b4550c29bd7b62e9",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/stay-a-little-longer/day/tile.webp",
+     "bytes": 44,
+     "sha256": "b2d2cb93219280dc37b3023f85c382e561decb20582173441053d9851eb6c529",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/stay-a-little-longer/night/border.webp",
+     "bytes": 20360,
+     "sha256": "7d923ecb882112121e8a49433b5ca998b83f81b541d402bdd98f7d8df2d8c774",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/stay-a-little-longer/night/dock.webp",
+     "bytes": 25226,
+     "sha256": "2ed0d2572306db2932f664f722f66c794ea3628f1c1b14d778a302c59b8bbf60",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/stay-a-little-longer/night/plate-0.webp",
+     "bytes": 584,
+     "sha256": "9379b65818d3d655e8217c3f6cafeb70a4c572704dca1afc294c87d158ee0655",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/stay-a-little-longer/night/plate-1.webp",
+     "bytes": 900,
+     "sha256": "f470437d44e8fb1f6db768bfa156a5093c2585e5427556b02e2cde34cc867100",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/stay-a-little-longer/night/plate-2.webp",
+     "bytes": 844,
+     "sha256": "c46773a1361d549179480bd77baa391c79d7795d22c666d3dfe25a989c237ca1",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/stay-a-little-longer/night/tile.webp",
+     "bytes": 44,
+     "sha256": "c0e7b5c297b3d3b2502fc2804b815af3e96a28bd5d3803b99f0b68ea0e33a6c4",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 102664,
+   "day": {
+    "ink": "#33241A",
+    "panel": "#FAEFD9",
+    "accent": "#A8321F",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#33241A",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F6ECDD",
+    "panel": "#1A2830",
+    "accent": "#F2B84B",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F6ECDD",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
      "inset": 24
     },
     "dock": {

@@ -1,0 +1,70 @@
+{
+  "id": "stay-a-little-longer",
+  "name": "Stay a Little Longer",
+  "kind": "scene",
+  "about": "A pocket knife, a piece of wood, and nowhere else to be.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "stay-a-little-longer",
+  "icons": "whittled-wood",
+  "shape": "Soft",
+  "font": "Nunito",
+  "corner": 24,
+  "day": {
+    "ink": "#33241A",
+    "panel": "#FAEFD9",
+    "accent": "#A8321F",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#33241A",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  },
+  "night": {
+    "ink": "#F6ECDD",
+    "panel": "#1A2830",
+    "accent": "#F2B84B",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F6ECDD",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  }
+}

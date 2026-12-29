@@ -969,6 +969,11 @@ Rounded squares under glass, each with one whole picture in it: a balloon over f
 One Quiet Lily	Eine stille Seerose
 A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it.	Eine Seerose auf stillem, dunklem Wasser. Nachts schließt sie sich halb, und neben ihr liegt der Mond in Streifen.
 Clear water, one flower, and nothing in the way.	Klares Wasser, eine Blüte, und nichts steht im Weg.
+Whittled Wood	Geschnitztes Holz
+Carved from soft wood with a pocket knife, painted by hand and worn at the edges: a train, a cup, a black cat.	Mit dem Taschenmesser geschnitzt, von Hand bemalt, an den Kanten abgegriffen: Lok, Tasse, schwarze Katze.
+Stay a Little Longer	Bleib noch ein bisschen
+A big bear and a small one, carved from two woods, watch the sun go down. By night they stay for the moon.	Ein großer und ein kleiner Bär aus zweierlei Holz sehen der Sonne beim Untergehen zu. Nachts bleiben sie für den Mond.
+A pocket knife, a piece of wood, and nowhere else to be.	Ein Taschenmesser, ein Stück Holz und alle Zeit der Welt.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1944,6 +1949,11 @@ Rounded squares under glass, each with one whole picture in it: a balloon over f
 One Quiet Lily	Un nénuphar tranquille
 A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it.	Un nénuphar sur une eau calme et sombre. La nuit, il se referme à demi, et la lune se couche en bandes à côté de lui.
 Clear water, one flower, and nothing in the way.	De l’eau claire, une fleur, et rien qui gêne.
+Whittled Wood	Bois taillé au couteau
+Carved from soft wood with a pocket knife, painted by hand and worn at the edges: a train, a cup, a black cat.	Taillés au canif, peints à la main, usés sur les bords : un train, une tasse, un chat noir.
+Stay a Little Longer	Reste encore un peu
+A big bear and a small one, carved from two woods, watch the sun go down. By night they stay for the moon.	Un grand ours et un petit, taillés dans deux bois, regardent le soleil se coucher. La nuit, ils restent pour la lune.
+A pocket knife, a piece of wood, and nowhere else to be.	Un canif, un bout de bois et tout le temps du monde.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2927,6 +2937,11 @@ Rounded squares under glass, each with one whole picture in it: a balloon over f
 One Quiet Lily	Un nenúfar tranquilo
 A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it.	Un nenúfar sobre agua quieta y oscura. De noche se cierra a medias, y la luna se tiende en franjas a su lado.
 Clear water, one flower, and nothing in the way.	Agua clara, una flor y nada que estorbe.
+Whittled Wood	Madera tallada
+Carved from soft wood with a pocket knife, painted by hand and worn at the edges: a train, a cup, a black cat.	Tallados a navaja, pintados a mano y gastados en los bordes: un tren, una taza, un gato negro.
+Stay a Little Longer	Quédate un poco más
+A big bear and a small one, carved from two woods, watch the sun go down. By night they stay for the moon.	Un oso grande y uno pequeño, de dos maderas, miran la puesta de sol. De noche se quedan a ver la luna.
+A pocket knife, a piece of wood, and nowhere else to be.	Una navaja, un trozo de madera y todo el tiempo del mundo.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3928,6 +3943,11 @@ Rounded squares under glass, each with one whole picture in it: a balloon over f
 One Quiet Lily	静かな睡蓮
 A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it.	静かな暗い水に浮かぶ睡蓮。夜は半分閉じて、そばの水面に月が帯になって映ります。
 Clear water, one flower, and nothing in the way.	澄んだ水と、花がひとつ。じゃまなものは何もありません。
+Whittled Wood	ナイフで彫った木
+Carved from soft wood with a pocket knife, painted by hand and worn at the edges: a train, a cup, a black cat.	やわらかい木をナイフで彫り、手で色を塗りました。角は少しすり減っています。汽車、カップ、黒ねこ。
+Stay a Little Longer	もう少しここにいよう
+A big bear and a small one, carved from two woods, watch the sun go down. By night they stay for the moon.	二種類の木から彫った大きなくまと小さなくまが、沈む夕日を見ています。夜は月を見るために、まだそこにいます。
+A pocket knife, a piece of wood, and nowhere else to be.	ナイフと木ぎれと、たっぷりの時間。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4929,3 +4949,8 @@ Rounded squares under glass, each with one whole picture in it: a balloon over f
 One Quiet Lily	고요한 수련
 A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it.	고요하고 어두운 물 위의 수련. 밤이면 반쯤 닫히고, 그 곁에 달빛이 띠처럼 누워요.
 Clear water, one flower, and nothing in the way.	맑은 물과 꽃 한 송이, 거치적거리는 것은 없어요.
+Whittled Wood	칼로 깎은 나무
+Carved from soft wood with a pocket knife, painted by hand and worn at the edges: a train, a cup, a black cat.	부드러운 나무를 주머니칼로 깎고 손으로 칠했어요. 모서리는 조금 닳았죠. 기차, 컵, 검은 고양이.
+Stay a Little Longer	조금만 더 있자
+A big bear and a small one, carved from two woods, watch the sun go down. By night they stay for the moon.	두 가지 나무로 깎은 큰 곰과 작은 곰이 지는 해를 바라봐요. 밤에는 달을 보려고 그대로 앉아 있어요.
+A pocket knife, a piece of wood, and nowhere else to be.	주머니칼 하나, 나무 한 조각, 그리고 넉넉한 시간.

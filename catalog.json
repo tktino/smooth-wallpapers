@@ -2402,6 +2402,147 @@
    }
   },
   {
+   "id": "stay-a-little-longer",
+   "name": "Stay a Little Longer",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A big bear and a small one, carved from two woods, watch the sun go down. By night they stay for the moon.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "bears",
+    "carved wood",
+    "hill",
+    "sunset",
+    "moon",
+    "family",
+    "handmade",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#15382D",
+    "#2B6A87",
+    "#37533A",
+    "#CCBD86"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/stay-a-little-longer/preview/thumb.webp",
+     "bytes": 2500,
+     "sha256": "f99b8d871d32ca297d054ef3245b585057133b97b54031384dea87c5a0737f10",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/stay-a-little-longer/preview/tall.webp",
+     "bytes": 9208,
+     "sha256": "390baea1dc3977e27f20fb4eb12387d304453261b32832eee02fb38e7d2fd064",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/stay-a-little-longer/preview/wide.webp",
+     "bytes": 8172,
+     "sha256": "bada1acf0293f79f9b7b631566bf8dabf5edc8854afaac5ea262cead1725bf5d",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/stay-a-little-longer/tall-1.webp",
+      "bytes": 45750,
+      "sha256": "256cd33ddad9f6e90ab9859ebbc8ea569847980b472ca035ed376eb7504cab87",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/stay-a-little-longer/wide-1.webp",
+      "bytes": 57718,
+      "sha256": "0edf05236165dc26950b298a5dd301e4530478829cb51b66b64d7014abf01ffe",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/stay-a-little-longer/front-tall-1.webp",
+      "bytes": 18048,
+      "sha256": "c513ceebd0c0e670efc77e81565ed7617b016396915b7bb19159d63c7ca21424",
+      "w": 1082,
+      "h": 1182
+     },
+     "frontWide": {
+      "path": "wallpapers/stay-a-little-longer/front-wide-1.webp",
+      "bytes": 17204,
+      "sha256": "28f99a79d599ff736ce4c0065a7641eb12b7aa306bfd90549f84327c400e4373",
+      "w": 2200,
+      "h": 709
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/stay-a-little-longer/tall-3.webp",
+      "bytes": 37572,
+      "sha256": "d5219cf030f891c5b1d837383cff3973c9e4bcd685a7825c3e899f79fc207321",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/stay-a-little-longer/wide-3.webp",
+      "bytes": 44644,
+      "sha256": "428fdee281a1d3641e577279da4641ecdf8dc98908e04c57c19bbf91fbf2a83e",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/stay-a-little-longer/front-tall-3.webp",
+      "bytes": 16636,
+      "sha256": "ae3aaf047f86466d1bdbc9ea066cb72fec69e27686877f6a55887011a2c0526c",
+      "w": 1082,
+      "h": 1182
+     },
+     "frontWide": {
+      "path": "wallpapers/stay-a-little-longer/front-wide-3.webp",
+      "bytes": 16084,
+      "sha256": "6cf574e0c3686ed783078eff6191c15f5ca3d10d68cc63a782932a5cca53b7b6",
+      "w": 2200,
+      "h": 709
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/stay-a-little-longer/depth-tall.webp",
+     "bytes": 1454,
+     "sha256": "a1181a3e270ef1f76f5fd1c110f501669e4ee5f094093a8e1b44d2bb635a73db",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/stay-a-little-longer/depth-wide.webp",
+     "bytes": 1744,
+     "sha256": "9bd777efb68be5addd673a20cf00f82b90230678b4208cfaccff1dfe2687307d",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.235
+    ],
+    "wide": [
+     0.5,
+     0.237
+    ]
+   }
+  },
+  {
    "id": "the-garden-kiln",
    "name": "The Garden Kiln",
    "kind": "scene",

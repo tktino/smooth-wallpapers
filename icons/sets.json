@@ -3139,6 +3139,46 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "whittled-wood",
+   "name": "Whittled Wood",
+   "about": "Carved from soft wood with a pocket knife, painted by hand and worn at the edges: a train, a cup, a black cat.",
+   "tags": [
+    "wood",
+    "carved",
+    "knife",
+    "painted",
+    "handmade",
+    "worn",
+    "colorful"
+   ],
+   "colors": [
+    "#D8301F",
+    "#17857C",
+    "#E9B21E",
+    "#2F6FB5",
+    "#2F7F3F",
+    "#6B3FA0",
+    "#EFE6CC"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.1,
+     "solid": 0.8
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.1,
+     "solid": 0.8
+    }
+   }
   }
  ]
 }
