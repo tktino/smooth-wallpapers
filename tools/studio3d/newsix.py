@@ -28,10 +28,10 @@ THINGS = {
 """, ""),
     "trafficlight": ("""
     float3 q = turny(p, .46); q.z += .22;
-    ADD(bar_(q, float3(0, -.90, 0), float3(0, -.40, 0), .11, .11), 86) ADD(egg(q - float3(0, -.90, 0), float3(.36, .11, .30)), 92)
-    ADD(box(q - float3(0, .22, 0), float3(.34, .70, .24), .14), 14)
-    for (int i = 0; i < 3; i++) { float y = .66 - .43 * float(i); int c = i == 0 ? 106 : (i == 1 ? 104 : 108); ADD(egg(q - float3(0, y, .23), float3(.180, .180, .11)), c)
-      { float3 s = q - float3(0, y + .03, .30); ADD(max(both(abs(length(s.xy) - .215) - .030, abs(s.z) - .12, .012), -s.y) * .9, 14) } }
+    ADD(bar_(q, float3(0, -.82, 0), float3(0, -.60, 0), .22, .22), 86) ADD(egg(q - float3(0, -.86, 0), float3(.50, .13, .36)), 92)
+    ADD(box(q - float3(0, .18, 0), float3(.52, .80, .24), .18), 14)
+    for (int i = 0; i < 3; i++) { float y = .68 - .50 * float(i); int c = i == 0 ? 106 : (i == 1 ? 104 : 108); ADD(egg(q - float3(0, y, .23), float3(.245, .220, .13)), c)
+      { float3 s = q - float3(0, y + .03, .31); ADD(max(both(abs(length(s.xy) - .272) - .036, abs(s.z) - .13, .012), -s.y) * .9, 14) } }
 """, ""),
     "semaphore": ("""
     float3 q = turny(p, .16); q.z += .12;
@@ -142,7 +142,7 @@ THINGS = {
 """, ""),
     "balloon": ("""
     float3 q = turny(p, .24);
-    { float3 c = q - float3(0, .30, 0); float squash = c.y < 0 ? 1.0 - .34 * smoothstep(0.0, -.62, c.y) : 1.0; float d = (length(float3(c.x / squash, c.y, c.z / squash)) - .64) * squash * .8; float a = fract(atan2(c.x, c.z) * 1.27324); if (a < .5) { ADD(d, 72) } else { ADD(d, 71) } }
+    { float3 c = q - float3(0, .30, 0); float squash = c.y < 0 ? 1.0 - .34 * smoothstep(0.0, -.62, c.y) : 1.0; float d = (length(float3(c.x / squash, c.y, c.z / squash)) - .64) * squash * .8; float a = fract(atan2(c.x, c.z) * 1.27324); if (a < .5) { ADD(d, 104) } else { ADD(d, 31) } }
     ADD(ringy(q - float3(0, -.33, 0), .18, .045), 13)
     for (int i = 0; i < 4; i++) { float a = 1.5708 * float(i) + .78; ADD(bar_(q, float3(.18 * sin(a), -.33, .18 * cos(a)), float3(.20 * sin(a), -.64, .20 * cos(a)), .018, .018), 35) }
     ADD(box(q - float3(0, -.79, 0), float3(.24, .15, .22), .05), 80) ADD(ringy(q - float3(0, -.65, 0), .24, .040), 102)
