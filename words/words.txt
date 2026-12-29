@@ -891,6 +891,11 @@ The captain says it will not rain.	Der Kapitän sagt, es regnet nicht.
 Red Rowboat	Rotes Ruderboot
 A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be.	Ein rotes Ruderboot am Steg, Hügel in drei Lasuren und ein Fluss, der es nicht eilig hat.
 The paint is still wet. So is the river.	Die Farbe ist noch nass. Der Fluss auch.
+Crochet	Gehäkelt
+Small stuffed things in thick cotton yarn, worked round by round, one stitch after another.	Kleine gestopfte Dinge aus dickem Baumwollgarn, Runde um Runde, Masche für Masche.
+Ripple Pond	Maschenteich
+A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry.	Eine Ente und zwei Küken auf einem gehäkelten Teich, und keine Masche hat es eilig.
+Somebody made this pond on a rainy weekend.	Diesen Teich hat jemand an einem Regenwochenende gemacht.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1788,6 +1793,11 @@ The captain says it will not rain.	Le capitaine dit qu’il ne pleuvra pas.
 Red Rowboat	Barque rouge
 A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be.	Une barque rouge au ponton, des collines en trois lavis et une rivière qui a tout son temps.
 The paint is still wet. So is the river.	La peinture est encore fraîche. La rivière aussi.
+Crochet	Au crochet
+Small stuffed things in thick cotton yarn, worked round by round, one stitch after another.	De petits objets rembourrés en gros coton, faits rang après rang, maille après maille.
+Ripple Pond	L’étang au crochet
+A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry.	Une cane et deux canetons sur un étang au crochet, et pas une maille n’est pressée.
+Somebody made this pond on a rainy weekend.	Quelqu’un a fait cet étang un week-end de pluie.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2692,6 +2702,11 @@ The captain says it will not rain.	El capitán dice que no lloverá.
 Red Rowboat	Barca roja
 A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be.	Una barca roja en el muelle, colinas en tres aguadas y un río que no tiene prisa.
 The paint is still wet. So is the river.	La pintura sigue húmeda. El río también.
+Crochet	Ganchillo
+Small stuffed things in thick cotton yarn, worked round by round, one stitch after another.	Pequeñas cosas rellenas de algodón grueso, tejidas vuelta a vuelta, punto a punto.
+Ripple Pond	Estanque de ganchillo
+A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry.	Una pata y dos patitos en un estanque de ganchillo, y ni un solo punto tiene prisa.
+Somebody made this pond on a rainy weekend.	Alguien hizo este estanque un fin de semana de lluvia.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3613,6 +3628,11 @@ The captain says it will not rain.	船長いわく、雨は降らない。
 Red Rowboat	赤い小舟
 A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be.	桟橋につながれた赤い小舟、三度の淡い塗りで描いた丘、急がない川。
 The paint is still wet. So is the river.	絵の具はまだ乾いていない。川もまだ。
+Crochet	かぎ針編み
+Small stuffed things in thick cotton yarn, worked round by round, one stitch after another.	太い木綿糸の小さな編みぐるみ。ひと目ずつ、ぐるぐると編みました。
+Ripple Pond	さざなみ編みの池
+A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry.	かぎ針で編んだ池に、アヒルの親子が三羽。急いでいる編み目はひとつもありません。
+Somebody made this pond on a rainy weekend.	だれかが、雨の週末に編んだ池。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4534,3 +4554,8 @@ The captain says it will not rain.	선장님 말씀이, 비는 안 온대요.
 Red Rowboat	빨간 나룻배
 A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be.	선착장에 매인 빨간 나룻배, 세 번 옅게 칠한 언덕, 서두르지 않는 강.
 The paint is still wet. So is the river.	물감이 아직 안 말랐어요. 강도 마찬가지고요.
+Crochet	코바늘뜨기
+Small stuffed things in thick cotton yarn, worked round by round, one stitch after another.	도톰한 면실로 뜬 작은 인형 같은 물건들. 한 코 한 코, 둥글게 떠 올렸어요.
+Ripple Pond	물결뜨기 연못
+A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry.	코바늘로 뜬 연못 위에 엄마 오리와 아기 오리 두 마리. 서두르는 코는 하나도 없어요.
+Somebody made this pond on a rainy weekend.	누군가 비 오는 주말에 만든 연못이에요.

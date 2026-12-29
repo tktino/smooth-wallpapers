@@ -490,6 +490,147 @@
    }
   },
   {
+   "id": "ripple-pond",
+   "name": "Ripple Pond",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "crochet",
+    "yarn",
+    "pond",
+    "ducks",
+    "water lily",
+    "reeds",
+    "sunrise",
+    "moon",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#275F69",
+    "#356F7B",
+    "#639589",
+    "#C8AB79"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/ripple-pond/preview/thumb.webp",
+     "bytes": 14424,
+     "sha256": "1288c8a496d084a6b2be5733a02e22f3870a9f37fb6a3a80d24b2012db28c30f",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/ripple-pond/preview/tall.webp",
+     "bytes": 69454,
+     "sha256": "9dd5a309c73f2e42cd2ab5d53c18c69fac464708e47c485369c6e86888eaa92a",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/ripple-pond/preview/wide.webp",
+     "bytes": 73902,
+     "sha256": "a697a791ce81b859c6c1a5f50742ef402b72fa509d01cbfc7dd1d2ac7c7de376",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/ripple-pond/tall-1.webp",
+      "bytes": 255884,
+      "sha256": "6a1b1e53ce324ea6aa8133db6f21b991d9659842d46c222dcb45af52021b17af",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/ripple-pond/wide-1.webp",
+      "bytes": 362484,
+      "sha256": "f80fd842f24d280cc242150058ec2a21fe1b1559a831ef63facff299bb19b76a",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/ripple-pond/front-tall-1.webp",
+      "bytes": 86190,
+      "sha256": "d094e73c32a1c807062c0246080a1b71bc82282e1aaf167bb88efc1079c289c6",
+      "w": 1082,
+      "h": 1213
+     },
+     "frontWide": {
+      "path": "wallpapers/ripple-pond/front-wide-1.webp",
+      "bytes": 105334,
+      "sha256": "885044753bbfaa809e6fc58734de32cf080d208e8965b27cde12588a3957b8d4",
+      "w": 2200,
+      "h": 690
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/ripple-pond/tall-3.webp",
+      "bytes": 152280,
+      "sha256": "d1d2fead5e2e0b1beeb10ba3b5a855e1528c0967d6c5d68de08051ee5d41f158",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/ripple-pond/wide-3.webp",
+      "bytes": 208552,
+      "sha256": "3835f363e2150ef25d044e03b17383bb8dd368db1136c1463761c57bd778930c",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/ripple-pond/front-tall-3.webp",
+      "bytes": 67808,
+      "sha256": "e602628b94f73a895bd658dd61aa3695ef71c753afc20b8b3454c1e2662bf570",
+      "w": 1082,
+      "h": 1213
+     },
+     "frontWide": {
+      "path": "wallpapers/ripple-pond/front-wide-3.webp",
+      "bytes": 79758,
+      "sha256": "c625515cde347cc740aa5aa7f849927be63a047a379f5daca36f8fee6a33e37b",
+      "w": 2200,
+      "h": 690
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/ripple-pond/depth-tall.webp",
+     "bytes": 2002,
+     "sha256": "3e6395be567b2b0fe0de463202378ee33975933f50996d46d16ef6e239ade42a",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/ripple-pond/depth-wide.webp",
+     "bytes": 3800,
+     "sha256": "b68d14ea442f95ffc0f911af8f938db96b8125f351889ff0b6d4573736111c12",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.248
+    ],
+    "wide": [
+     0.5,
+     0.223
+    ]
+   }
+  },
+  {
    "id": "front-desk",
    "name": "Front Desk",
    "kind": "scene",

@@ -30,7 +30,8 @@
     "slow-parade",
     "shingle-bay",
     "paper-fleet",
-    "red-rowboat"
+    "red-rowboat",
+    "ripple-pond"
    ]
   },
   {
@@ -60,7 +61,8 @@
     "tin-fairground",
     "felt-garden",
     "slow-parade",
-    "paper-fleet"
+    "paper-fleet",
+    "ripple-pond"
    ]
   },
   {
@@ -84,7 +86,8 @@
     "let-go",
     "plant-press",
     "shingle-bay",
-    "red-rowboat"
+    "red-rowboat",
+    "ripple-pond"
    ]
   },
   {
@@ -4212,7 +4215,7 @@
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "wallpaper": "stripe-pop",
-   "icons": "little-town",
+   "icons": "blocks-and-thread",
    "shape": "Circle",
    "font": "Space Grotesk",
    "corner": 26,
@@ -4220,15 +4223,15 @@
    "preview": {
     "day": {
      "path": "themes/stripe-pop/preview/day.webp",
-     "bytes": 53332,
-     "sha256": "cd40d16212770f8896fb55e092291f120dde6db7be2ddcfca4dd80b2c46ed1f4",
+     "bytes": 43862,
+     "sha256": "e9506c765a7952ebbf824715c4329c335c898f37a843ea2c4eb463f8f012a73a",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/stripe-pop/preview/night.webp",
-     "bytes": 50656,
-     "sha256": "bd9147099f1f27cf767d61cb6f361ceeba724be84ca1f20c11fe3ec17bb47c6b",
+     "bytes": 42744,
+     "sha256": "2f8672b5b896b8d50bb14cd39f7a3808f6ebf3a606e62a659bee4a2909030dcd",
      "w": 540,
      "h": 1170
     }
@@ -9628,6 +9631,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 20
+    }
+   }
+  },
+  {
+   "id": "ripple-pond",
+   "name": "Ripple Pond",
+   "kind": "scene",
+   "about": "Somebody made this pond on a rainy weekend.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "ripple-pond",
+   "icons": "crochet",
+   "shape": "Soft",
+   "font": "Nunito",
+   "corner": 25,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/ripple-pond/preview/day.webp",
+     "bytes": 117614,
+     "sha256": "aec9ba9d5d5a30c11f875de7e8b17a8c1b019c90dbad591a6daf4467df4128f9",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/ripple-pond/preview/night.webp",
+     "bytes": 92548,
+     "sha256": "b32d8b0a4221be683721578731343cf9b54513a8391fb28f822b4a378211e6f9",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/ripple-pond/day/border.webp",
+     "bytes": 40194,
+     "sha256": "eb2e56f7021c609db10de57a4f388a4c8d79fd3e04402004b1172c28d9860f4e",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/ripple-pond/day/dock.webp",
+     "bytes": 45102,
+     "sha256": "3ff30beccd576f6dd748ab2e94fde0bde7454584046e698f9141dc9dde890ff0",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/ripple-pond/day/plate-0.webp",
+     "bytes": 1454,
+     "sha256": "8bbacd5de8fca417f2c48f4b7702ac5754023ccf9c938f0749586f9b82107ccf",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/ripple-pond/day/plate-1.webp",
+     "bytes": 1638,
+     "sha256": "5d61931fc936ab909b54801ace431a6aa313bfa3d6ba3f0f879968ef62df4cce",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/ripple-pond/day/plate-2.webp",
+     "bytes": 1512,
+     "sha256": "1cf0b91d9a34bf1e07fe7fe4cd52dd44e9710c70141032e9e8355ca98547789f",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/ripple-pond/day/tile.webp",
+     "bytes": 44,
+     "sha256": "11b3fe7cbbdb7c127360229eb19f2f3183028da47b97f335e378c698cb3d1dfc",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/ripple-pond/night/border.webp",
+     "bytes": 37494,
+     "sha256": "04ec4ba755ff07320d75c63b477175cb6725df6ef0212ac4c46496cbb515dced",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/ripple-pond/night/dock.webp",
+     "bytes": 42816,
+     "sha256": "00be1341309221c4efa5247254a672d56e8c7b5142202714283dcfe84ec548b3",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/ripple-pond/night/plate-0.webp",
+     "bytes": 696,
+     "sha256": "71ebb738a8e27833085055924f8bb329e5bb5636761c3ba5d604fbdbfe0b0554",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/ripple-pond/night/plate-1.webp",
+     "bytes": 750,
+     "sha256": "2d5861787fcd7bdebc9ca265a6d85737dc2c8aed100ed89f8f9bfb044fddee09",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/ripple-pond/night/plate-2.webp",
+     "bytes": 820,
+     "sha256": "3d8c0eea3a5cc69b8bd5f781b5d796b6ccff3148d2171e78bfcf6a8d6c059fe4",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/ripple-pond/night/tile.webp",
+     "bytes": 44,
+     "sha256": "92bb62a8f71c60bd4867f36860487c078a2fa7c8d5a0082989cc4ab30abdb6f9",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 172564,
+   "day": {
+    "ink": "#17363C",
+    "panel": "#FBF4E4",
+    "accent": "#B53A2A",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#17363C",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 75,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F4EAD4",
+    "panel": "#122A44",
+    "accent": "#F0B24C",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F4EAD4",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 75,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
     }
    }
   },

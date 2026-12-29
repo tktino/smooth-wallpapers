@@ -380,6 +380,17 @@ def wash(s, night, dock):
     s.lay(np.clip(c, 0, 1), m * np.clip(.60 + .13 * n + .06 * g, 0, 1)); s.lay(np.clip(c * (.62 if not night else 1.2), 0, 1), m * np.exp(-((d - .42) / .42) ** 2) * .60)
 
 
+def shells(s, night, dock):
+    """A crocheted border of shell stitch: a chain runs along the rim, and from every eighth of it five plump stitches fan out inward."""
+    v = around(s, 24, 5.0); u = (v % 8) - 4; e = s.e; k = (np.floor(v / 8) % 3).astype(int); c = ("#CF4436", "#E8A534", "#2C8A86") if not night else ("#A63A34", "#C48A30", "#267672"); tone = np.stack([rgb(x) for x in c])[k]
+    best = np.full(e.shape, 9.0); along = np.zeros(e.shape)
+    for t in (-64, -33, 0, 33, 64):
+        t = np.radians(t); dx, dy = np.sin(t), np.cos(t); a = np.clip(u * dx + (e - 2.6) * dy, .5, 4.7); d = np.hypot(u - a * dx, e - 2.6 - a * dy) - (.52 + .62 * np.sin(np.clip(a / 4.9, 0, 1) * np.pi * .78)); m = d < best; best = np.where(m, d, best); along = np.where(m, a, along)
+    s.lay("#0A1420", soft((1.2 - best) * .9) * .34); q = soft(-best * 4); twist = .5 + .5 * np.sin(along * 4.6 + u * 1.3); s.lay(np.clip(tone * (.80 + .16 * twist + .26 * np.clip(-best * 1.3, 0, 1))[..., None], 0, 1), q); s.lay("#14060A", q * soft((.28 + best) * 5) * .38)
+    w = (v % 4) - 2; d = np.hypot(w * .56, (e - 1.6) * 1.0 + w * .16) - .98; y = rgb("#F4E7CD" if not night else "#CDBE9E"); q = soft(-d * 4); s.lay("#14060A", soft((.5 - d) * 2) * .30)
+    s.lay(np.clip(y * (.84 + .14 * np.sin((w + e) * 4.2) + .12 * np.clip(-d, 0, 1))[..., None], 0, 1), q)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -427,6 +438,7 @@ OF = {
     "shingle-bay": ("little-town", shingles, 0, 25, 24, "Lora", "Soft", "Shingle Bay", "Everybody here knows when the bakery opens.", ("#2A1E18", "#FBF1DC", "#A83A22"), ("#F8EACB", "#1A2238", "#F6BE5A")),
     "paper-fleet": ("folded-paper", pennants, 0, 25, 24, "Nunito", "Soft", "Paper Fleet", "The captain says it will not rain.", ("#14304A", "#FBF4E2", "#C42A30"), ("#F6EDD8", "#0F2A48", "#F5C750")),
     "red-rowboat": ("watercolor", wash, 0, 25, 24, "Lora", "Soft", "Red Rowboat", "The paint is still wet. So is the river.", ("#17343A", "#FBF6EA", "#B23A2C"), ("#F3EBD9", "#142440", "#F2B25E")),
+    "ripple-pond": ("crochet", shells, 0, 25, 24, "Nunito", "Soft", "Ripple Pond", "Somebody made this pond on a rainy weekend.", ("#17363C", "#FBF4E4", "#B53A2A"), ("#F4EAD4", "#122A44", "#F0B24C")),
 }
 
 
