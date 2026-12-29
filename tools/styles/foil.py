@@ -1,4 +1,4 @@
-"""Foil Balloons: things blown up from shiny foil. Two sheets are welded at a flat seam all around, small creases run from the seam inward, and the belly mirrors a band of sky and room. Some have a knot or hang on a thread."""
+"""Foil Balloons: things blown up from shiny foil. Two sheets are welded at a flat seam all around, small creases run from the seam inward, and the belly mirrors a band of sky and room. Some have a knot or hang on a thread. This is the first way: the icons now come from balloons.py; the wallpaper Let Go and the room in molded.py still use it."""
 from functools import lru_cache
 from PIL import Image
 from pen import *

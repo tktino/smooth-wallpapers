@@ -7716,15 +7716,15 @@
    "preview": {
     "day": {
      "path": "themes/let-go/preview/day.webp",
-     "bytes": 64528,
-     "sha256": "20fa92da3286a8f088dc069ef12c95458417bb944891c4649174b02426db9d5c",
+     "bytes": 65284,
+     "sha256": "fd3e3a3fbe3259a2a126fdf2493f667e512806d39bf66dcd41e9893e82320744",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/let-go/preview/night.webp",
-     "bytes": 58708,
-     "sha256": "092eacb7a5c4114f4faf4b61ee18e7f160b19bdda8af3bbf31aee70368c3b29b",
+     "bytes": 60418,
+     "sha256": "cfd84f25706ac76fb7bdb2e3abfb3179dc0350b2baed6548a42d6ba5033838ae",
      "w": 540,
      "h": 1170
     }
