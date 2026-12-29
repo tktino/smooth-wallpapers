@@ -40,7 +40,8 @@
     "eiderdown-hills",
     "the-way-over",
     "hive-hour",
-    "drawbridge-down"
+    "drawbridge-down",
+    "one-leg-up"
    ]
   },
   {
@@ -78,7 +79,8 @@
     "wire-wings",
     "eiderdown-hills",
     "hive-hour",
-    "drawbridge-down"
+    "drawbridge-down",
+    "one-leg-up"
    ]
   },
   {
@@ -163,7 +165,8 @@
     "behind-the-dial",
     "spilled-sweets",
     "wire-wings",
-    "drawbridge-down"
+    "drawbridge-down",
+    "one-leg-up"
    ]
   },
   {
@@ -9483,6 +9486,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 25
+    }
+   }
+  },
+  {
+   "id": "one-leg-up",
+   "name": "One Leg Up",
+   "kind": "scene",
+   "about": "Bend it, twist it, roll it up. The flamingo took all afternoon.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "one-leg-up",
+   "icons": "fuzzy-wire",
+   "shape": "Pebble",
+   "font": "Nunito",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/one-leg-up/preview/day.webp",
+     "bytes": 69576,
+     "sha256": "00057b4cf68920c46999cebdcb1f02b65a3e92b05b894a024fb35ef1a46be112",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/one-leg-up/preview/night.webp",
+     "bytes": 61654,
+     "sha256": "1fdf87f23e978683ee576f76d55dfd887bdf596f1ee98e955626cf87fa84f93d",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/one-leg-up/day/border.webp",
+     "bytes": 34550,
+     "sha256": "dfeaef1ec2fa30425fbd82745e03bcfe1f81b919706a447868a92c339e64fc2c",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/one-leg-up/day/dock.webp",
+     "bytes": 41454,
+     "sha256": "7cfc6a88a96deb2d1ef096c1356a08c99af02d5b769dfc58b8ff99ab2bde8336",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/one-leg-up/day/plate-0.webp",
+     "bytes": 1340,
+     "sha256": "870a621bdaac776e820eb399cfad8c0391915a01a11dca69edcdf6c9e1ab96db",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/one-leg-up/day/plate-1.webp",
+     "bytes": 1388,
+     "sha256": "fa567271dcdb28a2ed85a39e3061caceea1a0c1d1824427898ff3ba79f282881",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/one-leg-up/day/plate-2.webp",
+     "bytes": 1418,
+     "sha256": "0a5332d3b83a787a589b789bf202cd79d9217970f2685961e57dc646a0374233",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/one-leg-up/day/tile.webp",
+     "bytes": 44,
+     "sha256": "5210acba902389fcb4a61826246d4aaa2c3f2be4bb2648ed63b7c458d6e160de",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/one-leg-up/night/border.webp",
+     "bytes": 31548,
+     "sha256": "3c8f7d54172b3d58c5801474502fbb937b9657c46e2ec4121d74608bf7208443",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/one-leg-up/night/dock.webp",
+     "bytes": 37818,
+     "sha256": "2ed60a150fb926f16b5d0abcbdc544897e04214bd1305c0be5b3a5ae3d324937",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/one-leg-up/night/plate-0.webp",
+     "bytes": 696,
+     "sha256": "1256fe09dbf72d1a239528002312b77aee96f0375877bd40d5ed3ab305cc4f5c",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/one-leg-up/night/plate-1.webp",
+     "bytes": 772,
+     "sha256": "db3df57575198eb9bef053ae92f87601f9b54ba9260a7cfdc0abdacfba1d0920",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/one-leg-up/night/plate-2.webp",
+     "bytes": 642,
+     "sha256": "8ef9edbb6f33a277d7e8613576c650057801c00f453dc5fa77cb41e2b02f9340",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/one-leg-up/night/tile.webp",
+     "bytes": 44,
+     "sha256": "fc720072d058f153760a1d1dd87ea29a270964d5502e318be7286dfeb18f6bbe",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 151714,
+   "day": {
+    "ink": "#331332",
+    "panel": "#FCEDDD",
+    "accent": "#B81F5C",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#331332",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F9E9DF",
+    "panel": "#291731",
+    "accent": "#FF8DB5",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F9E9DF",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
     }
    }
   },

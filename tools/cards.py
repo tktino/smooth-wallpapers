@@ -510,6 +510,17 @@ def stepped(s, night, dock):
 BAYER = np.array([[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]) / 16 + 1 / 32
 
 
+def twist(s, night, dock):
+    """Two fuzzy wires, pink and violet, twisted into one cord."""
+    v = around(s, 12, 3.2); k = 1 if not night else .74; inside = soft(s.e * 3); w = 6.0; m = w / 2 + .35; t = 2 * np.pi * v / 24; u = (s.e - m) / (w / 2)
+    hair = .5 * np.sin(17 * t + 3 * s.e) + .4 * np.sin(23 * t - 4 * s.e + 1) + .4 * np.sin(29 * t + 5 * s.e + 2.2)
+    s.lay("#0C0A18", np.exp(-(np.maximum(s.e - w - .3, 0) / 1.1) ** 1.4) * inside * .34)
+    a = 2 * np.pi * v / 12 + 1.25 * u; p = np.sin(a); high = np.sqrt(np.clip(np.abs(p), 0, 1)); body = inside * soft((w / 2 - .30 * (1 - high) + .28 * hair - np.abs(s.e - m)) * 2.4)
+    light = (.52 + .50 * high) * (1 + .10 * hair) * (1 - .22 * np.clip(u, 0, 1) ** 2 + .10 * (s.up + s.left) * np.clip(-u, 0, 1))
+    for c, on in (("#FF6BA6", p > 0), ("#8A4AD6", p <= 0)): s.lay(np.clip(rgb(c) * k * light[..., None], 0, 1), body * on)
+    s.lay("#FFFFFF", body * np.clip(high - .82, 0, 1) * 1.1 * k * (.6 + .4 * hair))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -558,6 +569,7 @@ OF = {
     "paper-fleet": ("folded-paper", pennants, 0, 25, 24, "Nunito", "Soft", "Paper Fleet", "The captain says it will not rain.", ("#14304A", "#FBF4E2", "#C42A30"), ("#F6EDD8", "#0F2A48", "#F5C750")),
     "red-rowboat": ("watercolor", wash, 0, 25, 24, "Lora", "Soft", "Red Rowboat", "The paint is still wet. So is the river.", ("#17343A", "#FBF6EA", "#B23A2C"), ("#F3EBD9", "#142440", "#F2B25E")),
     "ripple-pond": ("crochet", shells, 0, 25, 24, "Nunito", "Soft", "Ripple Pond", "Somebody made this pond on a rainy weekend.", ("#17363C", "#FBF4E4", "#B53A2A"), ("#F4EAD4", "#122A44", "#F0B24C")),
+    "one-leg-up": ("fuzzy-wire", twist, 0, 24, 24, "Nunito", "Pebble", "One Leg Up", "Bend it, twist it, roll it up. The flamingo took all afternoon.", ("#331332", "#FCEDDD", "#B81F5C"), ("#F9E9DF", "#291731", "#FF8DB5")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

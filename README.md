@@ -302,7 +302,7 @@ One place, one craft, and the light it was made for.
 | <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/drawbridge-down/preview/tall.webp" width="200" alt="Drawbridge Down"> | <img src="wallpapers/eiderdown-hills/preview/tall.webp" width="200" alt="Eiderdown Hills"> | <img src="wallpapers/hive-hour/preview/tall.webp" width="200" alt="Hive Hour"> |
 | A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | A castle built from old boxes, and a dragon looking over its wall. At night a flashlight shines out of every window. | Hills and fields sewn into one soft quilt, with a small house on it. At night its windows are lit, and a button is the moon. | A hive woven of willow in an apple orchard. By day the bees come home, by night a lantern burns. |
 
-[See all 41](gallery/made-by-hand.md)
+[See all 42](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Eighty-four sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Eighty-five sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in two looks: loose and in gold.
 
@@ -702,6 +702,10 @@ Eighty-four sets, 61 icons in each. Every app is a thing of its own, not a sign 
 **Cardboard**: built from old boxes and poster paint, wavy where it is cut: an arcade machine, a dog on wheels, a cuckoo clock.
 
 <img src="docs/icons/cardboard.webp" width="760" alt="61 things built from old boxes and poster paint">
+
+**Fuzzy Wire**: bent and coiled from soft, fuzzy wire, with beads and buttons: a purple camera, a cat, a cactus in bloom.
+
+<img src="docs/icons/fuzzy-wire.webp" width="760" alt="61 things bent and coiled from soft, fuzzy wire">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

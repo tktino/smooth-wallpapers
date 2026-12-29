@@ -1,0 +1,70 @@
+{
+  "id": "one-leg-up",
+  "name": "One Leg Up",
+  "kind": "scene",
+  "about": "Bend it, twist it, roll it up. The flamingo took all afternoon.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "one-leg-up",
+  "icons": "fuzzy-wire",
+  "shape": "Pebble",
+  "font": "Nunito",
+  "corner": 24,
+  "day": {
+    "ink": "#331332",
+    "panel": "#FCEDDD",
+    "accent": "#B81F5C",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#331332",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  },
+  "night": {
+    "ink": "#F9E9DF",
+    "panel": "#291731",
+    "accent": "#FF8DB5",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F9E9DF",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  }
+}

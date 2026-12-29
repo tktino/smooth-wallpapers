@@ -2596,7 +2596,7 @@
   {
    "id": "office-blue",
    "name": "Office Blue",
-   "about": "Calm things for a desk, 32 dots wide: cool blues, cream and silver, soft shading in small steps and a dotted shadow.",
+   "about": "Calm things for a desk, 32 dots wide: clear blues, silver and gold, with every shade mixed from fine dots.",
    "tags": [
     "pixel",
     "retro",
@@ -2882,6 +2882,46 @@
     "#2560C4",
     "#1D9A8C",
     "#6E3FB8"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
+  },
+  {
+   "id": "fuzzy-wire",
+   "name": "Fuzzy Wire",
+   "about": "Bent and coiled from soft, fuzzy wire, with beads and buttons: a purple camera, a cat, a cactus in bloom.",
+   "tags": [
+    "fuzzy",
+    "wire",
+    "chenille",
+    "beads",
+    "buttons",
+    "colorful",
+    "handmade"
+   ],
+   "colors": [
+    "#E0202B",
+    "#FA6E14",
+    "#FFC20E",
+    "#2FA84A",
+    "#1F5FE0",
+    "#7D3CC8",
+    "#FF5C9E"
    ],
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",

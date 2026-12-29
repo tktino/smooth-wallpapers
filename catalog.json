@@ -1203,6 +1203,148 @@
    }
   },
   {
+   "id": "one-leg-up",
+   "name": "One Leg Up",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A flamingo of fuzzy wire practices standing on one leg. By night a small lamp keeps it company.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "flamingo",
+    "fuzzy",
+    "wire",
+    "chenille",
+    "craft",
+    "table",
+    "lamp",
+    "jar",
+    "colorful",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#6C2D4E",
+    "#1E6676",
+    "#DE7F78",
+    "#6E9495"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/one-leg-up/preview/thumb.webp",
+     "bytes": 4254,
+     "sha256": "07c6feaf30acaffa129f3e2ae74260c1d924d94251b87035763f98eea1690766",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/one-leg-up/preview/tall.webp",
+     "bytes": 19094,
+     "sha256": "c4c1e528dd7ae2a4cd44a844da5648e54f1d20158af9457319f82606b4b12564",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/one-leg-up/preview/wide.webp",
+     "bytes": 14666,
+     "sha256": "a16d9d1b4743c18a0c558967379567f7c2740fd49ca9a5b7f70ee9f84f32b7c4",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/one-leg-up/tall-1.webp",
+      "bytes": 125354,
+      "sha256": "3de0ef0d6db12f8616df33ed38149d36fa0f40ad90c2394b4530e386f4ea75c6",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/one-leg-up/wide-1.webp",
+      "bytes": 127642,
+      "sha256": "f0e600132bb8bba37bf4ef52e77c5ef9edaf781f7a61d4b28754f3ef36a54dc8",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/one-leg-up/front-tall-1.webp",
+      "bytes": 120188,
+      "sha256": "f17cf66a138e705ebff96a3d26330629b31c79b23c0e614a0121f4fbf2103676",
+      "w": 1082,
+      "h": 1159
+     },
+     "frontWide": {
+      "path": "wallpapers/one-leg-up/front-wide-1.webp",
+      "bytes": 99874,
+      "sha256": "cbf5cab9432eac7b637cb29ee4c91ed0d8184cba2779544ba3051ba76e08cd01",
+      "w": 2200,
+      "h": 700
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/one-leg-up/tall-3.webp",
+      "bytes": 87548,
+      "sha256": "0681ead52e30770f7100428e667342746cc5cc7baa5b73811dc6c37282206b86",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/one-leg-up/wide-3.webp",
+      "bytes": 93940,
+      "sha256": "2468bb7f544b0301881a3dd6b8f8b6c97fcdfea1e1ca7b98f925f84fbe23d2e3",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/one-leg-up/front-tall-3.webp",
+      "bytes": 97078,
+      "sha256": "d0dcafe3591d51f498afe641e1a8f32f3c74d16a70e335218ab981a74f0efb2b",
+      "w": 1082,
+      "h": 1159
+     },
+     "frontWide": {
+      "path": "wallpapers/one-leg-up/front-wide-3.webp",
+      "bytes": 84124,
+      "sha256": "90b461ece53d6c163e84692b533df1326a6385b70abfca6d00c41a3bd707248c",
+      "w": 2200,
+      "h": 700
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/one-leg-up/depth-tall.webp",
+     "bytes": 2406,
+     "sha256": "ad7a2e3ed74ed8de22349b43d18499c90154f2f11a5bdde0c46b825daaa81351",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/one-leg-up/depth-wide.webp",
+     "bytes": 3148,
+     "sha256": "9a0cbf8d8d6883b3e33b6293cac56a39dd7480ff58eb023d0c242b7ebf4f355f",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.225
+    ],
+    "wide": [
+     0.5,
+     0.23
+    ]
+   }
+  },
+  {
    "id": "passing-lights",
    "name": "Passing Lights",
    "kind": "live",

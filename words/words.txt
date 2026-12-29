@@ -932,6 +932,19 @@ Built from old boxes and poster paint, wavy where it is cut: an arcade machine, 
 Drawbridge Down	Zugbrücke runter
 A castle built from old boxes, and a dragon looking over its wall. At night a flashlight shines out of every window.	Eine Burg aus alten Kartons, und ein Drache schaut über die Mauer. Nachts scheint eine Taschenlampe aus jedem Fenster.
 The best toy of the year came in the box around it.	Das beste Spielzeug des Jahres war der Karton drumherum.
+Fuzzy Wire	Plüschdraht
+Bent and coiled from soft, fuzzy wire, with beads and buttons: a purple camera, a cat, a cactus in bloom.	Gebogen und gerollt aus weichem Plüschdraht, mit Perlen und Knöpfen: lila Kamera, Katze, blühender Kaktus.
+One Leg Up	Auf einem Bein
+A flamingo of fuzzy wire practices standing on one leg. By night a small lamp keeps it company.	Ein Flamingo aus Plüschdraht übt, auf einem Bein zu stehen. Nachts leistet ihm eine kleine Lampe Gesellschaft.
+Bend it, twist it, roll it up. The flamingo took all afternoon.	Biegen, drehen, aufrollen. Der Flamingo hat den ganzen Nachmittag gedauert.
+Office Blue	Büroblau
+Calm things for a desk, 32 dots wide: clear blues, silver and gold, with every shade mixed from fine dots.	Ruhige Dinge für den Schreibtisch, 32 Punkte breit: klares Blau, Silber und Gold, jeder Ton aus feinen Punkten.
+The meeting is over. The sea is still there.	Die Besprechung ist vorbei. Das Meer ist noch da.
+Sixteen Colors	Sechzehn Farben
+Boxy things in sixteen loud colors and not one more, 32 dots wide: a shade is a checkerboard of two.	Kantige Dinge in sechzehn lauten Farben und keiner mehr, 32 Punkte breit: Ein Zwischenton ist ein Schachbrett aus zwei.
+Every dot had to earn its place.	Jeder Punkt musste sich seinen Platz verdienen.
+Beige Desktop	Beiger Schreibtisch
+Small pictures from a beige desktop, 32 dots wide: a dark line, soft gray and a few clear colors.	Kleine Bilder von einem beigen Schreibtisch, 32 Punkte breit: dunkle Linie, weiches Grau, wenige klare Farben.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1870,6 +1883,19 @@ Built from old boxes and poster paint, wavy where it is cut: an arcade machine, 
 Drawbridge Down	Pont-levis baissé
 A castle built from old boxes, and a dragon looking over its wall. At night a flashlight shines out of every window.	Un château fait de vieux cartons, et un dragon qui regarde par-dessus le mur. La nuit, une lampe de poche brille à chaque fenêtre.
 The best toy of the year came in the box around it.	Le meilleur jouet de l’année, c’était le carton autour.
+Fuzzy Wire	Fil chenille
+Bent and coiled from soft, fuzzy wire, with beads and buttons: a purple camera, a cat, a cactus in bloom.	Pliés et enroulés en fil chenille tout doux, avec perles et boutons : un appareil photo violet, un chat, un cactus.
+One Leg Up	Sur une patte
+A flamingo of fuzzy wire practices standing on one leg. By night a small lamp keeps it company.	Un flamant en fil chenille s’exerce à tenir sur une patte. La nuit, une petite lampe lui tient compagnie.
+Bend it, twist it, roll it up. The flamingo took all afternoon.	Plier, tordre, enrouler. Le flamant a pris tout l’après-midi.
+Office Blue	Bleu bureau
+Calm things for a desk, 32 dots wide: clear blues, silver and gold, with every shade mixed from fine dots.	Objets calmes pour un bureau, sur 32 points : bleus clairs, argent et or, chaque nuance faite de points fins.
+The meeting is over. The sea is still there.	La réunion est finie. La mer est toujours là.
+Sixteen Colors	Seize couleurs
+Boxy things in sixteen loud colors and not one more, 32 dots wide: a shade is a checkerboard of two.	Objets carrés en seize couleurs vives et pas une de plus, sur 32 points : une nuance est un damier de deux couleurs.
+Every dot had to earn its place.	Chaque point a dû mériter sa place.
+Beige Desktop	Bureau beige
+Small pictures from a beige desktop, 32 dots wide: a dark line, soft gray and a few clear colors.	Petites images d’un bureau beige, sur 32 points : un trait sombre, un gris doux et quelques couleurs franches.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2815,6 +2841,19 @@ Built from old boxes and poster paint, wavy where it is cut: an arcade machine, 
 Drawbridge Down	Puente levadizo abajo
 A castle built from old boxes, and a dragon looking over its wall. At night a flashlight shines out of every window.	Un castillo hecho con cajas viejas y un dragón que asoma tras el muro. De noche, una linterna brilla por todas las ventanas.
 The best toy of the year came in the box around it.	El mejor juguete del año era la caja en la que venía.
+Fuzzy Wire	Felpilla
+Bent and coiled from soft, fuzzy wire, with beads and buttons: a purple camera, a cat, a cactus in bloom.	Doblados y enrollados con suave alambre de felpilla, con cuentas y botones: una cámara morada, un gato, un cactus.
+One Leg Up	A la pata coja
+A flamingo of fuzzy wire practices standing on one leg. By night a small lamp keeps it company.	Un flamenco de felpilla practica cómo sostenerse en una pata. De noche, una lamparita le hace compañía.
+Bend it, twist it, roll it up. The flamingo took all afternoon.	Doblar, torcer, enrollar. El flamenco llevó toda la tarde.
+Office Blue	Azul oficina
+Calm things for a desk, 32 dots wide: clear blues, silver and gold, with every shade mixed from fine dots.	Cosas tranquilas de escritorio, con 32 puntos de ancho: azules claros, plata y oro, cada tono hecho de puntos finos.
+The meeting is over. The sea is still there.	La reunión terminó. El mar sigue ahí.
+Sixteen Colors	Dieciséis colores
+Boxy things in sixteen loud colors and not one more, 32 dots wide: a shade is a checkerboard of two.	Cosas cuadradas en dieciséis colores vivos y ni uno más, con 32 puntos de ancho: un tono es un tablero de dos.
+Every dot had to earn its place.	Cada punto tuvo que ganarse su sitio.
+Beige Desktop	Escritorio beige
+Small pictures from a beige desktop, 32 dots wide: a dark line, soft gray and a few clear colors.	Pequeñas imágenes de un escritorio beige, con 32 puntos de ancho: línea oscura, gris suave y pocos colores claros.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3778,6 +3817,19 @@ Built from old boxes and poster paint, wavy where it is cut: an arcade machine, 
 Drawbridge Down	跳ね橋をおろして
 A castle built from old boxes, and a dragon looking over its wall. At night a flashlight shines out of every window.	古い箱で作ったお城と、壁ごしにのぞくドラゴン。夜はどの窓からも懐中電灯の光がこぼれます。
 The best toy of the year came in the box around it.	今年いちばんのおもちゃは、それが入っていた箱でした。
+Fuzzy Wire	ふわふわモール
+Bent and coiled from soft, fuzzy wire, with beads and buttons: a purple camera, a cat, a cactus in bloom.	ふわふわのモールを曲げて、巻いて作りました。ビーズとボタンを添えて、紫のカメラ、ねこ、花咲くサボテン。
+One Leg Up	片足立ち
+A flamingo of fuzzy wire practices standing on one leg. By night a small lamp keeps it company.	モールのフラミンゴが片足立ちを練習中。夜は小さなランプがそばにいます。
+Bend it, twist it, roll it up. The flamingo took all afternoon.	曲げて、ねじって、巻いて。フラミンゴには午後いっぱいかかりました。
+Office Blue	オフィスブルー
+Calm things for a desk, 32 dots wide: clear blues, silver and gold, with every shade mixed from fine dots.	机の上の静かな小物を横32ドットで。澄んだ青と銀と金、どの濃淡も細かなドットの組み合わせです。
+The meeting is over. The sea is still there.	会議は終わりました。海はまだそこにあります。
+Sixteen Colors	十六色
+Boxy things in sixteen loud colors and not one more, 32 dots wide: a shade is a checkerboard of two.	四角い小物を、にぎやかな十六色だけで、横32ドットで。中間の色は二色の市松模様です。
+Every dot had to earn its place.	どのドットも、そこにいる理由があります。
+Beige Desktop	ベージュのデスクトップ
+Small pictures from a beige desktop, 32 dots wide: a dark line, soft gray and a few clear colors.	ベージュのデスクトップの小さな絵を横32ドットで。濃い線、やわらかな灰色、澄んだ色を少しだけ。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4741,3 +4793,16 @@ Built from old boxes and poster paint, wavy where it is cut: an arcade machine, 
 Drawbridge Down	도개교를 내려라
 A castle built from old boxes, and a dragon looking over its wall. At night a flashlight shines out of every window.	낡은 상자로 지은 성, 담장 너머로 내다보는 용. 밤이면 손전등 불빛이 창문마다 새어 나와요.
 The best toy of the year came in the box around it.	올해 최고의 장난감은 그것이 담겨 온 상자였어요.
+Fuzzy Wire	보들보들 모루
+Bent and coiled from soft, fuzzy wire, with beads and buttons: a purple camera, a cat, a cactus in bloom.	보들보들한 모루를 구부리고 돌돌 말고, 구슬과 단추를 달았어요. 보라색 카메라, 고양이, 꽃 핀 선인장.
+One Leg Up	한 발로 서기
+A flamingo of fuzzy wire practices standing on one leg. By night a small lamp keeps it company.	모루로 만든 플라밍고가 한 발로 서기를 연습해요. 밤에는 작은 램프가 곁을 지켜 줘요.
+Bend it, twist it, roll it up. The flamingo took all afternoon.	구부리고, 꼬고, 돌돌 말고. 플라밍고에 오후를 다 썼어요.
+Office Blue	오피스 블루
+Calm things for a desk, 32 dots wide: clear blues, silver and gold, with every shade mixed from fine dots.	책상 위의 차분한 물건들을 가로 32도트로. 맑은 파랑과 은색, 금색, 모든 음영은 고운 점을 섞어 만들었어요.
+The meeting is over. The sea is still there.	회의는 끝났어요. 바다는 아직 거기 있어요.
+Sixteen Colors	열여섯 가지 색
+Boxy things in sixteen loud colors and not one more, 32 dots wide: a shade is a checkerboard of two.	네모난 물건들을 화려한 열여섯 색만으로, 가로 32도트로. 중간색은 두 색의 바둑판무늬예요.
+Every dot had to earn its place.	점 하나하나가 제자리를 얻어 냈어요.
+Beige Desktop	베이지 데스크톱
+Small pictures from a beige desktop, 32 dots wide: a dark line, soft gray and a few clear colors.	베이지 데스크톱의 작은 그림들을 가로 32도트로. 진한 선, 부드러운 회색, 맑은 색 몇 가지.
