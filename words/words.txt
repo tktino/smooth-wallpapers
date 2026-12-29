@@ -950,6 +950,11 @@ Scratched through black wax until the rainbow shows: an owl, a violin, a steam t
 Whale Town	Walstadt
 A whale carries a small town on its back, scratched out of one dark sheet. At night a few windows are lit.	Ein Wal trägt eine kleine Stadt auf dem Rücken, aus einem dunklen Blatt gekratzt. Nachts leuchten ein paar Fenster.
 Scratch the dark away. The color was there all along.	Kratz das Dunkel weg. Die Farbe war die ganze Zeit da.
+Stoneware	Steinzeug
+Little pots and things of speckled clay under thick shiny glaze: a mug, a dachshund, a jar of coins.	Kleine Dinge aus gesprenkeltem Ton unter dicker, glänzender Glasur: ein Becher, ein Dackel, ein Topf voll Münzen.
+The Garden Kiln	Der Brennofen im Garten
+A small brick kiln in a garden, with glazed pots on a plank. At night it is being fired, and it glows round its door.	Ein kleiner Brennofen aus Ziegeln in einem Garten, davor glasierte Töpfe auf einem Brett. Nachts brennt darin das Feuer, und rund um die Tür glüht es.
+Clay, glaze and a warm kiln in the garden.	Ton, Glasur und ein warmer Ofen im Garten.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1906,6 +1911,11 @@ Scratched through black wax until the rainbow shows: an owl, a violin, a steam t
 Whale Town	La ville baleine
 A whale carries a small town on its back, scratched out of one dark sheet. At night a few windows are lit.	Une baleine porte une petite ville sur son dos, grattée dans une feuille sombre. La nuit, quelques fenêtres s’allument.
 Scratch the dark away. The color was there all along.	Gratte le noir. La couleur était là depuis le début.
+Stoneware	Grès émaillé
+Little pots and things of speckled clay under thick shiny glaze: a mug, a dachshund, a jar of coins.	Petits pots et objets en grès moucheté sous un émail épais et brillant : une tasse, un teckel, un pot de pièces.
+The Garden Kiln	Le four du jardin
+A small brick kiln in a garden, with glazed pots on a plank. At night it is being fired, and it glows round its door.	Un petit four de briques dans un jardin, avec des pots émaillés sur une planche. La nuit, il chauffe et rougeoie autour de sa porte.
+Clay, glaze and a warm kiln in the garden.	De l’argile, de l’émail et un four bien chaud au jardin.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2869,6 +2879,11 @@ Scratched through black wax until the rainbow shows: an owl, a violin, a steam t
 Whale Town	Ciudad ballena
 A whale carries a small town on its back, scratched out of one dark sheet. At night a few windows are lit.	Una ballena lleva un pueblo en el lomo, rascado en una hoja oscura. De noche se encienden algunas ventanas.
 Scratch the dark away. The color was there all along.	Rasca lo oscuro. El color siempre estuvo ahí.
+Stoneware	Gres esmaltado
+Little pots and things of speckled clay under thick shiny glaze: a mug, a dachshund, a jar of coins.	Cacharros de barro moteado bajo un esmalte grueso y brillante: una taza, un perro salchicha, un tarro de monedas.
+The Garden Kiln	El horno del jardín
+A small brick kiln in a garden, with glazed pots on a plank. At night it is being fired, and it glows round its door.	Un pequeño horno de ladrillo en un jardín, con vasijas esmaltadas sobre una tabla. De noche está encendido y brilla alrededor de su puerta.
+Clay, glaze and a warm kiln in the garden.	Barro, esmalte y un horno caliente en el jardín.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3850,6 +3865,11 @@ Scratched through black wax until the rainbow shows: an owl, a violin, a steam t
 Whale Town	くじらの町
 A whale carries a small town on its back, scratched out of one dark sheet. At night a few windows are lit.	一枚の黒い紙を引っかいて生まれた、背中に小さな町を乗せたくじら。夜にはいくつかの窓に明かりがともります。
 Scratch the dark away. The color was there all along.	黒を引っかいてみて。色はずっとそこにありました。
+Stoneware	やきもの
+Little pots and things of speckled clay under thick shiny glaze: a mug, a dachshund, a jar of coins.	斑点のある土に、つややかな釉薬をたっぷりかけた小さなやきもの。マグカップ、ダックスフント、コインの壺。
+The Garden Kiln	庭の窯
+A small brick kiln in a garden, with glazed pots on a plank. At night it is being fired, and it glows round its door.	庭にある小さなれんがの窯と、板に並んだ釉薬の器。夜は火が入り、扉のまわりが赤く光ります。
+Clay, glaze and a warm kiln in the garden.	土と釉薬、そして庭のあたたかな窯。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4831,3 +4851,8 @@ Scratched through black wax until the rainbow shows: an owl, a violin, a steam t
 Whale Town	고래 마을
 A whale carries a small town on its back, scratched out of one dark sheet. At night a few windows are lit.	어두운 종이 한 장을 긁어 그린, 등에 작은 마을을 태운 고래. 밤이면 창문 몇 개에 불이 켜져요.
 Scratch the dark away. The color was there all along.	어둠을 긁어 보세요. 색은 처음부터 거기 있었어요.
+Stoneware	도자기
+Little pots and things of speckled clay under thick shiny glaze: a mug, a dachshund, a jar of coins.	점박이 흙에 윤기 나는 유약을 두껍게 입힌 작은 도자기. 머그잔, 닥스훈트, 동전 단지.
+The Garden Kiln	정원의 가마
+A small brick kiln in a garden, with glazed pots on a plank. At night it is being fired, and it glows round its door.	정원의 작은 벽돌 가마와 널빤지에 놓인 유약 바른 그릇들. 밤이면 불을 지펴 문 둘레가 빨갛게 빛나요.
+Clay, glaze and a warm kiln in the garden.	흙과 유약, 그리고 정원의 따뜻한 가마.

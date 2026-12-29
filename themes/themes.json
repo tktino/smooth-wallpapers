@@ -42,7 +42,8 @@
     "hive-hour",
     "drawbridge-down",
     "one-leg-up",
-    "whale-town"
+    "whale-town",
+    "the-garden-kiln"
    ]
   },
   {
@@ -82,7 +83,8 @@
     "hive-hour",
     "drawbridge-down",
     "one-leg-up",
-    "whale-town"
+    "whale-town",
+    "the-garden-kiln"
    ]
   },
   {
@@ -169,7 +171,8 @@
     "wire-wings",
     "drawbridge-down",
     "one-leg-up",
-    "whale-town"
+    "whale-town",
+    "the-garden-kiln"
    ]
   },
   {
@@ -12091,6 +12094,180 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 75,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   }
+  },
+  {
+   "id": "the-garden-kiln",
+   "name": "The Garden Kiln",
+   "kind": "scene",
+   "about": "Clay, glaze and a warm kiln in the garden.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "the-garden-kiln",
+   "icons": "stoneware",
+   "shape": "Pebble",
+   "font": "Nunito",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/the-garden-kiln/preview/day.webp",
+     "bytes": 66086,
+     "sha256": "7237e84bc5fde823c1b7d67d87c7eb6934fc8752fc1d391d5705292dffda2d16",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/the-garden-kiln/preview/night.webp",
+     "bytes": 56082,
+     "sha256": "09e9e9d4c7b3b8cd58fb970f1638e4a0cac6905a4477acaf071c38a13d4ffc12",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/the-garden-kiln/day/border.webp",
+     "bytes": 20478,
+     "sha256": "d409c761444c6bcde2c32f42a86c75aee75424a555c597cd4c529b4b7a27973c",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/the-garden-kiln/day/dock.webp",
+     "bytes": 26200,
+     "sha256": "6f670e24bdef5aa6e4eb2aa1a440459ca5660e6e5a479c2badddc49f9730e329",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/the-garden-kiln/day/plate-0.webp",
+     "bytes": 1426,
+     "sha256": "8e5191675980a2f8888cb23601d050dcb53d7a7828896d1604d5f4a080f7d119",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/the-garden-kiln/day/plate-1.webp",
+     "bytes": 1338,
+     "sha256": "68f9b12d16449b238248bfafc6cdd1d3fd93a04ef2d904deaab9b7b05d1a518f",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/the-garden-kiln/day/plate-2.webp",
+     "bytes": 1588,
+     "sha256": "4058953116b77f962b7d86ea0b8a005dcd03e3817baf1dea62ddc72ae247529b",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/the-garden-kiln/day/tile.webp",
+     "bytes": 44,
+     "sha256": "10600fe75a210f99ffd959700994e631031d5ea879580b793ae64ea0da282f7c",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/the-garden-kiln/night/border.webp",
+     "bytes": 19120,
+     "sha256": "21cfb2e6f93f20bf1e0258c00e76911894eca75843f34ed5cf80693cc367e062",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/the-garden-kiln/night/dock.webp",
+     "bytes": 24180,
+     "sha256": "ff5bbe64ea6772c935254739fed230cb2379561904b73dd054f8441cbf7351ef",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/the-garden-kiln/night/plate-0.webp",
+     "bytes": 828,
+     "sha256": "17a14f7b708e3ab4d5463b602fd6f98063459952b6e6ec298dc1c018261548ac",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/the-garden-kiln/night/plate-1.webp",
+     "bytes": 720,
+     "sha256": "3487a46fc07c28cfcdab0242033d8739113a0bb549fcb42c689efb2bbd4526c9",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/the-garden-kiln/night/plate-2.webp",
+     "bytes": 726,
+     "sha256": "6b0cc5d7d5dd1161d1cc5dbe01218c57e84beff532cd363f7fbf84fbbfca94a4",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/the-garden-kiln/night/tile.webp",
+     "bytes": 44,
+     "sha256": "0c45f84678082d1ce294a91ff94ca452e018b8af2a147ecf6535c2ff9a93675a",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 96692,
+   "day": {
+    "ink": "#33221A",
+    "panel": "#FAEFD8",
+    "accent": "#1F4FA8",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#33221A",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F6EAD2",
+    "panel": "#1A2436",
+    "accent": "#F0B050",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F6EAD2",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
      "inset": 24
     },
     "dock": {

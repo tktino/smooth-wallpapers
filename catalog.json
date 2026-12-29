@@ -1977,6 +1977,147 @@
    }
   },
   {
+   "id": "the-garden-kiln",
+   "name": "The Garden Kiln",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A small brick kiln in a garden, with glazed pots on a plank. At night it is being fired, and it glows round its door.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "kiln",
+    "pottery",
+    "garden",
+    "brick",
+    "fire",
+    "glow",
+    "stars",
+    "cozy",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#496536",
+    "#3B6D9B",
+    "#86814C",
+    "#819FA6"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/the-garden-kiln/preview/thumb.webp",
+     "bytes": 6920,
+     "sha256": "16bd5037def749bbee132e29f36e0c6e20c43223c8f30fda76514c3065468979",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/the-garden-kiln/preview/tall.webp",
+     "bytes": 40526,
+     "sha256": "86f77186007cc7c0e20d4d3fe529f5cf02d5fa48829b4bffae05cdcaf178811b",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/the-garden-kiln/preview/wide.webp",
+     "bytes": 39316,
+     "sha256": "95543661dfd5dad79ecc273f0f62d44ca60656fa8e4a4fe0d8f93a516c5b51f3",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/the-garden-kiln/tall-1.webp",
+      "bytes": 192944,
+      "sha256": "079ebaa581078024c3ce2c7d90f65a515df32fced3d0aba58b967daf34faeee3",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/the-garden-kiln/wide-1.webp",
+      "bytes": 257040,
+      "sha256": "57bc62acd4bda8450785a0343c8d4742912479275263f1ad65fafbfbab88fb95",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/the-garden-kiln/front-tall-1.webp",
+      "bytes": 112898,
+      "sha256": "1ba219876530f843c97bce118131d8345031afa7c0e3ee8e5c3e3458db5ecc5a",
+      "w": 1082,
+      "h": 1165
+     },
+     "frontWide": {
+      "path": "wallpapers/the-garden-kiln/front-wide-1.webp",
+      "bytes": 136412,
+      "sha256": "e994de5c8f6cde742e90cd69b612dfdc83dd3cc7af2bb881741cba30e471c3d0",
+      "w": 2200,
+      "h": 692
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/the-garden-kiln/tall-3.webp",
+      "bytes": 106774,
+      "sha256": "2590c6294e48ac7ae6c8bf2325b6fd8f1e6990aa2e73fcdd724d9de36312c082",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/the-garden-kiln/wide-3.webp",
+      "bytes": 139624,
+      "sha256": "9162edc45ca2e92fe29e49503012e64c6306a2250ebf1b577f41d037d37df549",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/the-garden-kiln/front-tall-3.webp",
+      "bytes": 73622,
+      "sha256": "c674bfcc4230b3cb49eee2304e999914894e4f2f2b63aa2e6857c5fd48aa9339",
+      "w": 1082,
+      "h": 1165
+     },
+     "frontWide": {
+      "path": "wallpapers/the-garden-kiln/front-wide-3.webp",
+      "bytes": 88054,
+      "sha256": "2686e67094ab3d09b775319476bfeac6fc555e3b715053738df7ce7d3901d8bd",
+      "w": 2200,
+      "h": 692
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/the-garden-kiln/depth-tall.webp",
+     "bytes": 2302,
+     "sha256": "8820bd4f4074708caeae5aa326fd168f06c24470f01362157419034c9f606e8b",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/the-garden-kiln/depth-wide.webp",
+     "bytes": 4000,
+     "sha256": "2c8179b88ee453ccd07c422ca589f7384030230c09d18bbc3aab588219edce32",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2475
+    ],
+    "wide": [
+     0.5,
+     0.244
+    ]
+   }
+  },
+  {
    "id": "the-way-over",
    "name": "The Way Over",
    "kind": "scene",

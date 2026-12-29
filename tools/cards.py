@@ -531,6 +531,18 @@ def scratch(s, night, dock):
     s.lay(hue, body * soft((.80 + .10 * np.sin(7 * t + 2 * s.e) - np.hypot(q, np.maximum(u, 0))) * 3.2))
 
 
+def glaze(s, night, dock):
+    """The rim of a dish: thick cobalt glaze that came to rest in a wavy edge, and a strip of bare, speckled clay inside it."""
+    v = around(s, 24, 3.2); k = 1 if not night else .74; inside = soft(s.e * 3); w = 6.6; t = 2 * np.pi * v / 24
+    s.lay("#0C0A10", np.exp(-(np.maximum(s.e - w, 0) / 1.1) ** 1.4) * inside * .32)
+    speck = np.clip(np.sin(9 * t + 5 * s.e) * np.sin(14 * t - 7 * s.e + 1) * np.sin(5 * t + 11 * s.e + 2) - .52, 0, 1) * 4
+    s.lay(np.clip(rgb("#C8906A") * k * (1.04 - .10 * (s.e - 4) / 3 - .45 * np.clip(speck, 0, 1))[..., None], 0, 1), inside * soft((w - s.e) * 3))
+    rest = 4.6 + .50 * np.sin(2 * t) + .34 * np.sin(3 * t + 1) + .22 * np.sin(5 * t + 2.3); u = np.clip(s.e / rest, 0, 1); high = np.sqrt(np.clip(1 - (2 * u - 1) ** 2, 0, 1))
+    s.lay("#3A2014", inside * soft((w - s.e) * 3) * np.exp(-(np.maximum(s.e - rest, 0) / .5) ** 1.5) * .45)
+    s.lay(np.clip(rgb("#1F4FA8") * k * (.62 + .62 * high + .16 * (s.up + s.left) * (.5 - u))[..., None], 0, 1), inside * soft((rest - s.e) * 3))
+    s.lay("#DCE9FF", inside * np.clip(1 - np.abs(s.e - 1.55) / .55, 0, 1) * np.clip(.35 + .5 * (s.up + s.left) + .25 * np.sin(2 * t + .6), 0, 1) * k)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -581,6 +593,7 @@ OF = {
     "ripple-pond": ("crochet", shells, 0, 25, 24, "Nunito", "Soft", "Ripple Pond", "Somebody made this pond on a rainy weekend.", ("#17363C", "#FBF4E4", "#B53A2A"), ("#F4EAD4", "#122A44", "#F0B24C")),
     "one-leg-up": ("fuzzy-wire", twist, 0, 24, 24, "Nunito", "Pebble", "One Leg Up", "Bend it, twist it, roll it up. The flamingo took all afternoon.", ("#331332", "#FCEDDD", "#B81F5C"), ("#F9E9DF", "#291731", "#FF8DB5")),
     "whale-town": ("rainbow-scratch", scratch, 0, 24, 24, "Nunito", "Soft", "Whale Town", "Scratch the dark away. The color was there all along.", ("#241A16", "#FBF1E2", "#B4235E"), ("#F6EEE4", "#1C1A20", "#FFC94A")),
+    "the-garden-kiln": ("stoneware", glaze, 0, 24, 24, "Nunito", "Pebble", "The Garden Kiln", "Clay, glaze and a warm kiln in the garden.", ("#33221A", "#FAEFD8", "#1F4FA8"), ("#F6EAD2", "#1A2436", "#F0B050")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

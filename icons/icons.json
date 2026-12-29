@@ -43438,6 +43438,491 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "stoneware",
+   "name": "Stoneware",
+   "about": "Little pots and things of speckled clay under thick shiny glaze: a mug, a dachshund, a jar of coins.",
+   "tags": [
+    "stoneware",
+    "pottery",
+    "clay",
+    "glaze",
+    "ceramic",
+    "handmade",
+    "shiny"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "colors": [
+    "#1F4FA8",
+    "#148A8C",
+    "#DE9226",
+    "#AE2A20",
+    "#F2DFB6",
+    "#C8906A",
+    "#7C9A34"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/stoneware/preview/day.webp",
+     "bytes": 33164,
+     "sha256": "b079ae1ab0c35fa406af755a7e6765d88521834c4882bc18890e2d4ccbd9040d"
+    },
+    "night": {
+     "path": "icons/stoneware/preview/night.webp",
+     "bytes": 33514,
+     "sha256": "c1a92ad3569fb5b4ec397a414db2445e66a3bdb48440d111d83b2df08e097bfe"
+    }
+   },
+   "files": {
+    "assistant.webp": {
+     "path": "icons/stoneware/assistant.webp",
+     "bytes": 12716,
+     "sha256": "96731b9cecf6913b71e9778aa899075bd984793db294a8600cd1546a02d78628"
+    },
+    "bank.webp": {
+     "path": "icons/stoneware/bank.webp",
+     "bytes": 20606,
+     "sha256": "a0c44973a1c9baa86550550482c6fedb1a2473358de0ec012107d93590d4dcd3"
+    },
+    "books.webp": {
+     "path": "icons/stoneware/books.webp",
+     "bytes": 16722,
+     "sha256": "1ef44c82002f11a181fec4268fbec5ec956d1da5ffe89924d99332e597c11af6"
+    },
+    "browser.webp": {
+     "path": "icons/stoneware/browser.webp",
+     "bytes": 13804,
+     "sha256": "d1c02524cb151aac8815a9a8420239e79f8eaa93028222c69d449c0b696a758b"
+    },
+    "calculator.webp": {
+     "path": "icons/stoneware/calculator.webp",
+     "bytes": 19896,
+     "sha256": "f619eece876fc918a7f5362cad2dfa4b0b80c1390c9672dea68fa5a3dac38066"
+    },
+    "calendar.webp": {
+     "path": "icons/stoneware/calendar.webp",
+     "bytes": 17550,
+     "sha256": "fb841f1265b378c29f60f00327bd58d672dfd67ee1b68ec47d69cf7d1168173c"
+    },
+    "calm.webp": {
+     "path": "icons/stoneware/calm.webp",
+     "bytes": 12134,
+     "sha256": "a0c3ff39cdfac29d682073579e195a39ae8fb4ff41921602cc9c6623c0037753"
+    },
+    "camera.webp": {
+     "path": "icons/stoneware/camera.webp",
+     "bytes": 16904,
+     "sha256": "6792cd38a51f41aab6a28c675518890ba44fc5b7987fe7ed0070bdac7aa3e822"
+    },
+    "car.webp": {
+     "path": "icons/stoneware/car.webp",
+     "bytes": 14408,
+     "sha256": "d0770dbd7370d0667b076778b52bb99734c9b739d43d70cbce27703cc4944072"
+    },
+    "clock.webp": {
+     "path": "icons/stoneware/clock.webp",
+     "bytes": 17804,
+     "sha256": "5f00f13799fc8961afafcf9ffaba36143dfc114933981ce9858a521d658d0b75"
+    },
+    "cloud.webp": {
+     "path": "icons/stoneware/cloud.webp",
+     "bytes": 14132,
+     "sha256": "405f808509c2c107e3537acb66e11248f71eb01865d78cc6de1eca61be50b46b"
+    },
+    "coffee.webp": {
+     "path": "icons/stoneware/coffee.webp",
+     "bytes": 16902,
+     "sha256": "a939cdf1fa1ad635a4e5275bba9bb7b19790c8b880a702d56f9f58c43b3f2a14"
+    },
+    "compass.webp": {
+     "path": "icons/stoneware/compass.webp",
+     "bytes": 17960,
+     "sha256": "33cc9236d2a3efe4d6fd2cfe6b0ab80327fb8573691421d0e9deeb3a3eaa33e7"
+    },
+    "contacts.webp": {
+     "path": "icons/stoneware/contacts.webp",
+     "bytes": 12530,
+     "sha256": "ed9314c4513a0f80403df43d0d41d4813f1c70380565ab573753e0e6531b0033"
+    },
+    "downloads.webp": {
+     "path": "icons/stoneware/downloads.webp",
+     "bytes": 13518,
+     "sha256": "92059f58879658d220058c1cfc1e30ca9d2188c5e6a094c921b9e17b41970321"
+    },
+    "drawing.webp": {
+     "path": "icons/stoneware/drawing.webp",
+     "bytes": 19284,
+     "sha256": "4f95c4ebbe47dfcb2d862220b11bf58da275c6049a51fd1e78756c67a5a95b43"
+    },
+    "files.webp": {
+     "path": "icons/stoneware/files.webp",
+     "bytes": 18046,
+     "sha256": "ae1c9b7ac03091db1b93ac7b43fb6f81815b30e01216157758255317fa464796"
+    },
+    "fitness.webp": {
+     "path": "icons/stoneware/fitness.webp",
+     "bytes": 14256,
+     "sha256": "e0a49bf1d7e8c7baa56cc57dea773290cc7cbb5be878fd9db0fed34c0e09a7cf"
+    },
+    "flashlight.webp": {
+     "path": "icons/stoneware/flashlight.webp",
+     "bytes": 13060,
+     "sha256": "7586b12badb0d85a23b27a998e2f5ddfd5ffe336e708cb661c7b1ac239442799"
+    },
+    "flights.webp": {
+     "path": "icons/stoneware/flights.webp",
+     "bytes": 13628,
+     "sha256": "de4197a6873b7b2e2b44c80220e20f94d4b700b51db2461b684a991b2c22190e"
+    },
+    "food.webp": {
+     "path": "icons/stoneware/food.webp",
+     "bytes": 15114,
+     "sha256": "b2067557187c0db58e52ed57149c43d39600d79298b16fc8c5fb5f7726060aed"
+    },
+    "games.webp": {
+     "path": "icons/stoneware/games.webp",
+     "bytes": 11368,
+     "sha256": "45da63c859e5737d4cd1ceb91d736455bf567b445d4d234e3ca426c74feb3c49"
+    },
+    "gifts.webp": {
+     "path": "icons/stoneware/gifts.webp",
+     "bytes": 15890,
+     "sha256": "61d433b70ee9d77f16716857d7922eb47f977611ee8881e85549c98e7dbaa9b3"
+    },
+    "health.webp": {
+     "path": "icons/stoneware/health.webp",
+     "bytes": 14354,
+     "sha256": "0e476b3a1dcc91211930e32f0f0dd15d211a986a8dc1a921de18cbba08753bc5"
+    },
+    "home.webp": {
+     "path": "icons/stoneware/home.webp",
+     "bytes": 14224,
+     "sha256": "61d0216b32d4f48f2290a3083e8edac02f2d9f7b92b61120a8dda955a168f12b"
+    },
+    "mail.webp": {
+     "path": "icons/stoneware/mail.webp",
+     "bytes": 14026,
+     "sha256": "334ed8cee9182e8cb7379d48cb2b06e33fefbb8cb8c0294e1d73305e945fdcff"
+    },
+    "maps.webp": {
+     "path": "icons/stoneware/maps.webp",
+     "bytes": 12322,
+     "sha256": "8cbac61979fd3a6541c95651374d5b596be33ab9293353805ae518f2a191197b"
+    },
+    "meetings.webp": {
+     "path": "icons/stoneware/meetings.webp",
+     "bytes": 19162,
+     "sha256": "2260162b64d2167e58da1e3a36aa732bcddb4defc3f5ed3911af73f7ee63a88a"
+    },
+    "messages.webp": {
+     "path": "icons/stoneware/messages.webp",
+     "bytes": 14974,
+     "sha256": "7b8e181bfa5dbbe2b07263b1a1411d75ba09d470079b11c3f086cd21a220b2d6"
+    },
+    "music.webp": {
+     "path": "icons/stoneware/music.webp",
+     "bytes": 9772,
+     "sha256": "e01943a9e8fd21545f475da51e088b3fd6be11cf724c2c77e75c65e908d412be"
+    },
+    "news.webp": {
+     "path": "icons/stoneware/news.webp",
+     "bytes": 22804,
+     "sha256": "a32e22d5e1321f85b2788e698eee8936b71094739d61484886b075b0ee2039e6"
+    },
+    "notes.webp": {
+     "path": "icons/stoneware/notes.webp",
+     "bytes": 12370,
+     "sha256": "bb286896d1b149133314cd1982d4956f14093e2a3b91a434dea2ea5836a5c467"
+    },
+    "passwords.webp": {
+     "path": "icons/stoneware/passwords.webp",
+     "bytes": 12576,
+     "sha256": "65d3ac63c589fee9d1de74243a60f8001af5d6b003481a9a48ec23f01d461cd7"
+    },
+    "people.webp": {
+     "path": "icons/stoneware/people.webp",
+     "bytes": 14492,
+     "sha256": "3517981de86391124184d29a0b09752d736410d35c6fa05c2e4bf9888de2621b"
+    },
+    "pets.webp": {
+     "path": "icons/stoneware/pets.webp",
+     "bytes": 10604,
+     "sha256": "403aec9a4467d38d1dbcd80eedcd263a09eb8f56403830d25589ac188eeffc63"
+    },
+    "phone.webp": {
+     "path": "icons/stoneware/phone.webp",
+     "bytes": 15606,
+     "sha256": "b5e4b6a4b08265ac4cd78863307c8a22a263be8d9b624d6aa549985064423714"
+    },
+    "photos.webp": {
+     "path": "icons/stoneware/photos.webp",
+     "bytes": 14116,
+     "sha256": "45b94a4a99afe5f5484e88f11346f46fd04d38640059b22c0d7fe55a9cf3e2c6"
+    },
+    "plants.webp": {
+     "path": "icons/stoneware/plants.webp",
+     "bytes": 17340,
+     "sha256": "f320d319936804487cefb7b6fdf8b300fe7af019349e3f269c5a94daec61185c"
+    },
+    "podcasts.webp": {
+     "path": "icons/stoneware/podcasts.webp",
+     "bytes": 14274,
+     "sha256": "cd78ff30028546886fb304cdf3797113805d14f93470de09c14fe83d1839093b"
+    },
+    "radio.webp": {
+     "path": "icons/stoneware/radio.webp",
+     "bytes": 17380,
+     "sha256": "d857c254ebead3d3d9ced9c6bfe7a78641c27ae20e5fb902a26501146176c2b5"
+    },
+    "recipes.webp": {
+     "path": "icons/stoneware/recipes.webp",
+     "bytes": 15042,
+     "sha256": "441351bc87cbd23dbbcfe7da7d4bee531097a6d51071d37b8d75523797ed7039"
+    },
+    "recorder.webp": {
+     "path": "icons/stoneware/recorder.webp",
+     "bytes": 14180,
+     "sha256": "554da3e7426745225cd96acf4fb8df9d72dacaa91ed16ae7737e918504bd82ee"
+    },
+    "scanner.webp": {
+     "path": "icons/stoneware/scanner.webp",
+     "bytes": 16144,
+     "sha256": "fc0b72d101a2e4dbe1fd4f193830b772f3fdca5a06f437b28e0303873e69070e"
+    },
+    "school.webp": {
+     "path": "icons/stoneware/school.webp",
+     "bytes": 11244,
+     "sha256": "b6005ef45305701fcd2d807413e7cedae7eec27241f79c5ef67b3a0aacf3fa29"
+    },
+    "search.webp": {
+     "path": "icons/stoneware/search.webp",
+     "bytes": 13818,
+     "sha256": "49f66f61ed78da694d75d985516c3494cb9ba0bdf08dec6492e46cf026902fde"
+    },
+    "security.webp": {
+     "path": "icons/stoneware/security.webp",
+     "bytes": 15416,
+     "sha256": "00e52234afdf1bbdaba997a291a5503cceded2d659f343eab0f327d4c8bb7ba5"
+    },
+    "settings.webp": {
+     "path": "icons/stoneware/settings.webp",
+     "bytes": 18144,
+     "sha256": "1629fad71f5ff23169cf6b6323541ce8c75c78a46a45af617bb67e0efc942145"
+    },
+    "shopping.webp": {
+     "path": "icons/stoneware/shopping.webp",
+     "bytes": 22328,
+     "sha256": "3af64e9afd883a167e01cfb083392af3e22030fafda03861c178419797270ece"
+    },
+    "sleep.webp": {
+     "path": "icons/stoneware/sleep.webp",
+     "bytes": 15740,
+     "sha256": "827831f8cdb0b605b05c98cc0f10a04f3f33a177645ca3b1db72e5118356c526"
+    },
+    "sports.webp": {
+     "path": "icons/stoneware/sports.webp",
+     "bytes": 15568,
+     "sha256": "da83f4236cd1aca2cdc6d093fb0c6ceaacb5445388a047361e37cb78dd5bb2d2"
+    },
+    "store.webp": {
+     "path": "icons/stoneware/store.webp",
+     "bytes": 18372,
+     "sha256": "744b35548e4b2a652b57ad705856ac6a1ca4209cf723efd4af9b06f3c92cecd4"
+    },
+    "tasks.webp": {
+     "path": "icons/stoneware/tasks.webp",
+     "bytes": 19168,
+     "sha256": "df78386ee1db4cb309ac594ea8bb775c9314e9287bbdfd6964aa31939ca3bd1a"
+    },
+    "tickets.webp": {
+     "path": "icons/stoneware/tickets.webp",
+     "bytes": 14298,
+     "sha256": "1dc41f1f74c5859e82b3ef6737ba8f968ae0216bbc204d9a0dbe6947b95dce71"
+    },
+    "train.webp": {
+     "path": "icons/stoneware/train.webp",
+     "bytes": 19638,
+     "sha256": "3d0546ac7c4e3d2b8106e23c0e64fcc88d7f820622eec86fa41bc95e6001414c"
+    },
+    "translate.webp": {
+     "path": "icons/stoneware/translate.webp",
+     "bytes": 19012,
+     "sha256": "8d8d23a573714f35a9088bd5785b6ceba6cb1dc36f366a79a10d6e2170ab9258"
+    },
+    "travel.webp": {
+     "path": "icons/stoneware/travel.webp",
+     "bytes": 13324,
+     "sha256": "03848ca68ff0974837165775d63605b90319dbd43cc5153be7dbad87180fe785"
+    },
+    "tv.webp": {
+     "path": "icons/stoneware/tv.webp",
+     "bytes": 16678,
+     "sha256": "64431184313715a932499a71f52bdcf770b5b19f6c16fdc371ea538b9f0b1cce"
+    },
+    "video.webp": {
+     "path": "icons/stoneware/video.webp",
+     "bytes": 17998,
+     "sha256": "7429d85d8f202d54c64bc16968332f43f74b232604a0c79ae9d99dc17bafdc95"
+    },
+    "wallet.webp": {
+     "path": "icons/stoneware/wallet.webp",
+     "bytes": 16836,
+     "sha256": "d9c9a4a8cbf4a3589af6d2124ded24b75cb3e1589644716ae4bdfc4395241270"
+    },
+    "weather.webp": {
+     "path": "icons/stoneware/weather.webp",
+     "bytes": 18138,
+     "sha256": "400042bc4807a7821ecdb669ecb63200976f34bf89050130558f7196d3dffa17"
+    },
+    "work.webp": {
+     "path": "icons/stoneware/work.webp",
+     "bytes": 12166,
+     "sha256": "c418b643e98e16e89493418b59772510327bc9f719d343df04600c8752c0b4ba"
+    }
+   },
+   "bytes": 951880,
+   "day": {
+    "drawn": {
+     "assistant": "assistant.webp",
+     "bank": "bank.webp",
+     "books": "books.webp",
+     "browser": "browser.webp",
+     "calculator": "calculator.webp",
+     "calendar": "calendar.webp",
+     "calm": "calm.webp",
+     "camera": "camera.webp",
+     "car": "car.webp",
+     "clock": "clock.webp",
+     "cloud": "cloud.webp",
+     "coffee": "coffee.webp",
+     "compass": "compass.webp",
+     "contacts": "contacts.webp",
+     "downloads": "downloads.webp",
+     "drawing": "drawing.webp",
+     "files": "files.webp",
+     "fitness": "fitness.webp",
+     "flashlight": "flashlight.webp",
+     "flights": "flights.webp",
+     "food": "food.webp",
+     "games": "games.webp",
+     "gifts": "gifts.webp",
+     "health": "health.webp",
+     "home": "home.webp",
+     "mail": "mail.webp",
+     "maps": "maps.webp",
+     "meetings": "meetings.webp",
+     "messages": "messages.webp",
+     "music": "music.webp",
+     "news": "news.webp",
+     "notes": "notes.webp",
+     "passwords": "passwords.webp",
+     "people": "people.webp",
+     "pets": "pets.webp",
+     "phone": "phone.webp",
+     "photos": "photos.webp",
+     "plants": "plants.webp",
+     "podcasts": "podcasts.webp",
+     "radio": "radio.webp",
+     "recipes": "recipes.webp",
+     "recorder": "recorder.webp",
+     "scanner": "scanner.webp",
+     "school": "school.webp",
+     "search": "search.webp",
+     "security": "security.webp",
+     "settings": "settings.webp",
+     "shopping": "shopping.webp",
+     "sleep": "sleep.webp",
+     "sports": "sports.webp",
+     "store": "store.webp",
+     "tasks": "tasks.webp",
+     "tickets": "tickets.webp",
+     "train": "train.webp",
+     "translate": "translate.webp",
+     "travel": "travel.webp",
+     "tv": "tv.webp",
+     "video": "video.webp",
+     "wallet": "wallet.webp",
+     "weather": "weather.webp",
+     "work": "work.webp"
+    },
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": {
+     "assistant": "assistant.webp",
+     "bank": "bank.webp",
+     "books": "books.webp",
+     "browser": "browser.webp",
+     "calculator": "calculator.webp",
+     "calendar": "calendar.webp",
+     "calm": "calm.webp",
+     "camera": "camera.webp",
+     "car": "car.webp",
+     "clock": "clock.webp",
+     "cloud": "cloud.webp",
+     "coffee": "coffee.webp",
+     "compass": "compass.webp",
+     "contacts": "contacts.webp",
+     "downloads": "downloads.webp",
+     "drawing": "drawing.webp",
+     "files": "files.webp",
+     "fitness": "fitness.webp",
+     "flashlight": "flashlight.webp",
+     "flights": "flights.webp",
+     "food": "food.webp",
+     "games": "games.webp",
+     "gifts": "gifts.webp",
+     "health": "health.webp",
+     "home": "home.webp",
+     "mail": "mail.webp",
+     "maps": "maps.webp",
+     "meetings": "meetings.webp",
+     "messages": "messages.webp",
+     "music": "music.webp",
+     "news": "news.webp",
+     "notes": "notes.webp",
+     "passwords": "passwords.webp",
+     "people": "people.webp",
+     "pets": "pets.webp",
+     "phone": "phone.webp",
+     "photos": "photos.webp",
+     "plants": "plants.webp",
+     "podcasts": "podcasts.webp",
+     "radio": "radio.webp",
+     "recipes": "recipes.webp",
+     "recorder": "recorder.webp",
+     "scanner": "scanner.webp",
+     "school": "school.webp",
+     "search": "search.webp",
+     "security": "security.webp",
+     "settings": "settings.webp",
+     "shopping": "shopping.webp",
+     "sleep": "sleep.webp",
+     "sports": "sports.webp",
+     "store": "store.webp",
+     "tasks": "tasks.webp",
+     "tickets": "tickets.webp",
+     "train": "train.webp",
+     "translate": "translate.webp",
+     "travel": "travel.webp",
+     "tv": "tv.webp",
+     "video": "video.webp",
+     "wallet": "wallet.webp",
+     "weather": "weather.webp",
+     "work": "work.webp"
+    },
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }
