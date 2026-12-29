@@ -12,7 +12,7 @@ from wax import Sheet
 
 CREAM, BLUSH, CORAL, BRICK, OCHRE, SAGE, PINE, SKY, BLUE, NIGHT, PLUM = "#F4EADB", "#F0B7A4", "#E2694F", "#A8432F", "#EBAA36", "#A3C39A", "#1E6E5E", "#9CCBE0", "#2F63A6", "#2A3350", "#7F3C62"
 BRASS = "brass"
-CHIPS = {CREAM: ("#EC9A80", "#EFC36C", "#8FB3A0", "#D8C7AE", "#D8C7AE", "#C4AE92", "#8D8790"), BLUSH: (CREAM, CREAM, BRICK, "#D98873", PLUM), CORAL: (CREAM, BLUSH, BRICK, BRICK, "#F6A884"), BRICK: (BLUSH, CORAL, "#7C2C20", CREAM), OCHRE: (CREAM, "#FAD98A", "#C27A1C", "#C27A1C", BRICK), SAGE: (CREAM, PINE, "#CFE2C6", "#7FA67A", "#7FA67A"),
+CHIPS = {CREAM: ("#EC9A80", "#EFC36C", "#8FB3A0", "#D8C7AE", "#D8C7AE", "#C4AE92", "#8D8790"), BLUSH: (CREAM, CREAM, BRICK, "#D98873", PLUM), CORAL: ("#F6B9A0", BRICK, BRICK, "#F6A884"), BRICK: ("#D98873", CORAL, "#7C2C20"), OCHRE: (CREAM, "#FAD98A", "#C27A1C", "#C27A1C", BRICK), SAGE: (CREAM, PINE, "#CFE2C6", "#7FA67A", "#7FA67A"),
          PINE: (SAGE, CREAM, "#124A40", "#3E9482", "#3E9482"), SKY: (CREAM, BLUE, "#D3EAF2", "#6FAACB", "#6FAACB"), BLUE: (SKY, CREAM, "#1D4377", "#5B8CCB", "#5B8CCB"), NIGHT: ("#56628A", "#56628A", CREAM, "#181E33", SKY), PLUM: (BLUSH, "#A8648A", "#A8648A", "#54233F", CREAM)}
 L = np.array([-.50, -.62, .60], F); L = L / np.linalg.norm(L); V = L + (0, 0, 1); V = V / np.linalg.norm(V)
 AREA = lambda p: abs((p[:, 0] * np.roll(p[:, 1], -1) - np.roll(p[:, 0], -1) * p[:, 1]).sum()) / 2
@@ -26,8 +26,9 @@ def metal(x, y):
 
 def scatter(r, p, big, share=.32):
     """Broken chips over a shape: a few large ones first, small ones between them. None touches another."""
+    if share <= 0: return []
     a, b = p.min(0) - 1, p.max(0) + 1; room = np.prod(b - a); out = []; at = np.zeros((0, 3))
-    for size, part in ((3.7, .30), (2.4, .32), (1.45, .24), (.8, .14)):
+    for size, part in ((4.3, .40), (2.6, .10), (1.35, .20), (.75, .12)):
         for _ in range(int(room * share * part / (2.2 * (size * big) ** 2)) + 1):
             q = size * big * r.uniform(.8, 1.2)
             for _ in range(7):
@@ -40,6 +41,13 @@ def scatter(r, p, big, share=.32):
 def bar(line, w):
     """A strip along a line with round ends."""
     p = even(line, 1.); a, b = p[1] - p[0], p[-1] - p[-2]; f = lambda v: math.degrees(math.atan2(v[1], v[0])); e = ribbon(line, w); n = len(e) // 2; return joined(arc(*p[0], w / 2, f(a) + 270, f(a) + 90)[1:-1], e[:n], arc(*p[-1], w / 2, f(b) + 90, f(b) - 90)[1:-1], e[n:])
+
+
+def bend(line, r):
+    """The corners of a line rounded, so that a strip can follow it."""
+    p = path(line); out = [p[0]]
+    for a, b, c in zip(p, p[1:], p[2:]): u, v = a - b, c - b; t = np.linspace(0, 1, 9)[:, None]; g, h = b + u / np.hypot(*u) * r, b + v / np.hypot(*v) * r; out += list((1 - t) ** 2 * g + 2 * t * (1 - t) * b + t * t * h)
+    return np.array(out + [p[-1]])
 
 
 class Slab(Sheet):
@@ -55,7 +63,7 @@ class Slab(Sheet):
         """The color of a field with its chips, ground flat."""
         if color == BRASS: return metal(x, y)
         C = np.ones(x.shape + (3,), F) * rgb(color) * (1 + .045 * cloudy(x, y, 17, s.no) + .05 * cloudy(x, y, .55, s.no + 1))[..., None]; big = np.clip(math.sqrt(AREA(p)) / 46, .42, 1.) if big is None else big; H, W = x.shape; r = np.random.default_rng(s.no * 7 + 3); im = Image.new("RGBA", (W * 2, H * 2), (0, 0, 0, 0)); D = ImageDraw.Draw(im); T = CHIPS[color]
-        for q, t, l in scatter(r, p, big, share * .88): D.polygon([tuple(v) for v in ((q + s.o) * s.k - a) * 2], fill=tuple(int(v) for v in np.clip(rgb(T[int(t * len(T))]) * .72 + rgb(color) * .28 + l, 0, 1) * 255) + (255,))
+        for q, t, l in scatter(r, p, big, share * .88): D.polygon([tuple(v) for v in ((q + s.o) * s.k - a) * 2], fill=tuple(int(v) for v in np.clip(rgb(T[int(t * len(T))]) * .56 + rgb(color) * .44 + l, 0, 1) * 255) + (255,))
         q = np.asarray(im, F) / 255; q[..., :3] *= q[..., 3:]; q = (q[::2, ::2] + q[1::2, ::2] + q[::2, 1::2] + q[1::2, 1::2]) / 4; vein = 1 + .16 * cloudy(x + 2 * cloudy(x, y, 3, 8), y * 2.2, 1.7, s.no + 2)[..., None]
         return C * (1 - q[..., 3:]) + q[..., :3] * vein
 
