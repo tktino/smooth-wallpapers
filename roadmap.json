@@ -402,58 +402,55 @@
   {
    "name": "1.59.7",
    "title": "Only a swipe opens the dock",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "A tap near the edge goes to the app, a swipe brings the dock",
-     "s": "now",
-     "who": "amd"
+     "s": "done"
     },
     {
      "t": "Panels stay whole when the phone is turned",
-     "s": "now",
-     "who": "amd"
+     "s": "done"
     },
     {
      "t": "Search answers the finger sooner",
-     "s": "now",
-     "who": "amd"
+     "s": "done"
     }
    ]
   },
   {
    "name": "1.59.8",
    "title": "The dock and its panels behave",
-   "state": "next",
+   "state": "now",
    "items": [
     {
      "t": "Over other apps, the panel moves up and down with the keyboard, without a jump",
-     "s": "next",
+     "s": "now",
      "who": "app"
     },
     {
      "t": "On a phone held sideways, folders and the dock's stack open in place",
-     "s": "next",
+     "s": "now",
      "who": "app"
     },
     {
      "t": "A swipe from the very corner opens the dock",
-     "s": "next",
+     "s": "now",
      "who": "app"
     },
     {
      "t": "Choose whether a tap opens the dock too",
-     "s": "next",
+     "s": "now",
      "who": "app"
     },
     {
      "t": "The dock slides off the screen whole, never sliced at the gesture bar",
-     "s": "next",
+     "s": "now",
      "who": "app"
     },
     {
      "t": "Settings for folding phones only appear on phones that fold",
-     "s": "next",
+     "s": "now",
      "who": "app"
     },
     {
