@@ -420,36 +420,36 @@
   {
    "name": "1.59.8",
    "title": "The dock and its panels behave",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Over other apps, the panel moves up and down with the keyboard, without a jump",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "On a phone held sideways, folders and the dock's stack open in place",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "A swipe from the very corner opens the dock",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "Choose whether a tap opens the dock too",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "The dock slides off the screen whole, never sliced at the gesture bar",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "Settings for folding phones only appear on phones that fold",
-     "s": "now",
+     "s": "done",
      "who": "app"
     }
    ]
@@ -457,31 +457,31 @@
   {
    "name": "1.60",
    "title": "One smooth swipe",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Home, Search and All apps in one motion that stays under your finger",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "Let go or catch it at any moment, without a jump",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "Looked at 120 pictures a second, before and after",
-     "s": "now",
+     "s": "done",
      "who": "amd"
     },
     {
      "t": "Typing \"30 min a day\" with an app sets the limit, and three smaller mends",
-     "s": "now",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "No more Done button in Settings, and an X that clears every search",
-     "s": "now",
+     "s": "done",
      "who": "app"
     }
    ]
@@ -489,31 +489,31 @@
   {
    "name": "1.60.1",
    "title": "Settings made simple",
-   "state": "next",
+   "state": "now",
    "items": [
     {
      "t": "Settings in five named sections, with more space between them",
-     "s": "next",
+     "s": "now",
      "who": "app"
     },
     {
      "t": "You only see settings that do something on your phone",
-     "s": "next",
+     "s": "now",
      "who": "app"
     },
     {
      "t": "A short page for everybody, and every setting one step behind",
-     "s": "next",
+     "s": "now",
      "who": "app"
     },
     {
      "t": "One switch shows every setting at once",
-     "s": "next",
+     "s": "now",
      "who": "app"
     },
     {
      "t": "A contact widget keeps its place on your other devices, with a tap to choose who",
-     "s": "next",
+     "s": "now",
      "who": "app"
     },
     {
@@ -522,9 +522,13 @@
      "who": "app"
     },
     {
-     "t": "Back and Recents close an open dock",
-     "s": "next",
+     "t": "Home and Recents close an open dock",
+     "s": "now",
      "who": "app"
+    },
+    {
+     "t": "On phones with real keys, the keyboard no longer comes back by itself",
+     "s": "now"
     }
    ]
   },
