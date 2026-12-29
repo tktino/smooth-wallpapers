@@ -450,31 +450,41 @@
      "t": "The dock slides off the screen whole, never sliced at the gesture bar",
      "s": "next",
      "who": "app"
+    },
+    {
+     "t": "Settings for folding phones only appear on phones that fold",
+     "s": "next",
+     "who": "app"
     }
    ]
   },
   {
    "name": "1.59.9",
-   "title": "One place for wallpapers",
+   "title": "Settings made simple",
    "state": "next",
    "items": [
     {
-     "t": "A new music card: big cover, progress and all three keys",
-     "s": "next",
-     "who": "app"
-    },
-    {
-     "t": "One gallery for all wallpapers, with your own photo first",
-     "s": "next",
-     "who": "app"
-    },
-    {
-     "t": "While a theme or icon set arrives, you see what is coming",
-     "s": "next",
-     "who": "app"
-    },
-    {
      "t": "Settings in five named sections, with more space between them",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "You only see settings that do something on your phone",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "A short page for everybody, and every setting one step behind",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "One switch shows every setting at once",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "A new music card: big cover, progress and all three keys",
      "s": "next",
      "who": "app"
     }
@@ -531,17 +541,17 @@
   },
   {
    "name": "1.62",
-   "title": "Settings, simple or complete",
+   "title": "One place for wallpapers",
    "state": "next",
    "items": [
     {
-     "t": "A short page for everybody, and every setting one step behind",
-     "s": "next",
+     "t": "One gallery for all wallpapers, with your own photo first",
+     "s": "later",
      "who": "app"
     },
     {
-     "t": "One switch shows every setting at once",
-     "s": "next",
+     "t": "While a theme or icon set arrives, you see what is coming",
+     "s": "later",
      "who": "app"
     },
     {
