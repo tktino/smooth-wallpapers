@@ -58,9 +58,9 @@ THINGS = {
     { float outer = box(q, float3(.96, .80, .12), .05); float inner = box(q, float3(.81, .65, .30), .03); ADD(max(outer, -inner), 18) }
     ADD(box(q - float3(0, .22, 0), float3(.83, .045, .08), .02), 11)
     for (int i = 0; i < 5; i++) { float x = -.62 + .31 * float(i); ADD(bar_(q, float3(x, -.68, 0), float3(x, .68, 0), .022, .022), 13)
-      int c = i % 2 == 0 ? 72 : 14;
+      int c = i % 2 == 0 ? 72 : 70;
       for (int j = 0; j < 5; j++) { float y = -.585 + .115 * float(j) + (j >= 2 + i % 3 ? .085 : 0.0); ADD(egg(q - float3(x, y, 0), float3(.145, .058, .125)), c) }
-      for (int j = 0; j < 2; j++) { float y = .34 + .118 * float(j) + (j == 1 || i % 2 == 0 ? .10 : 0.0); ADD(egg(q - float3(x, y, 0), float3(.145, .058, .125)), c) } }
+      for (int j = 0; j < 2; j++) { float y = .32 + .112 * float(j) + (j == 1 || i % 2 == 0 ? .085 : 0.0); ADD(egg(q - float3(x, y, 0), float3(.145, .058, .125)), c) } }
     for (int i = 0; i < 4; i++) { float3 c = float3(i % 2 == 0 ? -.89 : .89, i < 2 ? -.73 : .73, .13); ADD(length(q - c) - .048, 13) }
 """, ""),
     "musicbox": ("""

@@ -71,7 +71,7 @@ THINGS = {
     ADD(box(q - float3(0, -.90, .05), float3(1.02, .060, .42), .03), 11) ADD(egg(q - float3(0, -.82, .24), float3(.42, .030, .20)), 85)
 """, ""),
     "shoe": (TILT % (".20", ".34") + """
-    float3 q = p; { float2 a = rot(q.xz, .30); q = float3(a.x, q.y, a.y); } q.z += .30;
+    q.z += .30;
     { float leg = box(q - float3(-.30, .26, 0), float3(.34, .54, .27), .20); float foot = smin(box(q - float3(.02, -.14, 0), float3(.66, .20, .28), .18), egg(q - float3(.48, -.14, 0), float3(.40, .26, .29)), .10);
       float boot = smin(leg, foot, .20); float open_ = egg(q - float3(-.30, .84, 0), float3(.28, .16, .22)); ADD(max(boot, -open_) * .8, 71) ADD(ringy(q - float3(-.30, .76, 0), .27, .065) * .9, 72) }
     for (int i = 0; i < 4; i++) { float t = float(i); float y = .50 - .17 * t; float x = .01 + .03 * t; ADD(bar_(q, float3(x, y, -.14), float3(x, y, .29), .038, .038), 72) ADD(length(q - float3(x - .10, y, .27)) - .038, 13) }
