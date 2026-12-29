@@ -104,6 +104,21 @@ BARK, BIRCH, WOOD, CAP, MOSS, TWIG, NUT, WHITE_TWIG = bark(), birch(), cutwood()
 BERRY, SLOE, CHESTNUT, ACORN = smooth("#C5261F", "#E04A2A", .75, .15), sloe(), smooth("#8E3B1B", "#6B2814", .8, streak=.12), smooth("#C98A35", "#DDB054", .6, streak=.10)
 GREEN, YELLOW, RED = leaf_(), leaf_("#FFC633", "#D8942A", "#E8922A", spots=.7), leaf_("#CE3B26", "#F0A04A", "#A92A20", spots=.5)
 
+MOSS2, FINE = moss(size=.72), moss(size=.5)                  # the smaller the thing, the finer its moss
+SUN, SUNB = cutwood("#FFCB45", "#E09A2A"), smooth("#F6BC34", "#FFD35A", .5, .1)
+WARM, DARK = twigskin("#B47C48", "#6B4226"), twigskin("#6A4530", "#3A241A")
+PAPER = plain("#F3DDB0")
+RED_W = smooth("#C5261F", "#D63A25", .35)
+def boards(c="#E3B47A", deep="#A9713F"):
+    """Pale wood split lengthwise."""
+    def m(p, q, u, v): n = nz(q, p, 1.6, 4, 12); return mix(hx(c) * (1 + .04 * nz(p, q, 12, 6))[..., None], hx(deep), np.clip(n * .30 + .12, 0, .6)), .08 * n, .06, 0
+    return m
+WOOD2 = boards()
+def up(m): return lambda p, q, u, v: m(p, q, v, u)            # a leaf cut to an outline: it grows upward, downward, or to the side
+def down(m): return lambda p, q, u, v: m(p, -q, 1 - v, u)
+def side(m): return lambda p, q, u, v: m(q - 0, p, u, v)
+def around(m): return lambda p, q, u, v: m(q, p, v, u)
+
 
 class Stump:
     def __init__(s, name="", k=16, w=108, h=108, pad=14, view=None, scale=.9):
@@ -166,7 +181,7 @@ class Stump:
     def leaf(s, L, w, mat, fold=.25, curl=.0, twist=0., shape="oval", stem=0., teeth=0., sway=0.):
         """A leaf that grows from 0, 0, 0 along y and faces z. w: half its width. fold: how far its halves stand up; curl: how far it bends back along its length."""
         m, n = 150, 81; u = np.linspace(0, 1, m); v = np.linspace(-1, 1, n)
-        W = dict(oval=lambda: np.sin(np.pi * u ** .80) ** .72, round=lambda: np.sqrt(np.clip(1 - (2 * u ** .92 - 1) ** 2, 0, 1)), long=lambda: np.sin(np.pi * u ** .72) ** .95, strip=lambda: np.minimum(1, np.minimum(u, 1 - u) * 30) ** .5, oak=lambda: np.sin(np.pi * u ** 1.25) ** .6 * (.80 + .22 * np.cos(u * 2 * math.pi * 4.0)))[shape](); W = np.maximum(W, 0) * w * (1 + teeth * (np.abs((u * 17) % 1 - .5) * 2 - .5))
+        W = dict(oval=lambda: np.sin(np.pi * u ** .80) ** .72, round=lambda: np.sqrt(np.clip(1 - (2 * u ** .92 - 1) ** 2, 0, 1)), long=lambda: np.sin(np.pi * u ** .72) ** .95, blade=lambda: np.clip(np.minimum(u * 9 + .45, 1), 0, 1) * np.sqrt(np.clip(1 - np.clip((u - .55) / .45, 0, 1) ** 2.2, 0, 1)), broad=lambda: np.sqrt(np.clip(1 - np.clip((u - .7) / .3, 0, 1) ** 2, 0, 1)), flame=lambda: np.sin(np.pi * u ** .62) ** 1.05, oak=lambda: np.sin(np.pi * u ** 1.25) ** .6 * (.80 + .22 * np.cos(u * 2 * math.pi * 4.0)))[shape](); W = np.maximum(W, 0) * w * (1 + teeth * (np.abs((u * 17) % 1 - .5) * 2 - .5))
         a = u * curl; y = np.cumsum(np.cos(a)) / m * L; z = -np.cumsum(np.sin(a)) / m * L; x = W[:, None] * v; bend = sway * np.sin(u * 5.6)[:, None]; f = fold * w * (np.abs(v) ** 1.5) * (W / w)[:, None] ** 1.2 + .035 * w * np.sin(u[:, None] * 11 + v * 2.5) * np.abs(v); t = twist * (u - .5)[:, None]; X, Z = x * np.cos(t) - f * np.sin(t), x * np.sin(t) + f * np.cos(t); P = np.dstack([X + bend, y[:, None] + 0 * x, z[:, None] + Z]); s.sheet(P, np.dstack([x, np.broadcast_to((u * L)[:, None], x.shape)]), mat, two=True)
         if stem: s.twig([(0, -stem, -stem * .12), (0, -stem * .4, -.4), (0, L * .10, -.5)], (1.5, 1.2, .9), twigskin("#B98A4A", "#6E4A2A"), n=20)
     def acorn(s, o, axis, r, mat=None, cap=None, bare=False):
@@ -221,6 +236,8 @@ def inside(O, X, Y):
 def ov(x, y, rx, ry=None, a=0, b=360, n=60): t = np.radians(np.linspace(a, b, n, endpoint=b - a < 360)); return np.c_[x + rx * np.cos(t), y + (ry or rx) * np.sin(t)]
 def bx(x0, y0, x1, y1, r=3, n=8): return np.vstack([ov(x, y, r, r, a, a + 90, n) for x, y, a in ((x1 - r, y1 - r, 0), (x0 + r, y1 - r, 90), (x0 + r, y0 + r, 180), (x1 - r, y0 + r, 270))])
 def soften(P, m=160): P = A3(P); return curve(np.vstack([P, P[:1]]), m)[:-1]
+def hill(x0, x1, y0, y1): return np.vstack([ov((x0 + x1) / 2, y0, (x1 - x0) / 2, y1 - y0, 0, 180, 50)])
+def star(x, y, r, turn=90): return A3([(x + q * math.cos(a), y + q * math.sin(a)) for i in range(10) for q, a in [((r, r * .47)[i % 2], math.radians(turn + 36 * i))]])
 def cloudline(C, n=300):
     """The outline of several circles laid over each other, seen from their middle."""
     C = A3(C); o = C[:, :2].mean(0); out = []
@@ -232,13 +249,13 @@ flat_ = VIEW.T                                                 # turns a thing s
 # ---- the things
 def phone(s):                                                # a receiver from a bent birch branch, an acorn cap on each end
     M = flat_ @ rot(z=42) @ rot(x=-14); s.at(M); s.twig([(-37, 4, 0), (-28, 18, 0), (-10, 25, 0), (10, 25, 0), (28, 18, 0), (37, 4, 0)], (9.6, 10, 9.4, 9.4, 10, 9.6), WHITE_TWIG, n=80, m=200)
-    for x in (-1, 1): s.cap((x * 40.5, -8.5, 0), (-x * .16, 1, 0), 17.5, stem=0); s.turned((x * 37.4, 3.5, 0), (-x * .16, 1, 0), [(-2, 11), (1.5, 13), (5, 11), (6, 9)], MOSS)
+    for x in (-1, 1): s.cap((x * 40.5, -8.5, 0), (-x * .16, 1, 0), 17.5, stem=0); s.turned((x * 37.4, 3.5, 0), (-x * .16, 1, 0), [(-2, 11), (1.5, 13), (5, 11), (6, 9)], FINE)
     s.at()
 
 
 def messages(s):                                             # one broad leaf is the bubble, its stem the tail, three red berries
-    s.at(flat_ @ rot(z=-66) @ rot(x=8) @ rot(y=-6), (-47, -22, 0)); s.leaf(100, 41, GREEN, fold=.10, curl=.25, shape="round", stem=0); s.at(flat_); s.twig([(-44, -21, -2), (-41, -33, 0), (-46, -46, 3)], (2.6, 2.2, 2.8))
-    for x, y in ((-22, -4), (1.5, 1), (25, 6)): s.ball((x, y, 12), 9.6, BERRY)
+    s.at(flat_ @ rot(z=-66) @ rot(x=8) @ rot(y=-6), (-47, -22, 0)); s.leaf(100, 41, GREEN, fold=.10, curl=.25, shape="round", stem=0); s.at(flat_); s.twig([(-42, -18, -1), (-41, -31, 0), (-46, -42, 2), (-57, -50, 4)], (3.6, 3.6, 3.5, 4.2), WARM)
+    for x, y in ((-24, -4), (2, 1), (28, 6)): s.ball((x, y, 12), 11.2, BERRY)
     s.at()
 
 
@@ -248,11 +265,11 @@ def camera(s):                                               # a block of bark i
 
 
 def maps(s):                                                 # a big rose hip stands in moss, a round of birch on it
-    s.turned((0, -46, 0), (0, 1, 0), [(0, 0), (.2, 33), (3, 40), (9, 36), (15, 22), (17, 0)], MOSS, flat=.86, n=260, m=160); s.turned((0, -39, 0), (0, 1, 0), [(0, 2), (12, 5), (28, 14), (46, 25), (62, 28.5), (77, 22), (84, 11), (86, 0)], BERRY); s.at(rot(y=-6) @ rot(x=-10), (-3, 20, 27)); s.slice_((0, 0, -3), (0, 0, 1), 12.5, 5, skin=BIRCH, face=WOOD); s.at()
+    s.turned((0, -46, 0), (0, 1, 0), [(0, 0), (.2, 33), (3, 40), (9, 36), (15, 22), (17, 0)], MOSS2, flat=.86, n=260, m=160); s.turned((0, -39, 0), (0, 1, 0), [(0, 2), (12, 5), (28, 14), (46, 25), (62, 28.5), (77, 22), (84, 11), (86, 0)], BERRY); s.at(rot(y=-6) @ rot(x=-10), (-3, 20, 27)); s.slice_((0, 0, -3), (0, 0, 1), 12.5, 5, skin=BIRCH, face=WOOD); s.at()
 
 
 def clock(s):                                                # a slice of a branch, twig hands, two acorn caps as bells
-    [s.twig([(x * 18, -26, -2), (x * 26, -38, 0), (x * 29, -47, 3)], (5.4, 4.4, 4)) for x in (-1, 1)]; [s.cap((x * 21, 31, -4), (x * .55, .84, 0), 15.5, stem=.3) for x in (-1, 1)]; s.slice_((0, 0, -12), (0, 0, 1), 38, 22, skin=MOSS); s.disc((0, 0, 10.6), (0, 0, 1), 32, cutwood("#F6DDA8", "#CE9A5A")); s.turned((0, 0, 6), (0, 0, 1), [(0, 36), (3, 38), (6, 36), (6.5, 32)], BARK, n=200)
+    [s.twig([(x * 18, -26, -2), (x * 26, -38, 0), (x * 29, -47, 3)], (5.4, 4.4, 4)) for x in (-1, 1)]; [s.cap((x * 21, 31, -4), (x * .55, .84, 0), 15.5, stem=.3) for x in (-1, 1)]; s.slice_((0, 0, -12), (0, 0, 1), 38, 22, skin=MOSS2); s.disc((0, 0, 10.6), (0, 0, 1), 32, cutwood("#F6DDA8", "#CE9A5A")); s.turned((0, 0, 6), (0, 0, 1), [(0, 36), (3, 38), (6, 36), (6.5, 32)], BARK, n=200)
     s.twig([(0, -5, 14), (.6, 12, 14.4), (0, 25, 14)], (2.9, 2.5, 2), n=24); s.twig([(-4, 2.6, 13), (8, -5, 13.4), (17, -11, 13)], (3.1, 2.7, 2.2), n=24); s.ball((0, 0, 15.5), 4.6, BERRY)
 
 
@@ -270,12 +287,12 @@ def weather(s):                                              # a sun of yellow l
 def settings(s):                                             # a cushion of moss with eight pieces of birch as teeth, a slice of a branch round the hole
     hole = ov(0, 0, 12.5)
     for i in range(8): s.at(rot(z=45 * i + 22)); s.twig([(0, 26, 0), (0, 36, 0), (0, 49, 0)], (9, 9, 8.6), WHITE_TWIG, n=60)
-    s.at(); s.slab(ov(0, 0, 36, n=90), -13, 13, MOSS, r=7, holes=[hole], step=.5); s.slab(ov(0, 0, 21, n=90), 5, 17.5, WOOD, r=1.2, side=BARK, holes=[hole], step=.5)
+    s.at(); s.slab(ov(0, 0, 36, n=90), -13, 13, MOSS2, r=7, holes=[hole], step=.5); s.slab(ov(0, 0, 21, n=90), 5, 17.5, WOOD, r=1.2, side=BARK, holes=[hole], step=.5)
 
 
 def home(s):                                                 # a birch bark house with a roof of moss and a round door
     s.slab(np.array([(-29, -42), (29, -42), (29, 4), (0, 28), (-29, 4)]), -24, 23, BIRCH, r=2); s.slab(np.vstack([ov(-6, -24, 11.5, 12, 0, 180, 24), [(-17.5, -42), (5.5, -42)]]), 20, 27, bark("#9C5A34", "#4A2817", .6), r=1.6, step=.4); s.ball((1.5, -27, 28), 2.3, BERRY); s.slice_((17, -13, 21), (0, 0, 1), 7.5, 4, face=cutwood("#FFCB45", "#E09A2A")); s.twig([(17, 12, -10), (18, 30, -10), (17, 45, -10)], (6, 5.4, 6), WHITE_TWIG)
-    for a in (1, -1): s.at(rot(z=-a * 40), (0, 35, 0)); s.slab(bx(-3, -12, 50, 0, 5) * (a, 1), -31, 31, MOSS, r=5.5, step=.5); s.sheet(*lid(a, -1, 46, -31, 31, 0), MOSS, two=True)
+    for a in (1, -1): s.at(rot(z=-a * 40), (0, 35, 0)); s.slab(bx(-3, -12, 50, 0, 5) * (a, 1), -31, 31, MOSS2, r=5.5, step=.5); s.sheet(*lid(a, -1, 46, -31, 31, 0), MOSS2, two=True)
     s.at()
 def lid(a, x0, x1, z0, z1, y): u, v = np.meshgrid(np.linspace(x0, x1, 150) * a, np.linspace(z0, z1 - 3, 150), indexing="ij"); return np.dstack([u, y + 0 * u, v]), np.dstack([u, v])
 
@@ -285,7 +302,7 @@ def pets(s):                                                 # a sitting cat fro
     s.twig([(18, -40, -6), (36, -40, 2), (38, -38, 18), (22, -39, 30), (6, -40, 32)], (5, 5.4, 5.4, 4.8, 4.2), twigskin("#7A5442", "#3A241C"), ends=False); s.ball((4.5, -40, 32), (4.6, 5), smooth("#F4EAD8", None, .2), axis=(1, 0, 0)); s.turned((0, -46, 0), (0, 1, 0), [(0, 0), (1, 20), (8, 28), (24, 25), (42, 18), (54, 14)], dark, n=200); [s.ball((x, -41, 21), (8.5, 6), smooth("#F4EAD8", None, .2)) for x in (-9.5, 9.5)]; s.turned((0, -27, 15.5), (0, 1, -.22), [(0, 0), (3, 6), (13, 10.5), (24, 11), (31, 8), (34, 0)], birch(many=.7), flat=.95)
     for x in (-1, 1): s.at(rot(z=-x * 24), (x * 13, 30, 2)); s.turned((0, 0, 0), (0, 1, 0), [(0, 11), (8, 8.5), (16, 4), (20, 0)], smooth("#A4592F", "#6A301C", .5), flat=.6)
     s.at(); s.ball((0, 19, 5), (23.5, 19), skin); s.ball((0, 11, 22), (8.6, 6), smooth("#F4EAD8", None, .2)); s.ball((0, 14.6, 28), (2.6, 1.8), BERRY)
-    for x in (-10, 10): s.ball((x, 22.5, 24), (4.3, 4.1), smooth("#F0BE3A", None, .8)); s.ball((x * 1.0 - .4, 22.5, 27.2), (1.5, 3.2), smooth("#17120F", None, .9))
+    for x in (-10, 10): s.ball((x, 22.5, 24), (4.0, 3.8), smooth("#E9B23A", None, .7)); s.ball((x - .2, 22.4, 26.6), (2.3, 3.0), smooth("#17120F", None, .9))
 
 
 def coffee(s):                                               # a cup from half a walnut with a twig handle, on a leaf, two feathers as steam
@@ -294,10 +311,241 @@ def coffee(s):                                               # a cup from half a
     s.at()
 
 
-def flights(s):                                              # an acorn with two green leaves as wings and a red leaf as its tail
-    M = flat_ @ rot(z=-42) @ rot(x=-14); s.at(M); s.twig([(0, 8, 0), (0, -20, 0), (0, -47, 1)], (10, 8, 4.4)); s.acorn((0, 21, 0), (0, 1, 0), 12.5); s.ball((0, 47, 0), 3.6, BERRY)
-    for x in (-1, 1): s.at(M @ rot(z=-x * 90) @ rot(y=x * 5), M @ A3((x * 3, 5, 10.5))); s.leaf(56, 14.5, GREEN, fold=.08, curl=.08, shape="oval"); s.at(M @ rot(z=-x * 90), M @ A3((x * 1.5, -41, 5))); s.leaf(26, 8, RED, fold=.08, shape="oval"); s.at(M @ rot(z=-x * 74), M @ A3((0, 47, 1))); s.leaf(19, 4.2, YELLOW, fold=.08, shape="oval")
+def flights(s):                                              # a birch twig with an acorn as its nose, long narrow leaves as the wings, two short ones as the tail
+    M = flat_ @ rot(z=-42) @ rot(x=-12); s.at(M); s.twig([(0, 26, 0), (0, -8, 0), (0, -47, 1)], (8.6, 8, 4.6), WHITE_TWIG, n=60); s.acorn((0, 33, 0), (0, 1, 0), 9.6)
+    for x in (-1, 1): s.at(M @ rot(z=-x * 107), M @ A3((x * 2, 11, 7))); s.leaf(58, 9.6, GREEN, fold=.05, shape="blade"); s.at(M @ rot(z=-x * 112), M @ A3((x * 1, -36, 4))); s.leaf(25, 6.6, RED, fold=.05, shape="blade")
     s.at()
+
+
+def mail(s):                                                 # an envelope of birch bark, a red leaf as its flap, an acorn cap as the seal
+    s.slab(bx(-47, -31, 47, 31, 4), -7, 6, BIRCH, r=2.5); s.slab(soften([(-45, 30), (-20, 31), (20, 31), (45, 30), (22, 8), (0, -9), (-22, 8)]), 5, 9.5, down(RED), r=2, bulge=1.5); s.cap((0, -7, 9), (0, 0, 1), 10.5, stem=.25)
+
+
+def photos(s):                                               # a frame of twigs, two hills of moss and a yellow slice as the sun
+    s.slab(bx(-40, -31, 40, 31), -8, -3, birch("#93C6F0", many=.5), r=1); s.slice_((17, 13, -4), (0, 0, 1), 9.5, 4, skin=plain("#C98A2A"), face=SUN); s.slab(hill(-39, 20, -30, 8), -3, 3, moss("#6E9434", "#2A4A1C", "#A9C050", .7), r=3); s.slab(hill(-6, 39, -30, -3), 1, 7, FINE, r=3)
+    for y in (-33, 33): s.twig([(-49, y + 1, 4), (0, y - 1, 5), (49, y, 4)], (5.4, 5, 5.6), WARM)
+    for x in (-42, 42): s.twig([(x, -42, 8), (x + 1, 0, 9), (x, 42, 8)], (5.4, 5, 5.4), WARM)
+
+
+def calendar(s):                                             # a sheet of birch bark on two twigs, a red leaf on top, the 12 laid from twigs
+    s.slab(bx(-38, -44, 38, 34, 4), -8, 7, BIRCH, r=2.5); s.slab(bx(-40, 16, 40, 38, 5), -9, 10, side(RED), r=3); [s.twig([(x, 30, 4), (x, 47, 4)], 4.4, WARM) for x in (-20, 20)]
+    s.twig([(-23, -4, 10), (-13, 5, 10), (-13, -16, 10.5), (-14, -36, 10)], 3.7, DARK); s.twig([(4, -1, 10), (10, 6, 10), (20, 4, 10), (22, -7, 10), (12, -22, 10), (4, -34, 10), (14, -35, 10.4), (26, -34, 10)], 3.7, DARK)
+
+
+def video(s):                                                # a film camera of moss with two slices as reels and a yellow leaf as its horn
+    s.slab(bx(-46, -38, 20, 8, 7), -15, 14, MOSS2, r=5); s.slab(np.array([(17, -18), (48, -34), (48, 6), (17, -10)]), -9, 10, side(YELLOW), r=2.5); [s.slice_((x, 24, -5), (0, 0, 1), 17.5, 12, face=SUN if x < 0 else WOOD) for x in (-28, 6)]; [s.ball((x, 24, 8.5), 4, BERRY) for x in (-28, 6)]; s.slab(bx(-36, -28, -14, -12, 3), 12, 17, BIRCH, r=1.5)
+
+
+def browser(s):                                              # a sloe as the globe, its land of moss, held by a bent twig
+    s.ball((0, 6, 0), 33, smooth("#3F6FB4", "#345C9E", .45)); d = lambda a, b: A3((math.sin(a) * math.cos(b), math.sin(b), math.cos(a) * math.cos(b)))
+    for a, b, r in ((-.85, .45, 14), (-.45, .15, 11), (-.55, -.45, 10), (.35, .75, 11), (.55, .15, 15), (.75, -.40, 11), (.05, -.75, 8)): s.ball(A3((0, 6, 0)) + d(a, b) * (35.2 - r * .5), (r, r * .62), FINE, axis=d(a, b))
+    s.at(rot(z=-20), (0, 6, 0)); s.twig([(-3, 40, 0), (18, 36, 0), (37, 18, 0), (40, -4, 0), (30, -28, 0), (10, -40, 0), (0, -41, 0)], (3, 3.4, 3.8, 4, 4, 3.8, 3.2), WARM); s.at(); s.twig([(14, -32, 0), (6, -40, 0), (2, -47, 0)], (4, 4.4, 5), WARM); s.slice_((2, -52, 0), (0, 1, 0), 21, 6)
+
+
+def files(s):                                                # a box of bark with a green, a yellow and a white sheet standing in it
+    for z, x, y, m in ((-14, -9, 41, up(YELLOW)), (-5, 3, 33, BIRCH), (4, -4, 24, up(GREEN))): s.slab(np.vstack([[(x - 34, -34), (x + 34, -34), (x + 34, y - 7), (x + 10, y - 7), (x + 5, y), (x - 30, y), (x - 34, y - 5)]]), z - 2, z + 2, m, r=1.5)
+    [s.slab(bx(x - 4, -42, x + 4, 6, 2), -20, 14, BARK, r=2) for x in (-41, 41)]; s.slab(bx(-46, -42, 46, 2, 5), 10, 20, BARK, r=4, step=.55); s.slab(bx(-17, -26, 17, -9, 3), 18, 22.5, BIRCH, r=1.5); s.ball((0, -33, 20), 3.8, BERRY)
+
+
+def store(s):                                                # a stall with an awning of green and yellow leaves
+    [s.twig([(x, -40, z), (x, 24, z)], 3.6, WHITE_TWIG) for x in (-36, 36) for z in (-14, 14)]; s.slab(bx(-43, -44, 43, -12, 4), -16, 16, BARK, r=3, step=.55); s.slab(bx(-47, -14, 47, -7, 3), -19, 20, WOOD2, r=2); [s.ball((x, 0, 10), 7.6, m) for x, m in ((-24, BERRY), (-9, BERRY), (8, SLOE), (23, SLOE))]
+    s.twig([(-46, 41, -4), (46, 41, -4)], 4, WARM)
+    for i in range(5): s.at(rot(x=-52) @ rot(z=180), (-37 + 18.5 * i, 43, -3 + (i % 2) * 1.5)); s.leaf(45, 12.6, (GREEN, YELLOW)[i % 2], fold=-.10, curl=-.45, shape="broad")
+    s.at()
+
+
+def notes(s):                                                # a jay's feather writes on a sheet of birch bark
+    s.at(flat_ @ rot(z=5) @ rot(x=-8)); s.slab(bx(-36, -44, 28, 38, 4), -6, -1, BIRCH, r=2); [s.twig([(-26, y, 1), (w, y + 1, 1)], 2, DARK) for y, w in ((22, 6), (8, -2), (-6, -10))]; s.at(flat_ @ rot(z=-33), (-14, -29, 9)); s.leaf(88, 13.5, feather("#5C97D6", "#20305E"), fold=.16, curl=-.12, shape="long", sway=2.5); s.twig([(0, -12, 0), (0, 4, .6), (0, 24, 1)], (1.2, 2, 1.7), plain("#E9D3A6", .2)); s.at()
+
+
+def calculator(s):                                           # a counting frame of twigs, berries and sloes on it
+    for y, L in ((22, ((-25, 0), (-9, 0), (24, 1))), (0, ((-25, 0), (8, 1), (24, 1))), (-22, ((-25, 0), (-9, 0), (7, 0)))): s.twig([(-40, y, 0), (40, y, 0)], 2.6, plain("#EBCB94")); [s.ball((x, y, 0), (8.6, 10), (BERRY, SLOE)[c]) for x, c in L]
+    for y in (-40, 40): s.twig([(-48, y, 0), (0, y + 1, 0), (48, y, 0)], (5.8, 5.2, 5.8), WHITE_TWIG)
+    for x in (-39, 39): s.twig([(x, -46, 3), (x, 46, 3)], 5.6, WHITE_TWIG)
+
+
+def games(s):                                                # a gamepad of moss with a cross of birch and four berries
+    s.at(rot(x=-8)); s.slab(soften([(-30, 24), (0, 21), (30, 24), (44, 12), (50, -14), (46, -31), (35, -32), (22, -14), (0, -12), (-22, -14), (-35, -32), (-46, -31), (-50, -14), (-44, 12)], 220), -12, 12, MOSS2, r=9); s.slab(np.array([(-31, 16), (-22, 16), (-22, 9), (-15, 9), (-15, 0), (-22, 0), (-22, -7), (-31, -7), (-31, 0), (-38, 0), (-38, 9), (-31, 9)]), 9, 18, BIRCH, r=1.8, step=.4)
+    [s.ball((26 + x, 5 + y, 14), 5.9, BERRY) for x, y in ((0, 10.5), (0, -10.5), (-10.5, 0), (10.5, 0))]; s.at()
+
+
+def health(s):                                               # a heart from a red leaf with a birch twig as the pulse
+    t = np.linspace(0, 2 * math.pi, 120, endpoint=False); s.slab(np.c_[47 * np.sin(t) ** 3, 2.9 * (13 * np.cos(t) - 5 * np.cos(2 * t) - 2 * np.cos(3 * t) - np.cos(4 * t)) + 4], -9, 8, down(RED), r=8, bulge=5); L = A3([(-44, -2), (-20, -2), (-10, 18), (2, -22), (12, 5), (18, -2), (44, -2)]); [s.twig([(*a, 15), (*b, 15)], 3.7, WHITE_TWIG, ends=False) for a, b in zip(L, L[1:])]; [s.ball((*q, 15), 3.9, plain("#FFEDCB")) for q in L]
+
+
+def contacts(s):                                             # a book in a green leaf, a figure of birch on it
+    s.slab(bx(-32, -42, 34, 42, 4), -10, 6, PAPER, r=1); s.slab(bx(-36, -45, 36, 45, 5), 5, 11, up(GREEN), r=2.5, side=plain("#5E8A32")); s.slab(bx(-41, -45, -28, 45, 4), -12, 12.5, BARK, r=3, step=.5); [s.slab(bx(32, y, 42, y + 15, 3), -4, 1, side(m), r=1.5) for y, m in ((18, RED), (-3, YELLOW), (-24, RED))]
+    s.ball((6, 13, 13), (12, 12), plain("#FFEDCB")); s.slab(np.vstack([ov(6, -26, 22, 22, 0, 180, 40)]), 9, 17, BIRCH, r=4)
+
+
+def wallet(s):                                               # a folded piece of birch bark, a green leaf looks out of it, a yellow leaf closes it
+    s.slab(bx(-38, -10, 36, 38, 5), -7, -2, side(GREEN), r=2); s.slab(bx(-46, -34, 44, 25, 8), -12, 0, BARK, r=4); s.slab(bx(-47, -35, 45, 19, 8), -2, 12, BIRCH, r=5); s.slab(bx(10, -18, 50, 5, 10), 9, 17, side(YELLOW), r=3); s.ball((21, -6.5, 17), 5.6, BERRY)
+
+
+def bank(s):                                                 # a gable of moss on four pieces of birch
+    s.slab(bx(-48, -46, 48, -36, 3), -22, 22, WOOD2, r=2); s.slab(bx(-42, -37, 42, -29, 3), -18, 18, WOOD2, r=2); [s.twig([(x, -30, z), (x, 14, z)], 6.4, WHITE_TWIG, n=50) for z in (-9, 10) for x in (-32, -11, 11, 32)]; s.slab(bx(-45, 12, 45, 20, 3), -19, 19, BARK, r=2); s.slab(np.array([(-50, 19), (50, 19), (0, 48)]), -18, 18, MOSS2, r=5, step=.5); s.slice_((0, 29, 17), (0, 0, 1), 7.5, 4, face=SUN)
+
+
+def shopping(s):                                             # a basket from a large acorn cap with a twig handle, full of berries
+    s.twig([(-33, -2, 0), (-29, 28, 0), (-14, 45, 0), (14, 45, 0), (29, 28, 0), (33, -2, 0)], (4, 3.8, 3.8, 3.8, 3.8, 4), WARM); s.cap((0, -4, 0), (0, -1, 0), 39, stem=0, deep=1.0); s.turned((0, -6, 0), (0, 1, 0), [(0, 32), (1, 30), (3, 0)], plain("#6B4026"))
+    for x, z, y in ((-20, 6, 2), (0, 15, 2), (20, 6, 2), (-12, -13, 4), (12, -13, 4), (0, 0, 11), (-24, -8, 2), (24, -8, 2)): s.ball((x, y, z), 10.6, BERRY)
+
+
+def food(s):                                                 # a bowl of birch bark with leaves and berries, a spoon of wood
+    s.twig([(16, -4, -8), (30, 26, -10), (39, 48, -12)], (3.2, 3, 5), plain("#E6B877")); s.turned((0, -40, 0), (0, 1, 0), [(0, 0), (.4, 19), (4, 20), (14, 33), (30, 43), (35, 44.5), (36, 42.5), (33, 41)], birch("#FFDFA6", many=.9), n=240, m=150); s.turned((0, -9, 0), (0, 1, 0), [(0, 40), (2, 36), (4, 0)], FINE)
+    for x, z, t, L, m in ((-12, -4, 38, 40, GREEN), (-2, -9, 4, 44, GREEN), (-18, 4, 68, 36, YELLOW), (13, -8, -32, 36, GREEN)): s.at(rot(z=t) @ rot(x=-14), (x, -8, z)); s.leaf(L, 12.5, m, fold=.2, curl=.35, shape="oval")
+    s.at(); [s.ball((x, -2, z), 8, BERRY) for x, z in ((-13, 19), (4, 23), (21, 13))]
+
+
+def travel(s):                                               # a trunk of bark with two yellow leaves as straps
+    s.twig([(-15, 26, 0), (-13, 41, 0), (13, 41, 0), (15, 26, 0)], 4, WHITE_TWIG); s.slab(bx(-47, -38, 47, 28, 9), -17, 16, BARK, r=5, step=.5); [s.slab(bx(x - 7.5, -39.5, x + 7.5, 29.5, 2), -19, 18.5, up(YELLOW), r=2) for x in (-25, 25)]; [s.ball((x, 4, 19), 5.4, BERRY) for x in (-25, 25)]
+
+
+def car(s):                                                  # a car of moss on four slices of a branch
+    for z in (-17, 12): [s.slice_((x, -24, z), (0, 0, 1), 13.5, 9) for x in (-26, 27)]
+    s.slab(soften([(-48, -22), (-48, -4), (-38, 3), (-27, 4), (-15, 25), (18, 25), (30, 4), (44, 0), (48, -8), (47, -22)], 220), -16, 13, MOSS2, r=6); [s.slab(np.array(q), 11, 16, birch("#93C6F0", many=.4), r=1.6, step=.4) for q in ([(-19, 5), (-1, 5), (-1, 19), (-11, 19)], [(4, 5), (23, 5), (14, 19), (4, 19)])]; s.ball((-46, -9, 10), 4.4, smooth("#FFCB45", None, .6)); [s.ball((x, -24, 22), 4, BERRY) for x in (-26, 27)]
+
+
+def train(s):                                                # an engine with a birch log as its boiler
+    s.slab(bx(-44, -28, 46, -18, 3), -14, 14, BARK, r=2.5); s.twig([(-44, -4, 0), (10, -4, 0)], 16, WHITE_TWIG, n=90); s.turned((-44.4, -4, 0), (-1, 0, 0), [(0, 15), (1, 13), (1.6, 0)], WOOD2); s.slab(bx(10, -20, 40, 26, 3), -16, 16, up(RED), r=3); s.slab(bx(16, 4, 34, 19, 3), 14, 18, birch("#93C6F0", many=.4), r=1.2); s.slab(bx(4, 25, 47, 33, 4), -20, 20, MOSS2, r=3.5); s.twig([(-31, 8, 0), (-31, 22, 0)], 5, BARK); s.cap((-31, 33, 0), (0, -1, 0), 13, stem=0); s.ball((-10, 13, 0), 6.5, smooth("#FFCB45", None, .6))
+    [s.slice_((x, y, 11), (0, 0, 1), r, 8) for x, y, r in ((-34, -34, 10.5), (-12, -34, 10.5), (24, -31, 14.5))]; [s.ball((x, y, 19.5), 3.4, BERRY) for x, y in ((-34, -34), (-12, -34), (24, -31))]
+
+
+def fitness(s):                                              # a twig with sloes and acorn caps as a dumbbell
+    s.at(flat_ @ rot(z=32) @ rot(y=14)); s.twig([(-50, 0, 0), (50, 0, 0)], 4.6, WHITE_TWIG)
+    for x in (-1, 1): s.turned((x * 18, 0, 0), (x, 0, 0), [(0, 0), (.3, 13), (2, 19.5), (8, 20.5), (13, 19.5), (14.7, 13), (15, 0)], smooth("#5486D0", "#6C9ADC", .45)); s.turned((x * 32, 0, 0), (x, 0, 0), [(0, 0), (.3, 10), (2, 14.5), (6, 15.4), (10, 14), (11.7, 8), (12, 0)], BERRY)
+    s.at()
+
+
+def news(s):                                                 # sheets of birch bark, twigs as lines, a red leaf as the picture
+    s.at(rot(z=-5)); s.slab(bx(-34, -44, 36, 45, 3), -10, -5, BIRCH, r=1.5); s.at(); s.slab(bx(-38, -45, 34, 42, 3), -4, 3, BIRCH, r=2); s.twig([(-30, 30, 5), (26, 31, 5)], 5.2, DARK); s.slab(bx(-31, -14, -3, 18, 4), 2, 7, up(RED), r=2)
+    [s.twig([(x, y, 4.6), (26, y + .6, 4.6)], 2.4, DARK) for x, y in ((4, 14), (4, 2), (4, -10), (-30, -24), (-30, -35))]
+
+
+def books(s):                                                # three books bound in a red leaf, birch bark and a green leaf
+    def book(w, h, m): s.slab(bx(-w, 1.5, w - 1.5, h - 2, 1), -17, 13, PAPER, r=.6); [s.slab(bx(-w - 1.5, 0, w, h, 2.5), z, z + 4.5, m, r=1.6) for z in (-20, 12)]; s.slab(bx(-w - 1.5, 0, -w + 3, h, 2), -20, 16.5, m, r=1.5)
+    s.slab(bx(-49, -47, 49, -39, 3), -22, 22, WOOD2, r=2); s.at(None, (-31, -39, 0)); book(12, 78, up(RED)); s.at(None, (-8, -39, 0)); book(9, 64, birch(many=1.)); s.at(rot(z=7), (23.5, -36.9, 0)); book(12.5, 76, up(GREEN)); s.at()
+
+
+def recorder(s):                                             # a cone as the microphone in a fork of birch, on a foot of moss
+    s.turned((0, -48, 0), (0, 1, 0), [(0, 0), (.2, 24), (4, 28), (9, 22), (12, 0)], FINE, n=220); s.twig([(0, -40, 0), (0, -26, 0)], 5, WHITE_TWIG); s.twig([(-27, 9, 0), (-25, -8, 0), (-13, -23, 0), (13, -23, 0), (25, -8, 0), (27, 9, 0)], 4.3, WHITE_TWIG)
+    s.turned((0, -17, 0), (0, 1, 0), [(0, 0), (2, 10), (9, 17.5), (25, 20.5), (42, 19), (56, 11), (63, 0)], scales("#D89A52", "#4E2C18", 10, 7), n=220, m=140); s.turned((0, -1, 0), (0, 1, 0), [(0, 19), (2, 23), (7, 23.4), (9, 20)], RED_W)
+
+
+def podcasts(s):                                             # a bent piece of birch, two walnut halves with moss inside as the ear cups
+    s.twig([(-33, -10, 0), (-33, 16, 0), (-20, 37, 0), (0, 44, 0), (20, 37, 0), (33, 16, 0), (33, -10, 0)], (5.6, 6, 6.4, 6.6, 6.4, 6, 5.6), WHITE_TWIG, n=60)
+    for x in (-1, 1): s.turned((x * 30, -20, 0), (x, 0, 0), [(0, 21), (4, 22), (11, 18), (17, 9), (18.5, 0)], NUT, n=200, flat=.85); s.turned((x * 31, -20, 0), (-x, 0, 0), [(0, 20), (4, 21), (9, 17), (11, 0)], BERRY, flat=.85)
+
+
+def radio(s):                                                # a set of birch bark, a slice of a branch as the loudspeaker
+    s.twig([(24, 24, -6), (35, 48, -6)], 2.4, WARM); [s.twig([(x, -34, 0), (x * 1.06, -43, 0)], 5, WARM) for x in (-30, 30)]; s.slab(bx(-47, -36, 47, 28, 9), -15, 13, BIRCH, r=5); s.slab(bx(-48, 20, 48, 30, 5), -16, 15, MOSS2, r=4); s.slice_((-19, -8, 11), (0, 0, 1), 21, 6); s.turned((-19, -8, 16), (0, 0, 1), [(0, 9), (3, 8), (4.5, 0)], SLOE); s.slab(bx(9, 0, 40, 13, 3), 11, 16, side(YELLOW), r=1.5); s.twig([(27, -1, 17), (27, 14, 17)], 1.7, plain("#A32119")); [s.ball((x, -19, 14), 6.6, BERRY) for x in (15, 34)]
+
+
+def tv(s):                                                   # a set of bark with a blue screen, two twigs on top
+    [s.twig([(0, 26, -4), (x * 20, 47, -4)], 2.5, WHITE_TWIG) for x in (-1, 1)]; [s.twig([(x * 28, -34, 0), (x * 34, -47, 2)], 4.6, WHITE_TWIG) for x in (-1, 1)]; s.slab(bx(-47, -38, 47, 29, 9), -15, 13, BARK, r=5, step=.5); s.slab(bx(-39, -30, 23, 21, 10), 10, 16, plain("#EBCB94"), r=2); s.slab(bx(-35, -26, 19, 17, 9), 13, 18, smooth("#5B92CF", "#3E6FAE", .5), r=4, bulge=3); [s.ball((34, y, 14), 5.8, m) for y, m in ((14, BERRY), (-2, SUNB))]; [s.twig([(28, y, 14.5), (40, y, 14.5)], 1.5, plain("#EBCB94")) for y in (-17, -24)]
+
+
+def translate(s):                                            # two leaves, on them A and 文 laid from twigs
+    s.slab(bx(-6, -2, 47, 47, 12), -13, -7, up(YELLOW), r=2.5); s.slab(bx(-47, -47, 9, 11, 12), 0, 7, up(GREEN), r=2.5); k = lambda *P: s.twig([(*p, -4.6) for p in P], 2.1, DARK); k((12, 32), (42, 32)); k((27, 42), (27, 34)); k((35, 30), (27, 17), (15, 8)); k((19, 30), (27, 17), (41, 6))
+    w = lambda *P: s.twig([(*p, 10.5) for p in P], 4, WHITE_TWIG); w((-35, -39), (-19, 2)); w((-19, 2), (-3, -39)); w((-29, -23), (-9, -23))
+
+
+def school(s):                                               # a mortarboard: a red leaf on an acorn cap, a yellow leaf as its tassel
+    s.cap((0, -26, 0), (0, 1, 0), 28, stem=0, deep=1.15); s.at(rot(x=-72) @ rot(z=45), (0, 9, 0)); s.slab(bx(-35, -35, 35, 35, 3), -3, 3.5, up(RED), r=2, side=plain("#8E241B")); s.at(); s.ball((0, 14, 0), 4.6, SUNB); s.twig([(0, 14, 2), (24, 12, 14), (39, 5, 20), (41, -10, 21)], 1.7, plain("#E9B23A")); s.at(rot(z=180), (41, -8, 21)); s.leaf(27, 6.4, YELLOW, fold=.2, shape="oval"); s.at()
+
+
+def drawing(s):                                              # a slice of wood as the palette, berries as paint, a jay's feather as the brush
+    s.at(rot(z=-6)); s.slab(soften([(-46, 2), (-36, 28), (-6, 38), (26, 32), (45, 10), (42, -14), (26, -20), (16, -31), (-8, -38), (-36, -26)], 220), -5, 5, WOOD, r=2.5, side=BARK, holes=[ov(27, -5, 7, 6)]); [s.ball((x, y, 7), (9.4, 7), m, axis=(0, 0, 1)) for x, y, m in ((-29, 6, BERRY), (-13, 22, SUNB), (10, 21, FINE), (-20, -17, SLOE))]
+    s.at(flat_ @ rot(z=-40), (-4, -20, 24)); s.leaf(74, 9.5, feather("#FFF3DC", "#5C7FB8"), fold=.18, curl=-.08, shape="long"); s.twig([(0, -18, 0), (0, 0, .6), (0, 20, 1)], (1.6, 2.6, 2), WARM); s.at()
+
+
+def recipes(s):                                              # a pot of birch bark, its lid an acorn cap, twig handles
+    [s.twig([(x * 30, 2, 0), (x * 46, 0, 0), (x * 46, -14, 0), (x * 31, -17, 0)], 3.8, WARM) for x in (-1, 1)]; s.turned((0, -44, 0), (0, 1, 0), [(0, 0), (.3, 30), (4, 35), (26, 36), (50, 36), (52, 34)], birch(many=1.1), n=240, m=120); s.turned((0, 5, 0), (0, 1, 0), [(0, 35), (2, 39), (5, 39), (6, 36)], FINE, n=220); s.cap((0, 10, 0), (0, 1, 0), 36, stem=0, deep=.66); s.ball((0, 38, 0), 7.5, BERRY)
+
+
+def tickets(s):                                              # a yellow leaf cut as a ticket, a red leaf star on it
+    s.at(rot(z=24)); O = np.vstack([[(-48, 24), (-48, 9)], ov(-48, 0, 8, 8, 90, -90, 16), [(-48, -9), (-48, -24), (48, -24), (48, -9)], ov(48, 0, 8, 8, 270, 90, 16), [(48, 9), (48, 24)]]); s.slab(O, -5, 6, side(YELLOW), r=2.5, holes=[ov(25, y, 2.6) for y in (-16, -5, 6, 17)], step=.45); s.slab(star(-12, 0, 17), 5, 10, up(RED), r=2, step=.4); s.at()
+
+
+def flashlight(s):                                           # a piece of birch with an acorn cap in front, yellow leaves as its light
+    M = flat_ @ rot(z=42) @ rot(x=16); s.at(M); s.twig([(0, -48, 0), (0, 2, 0)], 11.5, WHITE_TWIG, n=70); s.turned((0, -4, 0), (0, 1, 0), [(0, 11), (3, 14), (7, 14), (9, 12)], FINE); s.cap((0, 17, 0), (0, -1, 0), 22, stem=0, deep=.95, inside_=plain("#D8942A")); s.disc((0, 15.5, 0), (0, 1, 0), 18, SUN); s.ball((0, -18, 11), 4.6, BERRY)
+    for a in (-36, 0, 36): s.at(M @ rot(z=-a), M @ A3((math.sin(math.radians(a)) * 26, 5 + 21 * math.cos(math.radians(a)), 0))); s.leaf(24, 7, YELLOW, fold=.15)
+    s.at()
+
+
+def compass(s):                                              # a dish of bark with birch inside, a red and a blue needle
+    s.twig([(-6, 40, -2), (-7, 48, -2), (0, 53, -2), (7, 48, -2), (6, 40, -2)], 2.8, WARM); s.turned((0, 0, -10), (0, 0, 1), [(0, 0), (.4, 33), (3, 39), (13, 41), (18, 40), (20, 36.5)], MOSS2, n=260); s.turned((0, 0, 8), (0, 0, 1), [(0, 33), (1, 36), (4, 36.5), (5, 33)], BARK, n=200); s.disc((0, 0, 10), (0, 0, 1), 33.5, BIRCH)
+    s.at(rot(z=-32), (0, 0, 14)); [s.slab(np.array([(-8.5, 0), (8.5, 0), (0, y)]), -2, 3, m, r=2, step=.35) for y, m in ((29, RED_W), (-29, SLOE))]; s.ball((0, 0, 3), 4.6, SUNB); s.at()
+
+
+def scanner(s):                                              # twigs of different width on birch bark, a red one across
+    s.slab(bx(-42, -36, 42, 36, 5), -8, 4, BIRCH, r=2.5); [s.twig([(x, -27, 6), (x + .6, 27, 6)], r, DARK) for x, r in ((-31, 4.2), (-20, 2), (-9, 5), (4, 2), (15, 4.2), (24, 2), (32, 2.8))]; s.twig([(-50, 0, 13), (0, 1, 14), (50, 0, 13)], 4.4, twigskin("#DD3A26", "#8E1D15"))
+
+
+def passwords(s):                                            # a key of birch, its bow a ring of red berries
+    s.at(flat_ @ rot(z=-45)); s.twig([(-10, 0, 0), (50, 0, 0)], 5.4, WHITE_TWIG); [s.twig([(x, -2, 0), (x, -h, 0)], 4.6, WHITE_TWIG) for x, h in ((44, 21), (29, 17))]; s.turned((-28, 0, 0), (0, 0, 1), [(4 * math.sin(a), 18 + 4 * math.cos(a)) for a in np.linspace(0, 2 * math.pi, 13)], WARM, n=120)
+    for i in range(9): a = 2 * math.pi * i / 9 + .3; s.ball((-28 + 18 * math.cos(a), 18 * math.sin(a), 2), 7.6, BERRY)
+    s.at()
+
+
+def security(s):                                             # a chestnut as the lock, a bent piece of birch as its shackle
+    s.twig([(-21, -4, 0), (-21, 24, 0), (-13, 40, 0), (0, 45, 0), (13, 40, 0), (21, 24, 0), (21, -4, 0)], 6.2, WHITE_TWIG, n=60); s.at(rot(y=-10)); s.turned((0, -46, 0), (0, 1, 0), [(0, 0), (1, 18), (8, 32), (24, 39), (40, 36), (52, 22), (57, 0)], CHESTNUT, flat=.62, n=180); s.at(rot(y=4), (2, -18, 26)); s.slab(ov(0, 0, 15, 16), -8, 2.5, plain("#EBC890"), r=2.5); s.slab(np.vstack([ov(0, 4, 5, 5, -50, 230, 24), [(-5.4, -10), (5.4, -10)]]), 1, 4, plain("#2B1711"), r=1, step=.3); s.at()
+
+
+def assistant(s):                                            # a lamp: an acorn cap as the dish, a yellow leaf as the flame
+    s.twig([(34, -18, 0), (46, -13, 0), (47, -25, 0), (35, -29, 0)], 3.6, WARM); s.cap((0, -14, 0), (0, -1, 0), 37, stem=0, deep=.82); s.turned((0, -17, 0), (0, 1, 0), [(0, 31), (1.5, 27), (3, 0)], smooth("#D98A22", None, .5)); s.at(flat_, (-1, -17, 0)); s.leaf(66, 21, YELLOW, fold=.16, curl=.08, shape="flame", sway=2.5); s.at(flat_, (0, -17, 8)); s.leaf(37, 11.5, RED, fold=.14, shape="flame", sway=1.5); s.at()
+
+
+def search(s):                                               # a bent brown twig, a drop of dew as the glass, a handle of birch
+    s.at(flat_ @ rot(z=38) @ rot(x=-6)); s.twig([(0, -14, 0), (0, -50, 0)], (6, 7), WHITE_TWIG); s.slab(ov(0, 14, 27, 27), -4, 2, smooth("#8FC8F0", "#BFE2FA", .8, .12), r=2, bulge=5); s.turned((0, 14, 0), (0, 0, 1), [(6 * math.sin(a), 28 + 6 * math.cos(a)) for a in np.linspace(0, 2 * math.pi, 13)], around(WARM), n=220); s.turned((0, -13, 0), (0, -1, 0), [(0, 7), (2, 9), (7, 9), (9, 7)], FINE); s.at()
+
+
+def downloads(s):                                            # a green leaf cut as an arrow, over a tray of birch
+    s.slab(np.array([(-11, 48), (11, 48), (11, 12), (28, 12), (0, -21), (-28, 12), (-11, 12)]), -7, 7, down(GREEN), r=3, bulge=2); s.slab(bx(-46, -46, 46, -32, 4), -16, 16, BIRCH, r=3); [s.slab(bx(x - 7, -46, x + 7, -8, 4), -16, 16, BIRCH, r=3) for x in (-39, 39)]
+
+
+def cloud(s):                                                # a cloud of birch bark, an arrow from a red leaf
+    s.slab(cloudline([(-28, -14, 19), (-8, 7, 24), (19, 3, 22), (33, -15, 17), (0, -16, 18)]), -11, 10, BIRCH, r=8, bulge=3); s.slab(np.array([(-7.5, -27), (7.5, -27), (7.5, -6), (19, -6), (0, 17), (-19, -6), (-7.5, -6)]), 9, 17, up(RED), r=2.4, step=.45)
+
+
+def people(s):                                               # two figures: a rose hip and a cushion of moss, heads of hazelnut, acorn caps as hats
+    for x, y, z, k, m in ((21, 5, -14, .92, FINE), (-17, -3, 8, 1.06, BERRY)): s.turned((x, y - 43 * k, z), (0, 1, 0), [(0, 0), (.4, 17 * k), (5, 21 * k), (24 * k, 19 * k), (42 * k, 10 * k), (47 * k, 0)], m, n=180); s.ball((x, y + 11 * k, z), (13.4 * k, 13 * k), smooth("#EBC088", "#DDA868", .3)); s.cap((x, y + 15 * k, z), (.05, 1, 0), 15.4 * k)
+
+
+def plants(s):                                               # a seedling with two leaves in an acorn cap
+    s.cap((0, -12, 0), (0, -1, 0), 31, stem=0, deep=1.05); s.turned((0, -15, 0), (0, 1, 0), [(0, 27), (3, 24), (7, 12), (8, 0)], FINE, n=200); s.twig([(0, -10, 0), (1, 6, 0), (0, 18, 0)], (3, 2.6, 2.2), plain("#8DB040"))
+    for t, L, w in ((52, 44, 15), (-34, 50, 16)): s.at(flat_ @ rot(z=t), (0, 15, 1)); s.leaf(L, w, GREEN, fold=.2, curl=.35, shape="oval")
+    s.at()
+
+
+def sleep(s):                                                # a moon of birch bark and a star cut from a yellow leaf
+    a = ov(0, 0, 42, 42, 48, 312, 60); b = ov(17, 0, 33.6, 33.6, 292, 68, 50); s.at(rot(z=-14)); s.slab(np.vstack([a, b]), -9, 9, BIRCH, r=3.5, bulge=3); s.at(); s.slab(star(29, 25, 20), -4, 6, up(YELLOW), r=2.5, bulge=2)
+
+
+def calm(s):                                                 # three round things in balance: moss, a chestnut, a birch pebble, a leaf on top
+    s.ball((0, -29, 0), (43, 17), MOSS2, n=240); s.ball((2, -2, 0), (31, 13), CHESTNUT, wob=.03); s.ball((-2, 18, 0), (20.5, 9.4), plain("#FFEDCB", .15)); s.at(flat_ @ rot(z=-30), (-1, 25, 0)); s.leaf(27, 9.5, GREEN, fold=.2, curl=.2, stem=0); s.at()
+
+
+def sports(s):                                               # a racket of bent birch, a sloe as the ball
+    s.at(flat_ @ rot(z=36)); [s.twig([(x, 14 - math.sqrt(max(0, 1 - (x / 25) ** 2)) * 31, 0), (x, 14 + math.sqrt(max(0, 1 - (x / 25) ** 2)) * 31, 0)], 1.25, plain("#EFD9A8"), ends=False) for x in (-17, -8.5, 0, 8.5, 17)]; [s.twig([(-math.sqrt(1 - (y / 31) ** 2) * 25, 14 + y, .8), (math.sqrt(1 - (y / 31) ** 2) * 25, 14 + y, .8)], 1.25, plain("#EFD9A8"), ends=False) for y in (-22, -13, -4, 5, 14, 23)]
+    t = np.linspace(0, 2 * math.pi, 25); s.twig(np.c_[26 * np.sin(t), 14 - 32 * np.cos(t), 0 * t], 4.4, WHITE_TWIG, ends=False, m=260); s.twig([(0, -17, 0), (0, -50, 0)], (5, 6), WARM); s.turned((0, -28, 0), (0, -1, 0), [(0, 6), (2, 8), (17, 8.4), (19, 6)], RED_W); s.at(); s.ball((32, -27, 14), 13, SLOE)
+
+
+def work(s):                                                 # a briefcase of birch bark, a green leaf as its flap
+    s.twig([(-14, 24, 0), (-13, 40, 0), (13, 40, 0), (14, 24, 0)], 4.4, BARK); s.slab(bx(-47, -38, 47, 28, 6), -13, 11, BIRCH, r=4); s.slab(np.vstack([[(-48, 29), (48, 29), (48, 2)], ov(0, 2, 48, 13, 0, -180, 40)]), 7, 14.5, down(GREEN), r=2.5); s.slab(bx(-8, -20, 8, -2, 4), 13, 18, BARK, r=2); s.ball((0, -11, 18), 4.8, BERRY)
+
+
+def gifts(s):                                                # a parcel of moss with a ribbon of birch bark and a bow of red leaves
+    s.slab(bx(-37, -45, 37, 20, 5), -30, 30, MOSS2, r=5); s.at(rot(x=-90), (0, 17, 0)); s.slab(bx(-37, -30, 37, 30, 5), -4, 3.4, MOSS2, r=5); s.slab(bx(-7.5, -31, 7.5, 31, 1), 0, 6, birch(many=.8), r=1); s.at(); s.slab(bx(-7.5, -46, 7.5, 21, 1), 24, 33, birch(many=.8), r=1); s.at(flat_, (0, 24, 4)); [(s.at(flat_ @ rot(z=x * 62), (0, 23, 6)), s.leaf(36, 12.5, RED, fold=.28, curl=.35, shape="oval")) for x in (-1, 1)]; s.at(); s.ball((0, 25, 9), 7, BERRY)
+
+
+def tasks(s):                                                # a big tick of moss on a slice of a branch
+    s.slice_((0, 0, -9), (0, 0, 1), 45, 17, face=cutwood("#FFE9C0", "#DDAE72")); s.slab(np.array([(-28, 1), (-19, 10), (-7, -3), (21, 27), (31, 18), (-7, -23)]), 6, 16, moss("#5E8F2E", "#24481A", "#9CC04A", .55), r=4, step=.45)
+
+
+def meetings(s):                                             # a slice of a branch as the table, four rose hips as seats
+    s.twig([(0, -36, 0), (0, 6, 0)], (9, 6), WHITE_TWIG); s.slice_((0, 8, 0), (0, 1, 0), 40, 9, wob=.02)
+    for x, z in ((-41, 4), (41, -2), (-14, 38), (22, 34)): s.turned((x, -44, z), (0, 1, 0), [(0, 0), (.4, 7), (7, 9), (15, 12.5), (21, 13), (25, 9), (26, 0)], BERRY)
 
 
 THINGS = {j: globals()[j] for j in icons.JOBS if j in globals() and getattr(globals()[j], "__module__", "") == __name__}
