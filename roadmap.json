@@ -459,6 +459,11 @@
    "state": "next",
    "items": [
     {
+     "t": "A new music card: big cover, progress and all three keys",
+     "s": "next",
+     "who": "app"
+    },
+    {
      "t": "One gallery for all wallpapers, with your own photo first",
      "s": "next",
      "who": "app"
