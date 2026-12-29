@@ -873,6 +873,14 @@ Every app is sewn of thick wool felt, stuffed, stitched round the edge and close
 Felt Garden	Garten aus Filz
 Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.	Gestopfte Blumen, Fliegenpilze und ein Igel als Nadelkissen, aus dickem Wollfilz genäht, bei Tag und bei Nacht.
 The hedgehog looks after the pins.	Der Igel passt auf die Nadeln auf.
+Modeling Clay	Knete
+Every app is kneaded of modeling clay: rolled strings, pressed balls, and here and there a fingerprint.	Jede App ist aus Knete geformt: gerollte Schnüre, gedrückte Kugeln und hier und da ein Fingerabdruck.
+Slow Parade	Langsame Parade
+Three clay snails walk along a hill, their shells rolled from colored strings; by night the first one's lantern burns.	Drei Schnecken aus Knete ziehen über einen Hügel, die Häuser aus bunten Schnüren gerollt; nachts brennt die Laterne der ersten.
+They will be there by spring.	Bis zum Frühling sind sie da.
+Shingle Bay	Schindelbucht
+A little town on a bay, with a lighthouse, sails and smoke from the chimneys.	Eine kleine Stadt an der Bucht, mit Leuchtturm, Segeln und Rauch aus den Schornsteinen.
+Everybody here knows when the bakery opens.	Hier weiß jeder, wann die Bäckerei aufmacht.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1752,6 +1760,14 @@ Every app is sewn of thick wool felt, stuffed, stitched round the edge and close
 Felt Garden	Jardin de feutrine
 Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.	Fleurs rembourrées, amanites et un hérisson pique-aiguilles, cousus en épaisse feutrine, de jour et de nuit.
 The hedgehog looks after the pins.	Le hérisson veille sur les épingles.
+Modeling Clay	Pâte à modeler
+Every app is kneaded of modeling clay: rolled strings, pressed balls, and here and there a fingerprint.	Chaque appli est en pâte à modeler : boudins roulés, boules aplaties et, çà et là, une empreinte de doigt.
+Slow Parade	Parade au ralenti
+Three clay snails walk along a hill, their shells rolled from colored strings; by night the first one's lantern burns.	Trois escargots en pâte à modeler avancent sur une colline, la coquille en boudins de couleur ; la nuit, la lanterne du premier brille.
+They will be there by spring.	Ils arriveront au printemps.
+Shingle Bay	Baie des Bardeaux
+A little town on a bay, with a lighthouse, sails and smoke from the chimneys.	Une petite ville au bord d’une baie, avec un phare, des voiles et la fumée des cheminées.
+Everybody here knows when the bakery opens.	Ici, tout le monde sait à quelle heure ouvre la boulangerie.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2638,6 +2654,14 @@ Every app is sewn of thick wool felt, stuffed, stitched round the edge and close
 Felt Garden	Jardín de fieltro
 Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.	Flores rellenas, setas y un erizo alfiletero, cosidos en fieltro grueso de lana, de día y de noche.
 The hedgehog looks after the pins.	El erizo cuida de los alfileres.
+Modeling Clay	Plastilina
+Every app is kneaded of modeling clay: rolled strings, pressed balls, and here and there a fingerprint.	Cada app está hecha de plastilina: tiras enrolladas, bolitas aplastadas y, aquí y allá, una huella.
+Slow Parade	Desfile sin prisa
+Three clay snails walk along a hill, their shells rolled from colored strings; by night the first one's lantern burns.	Tres caracoles de plastilina cruzan una colina, con la concha de tiras de colores; de noche brilla el farol del primero.
+They will be there by spring.	Llegarán para la primavera.
+Shingle Bay	Bahía de las Tejuelas
+A little town on a bay, with a lighthouse, sails and smoke from the chimneys.	Un pueblecito en la bahía, con un faro, velas y humo en las chimeneas.
+Everybody here knows when the bakery opens.	Aquí todos saben a qué hora abre la panadería.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3541,6 +3565,14 @@ Every app is sewn of thick wool felt, stuffed, stitched round the edge and close
 Felt Garden	フェルトの庭
 Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.	綿入りの花ときのこ、針山のハリネズミ。厚いウールフェルトで縫った庭の昼と夜。
 The hedgehog looks after the pins.	針の番はハリネズミにおまかせ。
+Modeling Clay	ねんど細工
+Every app is kneaded of modeling clay: rolled strings, pressed balls, and here and there a fingerprint.	どのアプリもねんど製。ひもに伸ばし、玉をつぶし、ところどころに指のあと。
+Slow Parade	ゆっくりパレード
+Three clay snails walk along a hill, their shells rolled from colored strings; by night the first one's lantern burns.	色ひもを巻いた殻のねんどのカタツムリが三びき、丘を行きます。夜は先頭のランタンがともります。
+They will be there by spring.	春までには着くでしょう。
+Shingle Bay	こけら屋根の入り江
+A little town on a bay, with a lighthouse, sails and smoke from the chimneys.	入り江の小さな町。灯台と帆船、煙突からのぼる煙。
+Everybody here knows when the bakery opens.	パン屋の開く時間は、町のみんなが知っています。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4444,3 +4476,11 @@ Every app is sewn of thick wool felt, stuffed, stitched round the edge and close
 Felt Garden	펠트 정원
 Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.	솜을 채운 꽃과 버섯, 바늘꽂이 고슴도치. 두툼한 양모 펠트로 꿰맨 정원의 낮과 밤.
 The hedgehog looks after the pins.	바늘은 고슴도치가 맡아 둘게요.
+Modeling Clay	찰흙 놀이
+Every app is kneaded of modeling clay: rolled strings, pressed balls, and here and there a fingerprint.	앱마다 찰흙으로 빚었어요. 길게 밀고, 동그랗게 눌러 붙이고, 군데군데 지문도 남았죠.
+Slow Parade	느림보 행진
+Three clay snails walk along a hill, their shells rolled from colored strings; by night the first one's lantern burns.	색색의 끈을 말아 만든 껍데기를 진 찰흙 달팽이 셋이 언덕을 지나요. 밤이면 맨 앞의 등불이 켜집니다.
+They will be there by spring.	봄까지는 도착할 거예요.
+Shingle Bay	너와 지붕 만
+A little town on a bay, with a lighthouse, sails and smoke from the chimneys.	만에 자리한 작은 마을. 등대와 돛단배, 굴뚝에서 피어오르는 연기.
+Everybody here knows when the bakery opens.	빵집 여는 시간은 온 동네가 다 알아요.

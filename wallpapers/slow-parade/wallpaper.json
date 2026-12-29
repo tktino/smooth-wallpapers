@@ -1,0 +1,45 @@
+{
+  "id": "slow-parade",
+  "name": "Slow Parade",
+  "kind": "scene",
+  "category": "made-by-hand",
+  "about": "Three clay snails walk along a hill, their shells rolled from colored strings; by night the first one's lantern burns.",
+  "added": "2026-12-28",
+  "tags": [
+    "clay",
+    "snails",
+    "lantern",
+    "moon",
+    "day and night"
+  ],
+  "lights": [
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp",
+      "frontTall": "front-tall-1.webp",
+      "frontWide": "front-wide-1.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp",
+      "frontTall": "front-tall-3.webp",
+      "frontWide": "front-wide-3.webp"
+    }
+  ],
+  "peak": {
+    "tall": [
+      0.5,
+      0.238
+    ],
+    "wide": [
+      0.5,
+      0.227
+    ]
+  },
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

@@ -341,6 +341,26 @@ def blanket(s, night, dock):
     q = soft((.78 - d) * 3.2); s.lay(y, q); s.lay("#6A4A20", q * np.clip(.5 + .5 * np.sin((v + s.e) * 3.6), 0, 1) * .32); s.lay("#FFFFFF", soft((.26 - d) * 3) * .35)
 
 
+def balls(s, night, dock):
+    """Little balls of clay, pressed on side by side along the rim, each with the dent of a finger."""
+    v = around(s, 24, 4.2); m = soft((8.2 - s.e) * 3); s.lay("#0A1420", soft((9.3 - s.e) * .8) * .22); s.lay("#6E3FA6" if not night else "#4A2C78", m); s.lay("#FFFFFF", m * np.clip((1.6 - s.e) / 1.6, 0, 1) * np.clip(s.up + s.left, 0, 1) * .22)
+    c = ("#DB3A30", "#F3C436", "#2C78CC") if not night else ("#B52F2C", "#D8A62C", "#2660A8"); w = s.e - 4.2
+    for k in range(3):
+        u = (v - 8 * k) % 24 - 4; r = np.hypot(u * (1, .94, 1.05)[k], w * (1.04, 1, .97)[k]) / 3.35; q = soft((1 - r) * 9) * (np.abs(u) < 4); dome = np.sqrt(np.clip(1 - r * r, 0, 1))
+        s.lay("#120818", soft((1.16 - r) * 6) * (np.abs(u) < 4.1) * .38); s.lay(np.clip(rgb(c[k])[None, None] * (.55 + .52 * dome[..., None]), 0, 1), q)
+        ring = np.hypot(u + .5, w - .3); s.lay("#120818", q * soft((1.7 - ring) * 1.6) * (.10 + .12 * (np.sin(ring * 9) > 0))); s.lay("#FFFFFF", q * soft((.55 - np.hypot(u + 1.35, w + 1.45)) * 2.2) * (.55 if not night else .32))
+
+
+def shingles(s, night, dock):
+    """Two rows of round wooden shingles, laid over each other as on a roof, from the rim inward."""
+    v = around(s, 24, 4.0); c = ("#B4472E", "#C9603A", "#9A3A2A", "#BE7044") if not night else ("#6E2E2C", "#80402F", "#5C2628", "#7A4C38")
+    s.lay("#0A1420", soft((10.2 - s.e) * .8) * .22)
+    for at, long, half in ((4.0, 5.0, 3), (-1.0, 6.0, 0)):
+        u = (v + half) % 6 - 3; k = (np.floor((v + half) / 6) % 4).astype(int); low = at + long - (u / 3) ** 2 * 1.7; q = soft((low - s.e) * 3) * (s.e > at - .5)
+        s.lay("#1A0A08", soft((low + 1.0 - s.e) * 1.6) * (s.e > at) * .34); tone = np.stack([rgb(x) for x in c])[(k + half) % 4]; deep = np.clip((s.e - at) / long, 0, 1)
+        s.lay(np.clip(tone * (.74 + .40 * deep[..., None]), 0, 1), q); s.lay("#1A0A08", q * (.10 + .10 * np.sin(u * 5.2 + k * 1.7)) * .8); s.lay("#1A0A08", q * soft((.30 - (3 - np.abs(u))) * 4) * .6); s.lay("#FFE3C0", q * soft((.45 - np.abs(low - .5 - s.e)) * 3) * (.42 if not night else .22))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -384,6 +404,8 @@ OF = {
     "spilled-sweets": ("poured-sweets", cane, 0, 25, 24, "Nunito", "Pebble", "Spilled Sweets", "Nobody saw anything. Least of all the bear.", ("#1D3345", "#FFF7F0", "#BE2238"), ("#FFEFE6", "#182938", "#FF9CA6")),
     "tin-fairground": ("tin-toys", lamps, 0, 25, 24, "Lora", "Soft", "Tin Fairground", "One more ride. The tent can wait.", ("#1B2C4A", "#FBF3E0", "#B9271F"), ("#FBEFD6", "#14243A", "#FFC45A")),
     "felt-garden": ("felt", blanket, 0, 25, 24, "Nunito", "Soft", "Felt Garden", "The hedgehog looks after the pins.", ("#23303F", "#F8EFDC", "#B92C26"), ("#F6EBD2", "#17304A", "#F2C04E")),
+    "slow-parade": ("modeling-clay", balls, 0, 25, 24, "Nunito", "Pebble", "Slow Parade", "They will be there by spring.", ("#1E2C48", "#FBF4E2", "#C22F28"), ("#F8EED8", "#14264A", "#F3C650")),
+    "shingle-bay": ("little-town", shingles, 0, 25, 24, "Lora", "Soft", "Shingle Bay", "Everybody here knows when the bakery opens.", ("#2A1E18", "#FBF1DC", "#A83A22"), ("#F8EACB", "#1A2238", "#F6BE5A")),
 }
 
 

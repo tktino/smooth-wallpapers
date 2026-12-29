@@ -3903,6 +3903,284 @@
    }
   },
   {
+   "id": "shingle-bay",
+   "name": "Shingle Bay",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A little town on a bay, with a lighthouse, sails and smoke from the chimneys.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "town",
+    "village",
+    "harbor",
+    "sea",
+    "lighthouse",
+    "boats",
+    "meadow",
+    "miniature",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#3670A4",
+    "#739C4F",
+    "#558040",
+    "#C3BD9A"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/shingle-bay/preview/thumb.webp",
+     "bytes": 12098,
+     "sha256": "e918b6e7156461a83490bb4f0a0129eb00d9f865b37a498db7bc4ec1dfc54b18",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/shingle-bay/preview/tall.webp",
+     "bytes": 79886,
+     "sha256": "e9340518eb069b41c89c2d6bf9d535f39cbeb3dee7bccfa824f92a84182ea1b1",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/shingle-bay/preview/wide.webp",
+     "bytes": 65198,
+     "sha256": "4e27583f4229493a094d909e897bafe0c585b2547af1084cae6686d12abc01cf",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/shingle-bay/tall-1.webp",
+      "bytes": 476318,
+      "sha256": "6014f7b97a3cbd5f535fa64fca786662da38870c2dbd11fd0a75e48723e715fa",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/shingle-bay/wide-1.webp",
+      "bytes": 531520,
+      "sha256": "746c4906349faa7ec23c991b16faee399e68fabdadac6a0710158dc6e2249372",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/shingle-bay/front-tall-1.webp",
+      "bytes": 156720,
+      "sha256": "7759caf25a10ca4c474fe97b9373e170cc15f0ef9d008bccd55b3fdc1e1187b5",
+      "w": 1082,
+      "h": 1257
+     },
+     "frontWide": {
+      "path": "wallpapers/shingle-bay/front-wide-1.webp",
+      "bytes": 145756,
+      "sha256": "c1b1dab7f4b9ee0dca6008cc81c426ce6e8557ab586db5a2d8e816ade0bf0747",
+      "w": 2200,
+      "h": 807
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/shingle-bay/tall-3.webp",
+      "bytes": 198158,
+      "sha256": "c1db5a3af79f87d309d80ea199886ed84f166757d8c412c4f53e1d08f63f082f",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/shingle-bay/wide-3.webp",
+      "bytes": 254218,
+      "sha256": "caa4873e5018b190ce6bc29e00ca698bbc894d3961fbe29375f8c57fb2674299",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/shingle-bay/front-tall-3.webp",
+      "bytes": 103412,
+      "sha256": "c06106da4078d2266ae43ac97b306eceee9e170bfd2f3e79493a60b2457a1654",
+      "w": 1082,
+      "h": 1257
+     },
+     "frontWide": {
+      "path": "wallpapers/shingle-bay/front-wide-3.webp",
+      "bytes": 97786,
+      "sha256": "a60eb0a03ef8ad885e2544816e0831085b4cddd0c0fa5382450365d177ecb218",
+      "w": 2200,
+      "h": 807
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/shingle-bay/depth-tall.webp",
+     "bytes": 2608,
+     "sha256": "b137960515ef7cde5124323ec10ed0cdf2c5c9a6ce84ca127666bd737fc13ffb",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/shingle-bay/depth-wide.webp",
+     "bytes": 4086,
+     "sha256": "ef776d5ea462e4380ec851490a43f5ade14cf977d93922672254a8867adf2bb8",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.267
+    ],
+    "wide": [
+     0.5,
+     0.307
+    ]
+   }
+  },
+  {
+   "id": "slow-parade",
+   "name": "Slow Parade",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Three clay snails walk along a hill, their shells rolled from colored strings; by night the first one's lantern burns.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "clay",
+    "snails",
+    "lantern",
+    "moon",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#3F763A",
+    "#31608F",
+    "#DABA96",
+    "#AD614F"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/slow-parade/preview/thumb.webp",
+     "bytes": 6060,
+     "sha256": "4ab61bdf5a4a0f548bc6c8accc9c095af125511d7205f3633874d7b6642c3ec3",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/slow-parade/preview/tall.webp",
+     "bytes": 23400,
+     "sha256": "f1cc4b9d2976fda42e9c1e13814f8356a2b4f536333973baa7dd4e268bfd31a1",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/slow-parade/preview/wide.webp",
+     "bytes": 21534,
+     "sha256": "f6ff6cae3b13ff1fd4501b393e6600eb81842c43b246bad4af357284e06cb094",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/slow-parade/tall-1.webp",
+      "bytes": 87300,
+      "sha256": "e9b322c2469fbd371397c23b4c15853f355a74255325b0661fef5c6ce4590bf6",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/slow-parade/wide-1.webp",
+      "bytes": 113002,
+      "sha256": "8cade7c017874e91539ff76f21dd82223961cf939b6fa3dbc2c08c67a5763ca2",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/slow-parade/front-tall-1.webp",
+      "bytes": 82152,
+      "sha256": "44499c1ecf9f83701ef6f2fc99aea36cf9953b22718040a1220ca0b503114845",
+      "w": 1082,
+      "h": 1143
+     },
+     "frontWide": {
+      "path": "wallpapers/slow-parade/front-wide-1.webp",
+      "bytes": 89336,
+      "sha256": "495dc1b6872321b1e913e19a49393a2b60b0e653ca5a51d5157d7cf2faea7f15",
+      "w": 2200,
+      "h": 668
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/slow-parade/tall-3.webp",
+      "bytes": 58330,
+      "sha256": "5b14058cd2860f5f6e093275f8511604a3e6d93fa5ee2ddc84dd37cfa5d203ca",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/slow-parade/wide-3.webp",
+      "bytes": 71628,
+      "sha256": "be6f02eba124c6fa73052b69a9a9a0739c246e63fa8d6b1eaff691f431ac0ebd",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/slow-parade/front-tall-3.webp",
+      "bytes": 67220,
+      "sha256": "17ba937a2ea61dfa67ec0d40bf278839a6de4a96490fa108fdf07394789271b3",
+      "w": 1082,
+      "h": 1143
+     },
+     "frontWide": {
+      "path": "wallpapers/slow-parade/front-wide-3.webp",
+      "bytes": 73132,
+      "sha256": "9ce4c6f7948a366daac94d5b4ffd186b0a67b6e8f5c5f16400d343537ebfb07e",
+      "w": 2200,
+      "h": 668
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/slow-parade/depth-tall.webp",
+     "bytes": 1262,
+     "sha256": "73488570f85ec28b7abe941263ebfd60078aeaadea778d7372bddfce23c17fdb",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/slow-parade/depth-wide.webp",
+     "bytes": 1990,
+     "sha256": "6cb5c9004f27cf016cf29e816dd9c4a59ca2ba4ae2a852355cf901e9095a8303",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.238
+    ],
+    "wide": [
+     0.5,
+     0.227
+    ]
+   }
+  },
+  {
    "id": "spilled-sweets",
    "name": "Spilled Sweets",
    "kind": "scene",
