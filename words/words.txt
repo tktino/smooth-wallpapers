@@ -853,6 +853,11 @@ Every app is a small machine of brass and steel, and most of them would really r
 Behind the Dial	Hinter dem Zifferblatt
 The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow.	Das Werk einer großen alten Uhr: Messingräder, eine Unruh und blaue Schrauben, halb im Schatten.
 It has never been late. You have.	Sie ging nie nach. Du schon.
+Inlaid Wood	Holzintarsien
+Every app is a small wooden thing, sawn, fitted and polished from many kinds of wood.	Jede App ist ein kleines Ding aus vielen Hölzern, gesägt, eingepasst und poliert.
+Inlaid Sky	Himmel aus Holz
+Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.	Tags die Sonne, nachts der Mond über stillen Hügeln, gelegt aus Ahorn, Eiche, Olive und Maser.
+Somebody cut out the sun with a very small saw.	Jemand hat die Sonne mit einer sehr kleinen Säge ausgeschnitten.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1712,6 +1717,11 @@ Every app is a small machine of brass and steel, and most of them would really r
 Behind the Dial	Derrière le cadran
 The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow.	Le mouvement d’une grande horloge ancienne : roues de laiton, balancier et vis bleues, à demi dans l’ombre.
 It has never been late. You have.	Elle n’a jamais été en retard. Vous, si.
+Inlaid Wood	Marqueterie de bois
+Every app is a small wooden thing, sawn, fitted and polished from many kinds of wood.	Chaque appli est un petit objet de bois variés, scié, ajusté et poli.
+Inlaid Sky	Ciel en marqueterie
+Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.	Le soleil le jour, la lune la nuit, sur des collines calmes en érable, chêne, olivier et loupe.
+Somebody cut out the sun with a very small saw.	Quelqu’un a découpé le soleil avec une toute petite scie.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2578,6 +2588,11 @@ Every app is a small machine of brass and steel, and most of them would really r
 Behind the Dial	Detrás de la esfera
 The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow.	La maquinaria de un gran reloj antiguo: ruedas de latón, un volante y tornillos azules, medio en sombra.
 It has never been late. You have.	Nunca ha llegado tarde. Tú sí.
+Inlaid Wood	Madera taraceada
+Every app is a small wooden thing, sawn, fitted and polished from many kinds of wood.	Cada app es un pequeño objeto de muchas maderas, serrado, encajado y pulido.
+Inlaid Sky	Cielo de taracea
+Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.	Sol de día y luna de noche sobre colinas tranquilas, en arce, roble, olivo y raíz.
+Somebody cut out the sun with a very small saw.	Alguien recortó el sol con una sierra muy pequeña.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3461,6 +3476,11 @@ Every app is a small machine of brass and steel, and most of them would really r
 Behind the Dial	文字盤の裏側
 The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow.	大きな古時計の内側。真鍮の歯車、てんぷ、青いねじが、半ば影の中に。
 It has never been late. You have.	この時計が遅れたことはない。遅れたのは、あなた。
+Inlaid Wood	木象嵌
+Every app is a small wooden thing, sawn, fitted and polished from many kinds of wood.	どのアプリも、いろいろな木を挽いて、はめて、磨いた小さな品。
+Inlaid Sky	木象嵌の空
+Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.	昼は太陽、夜は月。静かな丘を楓、オーク、オリーブ、瘤杢ではめ込みました。
+Somebody cut out the sun with a very small saw.	だれかが、とても小さなのこぎりで太陽を切り抜きました。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4344,3 +4364,8 @@ Every app is a small machine of brass and steel, and most of them would really r
 Behind the Dial	시계판 뒤에서
 The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow.	커다란 옛 시계의 속. 황동 톱니바퀴와 밸런스, 푸른 나사가 반쯤 그늘에 있어요.
 It has never been late. You have.	이 시계는 늦은 적이 없어요. 늦은 건 당신이죠.
+Inlaid Wood	나무 상감
+Every app is a small wooden thing, sawn, fitted and polished from many kinds of wood.	앱마다 여러 나무를 켜고 맞추고 윤을 낸 작은 물건이에요.
+Inlaid Sky	나무 상감 하늘
+Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.	낮에는 해, 밤에는 달. 고요한 언덕을 단풍나무, 참나무, 올리브나무와 옹이 무늬로 맞췄어요.
+Somebody cut out the sun with a very small saw.	누군가 아주 작은 톱으로 해를 오려 냈어요.

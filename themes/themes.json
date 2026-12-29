@@ -22,7 +22,8 @@
     "first-lesson",
     "let-go",
     "plant-press",
-    "behind-the-dial"
+    "behind-the-dial",
+    "inlaid-sky"
    ]
   },
   {
@@ -94,7 +95,8 @@
     "glass-street",
     "wave",
     "orbit",
-    "let-go"
+    "let-go",
+    "inlaid-sky"
    ]
   },
   {
@@ -6987,6 +6989,180 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   }
+  },
+  {
+   "id": "inlaid-sky",
+   "name": "Inlaid Sky",
+   "kind": "scene",
+   "about": "Somebody cut out the sun with a very small saw.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "inlaid-sky",
+   "icons": "inlaid-wood",
+   "shape": "Soft",
+   "font": "Nunito",
+   "corner": 25,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/inlaid-sky/preview/day.webp",
+     "bytes": 75984,
+     "sha256": "d1247760007a2a50e9a3eacec438c5239fbd389156c7cbf72d262a4dab14e37d",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/inlaid-sky/preview/night.webp",
+     "bytes": 64708,
+     "sha256": "aa256e1b54eff95227c38227cfa8973de376c815485bf3441c346a3b8c07f8d2",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/inlaid-sky/day/border.webp",
+     "bytes": 26924,
+     "sha256": "a1ed4af554be46e577276ddf39bd83a447c40f0ef40176af6082a7e647563036",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/inlaid-sky/day/dock.webp",
+     "bytes": 28620,
+     "sha256": "041c18bff5563f4de264229c6c622966033c08d96f2f20b107555ae1072c9d0a",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/inlaid-sky/day/plate-0.webp",
+     "bytes": 1440,
+     "sha256": "e3645b4ed1fffc1780517198c9316d2be0649b520f55ab1ee62e767a4db9bf9e",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/inlaid-sky/day/plate-1.webp",
+     "bytes": 1372,
+     "sha256": "177de6617076acba14b787e4af5a4426ea1ef673146446a0c80af2d15aadf768",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/inlaid-sky/day/plate-2.webp",
+     "bytes": 1478,
+     "sha256": "46c5e539d04b57f097e3a482b5a8ae50391dabbd3e04768da2c770b1b5fc6725",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/inlaid-sky/day/tile.webp",
+     "bytes": 44,
+     "sha256": "9254e3f7a89fe0f488219fc98f1ff9e29c76afec0adf725cccf0162a8449505a",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/inlaid-sky/night/border.webp",
+     "bytes": 24350,
+     "sha256": "72986b3f59688c6e1190895bd8dbbce3edd40aa4dee2a8b4e1299b33ef6677db",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/inlaid-sky/night/dock.webp",
+     "bytes": 25852,
+     "sha256": "ab9e30357ef47925ef0cd676b4823875b87a83bb2c3be03f6a6dd7d6c17ec200",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/inlaid-sky/night/plate-0.webp",
+     "bytes": 532,
+     "sha256": "0784519a42e42b8f14651dfb63944107786e48eaa99f1f63869f6cec958cc014",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/inlaid-sky/night/plate-1.webp",
+     "bytes": 760,
+     "sha256": "4921721edc577d0dfdae3beda6367448a2f4582da529c06a43877aeb798cdb3b",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/inlaid-sky/night/plate-2.webp",
+     "bytes": 774,
+     "sha256": "9adb3b72eff662e54f746ebbc3defc25f752e7f90ca4b4db796715f2e8685ae4",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/inlaid-sky/night/tile.webp",
+     "bytes": 44,
+     "sha256": "3b480a8a899d7cbbe32cea399ad6a0be585232af45313065972f863d385fc1c4",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 112190,
+   "day": {
+    "ink": "#2E1C10",
+    "panel": "#F7ECD6",
+    "accent": "#8E3A1C",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#2E1C10",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 75,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F4E6CA",
+    "panel": "#291B13",
+    "accent": "#F2B865",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F4E6CA",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 75,
      "inset": 24
     },
     "dock": {

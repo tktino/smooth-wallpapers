@@ -32873,6 +32873,487 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "inlaid-wood",
+   "name": "Inlaid Wood",
+   "about": "Every app is a small wooden thing, sawn, fitted and polished from many kinds of wood.",
+   "tags": [
+    "wood",
+    "inlay",
+    "marquetry",
+    "handmade",
+    "grain"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "colors": [
+    "#C08A48",
+    "#4A2E20",
+    "#F0DFB8",
+    "#A83E28",
+    "#3F7D4F"
+   ],
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "icons/inlaid-wood/preview/day.webp",
+     "bytes": 35562,
+     "sha256": "2e1f016ed450184c56522d8c3a15b0fc0548499dfbd0d6075298c84ad80236ff"
+    },
+    "night": {
+     "path": "icons/inlaid-wood/preview/night.webp",
+     "bytes": 35714,
+     "sha256": "d741040b73cf6beec13b7080a08ff3174463a349dc2080c4b814f03a694c0bfe"
+    }
+   },
+   "files": {
+    "assistant.webp": {
+     "path": "icons/inlaid-wood/assistant.webp",
+     "bytes": 20232,
+     "sha256": "9cb697930474744c2fe7469411bc20b9e44005936df0ffd07ab2402b46b8978e"
+    },
+    "bank.webp": {
+     "path": "icons/inlaid-wood/bank.webp",
+     "bytes": 20376,
+     "sha256": "8d8ca920284574290ed68e18113b0121cd1b7312994bb35869ab769e444f6d9a"
+    },
+    "books.webp": {
+     "path": "icons/inlaid-wood/books.webp",
+     "bytes": 17296,
+     "sha256": "7ddb5f9f0c1e0dabd5f1a162d1e08e80da5a2c968cecc0db23bfaf12c078ae17"
+    },
+    "browser.webp": {
+     "path": "icons/inlaid-wood/browser.webp",
+     "bytes": 22940,
+     "sha256": "30c3180c5160b4d0b0c6c4f5dc7030d884c83a520d10047034f9b746b9bfb9ea"
+    },
+    "calculator.webp": {
+     "path": "icons/inlaid-wood/calculator.webp",
+     "bytes": 26582,
+     "sha256": "ac7851d6c0a29043953b9df31ee4f233eb0ce5dccd4b7666c0d05818a9829400"
+    },
+    "calendar.webp": {
+     "path": "icons/inlaid-wood/calendar.webp",
+     "bytes": 15206,
+     "sha256": "9d74a3c6e5cccde0ec9ac0a3de5f94337d46d745e5ea14fe7d824c2d5dc1936d"
+    },
+    "calm.webp": {
+     "path": "icons/inlaid-wood/calm.webp",
+     "bytes": 17688,
+     "sha256": "f170b5ba67dff61e4c4d4e8641d4c76654a801fb0e2f21e92436f22f3c646f36"
+    },
+    "camera.webp": {
+     "path": "icons/inlaid-wood/camera.webp",
+     "bytes": 18774,
+     "sha256": "d8cea9f85e0f0f6b48eebda5d368d984553a6f81bfeaef3262f7ba90b8931ef2"
+    },
+    "car.webp": {
+     "path": "icons/inlaid-wood/car.webp",
+     "bytes": 22294,
+     "sha256": "667961fa87af237d2e0b68027956419e8cc7a5454626e2d18b5f64a3de18c429"
+    },
+    "clock.webp": {
+     "path": "icons/inlaid-wood/clock.webp",
+     "bytes": 16616,
+     "sha256": "489ece6649e960776dc999c9af7687932432e9c88ddfa765b0bba190c60157bc"
+    },
+    "cloud.webp": {
+     "path": "icons/inlaid-wood/cloud.webp",
+     "bytes": 26692,
+     "sha256": "4d0d211d77f476f0c3c2ae4d58c132f3e89aae974a4ac75df6047dad03a40d57"
+    },
+    "coffee.webp": {
+     "path": "icons/inlaid-wood/coffee.webp",
+     "bytes": 11684,
+     "sha256": "bc0fe05e0179194e6f143beefd856b41fcb14296a1e05c41919f0618235f0913"
+    },
+    "compass.webp": {
+     "path": "icons/inlaid-wood/compass.webp",
+     "bytes": 23240,
+     "sha256": "05af8ead5233460730468fda567e29ed9889d5761019997ea5da5ec700fd34cb"
+    },
+    "contacts.webp": {
+     "path": "icons/inlaid-wood/contacts.webp",
+     "bytes": 19746,
+     "sha256": "03601ad27e42b6a674e9fd4e2661cb4da142657364fb3c2ff476f88f249d7a87"
+    },
+    "downloads.webp": {
+     "path": "icons/inlaid-wood/downloads.webp",
+     "bytes": 24626,
+     "sha256": "e873763fa20ffcaf3b018bc69e9c0a1391675bc02b1fde6699c9e73f4ab86f59"
+    },
+    "drawing.webp": {
+     "path": "icons/inlaid-wood/drawing.webp",
+     "bytes": 23236,
+     "sha256": "114e59119dcec11d1e3868a557d0ea2eeec1178d504c6324d09bec5a78186663"
+    },
+    "files.webp": {
+     "path": "icons/inlaid-wood/files.webp",
+     "bytes": 16060,
+     "sha256": "abf2b730f6c32e2411fc1a69830afaae63fd2ea9127a0d9eb9a05191acdb381a"
+    },
+    "fitness.webp": {
+     "path": "icons/inlaid-wood/fitness.webp",
+     "bytes": 16780,
+     "sha256": "f9a663502b64eae92d2eafbf70eba0cfa492c18c4e835e45051f8d8d2efdf43d"
+    },
+    "flashlight.webp": {
+     "path": "icons/inlaid-wood/flashlight.webp",
+     "bytes": 13408,
+     "sha256": "43e90ab23a63706ff61878bf306d37dd84188f5e2196b80cf57378584590002b"
+    },
+    "flights.webp": {
+     "path": "icons/inlaid-wood/flights.webp",
+     "bytes": 22028,
+     "sha256": "ef74c3dd9baf1178560557605847c51950d9bbda4d2e816f7544e76a7cf21cf0"
+    },
+    "food.webp": {
+     "path": "icons/inlaid-wood/food.webp",
+     "bytes": 18722,
+     "sha256": "ec5936a8bf8affef956b7c858a318e02e80c9ab86df8edddb8bfc5ab6c88e374"
+    },
+    "games.webp": {
+     "path": "icons/inlaid-wood/games.webp",
+     "bytes": 18198,
+     "sha256": "d35547c816db0f5b264a51ff8e899976e3fbff3239496a6322c5af23e329ea0d"
+    },
+    "gifts.webp": {
+     "path": "icons/inlaid-wood/gifts.webp",
+     "bytes": 21670,
+     "sha256": "47dbce9421d4afebfcef2464c44c2b9c29a0955f92b49c02732708c4dadb5573"
+    },
+    "health.webp": {
+     "path": "icons/inlaid-wood/health.webp",
+     "bytes": 19908,
+     "sha256": "34ade0b2fb314548aad2ffc6cb6f124df7e032f797c37a4221c5d4544010e570"
+    },
+    "home.webp": {
+     "path": "icons/inlaid-wood/home.webp",
+     "bytes": 16830,
+     "sha256": "2534d37394751b7b9b2732d2d33f58f2f489d49fca0baa7f439a537e964f03fb"
+    },
+    "mail.webp": {
+     "path": "icons/inlaid-wood/mail.webp",
+     "bytes": 12006,
+     "sha256": "29be3a38afedd610c57c31b2d570cbeb97ab582594524fc88ab124fcde12b08a"
+    },
+    "maps.webp": {
+     "path": "icons/inlaid-wood/maps.webp",
+     "bytes": 20200,
+     "sha256": "6d35e9d20b96f8ecc6ae3c9d04df2ae4ae28b2c52466660636be19e15030138a"
+    },
+    "meetings.webp": {
+     "path": "icons/inlaid-wood/meetings.webp",
+     "bytes": 24898,
+     "sha256": "c1072284801e7b3c5a450a1f01bc6761172d5cbb7c5232dade6ce2d84596771f"
+    },
+    "messages.webp": {
+     "path": "icons/inlaid-wood/messages.webp",
+     "bytes": 23146,
+     "sha256": "0655cafc400a550e0685c42f3e5255e097c7c278c8efdf34be4a43a7329c90f7"
+    },
+    "music.webp": {
+     "path": "icons/inlaid-wood/music.webp",
+     "bytes": 15474,
+     "sha256": "5827db87b2c294d7c752f7246b410cf1d6aca02fb3f128f3186424b4db4595ad"
+    },
+    "news.webp": {
+     "path": "icons/inlaid-wood/news.webp",
+     "bytes": 21692,
+     "sha256": "1e084941987ab4164c42e3be8e67c1da23801c008c539b1752f7db1d57d2c4d1"
+    },
+    "notes.webp": {
+     "path": "icons/inlaid-wood/notes.webp",
+     "bytes": 22954,
+     "sha256": "5cdac0ad11efc8928169cc7af1a87e3e398a49f4adf34bfcfce015a290099c15"
+    },
+    "passwords.webp": {
+     "path": "icons/inlaid-wood/passwords.webp",
+     "bytes": 18340,
+     "sha256": "79ead4347b1a0519402b5a81ce0689d68eb873a85e6bd14148a3de1d74ac4657"
+    },
+    "people.webp": {
+     "path": "icons/inlaid-wood/people.webp",
+     "bytes": 24290,
+     "sha256": "30ab5a3a3ccd9d6e3cc0e32453b7f0dc360451b6f799e9065ba75399662b4721"
+    },
+    "pets.webp": {
+     "path": "icons/inlaid-wood/pets.webp",
+     "bytes": 29494,
+     "sha256": "664c7891d2667b058bdcba0906f6751dbb72e40b9fd5b97fbe4f3754372606b4"
+    },
+    "phone.webp": {
+     "path": "icons/inlaid-wood/phone.webp",
+     "bytes": 18744,
+     "sha256": "dd362a0aca57952b6d9ae8d7678174e7f13dbb139240a91827bc0ffdd65185e6"
+    },
+    "photos.webp": {
+     "path": "icons/inlaid-wood/photos.webp",
+     "bytes": 26834,
+     "sha256": "257794a4496b6e5b85bce26aa714919dfe9ab1ded461c92c8038ce646cf0d5dd"
+    },
+    "plants.webp": {
+     "path": "icons/inlaid-wood/plants.webp",
+     "bytes": 21570,
+     "sha256": "ff633d58bc2b8e180d6a415296900c60a93f60fe093549534abf2a094fc2dab3"
+    },
+    "podcasts.webp": {
+     "path": "icons/inlaid-wood/podcasts.webp",
+     "bytes": 19218,
+     "sha256": "ae6ed2e3acf361290a48f9dd9b49e7ba56058083f89d07af8a784e3a2119b7c4"
+    },
+    "radio.webp": {
+     "path": "icons/inlaid-wood/radio.webp",
+     "bytes": 18574,
+     "sha256": "b16fa46981d464e66186eb84ac0b868f67d0df2659f0bea034f629c457f1d800"
+    },
+    "recipes.webp": {
+     "path": "icons/inlaid-wood/recipes.webp",
+     "bytes": 18578,
+     "sha256": "a508facfbf160e9c9b85feab9be26930d696aa7efb7ae4c4a8d9e8f5da1ec480"
+    },
+    "recorder.webp": {
+     "path": "icons/inlaid-wood/recorder.webp",
+     "bytes": 23780,
+     "sha256": "91bc7ea65a5200e537dc94b711db76d75c792b9eb60e3c101db6ad2b871ceaec"
+    },
+    "scanner.webp": {
+     "path": "icons/inlaid-wood/scanner.webp",
+     "bytes": 19652,
+     "sha256": "32bacc57300c87222ee09d0e7b70b4667feae3a3c43b877cbb8feefbefb39b4a"
+    },
+    "school.webp": {
+     "path": "icons/inlaid-wood/school.webp",
+     "bytes": 20492,
+     "sha256": "73f51e10bdd9a94e7bf278358d901652a7738d825d364c91b3fee4296413b8b7"
+    },
+    "search.webp": {
+     "path": "icons/inlaid-wood/search.webp",
+     "bytes": 16032,
+     "sha256": "3e9972edc20e27db3be52f55b36ca64c344719dc26962c27bde4ba08371cd58a"
+    },
+    "security.webp": {
+     "path": "icons/inlaid-wood/security.webp",
+     "bytes": 22654,
+     "sha256": "f170b380027b824e5ca1de8b163041fd5513c0c0f7e6a4c482b17a063fc8ee6d"
+    },
+    "settings.webp": {
+     "path": "icons/inlaid-wood/settings.webp",
+     "bytes": 21772,
+     "sha256": "1683231c9e451bacf08f520e03ca1b987fe270488deb4ac639fc8327f342c759"
+    },
+    "shopping.webp": {
+     "path": "icons/inlaid-wood/shopping.webp",
+     "bytes": 21666,
+     "sha256": "5de0a8bae11201a444c1d450c97908cbcbd058ad5ad6533e2396c49abd20e650"
+    },
+    "sleep.webp": {
+     "path": "icons/inlaid-wood/sleep.webp",
+     "bytes": 18976,
+     "sha256": "2b42eaea92ad3cc560b39391a9f035219ee3ec8da69c198baba5370ff757a427"
+    },
+    "sports.webp": {
+     "path": "icons/inlaid-wood/sports.webp",
+     "bytes": 37704,
+     "sha256": "cc8bcf2d76df9de101b49d81d25fd1196c44d7d6e1b0e58eaa9a2ce52057dfa0"
+    },
+    "store.webp": {
+     "path": "icons/inlaid-wood/store.webp",
+     "bytes": 25396,
+     "sha256": "5b680f75427ace6453fbdb178ead8db09f97e90700a4acb92cd1ba0a4cac99dd"
+    },
+    "tasks.webp": {
+     "path": "icons/inlaid-wood/tasks.webp",
+     "bytes": 20770,
+     "sha256": "5471ea36d5416907edda96199c8acceab52d7899cb671a141f7249cdfb86d47e"
+    },
+    "tickets.webp": {
+     "path": "icons/inlaid-wood/tickets.webp",
+     "bytes": 22958,
+     "sha256": "38b16836e6848c25e746f3512dfc499742a5fd01a27306b42d9dc45115906193"
+    },
+    "train.webp": {
+     "path": "icons/inlaid-wood/train.webp",
+     "bytes": 22936,
+     "sha256": "1a540468ec56c3c577699e5ff0767378dd632c0fcad24ad6a43927a90b91b582"
+    },
+    "translate.webp": {
+     "path": "icons/inlaid-wood/translate.webp",
+     "bytes": 11686,
+     "sha256": "4677fbc05a75798444a62a038cc5ec7db294ab56edbf13192010836ff084c7df"
+    },
+    "travel.webp": {
+     "path": "icons/inlaid-wood/travel.webp",
+     "bytes": 24500,
+     "sha256": "ce793dd2f2e6e6b1bab2734df07dc4c288462e65236a9d7468942ecc459f4a34"
+    },
+    "tv.webp": {
+     "path": "icons/inlaid-wood/tv.webp",
+     "bytes": 17496,
+     "sha256": "747b216eaac8a19c72fd8a673f0066aed713db40bb23f7a991bda1ea8a6d8787"
+    },
+    "video.webp": {
+     "path": "icons/inlaid-wood/video.webp",
+     "bytes": 16538,
+     "sha256": "c8ab37ba8bf1f138fa4ae8e65d098e4c8bc11423c3538bac0e301dd65f8698a5"
+    },
+    "wallet.webp": {
+     "path": "icons/inlaid-wood/wallet.webp",
+     "bytes": 21508,
+     "sha256": "9897d8fccd9ef09dc9cba173299b5563a018c0d973048cbe045519d432897d1e"
+    },
+    "weather.webp": {
+     "path": "icons/inlaid-wood/weather.webp",
+     "bytes": 18772,
+     "sha256": "657cad7693204ac70715baccadbfb174fb2346c75b1cf6a582e1292e11505e12"
+    },
+    "work.webp": {
+     "path": "icons/inlaid-wood/work.webp",
+     "bytes": 20660,
+     "sha256": "994d73473223a4b1656e951bfe9b4668106ab44ec74f418e9b04207ebd7a327c"
+    }
+   },
+   "bytes": 1252792,
+   "day": {
+    "drawn": {
+     "assistant": "assistant.webp",
+     "bank": "bank.webp",
+     "books": "books.webp",
+     "browser": "browser.webp",
+     "calculator": "calculator.webp",
+     "calendar": "calendar.webp",
+     "calm": "calm.webp",
+     "camera": "camera.webp",
+     "car": "car.webp",
+     "clock": "clock.webp",
+     "cloud": "cloud.webp",
+     "coffee": "coffee.webp",
+     "compass": "compass.webp",
+     "contacts": "contacts.webp",
+     "downloads": "downloads.webp",
+     "drawing": "drawing.webp",
+     "files": "files.webp",
+     "fitness": "fitness.webp",
+     "flashlight": "flashlight.webp",
+     "flights": "flights.webp",
+     "food": "food.webp",
+     "games": "games.webp",
+     "gifts": "gifts.webp",
+     "health": "health.webp",
+     "home": "home.webp",
+     "mail": "mail.webp",
+     "maps": "maps.webp",
+     "meetings": "meetings.webp",
+     "messages": "messages.webp",
+     "music": "music.webp",
+     "news": "news.webp",
+     "notes": "notes.webp",
+     "passwords": "passwords.webp",
+     "people": "people.webp",
+     "pets": "pets.webp",
+     "phone": "phone.webp",
+     "photos": "photos.webp",
+     "plants": "plants.webp",
+     "podcasts": "podcasts.webp",
+     "radio": "radio.webp",
+     "recipes": "recipes.webp",
+     "recorder": "recorder.webp",
+     "scanner": "scanner.webp",
+     "school": "school.webp",
+     "search": "search.webp",
+     "security": "security.webp",
+     "settings": "settings.webp",
+     "shopping": "shopping.webp",
+     "sleep": "sleep.webp",
+     "sports": "sports.webp",
+     "store": "store.webp",
+     "tasks": "tasks.webp",
+     "tickets": "tickets.webp",
+     "train": "train.webp",
+     "translate": "translate.webp",
+     "travel": "travel.webp",
+     "tv": "tv.webp",
+     "video": "video.webp",
+     "wallet": "wallet.webp",
+     "weather": "weather.webp",
+     "work": "work.webp"
+    },
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": {
+     "assistant": "assistant.webp",
+     "bank": "bank.webp",
+     "books": "books.webp",
+     "browser": "browser.webp",
+     "calculator": "calculator.webp",
+     "calendar": "calendar.webp",
+     "calm": "calm.webp",
+     "camera": "camera.webp",
+     "car": "car.webp",
+     "clock": "clock.webp",
+     "cloud": "cloud.webp",
+     "coffee": "coffee.webp",
+     "compass": "compass.webp",
+     "contacts": "contacts.webp",
+     "downloads": "downloads.webp",
+     "drawing": "drawing.webp",
+     "files": "files.webp",
+     "fitness": "fitness.webp",
+     "flashlight": "flashlight.webp",
+     "flights": "flights.webp",
+     "food": "food.webp",
+     "games": "games.webp",
+     "gifts": "gifts.webp",
+     "health": "health.webp",
+     "home": "home.webp",
+     "mail": "mail.webp",
+     "maps": "maps.webp",
+     "meetings": "meetings.webp",
+     "messages": "messages.webp",
+     "music": "music.webp",
+     "news": "news.webp",
+     "notes": "notes.webp",
+     "passwords": "passwords.webp",
+     "people": "people.webp",
+     "pets": "pets.webp",
+     "phone": "phone.webp",
+     "photos": "photos.webp",
+     "plants": "plants.webp",
+     "podcasts": "podcasts.webp",
+     "radio": "radio.webp",
+     "recipes": "recipes.webp",
+     "recorder": "recorder.webp",
+     "scanner": "scanner.webp",
+     "school": "school.webp",
+     "search": "search.webp",
+     "security": "security.webp",
+     "settings": "settings.webp",
+     "shopping": "shopping.webp",
+     "sleep": "sleep.webp",
+     "sports": "sports.webp",
+     "store": "store.webp",
+     "tasks": "tasks.webp",
+     "tickets": "tickets.webp",
+     "train": "train.webp",
+     "translate": "translate.webp",
+     "travel": "travel.webp",
+     "tv": "tv.webp",
+     "video": "video.webp",
+     "wallet": "wallet.webp",
+     "weather": "weather.webp",
+     "work": "work.webp"
+    },
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

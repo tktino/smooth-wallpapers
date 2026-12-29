@@ -1667,6 +1667,147 @@
    }
   },
   {
+   "id": "inlaid-sky",
+   "name": "Inlaid Sky",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Sun by day and moon by night over quiet hills, laid in maple, oak, olive and burl.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "wood",
+    "inlay",
+    "marquetry",
+    "sun",
+    "moon",
+    "hills",
+    "village",
+    "handmade",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#8B6336",
+    "#487788",
+    "#517950",
+    "#D8BE90"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/inlaid-sky/preview/thumb.webp",
+     "bytes": 8052,
+     "sha256": "6b214197a5c1e28bdd015ed337bec2c5b682986336dd8ac29e6b27f3d998762b",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/inlaid-sky/preview/tall.webp",
+     "bytes": 39716,
+     "sha256": "d69a2f2236afd23a6aa617118f1aa9b022ec4a87fa973fff477df2b1668d6c4e",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/inlaid-sky/preview/wide.webp",
+     "bytes": 33008,
+     "sha256": "73b919ab3ab22ea8ac7d842944065cc4351582bb72aada0a1445132b26afa020",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/inlaid-sky/tall-1.webp",
+      "bytes": 139328,
+      "sha256": "a3d882102c42258f564ba7cc6c1bf23e3611bc2f9a223742f7f4d75841c185e2",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/inlaid-sky/wide-1.webp",
+      "bytes": 148918,
+      "sha256": "0f63b5e88c54b608dcc1f3bf6fe7124fd170939dc96836bd5f1ac1539da6b98e",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/inlaid-sky/front-tall-1.webp",
+      "bytes": 105032,
+      "sha256": "1af4e96bbb70fc0df651167fed5596eaad241020d5907b1e79fbfe907694dffe",
+      "w": 1082,
+      "h": 1154
+     },
+     "frontWide": {
+      "path": "wallpapers/inlaid-sky/front-wide-1.webp",
+      "bytes": 63132,
+      "sha256": "aaf8dfe128f18855421f7ebcf7f79f30a2cbdb302f6aefa11511be04ad422fe6",
+      "w": 2200,
+      "h": 689
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/inlaid-sky/tall-3.webp",
+      "bytes": 93044,
+      "sha256": "506603d50fd4bb4d54725b8cd28ff7785be0e6d5ee6a59639b7a8140a7492ff2",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/inlaid-sky/wide-3.webp",
+      "bytes": 103382,
+      "sha256": "dc60fa2662a3d8954a79aa31946fdf2810e5f5aa88211be9e4860b3dc98356e9",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/inlaid-sky/front-tall-3.webp",
+      "bytes": 76224,
+      "sha256": "6294a5b082a58384c16698b02753091e80e25eb76cfbe9423f8372696eee64c7",
+      "w": 1082,
+      "h": 1154
+     },
+     "frontWide": {
+      "path": "wallpapers/inlaid-sky/front-wide-3.webp",
+      "bytes": 42502,
+      "sha256": "df3be6a63a9c6714bc301e36095d8ae6305555c0264f3cb82d7850f1db7e4000",
+      "w": 2200,
+      "h": 689
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/inlaid-sky/depth-tall.webp",
+     "bytes": 3168,
+     "sha256": "22d199eda1c45c1af7dc3423056a22d71d80e4d71a6eaf481e5ee40cd1b3b0c4",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/inlaid-sky/depth-wide.webp",
+     "bytes": 4748,
+     "sha256": "4e909e31780d270a73121c944a1e9378b3439649a47cea2aa417e3d4a0e00a7f",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2427
+    ],
+    "wide": [
+     0.5,
+     0.2421
+    ]
+   }
+  },
+  {
    "id": "jean-jacket",
    "name": "Jean Jacket",
    "kind": "scene",

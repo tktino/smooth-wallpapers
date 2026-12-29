@@ -303,6 +303,15 @@ def ring(s, night, dock):
     u = v % 24 - 12; q = np.hypot(u, s.e - 2.55); s.lay("#4A300A", soft((1.72 - q) * 3) * .8); s.lay("#2E52B0" if not night else "#24408C", soft((1.42 - q) * 3)); s.lay("#A9C2FF", soft((1.35 - q) * 3) * np.clip(-(u + s.e - 2.55) / 2.6, 0, 1) * .85); s.lay("#0C1638", soft((.24 - np.abs(u * .8 - (s.e - 2.55) * .6)) * 4) * soft((1.25 - q) * 3))
 
 
+def banding(s, night, dock):
+    """The inlaid band of a wooden box: a dark rim, a fine light line, slanting pieces of light, red and dark wood, and a light line again."""
+    v = around(s, 24, 6.0); r = np.random.default_rng(23).random((N, N)); grain = np.where(np.abs(s.up) > np.abs(s.left), r[:, :1], r[:1, :]); grain = .5 * grain + .5 * r; u = (v + (s.e - 3.6) * .9) % 12; k = (u // 4).astype(int)
+    wood = np.array([rgb(c) for c in (("#EBD5A4", "#9C4A2A", "#5A3822") if not night else ("#B99C68", "#74351F", "#3E2617"))])[k % 3]; cut = np.minimum(u % 4, 4 - u % 4)
+    s.lay("#1A0E06", soft((7.2 - s.e) * 1.2) * .35); m = soft((6.4 - s.e) * 3); s.lay(rgb("#4A2C1A") if not night else rgb("#2C1A10"), m); s.lay(np.clip(wood * (.86 + .24 * grain[..., None]), 0, 1), soft((1.9 - np.abs(s.e - 3.6)) * 3)); s.lay("#2A160A", soft((.16 - cut) * 4) * soft((1.9 - np.abs(s.e - 3.6)) * 3) * .8)
+    for at in (1.45, 5.75): s.lay("#F3E2B8" if not night else "#C6AC78", soft((.26 - np.abs(s.e - at)) * 4))
+    s.lay("#FFF3D6", soft((.3 - np.abs(s.e - .35)) * 3) * np.clip(s.up + .4, 0, 1) * .55)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -342,6 +351,7 @@ OF = {
     "let-go": ("foil-balloons", blown, 0, 26, 24, "Nunito", "Circle", "Let Go", "The best part of the party was after it.", ("#2A1E4A", "#FBF2F6", "#B3213F"), ("#F6EDF8", "#1A1838", "#FF9DB0")),
     "plant-press": ("pressed-flowers", vine, 0, 25, 24, "Lora", "Leaf", "Plant Press", "Last summer, kept between two pages.", ("#2B3A26", "#F7F0DC", "#A83222"), ("#F0E9D3", "#1A2A21", "#EDB95A")),
     "behind-the-dial": ("cogs-and-springs", ring, 0, 25, 24, "Lora", "Circle", "Behind the Dial", "It has never been late. You have.", ("#33261A", "#F6EFE0", "#9E2A22"), ("#F1E6CF", "#211C17", "#E9B95A")),
+    "inlaid-sky": ("inlaid-wood", banding, 0, 25, 24, "Nunito", "Soft", "Inlaid Sky", "Somebody cut out the sun with a very small saw.", ("#2E1C10", "#F7ECD6", "#8E3A1C"), ("#F4E6CA", "#291B13", "#F2B865")),
 }
 
 
