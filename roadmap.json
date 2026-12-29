@@ -329,45 +329,52 @@
   {
    "name": "1.59.3",
    "title": "Snow and water you can play with",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Snow piles up and slides, water runs and drips, and a finger moves them",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Measured in heavy snow, so it does not drain the battery",
-     "s": "now"
-    },
-    {
-     "t": "Find and mend a freeze right after unlocking a foldable",
-     "s": "now"
+     "s": "done"
     }
    ]
   },
   {
    "name": "1.59.4",
    "title": "The dock in your hands",
-   "state": "next",
+   "state": "now",
    "items": [
     {
      "t": "Hold an app in the dock for all it can do: side by side, small window, its shortcuts",
-     "s": "next"
+     "s": "now"
     },
     {
      "t": "Choose the dock's shape and how round its corners are",
-     "s": "next"
+     "s": "now"
     },
     {
      "t": "Set its width, its height and its distance from the bottom",
-     "s": "next"
+     "s": "now"
     },
     {
      "t": "Set the room inside it and the space between apps",
+     "s": "now"
+    }
+   ]
+  },
+  {
+   "name": "1.59.5",
+   "title": "A smarter problem report",
+   "state": "next",
+   "items": [
+    {
+     "t": "A report that shows the last steps before a crash or a freeze",
      "s": "next"
     },
     {
-     "t": "Pull its edges with a finger and see it change at once",
+     "t": "Find and mend a freeze right after unlocking a foldable",
      "s": "next"
     }
    ]
