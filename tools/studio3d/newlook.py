@@ -20,9 +20,9 @@ static Look other(int k, float3 p) { Look m = enamel(0x808080);
     else if (k == 25) { m.col = float3(.010, .010, .012); m.rough = .75; m.coat = .2; m.coatrough = .5; }   // rubber
     else if (k == 26) { float3 q = cab(p); float c = fmod(floor(q.x / .085) + floor((q.y + .2) / .085) + 100.0, 2.0); m = enamel(c < .5 ? 0x0B0B0C : 0xE8E4DA); }  // checks
     else if (k == 27) { m = enamel(0xFFE9A8); m.glow = float3(.55, .45, .20); }                              // a lamp that is on
-    else if (k == 28) m = enamel(0x051C66);                                 // cobalt
+    else if (k == 28) m = enamel(0x083098);                                 // cobalt
     else if (k == 29) m = brass();
-    else if (k == 30) m = enamel(0x200C60);                                 // violet slate
+    else if (k == 30) m = enamel(0x3A189C);                                 // violet slate
     else if (k == 31) { float2 a = p.xy; float c = fract((a.x + a.y * .9) / .42); m = enamel(c < .5 ? 0x0B0B10 : 0xE6E2D8); }   // stripes
     else if (k == 32) { float c = fract((lid(p.xy).x + lid(p.xy).y * .9) / .42); m = enamel(c < .5 ? 0x0B0B10 : 0xE6E2D8); }
     else if (k == 33) m = enamel(0xD9D4C8);                                 // white paint
