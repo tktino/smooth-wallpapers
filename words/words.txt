@@ -627,14 +627,14 @@ White drawings with a little gold, each on a tile in its own color.	Weiße Zeich
 Drawn, in Gold	Gezeichnet, in Gold
 The drawings in cream and gold. Deeper by day, brighter at night.	Die Zeichnungen in Creme und Gold. Am Tag tiefer, in der Nacht heller.
 Enamel	Emaille
-Bright color in cells of gold, like a pin on a jacket.	Leuchtende Farbe in Zellen aus Gold, wie ein Anstecker an der Jacke.
+Kitchen enamel: thick gloss, rims dipped in blue, and a chip where it was once knocked.	Küchenemaille: dicker Glanz, blau getauchte Ränder und eine Macke, wo sie einmal angestoßen ist.
 Cut Paper	Papierschnitt
 A little scene for each app, cut from layers of colored paper.	Für jede App eine kleine Szene, aus Schichten von buntem Papier geschnitten.
 A Little Town	Eine kleine Stadt
 Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.	Jede App hat das Haus ihres Fachs: Sternwarte, Wassermühle, Kino, Bootshaus.
 Watercolor	Aquarell
 Painted with a wet brush: colors run into each other, dry in blooms and leave the paper white for light.	Mit nassem Pinsel gemalt: Farben laufen ineinander, trocknen in Rändern, und das Licht ist blankes Papier.
-Patches of indigo and linen, stitched in white cotton, with a cord around each.	Flicken aus Indigo und Leinen, mit weißer Baumwolle bestickt, jeder mit einer Kordel eingefasst.
+Small things sewn from blue linen, stitched in white cotton, with one thread of red.	Kleine Dinge aus blauem Leinen genäht, mit weißer Baumwolle bestickt, dazu ein roter Faden.
 Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.	Dinge einer Straße, gebaut aus dick glasierten Kacheln in Kobalt, Meergrün, Honig und Ochsenblut.
 Toy Shelf	Spielzeugregal
 Round things in bright colors, each with real light and a soft shadow of its own.	Runde Dinge in kräftigen Farben, jedes mit echtem Licht und einem eigenen weichen Schatten.
@@ -1518,14 +1518,14 @@ White drawings with a little gold, each on a tile in its own color.	Des dessins 
 Drawn, in Gold	Dessiné, en or
 The drawings in cream and gold. Deeper by day, brighter at night.	Les dessins en crème et or. Plus profonds le jour, plus clairs la nuit.
 Enamel	Émail
-Bright color in cells of gold, like a pin on a jacket.	Des couleurs vives dans des cellules d’or, comme un pin’s sur une veste.
+Kitchen enamel: thick gloss, rims dipped in blue, and a chip where it was once knocked.	Émail de cuisine : un éclat épais, des bords trempés de bleu et un petit choc ici ou là.
 Cut Paper	Papier découpé
 A little scene for each app, cut from layers of colored paper.	Une petite scène pour chaque appli, découpée dans des couches de papier coloré.
 A Little Town	Une petite ville
 Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.	Chaque appli a le bâtiment de son métier : observatoire, moulin à eau, cinéma, hangar à bateaux.
 Watercolor	Aquarelle
 Painted with a wet brush: colors run into each other, dry in blooms and leave the paper white for light.	Peint au pinceau mouillé : les couleurs se mêlent, sèchent en auréoles, et la lumière est le papier nu.
-Patches of indigo and linen, stitched in white cotton, with a cord around each.	Des pièces d’indigo et de lin, brodées de coton blanc, chacune bordée d’un cordon.
+Small things sewn from blue linen, stitched in white cotton, with one thread of red.	De petits objets cousus dans du lin bleu, brodés de coton blanc, avec un seul fil rouge.
 Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.	Les choses d’une rue, bâties en carreaux à l’émail épais : cobalt, vert d’eau, miel et sang-de-bœuf.
 Toy Shelf	Étagère à jouets
 Round things in bright colors, each with real light and a soft shadow of its own.	Des objets tout ronds aux couleurs vives, chacun avec une vraie lumière et son ombre douce.
@@ -2416,14 +2416,14 @@ White drawings with a little gold, each on a tile in its own color.	Dibujos blan
 Drawn, in Gold	Dibujado, en oro
 The drawings in cream and gold. Deeper by day, brighter at night.	Los dibujos en crema y oro. Más intensos de día, más claros de noche.
 Enamel	Esmalte
-Bright color in cells of gold, like a pin on a jacket.	Colores vivos en celdas de oro, como un pin en la chaqueta.
+Kitchen enamel: thick gloss, rims dipped in blue, and a chip where it was once knocked.	Esmalte de cocina: brillo grueso, bordes bañados en azul y algún desconchón de tanto uso.
 Cut Paper	Papel recortado
 A little scene for each app, cut from layers of colored paper.	Una pequeña escena para cada app, recortada en capas de papel de colores.
 A Little Town	Un pueblecito
 Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.	Cada app tiene el edificio de su oficio: observatorio, molino de agua, cine, embarcadero.
 Watercolor	Acuarela
 Painted with a wet brush: colors run into each other, dry in blooms and leave the paper white for light.	Pintado con pincel mojado: los colores se funden, dejan cercos al secar y la luz es papel en blanco.
-Patches of indigo and linen, stitched in white cotton, with a cord around each.	Retales de índigo y lino, bordados con algodón blanco, cada uno rodeado por un cordón.
+Small things sewn from blue linen, stitched in white cotton, with one thread of red.	Pequeñas cosas cosidas en lino azul, bordadas con algodón blanco y un solo hilo rojo.
 Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.	Cosas de una calle, hechas de azulejos de esmalte grueso en cobalto, verde mar, miel y granate.
 Toy Shelf	Estante de juguetes
 Round things in bright colors, each with real light and a soft shadow of its own.	Objetos redondeados de colores vivos, cada uno con luz real y su propia sombra suave.
@@ -3331,15 +3331,15 @@ Drawn, on Color	ドローイング、カラー
 White drawings with a little gold, each on a tile in its own color.	金を少し添えた白いドローイング。タイルの色はひとつずつ違います。
 Drawn, in Gold	ドローイング、ゴールド
 The drawings in cream and gold. Deeper by day, brighter at night.	クリーム色と金のドローイング。昼は深く、夜は明るく。
-Enamel	七宝
-Bright color in cells of gold, like a pin on a jacket.	金の枠に鮮やかな色。上着につけたピンバッジのようです。
+Enamel	ホーロー
+Kitchen enamel: thick gloss, rims dipped in blue, and a chip where it was once knocked.	台所のホーロー。厚いつや、青く染めた縁、ぶつけたところには小さな欠け。
 Cut Paper	切り紙
 A little scene for each app, cut from layers of colored paper.	アプリごとに小さな情景。色紙を切って重ねました。
 A Little Town	小さな町
 Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.	アプリごとに、その仕事の建物を。天文台、水車小屋、映画館、舟小屋。
 Watercolor	水彩
 Painted with a wet brush: colors run into each other, dry in blooms and leave the paper white for light.	たっぷりの水で描いた水彩画。色がにじんで混ざり合い、光は紙の白で残しています。
-Patches of indigo and linen, stitched in white cotton, with a cord around each.	藍とリネンの布に、白い木綿糸の刺繍。ひとつずつ紐で縁取りました。
+Small things sewn from blue linen, stitched in white cotton, with one thread of red.	青いリネンで縫った小さなものたち。白い木綿糸の刺繍に、赤い糸をひとすじ。
 Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.	通りにあるものを、厚い釉薬のタイルで。コバルト、海の緑、はちみつ色、深い赤。
 Toy Shelf	おもちゃの棚
 Round things in bright colors, each with real light and a soft shadow of its own.	まるみのある、色あざやかなものたち。ひとつひとつに本物の光とやわらかな影があります。
@@ -4247,15 +4247,15 @@ Drawn, on Color	그린 아이콘, 색깔 판
 White drawings with a little gold, each on a tile in its own color.	금빛을 살짝 더한 하얀 그림, 저마다 다른 색 타일 위에.
 Drawn, in Gold	그린 아이콘, 금빛
 The drawings in cream and gold. Deeper by day, brighter at night.	크림색과 금빛 그림. 낮에는 더 깊게, 밤에는 더 밝게.
-Enamel	칠보
-Bright color in cells of gold, like a pin on a jacket.	금빛 칸에 담긴 선명한 색, 재킷에 단 배지처럼.
+Enamel	법랑
+Kitchen enamel: thick gloss, rims dipped in blue, and a chip where it was once knocked.	부엌의 법랑. 도톰한 윤기, 파랗게 물들인 테두리, 부딪힌 자리에는 작은 흠집.
 Cut Paper	오린 종이
 A little scene for each app, cut from layers of colored paper.	앱마다 작은 장면 하나, 색종이를 겹겹이 오려서.
 A Little Town	작은 마을
 Every app has the building of its trade: an observatory, a watermill, a cinema, a boathouse.	앱마다 제 일에 맞는 건물이 있어요. 천문대, 물레방앗간, 영화관, 보트 창고.
 Watercolor	수채화
 Painted with a wet brush: colors run into each other, dry in blooms and leave the paper white for light.	물을 듬뿍 머금은 붓으로 그렸어요. 색이 번져 섞이고, 빛은 종이의 흰색으로 남겼습니다.
-Patches of indigo and linen, stitched in white cotton, with a cord around each.	쪽빛 천과 리넨 조각에 흰 무명실로 수를 놓고, 하나하나 끈을 둘렀어요.
+Small things sewn from blue linen, stitched in white cotton, with one thread of red.	파란 리넨으로 꿰맨 작은 물건들. 흰 무명실 자수에 빨간 실 한 가닥.
 Things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.	거리의 물건들을 두꺼운 유약 타일로 지었어요. 코발트, 바다색, 꿀색, 검붉은색.
 Toy Shelf	장난감 선반
 Round things in bright colors, each with real light and a soft shadow of its own.	둥글둥글하고 색이 선명한 물건들. 하나하나 진짜 빛과 부드러운 그림자가 있어요.

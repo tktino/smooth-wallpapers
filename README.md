@@ -375,9 +375,9 @@ Seventy-two sets, 61 icons in each. Every app is a thing of its own, not a sign 
 
 <img src="docs/icons/drawn.webp" width="760" alt="61 drawn icons in four looks: without a plate, on dark tiles, on tiles in color, and in gold">
 
-**Enamel**, bright color in cells of gold.
+**Enamel**: things of white and colored kitchen enamel, with blue rims and a chip where they were once knocked.
 
-<img src="docs/icons/enamel.webp" width="760" alt="61 enamel icons with gold lines">
+<img src="docs/icons/enamel.webp" width="760" alt="61 things of kitchen enamel with blue rims">
 
 **Cut Paper**, a little scene for each app.
 
@@ -391,9 +391,9 @@ Seventy-two sets, 61 icons in each. Every app is a thing of its own, not a sign 
 
 <img src="docs/icons/watercolor.webp" width="760" alt="61 things painted in watercolor">
 
-**White Thread**: indigo and linen patches with diamonds stitched in white cotton.
+**White Thread**: small things sewn from blue linen, stitched in white cotton, with one thread of red.
 
-<img src="docs/icons/white-thread.webp" width="760" alt="61 icons sewn from indigo and linen">
+<img src="docs/icons/white-thread.webp" width="760" alt="61 things sewn from blue linen with white thread">
 
 **Tile Street**: things of a street, built of thick glazed tiles in cobalt, sea green, honey and oxblood.
 

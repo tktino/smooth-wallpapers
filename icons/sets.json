@@ -107,27 +107,35 @@
   {
    "id": "enamel",
    "name": "Enamel",
-   "about": "Bright color in cells of gold, like a pin on a jacket.",
+   "about": "Kitchen enamel: thick gloss, rims dipped in blue, and a chip where it was once knocked.",
    "tags": [
     "enamel",
-    "gold",
-    "pin",
+    "kitchen",
+    "vintage",
     "colorful"
    ],
    "colors": [
-    "#D7263D",
-    "#1FA595",
-    "#1746A8",
-    "#E0B04A"
+    "#1C2F63",
+    "#F4F2EA",
+    "#C62B26",
+    "#EDB532"
    ],
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "day": {
-    "drawn": "all"
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
    },
    "night": {
-    "drawn": "all"
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
    }
   },
   {
@@ -229,27 +237,35 @@
   {
    "id": "white-thread",
    "name": "White Thread",
-   "about": "Patches of indigo and linen, stitched in white cotton, with a cord around each.",
+   "about": "Small things sewn from blue linen, stitched in white cotton, with one thread of red.",
    "tags": [
     "embroidery",
-    "indigo",
+    "sewn",
     "linen",
-    "stitched"
+    "blue"
    ],
    "colors": [
-    "#26448A",
-    "#DDCBA4",
+    "#1F3F8F",
     "#F8F4E8",
-    "#17254F"
+    "#D8322B",
+    "#0F1B45"
    ],
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "day": {
-    "drawn": "all"
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
    },
    "night": {
-    "drawn": "all"
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
    }
   },
   {
