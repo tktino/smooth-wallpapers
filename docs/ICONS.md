@@ -80,6 +80,7 @@ A set has one picture for each purpose of an app: phone, camera, mail. They are 
 | Folded Paper | Things folded from strong colored paper | `icons/folded-paper/` |
 | Realistic | Real things of steel, brass, glass, leather, cloth and paper | `icons/realistic/` |
 | Crochet | Small stuffed things crocheted from thick cotton yarn, stitch by stitch | `icons/crochet/` |
+| Beige Desktop | 32 by 32 dots, a dark line round every part, light from the upper left | `icons/beige-desktop/` |
 
 ## The 61 jobs
 
@@ -133,7 +134,7 @@ Toy Shelf, Pastel Shelf, Glass Shelf, Front Desk, Soft Glow, Blue Studio, Fruit 
 
 **Rendered:** Front Desk is `tools/studio3d/office.py`, Soft Glow is `tools/studio3d/glow.py`, Blue Studio is `tools/studio3d/blue.py` and Fruit Stand is `tools/studio3d/fruit.py`, a small scene for every thing. `tools/small3d.py` follows the light in it and writes the pictures. It needs `tools/studio.py` and a graphics card. Realistic is `tools/studio3d/crafted.py` with `real.py` to `real5.py`, and `python3 tools/soft3d.py --world=real` writes its pictures.
 
-**Pixel** has 27 by 27 dots, 16 by 16 each in a picture of 432, and `"dots": 27` says so. A launcher takes the middle of every dot and enlarges by whole numbers, without a filter, so no dot is wider than another. Such a set has no halo: outside of its dark line is a light one, each one dot wide, so it stands out on any ground. `"needs": 2` keeps it from launchers that do not know dots.
+**Pixel** has 27 by 27 dots, 16 by 16 each in a picture of 432, and `"dots": 27` says so. A launcher takes the middle of every dot and enlarges by whole numbers, without a filter, so no dot is wider than another. Such a set has no halo: outside of its dark line is a light one, each one dot wide, so it stands out on any ground. `"needs": 2` keeps it from launchers that do not know dots. Beige Desktop is made the same way with `"dots": 36`: `python3 tools/styles/beige.py` writes its pictures.
 **The night may have pictures of its own.** Colored Outline has deep colors by day and light ones at night, and Linocut changes its ink and its paper. Line and One Blue, Blocks and Thread, Gray and Black, Small Planets, One Dot of Black, Little Movers, Line with a Lamp and Broken Line turn their dark parts light. In `sets.json` their night is `"drawn": "night"`, and those 61 pictures are in `icons/<set>/night/`. In `icons.json` `day` and `night` name the file of every job, so a launcher only has to follow the names. Both are measured on all three grounds.
 
 ## What the check asks for
