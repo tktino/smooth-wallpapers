@@ -2,15 +2,20 @@
 Rows bend with the form and are fitted to its outline, so there is no grid. Units of 108, y down; later calls lie in front. Needs numpy and Pillow."""
 from contextlib import contextmanager
 from whittle import *
+from whittle import away
 
-RUBY, CORAL, AMBER, SUN, LEAF, TEAL, AQUA, BLUE, NAVY, VIOLET, PINK, MILK, CREAM, CLEAR, JET, GOLD, COPPER, STEEL = "#D3182F", "#F4694A", "#EE8A17", "#FFC928", "#3FA83C", "#0E9C95", "#6FD3D6", "#2D7FE8", "#24409C", "#8B4FD8", "#F2649C", "#F8F6F0", "#F6E3BC", "#CFE6F2", "#2A2B38", "#E8AE32", "#C96A32", "#5F83C4"
-FINISH = {MILK: "opaque", CREAM: "opaque", JET: "opaque", CLEAR: "clear", AQUA: "clear", GOLD: "lined", COPPER: "lined", STEEL: "lined"}      # the others are colored glass
+RUBY, CORAL, AMBER, SUN, LEAF, TEAL, AQUA, BLUE, NAVY, VIOLET, PINK, MILK, CREAM, CLEAR, JET, GOLD, COPPER, STEEL, WOOD = "#D3182F", "#F4694A", "#EE8A17", "#FFC928", "#3FA83C", "#0E9C95", "#6FD3D6", "#2D7FE8", "#24409C", "#8B4FD8", "#F2649C", "#F8F6F0", "#F6E3BC", "#CFE6F2", "#2A2B38", "#E8AE32", "#C96A32", "#5F83C4", "#9A5F34"
+FINISH = {MILK: "opaque", CREAM: "opaque", JET: "opaque", WOOD: "opaque", CLEAR: "clear", AQUA: "clear", GOLD: "lined", COPPER: "lined", STEEL: "lined"}      # the others are colored glass
 
 
 class Beads(Soap):
+    """dx, dy: moves all that is drawn."""
     n = 0
 
+    def __init__(s, dx=0., dy=0.): super().__init__(); s.dx, s.dy = dx, dy
+
     def patch(s, x, y, r):
+        x, y = x + s.dx, y + s.dy
         a, b, c, d = max(int((y - r) * K), 0), min(int((y + r) * K) + 1, N), max(int((x - r) * K), 0), min(int((x + r) * K) + 1, N)
         if a >= b or c >= d: return None
         yy, xx = np.mgrid[a:b, c:d].astype(F); return np.s_[a:b, c:d], xx / K - x, yy / K - y
@@ -45,7 +50,7 @@ class Beads(Soap):
         """Bare wire; twist: two of them wound around each other."""
         p = even(pts, .5)
         if twist: t = np.gradient(p, axis=0); t /= np.maximum(np.hypot(*t.T), 1e-6)[:, None]; o = np.stack([-t[:, 1], t[:, 0]], 1); k = np.sin(np.arange(len(p)) * .5 * 1.5)[:, None] * w * .62; s.wire(p + o * k, w, color); return s.wire(p - o * k, w, color)
-        lo, hi = p.min(0) - 2, p.max(0) + 2; a, b, c, d = max(int(lo[1] * K), 0), min(int(hi[1] * K), N), max(int(lo[0] * K), 0), min(int(hi[0] * K), N); im = Image.new("L", (max(d - c, 1), max(b - a, 1))); D = ImageDraw.Draw(im); z = [(x * K - c, y * K - a) for x, y in p]; D.line(z, fill=255, width=max(2, round(w * K)), joint="curve"); m = np.asarray(im, F) / 255; h = soft(m, w * .22); gy, gx = np.gradient(h); f = np.clip(.62 + (-(gx * -.6 + gy * -.8)) * -K * w * .62, .46, 1.35); q = np.s_[a:b, c:d]; sh = np.roll(soft(m, .5), (round(.8 * K), round(.5 * K)), (0, 1)); s.C[q] *= (1 - .45 * sh * (1 - m) * s.A[q])[..., None]; s.lay(q, np.clip(soft(m, .06), 0, 1), np.clip(rgb(color) * f[..., None] + (.5 * np.clip(f - 1, 0, 1))[..., None], 0, 1)); return s
+        p = p + (s.dx, s.dy); lo, hi = p.min(0) - 2, p.max(0) + 2; a, b, c, d = max(int(lo[1] * K), 0), min(int(hi[1] * K), N), max(int(lo[0] * K), 0), min(int(hi[0] * K), N); im = Image.new("L", (max(d - c, 1), max(b - a, 1))); D = ImageDraw.Draw(im); z = [(x * K - c, y * K - a) for x, y in p]; D.line(z, fill=255, width=max(2, round(w * K)), joint="curve"); m = np.asarray(im, F) / 255; h = soft(m, w * .22); gy, gx = np.gradient(h); f = np.clip(.62 + (-(gx * -.6 + gy * -.8)) * -K * w * .62, .46, 1.35); q = np.s_[a:b, c:d]; sh = np.roll(soft(m, .5), (round(.8 * K), round(.5 * K)), (0, 1)); s.C[q] *= (1 - .45 * sh * (1 - m) * s.A[q])[..., None]; s.lay(q, np.clip(soft(m, .06), 0, 1), np.clip(rgb(color) * f[..., None] + (.5 * np.clip(f - 1, 0, 1))[..., None], 0, 1)); return s
 
     def row(s, pts, size, color, kind="seed", closed=False, h=None, finish=None, light=1., wire=True, wary=.05, form=None, dim=1.):
         """Beads one after the other along a line. color may be a list that goes round."""
@@ -61,20 +66,21 @@ class Beads(Soap):
         yield s
         a = s.A.copy(); d = round(far * K); sh = np.zeros_like(a); sh[d:, round(d * .7):] = a[:-d, :-round(d * .7)]; sh = soft(sh, far * .55); s.C *= (1 - deep * np.clip(sh, 0, 1) * (1 - a))[..., None]; s.A[:] = np.maximum(old, a)
 
-    def fill(s, pts, color, size=6., ang=0., bend=.22, holes=(), pick=None, finish=None, tall=1.0, turn=60., dome=.5, loops=True, kind="seed", base=True):
-        """A body in the round: each row runs from edge to edge of the outline and round the front of the form, so beads stand closer and narrower toward the sides and the last one ends on the outline. turn: how far round the sides go, in degrees (15 is nearly flat, 60 a bottle); bend: how much the rows sag; dome: how much top and bottom turn away; pick(x, y): another color there, or None."""
-        s.count += 1; no = s.count; p = path(pts); t = math.radians(ang); R = np.array([[math.cos(t), math.sin(t)], [-math.sin(t), math.cos(t)]], F); c = (p.min(0) + p.max(0)) / 2; o = (p - c) @ R.T; hw = max(np.abs(o[:, 0]).max(), 1e-3); lo, hi = o[:, 1].min(), o[:, 1].max(); T = math.radians(turn); st, ct = math.sin(T), math.cos(T); up = .5 * bend * hw * (1 - ct) / st
+    def fill(s, pts, color, size=6., ang=0., bend=.22, holes=(), pick=None, finish=None, tall=1.0, turn=60., dome=.5, loops=True, kind="seed", base=True, edge=False):
+        """A body in the round: each row runs from edge to edge of the outline and round the front of the form, so beads stand closer and narrower toward the sides and the last one ends on the outline. turn: how far round the sides go, in degrees (15 is nearly flat, 60 a bottle); edge: one clean row along the outline, True or a color of its own; bend: how much the rows sag; dome: how much top and bottom turn away; pick(x, y): another color there, or None."""
+        s.count += 1; no = s.count; rim = path(pts); gaps = [path(h) for h in holes]; p = inset(rim, size * .80) if edge else rim; holes = [inset(h, -size * .80) for h in gaps] if edge else gaps; t = math.radians(ang); R = np.array([[math.cos(t), math.sin(t)], [-math.sin(t), math.cos(t)]], F); c = (p.min(0) + p.max(0)) / 2; o = (p - c) @ R.T; hw = max(np.abs(o[:, 0]).max(), 1e-3); lo, hi = o[:, 1].min(), o[:, 1].max(); T = math.radians(turn); st, ct = math.sin(T), math.cos(T); up = .5 * bend * hw * (1 - ct) / st
         n = max(1, round((hi - lo) / (size * tall * .95))); dv = (hi - lo) / n; xs = np.arange(-hw - 1, hw + 1, .1); rows = []; seen = lambda q: np.array(q) @ R + c
         for j in range(n):
             v = lo + dv * (j + .5); ins = np.ones(len(xs), bool)
             for z in (-.22, .22): ins &= inside(p, seen(np.stack([xs, 0 * xs + v + z * dv], 1)))
-            for h in holes: ins &= ~inside(path(h), seen(np.stack([xs, 0 * xs + v], 1)))
+            for h in holes: ins &= ~inside(h, seen(np.stack([xs, 0 * xs + v], 1)))
             k = np.flatnonzero(np.diff(np.concatenate([[0], ins.astype(int), [0]])))
             for a, b in zip(k[::2], k[1::2]):
                 x0, x1 = xs[a], xs[b - 1]
-                if x1 - x0 < size * .8: continue
+                if x1 - x0 < size * (.5 if edge else .8): continue
                 H = (x1 - x0) / 2; m = max(1, round(2 * T * H / st / size)); m = m - 1 if m > 4 and j % 2 else m; e = np.linspace(-T, T, m + 1); x = (x0 + x1) / 2 + H * np.sin(e) / st; mid = (e[1:] + e[:-1]) / 2; rows.append((j, v - up, (x[1:] + x[:-1]) / 2, np.diff(x), mid, H))
         drop = lambda th, H: bend * H * (np.cos(th) - ct) / st; dark = rgb(color) ** 1.6 * .30 + .012
+        if edge: s.back(inset(rim, size * .42), dark, [inset(g, -size * .42) for g in gaps])
         for j, v, x, w, th, H in rows:                    # the far side of the thing, dark between the beads, and the wire
             q = np.linspace(-T, T, 30); X = (x[0] - w[0] / 2 + x[-1] + w[-1] / 2) / 2 + (H - .9) * np.sin(q) / st; e = seen(np.stack([X, v + drop(q, H)], 1))
             if base: s.stroke(e[1:-1], dv * .92, dark)
@@ -83,14 +89,29 @@ class Beads(Soap):
             if loops and b[0] == a[0] + 1 and a[0] % 2 == no % 2:
                 d = 1 if a[0] % 4 < 2 else -1; k = -1 if d > 0 else 0; xa, xb = a[2][k] + d * a[3][k] / 2, b[2][k] + d * b[3][k] / 2
                 if abs(xa - xb) < size * .8: r = np.linspace(0, 1, 14); s.wire(seen(np.stack([xa + (xb - xa) * r + d * size * .22 * np.sin(r * np.pi), a[1] + (b[1] - a[1]) * r], 1)), .8)
+        put = []
         for j, v, x, w, th, H in rows:
             y = v + drop(th, H)
             for i in sorted(range(len(x)), key=lambda i: -abs(th[i])):
-                d = [dice(i, j, no * 7 + z) - .5 for z in range(4)]; X, Y = seen([x[i], y[i] + .06 * size * d[1]]); col = (pick(*seen([x[i], v + up])) if pick else None) or color; nv = dome * (v + up - (lo + hi) / 2) / ((hi - lo) / 2); nx, ny = np.array([math.sin(th[i]), nv]) @ R; f = lit_(nx, ny) * (1 + .12 * d[3]); a = math.degrees(math.atan(-bend * math.tan(th[i])) if abs(th[i]) < 1.5 else 0) + ang + 6 * d[2] * math.cos(th[i]); s.bead(X, Y, w[i] * (1.03 + .06 * d[0]), dv * (1.03 + .08 * d[2]), col, a, kind, finish, f)
+                d = [dice(i, j, no * 7 + z) - .5 for z in range(4)]; X, Y = seen([x[i], y[i] + .06 * size * d[1]]); col = (pick(*seen([x[i], v + up])) if pick else None) or color; nv = dome * (v + up - (lo + hi) / 2) / ((hi - lo) / 2); nx, ny = np.array([math.sin(th[i]), nv]) @ R; f = lit_(nx, ny) * (1 + .12 * d[3]); a = math.degrees(math.atan(-bend * math.tan(th[i])) if abs(th[i]) < 1.5 else 0) + ang + 6 * d[2] * math.cos(th[i]); put.append((X, Y)); s.bead(X, Y, w[i] * (1.03 + .06 * d[0]), dv * (1.03 + .08 * d[2]), col, a, kind, finish, f)
+        if edge:                                          # single beads where the rows left a gap, near tips and corners
+            lo_, hi_ = rim.min(0), rim.max(0); g = np.stack(np.meshgrid(np.arange(lo_[0], hi_[0], .7), np.arange(lo_[1], hi_[1], .7)), -1).reshape(-1, 2); g = g[inside(rim, g)]; g = g[away(rim, g[:, 0], g[:, 1]) > size * 1.12]
+            for h in gaps: g = g[~inside(h, g)]; g = g[away(h, g[:, 0], g[:, 1]) > size * 1.12]
+            far = np.min([np.hypot(g[:, 0] - a, g[:, 1] - b) for a, b in put], 0) if put and len(g) else np.full(len(g), 9e3)
+            while len(g) and far.max() > size * .74:
+                i = int(far.argmax()); X, Y = g[i]; d = size * min(1, max(.62, 2 * far[i] / size - 1)); nx, ny = (X - c[0]) / hw * st, dome * (Y - c[1]) / max(hi - lo, 1) * 2; s.bead(X, Y, d, d, (pick(X, Y) if pick else None) or color, ang, kind, finish, lit_(nx, ny)); far = np.minimum(far, np.hypot(g[:, 0] - X, g[:, 1] - Y))
+        for h, sign in [(rim, 1)] * bool(edge) + [(g, -1) for g in gaps] * bool(edge):
+            e = even(inset(h, sign * size * .47), .25, True); m = max(3, round(len(e) * .25 / size)); at = (np.arange(m) * len(e) / m).astype(int); d = e[(at + 4) % len(e)] - e[at - 4]; d /= np.maximum(np.hypot(*d.T), 1e-6)[:, None]; out = np.stack([d[:, 1], -d[:, 0]], 1) * (1 if area(e) > 0 else -1) * sign * .80 * st; s.wire(np.concatenate([e, e[:1]]), .9)
+            for k, (i, (dx, dy), (nx, ny)) in enumerate(zip(at, d, out)): X, Y = e[i]; j = dice(k, no, 9) - .5; s.bead(X, Y, len(e) * .25 / m * 1.02, size * (.98 + .06 * j), (pick(X, Y) if pick else None) or (edge if isinstance(edge, str) else color), math.degrees(math.atan2(dy, dx)), "seed", finish, lit_(nx, ny) * (1 + .10 * j))
         return s
+
+    def back(s, pts, c, holes=()):
+        """The far side of a thing, seen between its beads."""
+        move = lambda p: [((x + s.dx) * K, (y + s.dy) * K) for x, y in p]; im = Image.new("L", (N, N)); D = ImageDraw.Draw(im); D.polygon(move(pts), fill=255); [D.polygon(move(h), fill=0) for h in holes]; s.lay(np.s_[:], soft(np.asarray(im, F) / 255, .08), np.asarray(c, F))
 
     def stroke(s, pts, w, c):
         """A soft dark band, the inside of a thing."""
+        pts = pts + np.array([s.dx, s.dy])
         lo, hi = pts.min(0) - w, pts.max(0) + w; a, b, g, d = max(int(lo[1] * K), 0), min(int(hi[1] * K), N), max(int(lo[0] * K), 0), min(int(hi[0] * K), N); im = Image.new("L", (max(d - g, 1), max(b - a, 1))); ImageDraw.Draw(im).line([(x * K - g, y * K - a) for x, y in pts], fill=255, width=round(w * K), joint="curve"); s.lay(np.s_[a:b, g:d], soft(np.asarray(im, F) / 255, .06), np.asarray(c, F))
 
     def ball(s, x, y, r, color, size=6., ang=0., nod=20., pick=None, finish=None, kind="seed"):
@@ -107,11 +128,20 @@ class Beads(Soap):
     def coil(s, x, y, r, color, size=6., ry=None, inner=0., core=None, form=0, **k):
         """Rings, one inside the other. color may be a list from the outside in."""
         n = max(1, round((r - inner) / size)); w = (r - inner) / n; col = color if isinstance(color, (list, tuple)) else [color]; z = (ry or r) / r
+        if not inner: s.back(disc(x, y, r - w * .5, (r - w * .5) * z), (lambda c, white: c * .74 if white else c ** 1.6 * .30 + .012)(rgb(col[min(1, len(col) - 1)]), (k.get("finish") or FINISH.get(col[min(1, len(col) - 1)])) == "opaque" and col[min(1, len(col) - 1)] != JET))
         for i in range(n):
             q = r - w * (i + .5)
-            if q < w * .6: s.bead(x, y, *([w * (1.5 if core else 1.02)] * 2), core or col[min(i, len(col) - 1)], 0, "cut" if core else "seed"); break
+            if q < w * .6: s.bead(x, y, *([w * (1.5 if core else 1.02)] * 2), core or col[min(i, len(col) - 1)], 0, "cut" if core else "seed", None if core else k.get("finish")); break
             s.row(disc(x, y, q, q * z), w, col[min(i, len(col) - 1)], closed=True, form=(x, y, r / form) if form else None, **k)
         return s
+
+
+def area(p): q = np.roll(p, -1, 0); return float((p[:, 0] * q[:, 1] - q[:, 0] * p[:, 1]).sum()) / 2
+
+
+def inset(pts, d):
+    """An outline moved inward by d (outward if d is below 0)."""
+    q = even(path(pts), .5, True); t = np.roll(q, -2, 0) - np.roll(q, 2, 0); t /= np.maximum(np.hypot(*t.T), 1e-6)[:, None]; n = np.stack([-t[:, 1], t[:, 0]], 1) * (1 if area(q) > 0 else -1); r = q + n * d; ok = (inside(q, r) == (d > 0)) & (away(q, r[:, 0], r[:, 1]) >= abs(d) * .965); return r[ok] if ok.sum() > 8 else q
 
 
 def lit_(nx, ny):
