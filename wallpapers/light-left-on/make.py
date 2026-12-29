@@ -36,7 +36,10 @@ def paint(name, light, over):
     if day:                                               # its light on the clouds beside it, and the sun: one thick turn of the knife
         x, y = P["sun"]; soft = dict(mix=.5, bare=.35, fine=1.2, nicks=0, streak=2, rim=.8, wear=1.6, dry=(.25, 1.))
         for x0, x1, yy, z, a in ((x + 7, x + 46, y + 5, 5.5, "#FFE7A6"), (x - 7, x - 34, y + 3, 5., "#FFE3A0"), (x + 5, x + 34, y - 5.5, 4., "#FBE6BC"), (x - 5, x - 27, y - 6.5, 3.6, "#F6E2BE")): s.pull([(x0, yy), ((x0 + x1) / 2, yy - .8), (x1, yy + .4)], (z, z * 1.1, z * .5), a, hue(SKY[1], up(yy) + 3), load=.75, **soft)
-        s.knife(disc(x, y, 8.2), "#FFF3C2", "#FFCF62", round_=(x + 1.2, y + 1.4), mix=.36, lean=.8, bare=0, load=1.5, wear=1.4, fine=.7, streak=2.4, nicks=0); s.dab(x - 1.9, y - 2.1, -42, 8.6, 5.6, "#FFFAE2", "#FFEDB0", mix=.35, load=.9, fine=.7)
+        if name == "tall": s.knife(disc(x, y, 8.2), "#FFF3C2", "#FFCF62", round_=(x + 1.2, y + 1.4), mix=.36, lean=.8, bare=0, load=1.5, wear=1.4, fine=.7, streak=2.4, nicks=0); s.dab(x - 1.9, y - 2.1, -42, 8.6, 5.6, "#FFFAE2", "#FFEDB0", mix=.35, load=.9, fine=.7)
+        else:                                             # the same sun, and a cloud across its foot
+            s.knife(disc(x, y, 8.2), "#FFD95C", "#F6A21C", ang=62, mix=.40, lean=0, bare=0, load=1.3, wear=1.4, fine=.8, streak=1.6, rim=.7, nicks=0); s.dab(x - 1.9, y - 2.3, -42, 8.6, 5.6, "#FFF0A8", "#FFDC70", mix=.35, load=.9, fine=.7)
+            s.pull([(x - 21, y + 7.6), (x - 2, y + 6.2), (x + 24, y + 7.4)], (3, 5.6, 2.6), "#FFE7A6", "#F3C97C", load=.8, **{**soft, "dry": (.8, .9), "bare": .15})
     else:
         for i, (x, y, z) in enumerate(P["stars"]): s.dab(x, y, -35 + 50 * i, z * 1.25, z, "#FFF4CF", "#F6D88C", load=1.5, mix=.3)
     # hills, far off
