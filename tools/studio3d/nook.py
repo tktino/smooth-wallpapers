@@ -8,7 +8,7 @@ SHELVES = (.420, .531, .642, .753, .883)
 room("book-nook", hero=(0, 2.0, .22), eye=2.35, tall=4.15, wide=4.2, sun=(-.22, .36, .91), window={}, turns=False,
     shape="""
     ADD(p.z, 1)
-    ADD(p.y + .93, 2)
+    ADD(p.y + .84, 2)
     { float2 c = p.xy - float2(0, 2.50); ADD(push(length(c) - .50, p.z, .030, .015), 3)                                   // the round window
       ADD(push(abs(length(c) - .545) - .055, p.z - .02, .060, .025), 4) }
     float level[5] = {1.46, 1.00, 0.54, 0.08, -0.46};
@@ -41,16 +41,19 @@ room("book-nook", hero=(0, 2.0, .22), eye=2.35, tall=4.15, wide=4.2, sun=(-.22, 
         float2 t = rot(float2(f.x, f.y), turn); float leaf = egg(float3(t.x, t.y, f.z), float3(.043, .024, .016));
         int tone = h1(cell + 7.0) > .5 ? 16 : 15; ADD(max(leaf, (o - 1.0) * .18) * .6, tone) }
       else ADD((o - 1.15) * .16, 16) }
-    { float3 c = p - float3(-.24, -.80, .46); ADD(egg(c, float3(.14, .11, .12)), 21) ADD(rod(c, float3(.10, -.02, 0), float3(.23, .08, 0), .022), 21) ADD(ringy(float3(c.x + .14, c.z, c.y), .065, .018), 21) ADD(ball(c - float3(0, .125, 0), .030), 4) }
-    for (int i = 0; i < 2; i++) { float3 c = p - float3(.02 + .24 * float(i), -.87, .52 - .06 * float(i)); ADD(cyl(c, .065, .055, .02), 21) ADD(ringy(c - float3(0, .055, 0), .060, .010), 4) }
-    for (int i = 0; i < 3; i++) { ADD(box(p - float3(-.56, -.89 + .068 * float(i), .40), float3(.15 - .02 * float(i), .030, .10), .012), 11 + (i * 2) % 4) }
-    for (int i = 0; i < 3; i++) { float3 c = p - float3(.50 + .10 * float(i), -.87 - (i == 1 ? -.03 : 0.0), .48); float tall = i == 1 ? .085 : .055; ADD(cyl(c, .036, tall, .012), 22) ADD(egg(c - float3(0, tall + .045, 0), float3(.018, .038, .018)), 19) }
-    for (int i = 0; i < 2; i++) { float3 c = p - float3(.93 - .10 * float(i), -.88 + .02 * float(i), .62); ADD(cyl(c, .022, .045, .01), 21) ADD(max(egg(c - float3(0, .05, 0), float3(.062, .048, .062)), .04 - c.y), 20) }
+    { float3 c = p - float3(-.24, -.71, .46); ADD(egg(c, float3(.14, .11, .12)), 21) ADD(rod(c, float3(.10, -.02, 0), float3(.23, .08, 0), .022), 21) ADD(ringy(float3(c.x + .14, c.z, c.y), .065, .018), 21) ADD(ball(c - float3(0, .125, 0), .030), 4) }
+    for (int i = 0; i < 2; i++) { float3 c = p - float3(.02 + .24 * float(i), -.78, .52 - .06 * float(i)); ADD(cyl(c, .065, .055, .02), 21) ADD(ringy(c - float3(0, .055, 0), .060, .010), 4) }
+    for (int i = 0; i < 3; i++) { ADD(box(p - float3(-.56, -.80 + .068 * float(i), .40), float3(.15 - .02 * float(i), .030, .10), .012), 11 + (i * 2) % 4) }
+    for (int i = 0; i < 3; i++) { float3 c = p - float3(.50 + .10 * float(i), -.78 - (i == 1 ? -.03 : 0.0), .48); float tall = i == 1 ? .085 : .055; ADD(cyl(c, .036, tall, .012), 22) ADD(egg(c - float3(0, tall + .045, 0), float3(.018, .038, .018)), 19) }
+    for (int i = 0; i < 2; i++) { float3 c = p - float3(.93 - .10 * float(i), -.79 + .02 * float(i), .62); ADD(cyl(c, .022, .045, .01), 21) ADD(max(egg(c - float3(0, .05, 0), float3(.062, .048, .062)), .04 - c.y), 20) }
     """, look="""
     if (id < 1.5) { float g = fract(p.x / .21 + .5); m = paint(p, lin(0x506078) * (.92 + .16 * h1(float3(floor(p.x / .21 + .5), 1.0, 1.0)))); if (g < .035 || g > .965) m.col *= .6; }
     else if (id < 2.5) m = boards(p, lin(0x4A2A18), lin(0x6E4226), .22);
-    else if (id < 3.5) { float c = clamp(length(p.xy - float2(0, 2.50)) / .5, 0.0, 1.0); float up = clamp((p.y - 2.0) / 1.0, 0.0, 1.0); m = paint(p, mix(lin(0x6E3A58), lin(0x1C2148), up)); float s[4] = {.16, .10, .22, .30}; m.glow = float3(.95, .48, .22) * pow(c, 5.0) * s[L];
-      float2 cell = floor(p.xy * 17.0); float2 f = p.xy * 17.0 - cell - .5; if (h1(float3(cell.x, cell.y, 3.0)) > .86 && length(f) < .10) m.glow += float3(.9, .8, .6); }
+    else if (id < 3.5) { float up = clamp((p.y - 2.0) / 1.0, 0.0, 1.0);
+      if (L == 1) { m = paint(p, mix(lin(0x5E8FB8), lin(0x1F4F86), up)); float cl = smoothstep(.52, .72, noise(float3(p.x * 4.0, p.y * 9.0, 2.0))); m.col = mix(m.col, lin(0xAFC6DA), cl * .7); }
+      else { m = paint(p, mix(lin(0x5A3052), lin(0x141A3C), up)); float c = clamp(length(p.xy - float2(0, 2.50)) / .5, 0.0, 1.0); m.glow = float3(.95, .48, .22) * pow(c, 5.0) * .16;
+        float2 cell = floor(p.xy * 13.0); float2 at = float2(h1(float3(cell.x, cell.y, 3.0)), h1(float3(cell.x, cell.y, 4.0))) * .7 + .15; float big = h1(float3(cell.x, cell.y, 5.0));
+        if (h1(float3(cell.x, cell.y, 6.0)) > .80 && length(p.xy * 13.0 - cell - at) < .05 + .09 * big) m.glow += float3(.9, .8, .6) * (.5 + big); } }
     else if (id < 4.5) m = gilt(p, lin(0xC8912F));
     else if (id < 5.5) m = wood(p, lin(0x5A2F17), lin(0x8A5029));
     else if (id < 6.5) m = wood(p, lin(0x2E170C), lin(0x472613));
@@ -66,5 +69,5 @@ room("book-nook", hero=(0, 2.0, .22), eye=2.35, tall=4.15, wide=4.2, sun=(-.22, 
     else if (id < 20.5) { m = lacquer(lin(0xB4432C), .3); m.col *= .85 + .3 * noise(p * 14.0); }
     else if (id < 21.5) m = lacquer(lin(0xEDE3CF), .05);
     else m = lacquer(lin(0xB0302A), .1);
-    """, lamp=[((0, 2.50, .75), .22, (.62, .42, .24)), ((-1.3, .9, 1.6), .25, (.80, .52, .28)), ((.60, -.52, .80), .06, (.55, .28, .10))],
-    lights={0: dict(lamp=6.0), 1: dict(lamp=5.0, power=3.6, room=(.42, .40, .40)), 2: dict(lamp=16.0), 3: dict(lamp=22.0, power=.30, room=(.022, .028, .055), much=.22)})
+    """, lamp=[((0, 2.50, .95), .35, (.55, .38, .22)), ((-1.3, 1.2, 2.2), .60, (.90, .62, .36)), ((.55, -.30, 1.10), .14, (.90, .48, .18))],
+    lights={0: dict(lamp=8.0), 1: dict(lamp=9.0, power=2.4, room=(.62, .58, .56)), 2: dict(lamp=16.0), 3: dict(lamp=30.0, power=.22, room=(.040, .044, .075), much=.32)})
