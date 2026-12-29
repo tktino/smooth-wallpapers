@@ -109,7 +109,7 @@ THINGS = {
       for (int i = 0; i < 2; i++) { float z = i == 0 ? -.23 : .23; float3 g = c - float3(0, 0, z); float disc_ = max(length(g.xy) - .62, abs(g.z) - .115); ADD((disc_ - .045) * .9, 79) }
       ADD(cyl(float3(c.x, c.z, c.y), .15, .20, .02), 86)
       ADD(hoop(c - float3(0, 0, .40), .40, .040), 71) ADD(egg(c - float3(0, 0, .39), float3(.19, .19, .075)), 13) }
-    ADD(bar_(q, float3(.0, -.20, 0), float3(.02, .62, 0), .030, .030), 71) ADD(bar_(q, float3(.02, .62, 0), float3(.30, .72, .02), .030, .030), 71)
+    { float3 last = float3(.0, -.20, 0); for (int i = 1; i <= 12; i++) { float k = float(i) / 12.0; float j = 1.0 - k; float3 nx = float3(2.0 * j * k * -.04 + k * k * .32, j * j * -.20 + 2.0 * j * k * .80 + k * k * .76, .02 * k); ADD(bar_(q, last, nx, .030, .030), 71) last = nx; } }
     ADD(hoop(q - float3(.50, .76, .02), .19, .055), 72)
 """, ""),
     "wheelbarrow": ("""
