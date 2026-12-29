@@ -108,7 +108,7 @@ THINGS = {
 """, ""),
     "horn": ("""
     float3 q = turny(turnx(p, .12), -.30);
-    ADD(egg(q - float3(-.66, -.16, 0), float3(.32, .36, .32)), 113) ADD(cyl(float3(q.y + .16, q.x + .32, q.z), .10, .08, .02), 13)
+    ADD(egg(q - float3(-.66, -.16, 0), float3(.32, .36, .32)), 73) ADD(cyl(float3(q.y + .16, q.x + .32, q.z), .10, .08, .02), 13)
     ADD(bar_(q, float3(-.34, -.16, 0), float3(-.02, -.16, 0), .10, .10), 13)
     { float3 c = q - float3(-.02, .14, 0); ADD(max(both(abs(length(c.xy) - .30) - .085, abs(c.z) - .085, .04), c.x * -1.0 - .0) * .9, 13) }
     ADD(bar_(q, float3(-.02, .44, 0), float3(.16, .44, 0), .085, .10), 13) ADD(bar_(q, float3(.16, .44, 0), float3(.50, .44, 0), .10, .20), 13) ADD(bar_(q, float3(.50, .44, 0), float3(.74, .44, 0), .20, .42), 13)
