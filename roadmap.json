@@ -430,6 +430,11 @@
      "t": "While a theme or icon set arrives, you see what is coming",
      "s": "next",
      "who": "app"
+    },
+    {
+     "t": "Settings in five named sections, with more space between them",
+     "s": "next",
+     "who": "app"
     }
    ]
   },
@@ -479,6 +484,28 @@
      "t": "Any app can keep its own icon, and one tap brings all back",
      "s": "next",
      "who": "nvidia"
+    }
+   ]
+  },
+  {
+   "name": "1.62",
+   "title": "Settings, simple or complete",
+   "state": "next",
+   "items": [
+    {
+     "t": "A short page for everybody, and every setting one step behind",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "One switch shows every setting at once",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "New settings for those who tune everything",
+     "s": "next",
+     "who": "signs"
     }
    ]
   },
