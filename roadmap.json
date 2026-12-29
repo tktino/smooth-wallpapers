@@ -527,6 +527,28 @@
    ]
   },
   {
+   "name": "1.64",
+   "title": "The real sky",
+   "state": "later",
+   "items": [
+    {
+     "t": "The moon in its true phase, where it really stands at that hour",
+     "s": "later",
+     "who": "nvidia"
+    },
+    {
+     "t": "Saturn, Jupiter and the other bright planets in their place",
+     "s": "later",
+     "who": "nvidia"
+    },
+    {
+     "t": "In the wallpapers you have and in new ones, worked out on your phone",
+     "s": "later",
+     "who": "app"
+    }
+   ]
+  },
+  {
    "name": "2.0",
    "title": "Your photo, your whole home",
    "state": "next",
