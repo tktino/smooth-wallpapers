@@ -2716,6 +2716,46 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "clay-and-paper",
+   "name": "Clay and Paper",
+   "about": "Cut from warm paper with scissors, two or three pieces each and a few strokes of ink: a paper plane, a top, a cat.",
+   "tags": [
+    "paper",
+    "cut paper",
+    "ink",
+    "brush",
+    "earth",
+    "warm",
+    "handmade"
+   ],
+   "colors": [
+    "#D0694A",
+    "#E7D6B2",
+    "#7C8748",
+    "#5B87B1",
+    "#DCA546",
+    "#B184B8",
+    "#35291F"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

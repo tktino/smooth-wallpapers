@@ -35,7 +35,8 @@
     "after-the-shears",
     "lamplit-landing",
     "wire-wings",
-    "eiderdown-hills"
+    "eiderdown-hills",
+    "the-way-over"
    ]
   },
   {
@@ -97,7 +98,8 @@
     "red-rowboat",
     "ripple-pond",
     "after-the-shears",
-    "lamplit-landing"
+    "lamplit-landing",
+    "the-way-over"
    ]
   },
   {
@@ -130,7 +132,8 @@
     "shingle-bay",
     "paper-fleet",
     "red-rowboat",
-    "eiderdown-hills"
+    "eiderdown-hills",
+    "the-way-over"
    ]
   },
   {
@@ -11201,6 +11204,180 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 75,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   }
+  },
+  {
+   "id": "the-way-over",
+   "name": "The Way Over",
+   "kind": "scene",
+   "about": "A few sheets of warm paper, one brush, no hurry.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "the-way-over",
+   "icons": "clay-and-paper",
+   "shape": "Pebble",
+   "font": "Lora",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/the-way-over/preview/day.webp",
+     "bytes": 60340,
+     "sha256": "5546e56d113e4a07ccedae0e5f7c8b96918db8369054d5e826f41bc18680dc24",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/the-way-over/preview/night.webp",
+     "bytes": 54084,
+     "sha256": "170210d5c71f408c1f2eec55b5629649d1b9d81de4522c3fa8022db7d4f89d76",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/the-way-over/day/border.webp",
+     "bytes": 16744,
+     "sha256": "b22f4ab66254b53850c326a17557731a0a9974c9253f8f37e1ad0758234a53d0",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/the-way-over/day/dock.webp",
+     "bytes": 20348,
+     "sha256": "bab5c51b51d1a02c1d6abf6b48ccb02bf6a290851b07ff6752017c62bd8724fe",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/the-way-over/day/plate-0.webp",
+     "bytes": 1410,
+     "sha256": "447b9acba3b5e39f4fb2f605c605f9eb0399bcbaa09cd3f7724784757d997217",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/the-way-over/day/plate-1.webp",
+     "bytes": 1334,
+     "sha256": "ec4db4dfd3b9cd76668dbf9d9db34acc12fdf4029f2d11aff0b00564692866f8",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/the-way-over/day/plate-2.webp",
+     "bytes": 1364,
+     "sha256": "7d90e63faebe7603f6c2e0b8097807a60a1feb730d09bd817d9a2d6ba304f7fd",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/the-way-over/day/tile.webp",
+     "bytes": 44,
+     "sha256": "a6541b44e6755f6f2e069babf7d73479dffe7170835a380456d5cd975f436cc1",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/the-way-over/night/border.webp",
+     "bytes": 15618,
+     "sha256": "005b456c0916d28b95fff98090d6d19a1f3c3c604047eddb7ac48f96e003325f",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/the-way-over/night/dock.webp",
+     "bytes": 19332,
+     "sha256": "4fdb82e59048609436d75175d566408eb40a969e0c8ae1aed216543d9465e65e",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/the-way-over/night/plate-0.webp",
+     "bytes": 780,
+     "sha256": "afa8bccfd9cf37e588c005dcb65455b0692a7ab9f519fff92cae14fdf427c078",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/the-way-over/night/plate-1.webp",
+     "bytes": 656,
+     "sha256": "5c7cf9224136ecfda452e35cd22032fae55e19be45a48ec6ee0b62a55bc64469",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/the-way-over/night/plate-2.webp",
+     "bytes": 638,
+     "sha256": "be6f0d1b22f89077c6ccaeefbbd155569fefab41ad5519b866623f17b78fd8eb",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/the-way-over/night/tile.webp",
+     "bytes": 44,
+     "sha256": "b6c4ba293bb7056b7ab8883873bd1c0df1a485c357e86abf71a091d826f34ad6",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 78312,
+   "day": {
+    "ink": "#33251D",
+    "panel": "#F6EBD3",
+    "accent": "#A6401F",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#33251D",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F3E8D2",
+    "panel": "#2A2023",
+    "accent": "#E9A05F",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F3E8D2",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
      "inset": 24
     },
     "dock": {

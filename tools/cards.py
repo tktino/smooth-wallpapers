@@ -460,6 +460,17 @@ def binding(s, night, dock):
     s.lay("#26375F" if not night else "#8FA4D6", soft(s.e * 3) * soft((.62 - np.abs(s.e - w)) * 4))
 
 
+def snips(s, night, dock):
+    """Strips of warm paper cut by hand and laid over each other, with a dry stroke of ink on every second one."""
+    v = around(s, 24, 3.2) % 24; k = 1 if not night else .74; t = 2 * np.pi * v / 24; far = 5.9 + .34 * np.sin(t) + .22 * np.sin(2 * t + 1.1) + .16 * np.sin(4 * t + .5)
+    s.lay("#0C1018", np.exp(-(np.maximum(s.e - far, 0) / 1.1) ** 1.4) * soft(s.e * 3) * .36)
+    for a, b, c, ink in ((12, 24, "#E2D0AA", 1), (-.6, 12.6, "#CC6547", 0)):
+        lean = .10 * (s.e - 3); u = (v + 12 - (a + b) / 2) % 24 - 12 - lean; half = (b - a) / 2; on = soft((half - np.abs(u)) * 3.5); body = on * soft(s.e * 3) * soft((far - s.e) * 3)
+        if not ink: s.lay("#1A0E08", np.exp(-(np.maximum(np.abs(u) - half, 0) / .7) ** 1.4) * soft(s.e * 3) * soft((far - s.e) * 3) * .42)
+        s.lay(np.clip(rgb(c) * k * (1.02 - .05 * (s.up + s.left))[..., None], 0, 1), body); s.lay("#FFF6E0", body * soft((.30 - np.abs(np.abs(u) - half + .30)) * 4) * .30 * k)
+        q = u / (half * .72); thick = .56 * np.clip(1 - np.abs(q) ** 3, 0, 1) * (1 - .35 * np.clip(q, 0, 1)); s.lay("#2E231D" if ink or not night else "#EBD9B4", body * soft((thick - np.abs(s.e - 3.1 + .28 * np.sin(2.4 * q))) * 4) * soft((1 - np.abs(q)) * 8) * (.95 if ink else .80))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -512,6 +523,7 @@ OF = {
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),
     "wire-wings": ("strung-beads", strand, 0, 24, 24, "Lora", "Circle", "Wire Wings", "Somebody had patience, wire and a jar of glass beads.", ("#12323A", "#FBF3E0", "#0B6A6E"), ("#EAF1FA", "#152040", "#F2C14E")),
     "eiderdown-hills": ("patchwork", binding, 0, 24, 24, "Nunito", "Soft", "Eiderdown Hills", "A countryside sewn from scraps, soft as a quilt.", ("#26304E", "#FDF4DF", "#B5302B"), ("#F6EDD8", "#18233F", "#F2BE55")),
+    "the-way-over": ("clay-and-paper", snips, 0, 24, 24, "Lora", "Pebble", "The Way Over", "A few sheets of warm paper, one brush, no hurry.", ("#33251D", "#F6EBD3", "#A6401F"), ("#F3E8D2", "#2A2023", "#E9A05F")),
 }
 
 

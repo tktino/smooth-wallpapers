@@ -917,6 +917,11 @@ Plump little cushions pieced from printed cotton and quilted by hand: a camera, 
 Eiderdown Hills	Daunendeckenhügel
 Hills and fields sewn into one soft quilt, with a small house on it. At night its windows are lit, and a button is the moon.	Hügel und Felder, zu einer weichen Decke zusammengenäht, darauf ein kleines Haus. Nachts leuchten seine Fenster, und ein Knopf ist der Mond.
 A countryside sewn from scraps, soft as a quilt.	Eine Landschaft aus Stoffresten, weich wie eine Steppdecke.
+Clay and Paper	Ton und Papier
+Cut from warm paper with scissors, two or three pieces each and a few strokes of ink: a paper plane, a top, a cat.	Mit der Schere aus warmem Papier geschnitten, zwei oder drei Stücke und ein paar Tuschestriche: Flieger, Kreisel, Katze.
+The Way Over	Der Weg hinüber
+Paper hills, one path over the top, and a small house far away. At night its window is lit.	Hügel aus Papier, ein Weg über die Kuppe und weit weg ein kleines Haus. Nachts leuchtet sein Fenster.
+A few sheets of warm paper, one brush, no hurry.	Ein paar Bogen warmes Papier, ein Pinsel, keine Eile.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1840,6 +1845,11 @@ Plump little cushions pieced from printed cotton and quilted by hand: a camera, 
 Eiderdown Hills	Les collines d’édredon
 Hills and fields sewn into one soft quilt, with a small house on it. At night its windows are lit, and a button is the moon.	Des collines et des champs cousus en un doux édredon, avec une petite maison dessus. La nuit, ses fenêtres s’allument, et un bouton fait la lune.
 A countryside sewn from scraps, soft as a quilt.	Une campagne cousue de bouts de tissu, douce comme un édredon.
+Clay and Paper	Argile et papier
+Cut from warm paper with scissors, two or three pieces each and a few strokes of ink: a paper plane, a top, a cat.	Découpé aux ciseaux dans du papier chaud, deux ou trois morceaux et un peu d’encre : un avion, une toupie, un chat.
+The Way Over	Par-delà la colline
+Paper hills, one path over the top, and a small house far away. At night its window is lit.	Des collines de papier, un chemin qui passe la crête et une petite maison au loin. La nuit, sa fenêtre est éclairée.
+A few sheets of warm paper, one brush, no hurry.	Quelques feuilles de papier chaud, un pinceau, rien ne presse.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2770,6 +2780,11 @@ Plump little cushions pieced from printed cotton and quilted by hand: a camera, 
 Eiderdown Hills	Colinas de edredón
 Hills and fields sewn into one soft quilt, with a small house on it. At night its windows are lit, and a button is the moon.	Colinas y campos cosidos en una suave colcha, con una casita encima. De noche se iluminan sus ventanas y un botón es la luna.
 A countryside sewn from scraps, soft as a quilt.	Un paisaje cosido con retales, suave como una colcha.
+Clay and Paper	Arcilla y papel
+Cut from warm paper with scissors, two or three pieces each and a few strokes of ink: a paper plane, a top, a cat.	Recortado a tijera en papel cálido, dos o tres piezas y unos trazos de tinta: un avión, una peonza, un gato.
+The Way Over	El camino al otro lado
+Paper hills, one path over the top, and a small house far away. At night its window is lit.	Colinas de papel, un camino que pasa la cima y una casita a lo lejos. De noche, su ventana está encendida.
+A few sheets of warm paper, one brush, no hurry.	Unas hojas de papel cálido, un pincel y ninguna prisa.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3718,6 +3733,11 @@ Plump little cushions pieced from printed cotton and quilted by hand: a camera, 
 Eiderdown Hills	羽根布団の丘
 Hills and fields sewn into one soft quilt, with a small house on it. At night its windows are lit, and a button is the moon.	丘と畑を縫い合わせた、一枚のやわらかなキルト。その上に小さな家。夜は窓に灯りがともり、ボタンが月になります。
 A countryside sewn from scraps, soft as a quilt.	はぎれで縫った田園、キルトのようにやわらか。
+Clay and Paper	土と紙
+Cut from warm paper with scissors, two or three pieces each and a few strokes of ink: a paper plane, a top, a cat.	あたたかな色の紙をはさみで切り、二、三枚重ねて墨の線を少し。紙飛行機、こま、ねこ。
+The Way Over	丘の向こうへ
+Paper hills, one path over the top, and a small house far away. At night its window is lit.	紙の丘、頂を越える一本の道、遠くに小さな家。夜は窓に灯りがともります。
+A few sheets of warm paper, one brush, no hurry.	あたたかな紙を数枚、筆を一本、急がずに。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4666,3 +4686,8 @@ Plump little cushions pieced from printed cotton and quilted by hand: a camera, 
 Eiderdown Hills	솜이불 언덕
 Hills and fields sewn into one soft quilt, with a small house on it. At night its windows are lit, and a button is the moon.	언덕과 들판을 이어 꿰맨 포근한 퀼트 한 장, 그 위의 작은 집. 밤이면 창에 불이 켜지고 단추가 달이 돼요.
 A countryside sewn from scraps, soft as a quilt.	자투리 천으로 꿰맨 시골 풍경, 퀼트처럼 포근하게.
+Clay and Paper	흙과 종이
+Cut from warm paper with scissors, two or three pieces each and a few strokes of ink: a paper plane, a top, a cat.	따뜻한 색종이를 가위로 오려 두세 장 겹치고 먹선 몇 줄을 더했어요. 종이비행기, 팽이, 고양이.
+The Way Over	언덕 너머로
+Paper hills, one path over the top, and a small house far away. At night its window is lit.	종이 언덕, 꼭대기를 넘는 길 하나, 멀리 작은 집. 밤이면 창에 불이 켜져요.
+A few sheets of warm paper, one brush, no hurry.	따뜻한 종이 몇 장, 붓 하나, 서두를 것 없이.
