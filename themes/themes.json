@@ -34,7 +34,8 @@
     "ripple-pond",
     "after-the-shears",
     "lamplit-landing",
-    "wire-wings"
+    "wire-wings",
+    "eiderdown-hills"
    ]
   },
   {
@@ -68,7 +69,8 @@
     "ripple-pond",
     "after-the-shears",
     "lamplit-landing",
-    "wire-wings"
+    "wire-wings",
+    "eiderdown-hills"
    ]
   },
   {
@@ -127,7 +129,8 @@
     "slow-parade",
     "shingle-bay",
     "paper-fleet",
-    "red-rowboat"
+    "red-rowboat",
+    "eiderdown-hills"
    ]
   },
   {
@@ -6674,6 +6677,180 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 78,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   }
+  },
+  {
+   "id": "eiderdown-hills",
+   "name": "Eiderdown Hills",
+   "kind": "scene",
+   "about": "A countryside sewn from scraps, soft as a quilt.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "eiderdown-hills",
+   "icons": "patchwork",
+   "shape": "Soft",
+   "font": "Nunito",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/eiderdown-hills/preview/day.webp",
+     "bytes": 84562,
+     "sha256": "5201075f95b21d56fc15da3ac5ef9c2ca3ae7893fdb4e9c070385e3e0931cc4e",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/eiderdown-hills/preview/night.webp",
+     "bytes": 66290,
+     "sha256": "614fc1ba98dbf25753101390d80c6b047a3fa4a76bc9f4b878818fb3e0f15951",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/eiderdown-hills/day/border.webp",
+     "bytes": 25510,
+     "sha256": "bccb0b26960e958c465ad7081ef635e63bb76d186784149f49bd7ca978166456",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/eiderdown-hills/day/dock.webp",
+     "bytes": 32672,
+     "sha256": "1c499cb9d04a7f73faec59d5078e93a3373e30079c9367743a0c7cc913e7cc62",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/eiderdown-hills/day/plate-0.webp",
+     "bytes": 1344,
+     "sha256": "66983c93fdd6226207fc88b9ff551ff209db95ecd09477773c6b0e3c8b121ae3",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/eiderdown-hills/day/plate-1.webp",
+     "bytes": 1212,
+     "sha256": "b263d6684f0e3de535d43053013553aa4f03c8d64eff78ab22b3d4e972ed00b8",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/eiderdown-hills/day/plate-2.webp",
+     "bytes": 1422,
+     "sha256": "cad6d7ff5bdf86dec4de0ab2df72c8c649a9fe9ccdc7d152c06095f56b9b8e83",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/eiderdown-hills/day/tile.webp",
+     "bytes": 44,
+     "sha256": "a4d53021048ee51e7ed76953a439fd3cb173efd7fb3449a922063f7199e76cdb",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/eiderdown-hills/night/border.webp",
+     "bytes": 23966,
+     "sha256": "8b3ec399942fa1eb436d5ea58eaa03026a2d50aa373b8aee763462ee379f0fe8",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/eiderdown-hills/night/dock.webp",
+     "bytes": 30662,
+     "sha256": "b6f02795d3ba3e2f25b90eb8a2f022852d969609df3e6dcf40ffd1f466be53da",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/eiderdown-hills/night/plate-0.webp",
+     "bytes": 590,
+     "sha256": "c7563774653051f2ce60d0b1eff12382308efa077489c6968240d475207b9d1a",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/eiderdown-hills/night/plate-1.webp",
+     "bytes": 802,
+     "sha256": "5ce54b0ca3275b3ea1dd471b1707d4ca9e464037f7c9a79c821da21478cddbd5",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/eiderdown-hills/night/plate-2.webp",
+     "bytes": 770,
+     "sha256": "bf7ec2e7f2a6a7457ba62df0045caf0cab055a79eafed7646605b63b37cdbeaf",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/eiderdown-hills/night/tile.webp",
+     "bytes": 44,
+     "sha256": "5762ca4ef1ca00fefbd8129fc5d1c9a309b9325e232837d796ca565c1ef609de",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 119038,
+   "day": {
+    "ink": "#26304E",
+    "panel": "#FDF4DF",
+    "accent": "#B5302B",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#26304E",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F6EDD8",
+    "panel": "#18233F",
+    "accent": "#F2BE55",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F6EDD8",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
      "inset": 24
     },
     "dock": {
