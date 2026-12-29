@@ -26,9 +26,9 @@ static float chalk_(float2 p) { float d = line2(p, float2(-.64, -.09), float2(.6
     return d; }
 // black and white paint on wood, rubbed off along the edges
 static Look striped(float2 a, float3 p, float edge) { float c = fract((a.x + a.y * .9) / .42); Look m = enamel(c < .5 ? 0x101015 : 0xE6E2D8); m.coat = .5; m.coatrough = .25;
-    if (edge > -.020 + .045 * (noise(p * 17) - .35)) { m.col = lin(0x9A6630) * (.85 + .3 * noise(float3(p.x * 4, p.y * 45, p.z * 45))); m.coat = .2; m.coatrough = .4; } return m; }
+    if (edge > .007 + .03 * (noise(p * 17) - .5)) { m.col = lin(0x9A6630) * (.85 + .3 * noise(float3(p.x * 4, p.y * 45, p.z * 45))); m.coat = .2; m.coatrough = .4; } return m; }
 // the ring of numbers round the lock, drawn as on a counter
-static Look numbers_(float2 p) { float2 q = p - float2(-.27, .30); float r = length(q); float turn = atan2(q.x, q.y) / 6.28318; Look m = enamel(0xD9D2BF); m.coat = .6; m.coatrough = .15;
+static Look numbers_(float2 p) { float2 q = (p - float2(-.22, .31)) / .81; float r = length(q); float turn = atan2(q.x, q.y) / 6.28318; Look m = enamel(0xD9D2BF); m.coat = .6; m.coatrough = .15;
     float tick = abs(fract(turn * 40 + .5) - .5) / 40 * 6.28318 * r; bool ink = tick < .0045 && r > .192 && r < .212;
     int i = (int(floor(turn * 8 + .5)) + 8) % 8; float a = float(i) * .785398; float2 c = q - float2(sin(a), cos(a)) * .158; const int bits[8] = {0x3F, 0x06, 0x5B, 0x4F, 0x66, 0x6D, 0x7D, 0x07}; int b = bits[i];
     float2 A = float2(-.012, .022), B = float2(.012, .022), C = float2(.012, 0), D = float2(.012, -.022), E_ = float2(-.012, -.022), F_ = float2(-.012, 0); float d = 1;
@@ -46,12 +46,12 @@ static Look other(int k, float3 p, float3 n) { Look m = enamel(0x808080);
     else if (k == 28) m = enamel(0x083098);                                 // cobalt
     else if (k == 29) m = brass();
     else if (k == 30) m = enamel(0x3A189C);                                 // violet slate
-    else if (k == 31) m = striped(p.xy, p, box2(p.xy - float2(0, .47), float2(.86, .115), .035));
-    else if (k == 32) { float2 a = lid(p.xy); m = striped(a, p, box2(a - float2(.84, .045), float2(.86, .112), .035)); }
+    else if (k == 31) m = striped(p.xy, p, min(box2(p.xy - float2(0, .47), float2(.86, .115), .035) + .02, abs(p.z) - .115));
+    else if (k == 32) { float2 a = lid(p.xy); m = striped(a, p, min(box2(a - float2(.84, .045), float2(.86, .112), .035) + .02, abs(p.z) - .115)); }
     else if (k == 33) m = enamel(0xD9D4C8);                                 // white paint
     else if (k == 34) m = glaze(p, n, bubble_back(p.xy), 0x07605F, 0x022A33);
     else if (k == 35) m = glaze(p, n, bubble_front(p.xy), 0xC9B994, 0x8A5A2C);
-    else if (k == 36) { float c = smoothstep(.016, .007, chalk_(p.xy) + .012 * (noise(p * 60) - .5)); float dust = .5 + .5 * noise(p * 5); m.col = mix(float3(.012, .016, .017) * (.8 + .6 * dust), lin(0xE9E7DF), c * (.72 + .5 * noise(p * 90))); m.rough = .95; m.coat = .06; m.coatrough = .6; }
+    else if (k == 36) { float c = smoothstep(.011, .005, chalk_(p.xy) + .012 * (noise(p * 60) - .5)); float dust = .5 + .5 * noise(p * 5); m.col = mix(float3(.012, .016, .017) * (.8 + .6 * dust), lin(0xE9E7DF), c * (.72 + .5 * noise(p * 90))); m.rough = .95; m.coat = .06; m.coatrough = .6; }
     else if (k == 37) { m = enamel(0x3A189C); m.col = lin(0x3A189C) * (.82 + .36 * noise(float3(p.x * 3, p.y * 38, p.z * 38))); m.coat = .7; m.coatrough = .14; }   // painted wood
     else if (k == 38) m = numbers_(p.xy);
     else if (k == 39) { m = steel(lin(0xD9A441), .10); m.glow = lin(0xD9A441) * .22; }   // gold
@@ -136,7 +136,7 @@ THINGS = {
       for (int i = 0; i < 3; i++) { float2 b = rot(w.xy, 1.0472 * float(i) + .26); ADD(max(length(float2(b.y, w.z)) - .032, abs(b.x) - .30), 29)
         ADD(length(float3(abs(b.x) - .37, b.y, w.z)) - .058, 29) }
       ADD(disc(w, .095, .060, .03), 29) ADD(disc(w + float3(0, 0, .09), .055, .08, .01), 12) }
-    { float3 d = p - float3(-.27, .30, .525); ADD(disc(d, .235, .022, .010), 29) ADD(disc(d - float3(0, 0, .016), .216, .022, .006), 38) ADD(disc(d - float3(0, 0, .05), .105, .045, .02), 12) ADD(disc(d - float3(0, 0, .10), .055, .025, .012), 29) ADD(box(d - float3(0, .075, .098), float3(.010, .028, .008), .004), 25) }
+    { float3 d = (p - float3(-.22, .31, .525)) / .81; ADD(disc(d, .235, .027, .012) * .81, 29) ADD(disc(d - float3(0, 0, .020), .216, .027, .007) * .81, 38) ADD(disc(d - float3(0, 0, .062), .105, .055, .025) * .81, 12) ADD(disc(d - float3(0, 0, .123), .055, .031, .015) * .81, 29) ADD(box(d - float3(0, .075, .121), float3(.010, .028, .010), .005) * .81, 25) }
     ADD(box(float3(abs(p.x) - .55, p.y + .80, abs(p.z + .04) - .28), float3(.13, .09, .12), .05), 12)
     ADD(push(abs(box2(p.xy - float2(.02, .03), float2(.615, .585), .10)) - .011, p.z - .445, .012, .006), 25)
 """, ""),
