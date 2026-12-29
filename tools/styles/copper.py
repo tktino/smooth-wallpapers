@@ -24,11 +24,11 @@ def ramp(m, e):
     c = [lin(v) for v in METAL[m].split()]; return np.stack([np.interp(e, STOPS, [v[i] for v in c]) for i in range(3)], -1).astype(F)
 
 
-def sheet(poly, m="copper", dent=5.2, rim=0, flat=8, inlay=(), seams=(), holes=(), age=0., deep=1., form="plate", mid=None, bow=0, bare=(), seed=0):
+def sheet(poly, m="copper", dent=5.2, rim=0, flat=8, inlay=(), seams=(), holes=(), age=0., deep=1., form="plate", mid=None, bow=0, bare=(), rain=False, shine=.42, seed=0):
     """One sheet of metal. dent: how large the hammer marks are (0: smooth and polished); rim: how thick its rolled edge is; flat: how high it is beaten out; inlay: (metal, outline) let into it; seams: (path, width), folds
-    that stand up; age: how much green has grown on it; deep: how deep the marks are; form: plate, or turned (a vessel: it mirrors in upright bands, and the marks go round it, bent by bow), or bead (small and round: one soft light and no bands); mid: marks in circles round this
-    point; bare: (x, y, radius), where the green is rubbed off."""
-    return dict(q=P(poly), m=m, dent=dent, rim=rim, flat=flat, inlay=[(c, P(q)) for c, q in inlay], seams=[(P(q), w) for q, w in seams], holes=[P(h) for h in holes], age=age, deep=deep, form=form, mid=[mid] if mid else [], bow=bow, bare=[([(x, y)], r) for x, y, r in bare], seed=seed, w=0)
+    that stand up; age: how much green has grown on it; deep: how deep the marks are; form: plate, or turned (a vessel: it mirrors in upright bands, and the marks go round it, bent by bow), long (the same lying down: a body or a neck, light along its back), or bead (small and round: one soft light and no bands); mid: marks in circles round this
+    point; bare: (x, y, radius), where the green is rubbed off; rain: whether water runs down it; shine: how much the green still mirrors."""
+    return dict(q=P(poly), m=m, dent=dent, rim=rim, flat=flat, inlay=[(c, P(q)) for c, q in inlay], seams=[(P(q), w) for q, w in seams], holes=[P(h) for h in holes], age=age, deep=deep, form=form, mid=[mid] if mid else [], bow=bow, bare=[([(x, y)], r) for x, y, r in bare], rain=rain, shine=shine, seed=seed, w=0)
 
 
 def rod(path, w, m="copper", dent=0, **k): return dict(sheet(path, m, dent, flat=0, **k), w=w)
@@ -88,6 +88,9 @@ def lay(t, s, i=0):
     if s["form"] == "turned":
         on = a > .5; some = on.any(1); L = np.where(some, on.argmax(1), 0).astype(F); Q = np.where(some, ww - on[:, ::-1].argmax(1), ww).astype(F); idx = np.arange(hh); L, Q = np.interp(idx, idx[some], L[some]), np.interp(idx, idx[some], Q[some]); half = np.maximum((Q - L) / 2, 1); half = np.convolve(np.pad(half, 20, "edge"), np.ones(41) / 41, "valid"); c = ((L + Q) / 2)[:, None]; nx = np.clip((np.arange(ww)[None] - c) / half[:, None], -1, 1) * .97; ny = np.broadcast_to(np.clip(-np.gradient(half) * .8, -.5, .5)[:, None], nx.shape) * np.sqrt(1 - nx ** 2)
         nx, ny = nx + mx * 1.5 - hx * k * .4, ny + my * 1.5 - hy * k * .5; q = 1.02 * nx + .22 * ny + .10 * V - .02; lat = .8 * V
+    elif s["form"] == "long":
+        on = a > .5; some = on.any(0); T = np.where(some, on.argmax(0), 0).astype(F); Q = np.where(some, hh - on[::-1].argmax(0), hh).astype(F); idx = np.arange(ww); z = max(3, round(2.5 * k)); soft = lambda v: np.convolve(np.pad(np.interp(idx, idx[some], v[some]), z, "edge"), np.ones(2 * z + 1) / (2 * z + 1), "valid"); T, Q = soft(T), soft(Q); half = np.maximum((Q - T) / 2, 1); ny = np.clip((np.arange(hh)[:, None] - (T + Q)[None] / 2) / half[None], -1, 1) * .97; nx = np.broadcast_to(np.clip(-np.gradient(half) * .8, -.5, .5)[None], ny.shape) * np.sqrt(1 - ny ** 2)
+        nx, ny = nx + mx * 1.5 - hx * k * .4, ny + my * 1.5 - hy * k * .5; q = .98 * ny + .16 * nx + .04 * U; lat = .55 * U
     else:
         gy, gx = np.gradient(f); nn = np.sqrt(f + (gx * k / 2) ** 2 + (gy * k / 2) ** 2) + 1e-4; nz = np.clip(np.sqrt(f) / nn, .16, 1); sx, sy = -gx * k / 2 / nn / nz * .85 - hx * k, -gy * k / 2 / nn / nz * .85 - hy * k; l = np.sqrt(1 + sx ** 2 + sy ** 2); nx, ny = sx / l + mx * 1.5, sy / l + my * 1.5
         wide = .60 * np.clip(max(w2, h2) / 16, .55, 1); q = 1.05 * (.86 * ny + .46 * nx) + wide * (.80 * V + .30 * U - .22 * U ** 2 + .05) - .02; lat = .9 * U - .3 * V + .28
@@ -98,7 +101,7 @@ def lay(t, s, i=0):
     pic = ramp("copper" if s["m"] == "green" else s["m"], E)
     for c, o in s["inlay"]: w = np.clip(t.blur(t.shape(o), .10 * k)[b], 0, 1)[..., None]; pic = pic * (1 - w) + ramp("copper" if c == "green" else c, E) * w
     # the green: smooth where the weather had it all, thin and uneven where it only began
-    runs = t.blur(np.roll(n["mid"], 131, 1), 6 * k, .22 * k); runs = (runs / runs.std())[b]; cloudy = .6 * n["soft"][b] + .4 * n["mid"][b]; old = np.zeros_like(a); down = np.clip((Y - y0) / max(y1 - y0, 1), 0, 1)
+    runs = t.blur(np.roll(n["mid"], 131, 1), 6 * k, .22 * k); runs = (runs / runs.std())[b] * s["rain"]; fold = np.zeros_like(a); cloudy = .6 * n["soft"][b] + .4 * n["mid"][b]; old = np.zeros_like(a); down = np.clip((Y - y0) / max(y1 - y0, 1), 0, 1)
     if s["m"] == "green": old = np.ones_like(a)
     for c, o in s["inlay"]: w = np.clip(t.blur(t.shape(o), .10 * k)[b], 0, 1); old = old * (1 - w) + (c == "green") * w
     if s["age"]:
@@ -107,7 +110,8 @@ def lay(t, s, i=0):
         old = np.maximum(old, .82 * step(.62, 1.15, s["age"] + .74 * near + .16 * hollow + .07 * cloudy + .07 * runs + .08 * down) * (1 - .8 * crest))
     touch = np.clip(.85 * crest + .75 * step(1.35, .45, d) * (rim == 0), 0, 1) * np.clip(.66 + .26 * n["mid"][b] + .20 * n["soft"][b], 0, 1) * .88
     for o, r_ in s["bare"]: touch = np.maximum(touch, step(1.15, .35, np.hypot(X - o[0][0], Y - o[0][1]) / r_ + .16 * n["mid"][b] + .12 * runs))
-    old = old * (1 - np.clip(touch, 0, 1)); thin = np.clip(-.45 * cloudy - .55 * runs - .35, 0, 1)[..., None]; e = .33 + .30 * E + .055 * cloudy + .070 * runs - .05 * hollow + .10 * np.clip(-ny - .5 * nx, -1, 1) - .09 * down; pic = pic * (1 - old[..., None]) + (ramp("green", e) * (1 - .30 * thin) + lin("#6B4A34") * .30 * thin) * old[..., None]
+    for o, w in s["seams"]: fold = np.maximum(fold, np.clip(t.blur(t.line(o, w * 2.6), .7 * k)[b] * 1.2, 0, 1) * (1 - crest))
+    old = old * (1 - np.clip(touch, 0, 1)); thin = (1 if s["rain"] else .3) * np.clip(-.45 * cloudy - .55 * runs - .35, 0, 1)[..., None]; e = .49 - .5 * s["shine"] + s["shine"] * E + .022 * cloudy + .055 * runs - .11 * hollow - .15 * fold + .10 * np.clip(-ny - .5 * nx, -1, 1) - .06 * down; pic = pic * (1 - old[..., None]) + (ramp("green", e) * (1 - .30 * thin) + lin("#6B4A34") * .30 * thin) * old[..., None]
     if rim: pic *= (1 - .45 * np.exp(-((d - rim * 1.06) / (.16 * rim + .12)) ** 2))[..., None]
     for _, o in s["inlay"]: c = t.blur(t.shape(o), .12 * k)[b]; pic *= (1 - .55 * np.clip(c * (1 - c) * 4, 0, 1))[..., None]
     pic *= shade[..., None]; fall = np.clip(np.roll(t.blur(m, 1.4 * k), (round(1.5 * k), round(1.0 * k)), (0, 1))[b] * 1.25, 0, 1) * (1 - a)
