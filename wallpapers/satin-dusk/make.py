@@ -42,4 +42,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Satin Dusk", "added": "2026-12-28", "about": "Sheets of satin paper before a low sun, each with a soft shadow of its own color.", "tags": ["paper", "satin", "sun", "waves", "soft", "gradient", "calm", "day and night"]}, paint, {"tall": (390 - 112) / 780, "wide": (180 - 86) / 360}, over=1.5, jobs=2, lights=(1, 3))
+    scene(__file__, {"name": "Satin Dusk", "added": "2026-12-28", "about": "Sheets of satin paper before a low sun, each with a soft shadow of its own color.", "tags": ["paper", "satin", "sun", "waves", "soft", "gradient", "calm", "day and night"]}, paint, {"tall": 0.31, "wide": 0.2611}, over=1.5, jobs=2, lights=(1, 3))

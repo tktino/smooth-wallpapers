@@ -91,4 +91,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Old Spines", "added": "2026-12-28", "about": "Worn books in wine-red leather side by side on a shelf, with raised bands and gilt ornaments.", "tags": ["books", "leather", "library", "gold", "wine red", "vintage", "candle", "calm", "day and night"]}, paint, {"tall": (390 - 186) / 780, "wide": (180 - 76) / 360}, over=1.5, jobs=2, quality=93, lights=(1, 3))
+    scene(__file__, {"name": "Old Spines", "added": "2026-12-28", "about": "Worn books in wine-red leather side by side on a shelf, with raised bands and gilt ornaments.", "tags": ["books", "leather", "library", "gold", "wine red", "vintage", "candle", "calm", "day and night"]}, paint, {"tall": 0.226, "wide": 0.255}, over=1.5, jobs=2, quality=93, lights=(1, 3))

@@ -92,4 +92,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Pebble Fish", "about": "One large fish of river pebbles, laid between still, plain stones.", "added": "2026-12-28", "tags": ["fish", "pebbles", "stones", "water", "day and night"]}, paint, {"tall": (390 - 178) / 780, "wide": (180 - 90) / 360}, over=1.5, jobs=2, lights=(1, 3))
+    scene(__file__, {"name": "Pebble Fish", "about": "One large fish of river pebbles, laid between still, plain stones.", "added": "2026-12-28", "tags": ["fish", "pebbles", "stones", "water", "day and night"]}, paint, {"tall": 0.2475, "wide": 0.239}, over=1.5, jobs=2, lights=(1, 3))

@@ -85,7 +85,7 @@ def paint(name, i, over):
     return film(np.maximum(a, 0) * 1.25), before, 0.30 + 0.35 * blur(cov, 6 / px) + 0.2 * np.clip(y / H + 0.5, 0, 1)
 
 
-PEAK = {k: (TOP[k] - 0.0) / 360 / SCENE[k][1] * min(SCENE[k]) + 0.5 for k in SCENE}
+PEAK = {"tall": 0.263, "wide": 0.287}
 
 if __name__ == "__main__":
     scene(__file__, {"name": "White Thread", "order": 2, "about": "Farmers of Tsugaru sewed their summer clothes warm for the snow, one odd count at a time.",

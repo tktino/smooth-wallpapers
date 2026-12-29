@@ -82,4 +82,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Low Tide", "added": "2026-12-28", "about": "Wet gray sand seen from above, a line of foam where the wave stopped, and one scallop shell.", "tags": ["beach", "sand", "sea", "foam", "shell", "calm", "gray", "moon", "day and night"]}, paint, {"tall": (390 - 78) / 780, "wide": (180 + 2) / 360}, over=1.5, jobs=2, quality=94, lights=(1, 3))
+    scene(__file__, {"name": "Low Tide", "added": "2026-12-28", "about": "Wet gray sand seen from above, a line of foam where the wave stopped, and one scallop shell.", "tags": ["beach", "sand", "sea", "foam", "shell", "calm", "gray", "moon", "day and night"]}, paint, {"tall": 0.23, "wide": 0.225}, over=1.5, jobs=2, quality=94, lights=(1, 3))

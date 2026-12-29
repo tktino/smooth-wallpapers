@@ -50,4 +50,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Let Go", "about": "Three foil balloons drift up into a calm evening sky, over the lights of a small town.", "added": "2026-12-28", "tags": ["balloons", "foil", "sky", "evening", "day and night"]}, paint, {"tall": (390 - 177) / 780, "wide": (180 - 84) / 360}, over=1.5, jobs=2, lights=(1, 3))
+    scene(__file__, {"name": "Let Go", "about": "Three foil balloons drift up into a calm evening sky, over the lights of a small town.", "added": "2026-12-28", "tags": ["balloons", "foil", "sky", "evening", "day and night"]}, paint, {"tall": 0.253, "wide": 0.254}, over=1.5, jobs=2, lights=(1, 3))

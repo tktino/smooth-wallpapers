@@ -32,4 +32,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "One Sun", "category": "calm", "added": "2026-12-28", "about": "One yellow ball on black lacquer. Easy to see, easy to rest on.", "tags": ["high contrast", "yellow", "black", "ball", "simple", "calm", "day and night"]}, paint, {"tall": (390 - 138 - 14) / 780, "wide": (180 - 96 - 10) / 360}, over=1.5, jobs=2, quality=95, lights=(1, 3))
+    scene(__file__, {"name": "One Sun", "category": "calm", "added": "2026-12-28", "about": "One yellow ball on black lacquer. Easy to see, easy to rest on.", "tags": ["high contrast", "yellow", "black", "ball", "simple", "calm", "day and night"]}, paint, {"tall": 0.298, "wide": 0.2056}, over=1.5, jobs=2, quality=95, lights=(1, 3))

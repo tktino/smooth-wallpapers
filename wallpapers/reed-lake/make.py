@@ -62,4 +62,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    scene(__file__, {"name": "Reed Lake", "added": "2026-12-28", "about": "An evening by the water, printed from wooden blocks.", "tags": ["woodblock", "print", "lake", "reeds", "boat", "hills", "calm", "day and night"]}, paint, {"tall": (390 - 132) / 780, "wide": (180 - 92) / 360}, over=1.5, jobs=2, lights=(1, 3))
+    scene(__file__, {"name": "Reed Lake", "added": "2026-12-28", "about": "An evening by the water, printed from wooden blocks.", "tags": ["woodblock", "print", "lake", "reeds", "boat", "hills", "calm", "day and night"]}, paint, {"tall": 0.275, "wide": 0.21}, over=1.5, jobs=2, lights=(1, 3))

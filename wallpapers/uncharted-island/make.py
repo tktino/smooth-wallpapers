@@ -121,4 +121,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    both(__file__, {"name": "Uncharted Island", "added": "2026-12-28", "about": "An engraved sea chart of an island that is on no other map, a small ship, and much empty water.", "tags": ["map", "sea", "island", "engraving", "ship", "compass", "vintage", "calm", "day and night"]}, paint, {"tall": .2749, "wide": .3028}, over=1.5, jobs=2, quality=93)
+    both(__file__, {"name": "Uncharted Island", "added": "2026-12-28", "about": "An engraved sea chart of an island that is on no other map, a small ship, and much empty water.", "tags": ["map", "sea", "island", "engraving", "ship", "compass", "vintage", "calm", "day and night"]}, paint, {"tall": 0.25, "wide": 0.278}, over=1.5, jobs=2, quality=93)

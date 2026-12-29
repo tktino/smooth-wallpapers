@@ -99,4 +99,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    both(__file__, {"name": "First Lesson", "about": "A green board with the sun and its planets in five chalks, half of it wiped away.", "added": "2026-12-28", "tags": ["chalk", "board", "school", "sun", "planets", "space", "drawing", "day and night"]}, paint, {"tall": .266, "wide": .35})
+    both(__file__, {"name": "First Lesson", "about": "A green board with the sun and its planets in five chalks, half of it wiped away.", "added": "2026-12-28", "tags": ["chalk", "board", "school", "sun", "planets", "space", "drawing", "day and night"]}, paint, {"tall": 0.243, "wide": 0.325})

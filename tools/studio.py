@@ -227,6 +227,9 @@ def lum_of(h):
     return float(sum(k * (int(h[i:i + 2], 16) / 255) ** 2.2 for i, k in ((1, .2126), (3, .7152), (5, .0722))))
 
 
+ROOM = .025          # the mark for the clock stands this much above the thing, so that nothing touches the digits
+
+
 def peak_of(front):
     """Where the thing that stands before the clock begins, as a part of the height."""
     h, w = front.shape
@@ -279,7 +282,7 @@ def make(ident, spp=1024, theme=True):
     o = {"id": ident, "name": d["name"], "kind": "scene", "category": "modern-rooms", "order": list(DRESSES).index(ident) + 1, "about": d["wall"], "added": DATE,
          "tags": d["tags"] + ["modern", "interior", "day and night"],
          "lights": [{"at": i, "tall": f"tall-{i}.webp", "wide": f"wide-{i}.webp", "frontTall": f"front-tall-{i}.webp", "frontWide": f"front-wide-{i}.webp"} for i in range(4)],
-         "peak": {k: [0.5, round(v, 4)] for k, v in peak.items()}, "depthTall": "depth-tall.webp", "depthWide": "depth-wide.webp", "by": "Smooth Launcher", "license": "LicenseRef-Smooth-Wallpapers"}
+         "peak": {k: [0.5, round(v - ROOM, 4)] for k, v in peak.items()}, "depthTall": "depth-tall.webp", "depthWide": "depth-wide.webp", "by": "Smooth Launcher", "license": "LicenseRef-Smooth-Wallpapers"}
     (to / "wallpaper.json").write_text(json.dumps(o, indent=2) + "\n")
     if theme:
         parts(ident, ROOT / "themes" / ident)
@@ -290,7 +293,7 @@ def redo(ident):
     """The pictures once more from light that is worked out already."""
     from render import save, save_front
     to = ROOT / "wallpapers" / ident
-    peak = {k: v[1] for k, v in json.loads((to / "wallpaper.json").read_text())["peak"].items()}
+    peak = {k: v[1] + ROOM for k, v in json.loads((to / "wallpaper.json").read_text())["peak"].items()}
     for name in ("tall", "wide"):
         w, h = SCENE[name]
         for i in range(4):
@@ -305,7 +308,7 @@ def again(ident, lights, spp=1024):
     """Only some lights of a room that is there already."""
     from render import save, save_front
     to = ROOT / "wallpapers" / ident
-    peak = {k: v[1] for k, v in json.loads((to / "wallpaper.json").read_text())["peak"].items()}
+    peak = {k: v[1] + ROOM for k, v in json.loads((to / "wallpaper.json").read_text())["peak"].items()}
     for name in ("tall", "wide"):
         for i, (a, front, _) in zip(lights, shoot(ident, [(name, i, 1.0, spp) for i in lights])):
             a = calm_top(develop(a, i, ROOMS[ident].get("gain", 1)), front, name) ** (1 / 2.2)

@@ -111,4 +111,4 @@ def paint(name, i, over):
 
 
 if __name__ == "__main__":
-    both(__file__, {"name": "Kidney Table", "about": "A low table of the fifties with a lamp and one leaf, in muted colors and sprayed grain.", "added": "2026-12-28", "tags": ["table", "lamp", "leaf", "fifties", "retro", "grain", "room", "day and night"]}, paint, {"tall": .283, "wide": .335})
+    both(__file__, {"name": "Kidney Table", "about": "A low table of the fifties with a lamp and one leaf, in muted colors and sprayed grain.", "added": "2026-12-28", "tags": ["table", "lamp", "leaf", "fifties", "retro", "grain", "room", "day and night"]}, paint, {"tall": 0.2, "wide": 0.2})
