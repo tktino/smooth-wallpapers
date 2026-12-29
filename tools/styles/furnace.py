@@ -38,15 +38,29 @@ def drawn(line, *w):
     g = lambda v: math.degrees(math.atan2(v[1], v[0])); a, b = g(p[1] - p[0]), g(p[-1] - p[-2]); return joined(arc(*p[0], float(h[0, 0]), a + 90, a + 270)[1:-1], p - n * h, arc(*p[-1], float(h[-1, 0]), b - 90, b + 90)[1:-1], (p + n * h)[::-1])
 
 
+def inside(p, soft=.6):
+    """A field: 1 inside an outline."""
+    def f(x, y):
+        x0, y0, k = x[0, 0], y[0, 0], float(1 / (x[0, 1] - x[0, 0])); im = Image.new("L", x.shape[::-1], 0); ImageDraw.Draw(im).polygon([tuple(v) for v in (path(p) - (x0, y0)) * k], fill=255); return np.asarray(im.filter(ImageFilter.GaussianBlur(soft * k)), F) / 255
+    return f
+
+
+def bent(line, r=5):
+    """A line with its corners rounded."""
+    p = path(line); out = [p[0]]
+    for a, b, c in zip(p, p[1:], p[2:]): u, v = a - b, c - b; t = np.linspace(0, 1, 9)[:, None]; g, h = b + u / np.hypot(*u) * r, b + v / np.hypot(*v) * r; out += list((1 - t) ** 2 * g + 2 * t * (1 - t) * b + t * t * h)
+    return np.array(out + [p[-1]])
+
+
 class Glass(Sheet):
-    def __init__(s, w=134, h=134, k=9, o=8): super().__init__(w=w, h=h, k=k, o=o); z = (s.H, s.W); s.D, s.K, s.G = np.zeros(z + (3,), F), np.ones(z, F), np.zeros(z + (3,), F)
+    def __init__(s, w=134, h=134, k=9, o=8): super().__init__(w=w, h=h, k=k, o=o); z = (s.H, s.W); s.ink = COBALT; s.D, s.K, s.G = np.zeros(z + (3,), F), np.ones(z, F), np.zeros(z + (3,), F)
 
     def mask(s, ps, a, b):
         im = Image.new("L", ((b[0] - a[0]) * 3, (b[1] - a[1]) * 3), 0); D = ImageDraw.Draw(im); [D.polygon([tuple(v) for v in ((path(p) + s.o) * s.k - a) * 3], fill=0 if n else 255) for n, p in enumerate(ps)]; return np.asarray(im.resize((b[0] - a[0], b[1] - a[1]), Image.BOX), F) / 255
 
-    def part(s, pts, color=CLEAR, wall=None, holes=(), flat=40., much=1., cloud=None, uneven=.35, shine=1., at=(-.52, -.62), size=(.10, .34), bubbles=0, glow=1., bend=1.):
-        """wall: how thick; without it the part is solid. much: how strongly it is colored, a number or a field over x, y. cloud: (color, field) a second color that drifts in it. at, size: where the window shines on it, and how wide and high it is there. glow: the light that gathers where it leaves."""
-        s.no += 1; no = s.no * 13; p = hand(path(pts), uneven, no) if uneven else path(pts); hs = [hand(path(h), uneven, no + 1) if uneven else path(h) for h in holes]; a, b, sl = s.cut(p, 3.); on = s.mask([p, *hs], a, b); d, x, y = s.far([p, *hs], a, b); k = s.k; u = puff(on > .5, k, flat)
+    def part(s, pts, color=CLEAR, wall=None, holes=(), flat=40., much=1., cloud=None, uneven=.35, shine=1., at=(-.52, -.62), size=(.10, .34), bubbles=0, glow=1., bend=1., fuse=.5):
+        """wall: how thick; without it the part is solid. much: how strongly it is colored, a number or a field over x, y. cloud: (color, field) a second color that drifts in it. at, size: where the window shines on it, and how wide and high it is there. glow: the light that gathers where it leaves. fuse: how much of the thinner glass counts where two parts are melted together. Clear parts get a rim of s.ink, the one color of the thing."""
+        s.no += 1; no = s.no * 13; uneven = uneven * np.clip(np.ptp(path(pts), axis=0).min() / 30, .12, 1); p = hand(path(pts), uneven, no) if uneven else path(pts); hs = [hand(path(h), uneven, no + 1) if uneven else path(h) for h in holes]; a, b, sl = s.cut(p, 3.); on = s.mask([p, *hs], a, b); d, x, y = s.far([p, *hs], a, b); k = s.k; u = puff(on > .5, k, flat)
         q = np.pad(u, 1, mode="edge"); u = (q[:-2, 1:-1] + q[2:, 1:-1] + q[1:-1, :-2] + q[1:-1, 2:] + 4 * q[1:-1, 1:-1]) / 8; gy, gx = np.gradient(u, 1 / k); h = np.sqrt(np.maximum(u, 0)); wob = .05 * h
         nx, ny, nz = -gx / 2 + wob * cloudy(x, y, 11, no), -gy / 2 + wob * cloudy(x, y, 11, no + 1), h + .02; l = np.sqrt(nx * nx + ny * ny + nz * nz); nx, ny, nz = nx / l, ny / l, nz / l; e = np.hypot(nx, ny); far = (nx * .6 + ny * .8)
         striae = 1 + .16 * cloudy(x * .9 + y * .3, y * .25 - x * .1, 3.4, no + 3) + .14 * cloudy(x, y, 13, no + 4)
@@ -61,7 +75,9 @@ class Glass(Sheet):
             for q in (s.D, s.K, s.G): q[sl] = q[sl][j, i]
         # edges: where the light is thrown aside, the dark of the room shows
         line = .62 * step(.78, 1., e) if t is None else (.62 * bell(t, 0, .20) + .40 * bell(t, 1., .13) * step(.30, .8, e)) + .10 * step(.7, 1., e)
-        s.D[sl] += S * long[..., None]; s.K[sl] *= 1 - on * line * (1 - .35 * np.clip(far, 0, 1)); s.G[sl] *= T * (1 - .25 * on)[..., None]
+        new = S * long[..., None]
+        if color == CLEAR: new = new + -np.log(np.maximum(rgb(s.ink), .004)) * (.80 * step(2.9, .5, d) * on)[..., None]
+        s.D[sl] = np.maximum(s.D[sl], new) + fuse * np.minimum(s.D[sl], new); s.K[sl] *= 1 - on * line * (1 - .35 * np.clip(far, 0, 1)); s.G[sl] *= T * (1 - .25 * on)[..., None]
         tint = np.exp(-sig * np.mean(m) * 5.); mid, hf = (p.min(0) + p.max(0)) / 2, max(np.ptp(p, axis=0).min() / 2, 1.); size_ = np.clip(hf / 22, .25, 1)
         g = glow * np.exp(-((nx - .47) ** 2 + (ny - .60) ** 2) / .055) * (.55 if t is None else .42) * size_ ** .5; edge_ = .30 * bell(e, .90, .05) * np.clip(far, 0, 1) ** 1.5 if t is None else .42 * bell(t, .55, .20) * np.clip(far, 0, 1) ** 1.3 + .16 * bell(t, .5, .2) * np.clip(-far, 0, 1)
         s.G[sl] += (on * (g + edge_ * glow))[..., None] * (tint * .85 + .10)
@@ -74,6 +90,13 @@ class Glass(Sheet):
         s.U[sl] = np.maximum(s.U[sl], on); return s
 
     def rod(s, line, w, color=CLEAR, **q): return s.part(drawn(line, *(w if np.ndim(w) else (w,))), color, **{"uneven": .15, "size": (.09, .9), "glow": .8, **q})
+
+    def milk(s, pts, color=MILK, holes=(), pen=None):
+        """A piece of milk glass laid on: one cannot look through it. pen: pts is a line, drawn so thick, one number or several from start to end."""
+        s.no += 1; p = path(pts) if pen is None else even(path(pts), .25); w = np.atleast_1d(pen or 0); a, b, sl = s.cut(p, 3. + max(w) / 2); im = Image.new("L", ((b[0] - a[0]) * 3, (b[1] - a[1]) * 3), 0); D = ImageDraw.Draw(im)
+        for (cx, cy), q in zip(((p + s.o) * s.k - a) * 3, np.interp(np.linspace(0, 1, len(p)), np.linspace(0, 1, len(w)), w) * s.k * 1.5) if pen is not None else (): D.ellipse([cx - q, cy - q, cx + q, cy + q], fill=255)
+        on = s.mask([p, *holes], a, b) if pen is None else np.asarray(im.resize((b[0] - a[0], b[1] - a[1]), Image.BOX), F) / 255; u = puff(on > .5, s.k, 40.); u = (np.pad(u, 1)[:-2, 1:-1] + np.pad(u, 1)[2:, 1:-1] + 2 * u) / 4; gy, gx = np.gradient(u, 1 / s.k); h = np.sqrt(np.maximum(u, 0)) + .05; l = np.sqrt(gx * gx / 4 + gy * gy / 4 + h * h); n = (-gx / 2 / l, -gy / 2 / l, h / l); f = np.clip(.80 - .16 * (n[0] * .6 + n[1] * .8) + .10 * n[2], 0, 1.) + .35 * step(.90, .97, -n[0] * .45 - n[1] * .55 + n[2] * .70)
+        sh = np.roll(on, (round(1.2 * s.k), round(.9 * s.k)), (0, 1)); s.K[sl] *= 1 - .35 * s.soft(sh, .9) * (1 - on) * (s.U[sl] > .5); s.G[sl] *= (1 - on)[..., None]; s.K[sl] *= 1 - on; s.G[sl] += (on * f)[..., None] * rgb(color) * .93; s.U[sl] = np.maximum(s.U[sl], on); return s
 
     def thread(s, line, w=1.2, much=.8, color=MILK):
         s.no += 1; p = even(path(line), .3); a, b, sl = s.cut(p, w + 1); im = Image.new("L", (b[0] - a[0], b[1] - a[1]), 0); D = ImageDraw.Draw(im); n = len(p); r = w / 2 * s.k * (.55 + .45 * np.sin(np.linspace(0, np.pi, n)) ** .5)
