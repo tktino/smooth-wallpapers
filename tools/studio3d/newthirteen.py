@@ -31,7 +31,7 @@ THINGS = {
     float3 q = turny(turnx(p, .12), .26);
     ADD(box(q - float3(0, -.02, 0), float3(.86, .72, .075), .035), 13) ADD(box(q - float3(0, -.02, .055), float3(.68, .54, .030), .008), 105)
     ADD(egg(q - float3(.28, .24, .09), float3(.15, .15, .030)), 104)
-    { float3 c = q - float3(0, -.02, .09); ADD(max(max((abs(c.x + .22) * .9 + c.y - .10) * .7, -c.y - .54), abs(c.z) - .018), 79) ADD(max(max((abs(c.x - .26) * .9 + c.y + .10) * .7, -c.y - .54), abs(c.z - .01) - .018), 108) }
+    { float3 c = q - float3(0, -.02, .09); ADD(max(max((abs(c.x + .22) * .9 + c.y - .10) * .7, max(-c.y - .54, abs(c.x) - .66)), abs(c.z) - .018), 79) ADD(max(max((abs(c.x - .26) * .9 + c.y + .10) * .7, max(-c.y - .54, abs(c.x) - .66)), abs(c.z - .01) - .018), 108) }
     for (int i = 0; i < 2; i++) { float3 c = q - float3(.80 + .10 * float(i), .70 - .34 * float(i), .14); float s = .17 - .06 * float(i); ADD(bar_(c, float3(0, -s, 0), float3(0, s, 0), .022, .022), 71) ADD(bar_(c, float3(-s, 0, 0), float3(s, 0, 0), .022, .022), 71) }
     ADD(bar_(q, float3(.20, -.30, -.08), float3(.30, -.86, -.50), .055, .055), 11)
 """, ""),
