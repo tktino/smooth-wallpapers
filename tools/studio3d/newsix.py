@@ -53,7 +53,7 @@ THINGS = {
     { float3 c = q - float3(-.10, .02, 0); float body = smin(box(c - float3(0, -.18, 0), float3(.44, .50, .28), .05), max(length(float2(c.x, c.y - .30)) - .44, abs(c.z) - .28), .02);
       ADD(max(body, c.y - .28), 71) ADD(max(body - .006, .28 - c.y), 72) ADD(max(body - .012, abs(c.y - .28) - .022), 14) }
     ADD(box(q - float3(-.14, .02, .29), float3(.19, .045, .012), .008), 14) ADD(push(max((q.x - .22) * .7 + abs(q.y - .02) * .72, .03 - q.x), q.z - .29, .012, .004), 14) ADD(box(q - float3(-.10, -.20, .29), float3(.23, .035, .012), .008), 14)
-    ADD(box(q - float3(0, -.82, .12), float3(.96, .085, .60), .03), 66) for (int i = 0; i < 4; i++) { ADD(box(q - float3(-.66 + .44 * float(i), -.73, .52), float3(.13, .010, .045), .006), 104) }
+    ADD(box(q - float3(0, -.82, .12), float3(.96, .085, .60), .03), 116) for (int i = 0; i < 4; i++) { ADD(box(q - float3(-.66 + .44 * float(i), -.73, .52), float3(.13, .010, .045), .006), 104) }
 """, ""),
     "mat": ("""
     float3 q = turny(turnx(p, .30), .30);
@@ -122,7 +122,7 @@ THINGS = {
       ADD(max(abs(arch) - .055, max(abs(q.z) - .33, -(q.y + .56))) * .8, 92) }
     for (int i = 0; i < 2; i++) { float z = i == 0 ? -.27 : .27; for (int j = 0; j < 9; j++) { float x = -.90 + .225 * float(j); float top = .30 - .26 * x * x; ADD(box(q - float3(x, top + .075, z), float3(.090, .085, .055), .03), 101) } }
     ADD(box(q - float3(0, -.70, .04), float3(1.06, .085, .58), .06), 105)
-    for (int k = 0; k < 2; k++) { for (int i = 0; i < 12; i++) { float x0 = -.60 + .10 * float(i) + .12 * float(k), x1 = x0 + .10; float z = .40 + .14 * float(k); ADD(bar_(q, float3(x0, -.61, z + .035 * sin(x0 * 11)), float3(x1, -.61, z + .035 * sin(x1 * 11)), .022, .022), 59) } }
+    for (int k = 0; k < 2; k++) { for (int i = 0; i < 12; i++) { float x0 = -.60 + .10 * float(i) + .12 * float(k), x1 = x0 + .10; float z = .40 + .14 * float(k); ADD(bar_(q, float3(x0, -.61, z + .035 * sin(x0 * 11)), float3(x1, -.61, z + .035 * sin(x1 * 11)), .022, .022), 71) } }
     ADD(egg(q - float3(-.92, -.44, .30), float3(.22, .22, .20)), 82) ADD(egg(q - float3(.92, -.46, .28), float3(.20, .19, .18)), 82)
 """, ""),
     "orangenet": ("""
