@@ -28,7 +28,7 @@ def blade(line, w, slant=0., no=1):
 
 
 class Oil(Sheet):
-    def __init__(s, w=134, h=134, k=9, o=8): super().__init__(w=w, h=h, k=k, o=o); z = (s.H, s.W); s.gloss = 1.; s.C, s.Z = np.zeros(z + (3,), F), np.zeros(z, F)
+    def __init__(s, w=134, h=134, k=9, o=8): super().__init__(w=w, h=h, k=k, o=o); z = (s.H, s.W); s.gloss = 1.; s.C, s.Z, s.K = np.zeros(z + (3,), F), np.zeros(z, F), np.zeros(z, F)       # color, thickness, how much bare cloth shows
 
     def mask(s, ps, a, b):
         im = Image.new("L", ((b[0] - a[0]) * 2, (b[1] - a[1]) * 2), 0); D = ImageDraw.Draw(im); [D.polygon([tuple(v) for v in ((path(p) + s.o) * s.k - a) * 2], fill=0 if n else 255) for n, p in enumerate(ps)]; return np.asarray(im.resize((b[0] - a[0], b[1] - a[1]), Image.BOX), F) / 255
@@ -36,7 +36,7 @@ class Oil(Sheet):
     def canvas(s, pts, color=CLOTH, holes=()):
         """Toned cloth: thin wash, the weave shows."""
         s.no += 1; p = path(pts); a, b, sl = s.cut(p, 2.); d, x, y = s.far([p, *holes], a, b); on = np.clip((d + .5 * cloudy(x, y, 3., s.no)) * s.k + .5, 0, 1); q = 2 * np.pi / 1.15; weave = np.sin(x * q) * np.sin(y * q)
-        s.C[sl] = s.C[sl] * (1 - on[..., None]) + on[..., None] * lin(color) * (1 + .16 * weave + .30 * cloudy(x, y, 13, s.no + 1))[..., None]; s.Z[sl] = s.Z[sl] * (1 - on) + on * (.16 + .05 * weave); s.U[sl] = np.maximum(s.U[sl], on); return s
+        s.C[sl] = s.C[sl] * (1 - on[..., None]) + on[..., None] * lin(color) * (1 + .16 * weave + .30 * cloudy(x, y, 13, s.no + 1))[..., None]; s.Z[sl] = s.Z[sl] * (1 - on) + on * (.16 + .05 * weave); s.U[sl] = np.maximum(s.U[sl], on); s.K[sl] = np.maximum(s.K[sl], on); return s
 
     def way(s, a, b, line):
         """How far along a line, and how far beside it, every place is."""
@@ -58,13 +58,22 @@ class Oil(Sheet):
         # how thick it lies
         blob = np.clip(.55 + 1.5 * cloudy(x, y, 7, no + 8) + .5 * cloudy(x, y, 2.8, no + 11), .06, 1.5); q = np.clip(e / 1.1, 0, 1); body = np.sqrt(q * (2 - q))
         z = load * (.62 * body + rim * 1.05 * bell(e, 1.05, .95) * (1 - .8 * np.abs(end)) * blob + (1 - .85 * max(dry)) * rim * 1.55 * bell(e, 1.5, 1.25) * np.clip(end, 0, 1) * (.35 + .65 * blob) + step(.5, 3, e) * (.05 * hair + .20 * rib + .22 * cloudy(u * .5 + v * .3, v - u * .2, 17, no + 9)) + .30 * nicks * step(.16, .34, cloudy(u * .12, V, 3.1, no + 10)) * step(1, 4, e))
-        old = s.Z[sl]; s.Z[sl] = old * (1 - on) + on * (.55 * s.soft(np.clip(old / 6, 0, 1), .8) * 6 + np.maximum(z, .05)); s.C[sl] = s.C[sl] * (1 - on[..., None]) + on[..., None] * c; s.U[sl] = np.maximum(s.U[sl], np.clip(e * k * .7 + .5, 0, 1) * (on > .02)); return s
+        old = s.Z[sl]; s.Z[sl] = old * (1 - on) + on * (.55 * s.soft(np.clip(old / 6, 0, 1), .8) * 6 + np.maximum(z, .05)); s.K[sl] *= 1 - on; s.C[sl] = s.C[sl] * (1 - on[..., None]) + on[..., None] * c; s.U[sl] = np.maximum(s.U[sl], np.clip(e * k * .7 + .5, 0, 1) * (on > .02)); return s
 
     def pull(s, line, w, one, two=None, slant=0., **q): return s.knife(blade(line, w, slant, s.no + 1), one, two, line=line, **q)
     def dab(s, x, y, ang, long, w, one="#FFFBEF", two=None, **q): t = np.array([math.cos(math.radians(ang)), math.sin(math.radians(ang))]) * long / 2; return s.pull([(x - t[0], y - t[1]), (x + t[0] * .1 - t[1] * .10, y + t[1] * .1 + t[0] * .10), (x + t[0], y + t[1])], (w * .75, w * 1.1, w * .85), one, two, **{"load": 1.35, "bare": 0, "torn": .25, "wear": min(w, long) * .55, **q})
+
+    def inside(s):
+        """Bare cloth belongs between the strokes. Where it lies open at the outline of a thing it is cut away."""
+        if s.K.max() < .5: return s.U
+        q = 3; P = np.pad((s.U * (1 - s.K))[::q, ::q] > .5, 1).astype(np.uint8) * 255; P = np.array(Image.fromarray(P).filter(ImageFilter.MaxFilter(5))); P[(P == 0) & (np.pad(s.U[::q, ::q], 1) < .02)] = 64; im = Image.fromarray(P).copy()
+        for y, x in zip(*np.nonzero(P == 64)):               # every open place, also the hole of a wheel, reaches as far as cloth lies next to it
+            if im.getpixel((int(x), int(y))) == 64: ImageDraw.floodfill(im, (int(x), int(y)), 128, thresh=64)
+        out = np.asarray(im.point(lambda v: 255 * (v == 128)).filter(ImageFilter.MaxFilter(7)), F)[1:-1, 1:-1] / 255
+        return s.U * (1 - np.clip(s.K / np.maximum(s.U, 1e-3), 0, 1) * np.repeat(np.repeat(out, q, 0), q, 1)[:s.H, :s.W])
 
     def finish(s, *_):
         Z = np.asarray(Image.fromarray(s.Z).resize((s.W, s.H)), F); q = np.pad(Z, 1, mode="edge"); Z = (q[:-2, 1:-1] + q[2:, 1:-1] + q[1:-1, :-2] + q[1:-1, 2:] + 2 * Z) / 6; Z = (Z + np.roll(Z, 1, 0) + np.roll(Z, 1, 1) + np.roll(Z, (1, 1), (0, 1))) / 4; gy, gx = np.gradient(Z, 1 / s.k); n = np.stack([-gx * .85, -gy * .85, np.ones_like(gx)], -1); n /= np.sqrt((n * n).sum(-1, keepdims=True))
         L = np.array([-.50, -.60, .625], F); f = n @ L / .625; low = np.clip(s.soft(np.clip(np.roll(Z, (int(.9 * s.k), int(.75 * s.k)), (0, 1)) / 6, 0, 1), .5) * 6 - Z, 0, 1.2); hv = L + np.array([0, 0, 1.], F); hv /= np.sqrt((hv * hv).sum()); sp = np.clip(n @ hv, 0, 1) ** 26; flat = hv[2] ** 26
         C = s.C * (np.clip(.10 + .90 * f, .30, 1.42) * (1 - .30 * low))[..., None] * np.where((f < 1)[..., None], np.array([.97, .98, 1.05], F), 1.) + (np.clip(sp - flat * 1.15, 0, 1) * .42 * s.gloss)[..., None] * np.array([1., .97, .90], F)
-        return np.clip(C, 0, 1) ** (1 / 2.2), s.U, np.ones_like(s.U)
+        return np.clip(C, 0, 1) ** (1 / 2.2), s.inside(), np.ones_like(s.U)
