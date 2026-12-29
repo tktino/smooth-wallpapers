@@ -1111,6 +1111,147 @@
    }
   },
   {
+   "id": "felt-garden",
+   "name": "Felt Garden",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "tags": [
+    "felt",
+    "wool",
+    "sewing",
+    "garden",
+    "flowers",
+    "toadstool",
+    "hedgehog",
+    "handmade",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#235D7D",
+    "#355F35",
+    "#477347",
+    "#BE8F71"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/felt-garden/preview/thumb.webp",
+     "bytes": 14198,
+     "sha256": "c23715b4c3cdd2feaa7c4b98d5b47b741c78674777a52c8f01ed387ddd171000",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/felt-garden/preview/tall.webp",
+     "bytes": 90370,
+     "sha256": "f2fcb5c7db5735c8cb98f56183f9e4f43b2af1e111cda9e2b77baf063ed7b1f5",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/felt-garden/preview/wide.webp",
+     "bytes": 63168,
+     "sha256": "d1d029e2c5d1bfcae7c59f7ef7dec3a1e6ac283a504b32461e88aa896dc5b7fb",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/felt-garden/tall-1.webp",
+      "bytes": 377322,
+      "sha256": "0d0c735999f9b50b049e0696d98452b2df05f1ce7c0d0be902b16566f50efcdd",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/felt-garden/wide-1.webp",
+      "bytes": 386000,
+      "sha256": "718141ea843f8d36a4980f6cff5be4db5001dbdfc4d571e1f9eabde573dae49b",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/felt-garden/front-tall-1.webp",
+      "bytes": 187122,
+      "sha256": "6a8a560c5a2620fe23b00f1b3bc75a0b6f082fd3d1de3832199a2de70ce8a0f5",
+      "w": 1082,
+      "h": 1161
+     },
+     "frontWide": {
+      "path": "wallpapers/felt-garden/front-wide-1.webp",
+      "bytes": 125152,
+      "sha256": "599a5ee21dbfd7b718acf30e2d2ddcff3cc080922950df94cfb4b50f50792121",
+      "w": 2200,
+      "h": 729
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/felt-garden/tall-3.webp",
+      "bytes": 190236,
+      "sha256": "2013a0206daec9a4be9b3cf1e042fb5d3f8d2ab93c5c76109e3c900687f24027",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/felt-garden/wide-3.webp",
+      "bytes": 194984,
+      "sha256": "a8952c33f90e63af67ac0e55bd2336df70ab86918c23c4c33aa645bfe49679b2",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/felt-garden/front-tall-3.webp",
+      "bytes": 126148,
+      "sha256": "0ede532e80f936d9068b09ee50e139e3931a86d10eb5870af8b660e34ad3bd30",
+      "w": 1082,
+      "h": 1161
+     },
+     "frontWide": {
+      "path": "wallpapers/felt-garden/front-wide-3.webp",
+      "bytes": 88578,
+      "sha256": "9be934485f6e4683525e3d2cde50524142e129407eb36da60f3398edbc0c21a7",
+      "w": 2200,
+      "h": 729
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/felt-garden/depth-tall.webp",
+     "bytes": 3338,
+     "sha256": "0e5d690155cab8b330fd137b1fd399fe912954a19d33b4207534291170cab64f",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/felt-garden/depth-wide.webp",
+     "bytes": 5036,
+     "sha256": "2542a6adc7432a8c54c3dbbc17b05129e12db7c4358571661ee95493d231c9e1",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.2457
+    ],
+    "wide": [
+     0.5,
+     0.2707
+    ]
+   }
+  },
+  {
    "id": "first-lesson",
    "name": "First Lesson",
    "kind": "scene",

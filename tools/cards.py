@@ -331,6 +331,16 @@ def lamps(s, night, dock):
     s.lay("#3A070A", soft((1.85 - q) * 3) * .7); s.lay("#FFF6DC" if not night else "#FFE7A6", soft((1.5 - q) * 3)); s.lay("#D8A860" if not night else "#FFC24E", soft((1.5 - q) * 3) * np.clip((u + s.e - 3.5) / 2.2, 0, 1) * .8); s.lay("#FFFFFF", soft((.5 - np.hypot(u + .5, s.e - 3.0)) * 4))
 
 
+def blanket(s, night, dock):
+    """The edge of a piece of thick wool felt, closed with blanket stitch: a strand of yarn runs along the rim and turns inward at every stitch."""
+    v = around(s, 24, 6.0); n = np.random.default_rng(5).normal(0, 1, s.e.shape); n = sum(np.roll(n, (i, j), (0, 1)) for i in (-1, 0, 1) for j in (-1, 0, 1)) / 3
+    s.lay("#0A1420", soft((9.0 - s.e) * .8) * .20); wool = "#C8352E" if not night else "#8A2A2E"; m = soft((7.4 + n * .12 - s.e) * 3)
+    s.lay(wool, m); s.lay("#2A0508", m * np.clip(.5 + n * .3, 0, 1) * .28); s.lay("#FFFFFF", m * np.clip(n * .3, 0, 1) * .14); s.lay("#1C0A08", soft((.7 - np.abs(s.e - 7.9)) * 2) * .28)
+    u = v % 8 - 4; leg = np.where(s.e > 1.2, np.abs(u - (s.e - 1.2) * .07), 9); d = np.minimum(np.where(s.e < 5.6, leg, 9), np.abs(s.e - 1.2)); y = "#F7EBCF" if not night else "#E3C77C"
+    s.lay("#1C0A08", soft((1.25 - np.where(s.e < 6.0, np.minimum(np.abs(u - .35 - (s.e - 1.2) * .07), np.abs(s.e - 1.6)), 9)) * 2) * .34)
+    q = soft((.78 - d) * 3.2); s.lay(y, q); s.lay("#6A4A20", q * np.clip(.5 + .5 * np.sin((v + s.e) * 3.6), 0, 1) * .32); s.lay("#FFFFFF", soft((.26 - d) * 3) * .35)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -373,6 +383,7 @@ OF = {
     "inlaid-sky": ("inlaid-wood", banding, 0, 25, 24, "Nunito", "Soft", "Inlaid Sky", "Somebody cut out the sun with a very small saw.", ("#2E1C10", "#F7ECD6", "#8E3A1C"), ("#F4E6CA", "#291B13", "#F2B865")),
     "spilled-sweets": ("poured-sweets", cane, 0, 25, 24, "Nunito", "Pebble", "Spilled Sweets", "Nobody saw anything. Least of all the bear.", ("#1D3345", "#FFF7F0", "#BE2238"), ("#FFEFE6", "#182938", "#FF9CA6")),
     "tin-fairground": ("tin-toys", lamps, 0, 25, 24, "Lora", "Soft", "Tin Fairground", "One more ride. The tent can wait.", ("#1B2C4A", "#FBF3E0", "#B9271F"), ("#FBEFD6", "#14243A", "#FFC45A")),
+    "felt-garden": ("felt", blanket, 0, 25, 24, "Nunito", "Soft", "Felt Garden", "The hedgehog looks after the pins.", ("#23303F", "#F8EFDC", "#B92C26"), ("#F6EBD2", "#17304A", "#F2C04E")),
 }
 
 

@@ -25,7 +25,8 @@
     "behind-the-dial",
     "inlaid-sky",
     "spilled-sweets",
-    "tin-fairground"
+    "tin-fairground",
+    "felt-garden"
    ]
   },
   {
@@ -52,7 +53,8 @@
     "first-lesson",
     "let-go",
     "spilled-sweets",
-    "tin-fairground"
+    "tin-fairground",
+    "felt-garden"
    ]
   },
   {
@@ -101,7 +103,8 @@
     "orbit",
     "let-go",
     "inlaid-sky",
-    "tin-fairground"
+    "tin-fairground",
+    "felt-garden"
    ]
   },
   {
@@ -6473,6 +6476,180 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 78,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   }
+  },
+  {
+   "id": "felt-garden",
+   "name": "Felt Garden",
+   "kind": "scene",
+   "about": "The hedgehog looks after the pins.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "felt-garden",
+   "icons": "felt",
+   "shape": "Soft",
+   "font": "Nunito",
+   "corner": 25,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/felt-garden/preview/day.webp",
+     "bytes": 124946,
+     "sha256": "e7320abfc3a9c456ef488a30a31cc4b426b8691b0ebd6041c1f3c8ebe0c68411",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/felt-garden/preview/night.webp",
+     "bytes": 85618,
+     "sha256": "d96043f512488ea009adf18756f1f6d3a65c7bb976da23497191ff0d543fb55e",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/felt-garden/day/border.webp",
+     "bytes": 50356,
+     "sha256": "3ab90ab5a1231cdb589236b7042a33bc4412507e516eaffcd01eb5da431d4c90",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/felt-garden/day/dock.webp",
+     "bytes": 53946,
+     "sha256": "cf50b64a1aa6ceb5b3691c21d15834eab5f11f2ae5f7664fdf44f6b42c371f5a",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/felt-garden/day/plate-0.webp",
+     "bytes": 1484,
+     "sha256": "3758d38fd3e7fe1dd7f9d4a934dec2b083f3f5211e837d4874f3bdba5904f076",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/felt-garden/day/plate-1.webp",
+     "bytes": 1290,
+     "sha256": "965d490eb3c61233d04b7af88a0a5bba59d2505aad113184b53733557b56fb43",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/felt-garden/day/plate-2.webp",
+     "bytes": 1450,
+     "sha256": "da4d580309eddcee69e77965811d0f450d3a6ba9fc6d19e6f3599d29599f1bb5",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/felt-garden/day/tile.webp",
+     "bytes": 44,
+     "sha256": "0ad666c2d69d47285f2db57e0af6e92e8d8c624fff81b7706d71bcce17e41e7a",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/felt-garden/night/border.webp",
+     "bytes": 47908,
+     "sha256": "028302fdbbcd6ea03670df78357fd2e620c86af64668845475e720b4f02365cd",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/felt-garden/night/dock.webp",
+     "bytes": 50974,
+     "sha256": "e5e3acedcde0a458a9d98827458b0dc05581bc5864d6f0dbd09b1be305683223",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/felt-garden/night/plate-0.webp",
+     "bytes": 778,
+     "sha256": "b398421af7fca2105baa42cd147ff148f46ae9d740993c72b51978f69e095265",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/felt-garden/night/plate-1.webp",
+     "bytes": 730,
+     "sha256": "e641c8185305a0e99848d4f3c7c36c1469a9d123bd466c7a84486aa60aec094f",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/felt-garden/night/plate-2.webp",
+     "bytes": 852,
+     "sha256": "239048e0e4bf05d7a6e5c8d3644444b7d36022a577dfb861b35a26d90708e258",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/felt-garden/night/tile.webp",
+     "bytes": 44,
+     "sha256": "cb7abe40b761a1970b5407567dfdca63cc494ad1590ab87df57571cd1270632d",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 209856,
+   "day": {
+    "ink": "#23303F",
+    "panel": "#F8EFDC",
+    "accent": "#B92C26",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#23303F",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 75,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F6EBD2",
+    "panel": "#17304A",
+    "accent": "#F2C04E",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F6EBD2",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 75,
      "inset": 24
     },
     "dock": {

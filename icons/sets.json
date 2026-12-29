@@ -2280,6 +2280,42 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "felt",
+   "name": "Felt",
+   "about": "Every app is sewn of thick wool felt, stuffed, stitched round the edge and closed with a button.",
+   "tags": [
+    "felt",
+    "wool",
+    "sewing",
+    "handmade",
+    "buttons"
+   ],
+   "colors": [
+    "#C8352E",
+    "#1F8A86",
+    "#E8AE2E",
+    "#5F9A38",
+    "#3F7FC4"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

@@ -868,6 +868,11 @@ Every app is an old toy of printed tin, with bent tabs, rivets and a little pain
 Tin Fairground	Jahrmarkt aus Blech
 A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.	Ein Jahrmarkt aus Blech auf grünem Hügel: Riesenrad, Zelt, Karussell. Nachts brennen die Lampen.
 One more ride. The tent can wait.	Noch eine Runde. Das Zelt kann warten.
+Felt	Filz
+Every app is sewn of thick wool felt, stuffed, stitched round the edge and closed with a button.	Jede App ist aus dickem Wollfilz genäht, gestopft, am Rand umstochen und mit einem Knopf geschlossen.
+Felt Garden	Garten aus Filz
+Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.	Gestopfte Blumen, Fliegenpilze und ein Igel als Nadelkissen, aus dickem Wollfilz genäht, bei Tag und bei Nacht.
+The hedgehog looks after the pins.	Der Igel passt auf die Nadeln auf.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1742,6 +1747,11 @@ Every app is an old toy of printed tin, with bent tabs, rivets and a little pain
 Tin Fairground	Fête foraine en tôle
 A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.	Une fête foraine en tôle sur une colline verte : grande roue, chapiteau, manège. La nuit, tout s’allume.
 One more ride. The tent can wait.	Encore un tour. Le chapiteau attendra.
+Felt	Feutrine
+Every app is sewn of thick wool felt, stuffed, stitched round the edge and closed with a button.	Chaque appli est cousue en épaisse feutrine de laine, rembourrée, brodée au bord et fermée d’un bouton.
+Felt Garden	Jardin de feutrine
+Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.	Fleurs rembourrées, amanites et un hérisson pique-aiguilles, cousus en épaisse feutrine, de jour et de nuit.
+The hedgehog looks after the pins.	Le hérisson veille sur les épingles.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2623,6 +2633,11 @@ Every app is an old toy of printed tin, with bent tabs, rivets and a little pain
 Tin Fairground	Feria de hojalata
 A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.	Una feria de hojalata en una colina verde: noria, carpa, tiovivo. De noche se encienden las luces.
 One more ride. The tent can wait.	Una vuelta más. La carpa puede esperar.
+Felt	Fieltro
+Every app is sewn of thick wool felt, stuffed, stitched round the edge and closed with a button.	Cada app está cosida en fieltro grueso de lana, rellena, con puntadas en el borde y un botón.
+Felt Garden	Jardín de fieltro
+Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.	Flores rellenas, setas y un erizo alfiletero, cosidos en fieltro grueso de lana, de día y de noche.
+The hedgehog looks after the pins.	El erizo cuida de los alfileres.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3521,6 +3536,11 @@ Every app is an old toy of printed tin, with bent tabs, rivets and a little pain
 Tin Fairground	ブリキの遊園地
 A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.	緑の丘のブリキの遊園地。観覧車、しま模様のテント、メリーゴーランド。夜は明かりがともります。
 One more ride. The tent can wait.	もう一回だけ乗ろう。テントはあとで。
+Felt	フェルト
+Every app is sewn of thick wool felt, stuffed, stitched round the edge and closed with a button.	どのアプリも厚いウールフェルト。綿を詰め、ふちをかがり、ボタンでとめました。
+Felt Garden	フェルトの庭
+Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.	綿入りの花ときのこ、針山のハリネズミ。厚いウールフェルトで縫った庭の昼と夜。
+The hedgehog looks after the pins.	針の番はハリネズミにおまかせ。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4419,3 +4439,8 @@ Every app is an old toy of printed tin, with bent tabs, rivets and a little pain
 Tin Fairground	양철 놀이공원
 A fair of printed tin on a green hill: big wheel, striped tent, merry-go-round. Clouds of tin by day, burning lamps by night.	푸른 언덕 위의 양철 놀이공원. 대관람차와 줄무늬 천막, 회전목마. 밤에는 등이 켜져요.
 One more ride. The tent can wait.	한 번만 더 타요. 천막은 기다려 줄 거예요.
+Felt	펠트
+Every app is sewn of thick wool felt, stuffed, stitched round the edge and closed with a button.	앱마다 두툼한 양모 펠트로 꿰맸어요. 솜을 채우고 가장자리를 감친 뒤 단추로 여몄죠.
+Felt Garden	펠트 정원
+Stuffed flowers, toadstools and a hedgehog pincushion, sewn of thick wool felt, by day and by night.	솜을 채운 꽃과 버섯, 바늘꽂이 고슴도치. 두툼한 양모 펠트로 꿰맨 정원의 낮과 밤.
+The hedgehog looks after the pins.	바늘은 고슴도치가 맡아 둘게요.
