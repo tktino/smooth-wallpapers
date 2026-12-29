@@ -227,13 +227,13 @@ Soft colors, loose strokes and slow skies.
 
 Small pictures of big pixels, always moving.
 
-| **Campfire** | **Ramen Stand** | **Aquarium** | **Night Train** |
+| **Far Light** | **Campfire** | **Ramen Stand** | **Aquarium** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/campfire/preview/motion.webp" width="200" alt="Campfire"> | <img src="wallpapers/ramen/preview/motion.webp" width="200" alt="Ramen Stand"> | <img src="wallpapers/aquarium/preview/motion.webp" width="200" alt="Aquarium"> | <img src="wallpapers/night-train/preview/motion.webp" width="200" alt="Night Train"> |
-| A fire, a tent and more stars than you can count. | Rain on the roof, soup on the counter. | Fish go about their day around a sunken castle. | The seat by the window, on the last train home. |
-| <img src="wallpapers/campfire/preview/thumb-day.webp" width="100" alt="Campfire, day"> | <img src="wallpapers/ramen/preview/thumb-day.webp" width="100" alt="Ramen Stand, day"> | <img src="wallpapers/aquarium/preview/thumb-night.webp" width="100" alt="Aquarium, night"> | <img src="wallpapers/night-train/preview/thumb-day.webp" width="100" alt="Night Train, day"> |
+| <img src="wallpapers/far-light/preview/tall.webp" width="200" alt="Far Light"> | <img src="wallpapers/campfire/preview/motion.webp" width="200" alt="Campfire"> | <img src="wallpapers/ramen/preview/motion.webp" width="200" alt="Ramen Stand"> | <img src="wallpapers/aquarium/preview/motion.webp" width="200" alt="Aquarium"> |
+| A wide bay in small square dots, one sail, and a lighthouse that wakes up at night. | A fire, a tent and more stars than you can count. | Rain on the roof, soup on the counter. | Fish go about their day around a sunken castle. |
+|  | <img src="wallpapers/campfire/preview/thumb-day.webp" width="100" alt="Campfire, day"> | <img src="wallpapers/ramen/preview/thumb-day.webp" width="100" alt="Ramen Stand, day"> | <img src="wallpapers/aquarium/preview/thumb-night.webp" width="100" alt="Aquarium, night"> |
 
-[See all 11](gallery/live-pixels.md)
+[See all 12](gallery/live-pixels.md)
 
 ### Nature
 

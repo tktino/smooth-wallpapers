@@ -397,6 +397,13 @@ def netted(s, night, dock):
     s.lay("#000000", k == 0); s.lay("#FFFFFF" if not night else "#8C8CE8", k == 1); s.lay(a, (k == 2) | (k == 3)); s.lay(b, ((k == 2) | (k == 3)) & net); s.lay("#000000", k == 4)
 
 
+def glints(s, night, dock):
+    """A dark blue line, a light one, and along the edge the short strokes of light that lie on calm water."""
+    k = np.floor(s.e / 2); v = np.floor(np.where(np.abs(s.up) > np.abs(s.left), s.x, s.y) / 2) + 4
+    s.lay("#2B4A80" if not night else "#0A1430", k == 0); s.lay("#FFFFFF" if not night else "#5D7DB8", k == 1); s.lay("#9DB6D8" if not night else "#2A4478", (k >= 2) & (k <= 4))
+    s.lay("#FFFFFF" if not night else "#7C9BD0", ((k == 2) & (v % 12 < 4)) | ((k == 4) & ((v + 5) % 12 < 3))); s.lay("#5F86BE" if not night else "#16294F", ((k == 3) & ((v + 8) % 12 < 4)) | ((k == 2) & ((v + 5) % 12 < 2)))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 OF = {
     "hilltop-watch": ("adventure-bag", stitched, 0, 22, 20, "Nunito", "Soft", "Hilltop Watch", "From up here you can see tomorrow coming.", ("#3A2314", "#F7E9C8", "#A23A1C"), ("#FBEBCB", "#2A2336", "#FFC05A")),
@@ -446,9 +453,10 @@ OF = {
     "red-rowboat": ("watercolor", wash, 0, 25, 24, "Lora", "Soft", "Red Rowboat", "The paint is still wet. So is the river.", ("#17343A", "#FBF6EA", "#B23A2C"), ("#F3EBD9", "#142440", "#F2B25E")),
     "ripple-pond": ("crochet", shells, 0, 25, 24, "Nunito", "Soft", "Ripple Pond", "Somebody made this pond on a rainy weekend.", ("#17363C", "#FBF4E4", "#B53A2A"), ("#F4EAD4", "#122A44", "#F0B24C")),
     "sixteen-colors": ("sixteen-colors", netted, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#10102A", "#E9ECEA", "#000080"), ("#F2F4FF", "#0C0C38", "#FFE14A")),
+    "office-blue": ("office-blue", glints, 6, 16, 20, "Inter", "Soft", "Office Blue", "The meeting is over. The sea is still there.", ("#16294F", "#F1F5FA", "#1F4F9C"), ("#EAF1FC", "#13224A", "#FFD98A")),
 }
 
-WALL = {"sixteen-colors": "quiet-weave"}          # where the wallpaper has a name of its own
+WALL = {"sixteen-colors": "quiet-weave", "office-blue": "far-light"}          # where the wallpaper has a name of its own
 
 
 def plate(color, k):

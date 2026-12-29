@@ -349,6 +349,148 @@
  ],
  "wallpapers": [
   {
+   "id": "far-light",
+   "name": "Far Light",
+   "kind": "scene",
+   "category": "live-pixels",
+   "about": "A wide bay in small square dots, one sail, and a lighthouse that wakes up at night.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "sea",
+    "bay",
+    "lighthouse",
+    "boat",
+    "pixels",
+    "dots",
+    "blue",
+    "stars",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#4870AB",
+    "#6185BA",
+    "#355F9C",
+    "#819DC6"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/far-light/preview/thumb.webp",
+     "bytes": 2076,
+     "sha256": "ad6c0fbc6eca4c72376a7ad7f0591bad65ef713216b3487e39342b38e10021ae",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/far-light/preview/tall.webp",
+     "bytes": 7974,
+     "sha256": "76cb45618433faad3c7afc40014357fbd6d3ff218051577840c2dd04a7484868",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/far-light/preview/wide.webp",
+     "bytes": 6836,
+     "sha256": "4e25f116bfca201cb489e8e61407ad54e32f0b575a2423318616a730cc59e177",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/far-light/tall-1.webp",
+      "bytes": 3350,
+      "sha256": "6bfcbdb146813ed9aaddac0aa8af4a7e1e6de8cb1058c9179c0729ab084c17f7",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/far-light/wide-1.webp",
+      "bytes": 2974,
+      "sha256": "0c6d40d327ce3c1a110f5d24fd7911a50cdcbf120408fff0664d0762fa8463c0",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/far-light/front-tall-1.webp",
+      "bytes": 94,
+      "sha256": "677cd759e33ba6743b24ce9dc4c6e1626c3290470b50edf3e78d6d329827555d",
+      "w": 1082,
+      "h": 1147
+     },
+     "frontWide": {
+      "path": "wallpapers/far-light/front-wide-1.webp",
+      "bytes": 104,
+      "sha256": "dfbf47167e02b33adc81f4a154229b4320b567487b8ce88864d1cef6443a2b4d",
+      "w": 2200,
+      "h": 686
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/far-light/tall-3.webp",
+      "bytes": 3614,
+      "sha256": "223b03bfa476f782667d885d9c4be207c9a63e8e26e177bdee2d2150feb4408b",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/far-light/wide-3.webp",
+      "bytes": 3254,
+      "sha256": "c99e3241d49548fb36f189cf918a94977317a8e2e534a3dc62c92f3cd38d777e",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/far-light/front-tall-3.webp",
+      "bytes": 94,
+      "sha256": "677cd759e33ba6743b24ce9dc4c6e1626c3290470b50edf3e78d6d329827555d",
+      "w": 1082,
+      "h": 1147
+     },
+     "frontWide": {
+      "path": "wallpapers/far-light/front-wide-3.webp",
+      "bytes": 104,
+      "sha256": "dfbf47167e02b33adc81f4a154229b4320b567487b8ce88864d1cef6443a2b4d",
+      "w": 2200,
+      "h": 686
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/far-light/depth-tall.webp",
+     "bytes": 430,
+     "sha256": "d6b8444ba02a7aa1eb521271aa2f2c9926aee5f19ca52bc7726261073069d9ac",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/far-light/depth-wide.webp",
+     "bytes": 546,
+     "sha256": "bdaf8121d5e3e87e8f64d7a1afb775ef1e35088225ae3369dc11c45b38431402",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.22
+    ],
+    "wide": [
+     0.5,
+     0.22
+    ]
+   }
+  },
+  {
    "id": "quiet-weave",
    "name": "Quiet Weave",
    "kind": "scene",
