@@ -158,10 +158,10 @@ def messages(s):                                             # a dove with a not
     s.rod([(9, 52, 12), (-3, 56, 12)], [4.4, 1.5], "yellow"); s.sheet(tilted(cushion(-18, 55, 7, 74, 1.4), 12, (-5, 62)), "cloth", 1.6, z=14); s.bent([(-17, 58), (-7, 67), (6, 62)], 1.1, "red", z=16.6); s.bead(17, 45, 3, "dark", 1, z=19)
 
 
-def mail(s):                                                 # the postman's pannier, shut like an envelope
-    s.sheet(np.r_[smooth([(14, 50), (18, 16), (54, 0), (90, 16), (94, 50)], 12), smooth([(86, 50), (82, 22), (54, 8), (26, 22), (22, 50)], 12)], "leather", 2, z=-3, kind="leather")
-    s.slab(cushion(8, 34, 100, 100, 12), "honey", 13, z=-2, edge="honey", th=4.4); s.slab("M8 34L100 34Q99 44 90 50L60 72Q54 76 48 72L18 50Q9 44 8 34Z", "red", 7, z=11, row=7.4, edge="white", th=3.8)
-    s.sheet(cushion(48, 64, 60, 90, 4), "leather", 1.6, z=21, kind="leather"); s.rod([(46, 82, 25), (62, 82, 25)], 3.2, "wood", cut=True)
+def mail(s):                                                 # a wide envelope, sealed
+    s.slab(cushion(-2, 18, 110, 92, 7), "white", 9, z=-2, row=7.6, edge="honey", th=4.4)
+    s.slab("M2 20L106 20Q105 26 98 32L62 61Q54 67 46 61L10 32Q3 26 2 20Z", "honey", 6, z=8, row=7.2, edge="brown", th=3.4)
+    s.disc(54, 62, 14, "red", z=19, up=4, n=10, row=6.4); s.hoop(14.5, 0, "red", 3.4, (54, 62, 20), tilt=90)
 
 
 def camera(s):
@@ -177,10 +177,10 @@ def browser(s):                                              # the globe
     s.ball(54, 46, 38, land, z=0, n=20, row=7.4, turn=24, inner=None); a, b = (V(*(54 + z * 43 * math.sin(math.radians(24)), 46 - z * 43 * math.cos(math.radians(24)), 6)) for z in (1, -1)); [s.bead(q[0], q[1], 4.4, "wood", .4, z=4) for q in (a, b)]
 
 
-def photos(s):                                               # a hill, the sky and the sun
-    s.bent([(28, 22), (54, 1), (80, 22)], 1.7, "brown", z=-2); s.bead(54, 1, 4.6, "wood", .4, z=1)
-    def view(x, y): return "green" if y > 78 - 20 * math.exp(-((x - 32) / 21) ** 2) - 4 * (x > 70) else "blue" if y < 78 else "green"
-    s.slab(oval(54, 60, 47, 40), view, 7, row=7.2, gap=9.6, edge=("honey", "honey", "white"), th=6); s.disc(71, 44, 12, "yellow", z=8, up=3, n=10, row=6)
+def photos(s):                                               # a hill and the sun
+    s.slab(cushion(-2, 12, 110, 96, 5), "sky", 5, z=0, row=7.4, edge="honey", th=6)
+    s.slab(smooth([(5, 90), (5, 72), (16, 60), (32, 50), (46, 56), (60, 68), (78, 71), (103, 66), (103, 90)], 8), "green", 4, z=8, row=7.2, edge=False); s.bent([(6, 71), (16, 59), (32, 49), (46, 55), (60, 67), (78, 70), (102, 65)], 3, "green", z=13)
+    s.disc(80, 38, 12.5, "yellow", z=10, up=3, n=10, row=6); s.hoop(12.5, 0, "yellow", 3.2, (80, 38, 11), tilt=90)
 
 
 def calendar(s):                                             # the twelfth
@@ -189,23 +189,24 @@ def calendar(s):                                             # the twelfth
     s.bent("M34 60L42 54V86", 3.3, "brown", z=17); s.bent([(53, 61), (57, 54.5), (65, 53.5), (71, 59), (69, 67), (60, 77), (54, 85.4), (63, 85.6), (74, 85.4)], 3.3, "brown", z=17)
 
 
-def music(s):                                                # a gramophone
-    s.slab(cushion(14, 76, 92, 106, 6), "honey", 9, z=0, edge="brown", th=3.8); s.disc(50, 74, 34, "brown", z=0, up=2, tilt=16, n=18, row=6.4); s.rod([(92, 90, 4), (104, 90, 4), (104, 98, 4)], 2, "wood"); s.rod([(104, 98, 6), (104, 104, 6)], 3.2, "red")
-    s.tube([(80, 72), (88, 62), (82, 50), (70, 46)], [5, 5.4, 6, 7], "brown", z=[6, 6, 6, 6], n=6, row=6)
-    k = dict(turn=-32, tilt=58); at = (62, 48, 8); s.rev([(43, -34), (36, -25), (24, -10), (13, 4), (7, 16)], "blue", at, n=22, inner="blue", stake="white", core=False, **k); s.hoop(43.5, -35, ("white", "yellow", "white"), 4.6, at, **k)
+def music(s):                                                # a gramophone, its horn from the side
+    s.slab(cushion(4, 80, 82, 108, 6), "honey", 9, z=0, edge="brown", th=3.8); s.disc(46, 77, 32, "brown", z=0, up=2, tilt=16, n=18, row=6.4); s.rod([(84, 94, 4), (97, 94, 4), (97, 100, 4)], 2.2, "wood"); s.rod([(97, 100, 6), (97, 107, 6)], 3.6, "red")
+    s.tube([(30, 74), (15, 72), (8, 62), (12, 51), (25, 46)], [5, 5.4, 5.6, 5.8, 6.2], "yellow", z=[10, 10, 10, 10, 10], n=6, row=6)
+    k = dict(turn=62, tilt=26); at = (58, 32, 8); s.rev([(37, -38), (29, -31), (20, -18), (13, 0), (8.6, 18), (6, 37)], "blue", at, n=16, inner="red", core=False, **k); s.hoop(37.5, -39, ("white", "yellow", "white"), 4.6, at, **k)
 
 
 def weather(s):                                              # a sun with a cloud before it
-    for i in range(12): t = 2 * math.pi * i / 12 + .13; a, b = (V(46 + r * math.cos(t), 44 + r * math.sin(t), 0) for r in (32, 50 if i % 2 else 46)); s.rod([a, b], [4.6, 3.6], ("red", "yellow")[i % 2], cut=True)
+    for i in range(12): t = 2 * math.pi * i / 12 + .13; a, b = (V(46 + r * math.cos(t), 44 + r * math.sin(t), 0) for r in (32, 49)); s.rod([a, b], [4.6, 3.6], "yellow", cut=True)
     s.disc(46, 44, 31, "yellow", z=0, up=9, n=16, row=7.4); s.hoop(31, 0, "honey", 4, (46, 44, 4), tilt=90)
     for x, y in ((56, 104), (73, 110), (90, 104)): s.bent([(x, 84), (x, y - 8)], .9, "brown", z=2); s.rod([(x, y - 9, 4), (x, y, 4)], [1.6, 5.4], "blue")
     s.slab(smooth([(44, 88), (36, 78), (44, 66), (54, 66), (60, 52), (76, 48), (90, 56), (93, 68), (104, 72), (106, 84), (96, 91), (70, 92), (44, 88)], 6), "white", 9, z=12, row=7.2, edge="white", th=3.6)
 
 
-def settings(s):                                             # the tool basket
-    s.rod([(32, 60, -4), (22, 10, -4)], 4, "wood"); s.sheet(tilted([(4, 2), (30, 0), (40, 4), (40, 16), (30, 18), (4, 17), (4, 2)], -11, (22, 10)), "steel", 4, z=-3, kind="leather")
-    s.rod([(76, 60, -4), (81, 34, -4)], 2.2, "steel", wet=1); s.rod([(80, 38, -3), (86, 8, -3)], [5, 6.4], "red"); s.wrap([(18, 58), (26, 32), (54, 20), (82, 32), (90, 58)], 4, "leather", z=[0, 6, 10, 6, 0], th=1.9)
-    at = (54, 78, 0); s.rev([(46, -20), (44, -6), (39, 10), (33, 22), (20, 25)], bands("green", "green", "yellow", "green", "green", "green", "green"), at, tilt=20, deep=.62, n=22, inner="green"); s.hoop(47, -21, ("yellow", "honey", "honey"), 4.8, at, tilt=20, deep=.62)
+def settings(s):                                             # spanner and screwdriver
+    a, b = (lambda q, t=t: tilted(q, t, (54, 54)) for t in (45, -45)); o = [(-19, -62), (-26, -47), (-21, -33), (-11, -23), (-11, 26), (-19, 36), (-21, 49), (-12, 61), (0, 65), (12, 61), (21, 49), (19, 36), (11, 26), (11, -23), (21, -33), (26, -47), (19, -62), (10, -61), (9.5, -47), (0, -40), (-9.5, -47), (-10, -61)]
+    s.slab(a(smooth([(54 + x, 54 + y) for x, y in o + o[:1]], 6)), "blue", 6, z=0, lean=45, row=7, gap=10, edge="white", th=3.4); c = a([(54, 100)])[0]; s.sheet(oval(*c, 8, 8), hue("dark") * .5, .5, z=13); s.hoop(8.4, 0, "white", 3.2, (*c, 12.4), tilt=90)
+    s.bent(b([(54, 60), (54, -4)]), 4.6, "steel", z=19, wet=1); s.sheet(b([(48.6, -2), (47, -12), (49, -17), (59, -17), (61, -12), (59.4, -2), (48.6, -2)]), "steel", 3, z=19, kind="glass")
+    s.tube(b([(54, 58), (54, 74), (54, 92), (54, 112)]), [8, 12.5, 12, 12.5], lambda j, t, P: "yellow" if j in (1, 6) else "red", z=19, n=10, row=7); s.ball(*b([(54, 113)])[0], 11.6, "red", z=19, n=10, row=6)
 
 
 def coffee(s):                                               # hot
@@ -220,8 +221,8 @@ def pets(s):                                                 # the cat is in
     s.sheet(smooth([(28, 84), (40, 78), (54, 80), (70, 78), (80, 84), (72, 94), (54, 97), (36, 94), (28, 84)], 6), "red", 5, z=14)
     for z in (-1, 1): s.slab([(54 + z * 6, 50), (54 + z * 21, 36), (54 + z * 22, 60), (54 + z * 6, 50)], "white", 3, z=20, row=5, edge="white", th=2.4)
     s.rev([(22 * math.sin(t), -18 * math.cos(t)) for t in np.linspace(.12, math.pi - .12, 13)], "white", (54, 65, 12), n=14, row=6, curve=False, deep=.7)
-    for z in (-1, 1): s.bead(54 + z * 9, 62, 4, "yellow", .5, z=26); s.bead(54 + z * 9, 62, 2.2, "dark", 1, z=29); s.rod([(54 + z * 13, 87, 20), (54 + z * 13, 91, 21)], 5.4, "white")
-    s.bead(54, 69.6, 2.8, "rose", .4, z=28); s.bent([(47, 74), (51, 76.4), (54, 73.4), (57, 76.4), (61, 74)], .9, "brown", z=30)
+    for z in (-1, 1): s.bead(54 + z * 9.4, 62, 5.2, "yellow", .5, z=25); s.bead(54 + z * 9.4, 62, 3.5, "dark", 1, z=28.4); s.bead(54 + z * 9.4 - 1.2, 60.8, 1, "cloth", 0, z=32); s.rod([(54 + z * 13, 87, 20), (54 + z * 13, 91, 21)], 5.4, "white")
+    s.bead(54, 69.6, 2.8, "rose", .4, z=28); s.bent([(49.6, 74.4), (54, 76.2), (58.4, 74.4)], .8, "brown", z=30)
 
 
 THINGS = {j: globals()[j] for j in icons.JOBS if j in globals() and callable(globals()[j])}
