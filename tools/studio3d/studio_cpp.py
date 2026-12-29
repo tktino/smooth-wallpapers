@@ -37,6 +37,8 @@ def translate(t):
     t = re.sub(r"\bdevice \b|\bthread \b", "", t)
     t = t.replace("constant float PI", "constexpr float PI")
     t = re.sub(r"\bconstant \b", "const ", t)
+    if lost := re.findall(r"\b\w+\.[xyz]{2,3}\s*[-+*/]?=(?!=)[^;]*;", t):   # p.xy() is only a copy here: the new value would be lost without a word
+        raise SystemExit("this renderer cannot write to a part of a point, build the point whole:\n  " + "\n  ".join(lost))
     t = re.sub(r"\.([xyz]{2,3})\b(?!\s*\()", r".\1()", t)        # p.xz is a function here
     t = re.sub(r"(?<![\w.])((?:\d+\.\d*|\.\d+)(?:[eE][-+]?\d+)?|\d+[eE][-+]?\d+)(?![\w.])", r"\1f", t)   # numbers are float, not double
     return t + "\n}\n"
