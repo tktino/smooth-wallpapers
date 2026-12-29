@@ -302,7 +302,7 @@ One place, one craft, and the light it was made for.
 | <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/an-evening-in/preview/tall.webp" width="200" alt="An Evening In"> | <img src="wallpapers/boots-by-the-door/preview/tall.webp" width="200" alt="Boots by the Door"> | <img src="wallpapers/clear-desk/preview/tall.webp" width="200" alt="Clear Desk"> |
 | A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns. | A low door in an old oak, a hand's width open, muddy boots beside it. By night its light falls over the moss. | A pencil, a sheet of paper, and the sun across the desk. At night the moon comes in, and a lamp is on. |
 
-[See all 57](gallery/made-by-hand.md)
+[See all 58](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-One hundred and two sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+One hundred and three sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in two looks: loose and in gold.
 
@@ -774,6 +774,10 @@ One hundred and two sets, 61 icons in each. Every app is a thing of its own, not
 **Cut Gems**: every icon is cut from a few large, clear stones. Light enters at the upper left and leaves warmer below.
 
 <img src="docs/icons/cut-gems.webp" width="760" alt="61 things cut from large, clear stones in seven colors">
+
+**Shell and Lacquer**: small things of deep, polished lacquer, inlaid with large pieces of shimmering shell.
+
+<img src="docs/icons/shell-and-lacquer.webp" width="760" alt="61 things of dark lacquer, inlaid with shimmering shell">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

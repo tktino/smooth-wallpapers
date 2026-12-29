@@ -1029,6 +1029,11 @@ Every icon is cut from a few large, clear stones. Light enters at the upper left
 What the Stone Kept	Was der Stein bewahrte
 A plain gray stone, broken open, is full of violet crystals. By day the sun falls in. By night it glows by itself.	Ein grauer Stein, aufgebrochen, voller violetter Kristalle. Tags fällt die Sonne hinein, nachts leuchtet er selbst.
 Plain on the outside, full of light within.	Außen schlicht, innen voller Licht.
+Shell and Lacquer	Muschel und Lack
+Small things of deep, polished lacquer, inlaid with large pieces of shimmering shell.	Kleine Dinge aus tiefem, poliertem Lack, eingelegt mit großen Stücken schimmernder Muschelschale.
+Pearl Rising	Aufgehende Perle
+A round piece of shell rises over a sea of dark lacquer. By day a pale sun over green, by night a moon over blue.	Ein rundes Stück Muschel steigt aus einem Meer aus dunklem Lack. Am Tag eine blasse Sonne über Grün, nachts ein Mond über Blau.
+Shimmering shell in dark lacquer, and a pearl over a calm sea.	Schimmernde Muschel in dunklem Lack und eine Perle über ruhigem Meer.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -2064,6 +2069,11 @@ Every icon is cut from a few large, clear stones. Light enters at the upper left
 What the Stone Kept	Ce que la pierre gardait
 A plain gray stone, broken open, is full of violet crystals. By day the sun falls in. By night it glows by itself.	Une pierre grise, ouverte, pleine de cristaux violets. Le jour, le soleil y entre. La nuit, elle luit d'elle-même.
 Plain on the outside, full of light within.	Simple au-dehors, plein de lumière au-dedans.
+Shell and Lacquer	Nacre et laque
+Small things of deep, polished lacquer, inlaid with large pieces of shimmering shell.	De petits objets en laque profonde et polie, incrustés de grands morceaux de nacre chatoyante.
+Pearl Rising	Lever de perle
+A round piece of shell rises over a sea of dark lacquer. By day a pale sun over green, by night a moon over blue.	Un disque de nacre se lève sur une mer de laque sombre. Le jour, un soleil pâle sur du vert ; la nuit, une lune sur du bleu.
+Shimmering shell in dark lacquer, and a pearl over a calm sea.	De la nacre chatoyante dans la laque sombre, et une perle sur une mer calme.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3107,6 +3117,11 @@ Every icon is cut from a few large, clear stones. Light enters at the upper left
 What the Stone Kept	Lo que guardaba la piedra
 A plain gray stone, broken open, is full of violet crystals. By day the sun falls in. By night it glows by itself.	Una piedra gris, abierta, llena de cristales violetas. De día entra el sol. De noche brilla suavemente por sí sola.
 Plain on the outside, full of light within.	Sencilla por fuera, llena de luz por dentro.
+Shell and Lacquer	Nácar y laca
+Small things of deep, polished lacquer, inlaid with large pieces of shimmering shell.	Pequeños objetos de laca profunda y pulida, con grandes piezas de nácar que brillan con la luz.
+Pearl Rising	Perla naciente
+A round piece of shell rises over a sea of dark lacquer. By day a pale sun over green, by night a moon over blue.	Un disco de nácar se alza sobre un mar de laca oscura. De día, un sol pálido sobre verde; de noche, una luna sobre azul.
+Shimmering shell in dark lacquer, and a pearl over a calm sea.	Nácar brillante en laca oscura y una perla sobre un mar en calma.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4168,6 +4183,11 @@ Every icon is cut from a few large, clear stones. Light enters at the upper left
 What the Stone Kept	石がしまっていたもの
 A plain gray stone, broken open, is full of violet crystals. By day the sun falls in. By night it glows by itself.	割れた灰色の石の中に、紫の結晶がぎっしり。昼は日の光がさしこみ、夜はひとりでにやわらかく光ります。
 Plain on the outside, full of light within.	外は素朴に、中は光でいっぱい。
+Shell and Lacquer	貝と漆
+Small things of deep, polished lacquer, inlaid with large pieces of shimmering shell.	深くつややかな漆に、きらめく大きな貝をはめ込んだ小さなものたち。
+Pearl Rising	のぼる真珠
+A round piece of shell rises over a sea of dark lacquer. By day a pale sun over green, by night a moon over blue.	暗い漆の海から、まるい貝がのぼります。昼は緑の上の淡い太陽、夜は青の上の月。
+Shimmering shell in dark lacquer, and a pearl over a calm sea.	暗い漆にきらめく貝と、静かな海にのぼる真珠。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5229,3 +5249,8 @@ Every icon is cut from a few large, clear stones. Light enters at the upper left
 What the Stone Kept	돌이 간직한 것
 A plain gray stone, broken open, is full of violet crystals. By day the sun falls in. By night it glows by itself.	평범한 회색 돌이 갈라지니 속에 보라색 수정이 가득해요. 낮에는 햇빛이 들고, 밤에는 스스로 은은하게 빛나요.
 Plain on the outside, full of light within.	겉은 수수하고, 속은 빛으로 가득.
+Shell and Lacquer	자개와 옻칠
+Small things of deep, polished lacquer, inlaid with large pieces of shimmering shell.	깊고 윤이 나는 옻칠에 은은히 빛나는 큼직한 자개를 새겨 넣은 작은 물건들.
+Pearl Rising	떠오르는 진주
+A round piece of shell rises over a sea of dark lacquer. By day a pale sun over green, by night a moon over blue.	어두운 옻칠 바다 위로 둥근 자개가 떠오릅니다. 낮에는 초록 위의 옅은 해, 밤에는 파랑 위의 달.
+Shimmering shell in dark lacquer, and a pearl over a calm sea.	어두운 옻칠 속에 빛나는 자개, 그리고 고요한 바다 위의 진주.

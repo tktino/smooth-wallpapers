@@ -58,7 +58,8 @@
     "down-to-the-bay",
     "an-evening-in",
     "one-gold-seam",
-    "what-the-stone-kept"
+    "what-the-stone-kept",
+    "pearl-rising"
    ]
   },
   {
@@ -111,7 +112,8 @@
     "boots-by-the-door",
     "an-evening-in",
     "one-gold-seam",
-    "what-the-stone-kept"
+    "what-the-stone-kept",
+    "pearl-rising"
    ]
   },
   {
@@ -218,7 +220,8 @@
     "boots-by-the-door",
     "an-evening-in",
     "one-gold-seam",
-    "what-the-stone-kept"
+    "what-the-stone-kept",
+    "pearl-rising"
    ]
   },
   {
@@ -12162,6 +12165,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 22
+    }
+   }
+  },
+  {
+   "id": "pearl-rising",
+   "name": "Pearl Rising",
+   "kind": "scene",
+   "about": "Shimmering shell in dark lacquer, and a pearl over a calm sea.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "pearl-rising",
+   "icons": "shell-and-lacquer",
+   "shape": "Soft",
+   "font": "Lora",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/pearl-rising/preview/day.webp",
+     "bytes": 44996,
+     "sha256": "6de6ac3d33f4f31fe43df213a714dfd984f8cd83d12b875526cbf06305e18e79",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/pearl-rising/preview/night.webp",
+     "bytes": 44494,
+     "sha256": "eb6d1b3675773faa60b0d04bb7e8d7bdbbca18931eb214956e1ea43e7f59f145",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/pearl-rising/day/border.webp",
+     "bytes": 13012,
+     "sha256": "086dc11007a023a269f17a3195998d7e2b3df2796e5af99204fda4166efe321e",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/pearl-rising/day/dock.webp",
+     "bytes": 17606,
+     "sha256": "ac20145beea85a79423772156d88d9fc913f1eb30bc97ca6422df0553cc00f56",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/pearl-rising/day/plate-0.webp",
+     "bytes": 1470,
+     "sha256": "f60da14d9b64fdf8b33e136f1325f65a2e4dab15c76b60ff84e4e1db2f09c235",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/pearl-rising/day/plate-1.webp",
+     "bytes": 1276,
+     "sha256": "9a96af4387941e25eed8766f3d72be10f3c81b4ffe2c2b7241534bc7dd8cb873",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/pearl-rising/day/plate-2.webp",
+     "bytes": 1340,
+     "sha256": "e9a7806d28458f20ea17752e93f87b13b9f70bf5c28ffcad9da80999d3a3f8f8",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/pearl-rising/day/tile.webp",
+     "bytes": 44,
+     "sha256": "717014ec39333543038bdd9aecee298664fefb2a239e74aeae65bda17f17b713",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/pearl-rising/night/border.webp",
+     "bytes": 12574,
+     "sha256": "eb97a4150da35ab9f663fd0d0846fa112795184847a6893d0c204d47c0c4629e",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/pearl-rising/night/dock.webp",
+     "bytes": 16862,
+     "sha256": "e5c026da76b0786dc752ca4d7e4c73dffba5674737d9dddb28fbd12ab724f552",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/pearl-rising/night/plate-0.webp",
+     "bytes": 544,
+     "sha256": "dfa50a8dddd6b0b5dcb2b9bb6c1915aac514195229e6a0209b5feb5ebac29590",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/pearl-rising/night/plate-1.webp",
+     "bytes": 504,
+     "sha256": "d601596afc3a2d2b1066565ab2fcc7837ce931228484959f71d9c86a54627865",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/pearl-rising/night/plate-2.webp",
+     "bytes": 542,
+     "sha256": "7ffe453c41347577ab2afb6f73637fa829b4ea6e560959078d349d517ba5d2f2",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/pearl-rising/night/tile.webp",
+     "bytes": 44,
+     "sha256": "2b13e90659a1a35b04521c3b593b5f7526cf2fbd61b07fd09d906b92f9e66cc6",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 65818,
+   "day": {
+    "ink": "#14241F",
+    "panel": "#F4F1E8",
+    "accent": "#0D6B52",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#14241F",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F3EEE2",
+    "panel": "#0A1026",
+    "accent": "#7FE0D0",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F3EEE2",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
     }
    }
   },

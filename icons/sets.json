@@ -3629,6 +3629,48 @@
      "solid": 0.3
     }
    }
+  },
+  {
+   "id": "shell-and-lacquer",
+   "name": "Shell and Lacquer",
+   "about": "Small things of deep, polished lacquer, inlaid with large pieces of shimmering shell.",
+   "tags": [
+    "shell",
+    "mother of pearl",
+    "lacquer",
+    "inlay",
+    "abalone",
+    "shimmer",
+    "handmade",
+    "elegant",
+    "glossy"
+   ],
+   "colors": [
+    "#131218",
+    "#760F18",
+    "#0B4C39",
+    "#172E80",
+    "#5C2C10",
+    "#55D8D0",
+    "#FFEBBE"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.8,
+     "solid": 0.55
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.8,
+     "solid": 0.55
+    }
+   }
   }
  ]
 }

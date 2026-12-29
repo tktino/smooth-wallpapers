@@ -1,0 +1,70 @@
+{
+  "id": "pearl-rising",
+  "name": "Pearl Rising",
+  "kind": "scene",
+  "about": "Shimmering shell in dark lacquer, and a pearl over a calm sea.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2026-12-28",
+  "wallpaper": "pearl-rising",
+  "icons": "shell-and-lacquer",
+  "shape": "Soft",
+  "font": "Lora",
+  "corner": 24,
+  "day": {
+    "ink": "#14241F",
+    "panel": "#F4F1E8",
+    "accent": "#0D6B52",
+    "plates": [
+      "day/plate-0.webp",
+      "day/plate-1.webp",
+      "day/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#14241F",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  },
+  "night": {
+    "ink": "#F3EEE2",
+    "panel": "#0A1026",
+    "accent": "#7FE0D0",
+    "plates": [
+      "night/plate-0.webp",
+      "night/plate-1.webp",
+      "night/plate-2.webp"
+    ],
+    "sign": {
+      "color": "#F3EEE2",
+      "edge": 0.12
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 72,
+      "inset": 24
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 96,
+      "inset": 24
+    }
+  }
+}

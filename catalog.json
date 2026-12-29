@@ -3147,6 +3147,147 @@
    }
   },
   {
+   "id": "pearl-rising",
+   "name": "Pearl Rising",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A round piece of shell rises over a sea of dark lacquer. By day a pale sun over green, by night a moon over blue.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "moon",
+    "sun",
+    "sea",
+    "pearl",
+    "shell",
+    "lacquer",
+    "calm",
+    "waves",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#0D3529",
+    "#2D5D4F",
+    "#6B8D7C",
+    "#D3D7D0"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/pearl-rising/preview/thumb.webp",
+     "bytes": 1526,
+     "sha256": "d07d2503a5776acde9655b2f12b119efdacd874765620676f6a81f72b0be1b5f",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/pearl-rising/preview/tall.webp",
+     "bytes": 5854,
+     "sha256": "1349fee284c132eed91d48e8243643d769c37902d5e7df7fcc790e7ec2b13999",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/pearl-rising/preview/wide.webp",
+     "bytes": 5614,
+     "sha256": "fa1c8dbf4d2828d5e11eda1ed35c02bbcd8c318d12eb1cd9e0e75e3e24c307fd",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/pearl-rising/tall-1.webp",
+      "bytes": 461544,
+      "sha256": "6d6cbba6139156989d310cdca101c91349a8f71af7fd61c0bff8ef1e8c4c96d9",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/pearl-rising/wide-1.webp",
+      "bytes": 566446,
+      "sha256": "12678d797b985d511309c61236c811ddba39e2a391993c74b5e4afc09bb88e78",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/pearl-rising/front-tall-1.webp",
+      "bytes": 11736,
+      "sha256": "444324f3149ce6e02c0de45f515b49af7b99d1560891fc97496140c02d34de01",
+      "w": 1082,
+      "h": 1176
+     },
+     "frontWide": {
+      "path": "wallpapers/pearl-rising/front-wide-1.webp",
+      "bytes": 12612,
+      "sha256": "f9c3ecfd9538e7e1fd34d3b7730f69782aa2bf11afc17d0a7b485cebacab1e43",
+      "w": 2200,
+      "h": 771
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/pearl-rising/tall-3.webp",
+      "bytes": 462332,
+      "sha256": "be9451290002b6613ae9b561cf40b5f7cecf91550baaa4b6fd29018417334357",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/pearl-rising/wide-3.webp",
+      "bytes": 564696,
+      "sha256": "3c5fd53903308f90bf806cce45836d422254cc0ceaac4ac438913d1d7c40cca6",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/pearl-rising/front-tall-3.webp",
+      "bytes": 12466,
+      "sha256": "faf8fd8730faf2fd8143e6f37e2980963841a331d50072671aa8d793413bcd07",
+      "w": 1082,
+      "h": 1176
+     },
+     "frontWide": {
+      "path": "wallpapers/pearl-rising/front-wide-3.webp",
+      "bytes": 13424,
+      "sha256": "239a09d34fb0b1910452633d1b26d8201148e2413f5752286d1c9f9f20f9e028",
+      "w": 2200,
+      "h": 771
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/pearl-rising/depth-tall.webp",
+     "bytes": 722,
+     "sha256": "1394e91908034194c6a025d38223f24c04c9a265c218f2510c8814936488484b",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/pearl-rising/depth-wide.webp",
+     "bytes": 772,
+     "sha256": "27bbc36d6ce72fdef8ba3cabfa2f734ba61850c9e2f1b0c237097b121a5c202a",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.252
+    ],
+    "wide": [
+     0.5,
+     0.301
+    ]
+   }
+  },
+  {
    "id": "quiet-weave",
    "name": "Quiet Weave",
    "kind": "scene",
