@@ -39,7 +39,8 @@
     "wire-wings",
     "eiderdown-hills",
     "the-way-over",
-    "hive-hour"
+    "hive-hour",
+    "drawbridge-down"
    ]
   },
   {
@@ -76,7 +77,8 @@
     "lamplit-landing",
     "wire-wings",
     "eiderdown-hills",
-    "hive-hour"
+    "hive-hour",
+    "drawbridge-down"
    ]
   },
   {
@@ -160,7 +162,8 @@
     "plant-press",
     "behind-the-dial",
     "spilled-sweets",
-    "wire-wings"
+    "wire-wings",
+    "drawbridge-down"
    ]
   },
   {
@@ -6688,6 +6691,180 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 78,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   }
+  },
+  {
+   "id": "drawbridge-down",
+   "name": "Drawbridge Down",
+   "kind": "scene",
+   "about": "The best toy of the year came in the box around it.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "drawbridge-down",
+   "icons": "cardboard",
+   "shape": "Soft",
+   "font": "Nunito",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/drawbridge-down/preview/day.webp",
+     "bytes": 84176,
+     "sha256": "db99ed4206b2ad5c4d59bf637cef022f1a895006d9f922f895343ef2e5841f58",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/drawbridge-down/preview/night.webp",
+     "bytes": 74426,
+     "sha256": "bb2533de74506d94af19dc8c5872480b8832c441bd9e84410898f3257b6654c2",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/drawbridge-down/day/border.webp",
+     "bytes": 16282,
+     "sha256": "e08f3afd75ee8a39ad3a32f237f2e179c199745f67aee8d4fc58491a0d8f8e26",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/drawbridge-down/day/dock.webp",
+     "bytes": 21590,
+     "sha256": "aeda7da7cf8c7fad6299dd38ad2b93c5f13569e7370cc7f6086f70277c12608d",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/drawbridge-down/day/plate-0.webp",
+     "bytes": 1478,
+     "sha256": "9212f46c46efb3a733e2cbc861a10118cfd73a49dabf5d4473cc2b94df874d9b",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/drawbridge-down/day/plate-1.webp",
+     "bytes": 1328,
+     "sha256": "f23a60d02fec613ed17277d33205b7ffed0b3c932814de1e87339c1405a4d483",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/drawbridge-down/day/plate-2.webp",
+     "bytes": 1352,
+     "sha256": "6ec428ccf076c7d433a5a5d650d69162255f78cc45446f853e1cf58f0d8b2b6f",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/drawbridge-down/day/tile.webp",
+     "bytes": 44,
+     "sha256": "f75cb924fabc7a460383972094179d78b8e1a7fa5119f5d55437dcf81011d095",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/drawbridge-down/night/border.webp",
+     "bytes": 15350,
+     "sha256": "925f031f370e44a9aec8bf74a828db06c66e0a7e303502f3159462ccc3dd2646",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/drawbridge-down/night/dock.webp",
+     "bytes": 20208,
+     "sha256": "3624e9cb9ba129165da4106d2ba5e6d9c01325c639a4f328c84b36a0ffa4051b",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/drawbridge-down/night/plate-0.webp",
+     "bytes": 684,
+     "sha256": "d71c214ee13664cda4f38b8bcb622dcad189a917b243f5769049b4cf7f46498e",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/drawbridge-down/night/plate-1.webp",
+     "bytes": 768,
+     "sha256": "a95b5214abff2220e9ffbc3640e726fb0689afc4a780e3d311de07edd7c039ae",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/drawbridge-down/night/plate-2.webp",
+     "bytes": 786,
+     "sha256": "dd9cb174ce6bf78740fb7bb576de85b93a37eabcfbfa7adc52b9eb0b633a8c77",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/drawbridge-down/night/tile.webp",
+     "bytes": 44,
+     "sha256": "87370f845b0c2d8a873e71deff987e6b2ccb8d75417a3adb71202382b22a7118",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 79914,
+   "day": {
+    "ink": "#2E2018",
+    "panel": "#FBF0DA",
+    "accent": "#B52A1E",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#2E2018",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F8EDD6",
+    "panel": "#1A2138",
+    "accent": "#F2C04A",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F8EDD6",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
      "inset": 24
     },
     "dock": {

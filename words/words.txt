@@ -927,6 +927,11 @@ Woven from willow rods, some of them dyed: a camera with a braided rim, a bird w
 Hive Hour	Bienenstunde
 A hive woven of willow in an apple orchard. By day the bees come home, by night a lantern burns.	Ein Bienenkorb aus Weide in einem Apfelgarten. Tags kehren die Bienen heim, nachts brennt eine Laterne.
 An orchard, a basket of apples, and the bees on their way home.	Ein Obstgarten, ein Korb Äpfel und die Bienen auf dem Heimweg.
+Cardboard	Pappe
+Built from old boxes and poster paint, wavy where it is cut: an arcade machine, a dog on wheels, a cuckoo clock.	Aus alten Kartons und Plakatfarbe gebaut, gewellt an jeder Schnittkante: ein Spielautomat, ein Hund auf Rädern.
+Drawbridge Down	Zugbrücke runter
+A castle built from old boxes, and a dragon looking over its wall. At night a flashlight shines out of every window.	Eine Burg aus alten Kartons, und ein Drache schaut über die Mauer. Nachts scheint eine Taschenlampe aus jedem Fenster.
+The best toy of the year came in the box around it.	Das beste Spielzeug des Jahres war der Karton drumherum.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -1860,6 +1865,11 @@ Woven from willow rods, some of them dyed: a camera with a braided rim, a bird w
 Hive Hour	L’heure de la ruche
 A hive woven of willow in an apple orchard. By day the bees come home, by night a lantern burns.	Une ruche tressée en osier dans un verger de pommiers. Le jour, les abeilles rentrent ; la nuit, une lanterne brûle.
 An orchard, a basket of apples, and the bees on their way home.	Un verger, un panier de pommes, et les abeilles qui rentrent.
+Cardboard	Carton
+Built from old boxes and poster paint, wavy where it is cut: an arcade machine, a dog on wheels, a cuckoo clock.	Fait de vieux cartons et de gouache, ondulé à chaque coupe : une borne d’arcade, un chien à roulettes, un coucou.
+Drawbridge Down	Pont-levis baissé
+A castle built from old boxes, and a dragon looking over its wall. At night a flashlight shines out of every window.	Un château fait de vieux cartons, et un dragon qui regarde par-dessus le mur. La nuit, une lampe de poche brille à chaque fenêtre.
+The best toy of the year came in the box around it.	Le meilleur jouet de l’année, c’était le carton autour.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -2800,6 +2810,11 @@ Woven from willow rods, some of them dyed: a camera with a braided rim, a bird w
 Hive Hour	La hora de la colmena
 A hive woven of willow in an apple orchard. By day the bees come home, by night a lantern burns.	Una colmena tejida de mimbre en un huerto de manzanos. De día vuelven las abejas, de noche arde un farol.
 An orchard, a basket of apples, and the bees on their way home.	Un huerto, una cesta de manzanas y las abejas de vuelta a casa.
+Cardboard	Cartón
+Built from old boxes and poster paint, wavy where it is cut: an arcade machine, a dog on wheels, a cuckoo clock.	Hecho con cajas viejas y témpera, ondulado en cada corte: una máquina recreativa, un perro con ruedas, un cuco.
+Drawbridge Down	Puente levadizo abajo
+A castle built from old boxes, and a dragon looking over its wall. At night a flashlight shines out of every window.	Un castillo hecho con cajas viejas y un dragón que asoma tras el muro. De noche, una linterna brilla por todas las ventanas.
+The best toy of the year came in the box around it.	El mejor juguete del año era la caja en la que venía.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -3758,6 +3773,11 @@ Woven from willow rods, some of them dyed: a camera with a braided rim, a bird w
 Hive Hour	蜜蜂の時間
 A hive woven of willow in an apple orchard. By day the bees come home, by night a lantern burns.	りんご園にある、柳で編んだ蜂の巣箱。昼は蜜蜂が帰り、夜はランタンが灯ります。
 An orchard, a basket of apples, and the bees on their way home.	果樹園と、りんごのかごと、家路につく蜜蜂たち。
+Cardboard	段ボール
+Built from old boxes and poster paint, wavy where it is cut: an arcade machine, a dog on wheels, a cuckoo clock.	古い段ボール箱と絵の具で作りました。切り口は波の形。ゲーム機、車輪つきの犬、鳩時計。
+Drawbridge Down	跳ね橋をおろして
+A castle built from old boxes, and a dragon looking over its wall. At night a flashlight shines out of every window.	古い箱で作ったお城と、壁ごしにのぞくドラゴン。夜はどの窓からも懐中電灯の光がこぼれます。
+The best toy of the year came in the box around it.	今年いちばんのおもちゃは、それが入っていた箱でした。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -4716,3 +4736,8 @@ Woven from willow rods, some of them dyed: a camera with a braided rim, a bird w
 Hive Hour	벌집의 시간
 A hive woven of willow in an apple orchard. By day the bees come home, by night a lantern burns.	사과밭에 놓인 버들 벌집. 낮에는 벌들이 돌아오고 밤에는 등불이 켜져요.
 An orchard, a basket of apples, and the bees on their way home.	과수원, 사과 한 바구니, 그리고 집으로 돌아가는 벌들.
+Cardboard	골판지
+Built from old boxes and poster paint, wavy where it is cut: an arcade machine, a dog on wheels, a cuckoo clock.	낡은 상자와 포스터물감으로 만들었어요. 자른 자리마다 물결무늬. 오락기, 바퀴 달린 강아지, 뻐꾸기시계.
+Drawbridge Down	도개교를 내려라
+A castle built from old boxes, and a dragon looking over its wall. At night a flashlight shines out of every window.	낡은 상자로 지은 성, 담장 너머로 내다보는 용. 밤이면 손전등 불빛이 창문마다 새어 나와요.
+The best toy of the year came in the box around it.	올해 최고의 장난감은 그것이 담겨 온 상자였어요.
