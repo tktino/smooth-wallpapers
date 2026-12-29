@@ -423,7 +423,7 @@
   },
   {
    "name": "1.59.8",
-   "title": "One place for wallpapers",
+   "title": "The dock and its panels behave",
    "state": "next",
    "items": [
     {
@@ -436,6 +436,23 @@
      "s": "next",
      "who": "app"
     },
+    {
+     "t": "A swipe from the very corner opens the dock",
+     "s": "next",
+     "who": "app"
+    },
+    {
+     "t": "Choose whether a tap opens the dock too",
+     "s": "next",
+     "who": "app"
+    }
+   ]
+  },
+  {
+   "name": "1.59.9",
+   "title": "One place for wallpapers",
+   "state": "next",
+   "items": [
     {
      "t": "One gallery for all wallpapers, with your own photo first",
      "s": "next",
