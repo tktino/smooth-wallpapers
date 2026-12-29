@@ -881,6 +881,8 @@ They will be there by spring.	Bis zum Frühling sind sie da.
 Shingle Bay	Schindelbucht
 A little town on a bay, with a lighthouse, sails and smoke from the chimneys.	Eine kleine Stadt an der Bucht, mit Leuchtturm, Segeln und Rauch aus den Schornsteinen.
 Everybody here knows when the bakery opens.	Hier weiß jeder, wann die Bäckerei aufmacht.
+Realistic	Realistisch
+Every app is a real thing: a red telephone, two old keys, a candle in its glass.	Jede App ist ein echtes Ding: ein rotes Telefon, zwei alte Schlüssel, eine Kerze im Glas.
 Folded Paper	Gefaltetes Papier
 Every app is folded from strong colored paper: straight creases, flat planes and a soft shadow under each edge.	Jede App ist aus kräftigem buntem Papier gefaltet: gerade Knicke, glatte Flächen, ein weicher Schatten unter jeder Kante.
 Paper Fleet	Papierflotte
@@ -1776,6 +1778,8 @@ They will be there by spring.	Ils arriveront au printemps.
 Shingle Bay	Baie des Bardeaux
 A little town on a bay, with a lighthouse, sails and smoke from the chimneys.	Une petite ville au bord d’une baie, avec un phare, des voiles et la fumée des cheminées.
 Everybody here knows when the bakery opens.	Ici, tout le monde sait à quelle heure ouvre la boulangerie.
+Realistic	Réaliste
+Every app is a real thing: a red telephone, two old keys, a candle in its glass.	Chaque appli est un vrai objet : un téléphone rouge, deux vieilles clés, une bougie dans son verre.
 Folded Paper	Papier plié
 Every app is folded from strong colored paper: straight creases, flat planes and a soft shadow under each edge.	Chaque appli est pliée dans un papier de couleur épais : plis droits, faces planes, une ombre douce sous chaque bord.
 Paper Fleet	Flotte de papier
@@ -2678,6 +2682,8 @@ They will be there by spring.	Llegarán para la primavera.
 Shingle Bay	Bahía de las Tejuelas
 A little town on a bay, with a lighthouse, sails and smoke from the chimneys.	Un pueblecito en la bahía, con un faro, velas y humo en las chimeneas.
 Everybody here knows when the bakery opens.	Aquí todos saben a qué hora abre la panadería.
+Realistic	Realista
+Every app is a real thing: a red telephone, two old keys, a candle in its glass.	Cada app es un objeto de verdad: un teléfono rojo, dos llaves viejas, una vela en su vaso.
 Folded Paper	Papel plegado
 Every app is folded from strong colored paper: straight creases, flat planes and a soft shadow under each edge.	Cada app está plegada en papel grueso de color: dobleces rectos, caras lisas y una sombra suave bajo cada borde.
 Paper Fleet	Flota de papel
@@ -3597,6 +3603,8 @@ They will be there by spring.	春までには着くでしょう。
 Shingle Bay	こけら屋根の入り江
 A little town on a bay, with a lighthouse, sails and smoke from the chimneys.	入り江の小さな町。灯台と帆船、煙突からのぼる煙。
 Everybody here knows when the bakery opens.	パン屋の開く時間は、町のみんなが知っています。
+Realistic	リアル
+Every app is a real thing: a red telephone, two old keys, a candle in its glass.	どのアプリも、本物そっくりの品。赤い電話、古い鍵が二本、グラスに入ったキャンドル。
 Folded Paper	折り紙
 Every app is folded from strong colored paper: straight creases, flat planes and a soft shadow under each edge.	どのアプリも、厚手の色紙を折ったもの。まっすぐな折り目、平らな面、ふちの下のやわらかな影。
 Paper Fleet	紙の船団
@@ -4516,6 +4524,8 @@ They will be there by spring.	봄까지는 도착할 거예요.
 Shingle Bay	너와 지붕 만
 A little town on a bay, with a lighthouse, sails and smoke from the chimneys.	만에 자리한 작은 마을. 등대와 돛단배, 굴뚝에서 피어오르는 연기.
 Everybody here knows when the bakery opens.	빵집 여는 시간은 온 동네가 다 알아요.
+Realistic	사실적
+Every app is a real thing: a red telephone, two old keys, a candle in its glass.	앱마다 진짜 물건이에요. 빨간 전화기, 오래된 열쇠 두 개, 유리컵 속 촛불.
 Folded Paper	종이접기
 Every app is folded from strong colored paper: straight creases, flat planes and a soft shadow under each edge.	앱마다 두꺼운 색종이로 접었어요. 곧은 주름, 평평한 면, 가장자리 아래 부드러운 그림자.
 Paper Fleet	종이 함대

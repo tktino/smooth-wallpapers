@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Seventy-two sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Seventy-three sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in four looks: loose, on dark tiles, on color, and in gold.
 
@@ -646,6 +646,10 @@ Seventy-two sets, 61 icons in each. Every app is a thing of its own, not a sign 
 **Folded Paper**: every app is folded from strong colored paper: straight creases, flat planes and a soft shadow under each edge.
 
 <img src="docs/icons/folded-paper.webp" width="760" alt="61 things folded from colored paper">
+
+**Realistic**: every app is a real thing: a red telephone, two old keys, a candle in its glass.
+
+<img src="docs/icons/realistic.webp" width="760" alt="61 real things: a telephone, a steam engine, a brass compass, a candle in a glass">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

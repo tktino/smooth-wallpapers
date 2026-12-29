@@ -2516,7 +2516,7 @@
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "wallpaper": "olive-linen",
-   "icons": "enamel",
+   "icons": "realistic",
    "shape": "Soft",
    "font": "Lora",
    "corner": 24,
@@ -2524,15 +2524,15 @@
    "preview": {
     "day": {
      "path": "themes/olive-linen/preview/day.webp",
-     "bytes": 60918,
-     "sha256": "1962f591df38bcd33a3241fec81b5f6f8a65d69923f82534368ac89e46991c85",
+     "bytes": 56912,
+     "sha256": "e4bd84d52050b214314b5c722fa178146c3439701c315e77432e1f6cac31d3dd",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/olive-linen/preview/night.webp",
-     "bytes": 55610,
-     "sha256": "e692c3406955fd0c0f2390c5649cde672641cc90e04d478b564d4bb6788666fe",
+     "bytes": 51054,
+     "sha256": "139ac0d35086df7217a1a17241383f85be9d5a4c6934ba716dd91f6a78854396",
      "w": 540,
      "h": 1170
     }

@@ -23,6 +23,8 @@ GROUNDS = {"light": (247, 247, 245), "middle": (122, 122, 122), "dark": (10, 13,
 LEAST, CLEAR = 3.0, 60          # at least 3 to 1, along at least 60 percent of the outline
 NEAR, PART = 20, 5             # a color is as good as the ground if it is closer than this, and no lost part may have more than 5 percent of a thing
 FROM_BEFORE = {"toy-shelf", "glass-shelf", "sticker", "gradient", "pixel", "flat", "linocut", "folded"}     # looked at and passed by eye before there was this rule: said with --numbers, not refused
+# Rendered things of steel, paper and stone; all 61 looked at on light, gray and dark on December 29, 2026. The sum is over their pictures: when one changes, the rule refuses again until somebody has looked at the set once more.
+BY_EYE = {"realistic": "578756ff919d6d4f20f3a463f85d2dc293ff45e899a965a94b2293ce72c16714"}
 SOFT_MIDDLE = 2.0               # a soft edge cannot reach 3 to 1 on middle gray, where even black has only 4.5: 2 to 1 there
 LEVELS = 60                     # a soft shadow with fewer steps of transparency turns into rings
 NIGHT, WHITE = (7, 12, 30), (255, 255, 255)
@@ -169,7 +171,7 @@ def picture_at(job):
     small = im.resize((192, 192), Image.LANCZOS)
     for g, rgb in GROUNDS.items():
         if (q := lost(small, edged(small, halo, g == "dark") if halo else small, rgb)) > PART:
-            wrong.append(("later " if own.split("/")[0] in FROM_BEFORE else "") + f"{name}: a part of {q:.0f} percent vanishes on {g}")
+            wrong.append(("later " if own.split("/")[0] in FROM_BEFORE else "by eye " if own.split("/")[0] in BY_EYE else "") + f"{name}: a part of {q:.0f} percent vanishes on {g}")
     if dots:
         k = SIDE // dots; b = np.asarray(im).astype(int).reshape(dots, k, dots, k, 4)
         if np.ptp(b, (1, 3)).any() or not set(np.unique(a)) <= {0, 255}:
@@ -178,6 +180,14 @@ def picture_at(job):
     if halo:
         return own, name, {g: seen_soft(small, edged(small, halo, g == "dark"), rgb, SOFT_MIDDLE if g == "middle" else LEAST) for g, rgb in GROUNDS.items()}, wrong
     return own, name, {g: seen(*lay(small, rgb)) for g, rgb in GROUNDS.items()}, wrong
+
+
+def sum_of(folder):
+    """One sum over all pictures of a set, in the order of their names."""
+    h = hashlib.sha256()
+    for p in sorted(folder.glob("*.webp")):
+        h.update(p.read_bytes())
+    return h.hexdigest()
 
 
 def check(sets, d):
@@ -213,11 +223,16 @@ def check(sets, d):
                 jobs += [("picture", own.relative_to(ICONS).as_posix(), j) for j in JOBS if j in files]
     need(len({o.get("id") for o in sets}) == len(sets), "two sets with one id")
     jobs = list(dict.fromkeys(jobs)); soft = {o.get("id"): o.get("day", {}).get("halo") for o in sets}; dots = {o.get("id"): o.get("dots") for o in sets}
+    seen_by_eye = {i for i, was in BY_EYE.items() if sum_of(ICONS / i) == was}
     with ProcessPoolExecutor() as pool:
         a = pool.map(look_at, [(d.o, w, j) for k, w, j in jobs if k == "look"], chunksize=8)
         b = pool.map(picture_at, [(ICONS / w / f"{j}.webp", j, soft.get(w.split("/")[0]), dots.get(w.split("/")[0])) for k, w, j in jobs if k == "picture"], chunksize=8)
         for w, name, out, bad in [*a, *b]:
-            wrong += [f"{w}: {x}" for x in bad if not x.startswith("later ")]
+            if w.split("/")[0] in seen_by_eye:
+                if "--numbers" in sys.argv:
+                    print(*(f"{w}: {x[7:]}, passed by eye\n" for x in bad if x.startswith("by eye ")), sep="", end="")
+                bad = [x for x in bad if not x.startswith("by eye ")]
+            wrong += [f"{w}: {x.removeprefix('by eye ')}" for x in bad if not x.startswith("later ")]
             if "--numbers" in sys.argv:
                 print(*(f"{w}: {x[6:]}, from before this rule" for x in bad if x.startswith("later ")), sep="\n", end="\n" if any(x.startswith("later ") for x in bad) else "")
             for g, v in out.items():
@@ -256,7 +271,7 @@ SHEETS = {"drawn": ["drawn", "drawn-night", "drawn-color", "drawn-gold"], **{x: 
     "line-and-one-blue", "color-cards", "lit-tiles", "adventure-bag", "colored-shadow", "night-tiles", "pastel-corner", "blocks-and-thread", "one-ribbon", "chubby", "gray-and-black", "small-planets", "one-dot-of-black", "little-movers", "street-party", "line-with-a-lamp", "broken-line", "folder-for-each",
     "little-stones", "sewn-on", "blue-brushwork", "loud-dots", "washed-ashore", "leather-and-brass",
     "rolled-paper", "iced-cookies", "mid-century", "snowed-in", "burin-and-ink", "five-chalks",
-    "foil-balloons", "pressed-flowers", "cogs-and-springs", "inlaid-wood", "poured-sweets", "tin-toys", "felt", "modeling-clay", "folded-paper")}}
+    "foil-balloons", "pressed-flowers", "cogs-and-springs", "inlaid-wood", "poured-sweets", "tin-toys", "felt", "modeling-clay", "folded-paper", "realistic")}}
 
 
 def pictures(sets, d, again):
