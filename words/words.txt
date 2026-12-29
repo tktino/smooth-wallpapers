@@ -1004,6 +1004,11 @@ A few broad strokes of thick oil color, laid down with a knife. The light sits o
 Light Left On	Noch Licht
 A wide field and one small house. The sun goes down, and somebody has left a light on.	Ein weites Feld und ein kleines Haus. Die Sonne geht unter, und jemand hat das Licht angelassen.
 Thick paint, long furrows and one window that waits for you.	Dicke Farbe, lange Furchen und ein Fenster, das auf dich wartet.
+Forest Finds	Fundstücke aus dem Wald
+Found on a walk in the woods: a camera of bark, a clock from a slice of branch, a car of moss.	Beim Waldspaziergang gefunden: eine Kamera aus Rinde, eine Uhr aus einer Astscheibe, ein Auto aus Moos.
+Boots by the Door	Stiefel vor der Tür
+A low door in an old oak, a hand's width open, muddy boots beside it. By night its light falls over the moss.	Eine niedrige Tür in einer alten Eiche, eine Handbreit offen, davor schmutzige Stiefel. Nachts fällt Licht aufs Moos.
+Full pockets, muddy boots, a good day.	Volle Taschen, schmutzige Stiefel, ein guter Tag.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -2014,6 +2019,11 @@ A few broad strokes of thick oil color, laid down with a knife. The light sits o
 Light Left On	Une lumière allumée
 A wide field and one small house. The sun goes down, and somebody has left a light on.	Un vaste champ et une petite maison. Le soleil se couche, et quelqu'un a laissé une lumière allumée.
 Thick paint, long furrows and one window that waits for you.	De la peinture épaisse, de longs sillons et une fenêtre qui vous attend.
+Forest Finds	Trésors de la forêt
+Found on a walk in the woods: a camera of bark, a clock from a slice of branch, a car of moss.	Trouvés en forêt : un appareil photo en écorce, une horloge en rondelle de branche, une voiture en mousse.
+Boots by the Door	Les bottes devant la porte
+A low door in an old oak, a hand's width open, muddy boots beside it. By night its light falls over the moss.	Une porte basse dans un vieux chêne, entrouverte, des bottes boueuses à côté. La nuit, sa lumière tombe sur la mousse.
+Full pockets, muddy boots, a good day.	Les poches pleines, les bottes boueuses, une belle journée.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3032,6 +3042,11 @@ A few broad strokes of thick oil color, laid down with a knife. The light sits o
 Light Left On	Una luz encendida
 A wide field and one small house. The sun goes down, and somebody has left a light on.	Un campo amplio y una casita. El sol se pone y alguien ha dejado una luz encendida.
 Thick paint, long furrows and one window that waits for you.	Pintura espesa, surcos largos y una ventana que te espera.
+Forest Finds	Tesoros del bosque
+Found on a walk in the woods: a camera of bark, a clock from a slice of branch, a car of moss.	Hallados en el bosque: una cámara de corteza, un reloj de una rodaja de rama, un coche de musgo.
+Boots by the Door	Las botas junto a la puerta
+A low door in an old oak, a hand's width open, muddy boots beside it. By night its light falls over the moss.	Una puerta baja en un roble viejo, entreabierta, y unas botas con barro. De noche su luz cae sobre el musgo.
+Full pockets, muddy boots, a good day.	Los bolsillos llenos, las botas con barro, un buen día.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4068,6 +4083,11 @@ A few broad strokes of thick oil color, laid down with a knife. The light sits o
 Light Left On	ともしたままの灯り
 A wide field and one small house. The sun goes down, and somebody has left a light on.	広い畑に、小さな家がひとつ。日が沈み、誰かが灯りをつけたままにしています。
 Thick paint, long furrows and one window that waits for you.	厚い絵の具、長い畝、そして帰りを待つ窓ひとつ。
+Forest Finds	森のひろいもの
+Found on a walk in the woods: a camera of bark, a clock from a slice of branch, a car of moss.	森の散歩で見つけたもの。樹皮のカメラ、枝の輪切りの時計、苔の車。
+Boots by the Door	ドアのそばの長ぐつ
+A low door in an old oak, a hand's width open, muddy boots beside it. By night its light falls over the moss.	古いオークの低いドアが少しだけ開き、そばに泥だらけの長ぐつ。夜は明かりが苔の上にのびます。
+Full pockets, muddy boots, a good day.	ポケットはいっぱい、長ぐつは泥だらけ、いい一日。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5104,3 +5124,8 @@ A few broad strokes of thick oil color, laid down with a knife. The light sits o
 Light Left On	켜 둔 불빛
 A wide field and one small house. The sun goes down, and somebody has left a light on.	넓은 들판에 작은 집 한 채. 해가 지고, 누군가 불을 켜 두었어요.
 Thick paint, long furrows and one window that waits for you.	두꺼운 물감, 긴 이랑, 그리고 당신을 기다리는 창 하나.
+Forest Finds	숲에서 주운 것들
+Found on a walk in the woods: a camera of bark, a clock from a slice of branch, a car of moss.	숲을 걷다 주운 것들. 나무껍질 카메라, 나뭇가지 조각 시계, 이끼 자동차.
+Boots by the Door	문 앞의 장화
+A low door in an old oak, a hand's width open, muddy boots beside it. By night its light falls over the moss.	오래된 참나무의 낮은 문이 한 뼘쯤 열려 있고, 곁에는 흙 묻은 장화. 밤에는 불빛이 이끼 위로 드리워요.
+Full pockets, muddy boots, a good day.	가득 찬 주머니, 흙 묻은 장화, 좋은 하루.

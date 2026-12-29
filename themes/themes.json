@@ -53,7 +53,8 @@
     "long-way-round",
     "past-bedtime",
     "warm-inside",
-    "light-left-on"
+    "light-left-on",
+    "boots-by-the-door"
    ]
   },
   {
@@ -102,7 +103,8 @@
     "long-way-round",
     "past-bedtime",
     "warm-inside",
-    "light-left-on"
+    "light-left-on",
+    "boots-by-the-door"
    ]
   },
   {
@@ -203,7 +205,8 @@
     "long-way-round",
     "past-bedtime",
     "warm-inside",
-    "light-left-on"
+    "light-left-on",
+    "boots-by-the-door"
    ]
   },
   {
@@ -6565,6 +6568,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 23
+    }
+   }
+  },
+  {
+   "id": "boots-by-the-door",
+   "name": "Boots by the Door",
+   "kind": "scene",
+   "about": "Full pockets, muddy boots, a good day.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "boots-by-the-door",
+   "icons": "forest-finds",
+   "shape": "Soft",
+   "font": "Nunito",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/boots-by-the-door/preview/day.webp",
+     "bytes": 81060,
+     "sha256": "a18b9f1905ba613dd1bc1e5a693953c30c69b455d7de1d18550c4c9e85a7b642",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/boots-by-the-door/preview/night.webp",
+     "bytes": 62106,
+     "sha256": "cf71fd9045810eecf25629dd97f2f01f0737ac57f2d32b0a0db32d6b97047d91",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/boots-by-the-door/day/border.webp",
+     "bytes": 27922,
+     "sha256": "12d1cd60a6db1a49ecd67efda7be82fe11ec4e1b3fe8ec079057ab29c5c40d08",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/boots-by-the-door/day/dock.webp",
+     "bytes": 34794,
+     "sha256": "cd978da667f69e687d6be77fc338113945f08ecbcc2a10eae69a02fbf0db93c4",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/boots-by-the-door/day/plate-0.webp",
+     "bytes": 1274,
+     "sha256": "cc1237abf2516006bec9d40c8ae215d533fcca7f6b5fefa2cd6077492bc9f4e3",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/boots-by-the-door/day/plate-1.webp",
+     "bytes": 1424,
+     "sha256": "00a7599a0f067711fd62eab6c54e19965fe1e4138ddebe023b762b2a0203498e",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/boots-by-the-door/day/plate-2.webp",
+     "bytes": 1424,
+     "sha256": "26b2ba5029cd268a1de3a8c0cfd3998617bfeb983e54518e5eec9eeb5cc247b8",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/boots-by-the-door/day/tile.webp",
+     "bytes": 44,
+     "sha256": "98f8c2a3ff96bd90d7f4063fb2adcc2f7ae111b0d4414807cd622983536c6aae",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/boots-by-the-door/night/border.webp",
+     "bytes": 26928,
+     "sha256": "f9f5f0847f311846d41273e82a19fce41c3dcba12aa818c6165df22f35a97e4d",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/boots-by-the-door/night/dock.webp",
+     "bytes": 33676,
+     "sha256": "e3950a1bdffa17c828ee64195102ce3bc9f98416a528cee748b447af96439ec0",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/boots-by-the-door/night/plate-0.webp",
+     "bytes": 728,
+     "sha256": "13bd67e7b9c11eb036672eba490b02e5bc82562ee45f3930f22a0398dcd6c4bd",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/boots-by-the-door/night/plate-1.webp",
+     "bytes": 774,
+     "sha256": "324c1f824f8c703c98dc647532e8a4e30b4bf302ed0c77394ee64b095bbed76e",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/boots-by-the-door/night/plate-2.webp",
+     "bytes": 760,
+     "sha256": "0fd56bc2ddfb70863023464e286b356cc0554ec89cb218a0d83960151edc8a3c",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/boots-by-the-door/night/tile.webp",
+     "bytes": 44,
+     "sha256": "c1a2aa329592caa72c1e50929705e9cbe76ae24a0004de4b89cef5e645401e45",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 129792,
+   "day": {
+    "ink": "#26301A",
+    "panel": "#F5EEDC",
+    "accent": "#A82C1E",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#26301A",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
+    }
+   },
+   "night": {
+    "ink": "#F0EAD8",
+    "panel": "#142420",
+    "accent": "#F0B94A",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F0EAD8",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 24
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 24
     }
    }
   },

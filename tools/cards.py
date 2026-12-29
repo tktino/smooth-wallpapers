@@ -642,6 +642,20 @@ def impasto(s, night, dock):
         s.lay("#3A0E0A", inside * np.exp(-(np.maximum(s.e - edge, 0) / .8) ** 1.4) * soft((red - s.e) * 3) * .45); s.lay(np.clip(c * k, 0, 1), body)
 
 
+def birchen(s, night, dock):
+    """A thin birch branch bent all the way round: white bark with short dark marks across it, a narrow rim of moss on its inner side."""
+    v = around(s, 24, 3.2) % 24; lit = s.up + s.left; k = 1 if not night else .74; inside = soft(s.e * 3); turn = 2 * np.pi / 24
+    moss = 8.3 + .35 * np.sin(v * turn * 3 + .5) + .25 * np.sin(v * turn * 5 + 1.9); w = 6.2
+    s.lay("#0A0D08", np.exp(-(np.maximum(s.e - moss, 0) / 1.4) ** 1.4) * inside * .32)
+    tuft = .5 + .26 * np.sin(v * turn * 9 + s.e * 2.3) + .24 * np.sin(v * turn * 14 - s.e * 3.1 + 1); green = np.clip(.25 + .5 * tuft + .14 * lit, 0, 1)[..., None]
+    s.lay(np.clip((rgb("#36561A") + (rgb("#A5CC4A") - rgb("#36561A")) * green) * k, 0, 1), inside * soft((moss - s.e) * 2.5))
+    u = (s.e - w / 2) / (w / 2); r = np.clip(.70 - .24 * u - .46 * u ** 2 + .15 * lit + .05 * np.sin(v * turn * 4 + .6), 0, 1)[..., None]
+    low, mid, high = rgb("#6E5A44"), rgb("#D9C9AA"), rgb("#FFFAEC"); c = np.where(r < .5, low + (mid - low) * (r / .5), mid + (high - mid) * ((r - .5) / .5)); body = inside * soft((w - s.e) * 3)
+    s.lay("#141C0A", inside * np.exp(-(np.maximum(s.e - w, 0) / .7) ** 1.4) * soft((moss - s.e) * 3) * .5); s.lay(np.clip(c * k, 0, 1), body)
+    for at, y, long, wide in ((3.0, 2.2, 2.3, .46), (4.9, 4.6, 1.0, .26), (13.4, 4.1, 1.7, .36), (19.6, 1.4, 1.2, .28)):
+        x = (v - at + 12) % 24 - 12; s.lay("#2E2018", body * soft((1 - np.hypot(x / wide, (s.e - y) / long)) * 1.6) * .85)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 def window(s, night, dock):
     """A plain gray window: light above and left, black below and right, a navy bar at the top, and a sunken white list. The dock is the same gray plate without the bar and the list."""
@@ -722,6 +736,7 @@ OF = {
     "past-bedtime": ("dial-up-tunes", window, 6, 4, 21, "Inter", "Square", "Past Bedtime", "The house is asleep, and one song is still on its way.", ("#000000", "#FFFFFF", "#000080"), ("#F4F4F0", "#14141C", "#FFD800")),
     "warm-inside": ("puffer", quilted, 0, 24, 24, "Nunito", "Soft", "Warm Inside", "Plump quilted nylon, and a lit tent in the snow.", ("#1D2740", "#F8F0E3", "#C2470C"), ("#F6ECDD", "#16213F", "#FFA25C")),
     "light-left-on": ("palette-knife", impasto, 0, 24, 24, "Lora", "Soft", "Light Left On", "Thick paint, long furrows and one window that waits for you.", ("#2A1D22", "#FBF1DD", "#B23A1C"), ("#F6ECDD", "#1A1D42", "#F5B84A")),
+    "boots-by-the-door": ("forest-finds", birchen, 0, 24, 24, "Nunito", "Soft", "Boots by the Door", "Full pockets, muddy boots, a good day.", ("#26301A", "#F5EEDC", "#A82C1E"), ("#F0EAD8", "#142420", "#F0B94A")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

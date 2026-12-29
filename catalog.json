@@ -492,6 +492,147 @@
    }
   },
   {
+   "id": "boots-by-the-door",
+   "name": "Boots by the Door",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A low door in an old oak, a hand's width open, muddy boots beside it. By night its light falls over the moss.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "door",
+    "oak",
+    "boots",
+    "moss",
+    "forest",
+    "light",
+    "fireflies",
+    "calm",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#283A17",
+    "#252A25",
+    "#4C532F",
+    "#6A8A3D"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/boots-by-the-door/preview/thumb.webp",
+     "bytes": 5604,
+     "sha256": "580c40e8cc52907c8a2b82891c90b570ff5372416638f1a7107ba6d15e195ce3",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/boots-by-the-door/preview/tall.webp",
+     "bytes": 33224,
+     "sha256": "4dcff56b1c7cf888cb32f025217f42a105941057773fa2e380a2ebe57fa7cf47",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/boots-by-the-door/preview/wide.webp",
+     "bytes": 34092,
+     "sha256": "936c5211a0294cde224ebc696d2f8ae0e58a152791f14bba78d3184b9d381a1a",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/boots-by-the-door/tall-1.webp",
+      "bytes": 198242,
+      "sha256": "0e3a454bcb8ac8f176790e6bef806b441cfd94ff81f89f03a880df486c8de722",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/boots-by-the-door/wide-1.webp",
+      "bytes": 299032,
+      "sha256": "df6f911f8d019a16fa4caab9240c9681d2e9c44c425a29bd687efa2cf69bd1b7",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/boots-by-the-door/front-tall-1.webp",
+      "bytes": 19160,
+      "sha256": "a6c3fa48d954b09be45fa0fcfcb102225c5e1dbc6357b2bb59368a4f1f6b365b",
+      "w": 1082,
+      "h": 1182
+     },
+     "frontWide": {
+      "path": "wallpapers/boots-by-the-door/front-wide-1.webp",
+      "bytes": 20542,
+      "sha256": "b4a203a451f5c8a751a6bffa950c035ffd7c896e78987bf85254129d1b7ee3cb",
+      "w": 2200,
+      "h": 709
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/boots-by-the-door/tall-3.webp",
+      "bytes": 88494,
+      "sha256": "d61388221b88283730f5442a90540ef772f2c864a01dbded6f4f1da2a6ea11d5",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/boots-by-the-door/wide-3.webp",
+      "bytes": 127276,
+      "sha256": "fd87b1e42d6e38bfd50a38b78ee8e100bdcfebd8cda05b2a2311666569488929",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/boots-by-the-door/front-tall-3.webp",
+      "bytes": 15462,
+      "sha256": "ed763ab18f8dd9e50b5b11f323970689edfb871502949b9a8f94c105066f4de4",
+      "w": 1082,
+      "h": 1182
+     },
+     "frontWide": {
+      "path": "wallpapers/boots-by-the-door/front-wide-3.webp",
+      "bytes": 16584,
+      "sha256": "7061ef27547bce3a13170bdc8e4cd70aa4e475e8b698c41b685847eb1a2bc3ba",
+      "w": 2200,
+      "h": 709
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/boots-by-the-door/depth-tall.webp",
+     "bytes": 1022,
+     "sha256": "28abcb9178f220c62deed45e72d786b5324fef3428197bf5539d7669d44351b4",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/boots-by-the-door/depth-wide.webp",
+     "bytes": 1470,
+     "sha256": "26be431c9eea8687436b793aa44686e368e5d43b405a925a7be860755f5e44a8",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.235
+    ],
+    "wide": [
+     0.5,
+     0.237
+    ]
+   }
+  },
+  {
    "id": "clear-desk",
    "name": "Clear Desk",
    "kind": "scene",

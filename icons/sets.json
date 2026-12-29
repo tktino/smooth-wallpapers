@@ -3419,6 +3419,48 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "forest-finds",
+   "name": "Forest Finds",
+   "about": "Found on a walk in the woods: a camera of bark, a clock from a slice of branch, a car of moss.",
+   "tags": [
+    "forest",
+    "nature",
+    "bark",
+    "moss",
+    "leaves",
+    "acorns",
+    "berries",
+    "handmade",
+    "cozy"
+   ],
+   "colors": [
+    "#6FA32E",
+    "#E9DDC2",
+    "#D2342A",
+    "#7A4A2A",
+    "#E3AE2E",
+    "#34549A",
+    "#2E1D14"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.1,
+     "solid": 0.8
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.1,
+     "solid": 0.8
+    }
+   }
   }
  ]
 }
