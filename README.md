@@ -297,12 +297,12 @@ One color, one large shape, and light that moves through the day.
 
 One place, one craft, and the light it was made for.
 
-| **After the Shears** | **Red Rowboat** | **Ripple Pond** | **Behind the Dial** |
+| **After the Shears** | **Lamplit Landing** | **Red Rowboat** | **Ripple Pond** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/red-rowboat/preview/tall.webp" width="200" alt="Red Rowboat"> | <img src="wallpapers/ripple-pond/preview/tall.webp" width="200" alt="Ripple Pond"> | <img src="wallpapers/behind-the-dial/preview/tall.webp" width="200" alt="Behind the Dial"> |
-| A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be. | A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry. | The works of a large old clock, seen from behind: brass and steel wheels that drive each other, a balance with its blue spring, red bearings, half in shadow. |
+| <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/lamplit-landing/preview/tall.webp" width="200" alt="Lamplit Landing"> | <img src="wallpapers/red-rowboat/preview/tall.webp" width="200" alt="Red Rowboat"> | <img src="wallpapers/ripple-pond/preview/tall.webp" width="200" alt="Ripple Pond"> |
+| A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | Paper lanterns set down on a wooden landing, and the lake holds their light. At night they are all that shines. | A red rowboat tied to the jetty, hills in three washes, and a river with nowhere to be. | A duck and two ducklings on a pond of ripple stitch, and not one stitch in a hurry. |
 
-[See all 35](gallery/made-by-hand.md)
+[See all 36](gallery/made-by-hand.md)
 
 ### Pictures with depth
 
@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-Seventy-six sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+Seventy-seven sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in two looks: loose and in gold.
 
@@ -670,6 +670,10 @@ Seventy-six sets, 61 icons in each. Every app is a thing of its own, not a sign 
 **Drawn, on Color**: thick, matte paint on torn paper. The paper is the body of the thing; the brush adds the light and one deep dark.
 
 <img src="docs/icons/drawn-color.webp" width="760" alt="61 things in matte paint on torn colored paper">
+
+**Paper Lanterns**: hand-built lanterns of wire and colored paper, each with a flame inside: a telephone, a cat, a steam engine.
+
+<img src="docs/icons/paper-lanterns.webp" width="760" alt="61 lanterns of wire and colored paper, lit from inside">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 
