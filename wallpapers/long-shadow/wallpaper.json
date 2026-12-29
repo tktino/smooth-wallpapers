@@ -1,0 +1,50 @@
+{
+  "id": "long-shadow",
+  "name": "Long Shadow",
+  "kind": "scene",
+  "category": "made-by-hand",
+  "about": "Someone rides across the square with a cat in the basket. By day the sun draws the shadow, at night the moon.",
+  "added": "2026-12-29",
+  "tags": [
+    "shadow",
+    "bicycle",
+    "cat",
+    "square",
+    "terrazzo",
+    "evening",
+    "red",
+    "blue",
+    "calm",
+    "day and night"
+  ],
+  "lights": [
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp",
+      "frontTall": "front-tall-1.webp",
+      "frontWide": "front-wide-1.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp",
+      "frontTall": "front-tall-3.webp",
+      "frontWide": "front-wide-3.webp"
+    }
+  ],
+  "peak": {
+    "tall": [
+      0.5,
+      0.2165
+    ],
+    "wide": [
+      0.5,
+      0.24
+    ]
+  },
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}
