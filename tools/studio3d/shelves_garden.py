@@ -30,7 +30,7 @@ room("garden-shelves", **K, shape="""
       for (int k = -1; k <= 1; k += 2) ADD(length(float2(length(c.xz) - (.165 - .8 * .0121), c.y - .11 * float(k))) - .016, 4) }
     { float3 c = p - float3(-.18, -.69, .50); ADD(cyl(c, .100, .085, .025), 12) ADD(rod(c, float3(.08, -.03, 0), float3(.24, .09, 0), .022), 12) ADD(ball(c - float3(.25, .10, 0), .036), 4)     // a watering can
       ADD(ringy(float3(c.x + .085, c.z, c.y - .035), .070, .016), 12) ADD(ringy(float3(c.x, c.z, c.y - .090), .085, .010), 4) }
-    for (int b = 0; b < 2; b++) { float s = b == 0 ? 1.0 : -1.0; float3 c = p - float3(b == 0 ? .20 : .40, -.71, .60); c.x = c.x;                   // two small birds of our own
+    for (int b = 0; b < 2; b++) { float s = b == 0 ? 1.0 : -1.0; float3 c = p - float3(b == 0 ? .20 : .40, -.71, .60); // two small birds of our own
       float3 f = float3(c.x * s, c.y, c.z); ADD(egg(f, float3(.075, .062, .058)), b == 0 ? 11 : 13) ADD(ball(f - float3(.050, .060, 0), .042), b == 0 ? 11 : 13)
       ADD(rod(f, float3(.085, .060, 0), float3(.125, .050, 0), .010), 23) ADD(ball(f - float3(.070, .072, .036), .008), 24)
       ADD(egg(f - float3(-.015, .000, .050), float3(.048, .030, .018)), 21) ADD(rod(f, float3(-.05, 0, 0), float3(-.130, .040, 0), .016), b == 0 ? 11 : 13) }
