@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T08:56:13Z",
+ "at": "2026-12-30T09:09:51Z",
  "releases": [
   {
    "name": "1.52",
@@ -723,6 +723,14 @@
     },
     {
      "t": "Tidier line breaks",
+     "s": "now"
+    },
+    {
+     "t": "An app that cannot be read no longer hides the others",
+     "s": "done"
+    },
+    {
+     "t": "Sync is more patient before it reports trouble",
      "s": "next"
     }
    ]
