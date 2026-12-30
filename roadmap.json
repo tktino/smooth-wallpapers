@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T10:29:48Z",
+ "at": "2026-12-30T12:29:45Z",
  "releases": [
   {
    "name": "1.52",
@@ -698,13 +698,13 @@
      "s": "done"
     },
     {
-     "t": "Being tested on nine screens",
-     "s": "now",
+     "t": "Tested on nine screens",
+     "s": "done",
      "who": "nvidia"
     },
     {
      "t": "Battery measured",
-     "s": "next"
+     "s": "now"
     }
    ]
   },
