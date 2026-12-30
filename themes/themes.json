@@ -3372,7 +3372,7 @@
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "wallpaper": "pool-house",
-   "icons": "watercolor",
+   "icons": "pink-plaster",
    "shape": "Smooth",
    "font": "Nunito",
    "corner": 32,
@@ -3380,15 +3380,15 @@
    "preview": {
     "day": {
      "path": "themes/pool-house/preview/day.webp",
-     "bytes": 48356,
-     "sha256": "4221ac3a8cabde15d3fbaf0a4fa95746a1d671117f9b9f7bfd7e34fac45e45f2",
+     "bytes": 41976,
+     "sha256": "bf0ce3c37c80dae43529cfc7d09a1a856503c742a21f65b27c5b77cc64a1a6eb",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/pool-house/preview/night.webp",
-     "bytes": 47720,
-     "sha256": "c56bf45a54f1cc939622c8bfbd85e39461ac44d71fc081bb7e0ad3e3675bdf33",
+     "bytes": 43006,
+     "sha256": "765d1d1e15d664edd6c189b54d7a145091913dd1af11909e5918344e06cfe350",
      "w": 540,
      "h": 1170
     }

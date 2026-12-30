@@ -99,7 +99,7 @@ dress("mint-terrazzo", "Mint Terrazzo", "Chips of everything, polished flat.", "
 
 # The icon set that a theme brings along
 ICONS = {"cobalt-room": "drawn-color", "quiet-arches": "drawn-gold", "lilac-squiggle": "drawn", "olive-linen": "enamel", "rose-marble": "enamel", "emerald-lounge": "drawn-gold",
-         "stripe-pop": "little-town", "pool-house": "watercolor", "onyx-glow": "drawn-night",
+         "stripe-pop": "little-town", "pool-house": "pink-plaster", "onyx-glow": "drawn-night",
          "butter-check": "balancing-act", "sorbet-cutouts": "toy-shelf", "shell-room": "pastel-shelf", "liquid-chrome": "bright-metal",
          "plum-theater": "glass-shelf",
          "burl-and-black": "gold-and-black", "oxblood": "soft-glow", "ombre-drape": "blue-studio", "sunset-steps": "building-blocks"}

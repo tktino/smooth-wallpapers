@@ -1051,6 +1051,8 @@ Fat rings, pills and balls in glossy black and white, stacked into things, each 
 Somebody Has To	Einer muss es ja tun
 Somebody has to push the sun up the hill, and is glad to do it. By night the moon stays for a rest.	Einer muss die Sonne den Hügel hinaufschieben und tut es gern. Nachts macht der Mond hier Pause.
 Up you go, sun.	Rauf mit dir, Sonne.
+Pink Plaster	Rosa Putz
+Small walls, arches and steps in low sun, each with a long shadow. Now and then still water or a yellow ball.	Kleine Mauern, Bögen und Stufen in tiefer Sonne, mit langen Schatten. Hier und da stilles Wasser oder ein gelber Ball.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -2108,6 +2110,8 @@ Fat rings, pills and balls in glossy black and white, stacked into things, each 
 Somebody Has To	Il faut bien quelqu'un
 Somebody has to push the sun up the hill, and is glad to do it. By night the moon stays for a rest.	Il faut bien quelqu'un pour pousser le soleil en haut de la colline, et c'est un plaisir. La nuit, la lune s'y repose.
 Up you go, sun.	Allez, soleil, on monte.
+Pink Plaster	Plâtre rose
+Small walls, arches and steps in low sun, each with a long shadow. Now and then still water or a yellow ball.	Petits murs, arcs et marches au soleil bas, aux ombres longues. Çà et là, une eau calme ou une balle jaune.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3173,6 +3177,8 @@ Fat rings, pills and balls in glossy black and white, stacked into things, each 
 Somebody Has To	Alguien tiene que hacerlo
 Somebody has to push the sun up the hill, and is glad to do it. By night the moon stays for a rest.	Alguien tiene que empujar el sol colina arriba, y lo hace con gusto. De noche, la luna se queda a descansar.
 Up you go, sun.	Arriba, sol.
+Pink Plaster	Yeso rosa
+Small walls, arches and steps in low sun, each with a long shadow. Now and then still water or a yellow ball.	Muros, arcos y escalones pequeños al sol bajo, con sombras largas. A veces, agua en calma o una pelota amarilla.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4256,6 +4262,8 @@ Fat rings, pills and balls in glossy black and white, stacked into things, each 
 Somebody Has To	だれかがやらなくちゃ
 Somebody has to push the sun up the hill, and is glad to do it. By night the moon stays for a rest.	だれかが太陽を丘の上まで押さなくちゃ。それがなんだか楽しそう。夜は、月もここでひと休みします。
 Up you go, sun.	さあ、お日さま、のぼろう。
+Pink Plaster	ピンクの漆喰
+Small walls, arches and steps in low sun, each with a long shadow. Now and then still water or a yellow ball.	低い日ざしの中の小さな壁、アーチ、階段と長い影。ところどころに静かな水や黄色いボール。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5339,3 +5347,5 @@ Fat rings, pills and balls in glossy black and white, stacked into things, each 
 Somebody Has To	누군가는 해야 하니까
 Somebody has to push the sun up the hill, and is glad to do it. By night the moon stays for a rest.	누군가는 해를 언덕 위로 밀어 올려야 해요. 그 일이 즐거워 보여요. 밤에는 달도 이곳에서 쉬어 가요.
 Up you go, sun.	자, 해야, 올라가자.
+Pink Plaster	분홍 회벽
+Small walls, arches and steps in low sun, each with a long shadow. Now and then still water or a yellow ball.	낮은 햇살 아래 작은 벽과 아치, 계단, 그리고 긴 그림자. 군데군데 잔잔한 물이나 노란 공 하나.

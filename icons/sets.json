@@ -3835,6 +3835,49 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "pink-plaster",
+   "name": "Pink Plaster",
+   "about": "Small walls, arches and steps in low sun, each with a long shadow. Now and then still water or a yellow ball.",
+   "tags": [
+    "plaster",
+    "pink",
+    "coral",
+    "architecture",
+    "arch",
+    "steps",
+    "shadow",
+    "water",
+    "pool",
+    "sun",
+    "summer",
+    "calm"
+   ],
+   "colors": [
+    "#EC917C",
+    "#8E3A52",
+    "#3A1136",
+    "#1FB2C2",
+    "#FFE534"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.8,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "night",
+    "halo": {
+     "width": 0.8,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }
