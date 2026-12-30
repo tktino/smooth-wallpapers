@@ -1269,7 +1269,7 @@
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "wallpaper": "quiet-arches",
-   "icons": "drawn-gold",
+   "icons": "alabaster",
    "shape": "Arch",
    "font": "Lora",
    "corner": 28,
@@ -1277,15 +1277,15 @@
    "preview": {
     "day": {
      "path": "themes/quiet-arches/preview/day.webp",
-     "bytes": 42366,
-     "sha256": "f468d8d27088296f44f0a258b6ebcae0f7e40c5ca401640fc663a5c112ad5069",
+     "bytes": 42180,
+     "sha256": "c1bd0df0d6fd77e4444ebf6cc424a6939fbd5c37fd5e3024f6f67cbbf68f0cf7",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/quiet-arches/preview/night.webp",
-     "bytes": 48370,
-     "sha256": "8655ef8bbfb3d98b4db43cb800bddac06efaf02908f61f332413e49718f6eebc",
+     "bytes": 48792,
+     "sha256": "ae4d4908f0bafca863c223d689e5b022c88cd13f0c300ce50e5be07dd5068ca5",
      "w": 540,
      "h": 1170
     }
