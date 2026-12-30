@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T13:34:52Z",
+ "at": "2026-12-30T14:49:51Z",
  "releases": [
   {
    "name": "1.52",
@@ -719,7 +719,7 @@
     },
     {
      "t": "Brighter nights",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Tidier line breaks",
@@ -736,6 +736,29 @@
     {
      "t": "Your own words are shown as you wrote them, in every language",
      "s": "done"
+    }
+   ]
+  },
+  {
+   "name": "1.71.1",
+   "title": "Three small mends",
+   "state": "next",
+   "items": [
+    {
+     "t": "A weather card gets its forecast by itself",
+     "s": "done"
+    },
+    {
+     "t": "Home appears once, and sooner, when Prism starts",
+     "s": "done"
+    },
+    {
+     "t": "Many cards on a small screen stay clear of the time",
+     "s": "done"
+    },
+    {
+     "t": "Tests on a phone, an unfolded and a cover screen",
+     "s": "next"
     }
    ]
   },
@@ -875,7 +898,7 @@
      "s": "now"
     },
     {
-     "t": "500 wallpapers (349 out)",
+     "t": "500 wallpapers (350 out)",
      "s": "now"
     },
     {
