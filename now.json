@@ -1,0 +1,71 @@
+{
+ "log": [
+  {
+   "at": "2026-12-29T19:58:41Z",
+   "what": "Prism 1.60.2 is in testing. 1.60.3 goes to its tests"
+  },
+  {
+   "at": "2026-12-29T17:47:30Z",
+   "what": "Prism 1.60.1 is on the internal test since 17:46 UTC"
+  },
+  {
+   "at": "2026-12-29T10:16:49Z",
+   "what": "Prism 1.59.7 is on the internal test; 1.59.8 is being tested"
+  },
+  {
+   "at": "2026-12-29T08:16:52Z",
+   "what": "1.59.7 is built: swipe only for the dock over apps, and panels that turn with the phone"
+  },
+  {
+   "at": "2026-12-29T06:58:46Z",
+   "what": "The dock swipe for phones in a case is in its last tests"
+  },
+  {
+   "at": "2026-12-29T06:44:52Z",
+   "what": "Building the wider dock swipe for phones in a case"
+  },
+  {
+   "at": "2026-12-29T05:14:03Z",
+   "what": "Testing the mended problem report on every screen shape"
+  },
+  {
+   "at": "2026-12-29T05:09:13Z",
+   "what": "The new dock is out. Testing the smarter problem report on every screen shape"
+  },
+  {
+   "at": "2026-12-29T05:06:01Z",
+   "what": "All tests of the new dock are through. Sending it to the testers"
+  },
+  {
+   "at": "2026-12-29T05:04:22Z",
+   "what": "Testing the new dock on tablets, the last step but two before it goes out"
+  },
+  {
+   "at": "2026-12-29T04:16:40Z",
+   "what": "Last whole tests of the new dock before it goes to the testers"
+  },
+  {
+   "at": "2026-12-29T03:40:39Z",
+   "what": "Testing the next version on tablets; the dock and its menu are built"
+  },
+  {
+   "at": "2026-12-29T03:16:46Z",
+   "what": "Snow and water are out. Next: the dock in your hands"
+  },
+  {
+   "at": "2026-12-29T02:55:47Z",
+   "what": "Last tests of snow and water before they go to the testers"
+  },
+  {
+   "at": "2026-12-29T02:36:23Z",
+   "what": "Snow and water leave without the heavier fall, once the last check passes"
+  }
+ ],
+ "job": "1.59",
+ "name": "App worker",
+ "state": "working",
+ "at": "2026-12-29T19:58:41Z",
+ "active": "2026-12-30T05:23:38Z",
+ "changes": 20,
+ "beat": "2026-12-30T05:23:44Z"
+}
