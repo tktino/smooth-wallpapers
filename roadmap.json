@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T12:29:45Z",
+ "at": "2026-12-30T12:49:46Z",
  "releases": [
   {
    "name": "1.52",
@@ -735,7 +735,7 @@
     },
     {
      "t": "Your own words are shown as you wrote them, in every language",
-     "s": "now"
+     "s": "done"
     }
    ]
   },
