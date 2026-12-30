@@ -14,8 +14,8 @@ def waves(P,size,k=0):
     """A soft, smooth noise in space, about -1 to 1."""
     q,o=_G[k]; return np.sin((P/size)@q.T+o).mean(-1)*3.2
 # ---- the two hours
-SKY=dict(day=dict(top="#4B565F",glow="#B6B9B7",low="#39434B",deep="#2A333A",key=unit(A3(-.45,.80,-.42)),kc=A3(1.,.965,.90)*1.55,amb=A3(.80,.90,1.)*.62,warm="#8E8A84",cool="#7F8890",gl=1.),
-         night=dict(top="#0C1220",glow="#3C4A60",low="#0A101B",deep="#050912",key=unit(A3(-.50,.74,-.46)),kc=A3(.72,.86,1.12)*.95,amb=A3(.42,.60,1.)*.105,warm="#8E8A84",cool="#7F8890",gl=.8))
+SKY=dict(day=dict(top="#4B565F",glow="#B6B9B7",low="#39434B",deep="#2A333A",key=unit(A3(-.45,.80,-.42)),kc=A3(1.,.965,.90)*1.55,amb=A3(.80,.90,1.)*.62,warm="#8E8A84",cool="#7F8890",shine=(3.4,17),cat=(A3(.95,.98,1.03)*.036,A3(.80,.90,1.)*.0095,A3(.86,.93,1.)*.019,A3(.80,.92,1.05)*.42)),
+         night=dict(top="#0C1220",glow="#3C4A60",low="#0A101B",deep="#050912",key=unit(A3(-.50,.74,-.46)),kc=A3(.72,.86,1.12)*.95,amb=A3(.42,.60,1.)*.105,warm="#8E8A84",cool="#7F8890",shine=(8.5,46),cat=(A3(.70,.86,1.12)*.060,A3(.50,.68,1.)*.007,A3(.55,.72,1.)*.0115,A3(.62,.82,1.15)*.34)))
 def back(x,y,part):
     """Mist: dark enough for white digits above, a soft light behind the stones, quiet and dark below."""
     s=SKY[part]; x,y=np.asarray(x,F4),np.asarray(y,F4); P=np.stack([x/260,y/120,0*x+(1 if part=="day" else 3)],-1); n=waves(P,1.6,0)*.6+waves(P,.7,1)*.3
@@ -27,29 +27,75 @@ def stone(P,i):
     c,r,a,e,_=ST[i]; q=P-c; ca,sa=math.cos(a),math.sin(a); x,z=q[...,0]*ca+q[...,2]*sa,-q[...,0]*sa+q[...,2]*ca; X=np.stack([x/r[0],q[...,1]/r[1],z/r[2]],-1); k=(np.abs(X)**e).sum(-1)**(1/e)+1e-4; gk=np.linalg.norm((np.abs(X)/k[...,None])**(e-1)/A3(*r),axis=-1)+1e-6; return (k-1)/gk+waves(P,19.,2)*.75*min(1,r.min()/14)
 def stones(P,who=False):
     d=np.stack([stone(P,i) for i in range(len(ST))]); return (d.min(0),d.argmin(0)) if who else d.min(0)
-# ---- the cat: soft balls grown into one another. It lies with its head at its own +x and is then turned round and set on the stone.
-AT=A3(13.5,34.4,1.5); FLIP=-1.; SIZE=1.06
-BALL=[((-8.,7.8,-1.),(11.6,8.4,9.6)),((2.5,7.9,-2.4),(11.8,7.8,8.4)),((10.2,6.0,.0),(7.8,6.2,7.6)),((-9.,5.2,5.0),(8.4,5.3,5.6)),((13.6,3.0,7.0),(6.8,3.0,4.4)),((15.2,1.8,10.0),(4.6,1.8,2.7))]
-HC=A3(15.9,8.3,7.4); HF=unit(A3(.36,-.13,.90)); HS=unit(np.cross(A3(.10,1,.12),HF)); HU=np.cross(HF,HS)            # the head: middle, where the nose points, its side, its top
-HEAD=[((0,0,0),(5.1,4.4,4.9)),((0,-1.25,3.6),(2.7,2.0,2.7)),((-2.2,-1.3,1.9),(2.5,2.3,2.4)),((2.2,-1.3,1.9),(2.5,2.3,2.4))]
-TAIL=np.array([(-13.5,5.0,-1.5),(-18.4,3.4,4.8),(-13.6,2.7,11.4),(-5.,2.3,13.6),(4.,2.1,14.6),(11.,2.0,15.2),(17.,2.2,14.8)],F4); TR=np.array([2.0,2.2,2.4,2.5,2.4,2.1,1.5],F4)
+# ---- the cat, curled up tight: the back is one arc, the head lies against the hip, the tail comes round to the nose. Its head is at its own +x; it is then turned round and set on the stone.
+AT=A3(11.5,34.7,.5); FLIP=-1.; SIZE=.855
+BALL=[((-.8,7.4,-1.5),(13.8,8.5,11.4)),((-5.4,5.4,5.6),(8.4,6.0,6.8)),((8.6,6.2,1.6),(6.4,6.2,7.6)),((8.2,2.8,8.6),(6.6,3.1,5.0))]
+HC=A3(9.7,7.5,10.0); HF=unit(A3(-.14,-.10,.95)); HS=unit(np.cross(A3(-.13,1,.10),HF)); HU=np.cross(HF,HS)          # the head: middle, where the nose points, its side, its top
+HEAD=[((0,.1,-.3),(4.6,3.9,4.5)),((-2.35,-1.15,1.2),(2.85,2.5,2.9)),((2.35,-1.15,1.2),(2.85,2.5,2.9)),((-.85,-1.6,4.05),(1.5,1.2,1.5)),((.85,-1.6,4.05),(1.5,1.2,1.5)),((0,-.40,3.35),(1.25,1.3,1.9)),((0,-2.5,3.0),(1.4,.9,1.4))]
+TAIL=np.array([(-10.5,3.2,-6.),(-14.3,2.9,.4),(-13.2,2.6,7.4),(-8.8,2.3,12.6),(-2.,1.9,15.0),(4.6,1.7,16.2),(10.2,1.6,15.8),(14.4,1.6,13.0)],F4); TR=np.array([2.2,2.4,2.5,2.6,2.45,2.15,1.75,.45],F4)
+CURL=A3(7.0,5.2,8.); AX=unit(A3(.04,.42,.90)); A1=unit(np.cross(A3(0,1,0),AX)); A2=np.cross(AX,A1)                  # the fur runs in arcs around this line
 def ball(P,c,r): q=(P-A3(*c))/A3(*r); k=np.linalg.norm(q,axis=-1)+1e-6; return (k-1)*min(r)*(.5+.5*np.clip(k,0,1))*1.05
 def join(ds,k):
     d=ds[0]
     for e in ds[1:]: h=np.clip(.5+.5*(d-e)/k,0,1); d=d*(1-h)+e*h-k*h*(1-h)
     return d
-def body(P): return join([ball(P,c,r) for c,r in BALL],2.6)
-def head(P): q=P-HC; q=np.stack([q@HS,q@HU,q@HF],-1); return join([ball(q,c,r) for c,r in HEAD],1.5)
+def body(P): return join([ball(P,c,r) for c,r in BALL],3.2)
+def local(P): q=P-HC; return np.stack([q@HS,q@HU,q@HF],-1)
+EYES=[(sd,2.0*sd,.42) for sd in (-1,1)]
+def skull(P):
+    q=local(P); d=join([ball(q,c,r) for c,r in HEAD],1.7)
+    for sd,ex,ey in EYES: d=d+.30*np.exp(-((q[...,0]-ex*1.02)**2/1.5+(q[...,1]-ey)**2/.55))*(q[...,2]>0)     # shallow hollows for the eyes
+    return d
+EARS=[]
+for sd in (-1,1):
+    e=unit(HU*.88+sd*.47*HS-.12*HF); wide=unit(HS*.90-sd*.42*HF); wide=unit(wide-(wide@e)*e); fr=np.cross(wide,e); fr=fr*np.sign(fr@HF); EARS.append((HC+HU*2.35+sd*2.95*HS-1.35*HF,e,wide,fr))
+def ear(P,i):
+    b,e,w,f=EARS[i]; q=P-b; v,u,t=q@e/4.2,q@w,q@f; hw=2.35*np.clip(1-np.clip(v,0,1)**1.45,0,1)**.9; x=np.clip(u/2.35,-1,1); mid=-1.0*(1-x*x)*(1-np.clip(v,0,1))**.6-.35*v; return np.maximum(np.maximum(np.abs(u)-hw,np.abs(t-mid)-.13),np.maximum(-.12+(.66 if i==0 else .46)*np.clip(u*(1 if i==0 else -1)/1.9,0,1)-v,v-1)*4.2)*.55
+def ears(P): return np.minimum(ear(P,0),ear(P,1))
+def head(P): return join([skull(P),ears(P)],1.0)
 def curve(P,n):
     P=np.asarray(P,float); t=np.linspace(0,len(P)-1.0001,n); i=t.astype(int); f=(t-i)[:,None] if P.ndim>1 else t-i; g=lambda j:P[np.clip(i+j,0,len(P)-1)]; a,b,c,d=g(-1),g(0),g(1),g(2); return (.5*(2*b+(c-a)*f+(2*a-5*b+4*c-d)*f**2+(3*b-a-3*c+d)*f**3)).astype(F4)
-TP,TQ=curve(TAIL,60),curve(TR,60)
+TP,TQ=curve(TAIL,90),curve(TR,90); TT=unit(np.gradient(TP,axis=0)).astype(F4)
 def tail(P): d=np.linalg.norm(P[...,None,:]-TP,axis=-1)-TQ; return d.min(-1)
-def cat(P): return np.minimum(np.minimum(body(P),head(P)),tail(P))
+def cat(P): return np.minimum(np.minimum(body(P),skull(P)),tail(P))
 def out_(P): return P*A3(FLIP,1,1)*SIZE+AT
 def in_(P): return (P-AT)/SIZE*A3(FLIP,1,1)
 def grad(f,P,e=.08): return unit(np.stack([f(P+A3(*(e*(j==i) for j in range(3))))-f(P-A3(*(e*(j==i) for j in range(3)))) for i in range(3)],-1).astype(F4))
-SPINE=curve([(16.3,8.,5.),(12.,10.5,1.),(5.,14.,-3.),(-4.,16.,-3.),(-13.,14.,-1.),(-19.,8.,0),(-19.,3.,3.)],70); SD=unit(np.gradient(SPINE,axis=0))
-def flow(P): d=((P[:,None]-SPINE)**2).sum(-1); w=np.exp(-(d-d.min(1,keepdims=True))/14); return unit(w@SD)
+def lay_(P,n,t): return unit(t-(t*n).sum(-1,keepdims=True)*n)
+def strands(a,b):
+    """Few, long, soft strands: a goes across the fur, b along it."""
+    q=np.stack([a,b*.16,0*a],-1).astype(F4); z=q+.75*waves(q,3.2,2)[:,None]*A3(1,0,0); w=waves(z,1.7,3)*.95+waves(z,.80,0)*.60+waves(q,.42,4)*.30+waves(np.stack([a,b*.10,0*a+3],-1).astype(F4),.16,5)*.22; return w
+def coat(P,which):
+    """How the fur lies at these points: outward, along, how light the strand is, how long-haired."""
+    if which=="body":
+        n=grad(body,P,.25); q=P-CURL; x,y=q@A1,q@A2; f=np.cross(AX,q)+q*.10; t=lay_(P,n,unit(f)); r=np.linalg.norm(q,axis=-1); a=np.arctan2(np.hypot(x,y),q@AX)*9.; return n,t,strands(a,np.arctan2(y,x)*11.),np.ones(len(P))
+    if which=="tail":
+        d=np.linalg.norm(P[:,None]-TP,axis=-1)-TQ; i=d.argmin(1); T=TT[i]; al_=((P-TP[i])*T).sum(-1); n=unit(P-TP[i]-T*al_[:,None]); s=unit(np.cross(T,A3(0,1,0))); ang=np.arctan2((n*np.cross(s,T)).sum(-1),(n*s).sum(-1)); return n,lay_(P,n,T),strands(ang*2.6,i*.55+al_+ang*2.),np.ones(len(P))
+    q=local(P); n=grad(head,P,.06); far=ease((1.6-q[:,2])/4.6); side=np.sign(q[:,0])*ease(np.abs(q[:,0])/2.2); f=-HF*(.55+far)[:,None]+HS*(.75*side)[:,None]+HU*(1.2*ease((q[:,1]+1.2)/1.6)-.75)[:,None]; t=lay_(P,n,unit(f)); return n,t,strands(q[:,0]*.9+q[:,1]*.9*np.sign(q[:,0]),-q[:,2]*1.5)*far+.35*(1-far)*waves(q.astype(F4),.16,2),far
+def shade(P,part,which,c=None,thin=0.):
+    """Black fur: hardly any color of its own, a gleam along the strands, velvet on the face, a cool rim against the mist."""
+    s=SKY[part]; n,t,w,long=c or coat(P,which); key=s["key"]*A3(FLIP,1,1); eye=unit(in_(EYE)-P); occ=np.ones(len(P)); sh=np.ones(len(P))
+    for h in (1.2,2.6,4.6): occ-=np.clip(h-cat(P+n*h),0,h)/h*.30
+    for h in (1.5,3.,5.,8.): sh=np.minimum(sh,ease((cat(P+n*.7+key*h)+.6)/(1.2+.30*h)))
+    occ=np.clip(occ,.10,1)*(.40+.60*ease((P[:,1]-.2)/5)); up=n[:,1]*.5+.5; tone=np.where(long>.5,.12+1.25*ease((w+1.0)/2.6)**1.4*1.7,np.clip(1+.5*w,.3,2.)); hf=unit(unit(A3(.50,.70,.55))+eye); h1=unit(key+eye); h2=unit(A3(0,.9,-.1)+eye)
+    k1=np.sqrt(np.clip(1-(t*h1).sum(-1)**2,0,1))**22*np.clip((n@key)*.6+.4,0,1)*sh; k2=np.sqrt(np.clip(1-(t*h2).sum(-1)**2,0,1))**9*up**1.6*occ; vel=np.clip((n*hf).sum(-1),0,1)**7*occ; nv=np.clip((n*eye).sum(-1),0,1); rim=1.35*(1-nv)**7.5*ease((n[:,1]+.25)/.8)*(.35+.65*sh)*np.clip(occ*1.3,0,1)
+    if which=='tail': root=ease((np.linalg.norm(P[:,None]-TP,axis=-1).argmin(1)-4)/22); rim,k2,k1=rim*(.35+.65*root),k2*(.5+.5*root),k1*(.5+.5*root)
+    if which=='head': vel=vel+.42*np.clip(n@unit(A3(.45,.22,.85)),0,1)**5*(.4+.6*occ)
+    C=A3(.0040,.0041,.0045)*(occ*(.3+.9*up))[:,None]*s["amb"].mean()*1.9+s["cat"][0]*(k1*tone*((.25+.75*long) if which!='head' else .06+.60*long**1.6))[:,None]+s["cat"][1]*(k2*tone*((.2+.8*long) if which!='head' else .06+.36*long))[:,None]+s["cat"][2]*(vel*(1-long)*(1+.25*w))[:,None]+s["cat"][3]*(rim*(1+.65*w*long).clip(.15,2.2)*(1 if which!='head' else .34))[:,None]
+    return C,occ
+def face(P,C,part):
+    """Eyes, nose and mouth, laid onto the head's own curve."""
+    q=local(P); a,b=q[:,0],q[:,1]; front=ease((q[:,2]-.3)/1.); s=SKY[part]; mix=lambda C,m,c:C*(1-m[:,None])+c*m[:,None]; soft=lambda v,e:np.clip(.5-v/e,0,1); lum=s["amb"]*.6+s["kc"]*.12; dark=A3(.0010,.0010,.0012)*(1 if part=="day" else .5)
+    for sd,ex,ey in EYES:
+        u=(a-ex)*sd/(1.10 if part=='day' or sd!=WINK else .98); tilt=.07*(a-ex)*sd; v=b-ey-tilt; arch=np.clip(1-u*u,0,1); inu=ease((1.08-np.abs(u))/.14)*front
+        if part=="night" and sd==WINK:
+            hi,lo=.31*arch**.75+.02,-.40*arch**.85-.02; e_=.07; m=soft(v-hi,e_)*soft(lo-v,e_)*(np.abs(u)<1)*front; C=mix(C,np.exp(-(np.maximum(np.maximum(v-hi,lo-v),0)/.17)**2)*ease((1.22-np.abs(u))/.2)*front*.9,dark)
+            deep=np.clip((hi-v)/.62,0,1); r=np.hypot(u*1.22,v+.03); fine=1+.10*np.sin(np.arctan2(v+.03,u*1.22)*31)+.08*np.sin(np.arctan2(v+.03,u*1.22)*17+1); iris=L("#E2A03A")*(.02+.74*ease(deep)**1.35)[:,None]*(fine*(1-.45*ease((r-.45)/.75)))[:,None]; pup=np.exp(-((u*1.22/(.17*np.sqrt(np.clip(1-((v+.03)/.62)**2,.02,1))))**4)); iris=iris*(1-.97*pup)[:,None]; gl=np.exp(-(((u*1.22+.24*sd)/.10)**2+((v-.06)/.075)**2)); iris=iris+A3(.55,.62,.72)*gl[:,None]*.45; C=mix(C,m,iris)
+            C=C+(lum*.05)*(np.exp(-((v-hi-.25)/.12)**2)*inu)[:,None]
+        else:
+            line=-.16-.24*arch; C=mix(C,np.exp(-((v-line)/.085)**2)*inu*.95,dark); C=C+(lum*(.030 if part=="day" else .05))*(np.exp(-((v-line-.34)/.20)**2)*inu*ease(arch*1.3))[:,None]
+    nx,ny=a,b+1.12; top=np.clip((.30-ny)/.62,0,1); half=.62*(1-top)**.7+.10; m=soft(np.maximum(np.abs(nx)-half,np.maximum(ny-.30,-ny-.36)),.10)*front; C=mix(C,m,lum*(.030+.05*np.exp(-((ny-.16)/.12)**2))[:,None]); C=mix(C,m*np.exp(-(((np.abs(nx)-.30)/.11)**2+((ny+.02)/.09)**2)),dark)
+    my=-1.52-.42*np.minimum(np.abs(a)/1.15,1)**1.0; m=np.maximum(np.exp(-(a/.05)**2)*soft(np.abs(b+1.62)-.13,.08),np.exp(-((b-my-.22+.0*a)/.06)**2)*ease((1.35-np.abs(a))/.3))*front; return mix(C,m*.8,dark)
 def roots(g,f,balls,n,frame=None):
     """Points on the skin, the same number for every square centimeter, near enough."""
     out=[]
@@ -58,74 +104,51 @@ def roots(g,f,balls,n,frame=None):
     P=np.vstack(out); P=P[np.abs(f(P))<1.1]
     for _ in range(3): P=P-f(P)[:,None]*grad(f,P)
     return P
-def hairs(g):
-    """Every hair: where it grows, where it goes, how long, how thick, which layer, how dark."""
-    R=[]; near=lambda P,n:((n*unit(in_(EYE)-P)).sum(-1)>-.42)&(P[:,1]>.1)
-    def put(P,n,t,lift,ln,wd,lay,tone,sag=.35,mess=.16,lock=60,dens=48,zz=1.,edge_=.30,vary=.22):
-        k=near(P,n); P,n,t=P[k],n[k],t[k]; pick=lambda v:(np.broadcast_to(v,k.shape)[k] if np.ndim(v)==1 or np.ndim(v)==0 else v); ln,lift=pick(ln),pick(lift); t=unit(t-(t*n).sum(-1,keepdims=True)*n); s=np.cross(n,t); c=waves(P,1.15,3)*.55+waves(P,3.4,4)*.45; G=g.choice(len(P),max(8,int(len(P)/lock)),replace=False); own=np.concatenate([((P[i:i+2000,None]-P[G][None])**2).sum(-1).argmin(1) for i in range(0,len(P),2000)]); gd=unit(n[G]*(lift[G]*g.uniform(.6,1.6,len(G)))[:,None]+t[G]+s[G]*(c[G]*.45+g.normal(0,.15,len(G)))[:,None]); gl=ln[G]*g.uniform(.72,1.28,len(G)); gt=g.uniform(1-vary,1+vary,len(G)); gz=g.normal(0,.9,len(G)); ln=gl[own]*(.42+.80*g.beta(2.4,1.5,len(P))); aim=P[G][own]+gd[own]*(gl[own]*1.0)[:,None]-P; tone=tone*gt[own]
-        far=np.linalg.norm(P-P[G][own],axis=1); mid=np.exp(-(far/(.55*np.sqrt(lock/dens)))**2); tone=tone*((1-edge_)+edge_*1.25*mid)
-        d=unit(n*(lift*g.uniform(.7,1.3,len(P)))[:,None]+t+s*(c*.3+g.normal(0,mess,len(P)))[:,None]); R.append(dict(z=gz[own]*zz,aim=(aim/ln[:,None]).astype(F4),P=P,n=n,d=d,l=ln,w=wd*g.uniform(.7,1.25,len(P)),lay=np.full(len(P),lay),tone=tone*(1+.2*c)*g.uniform(.7,1.3,len(P)),sag=np.full(len(P),sag)))
-    P=roots(g,body,BALL,62); n=grad(body,P); f=flow(P); up=ease((P[:,1]-2)/8); put(P,n,f+A3(0,-.35,0)*(1-up)[:,None],.27,(4.9+.8*np.clip(1-up,0,1)+1.0*ease((P[:,0]-4)/6))*(1-.72*ease((P[:,0]-13)/4.5)),.058,0,.92,lock=85,dens=62,zz=.30)
-    P=roots(g,head,HEAD,95,1); n=grad(head,P); q=P-HC; a,b,c=q@HS,q@HU,q@HF; f=unit(-HF+.55*np.sign(a)[:,None]*HS*ease(np.abs(a)/3)[:,None]+HU*(1.9*ease((b+1.5)/1.3)*(1-.6*ease((b-1.5)/2.5))-.5)[:,None]); far=ease((2.6-c)/3.4); low=ease((.4-b)/2.4); put(P,n,f,.20+.35*far,.60+1.3*far+2.4*far*low,.055,1,.9,.25,.10,lock=14,dens=95,zz=.15,edge_=.05,vary=.10)
-    m=30000; i=g.uniform(0,59,m); j=i.astype(int); c=TP[j]+(TP[j+1]-TP[j])*(i-j)[:,None]; T=unit(np.gradient(TP,axis=0))[j]; r=TQ[j]; v=unit(g.normal(0,1,(m,3))); n=unit(v-(v*T).sum(-1,keepdims=True)*T).astype(F4); tp=ease((i-44)/15); fr_=body(c+n*(r*.72)[:,None])>.1; c,n,T,r,tp=c[fr_],n[fr_],T[fr_],r[fr_],tp[fr_]; put(c+n*(r*.72)[:,None],n,T,.55*(1-.75*tp),4.1-2.2*tp,.058,2,1.05,.30,.20,lock=60,dens=46,zz=.7)
-    # the ears: two thin shells, open to the front, short fur at the rim, long soft hair from inside
-    for sd in (-1,1):
-        e=unit(HU*.93+sd*.40*HS-.10*HF); base=HC+HU*2.75+sd*2.95*HS-.55*HF; wide=unit(HS*.92-sd*.40*HF); wide=unit(wide-(wide@e)*e); fr=np.cross(wide,e); fr=fr*np.sign(fr@HF); m=5200; u,v=g.uniform(-1,1,m),g.uniform(0,1,m)**1.25; hw=2.45*(1-v**1.55)**.85; P=(base+e*(4.3*v)[:,None]+wide*(hw*u)[:,None]-fr*(1.05*(1-u*u)*(1-v)**.6)[:,None]).astype(F4); nn=np.broadcast_to(fr,P.shape).astype(F4); edge=ease((np.abs(u)-.72)/.2); d=unit(e+wide*(.38*u)[:,None]+fr*.12+g.normal(0,.10,(m,3)))
-        R.append(dict(P=P,n=nn,d=d.astype(F4),z=np.zeros(m),aim=d.astype(F4),l=.75+.25*edge,w=np.full(m,.075),lay=np.full(m,.5 if True else 1),tone=np.where(edge>.5,1.2,.75)*g.uniform(.7,1.3,m),sag=np.full(m,0.)))
-        m=170; u=g.uniform(-.75,.35,m)*sd*-1; d=unit(e*.9+wide*(sd*-.42)+fr*.35+g.normal(0,.10,(m,3))).astype(F4); P=(base+e*g.uniform(.5,2.2,m)[:,None]+wide*(1.7*u)[:,None]+fr*.05).astype(F4); R.append(dict(z=np.zeros(m),aim=d,P=P,n=np.broadcast_to(fr,P.shape).astype(F4),d=d,l=g.uniform(1.2,2.3,m),w=np.full(m,.045),lay=np.full(m,.6),tone=g.uniform(1.6,3.2,m),sag=np.full(m,.1)))
-    return {k:np.concatenate([r[k] for r in R]) for k in R[0]}
-def furl(part,box,K,ss=3):
-    """The cat, drawn hair by hair from the back to the front; box in dots of the whole picture, K times as large."""
-    g=np.random.default_rng(4); s=SKY[part]; h=hairs(g); x0,y0,x1,y1=box; Z=K*ss; w_,h_=round((x1-x0)*Z),round((y1-y0)*Z); im=Image.new("RGBA",(w_,h_),(0,0,0,0)); D=ImageDraw.Draw(im); to=lambda P:(spot(out_(P))-A3(x0,y0))*Z; one=FO/(EYE[2]-AT[2])*SIZE*Z
-    key=s["key"]*A3(FLIP,1,1); eye=unit(in_(EYE)-HC)
-    # how open to the sky and to the light each root is
-    P,n=h["P"],h["n"]; occ=np.ones(len(P)); sh=np.ones(len(P))
-    for t in (1.2,2.6,4.6): occ-=np.clip(t-cat(P+n*t),0,t)/t*.30
-    for t in (1.5,3.,5.,8.): sh=np.minimum(sh,ease((cat(P+n*.7+key*t)+.5)/(.9+.25*t)))
-    occ=np.clip(occ,.12,1)*(.45+.55*ease((P[:,1]-.2)/5)); up=n[:,1]*.5+.5; N=6; tt=np.linspace(0,1,N+1); grav=A3(0,-1,0)
-    pts=np.stack([P+(h["d"]*(1-.93*t**1.15)+h["aim"]*(.93*t**1.15))*(h["l"]*t)[:,None]+(grav*(h["sag"]*h["l"]*t*t)[:,None])-n*(.27*h["l"]*t*t)[:,None] for t in tt],1); pts[...,1]=np.maximum(pts[...,1],.05); q=to(pts); T=unit(np.diff(pts,axis=1)); half=unit(key+eye); hh=unit(key*.5+eye+A3(0,.8,0))
-    sp=np.sqrt(np.clip(1-(T@half)**2,0,1))**26; sp2=np.sqrt(np.clip(1-(T@hh)**2,0,1))**7; m=(tt[:-1]+tt[1:])/2; tip=.42+.58*np.sin(math.pi*np.clip(.08+m*.92,0,1)); rim=(1-np.clip((n*eye).sum(-1),0,1))**2.2
-    lit=(np.clip((n@key)*.6+.4,0,1)*sh)[:,None]; C=(A3(.0045,.0044,.0048)*(occ*(.35+.9*up))[:,None,None]*s["amb"].mean()*1.8+(s["kc"]*(A3(.92,.97,1.04)*.066 if part=="day" else .17))*(sp*lit*h["tone"][:,None]*tip)[...,None]+(s["amb"]*(.022 if part=="day" else .060))*(sp2*(occ*up**1.5*h["tone"])[:,None]*tip)[...,None]+(s["amb"]*.034+s["kc"]*(.030 if part=="day" else .075))*((rim*up*occ)[:,None]*tip)[...,None]); col=np.uint8(srgb(np.clip(C,0,1))*255+.5)
-    depth=((P-in_(EYE))**2).sum(-1)**.5+h["z"]; order=np.lexsort((-depth,h["lay"])); wd=np.maximum(h["w"]*one,1.)
-    def base(f,shift):                                                                         # the skin under the hair, black
-        yy,xx=np.mgrid[0:h_:4,0:w_:4]; R=rays((xx/Z+x0).astype(F4),(yy/Z+y0).astype(F4)).reshape(-1,3); O=in_(EYE); d=R*A3(FLIP,1,1); s_=np.full(len(d),200/SIZE,F4); hit=np.zeros(len(d),bool)
-        for _ in range(26): v=f(O+s_[:,None]*d)+shift; hit|=v<.05; s_=s_+np.where(hit,0,v*.9)
-        return Image.fromarray(np.uint8(hit.reshape(yy.shape)*255)).resize((w_,h_),Image.BILINEAR)
-    last=-1; tone=tuple(int(v) for v in srgb(A3(.006,.006,.0065)*s["amb"].mean()*1.4)*255)
-    def layer(v):
-        if v==0: im.paste(tone+(255,),(0,0),base(body,.25))
-        if v==1: im.paste(tone+(255,),(0,0),base(head,.15))
-        if v==2: face()
-        if v==2: im.paste(tone+(255,),(0,0),base(lambda P:np.maximum(tail(P)+.7,.25-body(P)),0.))
-    at=lambda a,b,c: HC+a*HS+b*HU+c*HF
-    def face():
-        on=lambda a,b:(lambda P:P-head(P)[:,None]*unit(P-HC))(at(np.asarray(a)[:,None],np.asarray(b)[:,None],4.6)-0)
-        def skin(a,b):
-            P=at(np.asarray(a,float)[:,None],np.asarray(b,float)[:,None],8.).astype(F4)
-            for _ in range(30): P=P-HF*np.maximum(head(P),0)[:,None]*.8
-            return to(P+HF*.18)
-        for sd in (-1,1):
-            u=np.linspace(-1,1,25); ex,ey=2.05*sd,.85; open_=part=="night" and sd==WINK; tilt=.16*sd
-            if open_:
-                rim_=[(ex+1.16*c_,ey+tilt*1.1*c_*1+.80*s_*(.72 if s_>0 else .82)) for c_,s_ in ((math.cos(t),math.sin(t)) for t in np.linspace(0,6.283,48))]; e_=[(ex+.98*c_,ey+tilt*1.0*c_+.64*s_*(.62 if s_>0 else .80)) for c_,s_ in ((math.cos(t),math.sin(t)) for t in np.linspace(0,6.283,48))]
-                D.polygon([tuple(p) for p in skin(*zip(*rim_))],fill=(3,3,4,255)); R0=skin(*zip(*e_)); D.polygon([tuple(p) for p in R0],fill=(188,132,34,255)); D.polygon([tuple(p) for p in skin([ex+.80*math.cos(t) for t in np.linspace(0,6.283,40)],[ey-.10+.44*math.sin(t) for t in np.linspace(0,6.283,40)])],fill=(236,186,72,255))
-                D.polygon([tuple(p) for p in skin([ex+.30*math.cos(t) for t in np.linspace(0,6.283,30)],[ey-.06+.46*math.sin(t) for t in np.linspace(0,6.283,30)])],fill=(4,4,5,255)); c_=skin([ex-.34],[ey+.16])[0]; r=.15*one; D.ellipse((c_[0]-r,c_[1]-r,c_[0]+r,c_[1]+r),fill=(240,244,250,255)); lid=skin(ex+1.12*u,ey+tilt*1.1*u+.46*np.sqrt(np.clip(1-u*u,0,1))); D.line([tuple(p) for p in lid],fill=(2,2,3,255),width=max(1,round(.26*one)),joint="curve")
-            else:
-                a_=ex+.98*u; b_=ey-.34+tilt*u*1.15-.20*(1-u*u); D.line([tuple(p) for p in skin(a_,b_+.26)],fill=tuple(int(v) for v in srgb(s["amb"]*.030+s["kc"]*.010)*255)+(255,),width=max(1,round(.26*one)),joint="curve"); D.line([tuple(p) for p in skin(a_,b_)],fill=(1,1,2,255),width=max(1,round(.17*one)),joint="curve")
-        nose=[(-.62,-.62),(0,-.52),(.62,-.62),(.30,-1.10),(0,-1.28),(-.30,-1.10)]; D.polygon([tuple(p) for p in skin(*zip(*nose))],fill=tuple(int(v) for v in srgb(A3(.020,.018,.019)*s["amb"].mean()*2.2)*255)+(255,)); D.line([tuple(p) for p in skin([-.42,0,.42],[-.66,-.58,-.66])],fill=tuple(int(v) for v in srgb(s["amb"]*.11)*255)+(255,),width=max(1,round(.10*one)))
-    hl=h["lay"]
-    for i in order:
-        if hl[i]!=last: 
-            for v in (0,1,2):
-                if last<v<=hl[i]: layer(v)
-            last=hl[i]
-        a=q[i]; c=col[i]; w0=wd[i]
-        for j in range(N): D.line((a[j,0],a[j,1],a[j+1,0],a[j+1,1]),fill=(int(c[j,0]),int(c[j,1]),int(c[j,2]),255),width=max(1,int(w0*(1-.75*m[j])+.5)))
+def furl(part,C,box,K,ss=3):
+    """The cat on the finished stones, C being that piece of the picture: first the soft black form, then its hair, from the back to the front."""
+    g=np.random.default_rng(4); s=SKY[part]; x0,y0,x1,y1=box; Z=K*ss; h_,w_=C.shape[0]*ss,C.shape[1]*ss; put8=lambda c:np.uint8(srgb(np.clip(c,0,1))*255+.5); im=Image.fromarray(put8(C)).resize((w_,h_),Image.BICUBIC); to=lambda P:(spot(out_(P))-A3(x0,y0)[:2])*Z; one=FO/(EYE[2]-AT[2])*SIZE*Z; O=in_(EYE)
+    yy,xx=np.mgrid[0:h_,0:w_]; R=rays(((xx+.5)/Z+x0).astype(F4),((yy+.5)/Z+y0).astype(F4)).reshape(-1,3)*A3(FLIP,1,1); mid=O-A3(0,6,4); near_=np.linalg.norm(mid)-24
+    def form(f,which,steps=46,behind=None):
+        """The smooth form of one part."""
+        d=R; t=np.full(len(d),near_,F4); live=np.arange(len(d)); hit=np.zeros(len(d),bool)
+        for _ in range(steps):
+            v=f(O+t[live,None]*d[live]); ok=v<.02; hit[live[ok]]=True; t[live]+=np.where(ok,0,v*.93); live=live[(~ok)&(t[live]<near_+50)]
+            if not len(live): break
+        if behind is not None: hit&=t<behind+.05
+        k=np.nonzero(hit)[0]; P=(O+t[k,None]*d[k]).astype(F4); c=[]
+        for i in range(0,len(k),60000):
+            p=P[i:i+60000]; q,occ=shade(p,part,which)
+            if which=="head":
+                q=q*(1-.55*ease((.45-ears(p))/.4)*ease((skull(p)-.05)/.5))[:,None]
+                for j in (0,1):
+                    b,e,w,fr=EARS[j]; z=p-b; inn=(ear(p,j)<.05)&((grad(head,p,.06)@fr)>.1); v=np.clip(z@e/4.2,0,1); q=q+(s["cat"][2]*(3.2 if j==0 else 1.1)*np.array([1.08,.98,.95]))*(inn*ease((.95-v)/.5)*ease((2.0*(1-v)-np.abs(z@w))/.8)*(.6+.4*waves(np.stack([z@w,(z@e)*.12,0*v],-1).astype(F4),.16,1)))[:,None]
+                q=face(p,q,part)
+            c.append(q)
+        if len(k): A=np.zeros((h_*w_,3),np.uint8); A[k]=put8(np.vstack(c)); M=np.uint8(hit.reshape(h_,w_)*255); im.paste(Image.fromarray(A.reshape(h_,w_,3)),(0,0),Image.fromarray(M))
+        return np.where(hit,t,1e9)
+    def hair(P,which,ln,lift,wd,al,mess=.10,sag=.15,want=None,gain=1.):
+        """Hair on that part, each in the light of the place where it grows."""
+        c=coat(P,which); n=c[0]; eye=unit(O-P); k=((n*eye).sum(-1)>-.35)&(P[:,1]>.1)
+        if want is not None: k&=want(P,n,eye)
+        P=P[k]; c=tuple(v[k] for v in c); n,t,w,long=c; pick=lambda v:v[k] if np.ndim(v) else np.full(len(P),v); ln,lift,al=pick(ln)*g.uniform(.6,1.25,len(P)),pick(lift),pick(al); C_=shade(P,part,which,c)[0]*(g.uniform(.72,1.30,len(P))*gain)[:,None]; side=np.cross(n,t); d=unit(t+n*(lift*g.uniform(.5,1.4,len(P))*(1+.75*w*long).clip(.15,2.4))[:,None]+side*(g.normal(0,mess,len(P))+.16*w)[:,None]); N=6; tt=np.linspace(0,1,N+1)
+        pts=np.stack([P+d*(ln*u)[:,None]-n*(.18*ln*u*u*lift/.25)[:,None]+A3(0,-1,0)*(sag*ln*u*u)[:,None] for u in tt],1); pts[...,1]=np.maximum(pts[...,1],.05); q=to(pts); col=put8(C_); order=np.argsort(-((P-O)**2).sum(-1)); D=ImageDraw.Draw(im,"RGBA"); w0=np.maximum(wd*g.uniform(.7,1.3,len(P))*one,1.)
+        for i in order:
+            a=q[i]; r_=(int(col[i,0]),int(col[i,1]),int(col[i,2]))
+            for j in range(N): D.line((a[j,0],a[j,1],a[j+1,0],a[j+1,1]),fill=r_+(int(al[i]*(1-.80*(j/N)**1.5)),),width=max(1,int(w0[i]*(1-.7*j/N)+.5)))
+    deep=form(body,"body"); P=roots(g,body,BALL,70); hair(P,"body",4.2,.27,.050,165)
+    form(head,"head"); P=roots(g,skull,HEAD,130,1); q=local(P); far=ease((1.2-q[:,2])/4.4); hair(P,"head",.45+3.0*far,.16+.05*far,.040,165*ease(far*1.1)**1.3,want=lambda P,n,eye:local(P)[:,2]<.4-1.5*np.abs(g.normal(0,1,len(P))),gain=.50)
+    P=roots(g,skull,HEAD,60,1); hair(P,"head",.42,.45,.030,120,want=lambda P,n,eye:np.abs((n*eye).sum(-1))<.16)          # single fine hairs, only at the outline
+    m=1500; u=np.r_[-np.ones(m//2),np.ones(m//2)]; D=ImageDraw.Draw(im,"RGBA")
+    for b,e,w,fr in EARS:
+        v=g.uniform(0,.98,m); P=(b+e*(4.2*v)[:,None]+w*(u*2.35*np.clip(1-v**1.45,0,1)**.9)[:,None]-fr*(.35*v)[:,None]).astype(F4); q=to(np.stack([P,P+(e*.30+w*(u*.16)[:,None]+g.normal(0,.05,(m,3)))*g.uniform(.6,1.3,m)[:,None]],1)); c=put8(s["cat"][3]*.035+.001)
+        for r in q: D.line((*r[0],*r[1]),fill=(int(c[0]),int(c[1]),int(c[2]),150),width=max(1,round(.03*one)))
+    form(tail,"tail",behind=deep); m=26000; i=g.uniform(0,89,m); j=i.astype(int); v=unit(g.normal(0,1,(m,3))); n=unit(v-(v*TT[j]).sum(-1,keepdims=True)*TT[j]); P=(TP[j]+(TP[j+1]-TP[j])*(i-j)[:,None]+n*TQ[j][:,None]).astype(F4); see=unit(O-P); k=np.min([body(P+see*v) for v in (.0,.6,1.5,3.,5.,8.,12.)],0)>-.1; P,j=P[k],j[k]; hair(P,"tail",3.0-1.6*ease((j-66)/22),.13,.050,150,mess=.10)
+    at=lambda a,b,c: HC+a*HS+b*HU+c*HF; D=ImageDraw.Draw(im,"RGBA"); v_=put8(s["amb"]*.34+s["kc"]*.14)
     for sd in (-1,1):                                                                          # whiskers
-        for k in range(6):
-            P0=at(sd*(1.5+.12*k),-1.05-.17*(k%3),5.0); d=unit(HS*sd*1.0+HU*(.30-.13*k)+HF*(.30-.05*k)+g.normal(0,.05,3)); u=np.linspace(0,1,18)[:,None]; P_=(P0+d*u*g.uniform(5.,7.5)+A3(0,-1,0)*u*u*1.3).astype(F4); r_=to(P_); v_=srgb(s["amb"]*.42+s["kc"]*.16)*255
-            for j in range(17): D.line((*r_[j],*r_[j+1]),fill=(int(v_[0]),int(v_[1]),int(v_[2]),int(215*(1-.6*j/17))),width=max(1,round(.07*one*(1-.6*j/17))))
-    a=np.asarray(im,F4)/255; a=np.dstack([lin(a[...,:3])*a[...,3:],a[...,3]]); return a.reshape(round((y1-y0)*K),ss,round((x1-x0)*K),ss,4).mean((1,3))
+        for k in range(4):
+            P0=at(sd*(1.0+.16*k),-1.45-.17*(k%3),5.05); d=unit(HS*sd*1.0+HU*(.20-.13*k)+HF*(.22-.04*k)+g.normal(0,.04,3)); u=np.linspace(0,1,18)[:,None]; r_=to((P0+d*u*g.uniform(4.2,5.6)+A3(0,-1,0)*u*u*1.1).astype(F4))
+            for j in range(17): D.line((*r_[j],*r_[j+1]),fill=(int(v_[0]),int(v_[1]),int(v_[2]),int(170*(1-.75*j/17))),width=max(1,round(.05*one*(1-.6*j/17))))
+    return lin(np.asarray(im.resize((C.shape[1],C.shape[0]),Image.BOX),F4)/255)
 def dice(P,size,k):
     """One number between 0 and 1 for each small cell of space."""
     q=np.floor(P/size).astype(np.int64); h=(q[...,0]*73856093)^(q[...,1]*19349663)^(q[...,2]*83492791)^(k*2654435761); h=(h^(h>>13))*1274126177; return ((h^(h>>16))&0xffff)/65535.
@@ -157,7 +180,7 @@ def paint(P,D,part,wet=1.):
     for t in (1.,2.2,4.,7.,11.,17.,26.,40.): sh=np.minimum(sh,ease((solid(P+N0*1.1+K_*t)/(.60*t)+.60)/1.25))
     bd,n3=beads(P,N0); bd=bd*ease((N0[:,1]+.25)/.6); film=ease((waves(P,6.5,5)+.55*waves(P,2.3,2)+.55)/1.1);
     up=.16+.84*(N[:,1]*.5+.5); nl=np.clip(unit(N0*.72+N*.28)@K_*.86+.14,0,1); nl=.35*nl+.65*nl*ease(nl/.35); C=al*(1-.22*film-.2*bd)[:,None]*(s["amb"]*(up**1.2*ao)[:,None]+s["kc"]*(nl*sh)[:,None])
-    n2=unit(N0*(1+2.2*film[:,None])+(N-N0)*1.0); n2=unit(n2*(1-bd[:,None])+n3*bd[:,None]); R=D-2*(D*n2).sum(-1,keepdims=True)*n2; co=np.clip(-(D*n2).sum(-1),0,1); fr=.035+.55*(1-co)**4.2; env=s["amb"]*(.10+1.1*ease((R[:,1]+.15)/1.1))[:,None]+s["kc"]*(1.5*np.clip(R@K_,0,1)**6+8.5*np.clip(R@K_,0,1)**46)[:,None]; shine=np.maximum(.30+.95*film,1.5*bd)
+    n2=unit(N0*(1+2.2*film[:,None])+(N-N0)*1.0); n2=unit(n2*(1-bd[:,None])+n3*bd[:,None]); R=D-2*(D*n2).sum(-1,keepdims=True)*n2; co=np.clip(-(D*n2).sum(-1),0,1); fr=.035+.55*(1-co)**4.2; env=s["amb"]*(.10+1.1*ease((R[:,1]+.15)/1.1))[:,None]+s["kc"]*(1.5*np.clip(R@K_,0,1)**6+s["shine"][0]*np.clip(R@K_,0,1)**s["shine"][1])[:,None]; shine=np.maximum(.30+.95*film,1.5*bd)
     return C+env*(wet*fr*ao*shine*(.35+.65*sh))[:,None]
 def look(x,y,part):
     """What stands at these dots of the picture, without the cat."""
@@ -177,7 +200,7 @@ def piece(a):
 def whole(pool,part,box,K,ss):
     x0,y0,x1,y1=box; J=[(part,x,y,min(x+130,x1),min(y+90,y1),K,ss) for y in range(y0,y1,90) for x in range(x0,x1,130)]; h_,w_=round((y1-y0)*K),round((x1-x0)*K); C=np.zeros((h_,w_,3),F4)
     for j,o in zip(J,pool.map(piece,J)): a,b=round((j[2]-y0)*K),round((j[1]-x0)*K); C[a:a+o.shape[0],b:b+o.shape[1]]=o
-    cb=(330,600,900,880); c=furl(part,cb,K); X0,Y0=round((cb[0]-x0)*K),round((cb[1]-y0)*K); u0,v0=max(0,-X0),max(0,-Y0); hh,ww=min(c.shape[0]-v0,h_-max(Y0,0)),min(c.shape[1]-u0,w_-max(X0,0)); c=c[v0:v0+hh,u0:u0+ww]; q=C[max(Y0,0):max(Y0,0)+hh,max(X0,0):max(X0,0)+ww]; q[:]=q*(1-c[...,3:])+c[...,:3]
+    cb=(480,640,810,885); a,b,c,d=[round(v*K) for v in (cb[1]-y0,cb[3]-y0,cb[0]-x0,cb[2]-x0)]; C[a:b,c:d]=furl(part,C[a:b,c:d],cb,K)
     y,x=np.meshgrid(y0+(np.arange(h_)+.5)/K,x0+(np.arange(w_)+.5)/K,indexing="ij"); m=wisps(x.astype(F4),y.astype(F4),part)[...,None]; C=C*(1-m)+L(SKY[part]["glow"])*.9*m
     return srgb(np.clip(C,0,1))*255+np.random.default_rng(1).normal(0,1.2,(h_,w_,1))
 WINK=-1
