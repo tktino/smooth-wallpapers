@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T09:29:50Z",
+ "at": "2026-12-30T10:09:52Z",
  "releases": [
   {
    "name": "1.52",
@@ -732,6 +732,10 @@
     {
      "t": "Sync is more patient before it reports trouble",
      "s": "done"
+    },
+    {
+     "t": "Your own words are shown as you wrote them, in every language",
+     "s": "now"
     }
    ]
   },
