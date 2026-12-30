@@ -45,3 +45,23 @@ Time at 1080 x 2340 (grid 180 x 390) in desktop Chrome with the graphics chip of
 | Jupiter | 10 to 23 ms | 7 to 14 ms | 54 x 54 |
 | Star trails | 15 to 31 ms | 10 to 32 ms | none |
 | Milky Way | 70 to 280 ms | 10 to 19 ms | 180 x 351 |
+
+## Notes for later (wide screens)
+- The Moon, Saturn and Jupiter may be about a third larger than on a phone, as long as widgets keep their place.
+- Star trails: leave out an arc that stands far outside the others (one long one shows at the left).
+
+## The other four (`four.js`): Overhead, Sun today, Planets from above, Highest constellation
+Painted first, pixel versions on the same pages. Time for one painting at 1080 x 2340, desktop Chrome with the
+graphics chip off, three runs.
+
+| Wallpaper | Painted, first | Painted, again | Pixel, first | Computed | Paint anew when |
+|---|---|---|---|---|---|
+| Overhead | 120 to 270 ms | 8 to 10 ms | 26 to 44 ms | dome of the galaxy (468 x 468 kept), stars, planets, Moon | every 5 minutes while seen |
+| Sun today | 18 to 36 ms | 11 to 20 ms | 22 to 37 ms | the day's path, sunrise and sunset | each minute while seen |
+| Planets from above | 8 to 12 ms | 8 to 13 ms | 8 to 23 ms | eight places and their tails | once a day |
+| Highest constellation | 28 to 52 ms | 20 to 44 ms | 6 to 25 ms | which figure is highest | every few minutes while seen |
+
+- Sunrise and sunset: the Sun's centre at -0.833 degrees, to the minute. The day runs midnight to midnight by the
+  Sun at the place, so a time zone that does not match cannot split it.
+- By day Highest constellation shows the coming night's and says its time.
+- Meteor showers are part of "Your sky now": on a shower's nights, five streaks away from its radiant.

@@ -14,7 +14,7 @@ function pixels(c, g, x, o, w, h) { const d = Math.max(1, Math.floor(Math.min(w 
   const sg = small.getContext('2d'); EX = cols - 180; sg.setTransform(.5, 0, 0, .5, EX / 2, 0); sg.imageSmoothingEnabled = false;
   Object.assign(k, { k: .5, date: o.date, place: o.place, oled: o.oled, words: o.words }); globalThis.PIX = true; x.draw(sg, k, 0, H); globalThis.PIX = false; inked(small);
   g.setTransform(1, 0, 0, 1, 0, 0); g.imageSmoothingEnabled = false; g.drawImage(small, 0, 0, cols * d, rows * d); g.imageSmoothingEnabled = true;
-  g.setTransform(d / 2, 0, 0, d / 2, EX * d / 2, 0); x.seenH = H; if (o.words) text(g, k.said, 180, H * .235, 12, 'rgba(230,233,245,.8)'); }
+  g.setTransform(d / 2, 0, 0, d / 2, EX * d / 2, 0); x.seenH = H; if (o.words) { text(g, k.said, 180, H * .235, 12, 'rgba(230,233,245,.8)'); for (const m of k.marks || []) text(g, ...m); } }
 /** Every dot takes the nearest colour of the set; a fixed pattern mixes two where the picture turns slowly. */
 function inked(c) { const g = c.getContext('2d'), img = g.getImageData(0, 0, c.width, c.height), d = img.data;
   for (let y = 0; y < c.height; y++) for (let x = 0; x < c.width; x++) { const n = (y * c.width + x) * 4; if (d[n] + d[n + 1] + d[n + 2] < 7) { d[n] = d[n + 1] = d[n + 2] = 0; continue; }   // black stays off

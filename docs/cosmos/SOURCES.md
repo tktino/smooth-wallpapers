@@ -9,3 +9,6 @@
 - Star trails have faint added stars around the 110 real ones.
 - Moon surface and the Milky Way's look are painted; their places are computed. Saturn's slant on screen is chosen.
 - Meteor streaks (first prototype) show where, not how many.
+- Overhead has faint added stars and a painted Milky Way; its firs are invented.
+- Planets from above: directions from the Sun are computed, distances and sizes are not to scale.
+- Meteor streaks in "Your sky now" show where a shower comes from, never how many or when one falls.
