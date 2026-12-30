@@ -1458,7 +1458,7 @@
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "wallpaper": "butter-check",
-   "icons": "toy-shelf",
+   "icons": "balancing-act",
    "shape": "Circle",
    "font": "Inter",
    "corner": 28,
@@ -1466,15 +1466,15 @@
    "preview": {
     "day": {
      "path": "themes/butter-check/preview/day.webp",
-     "bytes": 47722,
-     "sha256": "56be014d0fa19663f7557272546644c942cf087085e6110b668460fd542ca635",
+     "bytes": 50392,
+     "sha256": "bccadaec77d6997a1263f22bb40328c914315492d65f59899ba4ad0e1333afba",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/butter-check/preview/night.webp",
-     "bytes": 46252,
-     "sha256": "6d7d559279ac64012be1af250356dad9e29d7e020c33d375767f9f45af864ca4",
+     "bytes": 46644,
+     "sha256": "8192a0fb3ec213268f602c38a924ccf09c5739bb1024df4335694c165962de14",
      "w": 540,
      "h": 1170
     }

@@ -3795,6 +3795,46 @@
      "solid": 0.55
     }
    }
+  },
+  {
+   "id": "balancing-act",
+   "name": "Balancing Act",
+   "about": "Fat rings, pills and balls in glossy black and white, stacked into things, each with one part in red.",
+   "tags": [
+    "black and white",
+    "red",
+    "glossy",
+    "lacquer",
+    "rings",
+    "stacked",
+    "toy",
+    "bold",
+    "modern",
+    "playful"
+   ],
+   "colors": [
+    "#17120F",
+    "#FBF6EA",
+    "#E8200F",
+    "#C9A24A"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   },
+   "night": {
+    "drawn": "night",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.95
+    }
+   }
   }
  ]
 }

@@ -1046,6 +1046,8 @@ A kingfisher sits on a thin branch over still, green water. By night the moon fi
 Drawn one stroke at a time.	Gezeichnet, Strich für Strich.
 Bright Metal	Blankes Metall
 Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.	Kleine Dinge aus dickem, poliertem Metall, in denen sich der Raum spiegelt. Hier und da ein Tropfen Limettengrün.
+Balancing Act	Balanceakt
+Fat rings, pills and balls in glossy black and white, stacked into things, each with one part in red.	Dicke Ringe, Pillen und Kugeln in glänzendem Schwarz und Weiß, zu Dingen gestapelt, jedes mit einem Teil in Rot.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -2098,6 +2100,8 @@ A kingfisher sits on a thin branch over still, green water. By night the moon fi
 Drawn one stroke at a time.	Dessiné trait après trait.
 Bright Metal	Métal brillant
 Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.	De petits objets en métal épais et poli où se reflète la pièce. Çà et là, une goutte de vert citron.
+Balancing Act	Numéro d'équilibre
+Fat rings, pills and balls in glossy black and white, stacked into things, each with one part in red.	Gros anneaux, pilules et boules en laque noire et blanche, empilés en objets, chacun avec une seule pièce rouge.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3158,6 +3162,8 @@ A kingfisher sits on a thin branch over still, green water. By night the moon fi
 Drawn one stroke at a time.	Dibujado trazo a trazo.
 Bright Metal	Metal brillante
 Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.	Pequeños objetos de metal grueso y pulido que reflejan la sala. Aquí y allá, una gota de verde lima.
+Balancing Act	En equilibrio
+Fat rings, pills and balls in glossy black and white, stacked into things, each with one part in red.	Aros gruesos, píldoras y bolas en negro y blanco brillantes, apilados en objetos, cada uno con una pieza roja.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4236,6 +4242,8 @@ A kingfisher sits on a thin branch over still, green water. By night the moon fi
 Drawn one stroke at a time.	一本ずつ、線を重ねて。
 Bright Metal	かがやく金属
 Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.	まわりの部屋を映す、厚くなめらかな金属の小さなものたち。ところどころにライムグリーンをひとしずく。
+Balancing Act	つみかさね
+Fat rings, pills and balls in glossy black and white, stacked into things, each with one part in red.	つややかな黒と白の太い輪や玉、丸い棒を積み重ねました。どれもひとつだけ赤いところがあります。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5314,3 +5322,5 @@ A kingfisher sits on a thin branch over still, green water. By night the moon fi
 Drawn one stroke at a time.	한 획씩, 정성껏 그렸어요.
 Bright Metal	빛나는 금속
 Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.	주변 방을 비추는 두툼하고 매끈한 금속으로 만든 작은 물건들. 군데군데 라임빛 한 방울.
+Balancing Act	균형 잡기
+Fat rings, pills and balls in glossy black and white, stacked into things, each with one part in red.	반짝이는 검정과 하양의 굵은 고리와 알약 모양, 공을 쌓아 만들었어요. 저마다 한 곳만 빨간색이에요.
