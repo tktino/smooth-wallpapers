@@ -3982,6 +3982,48 @@
      "solid": 0.05
     }
    }
+  },
+  {
+   "id": "alabaster",
+   "name": "Alabaster",
+   "about": "Small things carved of milky alabaster, lit from behind, with honey light in every hollow.",
+   "tags": [
+    "alabaster",
+    "stone",
+    "carved",
+    "milky",
+    "honey",
+    "cream",
+    "glow",
+    "lamp",
+    "warm",
+    "calm",
+    "elegant"
+   ],
+   "colors": [
+    "#FFF6E4",
+    "#EFD8AF",
+    "#EDB662",
+    "#C2761F",
+    "#6A380C"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-30",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 0.8,
+     "solid": 0.3
+    }
+   },
+   "night": {
+    "drawn": "night",
+    "halo": {
+     "width": 0.8,
+     "solid": 0.3
+    }
+   }
   }
  ]
 }
