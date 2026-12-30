@@ -115,7 +115,7 @@ def view(season, part):
             base[l] = leaf_colors(trees, p[l], n[l])
         if snow:
             base = np.where((~g)[:, None], snowy(base, n, p, 0.95), base)
-        return dict(base=base, emit=emit, thin=(l | r) * 0.40, lamp=np.where(np.isin(m, (BRICK, THATCH, CAP)), 0.15, 1.0))
+        return dict(base=base, emit=emit, thin=(l | r) * 0.40)
 
     lamps = [((0.9, 1.4, 0.6), "#FFB45A", 1.6 * on_)] if on_ else []
     scene = Scene(parts, surface, [((-60, -0.9, -60), (60, 0.95, 14)), ((-3.2, 0, -5.2), (3.4, 5.6, 0.3)), ((-13, 0, -11), (-5, 5.0, -5)), ((5.4, 0, -8), (11.5, 5.0, -3))], heaven(part), lamps=lamps, water=0.0, deep={"dawn": "#4A5E8C", "day": "#1E6A92", "dusk": "#4A3A72", "night": "#0A1838"}[part], ripple=0.5, airy=(REED,), **LIGHT[part])

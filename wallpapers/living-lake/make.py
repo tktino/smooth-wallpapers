@@ -114,7 +114,7 @@ def view(season, part):
         if snow:
             up = r | l | k | s | b | (m == WALL_)
             base = np.where(up[:, None], snowy(base, n, p, 0.95), base)
-        return dict(base=base, emit=emit, thin=l * 0.35, lamp=np.where(np.isin(m, (WALL_, ROOF)), 0.15, 1.0))
+        return dict(base=base, emit=emit, thin=l * 0.35)
 
     lamps = [((1.9, 1.4, -1.0), "#FFB45A", 1.7 * on_), ((0.4, 1.9, -1.2), "#FFB45A", 1.4 * on_)] if on_ else []
     scene = Scene(parts, surface, [((-15, -1.3, -11), (15, 5.9, 5.9))], heaven(part), lamps=lamps, water=0.0, deep={"dawn": "#4A5E8C", "day": "#1E6A92", "dusk": "#4A3A72", "night": "#0A1838"}[part], ripple=0.5 if snow else 1.0, airy=(PANE,), **LIGHT[part])

@@ -161,7 +161,7 @@ def view(season, part):
         if season == "autumn":
             f = s & (chance(np.floor(x * 7), np.floor(z * 5), 2.0) < 0.05 + 0.25 * np.exp(-((np.abs(x - 0.75) - 4.6) / 1.0) ** 2 - ((z - 1.0) / 1.2) ** 2))
             base = np.where(f[:, None], np.stack([rgb(q_) for q_ in LEAVES["autumn"]])[(chance(np.floor(x * 7), np.floor(z * 5)) * 3).astype(int) % 3], base)
-        return dict(base=base, emit=emit, thin=l * 0.35, gloss=gloss, lamp=np.where(np.isin(m, (PLASTER, TRIM, BRICK, ROOF)), 0.15, 1.0))
+        return dict(base=base, emit=emit, thin=l * 0.35, gloss=gloss)
 
     lamps = [((-2.75, 3.4, 1.9), "#FFC468", 2.1 * on_), ((-1.0, 1.4, 1.0), "#FFB45A", 1.5 * on_), ((1.2, 1.3, 0.8), "#FFB45A", 1.4 * on_)] if on_ else []
     scene = Scene(parts, surface, [((-12, -0.02, -5.5), (12, 0.2, 12.2)), ((-8.6, 0, -5.2), (9.4, 7.1, 1.9))], heaven(part), lamps=lamps, airy=(10,), **LIGHT[part])

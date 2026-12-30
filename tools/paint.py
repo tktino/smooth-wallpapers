@@ -109,7 +109,7 @@ class Scene:
     lamps: (place, color, reach). ground: the height of still water, or None."""
 
     def __init__(self, parts, surface, boxes, sky, sun=(-0.45, 0.42, 0.79), warm="#FFD39A", bright=1.1, cool="#7078C8", dim=0.6, lamps=(), water=None, deep="#0E2348", steps=110, ripple=1.0, airy=(), lift=None, pane=1.0):
-        self.lift, self.pane = lift, pane                        # a clear night: dark tones raised, hue kept; panes brighter, lamps off the walls
+        self.lift, self.pane = lift, pane                        # a clear night: dark tones raised, hue kept, panes brighter; what a lamp lights stays as it is
         self.parts, self.surface, self.boxes, self.sky, self.lamps, self.water, self.steps, self.ripple = parts, surface, boxes, sky, lamps, water, steps, ripple
         self.airy = airy                                         # materials that throw no shadow: flags, strings
         self.sun = V(*sun) / np.linalg.norm(sun)
@@ -186,17 +186,20 @@ class Scene:
         c = base * (self.warm * lam[:, None] + self.cool * fill[:, None])
         spec = np.clip((r * self.sun).sum(1), 0, 1)
         shine = np.zeros_like(c)
-        lamp = get("lamp", 1) if self.lift else np.ones(len(p), F)
+        unlit = c.sum(1)
         for at, color, reach in self.lamps:
             to = V(*at) - p
             far = np.linalg.norm(to, axis=1) + 1e-6
             to = to / far[:, None]
-            c = c + base * rgb(color) * (np.clip(0.25 + 0.75 * (m * to).sum(1), 0, 1) * occ * lamp * (self.pane if self.lift else 1) / (1 + (far / reach) ** 2) * 1.6)[:, None]
+            c = c + base * rgb(color) * (np.clip(0.25 + 0.75 * (m * to).sum(1), 0, 1) * occ / (1 + (far / reach) ** 2) * 1.6)[:, None]
             q = np.clip((r * to).sum(1), 0, 1)
-            shine += rgb(color) * ((q ** 60 * 5 + q ** 9 * 1.1) / (1 + (far / reach / 1.6) ** 2) * occ * lamp)[:, None]
+            shine += rgb(color) * ((q ** 60 * 5 + q ** 9 * 1.1) / (1 + (far / reach / 1.6) ** 2) * occ)[:, None]
         up = np.where((r[:, 1] > 0)[:, None], self.sky(np.abs(r)), rgb("#6A4A34") * 0.6)
         c = c * (1 - 0.6 * metal[:, None]) + base * up * (metal * occ)[:, None] + self.warm * (metal * spec ** 24 * 0.9 * shade + metal * spec ** 5 * 0.12 + gloss * spec ** 40 * 0.8)[:, None] + up * (gloss * 0.12 * occ)[:, None]
         c = c + shine * (base * metal[:, None] * 1.5 + (gloss * 0.35)[:, None])
+        if self.lift:                                            # less, the more of the light on a thing is a lamp's: all of it stays where half is
+            most, of = np.clip(c.max(1), 1e-4, None), np.clip(2 * (1 - unlit / np.clip((c + shine).sum(1), 1e-4, None)), 0, 1)
+            c = c * np.where(most < 1, most ** ((self.lift - 1) * (1 - of)), 1)[:, None]
         c = c * get("tint", 1)[:, None]
         if "emit" in s:
             glow = s["emit"]
@@ -236,9 +239,6 @@ class Scene:
 
         def see(o, d):
             c, a = self.look(o, d, px)
-            if self.lift:                                        # what is near; the hills of back() stay, so the house stands before them
-                most = np.clip(c.max(1, keepdims=True), 1e-4, None)
-                c = np.where(most < 1, c * most ** (self.lift - 1), c)
             if back:
                 i = np.where(a == 0)[0]
                 bc, ba = back(o[i], d[i])

@@ -31,6 +31,7 @@ One wallpaper:
 | `light`, `versions` | The light of `live` (`day` or `night`), and the same picture in the other one. See [LIVING.md](LIVING.md). |
 | `living` | A place with 16 pictures, for every season and part of the day. See [LIVING.md](LIVING.md). |
 | `peak` | Only scenes: where the top of the subject is, as a share of width and height, in `tall` and `wide` |
+| `subject` | Only live wallpapers, and only where a launcher would pick wrong: where the subject stands, so that the launcher can keep it clear of widgets. Six numbers: x and y of a point as a layer's `at`, then left, top, right and bottom from that point in units. |
 
 A file is `{"path", "bytes", "sha256"}`, and `w` and `h` for a picture.
 

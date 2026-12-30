@@ -17148,8 +17148,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-lake/scenes/spring-night.json",
-      "bytes": 190506,
-      "sha256": "81cb1eb099c8b7bf323ff952184cb8efceeb6944650b0d888628465f76704171"
+      "bytes": 190366,
+      "sha256": "71c7f2f3415748e4f887f882ed73c482f9f2038c9e432368ca61c44dcff57ca3"
      }
     },
     {
@@ -17184,8 +17184,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-lake/scenes/summer-night.json",
-      "bytes": 189487,
-      "sha256": "de2eafe00fc7ce2cf3d5a64b8acdf4cde7a70be1719af54b45ea1b4ebdf6e328"
+      "bytes": 189417,
+      "sha256": "8beaa5e24013d97d6b0147d100e2e020fa501438c9662880c5243d4d81208949"
      }
     },
     {
@@ -17220,8 +17220,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-lake/scenes/autumn-night.json",
-      "bytes": 190768,
-      "sha256": "08f69311c0ae296acbe9df1a5fc41a1ca90961bb7f935f098ecbb510ab555751"
+      "bytes": 190712,
+      "sha256": "e551fa7fa5047ad3ae16d34dbd1ddefb1af4bd1468ec0c6aeb66d361ec82c994"
      }
     },
     {
@@ -17256,8 +17256,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-lake/scenes/winter-night.json",
-      "bytes": 187214,
-      "sha256": "7c1be800e411f36d610b3730dcee96c79138a202564ce44dd4d59aec4bcff3de"
+      "bytes": 187298,
+      "sha256": "3f561eaf54db5f5111bdcee55f354835ba845beb2e4ea65a53d8c1e811ad7b19"
      }
     }
    ],
@@ -17647,8 +17647,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-oak/scenes/spring-night.json",
-      "bytes": 140352,
-      "sha256": "5a044947d7eebc88ac250a9aac8da939c5a3477bebf74373f81e977fd7998f84"
+      "bytes": 140562,
+      "sha256": "69365df77850fe119739442d0a1ccf313b1ba2cc333337776d5fe812b756fd2a"
      }
     },
     {
@@ -17683,8 +17683,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-oak/scenes/summer-night.json",
-      "bytes": 139306,
-      "sha256": "12e2314ae03d8d8ca59119dcb192978bd7d51d98a8751dd4b35d55b835b08827"
+      "bytes": 139362,
+      "sha256": "de98c851193e8570240b0165ec2ef828337ef9e81cd2b5ef57fd607d286df4a9"
      }
     },
     {
@@ -17719,8 +17719,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-oak/scenes/autumn-night.json",
-      "bytes": 140236,
-      "sha256": "a6cdcde13a1818a4f000efd1c0f23e7c4848fd79a30eda040b1a1609303f6c11"
+      "bytes": 140404,
+      "sha256": "16215f3e2f13dc72b1fada5b6929d37929bfde1360d211778931c8fb3d563326"
      }
     },
     {
@@ -17755,8 +17755,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-oak/scenes/winter-night.json",
-      "bytes": 138070,
-      "sha256": "c32af323d7fd71fb9f71fab6a2ef0a65fc9890716bc734c20a07b645a0d430c9"
+      "bytes": 138000,
+      "sha256": "09e35d82e616fe8846dd545a9fd98e13b358b0070533f399f6091eb95f2b028a"
      }
     }
    ],
@@ -18377,8 +18377,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-windmill/scenes/spring-night.json",
-      "bytes": 143618,
-      "sha256": "e98eb5b2479c909c13aea33f944a89b2cbc11e362e80e367b2542aac8279d079"
+      "bytes": 143716,
+      "sha256": "7668564edf667640bd9bbaeb23623ec5953b422138cdda630a431828633769c7"
      }
     },
     {
@@ -18413,8 +18413,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-windmill/scenes/summer-night.json",
-      "bytes": 142753,
-      "sha256": "d022b397926e5c6c9734d454739f6741dc3ca7f56dde932ce49692bae108cf23"
+      "bytes": 142935,
+      "sha256": "9b685df4130a05e5ffd7ba068c5702bb9dbb69dbb2dfd50e82c774f97dc1c078"
      }
     },
     {
@@ -18449,8 +18449,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-windmill/scenes/autumn-night.json",
-      "bytes": 144020,
-      "sha256": "59bdad62a43a330dfb1fbe5d3c06aabfa253d6e199bb893dced9559c669d86a1"
+      "bytes": 144230,
+      "sha256": "bb800dcf23e0d16fd742ca1360bf43553c62196b01d445cce1cf5f85933c5219"
      }
     },
     {
@@ -18485,8 +18485,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-windmill/scenes/winter-night.json",
-      "bytes": 139187,
-      "sha256": "449c50f59cdde9bb5575ad2558e09b68fbbaae6e10eaec5cb8bd8988ddc4a406"
+      "bytes": 139201,
+      "sha256": "908737ad32b39c4bb85f26b89fbc47db9ad6f34ea54d20feabeb1a1b8478b838"
      }
     }
    ],
@@ -18630,6 +18630,14 @@
     "lake"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.735,
+    -125,
+    -245,
+    118,
+    -54
+   ],
    "colors": [
     "#0A153D",
     "#29446E",
@@ -19211,8 +19219,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-lighthouse/scenes/spring-night.json",
-      "bytes": 175060,
-      "sha256": "692b31a08efe1804c467919867779d71d1974bfb96234e1184ef6e0748b08f40"
+      "bytes": 175004,
+      "sha256": "2290b8b0449c0fb9d58cb1377fe16cc2ad1d08aca42e25b15b045b21c78a9e44"
      }
     },
     {
@@ -19247,8 +19255,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-lighthouse/scenes/summer-night.json",
-      "bytes": 175130,
-      "sha256": "c0857d672c2689d47d7f1478529cd20ce891595ff200dae7dcdbfca52dc6bd5d"
+      "bytes": 175074,
+      "sha256": "6ab4687e419f7833f551687d74d6c78229d72f55593582060e60fce70f6c135e"
      }
     },
     {
@@ -19283,8 +19291,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-lighthouse/scenes/autumn-night.json",
-      "bytes": 175088,
-      "sha256": "f52f1bb4dd5448d02b559c7731f8ec666bf7ddb38640f8c068df11434b734bec"
+      "bytes": 175004,
+      "sha256": "68b4a8c9beefee59cffabd2580399fa8beedf980f8945c5edae32c2be14b7de0"
      }
     },
     {
@@ -19319,8 +19327,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-lighthouse/scenes/winter-night.json",
-      "bytes": 175116,
-      "sha256": "7ad04ba0f28a819080876dfd0070b7fa047f973e5e56e3f3b2104d2d81cb5daa"
+      "bytes": 175074,
+      "sha256": "a00ecc625592619d000b794e26e946635c8c1b7017a873b06957e579f5b0740a"
      }
     }
    ],
@@ -19464,6 +19472,14 @@
     "sunset"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.745,
+    -101,
+    -310,
+    96,
+    -100
+   ],
    "colors": [
     "#41408B",
     "#9B728F",
@@ -19566,6 +19582,14 @@
     "calm"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.84,
+    -111,
+    -281,
+    141,
+    -164
+   ],
    "colors": [
     "#141B51",
     "#272D7A",
@@ -20044,8 +20068,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-cafe/scenes/spring-night.json",
-      "bytes": 146094,
-      "sha256": "a08d5e1f7ed83392f5c63deb8c3d44f26d70b2bc895caa401eae15fcd8ad6ca3"
+      "bytes": 146164,
+      "sha256": "bb471823b7ed389e347545713d00f7a8a2010c0ede314ca3d0889a1652a19f5c"
      }
     },
     {
@@ -20080,8 +20104,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-cafe/scenes/summer-night.json",
-      "bytes": 144851,
-      "sha256": "4de7f9135641f6dc88db4e754bf78ab66ccd82d24c858efeef3a8b8c6e845bd8"
+      "bytes": 144935,
+      "sha256": "bd01c679159816507be30bd060c21e37da1d1b16e8f82ab107d2df794f2c55a2"
      }
     },
     {
@@ -20116,8 +20140,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-cafe/scenes/autumn-night.json",
-      "bytes": 146286,
-      "sha256": "a48d67ad2000721a134958d37a71930338a9bc5c7979bc90001ff2bbb1f70659"
+      "bytes": 146398,
+      "sha256": "d91e7e366c7401a8eba93a276136a77efebaf17df947f8e28878c2a387583af1"
      }
     },
     {
@@ -20152,8 +20176,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-cafe/scenes/winter-night.json",
-      "bytes": 141766,
-      "sha256": "95d1348896d87ed12c909b10d1f2c637d942091157b041a612f91c54fe618193"
+      "bytes": 141696,
+      "sha256": "0d6824815e8d424aff0dcc8d1f28bb6940c5820e857fd622981e984244968e7a"
      }
     }
    ],
@@ -20296,6 +20320,14 @@
     "dusk"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.75,
+    -128,
+    -291,
+    113,
+    -71
+   ],
    "colors": [
     "#2C2F68",
     "#6A518C",
@@ -20673,7 +20705,7 @@
      "scene": {
       "path": "wallpapers/living-garden/scenes/spring-night.json",
       "bytes": 163060,
-      "sha256": "ddc39f6baacfc26db255b1dcf5586c6888319fdcb34e5001c6c40354c8a56d49"
+      "sha256": "a4e0b26b56062e22c4e29bfe89dbc281afd256e2fdc0426f335138d9f23d73da"
      }
     },
     {
@@ -20708,8 +20740,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-garden/scenes/summer-night.json",
-      "bytes": 161957,
-      "sha256": "8b46135be0c8b73a6da60eb7c2006ca732e4304e93579e9a426ccfdea981676e"
+      "bytes": 162069,
+      "sha256": "0dde8a91aa6172d9d1c74cca2f60ebc677c16cedfdf1ad21ea1ed451d44da5b8"
      }
     },
     {
@@ -20744,8 +20776,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-garden/scenes/autumn-night.json",
-      "bytes": 162874,
-      "sha256": "e08103b4ae4053597e7326e44b1ea86ce88040e8302bf1e114093ae7bf7f45f1"
+      "bytes": 162790,
+      "sha256": "c3ae6ca8c76a9fd42c51774b4b6034fb10fbc1726e9df7a20f50e81e44fb5630"
      }
     },
     {
@@ -20780,8 +20812,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-garden/scenes/winter-night.json",
-      "bytes": 148638,
-      "sha256": "a317ea9067c0321c6f59b8aa6b333cbda11124e5c60004172d36865419443462"
+      "bytes": 148596,
+      "sha256": "f508ccffe79a21527f54b16f0d7211c2b9ab4f91bab6c9c97c2aa449fad5d497"
      }
     }
    ],
@@ -21026,6 +21058,14 @@
     "crystals"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.77,
+    -91,
+    -282,
+    85,
+    -105
+   ],
    "colors": [
     "#0F0D26",
     "#443764",
@@ -21102,6 +21142,14 @@
     "garden"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.79,
+    -145,
+    -200,
+    146,
+    67
+   ],
    "colors": [
     "#A96867",
     "#372522",
@@ -21204,6 +21252,14 @@
     "calm"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.8,
+    -161,
+    -342,
+    163,
+    0
+   ],
    "colors": [
     "#181F56",
     "#262977",
@@ -22709,6 +22765,14 @@
     "cute"
    ],
    "needs": 1,
+   "subject": [
+    0.42,
+    0.78,
+    -73,
+    -257,
+    168,
+    -13
+   ],
    "colors": [
     "#272E6B",
     "#3E419B",
@@ -22913,6 +22977,14 @@
     "adventure"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.74,
+    -136,
+    -250,
+    121,
+    -8
+   ],
    "colors": [
     "#363B83",
     "#7F78A1",
@@ -23117,6 +23189,14 @@
     "mountains"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.8,
+    -118,
+    -334,
+    75,
+    -164
+   ],
    "colors": [
     "#D2AAAE",
     "#EBD1D2",
@@ -23696,6 +23776,14 @@
     "dance"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.64,
+    -83,
+    -98,
+    85,
+    53
+   ],
    "colors": [
     "#0D091B",
     "#31293F",
@@ -23771,6 +23859,14 @@
     "lighthouse"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.7,
+    -75,
+    -66,
+    77,
+    49
+   ],
    "colors": [
     "#0F152F",
     "#8F9A94",
@@ -24375,6 +24471,14 @@
     "spring"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.93,
+    -62,
+    -493,
+    151,
+    -277
+   ],
    "colors": [
     "#7098D6",
     "#C6BABE",
@@ -25378,6 +25482,14 @@
     "makkah"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.68,
+    -98,
+    -175,
+    128,
+    45
+   ],
    "colors": [
     "#B9B2AC",
     "#151830",
@@ -26450,6 +26562,14 @@
     "mask"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.7,
+    -103,
+    -262,
+    105,
+    51
+   ],
    "colors": [
     "#682D7A",
     "#311850",
@@ -26860,6 +26980,14 @@
     "night"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.6,
+    -153,
+    -196,
+    153,
+    17
+   ],
    "colors": [
     "#212558",
     "#4D4775",
@@ -27063,6 +27191,14 @@
     "flowers"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.73,
+    -98,
+    -258,
+    98,
+    -16
+   ],
    "colors": [
     "#591334",
     "#CC9049",
@@ -27268,6 +27404,14 @@
     "janmashtami"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.735,
+    -131,
+    -254,
+    148,
+    -104
+   ],
    "colors": [
     "#24306D",
     "#573227",
@@ -27449,6 +27593,14 @@
     "spring"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.79,
+    -170,
+    -367,
+    170,
+    -158
+   ],
    "colors": [
     "#67ACDC",
     "#C08F76",
@@ -27858,6 +28010,14 @@
     "vijayadashami"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.78,
+    -118,
+    -313,
+    141,
+    -7
+   ],
    "colors": [
     "#2E2756",
     "#795436",
@@ -27959,6 +28119,14 @@
     "river"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.75,
+    -115,
+    -248,
+    118,
+    75
+   ],
    "colors": [
     "#5D478C",
     "#B0757B",
@@ -28475,6 +28643,14 @@
     "night"
    ],
    "needs": 1,
+   "subject": [
+    0.55,
+    0.8,
+    -110,
+    -387,
+    64,
+    -214
+   ],
    "colors": [
     "#1F215B",
     "#7A3826",
@@ -28680,6 +28856,14 @@
     "moon"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.7,
+    -145,
+    -156,
+    146,
+    101
+   ],
    "colors": [
     "#232556",
     "#192134",
@@ -29809,6 +29993,14 @@
     "midsummer"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.75,
+    -145,
+    -248,
+    163,
+    -58
+   ],
    "colors": [
     "#5A93D6",
     "#9A9A64",
@@ -30114,6 +30306,14 @@
     "sports"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.78,
+    -86,
+    -197,
+    113,
+    60
+   ],
    "colors": [
     "#192153",
     "#A28E77",
@@ -30214,6 +30414,14 @@
     "sports"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.84,
+    -91,
+    -401,
+    108,
+    -217
+   ],
    "colors": [
     "#4C3875",
     "#A64655",
@@ -30314,6 +30522,14 @@
     "sports"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.78,
+    -170,
+    -187,
+    170,
+    -20
+   ],
    "colors": [
     "#B26A43",
     "#569BD9",
@@ -30414,6 +30630,14 @@
     "sports"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.7,
+    -145,
+    -116,
+    146,
+    134
+   ],
    "colors": [
     "#2B5235",
     "#385D2A",
@@ -30715,6 +30939,14 @@
     "winter"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.78,
+    -103,
+    -158,
+    105,
+    -20
+   ],
    "colors": [
     "#1C234C",
     "#ABB3D2",
@@ -31117,6 +31349,14 @@
     "sports"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.8,
+    -170,
+    -175,
+    170,
+    50
+   ],
    "colors": [
     "#C18A87",
     "#8D5F68",
@@ -32122,6 +32362,14 @@
     "winter"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.8,
+    -136,
+    -117,
+    146,
+    16
+   ],
    "colors": [
     "#8B8D88",
     "#C6D0DA",
@@ -32323,6 +32571,14 @@
     "japan"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.76,
+    -170,
+    -133,
+    170,
+    -3
+   ],
    "colors": [
     "#733821",
     "#955636",
@@ -32726,6 +32982,14 @@
     "sea"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.8,
+    -145,
+    -250,
+    155,
+    0
+   ],
    "colors": [
     "#145E9D",
     "#2684BC",
@@ -35152,6 +35416,14 @@
     "night"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.8,
+    -111,
+    -350,
+    108,
+    -59
+   ],
    "colors": [
     "#191A45",
     "#573A40",
@@ -35554,6 +35826,14 @@
     "morning"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.85,
+    -111,
+    -409,
+    68,
+    -159
+   ],
    "colors": [
     "#BAB9DF",
     "#85777F",
@@ -35960,6 +36240,14 @@
     "rain"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.66,
+    -53,
+    -185,
+    91,
+    38
+   ],
    "colors": [
     "#181331",
     "#3A2D45",
@@ -36373,6 +36661,14 @@
     "lights"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.75,
+    -98,
+    -150,
+    91,
+    67
+   ],
    "colors": [
     "#3D1B4E",
     "#82355E",
@@ -36477,6 +36773,14 @@
     "holidays"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.79,
+    -111,
+    -325,
+    130,
+    58
+   ],
    "colors": [
     "#1F2B4B",
     "#996343",
@@ -37297,6 +37601,14 @@
     "frog"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.62,
+    -153,
+    -81,
+    155,
+    202
+   ],
    "colors": [
     "#B3B9D8",
     "#CAC0E2",
@@ -38817,6 +39129,14 @@
     "day"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.66,
+    -178,
+    -82,
+    178,
+    118
+   ],
    "colors": [
     "#A7C2D1",
     "#A18C67",
@@ -39122,6 +39442,14 @@
     "minimal"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.77,
+    -170,
+    -267,
+    170,
+    68
+   ],
    "colors": [
     "#549ADA",
     "#6F633F",
@@ -39526,6 +39854,14 @@
     "nature"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.8,
+    -170,
+    -264,
+    146,
+    50
+   ],
    "colors": [
     "#539ADA",
     "#486434",
@@ -40335,6 +40671,14 @@
     "pattern"
    ],
    "needs": 1,
+   "subject": [
+    0.5,
+    0.305,
+    -158,
+    76,
+    171,
+    326
+   ],
    "colors": [
     "#DFCDB8",
     "#C19773",

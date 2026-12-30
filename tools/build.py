@@ -297,6 +297,10 @@ def describe(d, o):
         need(o.get(k), f"{w}: {k} is missing")
     x = {k: o[k] for k in ("id", "name", "kind", "category", "about", "by", "license", "added", "tags") if k in o}
     x["needs"] = o.get("needs", 1)
+    if "subject" in o:   # where the subject stands, when a launcher cannot tell by itself: the point of a layer's "at", then left, top, right, bottom from it in units
+        q = o["subject"]
+        need(o["kind"] == "live" and len(q) == 6 and all(isinstance(v, (int, float)) for v in q) and 0 <= q[0] <= 1 and 0 <= q[1] <= 1 and q[2] < q[4] and q[3] < q[5], f"{w}: subject is at x, at y, left, top, right, bottom")
+        x["subject"] = q
     if "builtin" in o:
         x["builtin"] = o["builtin"]
     x["colors"] = colors(d / "preview/thumb.webp") if (d / "preview/thumb.webp").exists() else []
