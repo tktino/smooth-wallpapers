@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T14:49:51Z",
+ "at": "2026-12-30T17:49:46Z",
  "releases": [
   {
    "name": "1.52",
@@ -758,7 +758,7 @@
     },
     {
      "t": "Tests on a phone, an unfolded and a cover screen",
-     "s": "next"
+     "s": "done"
     }
    ]
   },
