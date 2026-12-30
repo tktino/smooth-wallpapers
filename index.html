@@ -39,7 +39,7 @@ ul,ol{list-style:none;margin:14px 0 0;padding:0}
 <body>
 <main>
 <h1>Prism workshop</h1>
-<p class="lead" id="lead">Asking the machines what they are doing.</p>
+<p class="lead" id="lead">Reading the latest reports.</p>
 <div class="all" id="all"></div>
 <h2>Roadmap</h2>
 <div class="all" id="map"></div>
@@ -47,25 +47,43 @@ ul,ol{list-style:none;margin:14px 0 0;padding:0}
 <ol class="news" id="news"></ol>
 </main>
 <script>
-const repo='tktino/smooth-wallpapers',order=['lead','app','amd','nvidia','signs','themes','chrome'],min=6e4;
+const repo='tktino/smooth-wallpapers',min=6e4;
+// The roles that work now: name, what it does, and older report branches it takes over.
+const roles={lead:['Lead','Leads the work on Prism','lead'],app:['App and releases','Builds and releases Prism','app'],
+  tests:['Screen tests and film','Tests on the screen shapes, captures and 3D','nvidia'],releases:['Release watch','Looks whether finished work went out'],
+  themes:['Themes','New themes and icons','themes'],library:['Library','Icon sets, themes and wallpapers'],photo:['Photo home','A home from your own photo'],
+  store:['Store pages','Store pages and forms','chrome'],video:['Store video','The video for the store'],files:['Prism Files','The small file app'],
+  dev:['Dev site','Keeps this page current']};
+const branches=['crew',...Object.values(roles).map(r=>r[2]).filter(Boolean)];
 const el=(n,c,...k)=>{const e=document.createElement(n);if(c)e.className=c;e.append(...k.filter(x=>x!=null&&x!==''));return e};
 const since=t=>Date.now()-new Date(t);
 const span=t=>{const m=Math.floor(since(t)/min);return m<1?'under a minute':m<60?m+' min':m<1440?Math.floor(m/60)+' h':Math.floor(m/1440)+' d'};
 const ago=t=>since(t)<min?'just now':span(t)+' ago';
-let heads={},who={},names={app:'App worker',amd:'AMD worker',nvidia:'Nvidia worker',signs:'Icon artist',themes:'Themes worker',chrome:'Website and store worker'},road=null,read=0,slow=false;
+const newest=(...t)=>t.filter(Boolean).sort((a,b)=>new Date(b)-new Date(a))[0];
+let heads={},who={},names={app:roles.app[0],nvidia:roles.tests[0],themes:roles.themes[0],chrome:roles.store[0],lead:roles.lead[0]},road=null,read=0,slow=false;
+// One card for each role, from what Dev site checked (branch live-crew) and what the role posted itself.
+function role(id){
+  const [name,job,own]=roles[id],o=who[own]||{},c=who.crew?.roles?.[id]||{},seenLog=new Set();
+  const log=[...(c.log||[]),...(o.log||[])].sort((a,b)=>new Date(b.at)-new Date(a.at)).filter(e=>!seenLog.has(e.what)&&seenLog.add(e.what));
+  const beating=!!o.beat&&since(o.beat)<10*min,busy=beating&&!!o.active&&since(o.active)<5*min;
+  const state=c.state&&new Date(c.at||0)>=new Date(o.at||0)?c.state:o.state;
+  return {name,job,log,state,busy,beating,seen:newest(log[0]?.at,c.seen),count:o.count,of:o.of,changes:o.changes,picture:o.picture,pictureSays:o.pictureSays,base:o.base}}
 function mood(o){
-  const seen=Math.max(...[o.beat,o.active,o.at].filter(Boolean).map(t=>+new Date(t))),busy=o.active&&since(o.active)<5*min;
-  if(o.beat&&since(o.beat)>10*min)return['','No contact for '+span(seen)];
-  if(o.state==='waiting'&&!busy)return['wait','Waiting'];
-  if(o.state==='done'&&!busy)return['','Finished'];
-  if(busy)return['on','Working now'];
-  return['','Quiet for '+span(o.active||o.at)]}
+  if(!o.seen)return['','No report yet'];
+  const age=since(o.seen);
+  if(o.busy&&age<120*min)return['on','Working now'];
+  if(o.state==='done')return['','Finished'];
+  if(o.state==='waiting'&&age<180*min)return['wait','Waiting'];
+  if(o.state!=='waiting'&&age<45*min)return['on','Working'];
+  return['','Resting']}
 function card(o){
-  const [c,s]=mood(o),a=el('section','one',el('div','head',el('h3','',o.name),el('span','is '+c,s)),o.job&&el('p','job',o.job));
-  if(o.log[0])a.append(el('p','step',o.log[0].what),el('p','small',ago(o.log[0].at)));
-  if(o.changes!=null)a.append(el('p','small',o.changes+(o.changes===1?' change':' changes')+' to the app in the last hour'));
-  if(o.of){const i=el('i');i.style.width=Math.min(100,100*(o.count||0)/o.of)+'%';a.append(el('div','bar',i),el('p','small',(o.count||0)+' of '+o.of+' done'))}
-  if(o.picture){const i=el('img');i.src=o.base+o.picture;i.alt=o.pictureSays||'Newest picture';i.loading='lazy';a.append(i,el('p','small',o.pictureSays))}
+  const [c,s]=mood(o),a=el('section','one',el('div','head',el('h3','',o.name),el('span','is '+c,s)),el('p','job',o.job));
+  a.append(el('p','small',o.seen?'Last report '+ago(o.seen):'Nothing reported yet'));
+  if(o.log[0])a.append(el('p','step',o.log[0].what),el('p','small','Written '+ago(o.log[0].at)));
+  // Counts only mean something while the heartbeat that makes them is alive.
+  if(o.beating&&o.changes!=null)a.append(el('p','small',o.changes+(o.changes===1?' change':' changes')+' to the app in the last hour'));
+  if(o.beating&&o.of&&o.count<o.of){const i=el('i');i.style.width=Math.min(100,100*(o.count||0)/o.of)+'%';a.append(el('div','bar',i),el('p','small',(o.count||0)+' of '+o.of+' done'))}
+  if(o.picture){const i=el('img');i.src=o.base+o.picture;i.alt=o.pictureSays||'A picture from an earlier report';i.loading='lazy';a.append(i,el('p','small',o.pictureSays))}
   return a}
 function plan(r){
   const say={now:['now','In work'],next:['','Next'],later:['','Later'],done:['on','Out']}[r.state],l=el('ul','todo');
@@ -74,27 +92,28 @@ function plan(r){
   return el('section','one',el('div','head',el('h3','',r.name),el('span','is '+say[0],say[1])),el('p','job',r.title),l,d?el('p','small',d+' of '+r.items.length+' done'):null)}
 let drawn='';
 function draw(){
-  const l=order.map(w=>who[w]).filter(Boolean),key=JSON.stringify([l.map(o=>[o,mood(o)]),Math.floor(Date.now()/min)]);
+  const rank=o=>({on:0,wait:1}[mood(o)[0]]??2);
+  const l=read?Object.keys(roles).map(role).sort((a,b)=>rank(a)-rank(b)):[],key=JSON.stringify([l.map(o=>[o,mood(o)]),Math.floor(Date.now()/min)]);
   if(key!==drawn){drawn=key;
     all.replaceChildren(...l.map(card));
-    const n=l.flatMap(o=>o.log.map(e=>({...e,by:o.name}))).sort((a,b)=>b.at.localeCompare(a.at)).slice(0,25);
+    const n=l.flatMap(o=>o.log.map(e=>({...e,by:o.name}))).sort((a,b)=>new Date(b.at)-new Date(a.at)).slice(0,25);
     news.replaceChildren(...n.map(e=>{const t=el('time','',ago(e.at));t.dateTime=e.at;return el('li','',t,el('b','',e.by),el('span','',e.what))}));
     if(road)map.replaceChildren(...road.releases.map(plan),el('section','one',el('div','head',el('h3','','Already out')),el('ul','todo',...road.out.map(o=>el('li','done',el('i'),el('span','',o.name+': '+o.t))))))}
-  const n=l.filter(o=>mood(o)[0]==='on').length,s=Math.round((Date.now()-read)/1e3);
+  const n=l.filter(o=>mood(o)[0]==='on').length,s=Math.round((Date.now()-read)/1e3),k=who.crew?.checked;
   lead.textContent=!read?'The news cannot be read right now. This page tries again by itself.':
-    (n===0?'Nobody is working right now.':n===1?'One is working right now.':n+' are working right now.')+' Checked '+(s<5?'just now':s<90?s+' seconds ago':Math.round(s/60)+' minutes ago')+'.'+(slow?' News is up to five minutes late at the moment.':'')}
+    (n===0?'Nobody is working right now.':n===1?'One role is working.':n+' roles are working.')+(k?' Reports last checked '+ago(k)+'.':'')+' Page read '+(s<5?'just now':s<90?s+' seconds ago':Math.round(s/60)+' minutes ago')+'.'+(slow?' News is up to five minutes late at the moment.':'')}
 const all=document.getElementById('all'),map=document.getElementById('map'),news=document.getElementById('news'),lead=document.getElementById('lead');
-async function one(w,at){const b=`https://raw.githubusercontent.com/${repo}/${at}/`,r=await fetch(b+'now.json');if(!r.ok)throw 0;const o=await r.json();o.base=b;who[w]=o;names[w]=o.name}
+async function one(w,at){const b=`https://raw.githubusercontent.com/${repo}/${at}/`,r=await fetch(b+'now.json');if(!r.ok)throw 0;const o=await r.json();o.base=b;who[w]=o}
 async function look(){
   if(document.hidden)return;
   try{const r=await fetch('roadmap.json?'+Math.floor(Date.now()/min));if(r.ok){road=await r.json();drawn=''}}catch{}
   try{
     const r=await fetch(`https://api.github.com/repos/${repo}/git/matching-refs/heads/live-`,{cache:'no-cache'});
     if(!r.ok)throw 0;
-    for(const x of await r.json()){const w=x.ref.split('live-')[1],s=x.object.sha;if(heads[w]!==s){await one(w,s);heads[w]=s}}
+    for(const x of await r.json()){const w=x.ref.split('live-')[1],s=x.object.sha;if(heads[w]!==s){if(branches.includes(w))await one(w,s);heads[w]=s}}
     slow=false;read=Date.now();
   }catch{ // GitHub answers 60 questions an hour for each home. Then the slower way.
-    const ok=await Promise.allSettled(order.map(w=>one(w,'live-'+w)));if(ok.some(x=>x.status==='fulfilled')){slow=true;heads={};read=Date.now()}}
+    const ok=await Promise.allSettled(branches.map(w=>one(w,'live-'+w)));if(ok.some(x=>x.status==='fulfilled')){slow=true;heads={};read=Date.now()}}
   draw()}
 look();setInterval(look,65e3);setInterval(draw,1e3);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-read>4e4)look()});
