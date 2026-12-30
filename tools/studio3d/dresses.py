@@ -98,7 +98,7 @@ dress("mint-terrazzo", "Mint Terrazzo", "Chips of everything, polished flat.", "
       ("#EFFAF3", "#12382E", "#FFB08A", "#F2FFF8", [lac("1A5C4C"), ter("1C4A3E", "2A6A58", "3A5A4E", "163C32"), lac("8A3E1C")], None, None))
 
 # The icon set that a theme brings along
-ICONS = {"cobalt-room": "drawn-color", "quiet-arches": "drawn-gold", "lilac-squiggle": "drawn", "olive-linen": "enamel", "rose-marble": "enamel", "emerald-lounge": "drawn-gold",
+ICONS = {"cobalt-room": "drawn-color", "quiet-arches": "drawn-gold", "lilac-squiggle": "drawn", "olive-linen": "enamel", "rose-marble": "enamel", "emerald-lounge": "velvet-and-brass",
          "stripe-pop": "little-town", "pool-house": "pink-plaster", "onyx-glow": "drawn-night",
          "butter-check": "balancing-act", "sorbet-cutouts": "toy-shelf", "shell-room": "pastel-shelf", "liquid-chrome": "bright-metal",
          "plum-theater": "glass-shelf",

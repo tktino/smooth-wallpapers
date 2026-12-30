@@ -369,7 +369,7 @@ The whole format is in [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Icon sets
 
-One hundred and eight sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
+One hundred and nine sets, 61 icons in each. Every app is a thing of its own, not a sign on a plate. They are on their way into the launcher.
 
 **Drawn**, in two looks: loose and in gold.
 
@@ -798,6 +798,10 @@ One hundred and eight sets, 61 icons in each. Every app is a thing of its own, n
 **Pink Plaster**: small walls, arches and steps in low sun, each with a long shadow. Now and then still water or a yellow ball.
 
 <img src="docs/icons/pink-plaster.webp" width="760" alt="61 things built of pink plaster, with arches, steps and long shadows, some with still water or a yellow ball">
+
+**Velvet and Brass**: small cushions of deep green velvet in slim brass frames, some held down by a brass button.
+
+<img src="docs/icons/velvet-and-brass.webp" width="760" alt="61 small cushions of deep green velvet in slim brass frames, some held down by a brass button">
 
 All of them are drawn here. No logo of a brand is in them: an app that has no drawing keeps its own icon. How they are made and checked is in [docs/ICONS.md](docs/ICONS.md).
 

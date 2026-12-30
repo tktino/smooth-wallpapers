@@ -3878,6 +3878,48 @@
      "solid": 0.95
     }
    }
+  },
+  {
+   "id": "velvet-and-brass",
+   "name": "Velvet and Brass",
+   "about": "Small cushions of deep green velvet in slim brass frames, some held down by a brass button.",
+   "tags": [
+    "velvet",
+    "brass",
+    "green",
+    "emerald",
+    "gold",
+    "cushion",
+    "upholstery",
+    "lounge",
+    "evening",
+    "elegant",
+    "rich"
+   ],
+   "colors": [
+    "#062E29",
+    "#0F6656",
+    "#1F957A",
+    "#D3A047",
+    "#F6E7C6"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "day": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.05
+    }
+   },
+   "night": {
+    "drawn": "all",
+    "halo": {
+     "width": 1.2,
+     "solid": 0.05
+    }
+   }
   }
  ]
 }

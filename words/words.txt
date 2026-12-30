@@ -1056,6 +1056,8 @@ Small walls, arches and steps in low sun, each with a long shadow. Now and then 
 Still Turning	Es dreht sich noch
 The party is over, the pinwheel is not. The sun lays its colors on the wall, and by night a street lamp does.	Das Fest ist vorbei, das Windrad dreht sich noch. Die Sonne malt seine Farben an die Wand, nachts eine Laterne.
 The party goes on, quietly.	Das Fest geht weiter, ganz leise.
+Velvet and Brass	Samt und Messing
+Small cushions of deep green velvet in slim brass frames, some held down by a brass button.	Kleine Polster aus tiefgrünem Samt in schmalen Messingrahmen, manche von einem Messingknopf gehalten.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -2118,6 +2120,8 @@ Small walls, arches and steps in low sun, each with a long shadow. Now and then 
 Still Turning	Il tourne encore
 The party is over, the pinwheel is not. The sun lays its colors on the wall, and by night a street lamp does.	La fête est finie, le moulin à vent tourne encore. Le soleil pose ses couleurs sur le mur, la nuit un réverbère.
 The party goes on, quietly.	La fête continue, tout doucement.
+Velvet and Brass	Velours et laiton
+Small cushions of deep green velvet in slim brass frames, some held down by a brass button.	Petits coussins de velours vert profond, cerclés de laiton, parfois retenus par un bouton de laiton.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3188,6 +3192,8 @@ Small walls, arches and steps in low sun, each with a long shadow. Now and then 
 Still Turning	Sigue girando
 The party is over, the pinwheel is not. The sun lays its colors on the wall, and by night a street lamp does.	La fiesta terminó, el molinillo sigue girando. El sol pinta sus colores en la pared, y de noche una farola.
 The party goes on, quietly.	La fiesta sigue, en voz baja.
+Velvet and Brass	Terciopelo y latón
+Small cushions of deep green velvet in slim brass frames, some held down by a brass button.	Pequeños cojines de terciopelo verde oscuro con marcos finos de latón, algunos sujetos por un botón.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4276,6 +4282,8 @@ Small walls, arches and steps in low sun, each with a long shadow. Now and then 
 Still Turning	まだ回ってる
 The party is over, the pinwheel is not. The sun lays its colors on the wall, and by night a street lamp does.	パーティーは終わっても、かざぐるまはまだ回っています。昼は太陽が、夜は街灯が、その色を壁に映します。
 The party goes on, quietly.	パーティーは、静かにつづく。
+Velvet and Brass	ベルベットと真鍮
+Small cushions of deep green velvet in slim brass frames, some held down by a brass button.	深い緑のベルベットの小さなクッションを、細い真鍮の枠に。ところどころに真鍮のボタン。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5364,3 +5372,5 @@ Small walls, arches and steps in low sun, each with a long shadow. Now and then 
 Still Turning	아직 돌고 있어요
 The party is over, the pinwheel is not. The sun lays its colors on the wall, and by night a street lamp does.	파티는 끝났지만 바람개비는 아직 돌아요. 낮에는 햇빛이, 밤에는 가로등이 그 빛깔을 벽에 비춰요.
 The party goes on, quietly.	파티는 조용히 계속돼요.
+Velvet and Brass	벨벳과 황동
+Small cushions of deep green velvet in slim brass frames, some held down by a brass button.	가는 황동 테를 두른 짙은 초록 벨벳의 작은 쿠션들. 군데군데 황동 단추가 달려 있어요.

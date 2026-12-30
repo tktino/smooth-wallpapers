@@ -877,7 +877,7 @@
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
    "wallpaper": "emerald-lounge",
-   "icons": "drawn-gold",
+   "icons": "velvet-and-brass",
    "shape": "Circle",
    "font": "Lora",
    "corner": 28,
@@ -885,15 +885,15 @@
    "preview": {
     "day": {
      "path": "themes/emerald-lounge/preview/day.webp",
-     "bytes": 48458,
-     "sha256": "eb367f362ffe8484a6e234733cba604f1b557342b52562aa494bead9d788654c",
+     "bytes": 51606,
+     "sha256": "4f64902551a191eb55d307d1523ad05b3ec85b9ffe46581aac91e4a6d5496027",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/emerald-lounge/preview/night.webp",
-     "bytes": 44994,
-     "sha256": "b949c16ba13debddf8afa0c7979f04157e8ccd03df971a9dea30fae53adcaae1",
+     "bytes": 49006,
+     "sha256": "326713cfbec08cbec0db56713d08696b7a15b8b1a4a36bc57c5b5353ac942a73",
      "w": 540,
      "h": 1170
     }
