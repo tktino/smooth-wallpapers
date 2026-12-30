@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T13:09:49Z",
+ "at": "2026-12-30T13:11:00Z",
  "releases": [
   {
    "name": "1.52",
@@ -772,7 +772,7 @@
   {
    "name": "Files 0.7.6",
    "title": "Prism Files",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Search with a real keyboard",
@@ -780,7 +780,7 @@
     },
     {
      "t": "Light web pages and previews of deleted pictures",
-     "s": "now"
+     "s": "done"
     }
    ]
   },
