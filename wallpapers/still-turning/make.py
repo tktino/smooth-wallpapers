@@ -15,7 +15,7 @@ def spot(p): p=np.asarray(p,float); d=EYE[2]-p[2]; return 541+F*(p[0]-EYE[0])/d,
 # ---- things: each has its box of round, a way to be met, a color
 PINK,ORANGE,VIOLET,GREEN="#E8357F","#F47A24","#7A4BD0","#22985A"; PAPER=(PINK,ORANGE,VIOLET,GREEN)
 T=[]
-HUB=(-.62,1.125,.50); LEDGE=.45; BOT=(-.375,.40); TALL=.415; WATER=.150
+HUB=(-.62,1.125,.462); LEDGE=.45; BOT=(-.375,.452); TALL=.415; WATER=.150
 def wheel(hub,R,turn,n=6,m=9):
     """Six sails of paper. Each is a triangle whose free corner is bent round to the middle: a curved patch of the second degree."""
     f=unit(A3(-.30,.05,1.)); X=unit(np.cross(A3(0,1,0),f)); Y=np.cross(f,X); at=lambda a,q,z: hub+q*(math.cos(a)*X+math.sin(a)*Y)+z*f; w=2*math.pi/n
@@ -50,16 +50,12 @@ def garland(P,r,step):
     q=np.r_[0,np.cumsum(np.linalg.norm(np.diff(P,axis=0),axis=1))]
     for i,t in enumerate(np.arange(r,q[-1]-r*.5,step)):
         p=A3([np.interp(t,q,P[:,j]) for j in range(3)]); p2=A3([np.interp(t+.01,q,P[:,j]) for j in range(3)]); way=unit(p2-p); side=unit(np.cross(way,A3(0,.15,1))); up=np.cross(side,way); n=side if i%2 else up; n=unit(n+.25*way*(1 if i%3 else -1)); add("ring",PAPER[(i*3+i//4)%4],p+A3(0,-.004*(i%2),.006*(i%2)),r*1.35,n=A3(n),r=r,w=r*.40)
+def STEM(): bx,bz=BOT; return curve([(bx+.040,LEDGE+.012,bz),(bx+.012,LEDGE+.22,bz),(bx-.012,LEDGE+TALL,bz),(bx-.095,LEDGE+TALL+.14,bz),(HUB[0],HUB[1],HUB[2]-.008)],9)
 def scene():
     T.clear(); g=np.random.default_rng(5); bx,bz=BOT; H_=A3(HUB)
     add("slab","ledge",(0,LEDGE/2,.29),4.2,o=A3(0,LEDGE/2,.29),ax=A3(1,0,0),az=A3(0,0,1),e=A3(4,LEDGE/2,.29),rnd=.03)
     add("bottle",GLASS,(bx,LEDGE+TALL/2,bz),TALL/2+.03)
-    wheel(H_,.318,.30); line(curve([(bx+.040,LEDGE+.012,bz+.01),(bx+.012,LEDGE+.22,bz),(bx-.012,LEDGE+TALL,bz),(bx-.095,LEDGE+TALL+.14,bz+.02),H_-A3(0,0,.035)],9),.0085,WOOD); rod(H_-A3(0,0,.05),H_+A3(0,0,.080),.003,"pin"); add("ball","pin",H_+A3(0,0,.086),.015,r=.015)
-    y0=LEDGE+.345; ring=[(bx+.056*math.cos(t),y0-.030*math.sin(t),bz+.056*math.sin(t)) for t in np.linspace(-.6,math.pi+.4,16)]; garland(np.array(ring),.0205,.0275)
-    tail=curve([(bx+.055,y0+.004,bz+.02),(bx+.105,y0-.07,bz+.06),(bx+.140,LEDGE+.15,bz+.075),(bx+.155,LEDGE+.06,bz+.08),(bx+.215,LEDGE+.024,bz+.09)],14); garland(tail,.0205,.0275)
-    for i in range(26):
-        x,z=g.normal(.02,.52),g.uniform(.06,.55); a=g.uniform(0,6.28); q=g.uniform(.015,.023); y=LEDGE+.003; P_=[A3(x+q*math.cos(a+o),y+(.007 if n_==0 else 0),z+q*math.sin(a+o)) for n_,o in enumerate((.6,2.54,3.74,5.68))]; col=PAPER[g.integers(4)]
-        for u,v,w in ((0,1,2),(0,2,3)): add("tri",col,(P_[u]+P_[v]+P_[w])/3,q*1.3,p=(P_[u],P_[v],P_[w]))
+    wheel(H_,.318,.30); line(STEM(),.0056,WOOD); rod(H_-A3(0,0,.008),H_+A3(0,0,.080),.003,"pin"); add("ball","pin",H_+A3(0,0,.086),.015,r=.015)
 def prof(h):
     """Half the width of the bottle at a height, and how it changes."""
     f=lambda h: np.where(h<.014,.094+.014*np.sqrt(np.clip(1-((.014-h)/.014)**2,0,1)),.108-.074*ease((h-.200)/.120))+.006*ease((h-(TALL-.028))/.007)
@@ -145,8 +141,8 @@ def pick(M,k,X,Y):
     a=M[k]; h,w=a.shape[:2]; X=np.clip(X,0,w-1.01); Y=np.clip(Y,0,h-1.01); i,j=X.astype(int),Y.astype(int); f,g=(X-i),(Y-j)
     if a.ndim==3: f,g=f[:,None],g[:,None]
     return (a[j,i]*(1-f)+a[j,i+1]*f)*(1-g)+(a[j+1,i]*(1-f)+a[j+1,i+1]*f)*g
-LAMPC=A3(1.,.56,.22); SRC=dict(day=A3(-2.82,1.655,1.50),night=A3(-3.06,1.60,1.50))
-MOOD=dict(day=dict(amb=A3(.42,.66,.86)*.60,wall="#93A0A2",stone="#5C6A74",sky=A3(.44,.64,.84)*.50,src=A3(1.,.70,.38)*6.6,soft=.018),night=dict(amb=A3(.20,.36,.74)*.22,wall="#73879A",stone="#4C5868",sky=A3(.10,.16,.36)*.22,src=LAMPC*2.7,soft=.055))
+LAMPC=A3(1.,.56,.22); SRC=dict(day=A3(-2.82,1.655,1.386),night=A3(-3.02,1.62,1.386))
+MOOD=dict(day=dict(amb=A3(.42,.66,.86)*.60,wall="#93A0A2",stone="#5C6A74",sky=A3(.44,.64,.84)*.50,src=A3(1.,.70,.38)*6.6,soft=.018),night=dict(amb=A3(.20,.36,.74)*.22,wall="#73879A",stone="#4C5868",sky=A3(.10,.16,.36)*.22,src=A3(1.,.60,.25)*5.8,soft=.018))
 LAMPC=A3(1.,.56,.20)
 def gobo(P,name):
     """The light comes between two houses: a slanting patch whose top fades out long before the digits."""
@@ -163,7 +159,7 @@ def color(P,N,D,who,name,lamp,W_,G_,seed,deep):
     m=MOOD[name]; n=len(P); out=np.zeros((n,3),F4); out[:]=m["sky"]
     k=np.nonzero(who==-1)[0]
     if len(k):
-        p=P[k]; X,Y=(p[:,0]+2.6)*250,(p[:,1])*250+4; a=pick(W_,"a",X,np.clip(Y,0,890)); q=unit(np.stack([-pick(W_,"gx",X,Y)*.10,-pick(W_,"gy",X,Y)*.10,np.ones(len(k))],-1).astype(F4)); base=L(m["wall"])*(1+.085*a+.035*pick(W_,"fine",X,Y))[:,None]; high=high=1-.48*ease((p[:,1]-1.38)/.65); out[k]=base*light(p,q,name,lamp,seed,(12 if name=='day' else 20) if deep else 2)*(high)[:,None]
+        p=P[k]; X,Y=(p[:,0]+2.6)*250,(p[:,1])*250+4; a=pick(W_,"a",X,np.clip(Y,0,890)); q=unit(np.stack([-pick(W_,"gx",X,Y)*.10,-pick(W_,"gy",X,Y)*.10,np.ones(len(k))],-1).astype(F4)); base=L(m["wall"])*(1+.085*a+.035*pick(W_,"fine",X,Y))[:,None]; high=high=1-.48*ease((p[:,1]-1.38)/.65); out[k]=base*light(p,q,name,lamp,seed,28 if deep else 2)*(high)[:,None]
     for i,t in enumerate(T):
         k=np.nonzero(who==i)[0]
         if not len(k): continue
@@ -185,11 +181,11 @@ def color(P,N,D,who,name,lamp,W_,G_,seed,deep):
         l=unit(lamp-p); h=unit(l-d); out[k]+=(m["src"]*.05*gobo(p,name)[:,None])*(np.clip((q*h).sum(-1),0,1)**38)[:,None]
     k=np.nonzero(who==-2)[0]
     if len(k):
-        p,d=P[k],D[k]; X,Y=(p[:,0]-GX[0])*GS,p[:,2]*GS; f=pick(G_,"f",X,Y); gx,gy=pick(G_,"gx",X,Y),pick(G_,"gy",X,Y); far=np.linalg.norm(p-EYE,axis=-1); calm=.55*(1-.92*ease((p[:,2]-1.15)/.75)); plain=ease((p[:,2]-1.15)/.75)[:,None]; gx=gx*calm*1.25; gy=gy*calm*1.25; q=unit(np.stack([-gx,np.ones(len(k)),-gy],-1).astype(F4)); bits=pick(G_,"bits",X,Y); base=L(m["stone"])*(pick(G_,"tint",X,Y)*(1-.85*plain)+.85*plain*.92)*.50*(1-.55*f)[:,None]; base=base*(1-bits[:,None])+pick(G_,"col",X,Y)*bits[:,None]*(1-.25*f)[:,None]; c=light(p,q,name,lamp,seed,6 if deep else 2); front=1-.62*ease((p[:,2]-1.0)/2.4); out[k]=base*c*front[:,None]
+        p,d=P[k],D[k]; X,Y=(p[:,0]-GX[0])*GS,p[:,2]*GS; f=np.full(len(k),.35,F4); gx,gy=pick(G_,"gx",X,Y),pick(G_,"gy",X,Y); far=np.linalg.norm(p-EYE,axis=-1); calm=.55*(1-.92*ease((p[:,2]-1.15)/.75)); plain=ease((p[:,2]-1.15)/.75)[:,None]; gx=gx*calm*1.25; gy=gy*calm*1.25; q=unit(np.stack([-gx,np.ones(len(k)),-gy],-1).astype(F4)); bits=pick(G_,"bits",X,Y); base=L(m["stone"])*(pick(G_,"tint",X,Y)*(1-.85*plain)+.85*plain*.92)*.50*(1-.55*f)[:,None]; base=base*(1-bits[:,None])+pick(G_,"col",X,Y)*bits[:,None]*(1-.25*f)[:,None]; c=light(p,q,name,lamp,seed,6 if deep else 2); front=1-.62*ease((p[:,2]-1.0)/2.4); out[k]=base*c*front[:,None]
         if deep:                                                                                  # the wet: a mirror for what stands above it
-            gr=np.random.default_rng(9); acc=np.zeros((len(k),3),F4); M_=12
+            calm_=ease((p[:,2]-.80)/1.08)[:,None]; gr=np.random.default_rng(9); acc=np.zeros((len(k),3),F4); M_=12
             for z in range(M_):                                                              # a wet stone is a mirror that blurs, most of all up and down
-                ro=.050; mir=unit(np.stack([-gx*.55+gr.normal(0,.35,len(k))*ro,np.ones(len(k)),-gy*.45+gr.normal(0,1.,len(k))*ro],-1).astype(F4)); r_=d-2*(d*mir).sum(-1,keepdims=True)*mir; r_[:,1]=np.abs(r_[:,1])+.01; r_=unit(r_); o=p+A3(0,.004,0); fr,nr,wr=cast(o,r_); pr=o+np.where(np.isfinite(fr),fr,0)[:,None]*r_; cr=color(pr,nr,r_,wr,name,lamp,W_,G_,seed+7,False); co=np.clip(-(d*mir).sum(-1),0,1); fz=.035+.965*(1-co)**5; wet=np.clip((fz*2.5+.05+.05*f)*(1-.55*bits*(1-f)),0,.85); acc+=np.minimum(cr,2.)*wet[:,None]/M_
+                ro=.050; mir=unit(np.stack([-gx*.55+gr.normal(0,.35,len(k))*ro,np.ones(len(k)),-gy*.45+gr.normal(0,1.,len(k))*ro],-1).astype(F4)); r_=d-2*(d*mir).sum(-1,keepdims=True)*mir; r_[:,1]=np.abs(r_[:,1])+.01; r_=unit(r_); o=p+A3(0,.004,0); fr,nr,wr=cast(o,r_); pr=o+np.where(np.isfinite(fr),fr,0)[:,None]*r_; cr=color(pr,nr,r_,wr,name,lamp,W_,G_,seed+7,False); co=np.clip(-(d*mir).sum(-1),0,1); fz=.035+.965*(1-co)**5; wet=np.clip((fz*2.5+.05+.05*f)*(1-.55*bits*(1-f)),0,.85); acc+=(np.minimum(cr,2.)*(1-calm_)+m['amb']*L(m['wall'])*.45*calm_)*wet[:,None]/M_
             out[k]+=acc*(.42+.58*front)[:,None]
     return out
 def strip(a):
