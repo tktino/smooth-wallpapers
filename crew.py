@@ -18,9 +18,9 @@ sys.dont_write_bytecode = True
 import post  # git(), stamp()
 
 AT = pathlib.Path(__file__).resolve().parent
-ROLES = ("lead", "app", "tests", "releases", "themes", "library", "photo", "store", "video", "files", "dev")
+ROLES = ("lead", "app", "tests", "releases", "themes", "library", "photo", "store", "craft", "video", "files", "dev")
 AUTHORS = {"manager": "lead", "app worker": "app", "nvidia": "tests", "release watch": "releases", "themes": "themes",
-           "library": "library", "photo home": "photo", "store pages": "store", "store video": "video",
+           "library": "library", "photo home": "photo", "store pages": "store", "store craft": "craft", "store video": "video",
            "prism files": "files", "dev site": "dev"}
 REF = "refs/heads/live-crew"
 FORBIDDEN = re.compile(r"\b\d{1,3}(\.\d{1,3}){3}\b|\S+@\S+|/home/|/Users/|\.local\b|https?://|session_|\b(AMD|Nvidia|Mac)\b", re.I)
