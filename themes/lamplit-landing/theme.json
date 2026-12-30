@@ -34,7 +34,7 @@
     "dock": {
       "tile": "day/tile.webp",
       "border": "day/dock.webp",
-      "slice": 120,
+      "slice": 96,
       "corner": 96,
       "inset": 24
     }
@@ -62,7 +62,7 @@
     "dock": {
       "tile": "night/tile.webp",
       "border": "night/dock.webp",
-      "slice": 120,
+      "slice": 96,
       "corner": 96,
       "inset": 24
     }

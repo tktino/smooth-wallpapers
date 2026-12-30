@@ -17,14 +17,14 @@ soft = lambda v, k=1.2: np.clip(v / k + .5, 0, 1)                  # an edge tha
 
 class Sheet:
     """A clear picture that things are laid on. e: how far inside the card a place is, in units."""
-    def __init__(self, corner, dot=0):
-        y, x = np.mgrid[0:N, 0:N] + .5
+    def __init__(self, corner, dot=0, size=104):
+        m = size * 3; self.size = size; y, x = np.mgrid[0:m, 0:m] + .5
         if dot:
             x, y = (np.floor(x / dot) + .5) * dot, (np.floor(y / dot) + .5) * dot
-        self.x, self.y = x / 3, y / 3; self.r = r = corner; q = np.abs(np.stack([self.x, self.y]) - 52) - (52 - r)
+        self.x, self.y = x / 3, y / 3; self.r = r = corner; q = np.abs(np.stack([self.x, self.y]) - size / 2) - (size / 2 - r)
         self.e = -(np.hypot(*np.maximum(q, 0)) + np.minimum(q.max(0), 0) - r)
         g = np.gradient(self.e); n = np.maximum(np.hypot(*g), 1e-6); self.up, self.left = g[0] / n, g[1] / n      # 1 on the upper edge, on the left edge
-        self.c, self.a = np.zeros((N, N, 3)), np.zeros((N, N))
+        self.c, self.a = np.zeros((m, m, 3)), np.zeros((m, m))
 
     def lay(self, color, a):
         c = rgb(color) if isinstance(color, str) else color; a = np.clip(a, 0, 1); o = a + self.a * (1 - a)
@@ -116,7 +116,7 @@ def along(s): return np.where(np.abs(s.up) > np.abs(s.left), s.x, s.y)
 
 def around(s, period, deep):
     """Like along, but in one direction all the way, also through the corners: there it is stretched a little, so that a whole number of periods fits."""
-    r, q = s.r, 104 - s.r; v = np.where(np.abs(s.up) > np.abs(s.left), np.where(s.up > 0, s.x, -s.x), np.where(s.left > 0, -s.y, s.y))
+    r, q = s.r, s.size - s.r; v = np.where(np.abs(s.up) > np.abs(s.left), np.where(s.up > 0, s.x, -s.x), np.where(s.left > 0, -s.y, s.y))
     for cx, cy, a, v0, v1 in ((r, r, np.pi, -r, r), (q, r, 1.5 * np.pi, q, r), (q, q, 0, q, -q), (r, q, np.pi / 2, -r, -q)):
         here = ((s.x < r) if cx == r else (s.x > q)) & ((s.y < r) if cy == r else (s.y > q)); t = ((np.arctan2(s.y - cy, s.x - cx) - a) % (2 * np.pi)) / (np.pi / 2); n = np.round(((r - deep) * np.pi / 2 - (v1 - v0)) / period); v = np.where(here, v0 + t * (v1 - v0 + period * n), v)
     return v
@@ -875,6 +875,9 @@ def button(color, k, night):
 def rgb8(h): return tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
 
 
+CLOSED = {"let-go", "wire-wings", "hive-hour", "lamplit-landing"}                    # a round dock is only two corners high. Its picture has nothing but the corner beside the 24 units that repeat, so a pattern closes where the two meet
+
+
 def make(ident):
     icons, edge, dot, corner, inset, font, shape, name, about, day, night, *kind = OF[ident]; sides = day, night; to = ROOT / "themes" / ident
     o = {"id": ident, "name": name, "kind": kind[0] if kind else "scene", "about": about, "by": "Smooth Launcher", "license": "LicenseRef-Smooth-Wallpapers", "added": DATE, "wallpaper": WALL.get(ident, ident), "icons": icons, "shape": shape, "font": font, "corner": corner}
@@ -883,7 +886,7 @@ def make(ident):
         Image.new("RGB", (48, 48), tuple(int(panel[i:i + 2], 16) for i in (1, 3, 5))).save(d / "tile.webp", "WEBP", lossless=True)
         if ident in TILE: Image.new("RGB", (48, 48), rgb8(TILE[ident][part == "night"][0])).save(d / "tile.webp", "WEBP", lossless=True); Image.new("RGB", (48, 48), rgb8(TILE[ident][part == "night"][1])).save(d / "dock-tile.webp", "WEBP", lossless=True)
         for f, r in (("border", corner), ("dock", 32)):               # the dock is always as round as 32, so it has an edge of its own
-            s = Sheet(r, dot); edge(s, part == "night", f == "dock"); s.save(d / f"{f}.webp")
+            s = Sheet(r, dot, 88 if f == "dock" and ident in CLOSED else 104); edge(s, part == "night", f == "dock"); s.save(d / f"{f}.webp")
         for k in range(3):
             if edge in (raised, window):
                 pressed(TILE[ident][part == "night"][1] if ident in TILE else panel, k, part == "night").save(d / f"plate-{k}.webp", "WEBP", lossless=True)
@@ -893,7 +896,7 @@ def make(ident):
                 button(panel, k, part == "night").save(d / f"plate-{k}.webp", "WEBP", quality=94, method=6)
             else:
                 plate(panel, k).save(d / f"plate-{k}.webp", "WEBP", quality=90, method=6)
-        w = lambda f, r: {"tile": f"{part}/{'dock-' if f == 'dock' and ident in TILE else ''}tile.webp", "border": f"{part}/{f}.webp", "slice": 120, "corner": r * 3, "inset": inset}
+        w = lambda f, r: {"tile": f"{part}/{'dock-' if f == 'dock' and ident in TILE else ''}tile.webp", "border": f"{part}/{f}.webp", "slice": 96 if f == "dock" and ident in CLOSED else 120, "corner": r * 3, "inset": inset}
         o[part] = {"ink": ink, "panel": panel, "accent": accent, "plates": [f"{part}/plate-{k}.webp" for k in range(3)], "sign": {"color": ink, "edge": .12}, "card": w("border", corner), "dock": w("dock", 32)}
     (to / "theme.json").write_text(json.dumps(o, indent=2, ensure_ascii=False) + "\n")
 

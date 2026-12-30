@@ -202,10 +202,12 @@ class Dress:
                 im.paste(t, (x, y))
         if "border" in c:
             b, s = self.pic(c["border"]), c["slice"]
+            half = min(w, h) / 2; radius = half if radius >= half * .95 else radius      # as in the launcher: nearly round is round, or a hair of the middle would show between the corners
             z = radius / c["corner"] if what == "card" or "corner" in c else k
             q = min(round(s * z), w // 2, h // 2)
+            m = min(s, round(q / z))                                 # a dock can be too low for the whole corner: then the picture is cut, not squeezed, as in the launcher, or its line would leave the edge
             mid = b.width - 2 * s
-            at = [(0, 0, s, s), (b.width - s, 0, b.width, s), (0, b.height - s, s, b.height), (b.width - s, b.height - s, b.width, b.height)]
+            at = [(0, 0, m, m), (b.width - m, 0, b.width, m), (0, b.height - m, m, b.height), (b.width - m, b.height - m, b.width, b.height)]
             for box, x, y in zip(at, (0, w - q, 0, w - q), (0, 0, h - q, h - q)):
                 im.alpha_composite(b.crop(box).resize((q, q), Image.LANCZOS), (x, y))
             for long, flat in ((w - 2 * q, True), (h - 2 * q, False)):   # the parts between repeat a whole number of times
@@ -215,7 +217,7 @@ class Dress:
                 for i in range(n):
                     a, e = round(long * i / n), round(long * (i + 1) / n)
                     for far in (0, 1):
-                        box = (s, far * (b.height - s), s + mid, far * (b.height - s) + s) if flat else (far * (b.width - s), s, far * (b.width - s) + s, s + mid)
+                        box = (s, far * (b.height - m), s + mid, far * (b.height - m) + m) if flat else (far * (b.width - m), s, far * (b.width - m) + m, s + mid)
                         part = b.crop(box).resize((e - a, q) if flat else (q, e - a), Image.LANCZOS)
                         im.alpha_composite(part, (q + a, far * (h - q)) if flat else (far * (w - q), q + a))
         m = Image.new("L", (w * 2, h * 2))
