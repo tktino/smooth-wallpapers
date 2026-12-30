@@ -18,7 +18,8 @@ const SHOWERS = [['Quadrantids', 1228, 112, 103, 230, 49, 110], ['Lyrids', 414, 
 
 const rnd = n => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 const dot = (g, x, y, r, c, a = 1) => { g.globalAlpha = a; g.fillStyle = c;
-  if (globalThis.PIX && r < 3.6) { const px = Math.round(x / 2) * 2, py = Math.round(y / 2) * 2; if (r > 1 && a < .2) { g.globalAlpha = 1; return; } g.globalAlpha = Math.min(1, a * 1.7); g.fillRect(px, py, 2, 2); if (r > 1.7) { g.fillRect(px - 2, py, 6, 2); g.fillRect(px, py - 2, 2, 6); } }
+  if (globalThis.PIX && r >= 3.6) pixDisc(g, x, y, r, c);
+  else if (globalThis.PIX) { const px = Math.round(x / 2) * 2, py = Math.round(y / 2) * 2; if (r > 1 && a < .2) { g.globalAlpha = 1; return; } g.globalAlpha = Math.min(1, a * 1.7); g.fillRect(px, py, 2, 2); if (r > 1.7) { g.fillRect(px - 2, py, 6, 2); g.fillRect(px, py - 2, 2, 6); } }
   else { g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); } g.globalAlpha = 1; };
 const text = (g, s, x, y, size = 10, c = '#8d93a8', align = 'center') => { g.fillStyle = c; g.font = `${size}px system-ui,sans-serif`; g.textAlign = align; g.fillText(s, x, y); };
 const line = (g, pts, c, w = .7) => { g.strokeStyle = c; g.lineWidth = globalThis.PIX ? Math.max(1.8, w) : w; g.beginPath(); pts.forEach((p, i) => p ? (i && pts[i - 1] ? g.lineTo(...p) : g.moveTo(...p)) : 0); g.stroke(); };

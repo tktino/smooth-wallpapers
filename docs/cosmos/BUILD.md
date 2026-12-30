@@ -29,5 +29,19 @@ will differ: measure there before deciding anything.
 - Place never leaves the device.
 
 ## Pixel art (a set of its own: `pixel.html`, `pixel.js`)
-The same six, painted on a 180 x 390 grid (one dot = 2 units) in our own set of colours, then enlarged without a
-filter. Words are drawn over it at full size. It is far cheaper to paint than the smooth set; not yet timed.
+The same six, in our own set of colours, enlarged without a filter. Words are drawn over it at full size.
+
+**The grid comes from the window:** one dot is `d = floor(min(width / 180, height / 390))` screen pixels, the grid
+is `width / d` by `height / d`, one dot is 2 units. A wider window shows more sky at the sides, never more than
+once round. Do not scale a fixed grid.
+
+Time at 1080 x 2340 (grid 180 x 390) in desktop Chrome with the graphics chip off, three runs:
+
+| Wallpaper | First painting | Again | Kept bitmap before the colours are set |
+|---|---|---|---|
+| Moon | 160 to 200 ms | 16 to 18 ms | 122 x 122 |
+| Saturn | 110 to 155 ms | 6 to 16 ms | 178 x 110 |
+| Your sky | 11 to 22 ms | 9 to 18 ms | none |
+| Jupiter | 10 to 23 ms | 7 to 14 ms | 54 x 54 |
+| Star trails | 15 to 31 ms | 10 to 32 ms | none |
+| Milky Way | 70 to 280 ms | 10 to 19 ms | 180 x 351 |

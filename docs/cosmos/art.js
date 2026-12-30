@@ -42,7 +42,7 @@ function paintMoon(size, lit, z, axis, oled) {
     const shine = (oled ? .075 : .120) + .17 * (1 - lit) * (1 - lit) * (.5 + .5 * w);   // earthshine: brightest when the Moon is thin
     for (let k = 0; k < 3; k++) d[n * 4 + k] = 255 * Math.pow(clamp(col[k] * day * .93 + col[k] * col[k] * shine * [.72, .84, 1.15][k]), .95);
     d[n * 4 + 3] = 255 * clamp((1 - Math.sqrt(r2)) * R + .5); }
-  g.putImageData(img, 0, 0); return c; }
+  if (globalThis.PIX) hardRim(d); g.putImageData(img, 0, 0); return c; }
 
 /** Saturn: rings at their true radii (in planet radii), tipped by B; the Sun's height over the rings Bs throws both shadows. */
 function paintSaturn(w, h, B, Bs, ph, oled) {
@@ -75,9 +75,10 @@ function paintSaturn(w, h, B, Bs, ph, oled) {
       else if (planet_) { col = planet_; a = 1; }
       for (let k = 0; k < 3; k++) out[k] += col[k] * a; alpha += a; }
     const n = (y * w + x) * 4; if (alpha > 0) { for (let k = 0; k < 3; k++) d[n + k] = out[k] / alpha; d[n + 3] = alpha / 4 * 255; } }
-  g.putImageData(img, 0, 0); return c; }
+  if (globalThis.PIX) hardRim(d); g.putImageData(img, 0, 0); return c; }
 
-const stars = (g, n, H, oled, t, seed = 0) => { for (let i = 0; i < n; i++) { const k = rnd(i + seed), a = (oled ? .75 : .65) * (.15 + .85 * k * k * k); dot(g, rnd(i * 3 + seed) * 360, rnd(i * 7 + seed + 1) * H, .25 + 1.0 * k * k * k, k > .97 ? '#ffe4c4' : '#dfe6ff', a); } };
+const perUnit = () => Math.min(.5, 180 / (180 + EX));   // degrees of bearing to one unit across
+const stars = (g, n, H, oled, t, seed = 0) => { for (let i = 0; i < n * (1 + EX / 180); i++) { const k = rnd(i + seed), a = (oled ? .75 : .65) * (.15 + .85 * k * k * k); dot(g, rnd(i * 3 + seed) * (360 + 2 * EX) - EX, rnd(i * 7 + seed + 1) * H, .25 + 1.0 * k * k * k, k > .97 ? '#ffe4c4' : '#dfe6ff', a); } };
 /** The tilt of a pole (right ascension, declination) as seen at a body, from celestial north towards the east. */
 const poleAngle = (ra0, dec0, b) => atan2(cos(dec0) * sin(ra0 - b.ra), sin(dec0) * cos(b.dec) - cos(dec0) * sin(b.dec) * cos(ra0 - b.ra));
 /** Five ridges going away into the air, haze between them, and firs in front. [air] is the colour at the horizon. */
@@ -86,11 +87,11 @@ function land(g, H, gy, air, day, oled, sunX) {
   [[gy - 46, 30, .80, 3], [gy - 30, 26, .58, 11], [gy - 14, 24, .40, 23], [gy + 4, 20, .22, 37], [gy + 26, 14, .07, 51]].forEach(([base, tall, keep, seed], n) => {
     const col = oled ? mix([0, 0, 0], air, keep * .14) : mix([4, 6, 13], air, keep * (.40 + .55 * day)), top = x => base - tall * fbm(x / (88 - n * 9), seed, .5, 5) * 1.7 + tall * .6;
     const sh = g.createLinearGradient(0, base - tall, 0, base + 40); sh.addColorStop(0, rgb(col)); sh.addColorStop(1, rgb(mix(col, [0, 0, 0], .25)));
-    const ridge = () => { g.beginPath(); g.moveTo(0, H); for (let x = 0; x <= 360; x += 2) g.lineTo(x, top(x)); g.lineTo(360, H); }; g.fillStyle = sh; ridge(); g.fill();
-    if (n >= 3) { g.fillStyle = rgb(mix(col, [0, 0, 0], .2)); for (let i = 0; i < 90; i++) { const x = rnd(i + seed) * 372 - 6; if (noise(x / 40, seed, 1) < .48) continue; const y = top(x) + 3, t = (n === 4 ? 9 : 5) + rnd(i * 5 + seed) * (n === 4 ? 13 : 6); g.beginPath(); g.moveTo(x, y - t); for (const [dx, dy] of [[.16, .62], [.10, .62], [.26, .28], [.17, .28], [.34, 0], [-.34, 0], [-.17, .28], [-.26, .28], [-.10, .62], [-.16, .62]]) g.lineTo(x + dx * t, y - dy * t); g.fill(); } }
+    const ridge = () => { g.beginPath(); g.moveTo(-EX, H); for (let x = -EX; x <= 360 + EX; x += 2) g.lineTo(x, top(x)); g.lineTo(360 + EX, H); }; g.fillStyle = sh; ridge(); g.fill();
+    if (n >= 3) { g.fillStyle = rgb(mix(col, [0, 0, 0], .2)); for (let i = 0; i < 90 * (1 + EX / 180); i++) { const x = rnd(i + seed) * (372 + 2 * EX) - 6 - EX; if (noise(x / 40, seed, 1) < .48) continue; const y = top(x) + 3, t = (n === 4 ? 9 : 5) + rnd(i * 5 + seed) * (n === 4 ? 13 : 6); g.beginPath(); g.moveTo(x, y - t); for (const [dx, dy] of [[.16, .62], [.10, .62], [.26, .28], [.17, .28], [.34, 0], [-.34, 0], [-.17, .28], [-.26, .28], [-.10, .62], [-.16, .62]]) g.lineTo(x + dx * t, y - dy * t); g.fill(); } }
     g.save(); ridge(); g.clip();
-    if (!oled && n < 4) { const m = g.createLinearGradient(0, base - 6, 0, base + 24); m.addColorStop(0, `rgba(${air.map(Math.round)},0)`); m.addColorStop(1, `rgba(${air.map(Math.round)},${.05 + .22 * day})`); g.fillStyle = m; g.fillRect(0, base - 6, 360, H - base + 6); }
-    if (!oled && sunX !== null && n < 3) { const gl = g.createRadialGradient(sunX, base - 10, 0, sunX, base - 10, 130); gl.addColorStop(0, `rgba(255,214,160,${.20 - n * .05})`); gl.addColorStop(1, 'rgba(255,214,160,0)'); g.fillStyle = gl; g.fillRect(0, 0, 360, H); }
+    if (!oled && n < 4) { const m = g.createLinearGradient(0, base - 6, 0, base + 24); m.addColorStop(0, `rgba(${air.map(Math.round)},0)`); m.addColorStop(1, `rgba(${air.map(Math.round)},${.05 + .22 * day})`); g.fillStyle = m; g.fillRect(-EX, base - 6, 360 + 2 * EX, H - base + 6); }
+    if (!oled && sunX !== null && n < 3) { const gl = g.createRadialGradient(sunX, base - 10, 0, sunX, base - 10, 130); gl.addColorStop(0, `rgba(255,214,160,${.20 - n * .05})`); gl.addColorStop(1, 'rgba(255,214,160,0)'); g.fillStyle = gl; g.fillRect(-EX, 0, 360 + 2 * EX, H); }
     g.restore(); });
 }
 
@@ -102,15 +103,15 @@ function paintJupiter(r, k) {
     const lat = asin(clamp(Math.abs(v)) * Math.sign(v)), swirl = (fbm(u * 3 + fbm(u * 6, v * 14, w * 6, 4) * 1.6, v * 16, w * 3, 5) - .5), at = lat + swirl * 9; let i = 1; while (i < B.length - 1 && B[i][0] < at) i++;
     const col = mix(B[i - 1][1], B[i][1], smooth(.25, .75, (at - B[i - 1][0]) / (B[i][0] - B[i - 1][0]))), shade = Math.pow(w, .42) * (1.05 + .12 * (fbm(u * 14, v * 40, w * 14, 3) - .5)), n = (y * size + x) * 4;
     for (let m = 0; m < 3; m++) d[n + m] = col[m] * shade; d[n + 3] = 255 * clamp((1 - Math.sqrt(q)) * R + .5); }
-  g.putImageData(img, 0, 0); return c; }
+  if (globalThis.PIX) hardRim(d); g.putImageData(img, 0, 0); return c; }
 
 /** The Milky Way behind the panorama: each dot of the picture is turned into a place among the stars, then into a place in the galaxy. */
 function paintMilky(w, h, H, gy, c, date, place, strength) {
   const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const g = cv.getContext('2d'), img = g.createImageData(w, h), d = img.data, lst = sidereal(date, place.lon), f = place.lat;
-  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const px = (x + .5) / w * 360, py = (y + .5) / h * H, alt = (gy - py) / (H * .62) * 90, az = c + (px - 180) / 180 * 90;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const px = (x + .5) / w * (360 + 2 * EX) - EX, py = (y + .5) / h * H, alt = (gy - py) / (H * .62) * 90, az = c + (px - 180) * perUnit();
     const dec = asin(sin(f) * sin(alt) + cos(f) * cos(alt) * cos(az)), ha = atan2(-sin(az) * cos(alt), sin(alt) * cos(f) - cos(alt) * sin(f) * cos(az)), ra = lst - ha;
     const b = asin(sin(dec) * sin(27.128) + cos(dec) * cos(27.128) * cos(ra - 192.859)), l = norm(122.932 - atan2(cos(dec) * sin(ra - 192.859), sin(dec) * cos(27.128) - cos(dec) * sin(27.128) * cos(ra - 192.859)));
-    if (Math.abs(b) > 40) continue; const u = unit(b, l), fromC = l > 180 ? l - 360 : l;
+    if (Math.abs(b) > 40 || Math.abs(px - 180) * perUnit() > 180) continue; const u = unit(b, l), fromC = l > 180 ? l - 360 : l;
     const core = Math.exp(-(fromC * fromC / 900 + b * b / 90)), band = Math.exp(-b * b / (2 * Math.pow(6 + 5 * Math.exp(-fromC * fromC / 3000), 2))) * (.34 + .66 * Math.exp(-fromC * fromC / 9000));
     const clump = fbm(u[0] * 14, u[1] * 14, u[2] * 14, 5), grain = fbm(u[0] * 60, u[1] * 60, u[2] * 60, 3);
     let light = (band * (.25 + 1.5 * clump * clump) + core * .8) * (.8 + .4 * grain);
@@ -119,7 +120,7 @@ function paintMilky(w, h, H, gy, c, date, place, strength) {
     d[n] = col[0]; d[n + 1] = col[1]; d[n + 2] = col[2]; d[n + 3] = 255 * clamp(light * .78 * strength * smooth(H * .17, H * .34, py)); }   // calm behind the clock
   g.putImageData(img, 0, 0); return cv; }
 
-const night = (g, H, oled, a) => { if (oled) { g.fillStyle = '#000'; g.fillRect(0, 0, 360, H); return [10, 16, 34]; } const k = smooth(-14, 6, a), top = mix([3, 5, 14], [34, 70, 134], k), mid = mix([8, 13, 32], [70, 112, 172], k), low = mix([24, 34, 68], [150, 176, 206], k), s = g.createLinearGradient(0, 0, 0, H * .92); s.addColorStop(0, `rgb(${top})`); s.addColorStop(.6, `rgb(${mid})`); s.addColorStop(1, `rgb(${low})`); g.fillStyle = s; g.fillRect(0, 0, 360, H); return low; };
+const night = (g, H, oled, a) => { if (oled) { g.fillStyle = '#000'; g.fillRect(-EX, 0, 360 + 2 * EX, H); return [10, 16, 34]; } const k = smooth(-14, 6, a), top = mix([3, 5, 14], [34, 70, 134], k), mid = mix([8, 13, 32], [70, 112, 172], k), low = mix([24, 34, 68], [150, 176, 206], k), s = g.createLinearGradient(0, 0, 0, H * .92); s.addColorStop(0, `rgb(${top})`); s.addColorStop(.6, `rgb(${mid})`); s.addColorStop(1, `rgb(${low})`); g.fillStyle = s; g.fillRect(-EX, 0, 360 + 2 * EX, H); return low; };
 const toward = az => ['north', 'north-east', 'east', 'south-east', 'south', 'south-west', 'west', 'north-west'][Math.round(az / 45) % 8];
 const clockOf = d => d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
 /** The first dark enough moment from [date] on; where summer nights never get dark, the darkest of the next day. */
@@ -127,39 +128,41 @@ function comingNight(date, place) { let low = null; for (let m = 0; m <= 1440; m
 const note = (g, o, H, s) => { o.said = s; if (o.words && !globalThis.PIX) text(g, s, 180, H * .235, 12, 'rgba(230,233,245,.72)'); };
 
 const ART = [
-['Moon tonight', (g, o, t, H) => { g.fillStyle = '#000'; if (!o.oled) { const s = g.createRadialGradient(180, H * .44, 40, 180, H * .44, H * .62); s.addColorStop(0, '#101528'); s.addColorStop(.5, '#090d1c'); s.addColorStop(1, '#04060e'); g.fillStyle = s; } g.fillRect(0, 0, 360, H);
+['Moon tonight', (g, o, t, H) => { g.fillStyle = '#000'; if (!o.oled) { const s = g.createRadialGradient(180, H * .44, 40, 180, H * .44, H * .62); s.addColorStop(0, '#101528'); s.addColorStop(.5, '#090d1c'); s.addColorStop(1, '#04060e'); g.fillStyle = s; } g.fillRect(-EX, 0, 360 + 2 * EX, H);
   stars(g, o.oled ? 70 : 150, H, o.oled, t);
   const m = moon(o.date), h = horizon(m, o.date, o.place), z = m.limb - h.parallactic, axis = poleAngle(270, 66.56, m) - h.parallactic, r = 122 * Math.sqrt(384400 / m.dist), cy = H * .445, px = Math.round(2 * r * o.k);
   const key = [px, m.lit.toFixed(2), Math.round(z / 3), Math.round(axis / 3), o.oled].join(); if (o.key !== key) { o.key = key; o.img = paintMoon(px, m.lit, z, axis, o.oled); }
-  if (!o.oled) { const a = g.createRadialGradient(180, cy, r * .96, 180, cy, r * 1.55); a.addColorStop(0, `rgba(190,205,255,${.04 + .12 * m.lit})`); a.addColorStop(1, 'rgba(190,205,255,0)'); g.fillStyle = a; g.fillRect(0, 0, 360, H); }
+  if (globalThis.PIX) { if (!o.oled) { pixDisc(g, 180, cy, r * 1.30, '#0d1122'); pixDisc(g, 180, cy, r * 1.14, m.lit > .3 ? '#171e36' : '#11162a'); } }
+  else if (!o.oled) { const a = g.createRadialGradient(180, cy, r * .96, 180, cy, r * 1.55); a.addColorStop(0, `rgba(190,205,255,${.04 + .12 * m.lit})`); a.addColorStop(1, 'rgba(190,205,255,0)'); g.fillStyle = a; g.fillRect(-EX, 0, 360 + 2 * EX, H); }
   g.drawImage(o.img, 180 - r * px / (px - 3), cy - r * px / (px - 3), 2 * r * px / (px - 3), 2 * r * px / (px - 3));
   note(g, o, H, `${Math.round(m.lit * 100)}% · ${m.waxing ? 'growing' : 'shrinking'}${h.alt < 0 ? ' · below the horizon' : ''}`); }],
-['Saturn today', (g, o, t, H) => { g.fillStyle = '#000'; if (!o.oled) { const s = g.createLinearGradient(0, 0, 360, H); s.addColorStop(0, '#05060f'); s.addColorStop(.55, '#0d0b1d'); s.addColorStop(1, '#171024'); g.fillStyle = s; } g.fillRect(0, 0, 360, H);
+['Saturn today', (g, o, t, H) => { g.fillStyle = '#000'; if (!o.oled) { const s = g.createLinearGradient(0, 0, 360, H); s.addColorStop(0, '#05060f'); s.addColorStop(.55, '#0d0b1d'); s.addColorStop(1, '#171024'); g.fillStyle = s; } g.fillRect(-EX, 0, 360 + 2 * EX, H);
   stars(g, o.oled ? 90 : 170, H, o.oled, t, 40);
   const T = cent(o.date), B = ringTilt(o.date), p = planet('saturn', o.date), v = helio('saturn', T), hl = norm(atan2(v[1], v[0]) + 1.396971 * T), hb = asin(v[2] / Math.hypot(...v)), inc = 28.075216 - .012998 * T, node = 169.50847 + 1.394681 * T;
   const Bs = asin(sin(inc) * cos(hb) * sin(hl - node) - cos(inc) * sin(hb)), ph = ((p.lon - hl + 540) % 360) - 180;   // the Sun seen from Saturn
   const W = 356, Ht = 220, px = Math.round(W * o.k); const key = [px, B.toFixed(2), ph.toFixed(1), o.oled].join(); if (o.key !== key) { o.key = key; o.img = paintSaturn(px, Math.round(Ht * o.k), B, Bs, ph, o.oled); }
   g.drawImage(o.img, 2, H * .445 - Ht / 2, W, Ht); note(g, o, H, `rings tipped ${Math.abs(B).toFixed(1)}°`); }],
-['Your sky now', (g, o, t, H) => { const sun = horizon(planet('sun', o.date), o.date, o.place), a = sun.alt, c = o.place.lat >= 0 ? 180 : 0, gy = H * .90, p = (alt, az) => { const d = ((az - c + 540) % 360) - 180; return alt < 0 || Math.abs(d) > 100 ? null : [180 + d / 90 * 180, gy - alt / 90 * H * .62]; };
+['Your sky now', (g, o, t, H) => { const sun = horizon(planet('sun', o.date), o.date, o.place), a = sun.alt, c = o.place.lat >= 0 ? 180 : 0, gy = H * .90, p = (alt, az) => { const d = ((az - c + 540) % 360) - 180; return alt < 0 || Math.abs(d) > Math.min(100 + EX / 2, 168) ? null : [180 + d / perUnit(), gy - alt / 90 * H * .62]; };
   // the sky's colour follows how high the Sun is: night, twilight, golden hour, day
   const SKY = [[-18, [3, 5, 14], [8, 12, 30], [18, 24, 50]], [-10, [8, 13, 38], [24, 34, 78], [62, 58, 104]], [-4, [22, 40, 92], [88, 84, 140], [224, 128, 104]], [3, [52, 108, 186], [146, 168, 208], [255, 184, 112]], [14, [44, 114, 208], [110, 172, 234], [196, 224, 244]], [60, [28, 96, 204], [86, 156, 232], [180, 216, 245]]];
   let i = 1; while (i < SKY.length - 1 && SKY[i][0] < a) i++; const k = clamp((a - SKY[i - 1][0]) / (SKY[i][0] - SKY[i - 1][0])), cols = [1, 2, 3].map(j => mix(SKY[i - 1][j], SKY[i][j], k));
-  const rgb = v => `rgb(${v.map(Math.round)})`; if (o.oled) { g.fillStyle = '#000'; g.fillRect(0, 0, 360, H); const s = g.createLinearGradient(0, H * .66, 0, gy); s.addColorStop(0, '#000'); s.addColorStop(1, rgb(cols[2].map(v => v * .38))); g.fillStyle = s; g.fillRect(0, H * .66, 360, gy - H * .66); }
-  else { const s = g.createLinearGradient(0, 0, 0, gy); s.addColorStop(0, rgb(cols[0])); s.addColorStop(.62, rgb(cols[1])); s.addColorStop(1, rgb(cols[2])); g.fillStyle = s; g.fillRect(0, 0, 360, H); }
+  const rgb = v => `rgb(${v.map(Math.round)})`; if (o.oled) { g.fillStyle = '#000'; g.fillRect(-EX, 0, 360 + 2 * EX, H); const s = g.createLinearGradient(0, H * .66, 0, gy); s.addColorStop(0, '#000'); s.addColorStop(1, rgb(cols[2].map(v => v * .38))); g.fillStyle = s; g.fillRect(-EX, H * .66, 360 + 2 * EX, gy - H * .66); }
+  else { const s = g.createLinearGradient(0, 0, 0, gy); s.addColorStop(0, rgb(cols[0])); s.addColorStop(.62, rgb(cols[1])); s.addColorStop(1, rgb(cols[2])); g.fillStyle = s; g.fillRect(-EX, 0, 360 + 2 * EX, H); }
   const night = smooth(-4, -13, a);
   if (night > 0) { g.globalAlpha = night; stars(g, o.oled ? 130 : 300, gy, o.oled, t, 90);
-    const at = {}; STARS.forEach((s, n) => { const h = skyPlace(s, o), q = p(h.alt, h.az); if (!q) return; at[s.id] = q; const r = Math.max(.6, 2.4 - .55 * s.mag); if (s.mag < 1.6) { const gl = g.createRadialGradient(q[0], q[1], 0, q[0], q[1], r * 5); gl.addColorStop(0, TINT[s.c] + '55'); gl.addColorStop(1, TINT[s.c] + '00'); g.fillStyle = gl; g.fillRect(q[0] - r * 5, q[1] - r * 5, r * 10, r * 10); } dot(g, q[0], q[1], r, TINT[s.c], (.85 + .15 * Math.sin(n)) * night); g.globalAlpha = night; });
+    const at = {}; STARS.forEach((s, n) => { const h = skyPlace(s, o), q = p(h.alt, h.az); if (!q) return; at[s.id] = q; const r = Math.max(.6, 2.4 - .55 * s.mag); if (s.mag < 1.6 && !globalThis.PIX) { const gl = g.createRadialGradient(q[0], q[1], 0, q[0], q[1], r * 5); gl.addColorStop(0, TINT[s.c] + '55'); gl.addColorStop(1, TINT[s.c] + '00'); g.fillStyle = gl; g.fillRect(q[0] - r * 5, q[1] - r * 5, r * 10, r * 10); } dot(g, q[0], q[1], r, TINT[s.c], (.85 + .15 * Math.sin(n)) * night); g.globalAlpha = night; });
     for (const ls of Object.values(CONS)) for (const l of ls) line(g, l.map(x => at[x]), 'rgba(160,185,255,.13)', .6); g.globalAlpha = 1; }
   // the Sun, by day and as it rises or sets
   const sq = p(Math.max(a, 0), sun.az); if (sq && a > -3) { const low = smooth(20, 0, a), warm = [255, Math.round(250 - 70 * low), Math.round(232 - 140 * low)], k = o.oled ? .5 : 1;
-    g.globalCompositeOperation = 'screen'; const glow = g.createRadialGradient(sq[0], sq[1], 0, sq[0], sq[1], 120 + 70 * low); for (const [at, v] of [[0, 1], [.09, .85], [.14, .42], [.3, .17], [.6, .05], [1, 0]]) glow.addColorStop(at, `rgba(${warm},${v * k})`);
-    g.fillStyle = glow; g.fillRect(0, H * .2, 360, gy - H * .2); g.globalCompositeOperation = 'source-over'; dot(g, sq[0], sq[1], 14, low > .6 ? '#ffd090' : '#ffffff'); }
+    if (globalThis.PIX) { g.globalCompositeOperation = 'screen'; for (const [r, al] of [[52, .12], [34, .16], [22, .3]]) { g.globalAlpha = al * k; pixDisc(g, sq[0], sq[1], r, `rgb(${warm})`); } g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; pixDisc(g, sq[0], sq[1], 14, low > .6 ? '#ffd090' : '#ffffff'); }
+    else { g.globalCompositeOperation = 'screen'; const glow = g.createRadialGradient(sq[0], sq[1], 0, sq[0], sq[1], 120 + 70 * low); for (const [at, v] of [[0, 1], [.09, .85], [.14, .42], [.3, .17], [.6, .05], [1, 0]]) glow.addColorStop(at, `rgba(${warm},${v * k})`);
+    g.fillStyle = glow; g.fillRect(-EX, H * .2, 360 + 2 * EX, gy - H * .2); g.globalCompositeOperation = 'source-over'; dot(g, sq[0], sq[1], 14, low > .6 ? '#ffd090' : '#ffffff'); } }
   for (const [n, col] of PLANETS.slice(0, 5)) { const h = horizon(planet(n, o.date), o.date, o.place), q = p(h.alt, h.az), seen = n === 'venus' ? smooth(8, -2, a) : smooth(-3, -9, a); if (q && seen > 0) { dot(g, q[0], q[1], 7, col, .12 * seen); dot(g, q[0], q[1], n === 'venus' || n === 'jupiter' ? 2.8 : 2.2, col, seen); if (o.words) text(g, n[0].toUpperCase() + n.slice(1), q[0], q[1] - 9, 9, col); } }
   const m = moon(o.date), mh = horizon(m, o.date, o.place), mq = p(mh.alt, mh.az); if (mq) { const px = Math.round(26 * o.k), z = m.limb - mh.parallactic, ax = poleAngle(270, 66.56, m) - mh.parallactic, key = [px, m.lit.toFixed(2), z.toFixed(0)].join(); if (o.key !== key) { o.key = key; o.img = paintMoon(px, m.lit, z, ax, o.oled); }
     g.globalCompositeOperation = a > -4 ? 'screen' : 'source-over'; g.drawImage(o.img, mq[0] - 13, mq[1] - 13, 26, 26); g.globalCompositeOperation = 'source-over'; }
   land(g, H, gy, cols[2], smooth(-12, 10, a), o.oled, sq && a > -3 ? sq[0] : null);
   note(g, o, H, `looking ${c ? 'south' : 'north'}`); }],
-['Jupiter tonight', (g, o, t, H) => { g.fillStyle = '#000'; if (!o.oled) { const s = g.createLinearGradient(0, 0, 360, H); s.addColorStop(0, '#05060f'); s.addColorStop(.6, '#0c0c1e'); s.addColorStop(1, '#141024'); g.fillStyle = s; } g.fillRect(0, 0, 360, H); stars(g, o.oled ? 90 : 170, H, o.oled, t, 70);
+['Jupiter tonight', (g, o, t, H) => { g.fillStyle = '#000'; if (!o.oled) { const s = g.createLinearGradient(0, 0, 360, H); s.addColorStop(0, '#05060f'); s.addColorStop(.6, '#0c0c1e'); s.addColorStop(1, '#141024'); g.fillStyle = s; } g.fillRect(-EX, 0, 360 + 2 * EX, H); stars(g, o.oled ? 90 : 170, H, o.oled, t, 70);
   const j = planet('jupiter', o.date), jh = horizon(j, o.date, o.place), turn = poleAngle(268.057, 64.495, j) - jh.parallactic, R = 52, cy = H * .445;
   // the moons: side and order are true, their distances drawn closer in so the planet can be seen
   const ms = jupiterMoons(o.date).map((m, i) => { const d = Math.hypot(m.x, m.y), far = R * (d <= 1 ? d : 1 + .43 * Math.sqrt(d - 1)), ux = m.x / d, uy = m.y / d, a = turn * RAD;   // x west, y north
@@ -173,17 +176,17 @@ const ART = [
   const p = (alt, az) => { const d = az - c, z = sin(f0) * sin(alt) + cos(f0) * cos(alt) * cos(d); if (alt < -3 || z < -.25) return null; const k = 330 / (1 + z); return [180 + k * cos(alt) * sin(d), cy - k * (cos(f0) * sin(alt) - sin(f0) * cos(alt) * cos(d))]; };
   if (!o.faint) o.faint = [...Array(520)].map((_, i) => ({ ra: rnd(i) * 360, dec: asin(rnd(i + 900) * 2 - 1), mag: 3.2 + rnd(i + 40) * 2, c: 'bwwyo'[Math.floor(rnd(i + 77) * 5)] }));
   const hush = y => .28 + .72 * smooth(H * .23, H * .36, y); const hours = 3 * 3600000, steps = 14;
-  [...o.faint, ...STARS.map(s => ({ ...s, ...precess(s.ra, s.dec, o.date) }))].forEach(s => { let last = null; const w = Math.max(.35, 1.9 - .38 * s.mag);
-    for (let k = steps; k >= 0; k--) { const d = new Date(o.date - k / steps * hours), h = horizon(s, d, o.place), q = p(h.alt, h.az); if (q && last) { g.globalAlpha = (1 - k / steps) * (s.mag > 3 ? .45 : .9) * hush(q[1]); line(g, [last, q], TINT[s.c], w); } last = q; }
-    g.globalAlpha = 1; if (last) dot(g, last[0], last[1], w * .9, TINT[s.c], .95 * hush(last[1])); });
+  [...o.faint.filter((s, i) => !globalThis.PIX || i % 6 === 0), ...STARS.filter(s => !globalThis.PIX || s.mag < 3).map(s => ({ ...s, ...precess(s.ra, s.dec, o.date) }))].forEach(s => { let last = null; const w = Math.max(.35, 1.9 - .38 * s.mag);
+    for (let k = steps; k >= 0; k--) { const d = new Date(o.date - k / steps * hours), h = horizon(s, d, o.place), q = p(h.alt, h.az); if (q && last) { g.globalAlpha = (1 - k / steps) * (s.mag > 3 ? .45 : .9) * hush(q[1]); if (globalThis.PIX) { g.globalAlpha = Math.min(1, (.35 + .65 * (1 - k / steps)) * (s.mag > 3 ? .6 : 1) * hush(q[1])); pixLine(g, last, q, PIXTINT[s.c] || TINT[s.c]); } else line(g, [last, q], TINT[s.c], w); } last = q; }
+    g.globalAlpha = 1; if (last) dot(g, last[0], last[1], globalThis.PIX ? .9 : w * .9, (globalThis.PIX && PIXTINT[s.c]) || TINT[s.c], .95 * hush(last[1])); });
   land(g, H, gy, air, 0, o.oled, null); note(g, o, H, `looking ${north ? 'north' : 'south'} · three hours of sky`); }],
 ['The Milky Way', (g, shown, t, H) => { const later = horizon(planet('sun', shown.date), shown.date, shown.place).alt > -12, o = Object.create(shown); if (later) o.date = comingNight(shown.date, shown.place);
   const air = night(g, H, o.oled, -18), gy = H * .90, strength = 1;
   let best = null; for (let l = -180; l < 180; l += 5) { const d = asin(cos(27.128) * cos(122.932 - l)), ra = 192.859 + atan2(cos(122.932 - l - 0) * 0 + sin(122.932 - l), -sin(27.128) * cos(122.932 - l)), h = horizon({ ra: norm(ra), dec: d }, o.date, o.place);
     const v = h.alt < 4 ? 0 : (.3 + Math.exp(-l * l / 4000)) * smooth(4, 30, h.alt) * smooth(88, 55, h.alt); if (!best || v > best.v) best = { v, az: h.az }; }
-  const c = Math.round(best.az / 5) * 5, p = (alt, az) => { const d = ((az - c + 540) % 360) - 180; return alt < 0 || Math.abs(d) > 100 ? null : [180 + d / 90 * 180, gy - alt / 90 * H * .62]; };
-  const w = Math.round(Math.min(360 * o.k, 540)), h = Math.round(w * gy / 360), key = [Math.round(o.date / 3e5), o.place.lat, o.place.lon, w, o.oled, c].join(); if (o.key !== key) { o.key = key; o.img = paintMilky(w, h, gy, gy, c, o.date, o.place, strength * (o.oled ? .85 : 1)); }
-  g.drawImage(o.img, 0, 0, 360, gy); stars(g, Math.round((o.oled ? 180 : 420) * strength), gy, o.oled, t, 130);
+  const c = Math.round(best.az / 5) * 5, p = (alt, az) => { const d = ((az - c + 540) % 360) - 180; return alt < 0 || Math.abs(d) > Math.min(100 + EX / 2, 168) ? null : [180 + d / perUnit(), gy - alt / 90 * H * .62]; };
+  const wide = 360 + 2 * EX, w = Math.round(Math.min(wide * o.k, globalThis.PIX ? 1e4 : 540)), h = Math.round(w * gy / wide), key = [Math.round(o.date / 3e5), o.place.lat, o.place.lon, w, o.oled, c].join(); if (o.key !== key) { o.key = key; o.img = paintMilky(w, h, gy, gy, c, o.date, o.place, strength * (o.oled ? .85 : 1)); }
+  g.drawImage(o.img, -EX, 0, wide, gy); stars(g, Math.round((o.oled ? 180 : 420) * strength), gy, o.oled, t, 130);
   STARS.forEach((s, n) => { const hz = skyPlace(s, o), q = p(hz.alt, hz.az); if (!q || s.mag > 3.2) return; const r = Math.max(.5, 2.1 - .5 * s.mag); if (s.mag < 1.2) dot(g, q[0], q[1], r * 3, TINT[s.c], .10); dot(g, q[0], q[1], r, TINT[s.c], strength); });
   land(g, H, gy, air, 0, o.oled, null); shown.key = o.key; shown.img = o.img; note(g, o, H, `${later ? 'tonight at ' + clockOf(o.date) + ' · ' : ''}looking ${toward(c)}`); }] ];
 
@@ -195,19 +198,24 @@ if (typeof document !== 'undefined') {
   const list = times.length ? times.flatMap(at => ART.map(a => [a, at])) : ART.map(a => [a, null]).concat([[ART[2], 'noon']]);
   const tiles = list.map(([[name, draw], at]) => { const f = document.createElement('figure'), c = document.createElement('canvas'), cap = document.createElement('figcaption'); cap.textContent = name + (at === 'noon' ? ' (at noon)' : ''); f.append(c, cap); $('grid').append(f); c.onclick = () => { open = tiles.find(x => x.c === c); $('full').style.display = 'flex'; frame(); }; return { c, draw, at, keep: {} }; });
   if (q.has('measure')) { const out = []; for (const [name, draw] of ART) { const c = document.createElement('canvas'); c.width = 1080; c.height = 2340; const g = c.getContext('2d'); g.setTransform(3, 0, 0, 3, 0, 0); const o = { k: 3, date: new Date(q.get('at')), place, oled: false, words: false };
-      const run = () => { const a = performance.now(); draw(g, o, 0, 780); g.getImageData(0, 0, 1, 1); return Math.round(performance.now() - a); }; const first = run(), again = run(); out.push([name, first, again, o.img ? o.img.width + ' x ' + o.img.height : 'none']); }
+      const x = { draw }, run = () => { const a = performance.now(); if (q.has('pixel')) pixels(c, g, x, o, 1080, 2340); else draw(g, o, 0, 780); g.getImageData(0, 0, 1, 1); return Math.round(performance.now() - a); }; const first = run(), again = run(); const kept = q.has('pixel') ? x.pkeep.img : o.img; out.push([name, first, again, kept ? kept.width + ' x ' + kept.height : 'none']); }
     document.title = 'MEASURE ' + JSON.stringify(out); }
   let open = null; $('full').onclick = () => { $('full').style.display = 'none'; open = null; frame(); };
   const noon = () => { const d = new Date(); d.setHours(12, 0, 0, 0); return d; };
-  function paint(c, x, H, H_) { const r = c.getBoundingClientRect(); if (!r.width) return; const w = Math.round(r.width * devicePixelRatio); c.width = w; c.height = Math.round(w * H / 360);
-    const g = c.getContext('2d'); g.setTransform(w / 360, 0, 0, w / 360, 0, 0); const o = x.keep; o.k = w / 360; o.date = x.at === 'noon' ? noon() : x.at ? new Date(x.at) : new Date(); o.place = place; o.oled = $('oled').checked; o.words = $('words').checked;
-    if ($('pixel').checked) { const small = x.small || (x.small = document.createElement('canvas')), pk = x.pkeep || (x.pkeep = {}); small.width = 180; small.height = Math.round(H / 2); const sg = small.getContext('2d'); sg.setTransform(.5, 0, 0, .5, 0, 0);
-      Object.assign(pk, { k: .5, date: o.date, place, oled: o.oled, words: o.words }); globalThis.PIX = true; x.draw(sg, pk, 0, H); globalThis.PIX = false; inked(small);
-      g.imageSmoothingEnabled = false; g.drawImage(small, 0, 0, 180, small.height, 0, 0, 360, small.height * 2); g.imageSmoothingEnabled = true; if (o.words) text(g, pk.said, 180, H * .235, 12, 'rgba(230,233,245,.8)'); }
-    else x.draw(g, o, 0, H);
+  function paint(c, x, H) { const px = $('pixel').checked, full = c.parentNode.id === 'full', ratio = devicePixelRatio; c.style.width = c.style.height = '';
+    if (full) { c.style.width = '100vw'; c.style.height = '100vh'; }
+    const r = c.getBoundingClientRect(); if (!r.width) return; let w = Math.round(r.width * ratio), hh = Math.round(full ? r.height * ratio : w * H / 360);
+    if (px && !full) { const d = Math.max(1, Math.floor(w / 180)); w = 180 * d; hh = 390 * d; c.style.width = w / ratio + 'px'; }   // a preview is a small phone with whole dots
+    c.width = w; c.height = hh; if (full && !px) H = hh * 360 / w;
+    const g = c.getContext('2d'); g.setTransform(w / 360, 0, 0, w / 360, 0, 0); const o = x.keep; o.k = w / 360; EX = 0; o.date = x.at === 'noon' ? noon() : x.at ? new Date(x.at) : new Date(); o.place = place; o.oled = $('oled').checked; o.words = $('words').checked;
+    if ($('pixel').checked) { pixels(c, g, x, o, c.width, c.height); }
+    else { EX = 0; x.draw(g, o, 0, H); }
+    if (px) H = x.seenH;
     text(g, o.date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), 180, H * .14, 68, '#fff'); text(g, o.date.toLocaleDateString([], { weekday: 'long', day: 'numeric', month: 'long' }), 180, H * .185, 15, '#e4e6f0');
     if (q.has('widgets')) { g.strokeStyle = 'rgba(255,255,255,.25)'; g.setLineDash([4, 4]); for (const y of [.63, .73]) g.strokeRect(16, H * y, 328, H * .085); g.setLineDash([]); for (let i = 0; i < 4; i++) { g.fillStyle = 'rgba(255,255,255,.16)'; g.beginPath(); g.roundRect(30 + i * 82, H * .875, 54, 54, 16); g.fill(); } } }
   function frame() { if (open) paint($('full').firstChild, { ...open, keep: {} }, 780); else tiles.forEach(x => paint(x.c, x, 780)); }
   ['lat', 'lon', 'oled', 'words', 'pixel'].forEach(i => $(i).onchange = () => { place.lat = +$('lat').value || 0; place.lon = +$('lon').value || 0; frame(); });
+  if (q.has('full')) { open = tiles[+q.get('full')]; $('full').style.display = 'flex'; }
+  addEventListener('resize', () => frame());
   if (!q.has('measure')) { frame(); setInterval(frame, 60000); }                              // once a minute is enough
 }
