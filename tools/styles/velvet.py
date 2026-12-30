@@ -8,7 +8,7 @@ from balancing import F, FAR, P, ball, blur, box, curve, disc, far, lin, plate, 
 
 V, B, C = 0, 1, 2                                                       # velvet, brass, cream
 SUN = unit(-.50, .66, .56); FINE = 9; WIRE = 6.4
-GREEN = [(0, "#041C19"), (.22, "#062C28"), (.44, "#083B36"), (.64, "#0A4B44"), (.84, "#125F55"), (1, "#2D8475")]      # bottle green toward blue and deep, so it stands off the lit sofa, 3 to 1, also where the launcher shades it
+GREEN = [(0, "#041C19"), (.22, "#062E29"), (.44, "#09453D"), (.64, "#0F6656"), (.84, "#1F957A"), (1, "#55CFAA")]      # deep bottle green toward blue at the seams, and in the field of light nearly the sofa's own
 GOLD = [(0, "#241305"), (.20, "#5A3510"), (.42, "#A06E24"), (.62, "#D3A047"), (.82, "#F4D588"), (1, "#FFF6D8")]
 
 
@@ -27,10 +27,10 @@ def rnd(p, r, n=9):
     return out
 
 
-def pad(p, high=22., z=0., wire=WIRE, buttons=(), holes=(), size=4.6, pull=.62):
-    """A cushion in a brass frame. buttons: where the velvet is pinned down, as (x, y) or (x, y, radius)."""
+def pad(p, high=22., z=0., wire=WIRE, buttons=(), holes=(), size=4.6, pull=.62, seams=(), way=(-.10, -.22, -16)):
+    """A cushion in a brass frame. buttons: where the velvet is pinned down, as (x, y) or (x, y, radius). seams: lines that press in, without brass. way: where the field of light lies in the cushion, and how it slants."""
     p = P(p); buttons = [(*b, size)[:3] for b in buttons]; holes = [P(h) for h in holes]
-    return [dict(kind="pad", p=p, high=high, z=z, m=V, holes=holes, pins=buttons, pull=pull)] + [tube(q, wire, B, z, True) for q in (p, *holes) if wire] + [dict(kind="stud", x=x, y=y, r=r, m=B) for x, y, r in buttons]
+    return [dict(kind="pad", p=p, high=high, z=z, m=V, holes=holes, pins=buttons, pull=pull, seams=[P(q) for q in seams], way=way)] + [tube(q, wire, B, z, True) for q in (p, *holes) if wire] + [dict(kind="stud", x=x, y=y, r=r, m=B) for x, y, r in buttons]
 
 
 def rod(p, w, z=0., end=None): return [tube(p, w, B, z, end=end)]
@@ -76,7 +76,17 @@ def height(b, X, Y):
             for x1, y1, _ in pins[i + 1:]:
                 if math.dist((x, y), (x1, y1)) < gap * 1.25: down += (.60 * bell(far(X, Y, [(x, y), (x1, y1)], False)[0], gap * .20)) ** 3       # a soft valley from button to button
         h = h * (1 - b["pull"] * blur(np.minimum(down, 1.3) ** (1 / 3), 1.2 / cell))
+    if b["seams"]:
+        down = np.zeros_like(X)
+        for q in b["seams"]: down = np.maximum(down, np.exp(-(far(X, Y, q, False)[0] / 4.2) ** 2))
+        h = h * (1 - .5 * b["pull"] * blur(down, .8 / cell))
     return b["high"] * h
+
+
+def field(b, X, Y):
+    """The one broad field, about a third of the cushion, where a hand went over it and the pile lies the other way: a clear edge below, a soft one above."""
+    xs, ys = zip(*b["p"]); cx, cy, hw, hh = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2, (max(xs) - min(xs)) / 2, (max(ys) - min(ys)) / 2; a, c, d = b["way"]; d = math.radians(d); u, v = (X - cx) / hw - a, (Y - cy) / hh - c; u, v = u * math.cos(d) + v * math.sin(d), v * math.cos(d) - u * math.sin(d); v = v + .10 * np.sin(u * 3.1 + cx) + .05 * np.sin(u * 7 + cy)
+    return step(1.12, .45, np.abs(u)) * step(-.62, -.02, v) * step(.44, .16, v)
 
 
 def noise(X, Y, wide, seed):
@@ -88,7 +98,7 @@ def noise(X, Y, wide, seed):
 
 def build(bodies, k, seed=5, size=101.):
     def lay(k, c, s, n):
-        g = (np.arange(n) + .5) / k; X, Y = np.meshgrid(((g - 54) / s + c[0]).astype(F), ((g - 54) / s + c[1]).astype(F)); z = np.full((n, n), FAR, F); N = np.zeros((n, n, 3), F); N[..., 2] = 1; M = np.zeros((n, n), np.int8); E = np.zeros((n, n), F); tops = {}
+        g = (np.arange(n) + .5) / k; X, Y = np.meshgrid(((g - 54) / s + c[0]).astype(F), ((g - 54) / s + c[1]).astype(F)); z = np.full((n, n), FAR, F); N = np.zeros((n, n, 3), F); N[..., 2] = 1; M = np.zeros((n, n), np.int8); E = np.zeros((n, n), F); L = np.zeros((n, n), F); Q = np.zeros((n, n), F); tops = {}
         for b in bodies:
             if b["kind"] == "pad":
                 on_ = far(X, Y, b["p"], True)[4]
@@ -97,10 +107,10 @@ def build(bodies, k, seed=5, size=101.):
                 for bx, by, r in b["pins"]: i, j = np.unravel_index(np.argmin(np.hypot(X - bx, Y - by)), X.shape); tops[bx, by] = b["z"] + t[i, j]
             elif b["kind"] == "stud": h, x, y, up, e = body(ball(b["x"], b["y"], b["r"], B, 0), X, Y); h = np.where(h > FAR / 2, tops[b["x"], b["y"]] + 4 + h * .8, FAR)
             else: h, x, y, up, e = body(b, X, Y)
-            on = h > z; z = np.where(on, h, z); N[on] = np.stack([x, y, up], -1)[on]; M[on] = b["m"]; E[on] = e[on]
-        return z, N, M, E, X, Y
-    z, *_, X, Y = lay(2, (54, 54), .7, 216); on = z > FAR / 2; x0, x1, y0, y1 = X[on].min(), X[on].max(), Y[on].min(), Y[on].max(); s = size / max(x1 - x0, y1 - y0); n = round(108 * k)
-    z, N, M, E, X, Y = lay(k, ((x0 + x1) / 2, (y0 + y1) / 2), s, n); on = z > FAR / 2; ks = k * s; nx, ny, nz = N[..., 0], N[..., 1], N[..., 2]
+            on = h > z; z = np.where(on, h, z); N[on] = np.stack([x, y, up], -1)[on]; M[on] = b["m"]; E[on] = e[on]; L[on] = field(b, X, Y)[on] if b["kind"] == "pad" and k > 2 else 0; Q[on] = np.clip(1 - t / b["high"], 0, 1)[on] if b["kind"] == "pad" and k > 2 else 0
+        return z, N, M, E, X, Y, L, Q
+    z, *_, X, Y, _, _ = lay(2, (54, 54), .7, 216); on = z > FAR / 2; x0, x1, y0, y1 = X[on].min(), X[on].max(), Y[on].min(), Y[on].max(); s = size / max(x1 - x0, y1 - y0); n = round(108 * k)
+    z, N, M, E, X, Y, L, Q = lay(k, ((x0 + x1) / 2, (y0 + y1) / 2), s, n); on = z > FAR / 2; ks = k * s; nx, ny, nz = N[..., 0], N[..., 1], N[..., 2]
     # the lamp, with real shadows
     lit = np.ones((n, n), F); pad_ = np.where(on, z, -200).astype(F)
     for q in np.concatenate([np.linspace(.8, 10, 14), np.linspace(11, 26, 12)]):
@@ -115,12 +125,15 @@ def build(bodies, k, seed=5, size=101.):
     a = math.radians(14); X1, Y1 = X * math.cos(a) + Y * math.sin(a), (Y * math.cos(a) - X * math.sin(a)) * .42; hand = step(-.42, .42, noise(X1, Y1, 46, seed)) - .5
     facing = np.clip(nx * SUN[0] + ny * SUN[1] + nz * SUN[2], 0, 1); lamp = np.clip((nx * SUN[0] + ny * SUN[1] + nz * SUN[2] + .55) / 1.55, 0, 1); side = np.clip(1 - nz, 0, 1); soft = blur(lit, 1.6 * ks)
     r = np.random.default_rng(3); nap = np.zeros((n, n), F)
-    for wide, much in ((.20, .6), (.44, 1.)): q = blur(r.normal(0, 1, (n, n)).astype(F), max(wide * ks * .5, 1)); nap += much * q / q.std()
-    v = (-.02 + .62 * lamp ** 1.25 + .30 * side * (.35 + .65 * np.clip(.5 + .6 * ny - .4 * nx, 0, 1)) + .20 * hand) * (.62 + .38 * soft) * (.62 + .38 * near) * (1 + .05 * nap) + .012 * nap; green = ramp(GREEN, np.clip(v, 0, 1))
+    for wide, much in ((.18, .8), (.40, 1.)): q = blur(r.normal(0, 1, (n, n)).astype(F), max(wide * ks * .5, 1)); nap += much * q / q.std()
+    away = side ** .8 * (.40 + .60 * np.clip(.55 + .6 * ny - .45 * nx, 0, 1))                                    # toward the edge that turns away from us the pile brightens
+    rim = Q ** 1.7 * step(.985, .80, Q) * (.62 + .38 * np.clip(.5 - .5 * ny + .4 * nx, 0, 1))
+    v = (.06 + .34 * rim + .30 * lamp ** 1.25 + .46 * L * (.55 + .45 * lamp) + .50 * away + .07 * hand) * (.62 + .38 * soft) * (.55 + .45 * near) * (1 + .024 * nap) + .010 * nap; green = ramp(GREEN, np.clip(v, 0, 1))
     # brass: what a round polished rod sees in the lounge, by the direction it looks
     ry = 2 * nz * ny; rx = 2 * nz * nx; rz = 2 * nz * nz - 1
     g = .37 + .15 * ry - .07 * rx + .60 * np.exp(-((rx + .45) ** 2 / .20 + (ry - .60) ** 2 / .20)) + .22 * np.exp(-(rx + .55) ** 2 / .12) * step(-.9, .2, ry) + .17 * np.exp(-((rx - .40) ** 2 / .5 + (ry + .72) ** 2 / .16))      # one lamp, a pale wall beside it, and low the warm floor
-    g = g * (.62 + .38 * lit) * (.45 + .55 * near) * (1 - .62 * step(.50, .08, nz)); gold = ramp(GOLD, np.clip(g, 0, 1))
+    g = g * (.62 + .38 * lit) * (.45 + .55 * near) * (1 - .62 * step(.50, .08, nz)); rand = blur(on.astype(F), .9 * ks); g = g * (1 - .62 * step(.80, .56, rand))                                  # at its very outside the brass sees the dark room: a thin brown line
+    gold = ramp(GOLD, np.clip(g, 0, 1))
     cream = lin("#F6E7C6") * (np.array([1.04, 1, .92], F) * (.42 + .80 * facing * lit)[..., None] * near[..., None])
     pic = np.where((M == V)[..., None], green, np.where((M == B)[..., None], gold, cream)); return np.clip(pic, 0, 1), on.astype(F)
 
@@ -134,8 +147,8 @@ def _phone():
     def ear(y, d):
         turn = lambda q: turned(q, d, 66, y); return pad(turn(rnd([(76, y - 12), (47, y - 14), (47, y + 14), (76, y + 12)], 7)), 12, 17) + pad(turn(box(36, y - 17, 13, 34, 6)), 8, 22, 4.6)
     return spin(pad(curve("64,11 76,14 87,30 91,54 87,78 76,94 64,97 60,84 66,72 69,54 66,36 60,24", True), 17, 0) + ear(20, -14) + ear(88, 14), 42)
-def _messages(): return pad(curve("54,10 88,16 101,44 88,72 60,79 46,83 21,102 20,74 8,60 7,38 22,16", True), 17, 0, buttons=((31, 45), (54, 45), (77, 45)), size=6.6)
-def _camera(): return pad(box(5, 26, 98, 66, 15), 20, 0) + pad(rnd("34,27 40,12 68,12 74,27", 5), 8, -5) + rod("17,22 24,22", 10, -3) + pad(disc(54, 59, 25), 10, 15, 7.5) + ring(54, 59, 11.5, 5.5, 24) + [ball(54, 59, 5, B, 22)] + [ball(89, 40, 4.6, B, 16)]
+def _messages(): return pad(curve("54,10 88,16 101,44 88,72 60,79 46,83 21,102 20,74 8,60 7,38 22,16", True), 19, 0, buttons=((31, 45), (54, 45), (77, 45)), size=6, seams=("10,45 31,45", "77,45 98,45"), way=(-.06, -.46, -8))
+def _camera(): return pad(box(5, 26, 98, 66, 15), 22, 0, buttons=[(x, y, 3.6) for x, y in ((19, 42), (89, 42), (19, 77), (89, 77))], way=(-.30, -.30, -14)) + pad(rnd("34,27 40,12 68,12 74,27", 5), 9, -5) + rod("17,22 24,22", 10, -3) + pad(disc(54, 59, 22.5), 11, 26, 5) + ring(54, 59, 9.5, 3.8, 36) + [ball(54, 59, 3.8, B, 36)]
 def _calendar(): return pad(box(8, 20, 92, 81, 14), 22, 0, buttons=[(x, y, 9 if (x, y) == (64, 65) else 5.2) for x, y in grid((24, 44, 64, 84), (46, 65, 84))], pull=.75) + rod("13,23 95,23", 16, 6) + [tube([(x, 9), (x, 25)], 9, B, 12) for x in (32, 76)]
 def _music():
     head = lambda x, y: pad(turned(disc(x, y, 18, 14), -20, x, y), 16, 8)
@@ -151,8 +164,9 @@ def _bank(): return pad(rnd("54,5 104,37 4,37", 7), 14, 4) + [ball(54, 26, 5, B,
 def _coffee(): return [tube(disc(81, 56, 14), 7.5, B, -4, True)] + pad(rnd("16,38 82,38 79,66 64,87 34,87 19,66", 14), 20, 0) + rod("17,38 81,38", 11, 6) + bolster("12,97 86,97", 15, 11, 4, 5.6) + rod(wavy(38, 27, 5, 4), 6) + rod(wavy(60, 27, 5, 4), 6)
 def _pets():
     """A sitting cat from the front."""
-    eye = lambda x: [ball(x, 36, 6, B, 29), tube([(x, 32.5), (x, 39.5)], 2.8, V, 34.5)]
-    return bolster(curve("64,92 88,95 101,84 101,69 94,56"), 14, 11, -16, 5) + pad(curve("40,50 68,50 79,68 86,88 78,102 54,103 30,102 22,88 29,68", True), 22, 0) + pad(disc(43, 98, 11, 7), 8, 18, 4.6) + pad(disc(65, 98, 11, 7), 8, 18, 4.6) + rod(curve("36,57 45,63 54,65 63,63 72,57"), 6.5, 19) + pad(rnd("27,4 45,17 63,17 81,4 86,31 80,47 66,58 42,58 28,47 22,31", 7), 18, 16) + [ball(54, 67, 5.4, B, 26)] + eye(42) + eye(66) + [plate(rnd("50,45 58,45 54,50", 2), 4, B, 33)]
+    eye = lambda x: [ball(x, 36, 6.4, B, 29), ball(x, 36, 3.1, V, 35)]; a = [math.radians(d) for d in range(-14, 195, 12)]
+    head = [(82, 3)] + [(54 + 33 * math.cos(q), 34 + 26 * math.sin(q)) for q in a] + [(26, 3), (43, 12), (65, 12)]
+    return bolster(curve("64,92 88,95 101,84 101,69 94,56"), 14, 11, -16, 5) + pad(curve("40,50 68,50 79,68 86,88 78,102 54,103 30,102 22,88 29,68", True), 22, 0, way=(-.10, -.06, -20)) + pad(disc(43, 98, 11, 7), 8, 18, 3.6) + pad(disc(65, 98, 11, 7), 8, 18, 3.6) + rod(curve("36,57 45,63 54,65 63,63 72,57"), 5.4, 19) + pad(rnd(head, 5), 18, 16, way=(-.05, -.34, -8)) + [ball(54, 67, 5, B, 26)] + eye(41) + eye(67) + [plate(rnd("50.5,46 57.5,46 54,50.5", 2), 4, B, 33)]
 
 
 HAS = "phone messages camera calendar music clock car bank coffee pets".split()
@@ -163,4 +177,4 @@ def draw(job, px=432, dark=False):
     o = np.clip(np.stack([np.asarray(i) for i in im], -1), 0, 1); o[..., :3] /= np.maximum(o[..., 3:], 1e-3); return Image.fromarray((np.clip(o, 0, 1) * 255 + .5).astype(np.uint8), "RGBA")
 
 
-STYLE = dict(name="Velvet and Brass", has=HAS, draw=draw, halo=.9)
+STYLE = dict(name="Velvet and Brass", has=HAS, draw=draw, halo=.02)
