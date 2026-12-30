@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T18:09:49Z",
+ "at": "2026-12-30T19:09:54Z",
  "releases": [
   {
    "name": "1.52",
@@ -742,7 +742,7 @@
   {
    "name": "1.71.1",
    "title": "Three small mends",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "A weather card gets its forecast by itself",
@@ -764,6 +764,37 @@
   },
   {
    "name": "1.72",
+   "title": "Your dock, and light by day",
+   "state": "now",
+   "items": [
+    {
+     "t": "A dock of your own: glass, frosted, solid or none, in any color",
+     "s": "done"
+    },
+    {
+     "t": "Light by day and dark at night, with the real sunrise and sunset",
+     "s": "done"
+    },
+    {
+     "t": "Dark menus no longer turn the wallpaper to night",
+     "s": "done"
+    },
+    {
+     "t": "Settings show what you change",
+     "s": "done"
+    },
+    {
+     "t": "The new wallpaper replaces the old one everywhere, if you like",
+     "s": "done"
+    },
+    {
+     "t": "Tested on nine screens",
+     "s": "now"
+    }
+   ]
+  },
+  {
+   "name": "After 1.72",
    "title": "Real weather on home",
    "state": "next",
    "items": [
@@ -866,7 +897,7 @@
      "who": "chrome"
     },
     {
-     "t": "Closed test with a small group: 1.7 is with the testers, 1.71 is with Google for review",
+     "t": "Closed test with a small group: 1.7 is with the testers, newer versions are with Google for review",
      "s": "now"
     },
     {
