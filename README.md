@@ -251,13 +251,13 @@ Water, gardens and creatures that take their time.
 
 For whoever loves a song, a ride, a map or a good book.
 
-| **Balloon Morning** | **Coast Road** | **Front Row** | **Lift-off** |
+| **Somebody Has To** | **Balloon Morning** | **Coast Road** | **Front Row** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/balloon-morning/preview/motion.webp" width="200" alt="Balloon Morning"> | <img src="wallpapers/coast-road/preview/motion.webp" width="200" alt="Coast Road"> | <img src="wallpapers/front-row/preview/motion.webp" width="200" alt="Front Row"> | <img src="wallpapers/lift-off/preview/motion.webp" width="200" alt="Lift-off"> |
-| Hot-air balloons over a valley that is still asleep. | The top is down, and the sun is in no hurry. | Lights, hands and the song everybody knows. | Past the clouds and on to the stars. |
-| <img src="wallpapers/balloon-morning/preview/thumb-night.webp" width="100" alt="Balloon Morning, night"> | <img src="wallpapers/coast-road/preview/thumb-night.webp" width="100" alt="Coast Road, night"> | <img src="wallpapers/front-row/preview/thumb-day.webp" width="100" alt="Front Row, day"> | <img src="wallpapers/lift-off/preview/thumb-night.webp" width="100" alt="Lift-off, night"> |
+| <img src="wallpapers/somebody-has-to/preview/tall.webp" width="200" alt="Somebody Has To"> | <img src="wallpapers/balloon-morning/preview/motion.webp" width="200" alt="Balloon Morning"> | <img src="wallpapers/coast-road/preview/motion.webp" width="200" alt="Coast Road"> | <img src="wallpapers/front-row/preview/motion.webp" width="200" alt="Front Row"> |
+| Somebody has to push the sun up the hill, and is glad to do it. By night the moon stays for a rest. | Hot-air balloons over a valley that is still asleep. | The top is down, and the sun is in no hurry. | Lights, hands and the song everybody knows. |
+|  | <img src="wallpapers/balloon-morning/preview/thumb-night.webp" width="100" alt="Balloon Morning, night"> | <img src="wallpapers/coast-road/preview/thumb-night.webp" width="100" alt="Coast Road, night"> | <img src="wallpapers/front-row/preview/thumb-day.webp" width="100" alt="Front Row, day"> |
 
-[See all 15](gallery/wonder.md)
+[See all 16](gallery/wonder.md)
 
 ### Shapes and calm
 

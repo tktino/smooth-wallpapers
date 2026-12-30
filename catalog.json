@@ -4097,6 +4097,146 @@
    }
   },
   {
+   "id": "somebody-has-to",
+   "name": "Somebody Has To",
+   "kind": "scene",
+   "category": "wonder",
+   "about": "Somebody has to push the sun up the hill, and is glad to do it. By night the moon stays for a rest.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "sun",
+    "moon",
+    "hill",
+    "grass",
+    "little person",
+    "felt",
+    "happy",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#2A5633",
+    "#1F5161",
+    "#7F875D",
+    "#E4C888"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/somebody-has-to/preview/thumb.webp",
+     "bytes": 2414,
+     "sha256": "f34e3cad46b094d56a442c897a9f45733b6821b85c5668f4184bd3f19d0bef0d",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/somebody-has-to/preview/tall.webp",
+     "bytes": 12430,
+     "sha256": "97dc387614c6d20f05063da1bce1f5f35b97a791362c08cd46b05a45063e18d1",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/somebody-has-to/preview/wide.webp",
+     "bytes": 11652,
+     "sha256": "4c40e75b2451d5dadaac3bd238c16ce6dc5b40c090cb6326d2e7877894fe4af8",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/somebody-has-to/tall-1.webp",
+      "bytes": 200238,
+      "sha256": "3b08e834f02a672e282118b72935efc01504ab749d4cbaf5c035b327140e5b0a",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/somebody-has-to/wide-1.webp",
+      "bytes": 271684,
+      "sha256": "734479297448490a21e23a6e5a73fd26b992341017cb80c4412f2d431f5eb005",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/somebody-has-to/front-tall-1.webp",
+      "bytes": 21240,
+      "sha256": "2d99d1039fe4cca031c64f8296fd2cfa90e5c2ce453c021cfeb7c0cf6d41e06a",
+      "w": 1082,
+      "h": 1208
+     },
+     "frontWide": {
+      "path": "wallpapers/somebody-has-to/front-wide-1.webp",
+      "bytes": 25268,
+      "sha256": "478917f510729b032a524a609fa3fcf5a69c9a72b707000cbe61984b07b47001",
+      "w": 2200,
+      "h": 744
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/somebody-has-to/tall-3.webp",
+      "bytes": 258164,
+      "sha256": "c8513b8ed4556d4e5642595a0aae4468f423ab4af090b56bd3aa968e8bfeba37",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/somebody-has-to/wide-3.webp",
+      "bytes": 280054,
+      "sha256": "8b44571f436f3c165e6bbff0383319a22c5ae986ce9aeb5d468b6f097b793646",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/somebody-has-to/front-tall-3.webp",
+      "bytes": 16528,
+      "sha256": "768adf892f6eca04ee4138582accff5d501731940b2128781445ec6b5da939ad",
+      "w": 1082,
+      "h": 1208
+     },
+     "frontWide": {
+      "path": "wallpapers/somebody-has-to/front-wide-3.webp",
+      "bytes": 19400,
+      "sha256": "a8b0a5a6c7560f5d3b7d096ae5944c47c498d9493af6c4aabe4f0237d252b315",
+      "w": 2200,
+      "h": 744
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/somebody-has-to/depth-tall.webp",
+     "bytes": 1152,
+     "sha256": "c08a24563d71df8b21e3ba5685c0d35ca9b8fb882182b1859151a19bcaba044b",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/somebody-has-to/depth-wide.webp",
+     "bytes": 1682,
+     "sha256": "393238fc6d2e8d89b90c6f629c43543904ad09a27bf4ea629d998e8efacaa769",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.246
+    ],
+    "wide": [
+     0.5,
+     0.262
+    ]
+   }
+  },
+  {
    "id": "stay-a-little-longer",
    "name": "Stay a Little Longer",
    "kind": "scene",

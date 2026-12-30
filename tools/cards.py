@@ -730,6 +730,14 @@ def hatched(s, night, dock):
     s.lay(b, inside * np.exp(-((s.e - .75) / .55) ** 2) * np.clip((tooth - .30) / .2, 0, 1) * .9)
 
 
+def scarf(s, night, dock):
+    """A thin cord of twisted wool, dark red: the scarf of the one who pushes the sun."""
+    v = around(s, 24, 1.0); inside = soft(s.e * 3); o = (s.e - .95) / .95; k = 1 if not night else .92
+    s.lay("#0A0F1C", np.exp(-(np.maximum(s.e - 1.7, 0) / .7) ** 1.4) * inside * .22); wide = 1.80 + .06 * np.sin(2 * np.pi * 5 * v / 24 + .3) + .05 * np.sin(2 * np.pi * 11 * v / 24 + 1.7); body = soft((wide - s.e) * 2.6) * inside
+    ply = np.sqrt(np.clip(1 - (((v + 1.0 * s.e) % 2 - 1) / 1.12) ** 2, 0, 1)); lit = (.62 + .22 * np.sqrt(np.clip(1 - o ** 2, 0, 1)) + .22 * ply) * k
+    s.lay(np.clip(rgb("#B03527" if not night else "#742430") * lit[..., None], 0, 1), body)
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 def window(s, night, dock):
     """A plain gray window: light above and left, black below and right, a navy bar at the top, and a sunken white list. The dock is the same gray plate without the bar and the list."""
@@ -825,6 +833,7 @@ OF = {
     "pearl-rising": ("shell-and-lacquer", inlay, 0, 24, 24, "Lora", "Soft", "Pearl Rising", "Shimmering shell in dark lacquer, and a pearl over a calm sea.", ("#14241F", "#F4F1E8", "#0D6B52"), ("#F3EEE2", "#0A1026", "#7FE0D0")),
     "before-the-tide": ("built-of-sand", sandrim, 0, 24, 24, "Lora", "Soft", "Before the Tide", "An afternoon at the beach that stays, even when the tide comes in.", ("#2C2419", "#FBF4E3", "#B5291D"), ("#F6ECD8", "#121B36", "#FFC45E")),
     "kingfisher": ("colored-pencil", hatched, 0, 24, 24, "Lora", "Soft", "Kingfisher", "Drawn one stroke at a time.", ("#1F2A3A", "#FAF5E8", "#B8431A"), ("#F3EDE0", "#14203A", "#FFA766")),
+    "somebody-has-to": ("little-movers", scarf, 0, 24, 18, "Nunito", "Soft", "Somebody Has To", "Up you go, sun.", ("#14202B", "#FAF1DC", "#B0451A"), ("#EEF1FA", "#131D3C", "#FFC65C")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

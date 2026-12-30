@@ -61,7 +61,8 @@
     "what-the-stone-kept",
     "pearl-rising",
     "before-the-tide",
-    "kingfisher"
+    "kingfisher",
+    "somebody-has-to"
    ]
   },
   {
@@ -117,7 +118,8 @@
     "what-the-stone-kept",
     "pearl-rising",
     "before-the-tide",
-    "kingfisher"
+    "kingfisher",
+    "somebody-has-to"
    ]
   },
   {
@@ -187,7 +189,8 @@
     "the-way-over",
     "hive-hour",
     "one-quiet-lily",
-    "down-to-the-bay"
+    "down-to-the-bay",
+    "somebody-has-to"
    ]
   },
   {
@@ -14607,6 +14610,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 24
+    }
+   }
+  },
+  {
+   "id": "somebody-has-to",
+   "name": "Somebody Has To",
+   "kind": "scene",
+   "about": "Up you go, sun.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "somebody-has-to",
+   "icons": "little-movers",
+   "shape": "Soft",
+   "font": "Nunito",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/somebody-has-to/preview/day.webp",
+     "bytes": 57812,
+     "sha256": "8e07c5390c0e1bc880a3d4678c8ccd19c6068c2c1b622d3fe847aacda9207914",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/somebody-has-to/preview/night.webp",
+     "bytes": 50560,
+     "sha256": "c0240ed3448e78d5dba75ada1321cbfd4b094934bf52ae24f2218c92ff30d41d",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/somebody-has-to/day/border.webp",
+     "bytes": 7838,
+     "sha256": "e8e0d623cf5398672f265139c07030ba658b292fbc77491302ea0bf8f66957c8",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/somebody-has-to/day/dock.webp",
+     "bytes": 9968,
+     "sha256": "265d0975245d2c7b039a2f20f35880d82ab561b463d716c347a047d4bac894a9",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/somebody-has-to/day/plate-0.webp",
+     "bytes": 1366,
+     "sha256": "2f9c7c569afe68b9f2bc3b7eb9e0c8c6cddd64d1acb0c34f424f4cf602381ad3",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/somebody-has-to/day/plate-1.webp",
+     "bytes": 1174,
+     "sha256": "4d9b52770c2f2fd20922a78576da0b98d25f821bc3a670640eb626f6757fbb18",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/somebody-has-to/day/plate-2.webp",
+     "bytes": 1492,
+     "sha256": "8fa0bf009d06ff2a585c21de828ffe3d039a5d93adce1439389c458239c262c6",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/somebody-has-to/day/tile.webp",
+     "bytes": 44,
+     "sha256": "d1ba741421401f17086936357444416356e638302ce6a35160d08f706fc58b01",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/somebody-has-to/night/border.webp",
+     "bytes": 6908,
+     "sha256": "28741a60e11750de8bb03e366a73deacae56c2fd31d361e811f1a36cf5e5d680",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/somebody-has-to/night/dock.webp",
+     "bytes": 8852,
+     "sha256": "591843cb06629128d4bb62fe5e619917d065e6d5f242bf8d7ef67dd675af0699",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/somebody-has-to/night/plate-0.webp",
+     "bytes": 662,
+     "sha256": "ecb43c2aff6d78ec30107529a3731a39d3a8ab62abd2a8cc4e9f3fd760b0d4a2",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/somebody-has-to/night/plate-1.webp",
+     "bytes": 652,
+     "sha256": "d3db3a9846f7a6871409591b78c8b15007e81998c8d4ee7a818275da9dc2d54f",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/somebody-has-to/night/plate-2.webp",
+     "bytes": 728,
+     "sha256": "a87def609d31cc0da799ba69eaba2c1eef9144eeb70190a8ec6bc161eca6f10a",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/somebody-has-to/night/tile.webp",
+     "bytes": 44,
+     "sha256": "91ee279759de49427731e84c5157858113ab513df796882162ecb24eb3acabba",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 39728,
+   "day": {
+    "ink": "#14202B",
+    "panel": "#FAF1DC",
+    "accent": "#B0451A",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#14202B",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 18
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 18
+    }
+   },
+   "night": {
+    "ink": "#EEF1FA",
+    "panel": "#131D3C",
+    "accent": "#FFC65C",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#EEF1FA",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 18
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 18
     }
    }
   },

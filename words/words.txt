@@ -1048,6 +1048,9 @@ Bright Metal	Blankes Metall
 Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.	Kleine Dinge aus dickem, poliertem Metall, in denen sich der Raum spiegelt. Hier und da ein Tropfen Limettengrün.
 Balancing Act	Balanceakt
 Fat rings, pills and balls in glossy black and white, stacked into things, each with one part in red.	Dicke Ringe, Pillen und Kugeln in glänzendem Schwarz und Weiß, zu Dingen gestapelt, jedes mit einem Teil in Rot.
+Somebody Has To	Einer muss es ja tun
+Somebody has to push the sun up the hill, and is glad to do it. By night the moon stays for a rest.	Einer muss die Sonne den Hügel hinaufschieben und tut es gern. Nachts macht der Mond hier Pause.
+Up you go, sun.	Rauf mit dir, Sonne.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -2102,6 +2105,9 @@ Bright Metal	Métal brillant
 Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.	De petits objets en métal épais et poli où se reflète la pièce. Çà et là, une goutte de vert citron.
 Balancing Act	Numéro d'équilibre
 Fat rings, pills and balls in glossy black and white, stacked into things, each with one part in red.	Gros anneaux, pilules et boules en laque noire et blanche, empilés en objets, chacun avec une seule pièce rouge.
+Somebody Has To	Il faut bien quelqu'un
+Somebody has to push the sun up the hill, and is glad to do it. By night the moon stays for a rest.	Il faut bien quelqu'un pour pousser le soleil en haut de la colline, et c'est un plaisir. La nuit, la lune s'y repose.
+Up you go, sun.	Allez, soleil, on monte.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3164,6 +3170,9 @@ Bright Metal	Metal brillante
 Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.	Pequeños objetos de metal grueso y pulido que reflejan la sala. Aquí y allá, una gota de verde lima.
 Balancing Act	En equilibrio
 Fat rings, pills and balls in glossy black and white, stacked into things, each with one part in red.	Aros gruesos, píldoras y bolas en negro y blanco brillantes, apilados en objetos, cada uno con una pieza roja.
+Somebody Has To	Alguien tiene que hacerlo
+Somebody has to push the sun up the hill, and is glad to do it. By night the moon stays for a rest.	Alguien tiene que empujar el sol colina arriba, y lo hace con gusto. De noche, la luna se queda a descansar.
+Up you go, sun.	Arriba, sol.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4244,6 +4253,9 @@ Bright Metal	かがやく金属
 Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.	まわりの部屋を映す、厚くなめらかな金属の小さなものたち。ところどころにライムグリーンをひとしずく。
 Balancing Act	つみかさね
 Fat rings, pills and balls in glossy black and white, stacked into things, each with one part in red.	つややかな黒と白の太い輪や玉、丸い棒を積み重ねました。どれもひとつだけ赤いところがあります。
+Somebody Has To	だれかがやらなくちゃ
+Somebody has to push the sun up the hill, and is glad to do it. By night the moon stays for a rest.	だれかが太陽を丘の上まで押さなくちゃ。それがなんだか楽しそう。夜は、月もここでひと休みします。
+Up you go, sun.	さあ、お日さま、のぼろう。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5324,3 +5336,6 @@ Bright Metal	빛나는 금속
 Small things of thick, polished metal that mirror the room around them. Now and then a drop of lime green.	주변 방을 비추는 두툼하고 매끈한 금속으로 만든 작은 물건들. 군데군데 라임빛 한 방울.
 Balancing Act	균형 잡기
 Fat rings, pills and balls in glossy black and white, stacked into things, each with one part in red.	반짝이는 검정과 하양의 굵은 고리와 알약 모양, 공을 쌓아 만들었어요. 저마다 한 곳만 빨간색이에요.
+Somebody Has To	누군가는 해야 하니까
+Somebody has to push the sun up the hill, and is glad to do it. By night the moon stays for a rest.	누군가는 해를 언덕 위로 밀어 올려야 해요. 그 일이 즐거워 보여요. 밤에는 달도 이곳에서 쉬어 가요.
+Up you go, sun.	자, 해야, 올라가자.
