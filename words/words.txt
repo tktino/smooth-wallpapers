@@ -1059,6 +1059,8 @@ The party goes on, quietly.	Das Fest geht weiter, ganz leise.
 Velvet and Brass	Samt und Messing
 Small cushions of deep green velvet in slim brass frames, some held down by a brass button.	Kleine Polster aus tiefgrünem Samt in schmalen Messingrahmen, manche von einem Messingknopf gehalten.
 Small things carved of milky alabaster, lit from behind, with honey light in every hollow.	Kleine Dinge aus milchigem Alabaster, von hinten beleuchtet, mit Honiglicht in jeder Vertiefung.
+At Home in the Anemone	Zu Hause in der Anemone
+A clownfish rests among the soft arms of its anemone. At night the water grows dark, and it stays where it is safe.	Ein Clownfisch ruht zwischen den weichen Armen seiner Anemone. Nachts wird das Wasser dunkel, und er bleibt, wo er sicher ist.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -2125,6 +2127,8 @@ Velvet and Brass	Velours et laiton
 Small cushions of deep green velvet in slim brass frames, some held down by a brass button.	Petits coussins de velours vert profond, cerclés de laiton, parfois retenus par un bouton de laiton.
 Alabaster	Albâtre
 Small things carved of milky alabaster, lit from behind, with honey light in every hollow.	Petits objets d'albâtre laiteux, éclairés par derrière, une lumière de miel dans chaque creux.
+At Home in the Anemone	Chez lui dans l’anémone
+A clownfish rests among the soft arms of its anemone. At night the water grows dark, and it stays where it is safe.	Un poisson-clown se repose entre les bras souples de son anémone. La nuit, l’eau s’assombrit, et il reste là où il est à l’abri.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3199,6 +3203,8 @@ Velvet and Brass	Terciopelo y latón
 Small cushions of deep green velvet in slim brass frames, some held down by a brass button.	Pequeños cojines de terciopelo verde oscuro con marcos finos de latón, algunos sujetos por un botón.
 Alabaster	Alabastro
 Small things carved of milky alabaster, lit from behind, with honey light in every hollow.	Cositas talladas en alabastro lechoso, iluminadas por detrás, con luz de miel en cada hueco.
+At Home in the Anemone	En casa, en la anémona
+A clownfish rests among the soft arms of its anemone. At night the water grows dark, and it stays where it is safe.	Un pez payaso descansa entre los brazos suaves de su anémona. De noche el agua se oscurece, y él se queda donde está a salvo.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4291,6 +4297,8 @@ Velvet and Brass	ベルベットと真鍮
 Small cushions of deep green velvet in slim brass frames, some held down by a brass button.	深い緑のベルベットの小さなクッションを、細い真鍮の枠に。ところどころに真鍮のボタン。
 Alabaster	アラバスター
 Small things carved of milky alabaster, lit from behind, with honey light in every hollow.	乳白色のアラバスターを彫った小さな品々。後ろから光が透け、くぼみには蜂蜜色の灯り。
+At Home in the Anemone	イソギンチャクのわが家
+A clownfish rests among the soft arms of its anemone. At night the water grows dark, and it stays where it is safe.	やわらかなイソギンチャクの腕の間で、カクレクマノミがひと休み。夜は水が暗くなり、安全な場所でじっとしています。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5383,3 +5391,5 @@ Velvet and Brass	벨벳과 황동
 Small cushions of deep green velvet in slim brass frames, some held down by a brass button.	가는 황동 테를 두른 짙은 초록 벨벳의 작은 쿠션들. 군데군데 황동 단추가 달려 있어요.
 Alabaster	알라바스터
 Small things carved of milky alabaster, lit from behind, with honey light in every hollow.	뒤에서 빛을 받는 우윳빛 설화석고 조각들. 오목한 곳마다 꿀빛이 고여 있어요.
+At Home in the Anemone	말미잘 속 우리 집
+A clownfish rests among the soft arms of its anemone. At night the water grows dark, and it stays where it is safe.	흰동가리가 말미잘의 부드러운 촉수 사이에서 쉬고 있어요. 밤이면 물이 어두워지고, 안전한 곳에 그대로 머물러요.

@@ -281,13 +281,13 @@ Small pictures of big pixels, always moving.
 
 Water, gardens and creatures that take their time.
 
-| **Down to the Bay** | **One Quiet Lily** | **Coral Reef** | **Butterfly Garden** |
+| **At Home in the Anemone** | **Down to the Bay** | **One Quiet Lily** | **Coral Reef** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/down-to-the-bay/preview/tall.webp" width="200" alt="Down to the Bay"> | <img src="wallpapers/one-quiet-lily/preview/tall.webp" width="200" alt="One Quiet Lily"> | <img src="wallpapers/coral-reef/preview/motion.webp" width="200" alt="Coral Reef"> | <img src="wallpapers/butterfly-garden/preview/motion.webp" width="200" alt="Butterfly Garden"> |
-| A gap between two dunes with tall grass, and quiet water behind it. First light by day, a few stars by night. | A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it. | A sea turtle glides over a bright reef. | Two butterflies, and more flowers than they can visit. |
-|  |  | <img src="wallpapers/coral-reef/preview/thumb-night.webp" width="100" alt="Coral Reef, night"> | <img src="wallpapers/butterfly-garden/preview/thumb-night.webp" width="100" alt="Butterfly Garden, night"> |
+| <img src="wallpapers/clownfish/preview/tall.webp" width="200" alt="At Home in the Anemone"> | <img src="wallpapers/down-to-the-bay/preview/tall.webp" width="200" alt="Down to the Bay"> | <img src="wallpapers/one-quiet-lily/preview/tall.webp" width="200" alt="One Quiet Lily"> | <img src="wallpapers/coral-reef/preview/motion.webp" width="200" alt="Coral Reef"> |
+| A clownfish rests among the soft arms of its anemone. At night the water grows dark, and it stays where it is safe. | A gap between two dunes with tall grass, and quiet water behind it. First light by day, a few stars by night. | A water lily on still, dark water. At night it half closes, and the moon lies in strips beside it. | A sea turtle glides over a bright reef. |
+|  |  |  | <img src="wallpapers/coral-reef/preview/thumb-night.webp" width="100" alt="Coral Reef, night"> |
 
-[See all 12](gallery/nature.md)
+[See all 13](gallery/nature.md)
 
 ### Hobbies and wonders
 

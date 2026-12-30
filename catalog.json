@@ -1,7 +1,7 @@
 {
  "format": 1,
  "home": "https://raw.githubusercontent.com/tktino/smooth-wallpapers/main/",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "categories": [
   {
    "id": "made-by-hand",
@@ -348,6 +348,147 @@
   }
  ],
  "wallpapers": [
+  {
+   "id": "clownfish",
+   "name": "At Home in the Anemone",
+   "kind": "scene",
+   "category": "nature",
+   "about": "A clownfish rests among the soft arms of its anemone. At night the water grows dark, and it stays where it is safe.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-30",
+   "tags": [
+    "clownfish",
+    "fish",
+    "anemone",
+    "sea",
+    "reef",
+    "water",
+    "calm",
+    "realistic",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#2D7382",
+    "#1F3B28",
+    "#CCCCAB",
+    "#968659"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/clownfish/preview/thumb.webp",
+     "bytes": 6572,
+     "sha256": "69bfbe84a1daddd92c3f6fe7fc621056ae726e9200fdc3d06dedb361a77d896a",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/clownfish/preview/tall.webp",
+     "bytes": 23382,
+     "sha256": "d1cd4429e6d6f44af9f55435f73814cb4449295f6551acede0f6d342fc5a462c",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/clownfish/preview/wide.webp",
+     "bytes": 23682,
+     "sha256": "bf8cbcf15533e184662717a344c481afea873f19e6ca4cb7e2a1a127afd9e3d0",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/clownfish/tall-1.webp",
+      "bytes": 314528,
+      "sha256": "6f4d3313c79b7421d3e69784c1519f3d8c54930554e3e6ac0c9fd535fb9fc1aa",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/clownfish/wide-1.webp",
+      "bytes": 344114,
+      "sha256": "bab92df02040525fa5cac78c22c5ca25f02383c4cb94f9f7e85e8d89934289e7",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/clownfish/front-tall-1.webp",
+      "bytes": 119902,
+      "sha256": "444633e31bda73e2ae702c58f428dc40525acc54abd762795b91f4d159111fdc",
+      "w": 1082,
+      "h": 1309
+     },
+     "frontWide": {
+      "path": "wallpapers/clownfish/front-wide-1.webp",
+      "bytes": 161172,
+      "sha256": "9b05ea7d4b25b096c89be17cfc295f121b46a888c4d21037a8d68c4deb55113f",
+      "w": 2200,
+      "h": 779
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/clownfish/tall-3.webp",
+      "bytes": 142846,
+      "sha256": "8b5812a7982ed04135cba412dd409822609ad7d8867b25eb22a3caaa5bd0ba67",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/clownfish/wide-3.webp",
+      "bytes": 186512,
+      "sha256": "864e202635b9711b0e2439d9f57d5758d83cbd3cd72815b8676069bc35bd59fd",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/clownfish/front-tall-3.webp",
+      "bytes": 90418,
+      "sha256": "7c9f849e264c91eee2dcba405bc7ec6cc2409150b82de33e2b69350f53342e6c",
+      "w": 1082,
+      "h": 1309
+     },
+     "frontWide": {
+      "path": "wallpapers/clownfish/front-wide-3.webp",
+      "bytes": 131646,
+      "sha256": "e6da135d4d8e6ae9934293579ce253984d9cf16a612f1f9f8e8d64f1f772e199",
+      "w": 2200,
+      "h": 779
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/clownfish/depth-tall.webp",
+     "bytes": 4170,
+     "sha256": "fcc8876aea5690db8435712706f11db86fcabf191bcde200a2115dbb90bc1024",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/clownfish/depth-wide.webp",
+     "bytes": 6994,
+     "sha256": "6669c81a6ed2334a5e404942efef52ed0afe845deb24c3f8d18594966d687395",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.3091
+    ],
+    "wide": [
+     0.5,
+     0.3064
+    ]
+   }
+  },
   {
    "id": "after-the-shears",
    "name": "After the Shears",

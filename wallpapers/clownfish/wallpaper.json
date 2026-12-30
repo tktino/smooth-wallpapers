@@ -1,0 +1,49 @@
+{
+  "id": "clownfish",
+  "name": "At Home in the Anemone",
+  "kind": "scene",
+  "category": "nature",
+  "about": "A clownfish rests among the soft arms of its anemone. At night the water grows dark, and it stays where it is safe.",
+  "added": "2026-12-30",
+  "tags": [
+    "clownfish",
+    "fish",
+    "anemone",
+    "sea",
+    "reef",
+    "water",
+    "calm",
+    "realistic",
+    "day and night"
+  ],
+  "lights": [
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp",
+      "frontTall": "front-tall-1.webp",
+      "frontWide": "front-wide-1.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp",
+      "frontTall": "front-tall-3.webp",
+      "frontWide": "front-wide-3.webp"
+    }
+  ],
+  "peak": {
+    "tall": [
+      0.5,
+      0.3091
+    ],
+    "wide": [
+      0.5,
+      0.3064
+    ]
+  },
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}
