@@ -10,10 +10,11 @@ from patchwork import soft as _soft
 F = np.float32
 K, O = 9, 16                                                                     # dots to a unit; the empty border
 W = 108 + 2 * O; G = W * K
+CRISP = .55                                                                      # edges as on a wall, not as on soap
 ABOVE = .30                                                                      # how far from above we look
 SUN = np.array([-.62, -.58, .47]); SUN = SUN / np.linalg.norm(SUN)               # from the upper left, low over the wall
-DAY = dict(sun=((0, .24, .48, .72, .93, 1), "#B04E5C #EB917F #F9B7A5 #FFCDBB #FFD3C2 #FFF1E8"), shade=((0, .35, .7, 1), "#5C1A34 #8E3148 #B34F5E #CB7478"), back="#FF7455", water="#0B7C99 #22B4C4 #7BE3DF", mirror="#FF9A8E", gleam="#F2FFFB", ball="#B0600A #F4B20C #FFE534 #FFF9B0", glow=0.)
-NIGHT = dict(sun=((0, .24, .48, .78, 1), "#3A2A56 #5E4A7C #866A97 #BC9FCB #DFCBE8"), shade=((0, .35, .7, 1), "#120C28 #21173C #31234F #43335F"), back="#7A4A88", water="#061A38 #0D3858 #2A6A8A", mirror="#5E4A7C", gleam="#C6DCF0", ball="#B86A1C #F0AC48 #FFD27C #FFEDB8", glow=1.)
+DAY = dict(sun=((0, .24, .48, .72, .93, 1), "#8F3846 #C2584F #E07A68 #EF9983 #F6AE98 #FFE2D0"), shade=((0, .35, .7, 1), "#4A1230 #7A2741 #9E4052 #B85A60"), back="#FF6A4A", water="#0A6F8E #1FB2C2 #9CF0E4", mirror="#C85A5E", gleam="#F6FFFC", ball="#B0600A #F4B20C #FFE534 #FFF9B0", glow=0.)
+NIGHT = dict(sun=((0, .24, .48, .72, .93, 1), "#643852 #AC6A6C #ECA795 #FCC5AB #FFD6BC #FFF1DF"), shade=((0, .35, .7, 1), "#150C2E #251843 #3A285C #523E6C"), back="#A0507A", water="#061A38 #11486A #4A9CB0", mirror="#5E3A5C", gleam="#FFE3C0", ball="#B86A1C #F0AC48 #FFD27C #FFEDB8", glow=1.)
 
 
 def soft(x, y, w, h, r=8): return _soft(x, y, w, h, r, 24)
@@ -21,8 +22,8 @@ def soft(x, y, w, h, r=8): return _soft(x, y, w, h, r, 24)
 
 # ---- what a thing is made of; z is how far it stands out toward us
 
-def wall(*shapes, z=20., r=2., melt=0., lean=None): return ("wall", shapes, z, r, melt, lean)
-def niche(*shapes, z=6., r=.9, water=False): return ("niche", shapes, z, r, water, None)
+def wall(*shapes, z=20., r=2., melt=0., lean=None): return ("wall", shapes, z, r * CRISP, melt, lean)
+def niche(*shapes, z=6., r=.9, water=None): return ("niche", shapes, z, r, water, None)     # water: how far down its level line lies, 0 at the top of the opening, 1 at the foot
 def ball(x, y, r, z): return ("ball", (x, y, r), z, 0, 0, None)
 
 
@@ -50,15 +51,18 @@ def _round(d, r): t = np.clip(r - d, 0, r); q = 1.06 * r; return q - np.sqrt(q *
 
 
 def relief(parts):
-    H = np.full((G, G), -99, F); M = np.zeros((G, G), np.uint8); B = []
+    H = np.full((G, G), -99, F); M = np.zeros((G, G), np.uint8); B = []; V = np.zeros((G, G, 2), F)
     for kind, s, z, r, more, lean in parts:
         if kind == "ball":
             B.append((*s, z)); continue
         d = _all(s, more if kind == "wall" else 0.)
         if kind == "wall":
             h = np.where(d > 0, (z if lean is None else lean(X_, Y_)) - _round(d, r), -99); on = h > H; H = np.where(on, h, H); M[on] = 0
-        else: H = np.where(d > 0, np.minimum(H, z), np.where(H > z, np.maximum(H - _round(-d, r), z), H)); M[d > 0] = 1 if more else 0
-    return H, M, B
+        else:
+            H = np.where(d > 0, np.minimum(H, z), np.where(H > z, np.maximum(H - _round(-d, r), z), H)); on = d > 0; M[on] = 0
+            if more is not None:
+                x, y = X_[on], Y_[on]; a, b = y.min() + more * (y.max() - y.min()), y.max(); V[on] = np.stack([(x - x.min()) / (x.max() - x.min()), (y - a) / (b - a)], -1); M[on & (V[..., 1] > -.06)] = 1
+    return H, M, B, V
 
 
 def _blur(a, s):
@@ -68,7 +72,7 @@ def _ramp(v, r): xs, cs = r; cs = [lin(c) for c in cs.split()]; return np.stack(
 
 def see(parts):
     """What meets the eye at every dot: where it is, how it leans, whether the sun reaches it, how much sky it has."""
-    H, M, B = relief(parts); top = int(H.max() * ABOVE * K) + 1; dz = 1 / (ABOVE * K); at = np.full((G, G), -1, np.int32); Z = np.zeros((G, G), F); side = np.zeros((G, G), bool); rows = np.arange(G * G, dtype=np.int32).reshape(G, G)
+    H, M, B, V = relief(parts); top = int(H.max() * ABOVE * K) + 1; dz = 1 / (ABOVE * K); at = np.full((G, G), -1, np.int32); Z = np.zeros((G, G), F); side = np.zeros((G, G), bool); rows = np.arange(G * G, dtype=np.int32).reshape(G, G)
     for n in range(top, -1, -1):                                                 # from the nearest layer back to the wall behind
         z = n * dz; h = np.full((G, G), -99, F); h[n:] = H[:G - n]; steep = h > z + dz * 2.2; new = (at < 0) & (h >= max(z, .01)); at[new] = rows[new] - n * G; Z[new] = np.where(steep, z, h)[new]; side[new] = steep[new]
     hit = at >= 0; i = np.where(hit, at, 0); solid = np.maximum(H, -1.5); g = _blur(solid, .9); gy, gx = np.gradient(g); gy, gx = gy * K, gx * K
@@ -89,25 +93,21 @@ def see(parts):
         up = np.zeros(len(j), F)
         for t in (.7, 1.4, 2.4, 3.8, 5.6, 8, 11, 15, 20, 27): o = int(round(math.sin(a) * t * K)) * G + int(round(math.cos(a) * t * K)); up = np.maximum(up, (bare[np.clip(start + o, 0, G * G - 1)] - z) / t)
         sky += 1 - up / np.sqrt(1 + up * up)
-    return hit, j, n[hit], z, m, sun, sky / 12, M
+    return hit, j, n[hit], z, m, sun, sky / 12, V
 
 
 def paint(parts, night=False):
-    c = NIGHT if night else DAY; hit, j, n, z, m, sun, sky, M = see(parts); face = n @ SUN; low = np.clip(face, 0, 1); lit = sun * step(-.02, .10, face); y, x = np.divmod(j, G)
+    c = NIGHT if night else DAY; hit, j, n, z, m, sun, sky, V = see(parts); face = n @ SUN; low = np.clip(face, 0, 1) * (1 - .20 * step(.35, .9, -n[:, 0])); lit = sun * step(-.02, .10, face); y, x = np.divmod(j, G)
     full = lambda v: (lambda a: (a.__setitem__(hit, v), a)[1])(np.zeros((G, G) + v.shape[1:], F)); g = np.random.default_rng(7); fine = _blur(g.normal(size=(G, G)).astype(F), 1.6); wide = _blur(g.normal(size=(G // 6 + 1,) * 2).astype(F), 5); wide = np.asarray(Image.fromarray(wide).resize((G, G), Image.BICUBIC), F)
     grain = 1 + .020 * np.clip(fine / fine.std(), -2.5, 2.5) + .018 * wide / wide.std(); grain = grain[hit][:, None]
     inside = np.maximum(_blur(hit.astype(F), 5 * K), .02); back = (_blur(full(lit * low), 5 * K) / inside)[hit]                            # light thrown back by the lit walls around
     shade = _ramp(sky * (.80 + .20 * np.clip(-n[:, 1] + .3, 0, 1)) - .10 * np.clip(n[:, 0] + n[:, 1], 0, 1), c["shade"]) + lin(c["back"]) * (np.clip(1.15 - sky, 0, 1) * back * .62)[:, None]
     C = (shade * (1 - lit)[:, None] + _ramp(low, c["sun"]) * (.90 + .10 * sky)[:, None] * lit[:, None]) * grain
     w = m == 1
-    if w.any():                                                                  # still water: the wall above it hangs in it upside down
-        on = M == 1; run = np.zeros((G, G), F)
-        for r in range(1, G): run[r] = (run[r - 1] + 1) * on[r]
-        tall = run.copy()
-        for r in range(G - 2, -1, -1): tall[r] = np.where(on[r] & on[r + 1], tall[r + 1], tall[r])
-        d = run.ravel()[j[w]] / K; h = np.maximum(tall.ravel()[j[w]] / K, 1); X, Y = x[w] / K, y[w] / K; v = d / h; edge = h * .30 + np.sin(X * .30 + 1) * .4 + np.sin(X * .11 + 2) * .4; hang = step(.5, -.5, d - edge)
-        q = _ramp(v, ((0, .55, 1), c["water"])); s = sun[w]; q = q * (.52 + .48 * s)[:, None]; k = np.clip(hang, 0, 1) * .92; q = q * (1 - k)[:, None] + lin(c["mirror"]) * (k * (.42 + .58 * s))[:, None]
-        near = np.abs(d - h * np.where(X % 23 > 11.5, .62, .76) + .25 * np.sin(X * .5)); a = step(.34, .10, near) * step(.15, .8, np.sin(X * .546)) * (.15 + .6 * s); C[w] = q * (1 - a)[:, None] + lin(c["gleam"]) * a[:, None]     # a few still, level streaks, none of them bent
+    if w.any():                                                                  # one level surface: deep under the wall at the back, clear and light in front
+        u, v = V.reshape(-1, 2)[j[w]].T; sh = sun[w]; q = _ramp(v, ((0, .45, 1), c["water"])); k = step(.20, .02, v) * .35; q = q * (1 - k)[:, None] + lin(c["mirror"]) * k[:, None]; q = q * (.40 + .60 * sh)[:, None]; tall = np.maximum(1 / np.maximum(np.abs(np.gradient(V[..., 1], axis=0)).ravel()[j[w]] * K, 1e-3), 4); a = np.zeros(len(v), F)
+        for at, l, r in ((.30, .14, .46), (.52, .50, .90), (.76, .28, .62)): a += step(.42, .14, np.abs(v - at) * tall) * step(l, l + .10, u) * step(r, r - .10, u)
+        a = np.clip(a, 0, 1) * (.22 + .63 * sh); q = q * (1 - a)[:, None] + lin(c["gleam"]) * a[:, None]; t = step(-.03, .03, v)[:, None]; C[w] = C[w] * (1 - t) + q * t
     b = m == 2
     if b.any():
         v = np.clip(low[b] * (.25 + .75 * lit[b]) + .16 * sky[b], 0, 1); C[b] = _ramp(v if not night else .45 + .5 * np.clip(n[b][:, 2], 0, 1), ((0, .38, .72, 1), c["ball"])) + (lin("#F0705A") * (np.clip(.25 - low[b], 0, 1) * .7)[:, None] if not night else 0)
@@ -133,12 +133,21 @@ def _across(q): return turned(q, -45)
 def _cap(d, q): return [(54 + d * (x - 54), y) for x, y in P(q)]
 
 
+def _arch(x, top, w, foot): return [(x - w / 2, foot)] + [(x + w / 2 * math.cos(t), top + w / 2 + w / 2 * math.sin(t)) for t in np.linspace(math.pi, 2 * math.pi, 40)] + [(x + w / 2, foot)]
+def _bow(a, b, y=30, k=.0083): return [(x, y + k * (x - 54) ** 2) for x in np.linspace(a, b, 60)]
+
+
+# each has at least one of the three things the house by the pool is made of: an arch, steps, a long hard shadow
 THINGS = dict(
-    phone=[wall((_across([(x, 28 + .0083 * (x - 54) ** 2) for x in range(13, 96)]), 25), z=20, r=2.6), niche((_across([(x, 28 + .0083 * (x - 54) ** 2) for x in range(39, 70)]), 9.5), z=6), *[p for d in (1, -1) for p in (wall(_across(_cap(d, soft(0, 28, 36, 38, 17.5))), z=29, r=3), niche(_across(disc(54 - d * 36, 47, 10, n=140)), z=11))]],
-    messages=[wall(soft(2, 6, 68, 50, 16), "14,46 34,50 12,69", z=17, r=2.6, melt=2), niche(soft(10.5, 14.5, 51, 33, 9), z=6), wall(soft(32, 39, 74, 50, 16), "74,82 94,78 97,104", z=28, r=3, melt=2), *[niche(disc(x, 64, 7.4, n=100), z=16) for x in (50, 69, 88)], ball(88, 64, 6.8, 27)],
-    camera=[wall(soft(30, 12, 48, 30, 4), z=13), wall(soft(38, 6, 32, 30, 3), z=19), wall(soft(4, 26, 100, 70, 8), z=22, r=3), wall(disc(54, 62, 32, n=160), z=31, r=2.6), niche(disc(54, 62, 24, n=160), z=20), niche(disc(54, 62, 17.5, n=160), z=11, water=True), ball(18, 18, 9, 9)],
-    calendar=[wall(soft(5, 16, 98, 88, 7), z=20, r=3), wall(soft(5, 16, 98, 23, 7), z=30, r=2.8), *[wall(soft(x - 5.5, 4, 11, 27, 5.5), z=37, r=3.4) for x in (31, 77)], *[niche(soft(x - 7.5, y - 6.5, 15, 13, 1.5), z=8) for y in (53, 71, 89) for x in (20, 42.7, 65.3, 88)], ball(65.3, 71, 7, 19)],
-    music=[wall(("41,28 41,86", 12), ("93,16 93,74", 12), z=11, r=2.6), wall("35,15 99,2 99,26 35,39", z=27, r=2.6), *[p for x, y in ((25, 87), (77, 75)) for p in (wall(turned(disc(x, y, 22, 17, n=140), -18, x, y), z=18, r=3.4), wall(turned(disc(x - 3, y - 2.4, 13.5, 9.5, n=140), -18, x, y), z=27, r=3))]],
-    home=[wall(soft(75, 8, 15, 40, 2), z=14), wall("14,50 54,16 94,50 94,98 14,98", z=16), wall("54,5 107,49 98,59 54,23 10,59 1,49", z=27, r=2.4), niche([(38, 98), (38, 72)] + [(54 + 16 * math.cos(t), 72 + 16 * math.sin(t)) for t in np.linspace(math.pi, 2 * math.pi, 24)] + [(70, 98)], z=4, water=True), wall(soft(28, 90, 52, 13, 1.5), z=22), wall(soft(20, 97, 68, 9, 1.5), z=29)],
+    phone=[*[wall(_across(_cap(d, q)), z=z, r=2.) for d in (1, -1) for q, z in (("2,46 34,46 34,58 2,58", 27), ("-4,57 40,57 40,69 -4,69", 33))], wall((_across(_bow(8, 100)), 25), z=22, r=2.4), niche((_across(_bow(20, 88)), 8.5), z=12, water=-.10)],
+    messages=[wall(soft(2, 6, 68, 50, 13), "14,46 34,50 12,69", z=17, melt=2), niche(soft(10.5, 14.5, 51, 33, 6), z=6), wall(soft(32, 39, 74, 50, 13), "74,82 94,78 97,104", z=28, r=2.4, melt=2), *[niche(_arch(x, 53, 14, 76), z=15) for x in (50, 69, 88)], ball(88, 66, 6.6, 23)],
+    camera=[wall(soft(28, 14, 52, 30, 2), z=12), wall(soft(36, 7, 36, 30, 2), z=18), wall(soft(9, 18, 17, 20, 2), z=14), wall(soft(4, 26, 100, 70, 5), z=22, r=2.4), wall(disc(54, 62, 32, n=160), z=31), niche(disc(54, 62, 25, n=160), z=23), niche(disc(54, 62, 19.5, n=160), z=14, water=.42)],
+    calendar=[wall(soft(5, 16, 98, 88, 4), z=20, r=2.4), wall(soft(5, 16, 98, 22, 4), z=30), *[wall(soft(x - 5.5, 4, 11, 27, 5.5), z=37, r=3) for x in (31, 77)], *[niche(_arch(x, y - 8, 14, y + 7), z=7) for y in (52, 71, 90) for x in (20, 42.7, 65.3, 88)], ball(65.3, 71.5, 6.4, 17)],
+    music=[wall(("41,28 41,84", 12), ("93,16 93,74", 12), z=11), wall("35,15 99,2 99,26 35,39", z=27), *[wall(turned(disc(77 - k, 75 - .8 * k, a, b, n=140), -18, 77, 75), z=z, r=2.2) for k, a, b, z in ((0, 22, 17, 17), (2.4, 13.5, 9.5, 25))], ball(27, 82, 19, 12)],
+    home=[wall(soft(75, 8, 15, 40, 1), z=14), wall("14,50 54,16 94,50 94,98 14,98", z=16), wall("54,5 107,49 98,59 54,23 10,59 1,49", z=27), niche(_arch(54, 55, 32, 98), z=6, water=.46), wall(soft(28, 90, 52, 13, 1), z=22), wall(soft(20, 97, 68, 9, 1), z=29)],
+    weather=[ball(79, 29, 22, 20), *[wall((f"{x + 4},72 {x - 6},101", 9), z=11) for x in (31, 55, 79)], wall(disc(26, 58, 21, n=120), disc(52, 41, 26, n=140), disc(83, 58, 20, n=120), soft(5, 52, 98, 27, 12), z=17), wall(disc(29, 60, 14, n=100), disc(51, 48, 19, n=100), disc(73, 61, 12, n=100), soft(15, 56, 70, 18, 9), z=24), wall(disc(35, 62, 7.5, n=100), disc(49, 55, 12, n=100), soft(27.5, 57, 36, 12.5, 6), z=31)],
+    food=[wall(("13,40 13,101", 9), z=14), wall(soft(2, 27, 22, 19, 9), *[(f"{x},8 {x},34", 5.6) for x in (4.8, 13, 21.2)], z=14), wall(curve("90,6 99,10 104,24 104,44 100,56 90,58", n=12), ("94.5,50 94.5,101", 9.5), z=14), wall(disc(55, 55, 30, n=160), z=17), niche(disc(55, 55, 24.5, n=160), z=12.5), niche(disc(55, 55, 18.5, n=160), z=8), ball(55, 55, 9.5, 8)],
+    car=[wall("17,52 29,20 80,20 95,52", z=16, r=2.4), wall(soft(2, 46, 104, 34, 9), z=22, r=2.4), *[niche(_arch(x, 27, w, 47), z=6, water=.45) for x, w in ((42, 19), (67, 21))], *[p for x in (28, 80) for p in (niche(_arch(x, 61, 40, 84), z=8), wall(disc(x, 82, 16, n=140), z=20), wall(disc(x, 82, 8.5, n=100), z=28))], wall(soft(95, 53, 12, 9, 2), z=28)],
+    bank=[wall(soft(12, 38, 84, 50, 1), z=17), *[niche(_arch(x, 45, 15.5, 88), z=4, water=.58) for x in (29.3, 54, 78.7)], *[wall((f"{x},44 {x},84", 9), z=25) for x in (17, 41.7, 66.3, 91)], wall("54,1 107,32 107,41 1,41 1,32", z=29), niche("54,11 84,29 24,29", z=17), wall(soft(7, 84, 94, 10, 1), z=30), wall(soft(1, 93, 106, 11, 1), z=38)],
 )
-STYLE = dict(name="Pink Plaster", has=tuple(THINGS), draw=draw, halo=.9, edge=.35)
+STYLE = dict(name="Pink Plaster", has=tuple(THINGS), draw=draw, halo=.95, edge=.8)
