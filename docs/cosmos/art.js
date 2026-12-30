@@ -124,7 +124,7 @@ const toward = az => ['north', 'north-east', 'east', 'south-east', 'south', 'sou
 const clockOf = d => d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
 /** The first dark enough moment from [date] on; where summer nights never get dark, the darkest of the next day. */
 function comingNight(date, place) { let low = null; for (let m = 0; m <= 1440; m += 10) { const d = new Date(+date + m * 6e4), a = horizon(planet('sun', d), d, place).alt; if (a <= -14) return d; if (!low || a < low.a) low = { a, d }; } return low.d; }
-const note = (g, o, H, s) => { if (o.words) text(g, s, 180, H * .235, 12, 'rgba(230,233,245,.72)'); };
+const note = (g, o, H, s) => { o.said = s; if (o.words && !globalThis.PIX) text(g, s, 180, H * .235, 12, 'rgba(230,233,245,.72)'); };
 
 const ART = [
 ['Moon tonight', (g, o, t, H) => { g.fillStyle = '#000'; if (!o.oled) { const s = g.createRadialGradient(180, H * .44, 40, 180, H * .44, H * .62); s.addColorStop(0, '#101528'); s.addColorStop(.5, '#090d1c'); s.addColorStop(1, '#04060e'); g.fillStyle = s; } g.fillRect(0, 0, 360, H);
@@ -165,7 +165,7 @@ const ART = [
   const ms = jupiterMoons(o.date).map((m, i) => { const d = Math.hypot(m.x, m.y), far = R * (d <= 1 ? d : 1 + .43 * Math.sqrt(d - 1)), ux = m.x / d, uy = m.y / d, a = turn * RAD;   // x west, y north
     const west = ux * far, north = uy * far; return { ...m, sx: west * Math.cos(a) - north * Math.sin(a), sy: -(north * Math.cos(a) + west * Math.sin(a)), col: ['#f4e3a1', '#e8eef6', '#cbbca6', '#9a8e82'][i], size: [3.6, 3.2, 5.0, 4.5][i] }; });
   const moon_ = m => { const x = 180 + m.sx, y = cy + m.sy, s = g.createRadialGradient(x - m.size * .35, y - m.size * .35, 0, x, y, m.size); s.addColorStop(0, '#fff'); s.addColorStop(.45, m.col); s.addColorStop(1, '#3a3430'); if (!o.oled) dot(g, x, y, m.size * 2.4, m.col, .07); g.fillStyle = s; g.beginPath(); g.arc(x, y, m.size, 0, 7); g.fill(); };
-  const names = () => { if (!o.words) return; const taken = []; for (const m of [...ms].sort((p, q) => p.sx - q.sx)) { const x = 180 + m.sx, w = m.name.length * 5.2; for (const y of [cy + m.sy + m.size + 12, cy + m.sy - m.size - 6]) { const box = [x - w / 2, y - 9, x + w / 2, y + 2]; if (taken.every(t => box[2] < t[0] || box[0] > t[2] || box[3] < t[1] || box[1] > t[3]) && Math.hypot(x - 180, y - 4 - cy) > R + 7) { taken.push(box); text(g, m.name, x, y, 9, 'rgba(220,224,240,.7)'); break; } } } };
+  const names = () => { if (!o.words || globalThis.PIX) return; const taken = []; for (const m of [...ms].sort((p, q) => p.sx - q.sx)) { const x = 180 + m.sx, w = m.name.length * 5.2; for (const y of [cy + m.sy + m.size + 12, cy + m.sy - m.size - 6]) { const box = [x - w / 2, y - 9, x + w / 2, y + 2]; if (taken.every(t => box[2] < t[0] || box[0] > t[2] || box[3] < t[1] || box[1] > t[3]) && Math.hypot(x - 180, y - 4 - cy) > R + 7) { taken.push(box); text(g, m.name, x, y, 9, 'rgba(220,224,240,.7)'); break; } } } };
   ms.filter(m => !m.near).forEach(moon_); const key = [o.k].join(); if (o.key !== key) { o.key = key; o.img = paintJupiter(R, o.k); }
   g.save(); g.translate(180, cy); g.rotate(-turn * RAD); const size = o.img.width / o.k; g.drawImage(o.img, -size / 2, -size / 2, size, size); g.restore(); ms.filter(m => m.near).forEach(moon_); names();
   note(g, o, H, jh.alt > 0 ? `${Math.round(jh.alt)}° up in the ${toward(jh.az)}` : 'below your horizon now'); }],
@@ -189,7 +189,7 @@ const ART = [
 
 if (typeof document !== 'undefined') {
   const $ = i => document.getElementById(i), q = new URLSearchParams(location.search);
-  const place = { lat: +(q.get('lat') ?? 51.48), lon: +(q.get('lon') ?? 0) }; $('lat').value = place.lat; $('lon').value = place.lon; $('oled').checked = q.has('oled'); $('words').checked = q.has('words');
+  const place = { lat: +(q.get('lat') ?? 51.48), lon: +(q.get('lon') ?? 0) }; $('lat').value = place.lat; $('lon').value = place.lon; $('oled').checked = q.has('oled'); $('pixel').checked = q.has('pixel') || $('pixel').defaultChecked; $('words').checked = q.has('words');
   $('here').onclick = () => navigator.geolocation.getCurrentPosition(p => { $('lat').value = place.lat = +p.coords.latitude.toFixed(2); $('lon').value = place.lon = +p.coords.longitude.toFixed(2); frame(); });
   const times = (q.get('at') || '').split(',').filter(Boolean);
   const list = times.length ? times.flatMap(at => ART.map(a => [a, at])) : ART.map(a => [a, null]).concat([[ART[2], 'noon']]);
@@ -200,10 +200,14 @@ if (typeof document !== 'undefined') {
   let open = null; $('full').onclick = () => { $('full').style.display = 'none'; open = null; frame(); };
   const noon = () => { const d = new Date(); d.setHours(12, 0, 0, 0); return d; };
   function paint(c, x, H, H_) { const r = c.getBoundingClientRect(); if (!r.width) return; const w = Math.round(r.width * devicePixelRatio); c.width = w; c.height = Math.round(w * H / 360);
-    const g = c.getContext('2d'); g.setTransform(w / 360, 0, 0, w / 360, 0, 0); const o = x.keep; o.k = w / 360; o.date = x.at === 'noon' ? noon() : x.at ? new Date(x.at) : new Date(); o.place = place; o.oled = $('oled').checked; o.words = $('words').checked; x.draw(g, o, 0, H);
+    const g = c.getContext('2d'); g.setTransform(w / 360, 0, 0, w / 360, 0, 0); const o = x.keep; o.k = w / 360; o.date = x.at === 'noon' ? noon() : x.at ? new Date(x.at) : new Date(); o.place = place; o.oled = $('oled').checked; o.words = $('words').checked;
+    if ($('pixel').checked) { const small = x.small || (x.small = document.createElement('canvas')), pk = x.pkeep || (x.pkeep = {}); small.width = 180; small.height = Math.round(H / 2); const sg = small.getContext('2d'); sg.setTransform(.5, 0, 0, .5, 0, 0);
+      Object.assign(pk, { k: .5, date: o.date, place, oled: o.oled, words: o.words }); globalThis.PIX = true; x.draw(sg, pk, 0, H); globalThis.PIX = false; inked(small);
+      g.imageSmoothingEnabled = false; g.drawImage(small, 0, 0, 180, small.height, 0, 0, 360, small.height * 2); g.imageSmoothingEnabled = true; if (o.words) text(g, pk.said, 180, H * .235, 12, 'rgba(230,233,245,.8)'); }
+    else x.draw(g, o, 0, H);
     text(g, o.date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), 180, H * .14, 68, '#fff'); text(g, o.date.toLocaleDateString([], { weekday: 'long', day: 'numeric', month: 'long' }), 180, H * .185, 15, '#e4e6f0');
     if (q.has('widgets')) { g.strokeStyle = 'rgba(255,255,255,.25)'; g.setLineDash([4, 4]); for (const y of [.63, .73]) g.strokeRect(16, H * y, 328, H * .085); g.setLineDash([]); for (let i = 0; i < 4; i++) { g.fillStyle = 'rgba(255,255,255,.16)'; g.beginPath(); g.roundRect(30 + i * 82, H * .875, 54, 54, 16); g.fill(); } } }
   function frame() { if (open) paint($('full').firstChild, { ...open, keep: {} }, 780); else tiles.forEach(x => paint(x.c, x, 780)); }
-  ['lat', 'lon', 'oled', 'words'].forEach(i => $(i).onchange = () => { place.lat = +$('lat').value || 0; place.lon = +$('lon').value || 0; frame(); });
+  ['lat', 'lon', 'oled', 'words', 'pixel'].forEach(i => $(i).onchange = () => { place.lat = +$('lat').value || 0; place.lon = +$('lon').value || 0; frame(); });
   if (!q.has('measure')) { frame(); setInterval(frame, 60000); }                              // once a minute is enough
 }

@@ -107,9 +107,11 @@ const PLANETS = [['mercury', '#c9bfb2'], ['venus', '#fff4d6'], ['mars', '#ff9a72
 const SHOWERS = [['Quadrantids', 1228, 112, 103, 230, 49, 110], ['Lyrids', 414, 430, 422, 271, 34, 18], ['Eta Aquariids', 419, 528, 506, 338, -1, 50], ['Delta Aquariids', 712, 823, 730, 340, -16, 25], ['Perseids', 717, 824, 812, 48, 58, 100], ['Orionids', 1002, 1107, 1021, 95, 16, 20], ['Leonids', 1106, 1130, 1117, 152, 22, 15], ['Geminids', 1204, 1220, 1214, 112, 33, 150], ['Ursids', 1217, 1226, 1222, 217, 76, 10]];
 
 const rnd = n => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
-const dot = (g, x, y, r, c, a = 1) => { g.globalAlpha = a; g.fillStyle = c; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); g.globalAlpha = 1; };
+const dot = (g, x, y, r, c, a = 1) => { g.globalAlpha = a; g.fillStyle = c;
+  if (globalThis.PIX && r < 3.6) { const px = Math.round(x / 2) * 2, py = Math.round(y / 2) * 2; if (r > 1 && a < .2) { g.globalAlpha = 1; return; } g.globalAlpha = Math.min(1, a * 1.7); g.fillRect(px, py, 2, 2); if (r > 1.7) { g.fillRect(px - 2, py, 6, 2); g.fillRect(px, py - 2, 2, 6); } }
+  else { g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); } g.globalAlpha = 1; };
 const text = (g, s, x, y, size = 10, c = '#8d93a8', align = 'center') => { g.fillStyle = c; g.font = `${size}px system-ui,sans-serif`; g.textAlign = align; g.fillText(s, x, y); };
-const line = (g, pts, c, w = .7) => { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); pts.forEach((p, i) => p ? (i && pts[i - 1] ? g.lineTo(...p) : g.moveTo(...p)) : 0); g.stroke(); };
+const line = (g, pts, c, w = .7) => { g.strokeStyle = c; g.lineWidth = globalThis.PIX ? Math.max(1.8, w) : w; g.beginPath(); pts.forEach((p, i) => p ? (i && pts[i - 1] ? g.lineTo(...p) : g.moveTo(...p)) : 0); g.stroke(); };
 const points = d => ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'][Math.round(d / 45) % 8];
 function ground(g, o, H, top, a, b) { if (o.oled) { g.fillStyle = '#000'; g.fillRect(0, 0, 360, H); return; } const s = g.createLinearGradient(0, 0, 0, H); s.addColorStop(0, top || '#050718'); s.addColorStop(.65, a || '#101a3c'); s.addColorStop(1, b || '#1c2750'); g.fillStyle = s; g.fillRect(0, 0, 360, H); }
 function star(g, x, y, s, t, i) { const r = Math.max(.45, 2.5 - .55 * s.mag), a = .82 + .18 * Math.sin(t * (1 + rnd(i) * 2) + i); dot(g, x, y, r, TINT[s.c], a); if (s.mag < .6) dot(g, x, y, r * 3, TINT[s.c], .1 * a); }

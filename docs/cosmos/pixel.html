@@ -1,0 +1,444 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cosmos, pixel art</title>
+<style>
+body{margin:0;background:#101014;color:#ddd;font:14px/1.4 system-ui,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:12px 16px;position:sticky;top:0;background:#101014;z-index:1}
+input[type=number]{width:74px}button,select,input{font:inherit;background:#22222a;color:#eee;border:1px solid #444;border-radius:6px;padding:4px 8px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px;padding:8px 16px 32px}
+figure{margin:0}canvas{width:100%;aspect-ratio:9/19.5;border-radius:22px;background:#000;cursor:pointer;display:block}figcaption{padding:6px 4px;color:#aaa}
+#full{position:fixed;inset:0;background:#000;display:none;z-index:2;justify-content:center}#full canvas{width:auto;height:100vh;border-radius:0}
+</style>
+<header><b>Cosmos, pixel art</b><label>lat <input id="lat" type="number" step="0.01"></label><label>lon <input id="lon" type="number" step="0.01"></label><button id="here">Use my location</button>
+<label><input id="oled" type="checkbox"> OLED black</label><label><input id="words" type="checkbox"> words</label><label><input id="pixel" type="checkbox" checked> pixel art</label></header>
+<div id="grid"></div><div id="full"><canvas></canvas></div>
+<script>
+/* Where things are in the sky, from the device's clock and a place. Nothing is sent anywhere.
+   Methods: JPL's approximate planet elements (1800-2050), J. Meeus "Astronomical Algorithms" (Moon, Jupiter's moons, Saturn's rings). */
+const RAD = Math.PI / 180, sin = d => Math.sin(d * RAD), cos = d => Math.cos(d * RAD), tan = d => Math.tan(d * RAD);
+const asin = x => Math.asin(Math.max(-1, Math.min(1, x))) / RAD, atan2 = (y, x) => Math.atan2(y, x) / RAD, norm = d => ((d % 360) + 360) % 360;
+const jd = date => date.getTime() / 86400000 + 2440587.5, cent = date => (jd(date) + 69 / 86400 - 2451545) / 36525;
+
+const ELEMENTS = { // a, e, i, L, long. of perihelion, node — each with its change per century
+  mercury: [.38709927,.00000037,.20563593,.00001906,7.00497902,-.00594749,252.2503235,149472.67411175,77.45779628,.16047689,48.33076593,-.12534081],
+  venus:   [.72333566,.0000039,.00677672,-.00004107,3.39467605,-.0007889,181.9790995,58517.81538729,131.60246718,.00268329,76.67984255,-.27769418],
+  earth:   [1.00000261,.00000562,.01671123,-.00004392,-.00001531,-.01294668,100.46457166,35999.37244981,102.93768193,.32327364,0,0],
+  mars:    [1.52371034,.00001847,.0933941,.00007882,1.84969142,-.00813131,-4.55343205,19140.30268499,-23.94362959,.44441088,49.55953891,-.29257343],
+  jupiter: [5.202887,-.00011607,.04838624,-.00013253,1.30439695,-.00183714,34.39644051,3034.74612775,14.72847983,.21252668,100.47390909,.20469106],
+  saturn:  [9.53667594,-.0012506,.05386179,-.00050991,2.48599187,.00193609,49.95424423,1222.49362201,92.59887831,-.41897216,113.66242448,-.28867794],
+  uranus:  [19.18916464,-.00196176,.04725744,-.00004397,.77263783,-.00242939,313.23810451,428.48202785,170.9542763,.40805281,74.01692503,.04240589],
+  neptune: [30.06992276,.00026291,.00859048,.00005105,1.77004347,.00035372,-55.12002969,218.45945325,44.96476227,-.32241464,131.78422574,-.00508664] };
+
+function helio(name, T) { const k = ELEMENTS[name], v = i => k[2 * i] + k[2 * i + 1] * T;
+  const a = v(0), e = v(1), I = v(2), L = v(3), w = v(4), O = v(5), M = norm(L - w);
+  let E = M; for (let n = 0; n < 8; n++) E += (M - (E - e / RAD * sin(E))) / (1 - e * cos(E));
+  const x = a * (cos(E) - e), y = a * Math.sqrt(1 - e * e) * sin(E), p = w - O;
+  return [(cos(p) * cos(O) - sin(p) * sin(O) * cos(I)) * x + (-sin(p) * cos(O) - cos(p) * sin(O) * cos(I)) * y,
+          (cos(p) * sin(O) + sin(p) * cos(O) * cos(I)) * x + (-sin(p) * sin(O) + cos(p) * cos(O) * cos(I)) * y,
+          sin(p) * sin(I) * x + cos(p) * sin(I) * y]; }
+
+const obliquity = T => 23.439291 - .013004 * T;
+function equatorial(lon, lat, T) { const e = obliquity(T);
+  return { ra: norm(atan2(sin(lon) * cos(e) - tan(lat) * sin(e), cos(lon))), dec: asin(sin(lat) * cos(e) + cos(lat) * sin(e) * sin(lon)) }; }
+
+function planet(name, date) { const T = cent(date), earth = helio('earth', T); let p, d, v;
+  if (name === 'sun') { v = earth.map(x => -x); d = Math.hypot(...v); }
+  else { let lt = 0; for (let n = 0; n < 2; n++) { p = helio(name, T - lt / 36525); v = p.map((x, i) => x - earth[i]); d = Math.hypot(...v); lt = d * .0057755; } }
+  const lon = norm(atan2(v[1], v[0]) + 1.396971 * T - (name === 'sun' ? .00569 : 0)), lat = asin(v[2] / d);
+  return { name, lon, lat, dist: d, sunDist: p ? Math.hypot(...p) : 0, earthSun: Math.hypot(...earth), ...equatorial(lon, lat, T) }; }
+
+function moon(date) { const T = cent(date);
+  const L = 218.3164477 + 481267.88123421 * T, D = 297.8501921 + 445267.1114034 * T, M = 357.5291092 + 35999.0502909 * T, m = 134.9633964 + 477198.8675055 * T, F = 93.272095 + 483202.0175233 * T;
+  const lon = norm(L + 6.288774 * sin(m) + 1.274027 * sin(2*D - m) + .658314 * sin(2*D) + .213618 * sin(2*m) - .185116 * sin(M) - .114332 * sin(2*F) + .058793 * sin(2*D - 2*m) + .057066 * sin(2*D - M - m) + .053322 * sin(2*D + m) + .045758 * sin(2*D - M) - .040923 * sin(M - m) - .03472 * sin(D) - .030383 * sin(M + m) + .015327 * sin(2*D - 2*F) + .0048 * sin(119.75 + 131.849 * T));
+  const lat = 5.128122 * sin(F) + .280602 * sin(m + F) + .277693 * sin(m - F) + .173237 * sin(2*D - F) + .055413 * sin(2*D - m + F) + .046271 * sin(2*D - m - F) + .032573 * sin(2*D + F);
+  const dist = 385000.56 - 20905.355 * cos(m) - 3699.111 * cos(2*D - m) - 2955.968 * cos(2*D) - 569.925 * cos(2*m) + 246.158 * cos(2*D - 2*m) - 204.586 * cos(2*D - M) - 170.733 * cos(2*D + m);
+  const sun = planet('sun', date), q = equatorial(lon, lat, T);
+  const elong = Math.acos(cos(lat) * cos(lon - sun.lon)) / RAD, i = atan2(sun.dist * 149597870.7 * sin(elong), dist - sun.dist * 149597870.7 * cos(elong));
+  const chi = atan2(cos(sun.dec) * sin(sun.ra - q.ra), sin(sun.dec) * cos(q.dec) - cos(sun.dec) * sin(q.dec) * cos(sun.ra - q.ra));
+  return { name: 'moon', lon, lat, dist, ...q, lit: (1 + cos(i)) / 2, waxing: norm(lon - sun.lon) < 180, age: norm(lon - sun.lon) / 360 * 29.530589, limb: chi }; }
+
+const sidereal = (date, lonE) => norm(280.46061837 + 360.98564736629 * (jd(date) - 2451545) + lonE);
+/** Height above the horizon and compass direction (north 0, east 90). */
+function horizon(body, date, place) { const H = sidereal(date, place.lon) - body.ra, f = place.lat, d = body.dec;
+  let alt = asin(sin(f) * sin(d) + cos(f) * cos(d) * cos(H));
+  const az = norm(atan2(-cos(d) * sin(H), sin(d) * cos(f) - cos(d) * cos(H) * sin(f)));
+  if (body.name === 'moon') alt -= asin(6378.14 / body.dist) * cos(alt);          // seen from the ground, not Earth's middle
+  return { alt, az, parallactic: atan2(sin(H), tan(f) * cos(d) - sin(d) * cos(H)) }; }
+
+/** A star's place of today from its J2000 place. */
+function precess(ra, dec, date) { const y = cent(date) * 100;
+  return { ra: ra + (3.075 + 1.336 * sin(ra) * tan(dec)) * 15 / 3600 * y, dec: dec + 20.04 * cos(ra) / 3600 * y }; }
+
+function jupiterMoons(date) { const d = jd(date) + 69 / 86400 - 2451545;
+  const V = 172.74 + .00111588 * d, M = 357.529 + .9856003 * d, N = 20.02 + .0830853 * d + .329 * sin(V), J = 66.115 + .9025179 * d - .329 * sin(V);
+  const A = 1.915 * sin(M) + .02 * sin(2*M), B = 5.555 * sin(N) + .168 * sin(2*N), K = J + A - B;
+  const R = 1.00014 - .01671 * cos(M) - .00014 * cos(2*M), r = 5.20872 - .25208 * cos(N) - .00611 * cos(2*N);
+  const D = Math.sqrt(r*r + R*R - 2*r*R*cos(K)), psi = asin(R / D * sin(K)), t = d - D / 173;
+  const lambda = 34.35 + .083091 * d + .329 * sin(V) + B, DS = 3.12 * sin(lambda + 42.8), DE = DS - 2.22 * sin(psi) * cos(lambda + 22) - 1.3 * (r - D) / D * sin(lambda - 100.5);
+  let u = [163.8069 + 203.4058646 * t, 358.414 + 101.2916335 * t, 5.7176 + 50.234518 * t, 224.8092 + 21.48798 * t].map(x => x + psi - B);
+  const G = 331.18 + 50.310482 * t, H = 87.45 + 21.569231 * t, u12 = 2 * (u[0] - u[1]), u23 = 2 * (u[1] - u[2]);
+  const dist = [5.9057 - .0244 * cos(u12), 9.3966 - .0882 * cos(u23), 14.9883 - .0216 * cos(G), 26.3627 - .1939 * cos(H)];
+  u = [u[0] + .473 * sin(u12), u[1] + 1.065 * sin(u23), u[2] + .165 * sin(G), u[3] + .843 * sin(H)];
+  return ['Io', 'Europa', 'Ganymede', 'Callisto'].map((name, i) => ({ name, x: dist[i] * sin(u[i]), y: -dist[i] * cos(u[i]) * sin(DE), near: cos(u[i]) > 0 })); }   // in Jupiter radii, x to the west
+
+/** How far Saturn's rings are tipped towards us, in degrees. */
+function ringTilt(date) { const T = cent(date), s = planet('saturn', date), i = 28.075216 - .012998 * T, O = 169.50847 + 1.394681 * T;
+  return asin(sin(i) * cos(s.lat) * sin(s.lon - O) - cos(i) * sin(s.lat)); }
+
+if (typeof module !== 'undefined') module.exports = { jd, planet, moon, horizon, precess, jupiterMoons, ringTilt, sidereal, helio, cent };
+
+// ---- stars: designation, right ascension (hours), declination, magnitude, colour (b blue, w white, y yellow, o orange, r red)
+const STARS = `alf CMa 6.752 -16.716 -1.46 w|alf Car 6.399 -52.696 -.74 w|alf Boo 14.261 19.182 -.05 o|alf Cen 14.660 -60.834 -.27 y|alf Lyr 18.616 38.784 .03 w|alf Aur 5.278 45.998 .08 y|bet Ori 5.242 -8.202 .13 b|alf CMi 7.655 5.225 .34 w|alf Eri 1.629 -57.237 .46 b|alf Ori 5.919 7.407 .5 r|bet Cen 14.064 -60.373 .61 b|alf Aql 19.846 8.868 .77 w|alf01 Cru 12.443 -63.099 .76 b|alf Tau 4.599 16.509 .85 o|alf Vir 13.420 -11.161 .97 b|alf Sco 16.490 -26.432 1.06 r|bet Gem 7.755 28.026 1.14 o|alf PsA 22.961 -29.622 1.16 w|alf Cyg 20.690 45.280 1.25 w|bet Cru 12.795 -59.689 1.25 b|alf Leo 10.140 11.967 1.35 b|eps CMa 6.977 -28.972 1.5 b|alf Gem 7.577 31.888 1.58 w|gam Cru 12.519 -57.113 1.63 r|lam Sco 17.560 -37.104 1.63 b|gam Ori 5.419 6.350 1.64 b|bet Tau 5.438 28.608 1.65 b|eps Ori 5.604 -1.202 1.69 b|zet Ori 5.679 -1.943 1.77 b|eps UMa 12.900 55.960 1.77 w|alf UMa 11.062 61.751 1.79 o|alf Per 3.405 49.861 1.8 y|del CMa 7.140 -26.393 1.84 y|eps Sgr 18.403 -34.385 1.85 b|eta UMa 13.792 49.313 1.86 b|bet Aur 5.992 44.947 1.9 w|gam Gem 6.629 16.399 1.92 w|alf UMi 2.530 89.264 1.98 y|bet CMa 6.378 -17.956 1.98 b|alf Hya 9.460 -8.659 1.98 o|alf Ari 2.120 23.462 2.0 o|bet Cet .727 -17.987 2.04 o|sig Sgr 18.921 -26.297 2.05 b|alf And .140 29.091 2.06 b|bet And 1.162 35.621 2.07 r|kap Ori 5.796 -9.670 2.07 b|bet UMi 14.845 74.156 2.08 o|alf Oph 17.582 12.560 2.08 w|bet Per 3.136 40.956 2.12 b|bet Leo 11.818 14.572 2.14 w|gam Cyg 20.370 40.257 2.23 y|alf Cas .675 56.537 2.24 o|del Ori 5.533 -.299 2.23 b|gam01 And 2.065 42.330 2.1 o|bet Cas .153 59.150 2.27 w|zet UMa 13.399 54.925 2.23 w|del Sco 16.005 -22.622 2.3 b|eps Sco 16.836 -34.293 2.29 o|bet UMa 11.031 56.382 2.37 w|gam Cas .945 60.717 2.39 b|eps Peg 21.736 9.875 2.39 o|bet Peg 23.063 28.083 2.42 r|gam UMa 11.897 53.695 2.44 w|alf Peg 23.079 15.205 2.48 b|eps Cyg 20.770 33.970 2.48 o|zet Sgr 19.043 -29.880 2.6 w|del Leo 11.235 20.524 2.56 w|gam01 Leo 10.333 19.842 2.3 o|del Sgr 18.350 -29.828 2.7 o|lam Sgr 18.466 -25.422 2.8 o|gam Aql 19.771 10.613 2.72 o|del Cas 1.430 60.235 2.68 w|gam Peg .220 15.184 2.84 b|del Cyg 19.750 45.131 2.87 b|bet Cyg 19.512 27.960 3.08 y|del UMa 12.257 57.033 3.31 w|eps Cas 1.907 63.670 3.37 b|gam Sgr 18.097 -30.424 2.98 o|phi Sgr 18.761 -26.991 3.17 b|tau Sgr 19.116 -27.670 3.3 o|gam Boo 14.535 38.308 3.03 w|eps Boo 14.750 27.074 2.37 o|del Boo 15.258 33.315 3.47 y|bet Boo 15.032 40.390 3.5 y|del Cru 12.253 -58.749 2.8 b|zet Per 3.902 31.884 2.85 b|eps Per 3.964 40.010 2.89 b|del Per 3.715 47.788 3.01 b|del And .655 30.861 3.27 o|the Aur 5.995 37.213 2.65 w|iot Aur 4.950 33.166 2.69 o|zet Tau 5.627 21.143 3.0 b|eps Leo 9.764 23.774 2.98 y|zet Leo 10.278 23.417 3.43 y|mu. Gem 6.383 22.514 2.87 r|eps Gem 6.732 25.131 3.0 y|bet CMi 7.453 8.289 2.89 b|bet Lyr 18.835 33.363 3.5 b|gam Lyr 18.982 32.690 3.25 b|bet Sco 16.091 -19.805 2.56 b|tau Sco 16.598 -28.216 2.82 b|mu.01 Sco 16.864 -38.047 3.0 b|zet02 Sco 16.911 -42.361 3.6 o|the Sco 17.622 -42.998 1.86 y|kap Sco 17.708 -39.030 2.39 b|gam UMi 15.345 71.834 3.0 w|eps UMi 16.766 82.037 4.2 y|del UMi 17.537 86.586 4.35 w|zet UMi 15.734 77.795 4.3 w|eta UMi 16.292 75.755 4.95 w`
+  .split('|').map(s => { const [a, b, ra, dec, mag, c] = s.split(' '); return { id: a + ' ' + b, ra: ra * 15, dec: +dec, mag: +mag, c }; });
+const BY = Object.fromEntries(STARS.map(s => [s.id, s]));
+const NAMED = { 'alf CMa': 'Sirius', 'alf Boo': 'Arcturus', 'alf Lyr': 'Vega', 'alf Aur': 'Capella', 'bet Ori': 'Rigel', 'alf CMi': 'Procyon', 'alf Ori': 'Betelgeuse', 'alf Aql': 'Altair', 'alf Tau': 'Aldebaran', 'alf Vir': 'Spica', 'alf Sco': 'Antares', 'bet Gem': 'Pollux', 'alf PsA': 'Fomalhaut', 'alf Cyg': 'Deneb', 'alf Leo': 'Regulus', 'alf Gem': 'Castor', 'alf UMi': 'Polaris', 'alf Car': 'Canopus' };
+const L = s => s.split('/').map(x => x.split(','));
+const CONS = {
+  Orion: L('alf Ori,zet Ori,kap Ori,bet Ori,del Ori,gam Ori,alf Ori/zet Ori,eps Ori,del Ori'), 'Ursa Major': L('eta UMa,zet UMa,eps UMa,del UMa,gam UMa,bet UMa,alf UMa,del UMa'),
+  'Ursa Minor': L('alf UMi,del UMi,eps UMi,zet UMi,bet UMi,gam UMi,eta UMi,zet UMi'), Cassiopeia: L('bet Cas,alf Cas,gam Cas,del Cas,eps Cas'), Cygnus: L('alf Cyg,gam Cyg,bet Cyg/del Cyg,gam Cyg,eps Cyg'),
+  Lyra: L('alf Lyr,bet Lyr,gam Lyr,alf Lyr'), Aquila: L('gam Aql,alf Aql'), Leo: L('alf Leo,gam01 Leo,zet Leo,eps Leo/gam01 Leo,del Leo,bet Leo,alf Leo'), Gemini: L('alf Gem,eps Gem,mu. Gem/bet Gem,gam Gem'),
+  Taurus: L('zet Tau,alf Tau/bet Tau,alf Tau'), Auriga: L('alf Aur,bet Aur,the Aur,bet Tau,iot Aur,alf Aur'), 'Canis Major': L('bet CMa,alf CMa,del CMa,eps CMa'), 'Canis Minor': L('alf CMi,bet CMi'),
+  Scorpius: L('bet Sco,del Sco,alf Sco,tau Sco,eps Sco,mu.01 Sco,zet02 Sco,the Sco,kap Sco,lam Sco'), Sagittarius: L('gam Sgr,del Sgr,eps Sgr,zet Sgr,tau Sgr,sig Sgr,phi Sgr,lam Sgr,del Sgr/zet Sgr,phi Sgr,del Sgr'),
+  Pegasus: L('alf And,bet Peg,alf Peg,gam Peg,alf And/alf Peg,eps Peg'), Andromeda: L('alf And,del And,bet And,gam01 And'), Perseus: L('del Per,alf Per,bet Per/alf Per,del Per,eps Per,zet Per'),
+  'Boötes': L('alf Boo,eps Boo,del Boo,bet Boo,gam Boo,alf Boo'), 'Southern Cross': L('alf01 Cru,gam Cru/bet Cru,del Cru') };
+const TINT = { b: '#b8ccff', w: '#f4f6ff', y: '#fff0c8', o: '#ffd2a0', r: '#ffb090' };
+const PLANETS = [['mercury', '#c9bfb2'], ['venus', '#fff4d6'], ['mars', '#ff9a72'], ['jupiter', '#f2dcbc'], ['saturn', '#ecd9a0'], ['uranus', '#a8e4e8'], ['neptune', '#8fb0ff']];
+const SHOWERS = [['Quadrantids', 1228, 112, 103, 230, 49, 110], ['Lyrids', 414, 430, 422, 271, 34, 18], ['Eta Aquariids', 419, 528, 506, 338, -1, 50], ['Delta Aquariids', 712, 823, 730, 340, -16, 25], ['Perseids', 717, 824, 812, 48, 58, 100], ['Orionids', 1002, 1107, 1021, 95, 16, 20], ['Leonids', 1106, 1130, 1117, 152, 22, 15], ['Geminids', 1204, 1220, 1214, 112, 33, 150], ['Ursids', 1217, 1226, 1222, 217, 76, 10]];
+
+const rnd = n => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const dot = (g, x, y, r, c, a = 1) => { g.globalAlpha = a; g.fillStyle = c;
+  if (globalThis.PIX && r < 3.6) { const px = Math.round(x / 2) * 2, py = Math.round(y / 2) * 2; if (r > 1 && a < .2) { g.globalAlpha = 1; return; } g.globalAlpha = Math.min(1, a * 1.7); g.fillRect(px, py, 2, 2); if (r > 1.7) { g.fillRect(px - 2, py, 6, 2); g.fillRect(px, py - 2, 2, 6); } }
+  else { g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); } g.globalAlpha = 1; };
+const text = (g, s, x, y, size = 10, c = '#8d93a8', align = 'center') => { g.fillStyle = c; g.font = `${size}px system-ui,sans-serif`; g.textAlign = align; g.fillText(s, x, y); };
+const line = (g, pts, c, w = .7) => { g.strokeStyle = c; g.lineWidth = globalThis.PIX ? Math.max(1.8, w) : w; g.beginPath(); pts.forEach((p, i) => p ? (i && pts[i - 1] ? g.lineTo(...p) : g.moveTo(...p)) : 0); g.stroke(); };
+const points = d => ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'][Math.round(d / 45) % 8];
+function ground(g, o, H, top, a, b) { if (o.oled) { g.fillStyle = '#000'; g.fillRect(0, 0, 360, H); return; } const s = g.createLinearGradient(0, 0, 0, H); s.addColorStop(0, top || '#050718'); s.addColorStop(.65, a || '#101a3c'); s.addColorStop(1, b || '#1c2750'); g.fillStyle = s; g.fillRect(0, 0, 360, H); }
+function star(g, x, y, s, t, i) { const r = Math.max(.45, 2.5 - .55 * s.mag), a = .82 + .18 * Math.sin(t * (1 + rnd(i) * 2) + i); dot(g, x, y, r, TINT[s.c], a); if (s.mag < .6) dot(g, x, y, r * 3, TINT[s.c], .1 * a); }
+const skyPlace = (s, o) => horizon(precess(s.ra, s.dec, o.date), o.date, o.place);
+
+/** Stars, lines, Sun-lit bodies, through any projection p(alt, az) that gives [x, y] or null. */
+function sky(g, o, t, p, names = true) {
+  const at = {}; STARS.forEach((s, i) => { const h = skyPlace(s, o); at[s.id] = p(h.alt, h.az); if (at[s.id]) { star(g, ...at[s.id], s, t, i); if (names && s.mag < 1.3 && NAMED[s.id]) text(g, NAMED[s.id], at[s.id][0], at[s.id][1] + 11, 8); } });
+  for (const [n, ls] of Object.entries(CONS)) { let seen = []; for (const l of ls) { const q = l.map(i => at[i]); line(g, q, 'rgba(140,160,220,.28)'); seen.push(...q.filter(Boolean)); }
+    if (names && seen.length > 3) text(g, n.toUpperCase(), seen.reduce((a, q) => a + q[0], 0) / seen.length, seen.reduce((a, q) => a + q[1], 0) / seen.length, 7, 'rgba(150,165,210,.55)'); }
+  for (const [n, c] of PLANETS.slice(0, 5)) { const h = horizon(planet(n, o.date), o.date, o.place), q = p(h.alt, h.az); if (q) { dot(g, q[0], q[1], 3.2, c); text(g, n[0].toUpperCase() + n.slice(1), q[0], q[1] - 7, 9, c); } }
+  const m = moon(o.date), h = horizon(m, o.date, o.place), q = p(h.alt, h.az); if (q) disc(g, q[0], q[1], 8, m, h);
+}
+/** The moon's lit part, turned as it stands over this place. */
+function disc(g, x, y, r, m, h, maria) {
+  const z = (m.limb - h.parallactic) * RAD; g.save(); g.translate(x, y);
+  dot(g, 0, 0, r, '#1b1d26'); g.save(); g.rotate(Math.atan2(-Math.cos(z), -Math.sin(z)));
+  g.beginPath(); g.arc(0, 0, r, -Math.PI / 2, Math.PI / 2); const w = 2 * m.lit - 1; g.ellipse(0, 0, Math.abs(w) * r, r, 0, Math.PI / 2, -Math.PI / 2, w < 0); g.fillStyle = '#e9e6da'; g.fill(); g.clip();
+  if (maria) { g.rotate(-Math.atan2(-Math.cos(z), -Math.sin(z))); g.rotate(-h.parallactic * RAD); g.scale(r, r);
+    for (const [px, py, rx, ry] of [[-.34, -.42, .27, .22], [.18, -.40, .17, .16], [.38, -.14, .19, .16], [.55, .10, .13, .2], [.70, -.28, .08, .11], [-.60, -.02, .22, .34], [-.28, .34, .16, .15], [.0, -.14, .14, .11], [-.10, .50, .11, .09]]) { g.fillStyle = 'rgba(110,112,120,.42)'; g.beginPath(); g.ellipse(px, py, rx, ry, 0, 0, 7); g.fill(); }
+    dot(g, -.14, .70, .04, '#fff', .8); }
+  g.restore(); g.restore();
+}
+const panorama = (centre, H, span = 180) => (alt, az) => { const d = ((az - centre + 540) % 360) - 180; return alt < 0 || Math.abs(d) > span / 2 ? null : [180 + d / (span / 2) * 180, H * .93 - alt / 90 * H * .63]; };
+function skyline(g, o, H, centre, span = 180) { g.fillStyle = o.oled ? '#000' : '#05060d'; g.beginPath(); g.moveTo(0, H); for (let x = 0; x <= 360; x += 12) g.lineTo(x, H * .93 - 4 * rnd(x) - 3); g.lineTo(360, H); g.fill();
+  line(g, [[0, H * .93], [360, H * .93]], 'rgba(120,140,190,.25)'); for (let a = 0; a < 360; a += 45) { const d = ((a - centre + 540) % 360) - 180; if (Math.abs(d) < span / 2 - 8) text(g, points(a), 180 + d / (span / 2) * 180, H * .957, 10); } }
+const whole = (cx, cy, R) => (alt, az) => { if (alt < 0) return null; const r = R * Math.tan((90 - alt) / 2 * RAD); return [cx - r * sin(az), cy - r * cos(az)]; };
+function caption(g, H, a, b) { text(g, a, 180, H * .978, 12, '#c8cde0'); if (b) text(g, b, 180, H * .994, 9); }
+
+const SCENES = [
+['Your sky now', (g, o, t, H) => { ground(g, o, H); const c = o.place.lat >= 0 ? 180 : 0; sky(g, o, t, panorama(c, H)); skyline(g, o, H, c); caption(g, H, 'Looking ' + (c ? 'south' : 'north')); }],
+['Overhead', (g, o, t, H) => { ground(g, o, H); const R = 170, cy = H * .62; g.strokeStyle = 'rgba(140,160,220,.35)'; g.beginPath(); g.arc(180, cy, R, 0, 7); g.stroke(); sky(g, o, t, whole(180, cy, R));
+  text(g, 'N', 180, cy - R - 6); text(g, 'S', 180, cy + R + 14); text(g, 'E', 7, cy + 3); text(g, 'W', 353, cy + 3); caption(g, H, 'The whole sky over you', 'Hold it over your head, N towards north'); }],
+['Moon tonight', (g, o, t, H) => { ground(g, o, H, '#04050c', '#0a0e22', '#121833'); for (let i = 0; i < 90; i++) dot(g, rnd(i) * 360, rnd(i + 500) * H, .5 + rnd(i + 9) * .6, '#cfd6ee', .25 + .2 * Math.sin(t + i));
+  const m = moon(o.date), h = horizon(m, o.date, o.place), r = 128 * 384400 / m.dist, cy = H * .57; if (!o.oled) dot(g, 180, cy, r * 1.16, '#cfd4ff', .04 + .05 * m.lit); disc(g, 180, cy, r, m, h, true);
+  text(g, `${Math.round(m.lit * 100)}% lit, ${m.waxing ? 'growing' : 'shrinking'}`, 180, cy + 172, 16, '#e8e6dc'); text(g, `${Math.round(m.dist).toLocaleString()} km away`, 180, cy + 192, 11);
+  text(g, h.alt > 0 ? `${Math.round(h.alt)}° up in the ${points(h.az)}` : 'below your horizon now', 180, cy + 210, 11); }],
+['Sun today', (g, o, t, H) => { const s = horizon(planet('sun', o.date), o.date, o.place), a = s.alt;
+  ground(g, o, H, a > 6 ? '#2c62b8' : a > -6 ? '#1b2458' : '#04050f', a > 6 ? '#5f9be0' : a > -6 ? '#8a4a78' : '#0c1230', a > 6 ? '#a9d0f4' : a > -6 ? '#f09a58' : '#161e44');
+  const start = new Date(o.date); start.setHours(0, 0, 0, 0); if (!o.path || o.path.key !== +start + '' + o.place.lat + o.place.lon) { const l = []; for (let m = 0; m <= 1440; m += 4) { const d = new Date(+start + m * 6e4); l.push(horizon(planet('sun', d), d, o.place).alt); } o.path = { key: +start + '' + o.place.lat + o.place.lon, l }; }
+  const y = v => H * .66 - v * H * .0038, pts = o.path.l.map((v, i) => [12 + i * 4 / 1440 * 336, y(v)]); line(g, [[0, y(0)], [360, y(0)]], 'rgba(255,255,255,.4)'); line(g, pts, 'rgba(255,255,255,.55)', 1.2);
+  const x = 12 + (o.date - start) / 864e5 * 336; if (!o.oled) dot(g, x, y(a), 22 + Math.sin(t) * 1.5, '#ffd27a', .22); dot(g, x, y(a), 9, a > -.83 ? '#ffd45e' : '#6a5a3a');
+  const cross = up => { for (let i = 1; i < o.path.l.length; i++) if ((o.path.l[i - 1] < -.833) === up && (o.path.l[i] < -.833) !== up) return new Date(+start + i * 24e4).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }); return 'none'; };
+  text(g, `sunrise ${cross(true)}   ·   sunset ${cross(false)}`, 180, H * .93, 12, '#fff'); caption(g, H, `${a.toFixed(0)}° ${a >= 0 ? 'above' : 'below'} the horizon`, "times as your device's clock tells them"); }],
+['Day and night on Earth', (g, o, t, H) => { ground(g, o, H, '#03040a', '#070a18', '#0c1024'); for (let i = 0; i < 80; i++) dot(g, rnd(i) * 360, rnd(i + 500) * H, .5, '#cfd6ee', .4);
+  const s = planet('sun', o.date), sLat = s.dec, sLon = ((s.ra - sidereal(o.date, 0) + 540) % 360) - 180, R = 150, cy = H * .60, f = o.place.lat, l0 = o.place.lon;
+  const n = 200, img = o.img || (o.img = document.createElement('canvas')); img.width = img.height = n; const c = img.getContext('2d'), d = c.createImageData(n, n);
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const x = i / n * 2 - 1, y = 1 - j / n * 2, q = x * x + y * y; if (q > 1) continue; const z = Math.sqrt(1 - q);
+    const lat = asin(y * cos(f) + z * sin(f)), lon = l0 + atan2(x, z * cos(f) - y * sin(f)), sun = sin(lat) * sin(sLat) + cos(lat) * cos(sLat) * cos(lon - sLon), k = Math.max(0, Math.min(1, (sun + .1) / .2)), p = (j * n + i) * 4;
+    const day = o.oled ? [40, 120, 190] : [56, 132, 200], night = o.oled ? [0, 4, 14] : [10, 16, 40], shade = .45 + .55 * Math.max(0, sun);
+    for (let m = 0; m < 3; m++) d.data[p + m] = night[m] * (1 - k) + day[m] * shade * k; d.data[p + 3] = 255; }
+  c.putImageData(d, 0, 0); g.drawImage(img, 180 - R, cy - R, 2 * R, 2 * R);
+  const ortho = (lat, lon) => { const z = sin(f) * sin(lat) + cos(f) * cos(lat) * cos(lon - l0); return z < 0 ? null : [180 + R * cos(lat) * sin(lon - l0), cy - R * (cos(f) * sin(lat) - sin(f) * cos(lat) * cos(lon - l0))]; };
+  for (let lat = -60; lat <= 60; lat += 30) line(g, [...Array(121)].map((_, i) => ortho(lat, i * 3 - 180)), 'rgba(255,255,255,.14)');
+  for (let lon = -180; lon < 180; lon += 30) line(g, [...Array(61)].map((_, i) => ortho(i * 3 - 90, lon)), 'rgba(255,255,255,.14)');
+  const me = ortho(f, l0); dot(g, ...me, 4 + Math.sin(t * 2), '#ffcf5a'); dot(g, ...me, 10, '#ffcf5a', .2); text(g, 'you', me[0], me[1] - 12, 10, '#ffe2a0');
+  caption(g, H, 'Where it is day right now', 'a grid of latitude and longitude, not a map'); }],
+['The planets today', (g, o, t, H) => { ground(g, o, H, '#05040e', '#0c0a20', '#141030'); const cy = H * .62, S = d => 174 * Math.pow(d / 30.1, .38);
+  const xy = v => { const d = Math.hypot(v[0], v[1]), k = S(d) / d; return [180 + v[0] * k, cy - v[1] * k]; }; const T = cent(o.date), years = [.241, .615, 1, 1.881, 11.86, 29.46, 84.01, 164.8];
+  dot(g, 180, cy, 9, '#ffd45e'); dot(g, 180, cy, 16 + Math.sin(t), '#ffd45e', o.oled ? .08 : .18);
+  ['mercury', 'venus', 'earth', 'mars', 'jupiter', 'saturn', 'uranus', 'neptune'].forEach((n, i) => { line(g, [...Array(97)].map((_, k) => xy(helio(n, T + years[i] / 100 * k / 96))), 'rgba(150,160,210,.22)');
+    const q = xy(helio(n, T)), c = n === 'earth' ? '#6ab4ff' : PLANETS.find(p => p[0] === n)[1]; dot(g, ...q, n === 'jupiter' ? 5 : n === 'saturn' ? 4.4 : 3, c); if (n === 'saturn') line(g, [[q[0] - 8, q[1] + 2], [q[0] + 8, q[1] - 2]], c); text(g, n[0].toUpperCase() + n.slice(1), q[0], q[1] - 8, 8, c); });
+  caption(g, H, 'Seen from above, today', 'directions true, distances squeezed to fit'); }],
+['Jupiter and its moons', (g, o, t, H) => { ground(g, o, H, '#04040c', '#0b0a1c', '#141028'); for (let i = 0; i < 60; i++) dot(g, rnd(i) * 360, rnd(i + 500) * H, .5, '#cfd6ee', .35);
+  const cy = H * .56, u = 174 / 27, ms = jupiterMoons(o.date), put = m => { const x = 180 + m.x * u, y = cy - m.y * u; dot(g, x, y, m.name === 'Ganymede' ? 2.8 : 2.2, '#efe6d2'); };
+  ms.filter(m => !m.near).forEach(put); g.save(); g.beginPath(); g.ellipse(180, cy, u * 2.6, u * 2.6 * .935, 0, 0, 7); g.clip();
+  ['#d9c3a0', '#b98a64', '#eadbc0', '#a87450', '#efe2c8', '#b48660', '#d3bb98'].forEach((c, i) => { g.fillStyle = c; g.fillRect(150, cy - 2.6 * u + i * 5.2 * u / 7, 60, 5.2 * u / 7 + .5); }); g.restore();
+  // the planet is drawn larger than the moons' distances would have it, so they are hidden by its true size
+  ms.filter(m => m.near).forEach(put);
+  ms.forEach((m, i) => { const x = 180 + m.x * u, up = i % 2 ? 1 : -1; line(g, [[x, cy + up * 24], [x, cy + up * (34 + i * 9)]], 'rgba(150,160,210,.35)'); text(g, m.name, x, cy + up * (44 + i * 9) + 3, 9, '#c8cde0'); });
+  const h = horizon(planet('jupiter', o.date), o.date, o.place); caption(g, H, h.alt > 0 ? `Jupiter is ${Math.round(h.alt)}° up in the ${points(h.az)}` : 'Jupiter is below your horizon now', 'moons as binoculars show them, west on the right'); }],
+['Saturn today', (g, o, t, H) => { ground(g, o, H, '#05040c', '#0e0b1a', '#1a1326'); for (let i = 0; i < 60; i++) dot(g, rnd(i) * 360, rnd(i + 500) * H, .5, '#cfd6ee', .25 + .2 * Math.sin(t * .7 + i));
+  const B = ringTilt(o.date), cy = H * .58, R = 62, k = Math.abs(sin(B)); g.save(); g.translate(180, cy); g.rotate(-.11);
+  const ring = (from, to) => { for (const [a, b, c] of [[1.24, 1.52, '#8d7d62'], [1.53, 1.94, '#e6d3a4'], [2.03, 2.27, '#c9b488']]) { g.strokeStyle = c; g.lineWidth = (b - a) * R * Math.max(k, .12); g.beginPath(); for (let i = 0; i <= 64; i++) { const v = from + (to - from) * i / 64, m = (a + b) / 2 * R; g[i ? 'lineTo' : 'moveTo'](m * Math.cos(v), m * Math.sin(v) * k); } g.stroke(); } };
+  const front = B >= 0 ? [0, Math.PI] : [Math.PI, 2 * Math.PI], back = B >= 0 ? [Math.PI, 2 * Math.PI] : [0, Math.PI];
+  ring(...back); const s = g.createLinearGradient(-R, -R, R, R); s.addColorStop(0, '#f6e2b0'); s.addColorStop(1, '#8a6a40'); g.fillStyle = s; g.beginPath(); g.ellipse(0, 0, R, R * .902, 0, 0, 7); g.fill(); ring(...front); g.restore();
+  const p = planet('saturn', o.date), h = horizon(p, o.date, o.place); caption(g, H, `Rings tipped ${Math.abs(B).toFixed(1)}°`, `${(p.dist * 149.6).toFixed(0)} million km · ${h.alt > 0 ? Math.round(h.alt) + '° up in the ' + points(h.az) : 'below your horizon'}`); }],
+['Highest constellation', (g, o, t, H) => { ground(g, o, H); let best = null; for (const [n, ls] of Object.entries(CONS)) { const ids = [...new Set(ls.flat())], hs = ids.map(i => skyPlace(BY[i], o)); const v = hs.reduce((a, h) => [a[0] + cos(h.alt) * cos(h.az), a[1] + cos(h.alt) * sin(h.az), a[2] + sin(h.alt)], [0, 0, 0]); const up = asin(v[2] / Math.hypot(...v)); if (!best || up > best.up) best = { n, ls, ids, hs, up, az: atan2(v[1], v[0]) }; }
+  const f = best.up, a0 = best.az, xy = h => { const d = h.az - a0, c = sin(f) * sin(h.alt) + cos(f) * cos(h.alt) * cos(d); return [cos(h.alt) * sin(d) / c, (cos(f) * sin(h.alt) - sin(f) * cos(h.alt) * cos(d)) / c]; };
+  const q = best.hs.map(xy), k = 140 / Math.max(...q.map(p => Math.max(Math.abs(p[0]), Math.abs(p[1]) * .7))), cy = H * .60, at = Object.fromEntries(best.ids.map((i, n) => [i, [180 + q[n][0] * k, cy - q[n][1] * k]]));
+  for (const l of best.ls) line(g, l.map(i => at[i]), 'rgba(160,180,235,.45)', 1); best.ids.forEach((i, n) => { const s = BY[i], r = Math.max(2, 6.5 - 1.3 * s.mag); if (!o.oled) dot(g, ...at[i], r * 3, TINT[s.c], .09); dot(g, ...at[i], r, TINT[s.c], .9 + .1 * Math.sin(t * 1.7 + n)); if (NAMED[i]) text(g, NAMED[i], at[i][0], at[i][1] + r + 12, 10, '#c8cde0'); });
+  caption(g, H, best.n, `highest of ${Object.keys(CONS).length} figures, ${Math.round(best.up)}° up, turned as you see it`); }],
+['Star trails', (g, o, t, H) => { ground(g, o, H, '#03040c', '#0a1028', '#182046'); const north = o.place.lat >= 0, c = north ? 0 : 180, f0 = Math.max(25, Math.abs(o.place.lat));
+  const p = (alt, az) => { const d = az - c, z = sin(f0) * sin(alt) + cos(f0) * cos(alt) * cos(d); if (alt < -2 || z < -.2) return null; const k = 330 / (1 + z); return [180 + k * cos(alt) * sin(d), H * .60 - k * (cos(f0) * sin(alt) - sin(f0) * cos(alt) * cos(d))]; };
+  g.save(); g.beginPath(); g.rect(0, H * .27, 360, H * .73); g.clip();   // nothing crosses the clock
+  STARS.forEach((s, i) => { const q = precess(s.ra, s.dec, o.date); let last = null; for (let k = 16; k >= 0; k--) { const h = horizon(q, new Date(o.date - k * 7.5e6 / 16 * 2), o.place), at = p(h.alt, h.az); if (at && last) { g.globalAlpha = (16 - k) / 22; line(g, [last, at], TINT[s.c], Math.max(.5, 1.8 - .4 * s.mag)); g.globalAlpha = 1; } last = at; } if (last) star(g, ...last, s, t, i); });
+  g.restore(); const pole = p(Math.abs(o.place.lat), c); if (pole) { dot(g, ...pole, 2, '#ffcf5a'); text(g, 'the pole', pole[0], pole[1] - 8, 9, '#ffe2a0'); } g.fillStyle = o.oled ? '#000' : '#05060d'; g.fillRect(0, H * .93, 360, H * .07);
+  caption(g, H, `Looking ${north ? 'north' : 'south'}, the last four hours`, `the pole stands ${Math.abs(o.place.lat).toFixed(0)}° up, as your latitude says`); }],
+['The Milky Way', (g, o, t, H) => { ground(g, o, H, '#030309', '#0a0a1a', '#141228'); if (!o.band) { o.band = []; for (let i = 0; i < 2600; i++) { const core = i % 3 === 0, l = core ? (rnd(i) - .5) * 80 : rnd(i) * 360, b = (rnd(i + 1) + rnd(i + 2) + rnd(i + 3) - 1.5) * (core ? 12 : 9) - (l > 10 && l < 75 && rnd(i + 4) > .4 ? 0 : 0);
+      const gp = 27.128, d = asin(sin(b) * sin(gp) + cos(b) * cos(gp) * cos(122.932 - l)), ra = 192.859 + atan2(cos(b) * sin(122.932 - l), sin(b) * cos(gp) - cos(b) * sin(gp) * cos(122.932 - l));
+      const rift = Math.abs(l > 180 ? l - 360 : l) < 70 && Math.abs(b - 1.5) < 2.2; if (!rift || rnd(i + 7) > .7) o.band.push({ ra: norm(ra), dec: d, w: core ? 1 : .6, n: i }); } }
+  const R = 172, cy = H * .62, p = whole(180, cy, R); g.strokeStyle = 'rgba(140,160,220,.25)'; g.beginPath(); g.arc(180, cy, R, 0, 7); g.stroke();
+  for (const s of o.band) { const h = horizon(s, o.date, o.place), q = p(h.alt, h.az); if (!q) continue; if (s.n % 9 === 0 && !o.oled) dot(g, ...q, 9, '#8a7ac0', .035); dot(g, ...q, .5 + rnd(s.n + 5) * .7, rnd(s.n + 6) > .7 ? '#ffe8c8' : '#cdd4f4', (.25 + .45 * rnd(s.n)) * s.w + .05 * Math.sin(t + s.n)); }
+  STARS.forEach((s, i) => { if (s.mag > 2.2) return; const h = skyPlace(s, o), q = p(h.alt, h.az); if (q) { star(g, ...q, s, t, i); if (NAMED[s.id]) text(g, NAMED[s.id], q[0], q[1] + 11, 8); } });
+  text(g, 'N', 180, cy - R - 6); text(g, 'S', 180, cy + R + 14); text(g, 'E', 4, cy + 3); text(g, 'W', 356, cy + 3); caption(g, H, 'Where the Milky Way lies now', 'its place is true; how bright it looks is painted'); }],
+['Meteor watch', (g, o, t, H) => { ground(g, o, H); const c = o.date, md = (c.getMonth() + 1) * 100 + c.getDate();
+  const on = SHOWERS.filter(([, a, b]) => a <= b ? md >= a && md <= b : md >= a || md <= b)[0], next = SHOWERS.map(s => ({ s, d: ((s[1] - md + 1231) % 1231) })).sort((a, b) => a.d - b.d)[0].s;
+  const s = on || next, h = horizon(precess(s[4], s[5], o.date), o.date, o.place), centre = h.az, p = panorama(centre, H, 200); sky(g, o, t, p, false);
+  const rx = 180, ry = H * .93 - Math.max(h.alt, -10) / 90 * H * .63;
+  if (on && h.alt > 0) for (let i = 0; i < Math.ceil(s[6] / 16); i++) { const every = 3 + rnd(i) * 5, u = ((t + rnd(i + 3) * every) % every) / .9; if (u > 1) continue; const a = rnd(i + Math.floor((t + rnd(i + 3) * every) / every) * 31) * 6.283, d0 = 24 + 110 * rnd(i + 8), x = d => [rx + Math.cos(a) * d, ry + Math.sin(a) * d]; const q = x(d0 + 80 * u); if (q[1] > H * .29 && q[1] < H * .92) { g.globalAlpha = 1 - u; line(g, [x(d0 + 80 * Math.max(0, u - .35)), q], '#fff6e0', 1.5); g.globalAlpha = 1; } }
+  if (h.alt > 0) { g.strokeStyle = '#ffcf5a'; g.beginPath(); g.arc(rx, ry, 7, 0, 7); g.stroke(); } skyline(g, o, H, centre, 200);
+  const day = v => new Date(2001, Math.floor(v / 100) - 1, v % 100).toLocaleDateString([], { day: 'numeric', month: 'short' });
+  caption(g, H, on ? `${s[0]} are active, best about ${day(s[3])}` : `Next: ${s[0]} from ${day(s[1])}`, h.alt > 0 ? `they fly out of the ring, ${points(h.az)} · streaks show where, not how many` : 'their starting point is below your horizon now'); }] ];
+
+
+// ---- pixel art: the same pictures, worked out on a grid of 180 x 390 (one dot = 2 units, 6 screen pixels on a 1080 phone), in a set of colours of our own
+const INKS = `000000 05060f 0a0d1f 101531 18204a 22305f 2e4480 3c60a8 4f82d0 72a6e8 9cc6f2 c8e2fa ffffff e9e6da c4c2bc 9a9a9c 74767e 52555f 363944 20222b
+  171024 2a1c3c 46305c 6c4a78 9a6680 c8807a eea066 ffc47c ffe4ac fff4d6 e6d3a4 c6aa78 a07f56 b97050 8a4a38 5c3028 3a2420 101a14 1c2c24 b8ccff 7f95d8 ffb090`.split(/\s+/).map(h => [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)));
+const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5], known = new Map();
+/** Every dot takes the nearest colour of the set; a fixed pattern mixes two where the picture turns slowly. */
+function inked(c) { const g = c.getContext('2d'), img = g.getImageData(0, 0, c.width, c.height), d = img.data;
+  for (let y = 0; y < c.height; y++) for (let x = 0; x < c.width; x++) { const n = (y * c.width + x) * 4; if (d[n] + d[n + 1] + d[n + 2] < 7) { d[n] = d[n + 1] = d[n + 2] = 0; continue; }   // black stays off
+    const push = (BAYER[(y & 3) * 4 + (x & 3)] / 16 - .47) * 15 * Math.min(1, Math.max(.15, (d[n] + d[n + 1] + d[n + 2] - 45) / 150)),   // the dark sky stays calm
+       v = [0, 1, 2].map(k => Math.max(0, Math.min(255, d[n + k] + push)) >> 2), key = v[0] << 12 | v[1] << 6 | v[2];
+    let ink = known.get(key); if (!ink) { let best = 1e9; for (const p of INKS) { const r = p[0] - v[0] * 4, gg = p[1] - v[1] * 4, b = p[2] - v[2] * 4, e = 3 * r * r + 4 * gg * gg + 2 * b * b; if (e < best) { best = e; ink = p; } } known.set(key, ink); }
+    d[n] = ink[0]; d[n + 1] = ink[1]; d[n + 2] = ink[2]; d[n + 3] = 255; }
+  g.putImageData(img, 0, 0); }
+
+// ---- painted versions: Moon, Saturn, your sky. Positions come from sky.js; the surfaces are drawn by us.
+// The subject stays between the clock and two rows of widgets (27% to 62% of the height). Words are off unless asked for.
+const mix = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k), clamp = v => v < 0 ? 0 : v > 1 ? 1 : v, smooth = (a, b, v) => { const k = clamp((v - a) / (b - a)); return k * k * (3 - 2 * k); };
+const hash = (x, y, z) => { let h = Math.imul(x, 374761393) ^ Math.imul(y, 668265263) ^ Math.imul(z, 1274126177); h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+function noise(x, y, z) { const i = Math.floor(x), j = Math.floor(y), k = Math.floor(z), f = v => v * v * (3 - 2 * v), u = f(x - i), v = f(y - j), w = f(z - k); let s = 0;
+  for (let n = 0; n < 8; n++) { const a = n & 1, b = n >> 1 & 1, c = n >> 2 & 1; s += hash(i + a, j + b, k + c) * (a ? u : 1 - u) * (b ? v : 1 - v) * (c ? w : 1 - w); } return s; }
+const fbm = (x, y, z, n = 5) => { let s = 0, a = .5, f = 1; for (let i = 0; i < n; i++) { s += a * noise(x * f, y * f, z * f); a *= .5; f *= 2.03; } return s / (1 - Math.pow(.5, n)); };
+const unit = (lat, lon) => [cos(lat) * sin(lon), sin(lat), cos(lat) * cos(lon)];   // x east, y north, z towards us
+const dot3 = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+
+// The Moon's seas: latitude, longitude (east), half width and half height in degrees, how dark
+const SEAS = [[33, -16, 19, 16, 1], [28, 17, 12, 11, 1], [8, 31, 15, 12, 1.05], [-8, 51, 12, 14, .9], [17, 59, 8, 9, 1], [-15, 35, 6, 7, .8], [-21, -17, 14, 11, .85], [-24, -39, 8, 7, 1], [18, -57, 26, 30, .8], [-2, -45, 17, 14, .75], [7, -23, 12, 11, .7], [56, -5, 6, 40, .7], [13, 4, 9, 7, .75], [44, -31, 7, 8, .6], [-10, -23, 7, 9, .7], [-47, 93, 6, 10, .6], [38, 30, 6, 7, .6]];
+// Craters: latitude, longitude, radius in degrees, how bright its floor and rim, length of its rays
+const CRATERS = [[-43.3, -11.4, 1.4, .34, 75], [9.6, -20.1, 1.55, .25, 24], [8.1, -38, .55, .25, 16], [23.7, -47.4, .7, .5, 10], [51.6, -9.4, 1.7, -.20, 0], [-5.2, -68.6, 2.9, -.24, 0], [-58.4, -14.4, 3.8, .04, 0], [-9.3, -1.9, 2.5, .03, 0], [-13.4, -2.8, 1.9, .03, 0], [-18.2, -1.9, 1.7, .03, 0], [31.8, 29.9, 1.6, .05, 0], [-8.9, 61, 2.2, .16, 12], [-25.3, 60.4, 2.9, .06, 0], [-11.4, 26.4, 1.7, .1, 0], [50.2, 17.4, 1.45, .05, 0], [44.3, 16.3, 1.15, .06, 0], [-29.9, -13.5, 3.5, .02, 0], [-49.5, -21.7, 3.2, .02, 0], [16.1, 46.8, .5, .3, 14], [-21, 55, 1, .1, 0], [-33, -40, 1.2, .02, 0], [73, -20, 2, .03, 0], [-70, 25, 2.5, .02, 0]];
+let pits = null;
+function moonPoint(q) {                                       // q: a unit place on the Moon -> [colour, how high]
+  const lat = asin(q[1]), lon = atan2(q[0], q[2]), n = fbm(q[0] * 5, q[1] * 5, q[2] * 5), fine = fbm(q[0] * 24, q[1] * 24, q[2] * 24, 4);
+  let sea = 0; for (const [a, b, h, w, d] of SEAS) { const dy = (lat - a) / h, dx = (((lon - b + 540) % 360) - 180) * cos(lat) / w, r = Math.hypot(dx, dy) + (n - .5) * 1.5; sea = Math.max(sea, smooth(1.12, .78, r) * d); }
+  let light = .74 + (fine - .5) * .26 + (n - .5) * .16, high = (fine - .5) * .010 + (n - .5) * .012; light = light * (1 - sea) + (.41 + (n - .5) * .13 + (fine - .5) * .08) * sea; high *= 1 - sea * .7;
+  for (const [a, b, r, bright, rays, c] of pits.big) { const cosd_ = dot3(q, c); if (cosd_ < pits.cos(Math.max(r * 2.2, rays))) continue; const d = Math.acos(Math.min(1, cosd_)) / RAD, k = d / r;
+    if (k < 2.2) { const rim = Math.exp(-((k - 1) * (k - 1)) / .030), floor = smooth(1, .8, k); high += r * .0042 * (rim * .9 - floor * .55); light += floor * bright * .55 + rim * .09 + smooth(2.2, 1, k) * smooth(.85, 1, k) * Math.max(0, bright) * .35; }
+    if (rays && d < rays && k > 1.2) { const e = [b * 0, 0]; const bear = atan2(sin(lon - b) * cos(lat), cos(a) * sin(lat) - sin(a) * cos(lat) * cos(lon - b)); const streak = Math.pow(noise(bear * .62, a, d * .012), 7) * (.45 + noise(bear * 1.7, b, d * .22)); light += streak * 1.25 * (1 - d / rays) * (rays > 40 ? 1 : .6) * (1 - sea * .45); } }
+  // many small craters: one to a cell, at three sizes
+  for (const [f, depth] of [[11, .0042], [23, .0022], [47, .0011]]) { const x = q[0] * f, y = q[1] * f, z = q[2] * f, i = Math.floor(x), j = Math.floor(y), k = Math.floor(z); if (hash(i, j, k) > .42) continue;
+    const r = .16 + .26 * hash(j, k, i), d = Math.hypot(x - i - .3 - .4 * hash(k, i, j), y - j - .3 - .4 * hash(i + 7, j, k), z - k - .3 - .4 * hash(i, j + 7, k)) / r; if (d > 1.5) continue;
+    const rim = Math.exp(-((d - 1) * (d - 1)) / .07); high += depth * (rim - smooth(1, .5, d) * .8) * (1 - sea * .65); light += rim * .045 * (1 - sea * .6); }
+  return [[light * 1.02, light, light * .955], high]; }
+
+/** The Moon as a lit ball: z is the zenith angle of the lit side, axis the tilt of the Moon's north, both from up towards the east. */
+function paintMoon(size, lit, z, axis, oled) {
+  if (!pits) pits = { big: CRATERS.map(c => [...c, unit(c[0], c[1])]), cos: cos };
+  const c = document.createElement('canvas'); c.width = c.height = size; const g = c.getContext('2d'), img = g.createImageData(size, size), d = img.data;
+  const i = Math.acos(Math.max(-1, Math.min(1, 2 * lit - 1))) / RAD, sun = [-sin(z) * sin(i), cos(z) * sin(i), cos(i)];   // screen: x right, y up, z to us; east is left
+  const ca = cos(axis), sa = sin(axis), R = size / 2 - 1.5, H = new Float32Array(size * size), C = new Array(size * size);
+  for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) { const u = (x + .5 - size / 2) / R, v = (size / 2 - y - .5) / R, r2 = u * u + v * v; if (r2 > 1.02) continue; const w = Math.sqrt(Math.max(0, 1 - r2));
+    const [col, high] = moonPoint([u * ca + v * sa, -u * sa + v * ca, w]); C[y * size + x] = [col, u, v, w, r2]; H[y * size + x] = high; }
+  const step = 2 / R;
+  for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) { const n = y * size + x, p = C[n]; if (!p) continue; const [col, u, v, w, r2] = p;
+    const dx = ((C[n + 1] ? H[n + 1] : H[n]) - (C[n - 1] ? H[n - 1] : H[n])) / step, dy = ((C[n - size] ? H[n - size] : H[n]) - (C[n + size] ? H[n + size] : H[n])) / step;
+    let N = [u - dx * 1.1, v - dy * 1.1, w]; const l = Math.hypot(...N); N = N.map(k => k / l);
+    const m = dot3(N, sun), m0 = u * sun[0] + v * sun[1] + w * sun[2], day = Math.max(0, m) / (Math.max(0, m) + w + .15) * 1.9 * smooth(-.04, .10, m0);
+    const shine = (oled ? .075 : .120) + .17 * (1 - lit) * (1 - lit) * (.5 + .5 * w);   // earthshine: brightest when the Moon is thin
+    for (let k = 0; k < 3; k++) d[n * 4 + k] = 255 * Math.pow(clamp(col[k] * day * .93 + col[k] * col[k] * shine * [.72, .84, 1.15][k]), .95);
+    d[n * 4 + 3] = 255 * clamp((1 - Math.sqrt(r2)) * R + .5); }
+  g.putImageData(img, 0, 0); return c; }
+
+/** Saturn: rings at their true radii (in planet radii), tipped by B; the Sun's height over the rings Bs throws both shadows. */
+function paintSaturn(w, h, B, Bs, ph, oled) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'), img = g.createImageData(w, h), d = img.data;
+  const R = w / 4.9, flat = .902, roll = -.20, sb = sin(B), cb = cos(B);
+  const eye = [0, sb, cb];                                        // planet frame: y the north pole, x to the right
+  const Ls = (() => { const v = [sin(ph), sin(Bs), 0]; v[2] = Math.sqrt(Math.max(0, 1 - v[0] * v[0] - v[1] * v[1])); return v; })();
+  const up = [0, cb, -sb], right = [1, 0, 0];
+  const RING = [[1.236, 1.524, [128, 112, 96], .30], [1.524, 1.66, [198, 172, 134], .80], [1.66, 1.95, [232, 209, 166], .95], [1.95, 2.025, [60, 52, 46], .10], [2.025, 2.214, [206, 186, 152], .72], [2.214, 2.228, [50, 44, 40], .12], [2.228, 2.27, [192, 174, 144], .60]];
+  const ring = r => { for (const [a, b, col, al] of RING) if (r >= a && r < b) { const grain = .82 + .36 * noise(r * 95, 3, 1) + .16 * noise(r * 310, 7, 2) - .08; return [col.map(v => v * grain), clamp(al * (.8 + .4 * noise(r * 60, 1, 5)))]; } return null; };
+  const BANDS = [[-90, [110, 118, 130]], [-72, [150, 140, 124]], [-55, [182, 156, 118]], [-40, [214, 188, 142]], [-28, [188, 152, 108]], [-18, [232, 208, 160]], [-7, [246, 228, 186]], [4, [252, 236, 196]], [14, [206, 168, 118]], [22, [236, 212, 164]], [36, [200, 170, 126]], [50, [222, 198, 154]], [66, [160, 146, 122]], [90, [104, 118, 138]]];
+  const band = lat => { let i = 1; while (i < BANDS.length - 1 && BANDS[i][0] < lat) i++; const [a, ca] = BANDS[i - 1], [b, cb_] = BANDS[i]; return mix(ca, cb_, smooth(.2, .8, (lat - a) / (b - a))); };
+  const hitPlane = (o, dir) => { if (Math.abs(dir[1]) < 1e-5) return null; const t = -o[1] / dir[1]; if (t < 0) return null; return { t, r: Math.hypot(o[0] + dir[0] * t, o[2] + dir[2] * t) }; };
+  const ball = (o, dir) => { const oo = [o[0], o[1] / flat, o[2]], dd = [dir[0], dir[1] / flat, dir[2]], a = dot3(dd, dd), b = dot3(oo, dd), q = b * b - a * (dot3(oo, oo) - 1); return q < 0 ? null : (-b - Math.sqrt(q)) / a; };
+  const toSun = Ls;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let out = [0, 0, 0], alpha = 0;
+    for (const [ox, oy] of [[.25, .25], [.75, .75], [.25, .75], [.75, .25]]) {
+      const px = (x + ox - w / 2) / R, py = (h / 2 - y - oy) / R, sx = px * cos(roll) + py * sin(roll), sy = -px * sin(roll) + py * cos(roll);
+      const o = [0, 1, 2].map(k => right[k] * sx + up[k] * sy + eye[k] * 10), dir = eye.map(v => -v);
+      let col = [0, 0, 0], a = 0; const tb = ball(o, dir), pl = hitPlane(o, dir), rg = pl && ring(pl.r);
+      let planet_ = null;
+      if (tb !== null && tb > 0) { const p = o.map((v, k) => v + dir[k] * tb), N = [p[0], p[1] / (flat * flat), p[2]], l = Math.hypot(...N), n = N.map(v => v / l);
+        const lat = asin(n[1]), wob = (fbm(p[0] * 3, lat * .25, p[2] * 3, 4) - .5) * 6; let base = band(lat + wob).map(v => v * (.93 + .14 * noise(lat * .9, p[0] * 2, 1)));
+        const m = Math.max(0, dot3(n, toSun)), view = Math.max(0, dot3(n, eye)); let k = Math.pow(m, .72) * (.45 + .55 * Math.pow(view, .35)) * 1.06 + .015;
+        const sh = hitPlane(p, toSun), sr = sh && ring(sh.r); if (sr) k *= 1 - sr[1] * .78;                        // the rings' shadow on the planet
+        planet_ = base.map(v => v * k); }
+      if (rg) { const p = o.map((v, k) => v + dir[k] * pl.t); let k = (Math.sign(Bs) === Math.sign(B) ? 1 : .35); const s = ball(p, toSun); if (s !== null && s > 0) k *= .10;   // the planet's shadow on the rings
+        const rc = rg[0].map(v => v * k), ra = rg[1]; const front = !planet_ || pl.t < tb;
+        if (front) { col = planet_ ? mix(planet_, rc, ra) : rc; a = planet_ ? 1 : ra; } else { col = planet_; a = 1; } }
+      else if (planet_) { col = planet_; a = 1; }
+      for (let k = 0; k < 3; k++) out[k] += col[k] * a; alpha += a; }
+    const n = (y * w + x) * 4; if (alpha > 0) { for (let k = 0; k < 3; k++) d[n + k] = out[k] / alpha; d[n + 3] = alpha / 4 * 255; } }
+  g.putImageData(img, 0, 0); return c; }
+
+const stars = (g, n, H, oled, t, seed = 0) => { for (let i = 0; i < n; i++) { const k = rnd(i + seed), a = (oled ? .75 : .65) * (.15 + .85 * k * k * k); dot(g, rnd(i * 3 + seed) * 360, rnd(i * 7 + seed + 1) * H, .25 + 1.0 * k * k * k, k > .97 ? '#ffe4c4' : '#dfe6ff', a); } };
+/** The tilt of a pole (right ascension, declination) as seen at a body, from celestial north towards the east. */
+const poleAngle = (ra0, dec0, b) => atan2(cos(dec0) * sin(ra0 - b.ra), sin(dec0) * cos(b.dec) - cos(dec0) * sin(b.dec) * cos(ra0 - b.ra));
+/** Five ridges going away into the air, haze between them, and firs in front. [air] is the colour at the horizon. */
+function land(g, H, gy, air, day, oled, sunX) {
+  const rgb = v => `rgb(${v.map(Math.round)})`;
+  [[gy - 46, 30, .80, 3], [gy - 30, 26, .58, 11], [gy - 14, 24, .40, 23], [gy + 4, 20, .22, 37], [gy + 26, 14, .07, 51]].forEach(([base, tall, keep, seed], n) => {
+    const col = oled ? mix([0, 0, 0], air, keep * .14) : mix([4, 6, 13], air, keep * (.40 + .55 * day)), top = x => base - tall * fbm(x / (88 - n * 9), seed, .5, 5) * 1.7 + tall * .6;
+    const sh = g.createLinearGradient(0, base - tall, 0, base + 40); sh.addColorStop(0, rgb(col)); sh.addColorStop(1, rgb(mix(col, [0, 0, 0], .25)));
+    const ridge = () => { g.beginPath(); g.moveTo(0, H); for (let x = 0; x <= 360; x += 2) g.lineTo(x, top(x)); g.lineTo(360, H); }; g.fillStyle = sh; ridge(); g.fill();
+    if (n >= 3) { g.fillStyle = rgb(mix(col, [0, 0, 0], .2)); for (let i = 0; i < 90; i++) { const x = rnd(i + seed) * 372 - 6; if (noise(x / 40, seed, 1) < .48) continue; const y = top(x) + 3, t = (n === 4 ? 9 : 5) + rnd(i * 5 + seed) * (n === 4 ? 13 : 6); g.beginPath(); g.moveTo(x, y - t); for (const [dx, dy] of [[.16, .62], [.10, .62], [.26, .28], [.17, .28], [.34, 0], [-.34, 0], [-.17, .28], [-.26, .28], [-.10, .62], [-.16, .62]]) g.lineTo(x + dx * t, y - dy * t); g.fill(); } }
+    g.save(); ridge(); g.clip();
+    if (!oled && n < 4) { const m = g.createLinearGradient(0, base - 6, 0, base + 24); m.addColorStop(0, `rgba(${air.map(Math.round)},0)`); m.addColorStop(1, `rgba(${air.map(Math.round)},${.05 + .22 * day})`); g.fillStyle = m; g.fillRect(0, base - 6, 360, H - base + 6); }
+    if (!oled && sunX !== null && n < 3) { const gl = g.createRadialGradient(sunX, base - 10, 0, sunX, base - 10, 130); gl.addColorStop(0, `rgba(255,214,160,${.20 - n * .05})`); gl.addColorStop(1, 'rgba(255,214,160,0)'); g.fillStyle = gl; g.fillRect(0, 0, 360, H); }
+    g.restore(); });
+}
+
+/** Jupiter's cloud bands by latitude. No Great Red Spot: where it has drifted to is not something we can work out. */
+function paintJupiter(r, k) {
+  const size = Math.round(2 * r * k) + 2, c = document.createElement('canvas'); c.width = c.height = size; const g = c.getContext('2d'), img = g.createImageData(size, size), d = img.data, R = r * k, flat = .935;
+  const B = [[-90, [112, 100, 96]], [-55, [150, 132, 118]], [-40, [206, 188, 166]], [-32, [168, 138, 116]], [-24, [226, 212, 190]], [-18, [170, 118, 86]], [-9, [184, 132, 96]], [-6, [240, 228, 208]], [0, [222, 202, 176]], [6, [242, 232, 214]], [10, [176, 124, 90]], [18, [190, 146, 112]], [23, [232, 220, 200]], [31, [178, 150, 128]], [40, [210, 194, 174]], [55, [146, 130, 118]], [90, [108, 98, 96]]];
+  for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) { const u = (x + .5 - size / 2) / R, v = (size / 2 - y - .5) / (R * flat), q = u * u + v * v; if (q > 1.03) continue; const w = Math.sqrt(Math.max(0, 1 - q));
+    const lat = asin(clamp(Math.abs(v)) * Math.sign(v)), swirl = (fbm(u * 3 + fbm(u * 6, v * 14, w * 6, 4) * 1.6, v * 16, w * 3, 5) - .5), at = lat + swirl * 9; let i = 1; while (i < B.length - 1 && B[i][0] < at) i++;
+    const col = mix(B[i - 1][1], B[i][1], smooth(.25, .75, (at - B[i - 1][0]) / (B[i][0] - B[i - 1][0]))), shade = Math.pow(w, .42) * (1.05 + .12 * (fbm(u * 14, v * 40, w * 14, 3) - .5)), n = (y * size + x) * 4;
+    for (let m = 0; m < 3; m++) d[n + m] = col[m] * shade; d[n + 3] = 255 * clamp((1 - Math.sqrt(q)) * R + .5); }
+  g.putImageData(img, 0, 0); return c; }
+
+/** The Milky Way behind the panorama: each dot of the picture is turned into a place among the stars, then into a place in the galaxy. */
+function paintMilky(w, h, H, gy, c, date, place, strength) {
+  const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const g = cv.getContext('2d'), img = g.createImageData(w, h), d = img.data, lst = sidereal(date, place.lon), f = place.lat;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const px = (x + .5) / w * 360, py = (y + .5) / h * H, alt = (gy - py) / (H * .62) * 90, az = c + (px - 180) / 180 * 90;
+    const dec = asin(sin(f) * sin(alt) + cos(f) * cos(alt) * cos(az)), ha = atan2(-sin(az) * cos(alt), sin(alt) * cos(f) - cos(alt) * sin(f) * cos(az)), ra = lst - ha;
+    const b = asin(sin(dec) * sin(27.128) + cos(dec) * cos(27.128) * cos(ra - 192.859)), l = norm(122.932 - atan2(cos(dec) * sin(ra - 192.859), sin(dec) * cos(27.128) - cos(dec) * sin(27.128) * cos(ra - 192.859)));
+    if (Math.abs(b) > 40) continue; const u = unit(b, l), fromC = l > 180 ? l - 360 : l;
+    const core = Math.exp(-(fromC * fromC / 900 + b * b / 90)), band = Math.exp(-b * b / (2 * Math.pow(6 + 5 * Math.exp(-fromC * fromC / 3000), 2))) * (.34 + .66 * Math.exp(-fromC * fromC / 9000));
+    const clump = fbm(u[0] * 14, u[1] * 14, u[2] * 14, 5), grain = fbm(u[0] * 60, u[1] * 60, u[2] * 60, 3);
+    let light = (band * (.25 + 1.5 * clump * clump) + core * .8) * (.8 + .4 * grain);
+    const lane = Math.exp(-Math.pow((b - 1 - (fbm(u[0] * 6, u[1] * 6, u[2] * 6, 4) - .5) * 9) / 3.2, 2)) * smooth(110, 40, Math.abs(fromC)), dust = clamp(lane * (fbm(u[0] * 22, u[1] * 22, u[2] * 22, 5) - .30) * 3.4);
+    light *= 1 - dust * .82; const warm = clamp(core * 1.3 + dust * .5), col = mix([150, 168, 220], [255, 214, 168], warm), n = (y * w + x) * 4;
+    d[n] = col[0]; d[n + 1] = col[1]; d[n + 2] = col[2]; d[n + 3] = 255 * clamp(light * .78 * strength * smooth(H * .17, H * .34, py)); }   // calm behind the clock
+  g.putImageData(img, 0, 0); return cv; }
+
+const night = (g, H, oled, a) => { if (oled) { g.fillStyle = '#000'; g.fillRect(0, 0, 360, H); return [10, 16, 34]; } const k = smooth(-14, 6, a), top = mix([3, 5, 14], [34, 70, 134], k), mid = mix([8, 13, 32], [70, 112, 172], k), low = mix([24, 34, 68], [150, 176, 206], k), s = g.createLinearGradient(0, 0, 0, H * .92); s.addColorStop(0, `rgb(${top})`); s.addColorStop(.6, `rgb(${mid})`); s.addColorStop(1, `rgb(${low})`); g.fillStyle = s; g.fillRect(0, 0, 360, H); return low; };
+const toward = az => ['north', 'north-east', 'east', 'south-east', 'south', 'south-west', 'west', 'north-west'][Math.round(az / 45) % 8];
+const clockOf = d => d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+/** The first dark enough moment from [date] on; where summer nights never get dark, the darkest of the next day. */
+function comingNight(date, place) { let low = null; for (let m = 0; m <= 1440; m += 10) { const d = new Date(+date + m * 6e4), a = horizon(planet('sun', d), d, place).alt; if (a <= -14) return d; if (!low || a < low.a) low = { a, d }; } return low.d; }
+const note = (g, o, H, s) => { o.said = s; if (o.words && !globalThis.PIX) text(g, s, 180, H * .235, 12, 'rgba(230,233,245,.72)'); };
+
+const ART = [
+['Moon tonight', (g, o, t, H) => { g.fillStyle = '#000'; if (!o.oled) { const s = g.createRadialGradient(180, H * .44, 40, 180, H * .44, H * .62); s.addColorStop(0, '#101528'); s.addColorStop(.5, '#090d1c'); s.addColorStop(1, '#04060e'); g.fillStyle = s; } g.fillRect(0, 0, 360, H);
+  stars(g, o.oled ? 70 : 150, H, o.oled, t);
+  const m = moon(o.date), h = horizon(m, o.date, o.place), z = m.limb - h.parallactic, axis = poleAngle(270, 66.56, m) - h.parallactic, r = 122 * Math.sqrt(384400 / m.dist), cy = H * .445, px = Math.round(2 * r * o.k);
+  const key = [px, m.lit.toFixed(2), Math.round(z / 3), Math.round(axis / 3), o.oled].join(); if (o.key !== key) { o.key = key; o.img = paintMoon(px, m.lit, z, axis, o.oled); }
+  if (!o.oled) { const a = g.createRadialGradient(180, cy, r * .96, 180, cy, r * 1.55); a.addColorStop(0, `rgba(190,205,255,${.04 + .12 * m.lit})`); a.addColorStop(1, 'rgba(190,205,255,0)'); g.fillStyle = a; g.fillRect(0, 0, 360, H); }
+  g.drawImage(o.img, 180 - r * px / (px - 3), cy - r * px / (px - 3), 2 * r * px / (px - 3), 2 * r * px / (px - 3));
+  note(g, o, H, `${Math.round(m.lit * 100)}% · ${m.waxing ? 'growing' : 'shrinking'}${h.alt < 0 ? ' · below the horizon' : ''}`); }],
+['Saturn today', (g, o, t, H) => { g.fillStyle = '#000'; if (!o.oled) { const s = g.createLinearGradient(0, 0, 360, H); s.addColorStop(0, '#05060f'); s.addColorStop(.55, '#0d0b1d'); s.addColorStop(1, '#171024'); g.fillStyle = s; } g.fillRect(0, 0, 360, H);
+  stars(g, o.oled ? 90 : 170, H, o.oled, t, 40);
+  const T = cent(o.date), B = ringTilt(o.date), p = planet('saturn', o.date), v = helio('saturn', T), hl = norm(atan2(v[1], v[0]) + 1.396971 * T), hb = asin(v[2] / Math.hypot(...v)), inc = 28.075216 - .012998 * T, node = 169.50847 + 1.394681 * T;
+  const Bs = asin(sin(inc) * cos(hb) * sin(hl - node) - cos(inc) * sin(hb)), ph = ((p.lon - hl + 540) % 360) - 180;   // the Sun seen from Saturn
+  const W = 356, Ht = 220, px = Math.round(W * o.k); const key = [px, B.toFixed(2), ph.toFixed(1), o.oled].join(); if (o.key !== key) { o.key = key; o.img = paintSaturn(px, Math.round(Ht * o.k), B, Bs, ph, o.oled); }
+  g.drawImage(o.img, 2, H * .445 - Ht / 2, W, Ht); note(g, o, H, `rings tipped ${Math.abs(B).toFixed(1)}°`); }],
+['Your sky now', (g, o, t, H) => { const sun = horizon(planet('sun', o.date), o.date, o.place), a = sun.alt, c = o.place.lat >= 0 ? 180 : 0, gy = H * .90, p = (alt, az) => { const d = ((az - c + 540) % 360) - 180; return alt < 0 || Math.abs(d) > 100 ? null : [180 + d / 90 * 180, gy - alt / 90 * H * .62]; };
+  // the sky's colour follows how high the Sun is: night, twilight, golden hour, day
+  const SKY = [[-18, [3, 5, 14], [8, 12, 30], [18, 24, 50]], [-10, [8, 13, 38], [24, 34, 78], [62, 58, 104]], [-4, [22, 40, 92], [88, 84, 140], [224, 128, 104]], [3, [52, 108, 186], [146, 168, 208], [255, 184, 112]], [14, [44, 114, 208], [110, 172, 234], [196, 224, 244]], [60, [28, 96, 204], [86, 156, 232], [180, 216, 245]]];
+  let i = 1; while (i < SKY.length - 1 && SKY[i][0] < a) i++; const k = clamp((a - SKY[i - 1][0]) / (SKY[i][0] - SKY[i - 1][0])), cols = [1, 2, 3].map(j => mix(SKY[i - 1][j], SKY[i][j], k));
+  const rgb = v => `rgb(${v.map(Math.round)})`; if (o.oled) { g.fillStyle = '#000'; g.fillRect(0, 0, 360, H); const s = g.createLinearGradient(0, H * .66, 0, gy); s.addColorStop(0, '#000'); s.addColorStop(1, rgb(cols[2].map(v => v * .38))); g.fillStyle = s; g.fillRect(0, H * .66, 360, gy - H * .66); }
+  else { const s = g.createLinearGradient(0, 0, 0, gy); s.addColorStop(0, rgb(cols[0])); s.addColorStop(.62, rgb(cols[1])); s.addColorStop(1, rgb(cols[2])); g.fillStyle = s; g.fillRect(0, 0, 360, H); }
+  const night = smooth(-4, -13, a);
+  if (night > 0) { g.globalAlpha = night; stars(g, o.oled ? 130 : 300, gy, o.oled, t, 90);
+    const at = {}; STARS.forEach((s, n) => { const h = skyPlace(s, o), q = p(h.alt, h.az); if (!q) return; at[s.id] = q; const r = Math.max(.6, 2.4 - .55 * s.mag); if (s.mag < 1.6) { const gl = g.createRadialGradient(q[0], q[1], 0, q[0], q[1], r * 5); gl.addColorStop(0, TINT[s.c] + '55'); gl.addColorStop(1, TINT[s.c] + '00'); g.fillStyle = gl; g.fillRect(q[0] - r * 5, q[1] - r * 5, r * 10, r * 10); } dot(g, q[0], q[1], r, TINT[s.c], (.85 + .15 * Math.sin(n)) * night); g.globalAlpha = night; });
+    for (const ls of Object.values(CONS)) for (const l of ls) line(g, l.map(x => at[x]), 'rgba(160,185,255,.13)', .6); g.globalAlpha = 1; }
+  // the Sun, by day and as it rises or sets
+  const sq = p(Math.max(a, 0), sun.az); if (sq && a > -3) { const low = smooth(20, 0, a), warm = [255, Math.round(250 - 70 * low), Math.round(232 - 140 * low)], k = o.oled ? .5 : 1;
+    g.globalCompositeOperation = 'screen'; const glow = g.createRadialGradient(sq[0], sq[1], 0, sq[0], sq[1], 120 + 70 * low); for (const [at, v] of [[0, 1], [.09, .85], [.14, .42], [.3, .17], [.6, .05], [1, 0]]) glow.addColorStop(at, `rgba(${warm},${v * k})`);
+    g.fillStyle = glow; g.fillRect(0, H * .2, 360, gy - H * .2); g.globalCompositeOperation = 'source-over'; dot(g, sq[0], sq[1], 14, low > .6 ? '#ffd090' : '#ffffff'); }
+  for (const [n, col] of PLANETS.slice(0, 5)) { const h = horizon(planet(n, o.date), o.date, o.place), q = p(h.alt, h.az), seen = n === 'venus' ? smooth(8, -2, a) : smooth(-3, -9, a); if (q && seen > 0) { dot(g, q[0], q[1], 7, col, .12 * seen); dot(g, q[0], q[1], n === 'venus' || n === 'jupiter' ? 2.8 : 2.2, col, seen); if (o.words) text(g, n[0].toUpperCase() + n.slice(1), q[0], q[1] - 9, 9, col); } }
+  const m = moon(o.date), mh = horizon(m, o.date, o.place), mq = p(mh.alt, mh.az); if (mq) { const px = Math.round(26 * o.k), z = m.limb - mh.parallactic, ax = poleAngle(270, 66.56, m) - mh.parallactic, key = [px, m.lit.toFixed(2), z.toFixed(0)].join(); if (o.key !== key) { o.key = key; o.img = paintMoon(px, m.lit, z, ax, o.oled); }
+    g.globalCompositeOperation = a > -4 ? 'screen' : 'source-over'; g.drawImage(o.img, mq[0] - 13, mq[1] - 13, 26, 26); g.globalCompositeOperation = 'source-over'; }
+  land(g, H, gy, cols[2], smooth(-12, 10, a), o.oled, sq && a > -3 ? sq[0] : null);
+  note(g, o, H, `looking ${c ? 'south' : 'north'}`); }],
+['Jupiter tonight', (g, o, t, H) => { g.fillStyle = '#000'; if (!o.oled) { const s = g.createLinearGradient(0, 0, 360, H); s.addColorStop(0, '#05060f'); s.addColorStop(.6, '#0c0c1e'); s.addColorStop(1, '#141024'); g.fillStyle = s; } g.fillRect(0, 0, 360, H); stars(g, o.oled ? 90 : 170, H, o.oled, t, 70);
+  const j = planet('jupiter', o.date), jh = horizon(j, o.date, o.place), turn = poleAngle(268.057, 64.495, j) - jh.parallactic, R = 52, cy = H * .445;
+  // the moons: side and order are true, their distances drawn closer in so the planet can be seen
+  const ms = jupiterMoons(o.date).map((m, i) => { const d = Math.hypot(m.x, m.y), far = R * (d <= 1 ? d : 1 + .43 * Math.sqrt(d - 1)), ux = m.x / d, uy = m.y / d, a = turn * RAD;   // x west, y north
+    const west = ux * far, north = uy * far; return { ...m, sx: west * Math.cos(a) - north * Math.sin(a), sy: -(north * Math.cos(a) + west * Math.sin(a)), col: ['#f4e3a1', '#e8eef6', '#cbbca6', '#9a8e82'][i], size: [3.6, 3.2, 5.0, 4.5][i] }; });
+  const moon_ = m => { const x = 180 + m.sx, y = cy + m.sy, s = g.createRadialGradient(x - m.size * .35, y - m.size * .35, 0, x, y, m.size); s.addColorStop(0, '#fff'); s.addColorStop(.45, m.col); s.addColorStop(1, '#3a3430'); if (!o.oled) dot(g, x, y, m.size * 2.4, m.col, .07); g.fillStyle = s; g.beginPath(); g.arc(x, y, m.size, 0, 7); g.fill(); };
+  const names = () => { if (!o.words || globalThis.PIX) return; const taken = []; for (const m of [...ms].sort((p, q) => p.sx - q.sx)) { const x = 180 + m.sx, w = m.name.length * 5.2; for (const y of [cy + m.sy + m.size + 12, cy + m.sy - m.size - 6]) { const box = [x - w / 2, y - 9, x + w / 2, y + 2]; if (taken.every(t => box[2] < t[0] || box[0] > t[2] || box[3] < t[1] || box[1] > t[3]) && Math.hypot(x - 180, y - 4 - cy) > R + 7) { taken.push(box); text(g, m.name, x, y, 9, 'rgba(220,224,240,.7)'); break; } } } };
+  ms.filter(m => !m.near).forEach(moon_); const key = [o.k].join(); if (o.key !== key) { o.key = key; o.img = paintJupiter(R, o.k); }
+  g.save(); g.translate(180, cy); g.rotate(-turn * RAD); const size = o.img.width / o.k; g.drawImage(o.img, -size / 2, -size / 2, size, size); g.restore(); ms.filter(m => m.near).forEach(moon_); names();
+  note(g, o, H, jh.alt > 0 ? `${Math.round(jh.alt)}° up in the ${toward(jh.az)}` : 'below your horizon now'); }],
+['Star trails', (g, o, t, H) => { const a = horizon(planet('sun', o.date), o.date, o.place).alt, air = night(g, H, o.oled, Math.min(a, -9)), north = o.place.lat >= 0, c = north ? 0 : 180, f0 = Math.max(25, Math.abs(o.place.lat)), gy = H * .90, cy = gy - 14 - 330 * Math.tan(f0 * RAD / 2);   // the horizon meets the hills
+  const p = (alt, az) => { const d = az - c, z = sin(f0) * sin(alt) + cos(f0) * cos(alt) * cos(d); if (alt < -3 || z < -.25) return null; const k = 330 / (1 + z); return [180 + k * cos(alt) * sin(d), cy - k * (cos(f0) * sin(alt) - sin(f0) * cos(alt) * cos(d))]; };
+  if (!o.faint) o.faint = [...Array(520)].map((_, i) => ({ ra: rnd(i) * 360, dec: asin(rnd(i + 900) * 2 - 1), mag: 3.2 + rnd(i + 40) * 2, c: 'bwwyo'[Math.floor(rnd(i + 77) * 5)] }));
+  const hush = y => .28 + .72 * smooth(H * .23, H * .36, y); const hours = 3 * 3600000, steps = 14;
+  [...o.faint, ...STARS.map(s => ({ ...s, ...precess(s.ra, s.dec, o.date) }))].forEach(s => { let last = null; const w = Math.max(.35, 1.9 - .38 * s.mag);
+    for (let k = steps; k >= 0; k--) { const d = new Date(o.date - k / steps * hours), h = horizon(s, d, o.place), q = p(h.alt, h.az); if (q && last) { g.globalAlpha = (1 - k / steps) * (s.mag > 3 ? .45 : .9) * hush(q[1]); line(g, [last, q], TINT[s.c], w); } last = q; }
+    g.globalAlpha = 1; if (last) dot(g, last[0], last[1], w * .9, TINT[s.c], .95 * hush(last[1])); });
+  land(g, H, gy, air, 0, o.oled, null); note(g, o, H, `looking ${north ? 'north' : 'south'} · three hours of sky`); }],
+['The Milky Way', (g, shown, t, H) => { const later = horizon(planet('sun', shown.date), shown.date, shown.place).alt > -12, o = Object.create(shown); if (later) o.date = comingNight(shown.date, shown.place);
+  const air = night(g, H, o.oled, -18), gy = H * .90, strength = 1;
+  let best = null; for (let l = -180; l < 180; l += 5) { const d = asin(cos(27.128) * cos(122.932 - l)), ra = 192.859 + atan2(cos(122.932 - l - 0) * 0 + sin(122.932 - l), -sin(27.128) * cos(122.932 - l)), h = horizon({ ra: norm(ra), dec: d }, o.date, o.place);
+    const v = h.alt < 4 ? 0 : (.3 + Math.exp(-l * l / 4000)) * smooth(4, 30, h.alt) * smooth(88, 55, h.alt); if (!best || v > best.v) best = { v, az: h.az }; }
+  const c = Math.round(best.az / 5) * 5, p = (alt, az) => { const d = ((az - c + 540) % 360) - 180; return alt < 0 || Math.abs(d) > 100 ? null : [180 + d / 90 * 180, gy - alt / 90 * H * .62]; };
+  const w = Math.round(Math.min(360 * o.k, 540)), h = Math.round(w * gy / 360), key = [Math.round(o.date / 3e5), o.place.lat, o.place.lon, w, o.oled, c].join(); if (o.key !== key) { o.key = key; o.img = paintMilky(w, h, gy, gy, c, o.date, o.place, strength * (o.oled ? .85 : 1)); }
+  g.drawImage(o.img, 0, 0, 360, gy); stars(g, Math.round((o.oled ? 180 : 420) * strength), gy, o.oled, t, 130);
+  STARS.forEach((s, n) => { const hz = skyPlace(s, o), q = p(hz.alt, hz.az); if (!q || s.mag > 3.2) return; const r = Math.max(.5, 2.1 - .5 * s.mag); if (s.mag < 1.2) dot(g, q[0], q[1], r * 3, TINT[s.c], .10); dot(g, q[0], q[1], r, TINT[s.c], strength); });
+  land(g, H, gy, air, 0, o.oled, null); shown.key = o.key; shown.img = o.img; note(g, o, H, `${later ? 'tonight at ' + clockOf(o.date) + ' · ' : ''}looking ${toward(c)}`); }] ];
+
+if (typeof document !== 'undefined') {
+  const $ = i => document.getElementById(i), q = new URLSearchParams(location.search);
+  const place = { lat: +(q.get('lat') ?? 51.48), lon: +(q.get('lon') ?? 0) }; $('lat').value = place.lat; $('lon').value = place.lon; $('oled').checked = q.has('oled'); $('pixel').checked = q.has('pixel') || $('pixel').defaultChecked; $('words').checked = q.has('words');
+  $('here').onclick = () => navigator.geolocation.getCurrentPosition(p => { $('lat').value = place.lat = +p.coords.latitude.toFixed(2); $('lon').value = place.lon = +p.coords.longitude.toFixed(2); frame(); });
+  const times = (q.get('at') || '').split(',').filter(Boolean);
+  const list = times.length ? times.flatMap(at => ART.map(a => [a, at])) : ART.map(a => [a, null]).concat([[ART[2], 'noon']]);
+  const tiles = list.map(([[name, draw], at]) => { const f = document.createElement('figure'), c = document.createElement('canvas'), cap = document.createElement('figcaption'); cap.textContent = name + (at === 'noon' ? ' (at noon)' : ''); f.append(c, cap); $('grid').append(f); c.onclick = () => { open = tiles.find(x => x.c === c); $('full').style.display = 'flex'; frame(); }; return { c, draw, at, keep: {} }; });
+  if (q.has('measure')) { const out = []; for (const [name, draw] of ART) { const c = document.createElement('canvas'); c.width = 1080; c.height = 2340; const g = c.getContext('2d'); g.setTransform(3, 0, 0, 3, 0, 0); const o = { k: 3, date: new Date(q.get('at')), place, oled: false, words: false };
+      const run = () => { const a = performance.now(); draw(g, o, 0, 780); g.getImageData(0, 0, 1, 1); return Math.round(performance.now() - a); }; const first = run(), again = run(); out.push([name, first, again, o.img ? o.img.width + ' x ' + o.img.height : 'none']); }
+    document.title = 'MEASURE ' + JSON.stringify(out); }
+  let open = null; $('full').onclick = () => { $('full').style.display = 'none'; open = null; frame(); };
+  const noon = () => { const d = new Date(); d.setHours(12, 0, 0, 0); return d; };
+  function paint(c, x, H, H_) { const r = c.getBoundingClientRect(); if (!r.width) return; const w = Math.round(r.width * devicePixelRatio); c.width = w; c.height = Math.round(w * H / 360);
+    const g = c.getContext('2d'); g.setTransform(w / 360, 0, 0, w / 360, 0, 0); const o = x.keep; o.k = w / 360; o.date = x.at === 'noon' ? noon() : x.at ? new Date(x.at) : new Date(); o.place = place; o.oled = $('oled').checked; o.words = $('words').checked;
+    if ($('pixel').checked) { const small = x.small || (x.small = document.createElement('canvas')), pk = x.pkeep || (x.pkeep = {}); small.width = 180; small.height = Math.round(H / 2); const sg = small.getContext('2d'); sg.setTransform(.5, 0, 0, .5, 0, 0);
+      Object.assign(pk, { k: .5, date: o.date, place, oled: o.oled, words: o.words }); globalThis.PIX = true; x.draw(sg, pk, 0, H); globalThis.PIX = false; inked(small);
+      g.imageSmoothingEnabled = false; g.drawImage(small, 0, 0, 180, small.height, 0, 0, 360, small.height * 2); g.imageSmoothingEnabled = true; if (o.words) text(g, pk.said, 180, H * .235, 12, 'rgba(230,233,245,.8)'); }
+    else x.draw(g, o, 0, H);
+    text(g, o.date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), 180, H * .14, 68, '#fff'); text(g, o.date.toLocaleDateString([], { weekday: 'long', day: 'numeric', month: 'long' }), 180, H * .185, 15, '#e4e6f0');
+    if (q.has('widgets')) { g.strokeStyle = 'rgba(255,255,255,.25)'; g.setLineDash([4, 4]); for (const y of [.63, .73]) g.strokeRect(16, H * y, 328, H * .085); g.setLineDash([]); for (let i = 0; i < 4; i++) { g.fillStyle = 'rgba(255,255,255,.16)'; g.beginPath(); g.roundRect(30 + i * 82, H * .875, 54, 54, 16); g.fill(); } } }
+  function frame() { if (open) paint($('full').firstChild, { ...open, keep: {} }, 780); else tiles.forEach(x => paint(x.c, x, 780)); }
+  ['lat', 'lon', 'oled', 'words', 'pixel'].forEach(i => $(i).onchange = () => { place.lat = +$('lat').value || 0; place.lon = +$('lon').value || 0; frame(); });
+  if (!q.has('measure')) { frame(); setInterval(frame, 60000); }                              // once a minute is enough
+}
+
+</script>

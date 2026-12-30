@@ -27,3 +27,7 @@ will differ: measure there before deciding anything.
 - Milky Way while the Sun is higher than 12 degrees below the horizon: the coming night is shown (first time
   the Sun is 14 degrees down, else the darkest of the next day), and the words say its time.
 - Place never leaves the device.
+
+## Pixel art (a set of its own: `pixel.html`, `pixel.js`)
+The same six, painted on a 180 x 390 grid (one dot = 2 units) in our own set of colours, then enlarged without a
+filter. Words are drawn over it at full size. It is far cheaper to paint than the smooth set; not yet timed.
