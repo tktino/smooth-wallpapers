@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T07:10:20Z",
+ "at": "2026-12-30T08:56:13Z",
  "releases": [
   {
    "name": "1.52",
@@ -632,60 +632,139 @@
   },
   {
    "name": "1.64",
-   "title": "The real sky",
-   "state": "now",
+   "title": "The real sky (goes out with 1.7)",
+   "state": "next",
    "items": [
     {
      "t": "The moon in its true phase, where it really stands at that hour",
-     "s": "now",
-     "who": "app"
+     "s": "done"
     },
     {
      "t": "Saturn, Jupiter and the other bright planets in their place",
-     "s": "now",
-     "who": "app"
+     "s": "done"
     },
     {
-     "t": "Battery measured, and tests on every screen shape",
-     "s": "now"
+     "t": "Goes out with 1.7",
+     "s": "next"
     }
    ]
   },
   {
    "name": "1.65",
-   "title": "A shorter welcome",
+   "title": "A shorter welcome (goes out with 1.7)",
    "state": "next",
    "items": [
     {
      "t": "Set up in at most four steps",
-     "s": "now",
-     "who": "app"
+     "s": "done"
     },
     {
-     "t": "One tap in Settings skips the rest",
-     "s": "next",
-     "who": "app"
+     "t": "One tap skips the rest",
+     "s": "done"
+    },
+    {
+     "t": "Goes out with 1.7",
+     "s": "next"
     }
    ]
   },
   {
    "name": "1.7",
-   "title": "Your photo, your whole home",
-   "state": "next",
+   "title": "A home from your own photo",
+   "state": "now",
    "items": [
     {
      "t": "Choose a photo, place it with a finger, and the home follows its colors",
-     "s": "now",
-     "who": "lead"
+     "s": "done"
     },
     {
      "t": "Back to the home you had with one tap",
-     "s": "next",
-     "who": "lead"
+     "s": "done"
     },
     {
-     "t": "Battery measured, and tests on every screen shape",
+     "t": "The real sky",
+     "s": "done"
+    },
+    {
+     "t": "Letters you can feel",
+     "s": "done"
+    },
+    {
+     "t": "A shorter welcome",
+     "s": "done"
+    },
+    {
+     "t": "A weather town that holds still",
+     "s": "done"
+    },
+    {
+     "t": "Being tested on nine screens",
+     "s": "now",
+     "who": "nvidia"
+    },
+    {
+     "t": "Battery measured",
      "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "1.71",
+   "title": "Tidier and brighter",
+   "state": "next",
+   "items": [
+    {
+     "t": "Pixel art moves out from under your widgets",
+     "s": "now"
+    },
+    {
+     "t": "Brighter nights",
+     "s": "now"
+    },
+    {
+     "t": "Tidier line breaks",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "1.72",
+   "title": "Real weather on home",
+   "state": "next",
+   "items": [
+    {
+     "t": "How much rain and snow is falling",
+     "s": "now"
+    },
+    {
+     "t": "Wind",
+     "s": "now"
+    },
+    {
+     "t": "Snow that stays",
+     "s": "now"
+    }
+   ]
+  },
+  {
+   "name": "1.73",
+   "title": "Live sky wallpapers",
+   "state": "later",
+   "items": [
+    {
+     "t": "Skies that follow your time and place",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "Files 0.7.4",
+   "title": "Prism Files",
+   "state": "now",
+   "items": [
+    {
+     "t": "Search with a real keyboard",
+     "s": "now"
     }
    ]
   },
@@ -865,10 +944,6 @@
     },
     {
      "t": "Phones in step without the internet",
-     "s": "next"
-    },
-    {
-     "t": "A small file app",
      "s": "next"
     }
    ]
