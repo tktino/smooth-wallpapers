@@ -1,0 +1,44 @@
+{
+ "log": [
+  {
+   "at": "2026-12-29T07:08:26Z",
+   "what": "The store draft has its corrected lines. Two pictures wait for the new icons"
+  },
+  {
+   "at": "2026-12-29T06:24:39Z",
+   "what": "The page about our icons is live on getprisms.com"
+  },
+  {
+   "at": "2026-12-28T18:00:37Z",
+   "what": "The words about our icons are in the store draft. A page for the website is ready"
+  },
+  {
+   "at": "2026-12-27T17:26:24Z",
+   "what": "All forms for Google Play are saved. Next is the closed test"
+  },
+  {
+   "at": "2026-12-27T16:21:12Z",
+   "what": "Most store forms are saved and the new privacy policy is live"
+  },
+  {
+   "at": "2026-12-27T16:09:14Z",
+   "what": "Store forms, tester invitation and icon ideas are ready. Waits for a yes"
+  },
+  {
+   "at": "2026-12-27T16:08:00Z",
+   "what": "The rules for recoloring icons are read. The answers for the store forms are ready"
+  },
+  {
+   "at": "2026-12-27T16:04:59Z",
+   "what": "Looks for everything that keeps the store page from going live"
+  }
+ ],
+ "job": "Website, Play Console and research",
+ "name": "Website and store worker",
+ "state": "working",
+ "at": "2026-12-29T07:08:26Z",
+ "active": "2026-12-30T04:52:05Z",
+ "beat": "2026-12-30T05:23:39Z",
+ "count": 1,
+ "of": 1
+}
