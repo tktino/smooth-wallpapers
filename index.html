@@ -57,6 +57,7 @@ const roles={lead:['Lead','Leads the work on Prism','lead'],app:['App and releas
   touch:['Fine touch','Letters you can feel, and tidy lines'],
   store:['Store pages','Store pages and forms','chrome'],craft:['Store craft','How the store pages can be better'],
   video:['Store video','The video for the store'],files:['Prism Files','The small file app'],
+  preview:['Settings previews','Checks that each setting shows in its preview'],
   dev:['Dev site','Keeps this page current']};
 const branches=['crew',...Object.values(roles).map(r=>r[2]).filter(Boolean)];
 const el=(n,c,...k)=>{const e=document.createElement(n);if(c)e.className=c;e.append(...k.filter(x=>x!=null&&x!==''));return e};
