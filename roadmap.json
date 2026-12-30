@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T05:27:09Z",
+ "at": "2026-12-30T05:50:22Z",
  "releases": [
   {
    "name": "1.52",
@@ -584,7 +584,7 @@
   {
    "name": "1.63",
    "title": "Every app matches",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Apps an icon set has no picture for get its look too, made on your phone",
@@ -602,8 +602,8 @@
      "who": "app"
     },
     {
-     "t": "The last tests on every screen shape",
-     "s": "now",
+     "t": "Its last tests, whole, on three screen shapes: phone, unfolded and cover",
+     "s": "done",
      "who": "nvidia"
     }
    ]
@@ -611,7 +611,7 @@
   {
    "name": "1.63.1",
    "title": "Devices that stay in step",
-   "state": "next",
+   "state": "now",
    "items": [
     {
      "t": "Syncing mends itself, and says so once if you have to sign in again",
@@ -625,7 +625,7 @@
     },
     {
      "t": "Tests",
-     "s": "next",
+     "s": "now",
      "who": "nvidia"
     }
    ]
