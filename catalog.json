@@ -4378,6 +4378,146 @@
    }
   },
   {
+   "id": "still-turning",
+   "name": "Still Turning",
+   "kind": "scene",
+   "category": "calm",
+   "about": "The party is over, the pinwheel is not. The sun lays its colors on the wall, and by night a street lamp does.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-29",
+   "tags": [
+    "pinwheel",
+    "paper",
+    "glass bottle",
+    "shadow",
+    "light",
+    "party",
+    "colorful",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#121D24",
+    "#3F535D",
+    "#253138",
+    "#C3AB9C"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/still-turning/preview/thumb.webp",
+     "bytes": 2552,
+     "sha256": "ec81412037ef1642744e87e077d2ef4c71e2036221ad9d95d92148eeee78881f",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/still-turning/preview/tall.webp",
+     "bytes": 11178,
+     "sha256": "95c105234251d82920b776d81bea2d7824ad7a881fe30c8fcd7c99851dd775b4",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/still-turning/preview/wide.webp",
+     "bytes": 9452,
+     "sha256": "28e52166dec21cc6c282864749955f7b87ee7183fb79a1678b833cfdd438d4d4",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/still-turning/tall-1.webp",
+      "bytes": 118636,
+      "sha256": "e614629aeb0a1d12b4583a114490b0a78020888cfac2c9c4b5afc10da0854a80",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/still-turning/wide-1.webp",
+      "bytes": 138416,
+      "sha256": "105f0c140523a3f25e3703a58dd0f7296c09f78cf557fd8e0b1d1b4c8e4e1f47",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/still-turning/front-tall-1.webp",
+      "bytes": 16372,
+      "sha256": "b549f5e54d2c415136393d3b16adbf88867312b30ec2090605f133339ad943d3",
+      "w": 1082,
+      "h": 1185
+     },
+     "frontWide": {
+      "path": "wallpapers/still-turning/front-wide-1.webp",
+      "bytes": 18976,
+      "sha256": "5d71f3253dfe177ca4afaae7cf00de71111d220d50ed4a1fa9b90b0a704e5033",
+      "w": 2200,
+      "h": 747
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/still-turning/tall-3.webp",
+      "bytes": 116898,
+      "sha256": "cfe67ff19bfbeb2a40125a54938f31246aefa0d8c214f70430b1f96945fedfb2",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/still-turning/wide-3.webp",
+      "bytes": 125582,
+      "sha256": "6863974ed0b10479dd03c09e78e195ec5a9ea6550fb452f7344a9c7a989d7959",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/still-turning/front-tall-3.webp",
+      "bytes": 16906,
+      "sha256": "cdf666771f4977bf569c6121ef7ae2b9b903da8e8e5d94594b75108824d94497",
+      "w": 1082,
+      "h": 1185
+     },
+     "frontWide": {
+      "path": "wallpapers/still-turning/front-wide-3.webp",
+      "bytes": 19260,
+      "sha256": "dc466556fd10e69435298d12703202a6a34b67860c279a8c6f0a2b403562bd52",
+      "w": 2200,
+      "h": 747
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/still-turning/depth-tall.webp",
+     "bytes": 922,
+     "sha256": "86440a4df97d33bb6801adeb4862f9aa578abf36cb8defafb4c40594ab0565dd",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/still-turning/depth-wide.webp",
+     "bytes": 1112,
+     "sha256": "142dfd539ec2704c606e2280d049c9d5b0a070283833ec940352d74fbda25512",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.236
+    ],
+    "wide": [
+     0.5,
+     0.264
+    ]
+   }
+  },
+  {
    "id": "the-garden-kiln",
    "name": "The Garden Kiln",
    "kind": "scene",

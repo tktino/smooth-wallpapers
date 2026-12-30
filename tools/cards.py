@@ -738,6 +738,17 @@ def scarf(s, night, dock):
     s.lay(np.clip(rgb("#B03527" if not night else "#742430") * lit[..., None], 0, 1), body)
 
 
+def windmill(s, night, dock):
+    """Strips of the pinwheel's thin paper along the rim: orange above, pink at the sides, violet below. In the corners two of them overlap, and their colors mix."""
+    g = np.degrees(np.arctan2(s.up, np.abs(s.left) + 1e-6)); inside = soft(s.e * 3); k = 1 if not night else .86
+    cut = lambda a: soft((a) * .9, 1.6); top, low = cut(g - 28), cut(-g - 28); side = cut(62 - np.abs(g)); film = soft((2.7 - s.e) * 3) * inside
+    s.lay("#2A2038" if not night else "#02040C", np.exp(-(np.maximum(s.e - 2.4, 0) / 1.5) ** 1.2) * inside * (.20 if not night else .5))
+    c = np.ones(s.e.shape + (3,))
+    for h, m in (("#FF9A2E", top), ("#F2477F", side), ("#935FE6", low)): c = c * (1 - m[..., None] * (1 - rgb(h)))
+    s.lay(c * k, film); fold = np.exp(-((np.abs(g) - 62) / 2.2) ** 2) + np.exp(-((np.abs(g) - 28) / 2.2) ** 2)
+    s.lay("#FFFFFF", film * np.clip(fold * .28 + np.exp(-((s.e - 2.35) / .3) ** 2) * .38, 0, .6) * (1 if not night else .6))
+
+
 #    icons, edge, dot, corner, inset, font, shape, name, about, day (ink, panel, accent), night
 def window(s, night, dock):
     """A plain gray window: light above and left, black below and right, a navy bar at the top, and a sunken white list. The dock is the same gray plate without the bar and the list."""
@@ -834,6 +845,7 @@ OF = {
     "before-the-tide": ("built-of-sand", sandrim, 0, 24, 24, "Lora", "Soft", "Before the Tide", "An afternoon at the beach that stays, even when the tide comes in.", ("#2C2419", "#FBF4E3", "#B5291D"), ("#F6ECD8", "#121B36", "#FFC45E")),
     "kingfisher": ("colored-pencil", hatched, 0, 24, 24, "Lora", "Soft", "Kingfisher", "Drawn one stroke at a time.", ("#1F2A3A", "#FAF5E8", "#B8431A"), ("#F3EDE0", "#14203A", "#FFA766")),
     "somebody-has-to": ("little-movers", scarf, 0, 24, 18, "Nunito", "Soft", "Somebody Has To", "Up you go, sun.", ("#14202B", "#FAF1DC", "#B0451A"), ("#EEF1FA", "#131D3C", "#FFC65C")),
+    "still-turning": ("street-party", windmill, 0, 24, 18, "Nunito", "Soft", "Still Turning", "The party goes on, quietly.", ("#2A3038", "#F3EDDF", "#B31E60"), ("#F2EEE6", "#182338", "#F58A3C")),
     "sixteen-colors": ("sixteen-colors", raised, 6, 8, 20, "Space Grotesk", "Square", "Sixteen Colors", "Every dot had to earn its place.", ("#000000", "#C0C0C0", "#000080"), ("#FFFFFF", "#000080", "#FFFF00")),
     "after-the-shears": ("topiary", hedge, 0, 25, 22, "Lora", "Leaf", "After the Shears", "The gardener went in for tea, and the hare kept still.", ("#1E3420", "#FAF6E6", "#9E3F26"), ("#F1EBD4", "#152238", "#F2C25E")),
     "lamplit-landing": ("paper-lanterns", cane, 0, 24, 24, "Nunito", "Circle", "Lamplit Landing", "An evening by the lake, lit by paper lanterns.", ("#3A2214", "#FFF2D2", "#B23A1E"), ("#FFEBC8", "#1B1D3C", "#FFB84D")),

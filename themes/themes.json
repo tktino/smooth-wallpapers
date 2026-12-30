@@ -62,7 +62,8 @@
     "pearl-rising",
     "before-the-tide",
     "kingfisher",
-    "somebody-has-to"
+    "somebody-has-to",
+    "still-turning"
    ]
   },
   {
@@ -151,7 +152,8 @@
     "the-way-over",
     "one-quiet-lily",
     "clear-desk",
-    "down-to-the-bay"
+    "down-to-the-bay",
+    "still-turning"
    ]
   },
   {
@@ -230,7 +232,8 @@
     "what-the-stone-kept",
     "pearl-rising",
     "before-the-tide",
-    "kingfisher"
+    "kingfisher",
+    "still-turning"
    ]
   },
   {
@@ -15132,6 +15135,180 @@
      "slice": 120,
      "corner": 96,
      "inset": 24
+    }
+   }
+  },
+  {
+   "id": "still-turning",
+   "name": "Still Turning",
+   "kind": "scene",
+   "about": "The party goes on, quietly.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2026-12-28",
+   "wallpaper": "still-turning",
+   "icons": "street-party",
+   "shape": "Soft",
+   "font": "Nunito",
+   "corner": 24,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/still-turning/preview/day.webp",
+     "bytes": 51730,
+     "sha256": "e298609f0f42bbd60fb566d79710a89295c311340936042a9a1948e162158153",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/still-turning/preview/night.webp",
+     "bytes": 52088,
+     "sha256": "ee4f0097df8d60db62c839047d3a50166fa346c29f368a46022a7492216b3a1f",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/still-turning/day/border.webp",
+     "bytes": 6424,
+     "sha256": "42e968121707afa8580a7a5eda04cf6ef0502e81931c87af2a28292f8b7eed11",
+     "w": 312,
+     "h": 312
+    },
+    "day/dock.webp": {
+     "path": "themes/still-turning/day/dock.webp",
+     "bytes": 10906,
+     "sha256": "adba4ed277d6a7c682dd2c2fa2396ead66912d4bf0aa51876312e111ee0ac43a",
+     "w": 312,
+     "h": 312
+    },
+    "day/plate-0.webp": {
+     "path": "themes/still-turning/day/plate-0.webp",
+     "bytes": 1572,
+     "sha256": "41cb73fc7b56fce4cbbc725df7c7cb83d78cc190c0da8bb1de05dbc177a44e41",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-1.webp": {
+     "path": "themes/still-turning/day/plate-1.webp",
+     "bytes": 1650,
+     "sha256": "4732d955e7727702e37eb52527b117202986a0713e6889a2380922fd5c9c7389",
+     "w": 432,
+     "h": 432
+    },
+    "day/plate-2.webp": {
+     "path": "themes/still-turning/day/plate-2.webp",
+     "bytes": 1466,
+     "sha256": "f8cfaf604b9afa7856226fe5d8d3cad43095d72a915c063f1b938f4a00b2c842",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/still-turning/day/tile.webp",
+     "bytes": 44,
+     "sha256": "68eab94d2056ca9a613c5e3eb3acec62d41454720da781b2ccda9b590dc1ab5f",
+     "w": 48,
+     "h": 48
+    },
+    "night/border.webp": {
+     "path": "themes/still-turning/night/border.webp",
+     "bytes": 8792,
+     "sha256": "90a4228b9bab20feedb7d18c8a2adf1a659463f7658721371e7d9f47d03c0e0c",
+     "w": 312,
+     "h": 312
+    },
+    "night/dock.webp": {
+     "path": "themes/still-turning/night/dock.webp",
+     "bytes": 11358,
+     "sha256": "8d846bf37154faf2c0e8ab20dba72846092bfb50d36473424ca1c20f35cad76f",
+     "w": 312,
+     "h": 312
+    },
+    "night/plate-0.webp": {
+     "path": "themes/still-turning/night/plate-0.webp",
+     "bytes": 834,
+     "sha256": "359e433f9982559acdadb827842e122237cd2820d8748b84e41e553fd878daef",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-1.webp": {
+     "path": "themes/still-turning/night/plate-1.webp",
+     "bytes": 688,
+     "sha256": "5aca350f264bf13d38beaf2a83341b80e6a53ad95ffe2fd5efb4de27d061cf77",
+     "w": 432,
+     "h": 432
+    },
+    "night/plate-2.webp": {
+     "path": "themes/still-turning/night/plate-2.webp",
+     "bytes": 784,
+     "sha256": "f3964c2f0ea8ac6f56671e11cd81f5ed3bc4fa809a9dc2d8ff7d85395e4d0bfc",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/still-turning/night/tile.webp",
+     "bytes": 44,
+     "sha256": "c667418a9400ee9e11eedcabd8be1ba67553ed4687fcf1941ddfc14c89aec673",
+     "w": 48,
+     "h": 48
+    }
+   },
+   "bytes": 44562,
+   "day": {
+    "ink": "#2A3038",
+    "panel": "#F3EDDF",
+    "accent": "#B31E60",
+    "plates": [
+     "day/plate-0.webp",
+     "day/plate-1.webp",
+     "day/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#2A3038",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 18
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 18
+    }
+   },
+   "night": {
+    "ink": "#F2EEE6",
+    "panel": "#182338",
+    "accent": "#F58A3C",
+    "plates": [
+     "night/plate-0.webp",
+     "night/plate-1.webp",
+     "night/plate-2.webp"
+    ],
+    "sign": {
+     "color": "#F2EEE6",
+     "edge": 0.12
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 72,
+     "inset": 18
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 96,
+     "inset": 18
     }
    }
   },

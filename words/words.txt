@@ -1053,6 +1053,9 @@ Somebody has to push the sun up the hill, and is glad to do it. By night the moo
 Up you go, sun.	Rauf mit dir, Sonne.
 Pink Plaster	Rosa Putz
 Small walls, arches and steps in low sun, each with a long shadow. Now and then still water or a yellow ball.	Kleine Mauern, Bögen und Stufen in tiefer Sonne, mit langen Schatten. Hier und da stilles Wasser oder ein gelber Ball.
+Still Turning	Es dreht sich noch
+The party is over, the pinwheel is not. The sun lays its colors on the wall, and by night a street lamp does.	Das Fest ist vorbei, das Windrad dreht sich noch. Die Sonne malt seine Farben an die Wand, nachts eine Laterne.
+The party goes on, quietly.	Das Fest geht weiter, ganz leise.
 @fr
 Living world	Monde vivant
 Places that follow your season, your time of day and your weather	Des lieux qui suivent votre saison, votre heure et votre météo
@@ -2112,6 +2115,9 @@ Somebody has to push the sun up the hill, and is glad to do it. By night the moo
 Up you go, sun.	Allez, soleil, on monte.
 Pink Plaster	Plâtre rose
 Small walls, arches and steps in low sun, each with a long shadow. Now and then still water or a yellow ball.	Petits murs, arcs et marches au soleil bas, aux ombres longues. Çà et là, une eau calme ou une balle jaune.
+Still Turning	Il tourne encore
+The party is over, the pinwheel is not. The sun lays its colors on the wall, and by night a street lamp does.	La fête est finie, le moulin à vent tourne encore. Le soleil pose ses couleurs sur le mur, la nuit un réverbère.
+The party goes on, quietly.	La fête continue, tout doucement.
 @es
 Living world	Mundo vivo
 Places that follow your season, your time of day and your weather	Lugares que siguen tu estación, tu hora y tu tiempo
@@ -3179,6 +3185,9 @@ Somebody has to push the sun up the hill, and is glad to do it. By night the moo
 Up you go, sun.	Arriba, sol.
 Pink Plaster	Yeso rosa
 Small walls, arches and steps in low sun, each with a long shadow. Now and then still water or a yellow ball.	Muros, arcos y escalones pequeños al sol bajo, con sombras largas. A veces, agua en calma o una pelota amarilla.
+Still Turning	Sigue girando
+The party is over, the pinwheel is not. The sun lays its colors on the wall, and by night a street lamp does.	La fiesta terminó, el molinillo sigue girando. El sol pinta sus colores en la pared, y de noche una farola.
+The party goes on, quietly.	La fiesta sigue, en voz baja.
 @ja
 Living world	生きている風景
 Places that follow your season, your time of day and your weather	季節、時刻、お天気に合わせて移り変わる場所
@@ -4264,6 +4273,9 @@ Somebody has to push the sun up the hill, and is glad to do it. By night the moo
 Up you go, sun.	さあ、お日さま、のぼろう。
 Pink Plaster	ピンクの漆喰
 Small walls, arches and steps in low sun, each with a long shadow. Now and then still water or a yellow ball.	低い日ざしの中の小さな壁、アーチ、階段と長い影。ところどころに静かな水や黄色いボール。
+Still Turning	まだ回ってる
+The party is over, the pinwheel is not. The sun lays its colors on the wall, and by night a street lamp does.	パーティーは終わっても、かざぐるまはまだ回っています。昼は太陽が、夜は街灯が、その色を壁に映します。
+The party goes on, quietly.	パーティーは、静かにつづく。
 @ko
 Living world	살아 있는 풍경
 Places that follow your season, your time of day and your weather	계절과 시간과 날씨를 따라 달라지는 곳
@@ -5349,3 +5361,6 @@ Somebody has to push the sun up the hill, and is glad to do it. By night the moo
 Up you go, sun.	자, 해야, 올라가자.
 Pink Plaster	분홍 회벽
 Small walls, arches and steps in low sun, each with a long shadow. Now and then still water or a yellow ball.	낮은 햇살 아래 작은 벽과 아치, 계단, 그리고 긴 그림자. 군데군데 잔잔한 물이나 노란 공 하나.
+Still Turning	아직 돌고 있어요
+The party is over, the pinwheel is not. The sun lays its colors on the wall, and by night a street lamp does.	파티는 끝났지만 바람개비는 아직 돌아요. 낮에는 햇빛이, 밤에는 가로등이 그 빛깔을 벽에 비춰요.
+The party goes on, quietly.	파티는 조용히 계속돼요.
