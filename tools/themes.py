@@ -147,7 +147,7 @@ def looks(folder):
     seen = [folder / f for p in ("day", "night") for f in files(o, p)] + [w / l[k] for l in about["lights"] if l["at"] in (1, 3) for k in ("tall", "frontTall") if k in l]
     if "icons" in o:
         side = next(x for x in json.loads((ROOT / "icons/sets.json").read_text())["sets"] if x["id"] == o["icons"])
-        h.update(json.dumps([side["day"], side["night"]], sort_keys=True).encode())
+        h.update(json.dumps([{k: v for k, v in side[p].items() if k != "match"} for p in ("day", "night")], sort_keys=True).encode())   # match is not on a preview
         if "look" in side["day"]:
             d = json.loads((ROOT / "icons/drawings.json").read_text())
             some = lambda jobs: {j: jobs.get(j) for j in SHOWN}

@@ -567,10 +567,20 @@
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-28",
    "day": {
-    "drawn": "all"
+    "drawn": "all",
+    "match": {
+     "finish": "glow",
+     "under": "match/under.webp",
+     "face": "match/face.webp"
+    }
    },
    "night": {
-    "drawn": "all"
+    "drawn": "all",
+    "match": {
+     "finish": "glow",
+     "under": "match/under.webp",
+     "face": "match/face.webp"
+    }
    }
   },
   {
@@ -1982,6 +1992,12 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "icing",
+     "under": "match/under.webp",
+     "face": "match/face.webp",
+     "over": "match/over.webp"
     }
    },
    "night": {
@@ -1989,6 +2005,12 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "icing",
+     "under": "match/under.webp",
+     "face": "match/face.webp",
+     "over": "match/over.webp"
     }
    }
   },
@@ -2268,6 +2290,11 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "inlay",
+     "under": "match/under.webp",
+     "face": "match/face.webp"
     }
    },
    "night": {
@@ -2275,6 +2302,11 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "inlay",
+     "under": "match/under.webp",
+     "face": "match/face.webp"
     }
    }
   },
@@ -2376,6 +2408,11 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "stitched",
+     "face": "match/face.webp",
+     "over": "match/over.webp"
     }
    },
    "night": {
@@ -2383,6 +2420,11 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "stitched",
+     "face": "match/face.webp",
+     "over": "match/over.webp"
     }
    }
   },
@@ -2484,6 +2526,12 @@
     "halo": {
      "width": 1.2,
      "solid": 0.75
+    },
+    "match": {
+     "finish": "enamel",
+     "under": "match/under.webp",
+     "face": "match/face.webp",
+     "over": "match/over.webp"
     }
    },
    "night": {
@@ -2491,6 +2539,12 @@
     "halo": {
      "width": 1.2,
      "solid": 0.75
+    },
+    "match": {
+     "finish": "enamel",
+     "under": "match/under.webp",
+     "face": "match/face.webp",
+     "over": "match/over.webp"
     }
    }
   },
@@ -2519,6 +2573,10 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "crochet",
+     "face": "match/face.webp"
     }
    },
    "night": {
@@ -2526,6 +2584,10 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "crochet",
+     "face": "match/face.webp"
     }
    }
   },

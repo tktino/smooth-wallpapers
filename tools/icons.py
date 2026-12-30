@@ -19,6 +19,7 @@ JOBS = """phone messages mail camera photos maps calendar clock music video brow
 wallet bank shopping food flights travel car train fitness news books recorder podcasts radio tv translate school drawing recipes coffee tickets
 flashlight compass scanner passwords security assistant search downloads cloud home people pets plants sleep calm sports work gifts tasks meetings""".split()
 MUST = {"id", "name", "about", "tags", "colors", "by", "license", "added", "day", "night"}
+FINISHES, LAYERS = ("stitched", "icing", "inlay", "crochet", "enamel", "glow"), ("under", "face", "over")   # as in Finish.kt of the launcher
 GROUNDS = {"light": (247, 247, 245), "middle": (122, 122, 122), "dark": (10, 13, 22)}
 LEAST, CLEAR = 3.0, 60          # at least 3 to 1, along at least 60 percent of the outline
 NEAR, PART = 20, 5             # a color is as good as the ground if it is closer than this, and no lost part may have more than 5 percent of a thing
@@ -197,6 +198,20 @@ def sum_of(folder):
     return h.hexdigest()
 
 
+def match_wrong(folder, m):
+    """What is wrong with the material for apps a set has no picture for, or nothing."""
+    if not (isinstance(m, dict) and m.keys() <= {"finish", *LAYERS} and m.get("finish") in FINISHES and ("under" in m or "face" in m)):
+        return f"match has a finish of {', '.join(FINISHES)}, and a layer under or face"
+    for n in (m[k] for k in LAYERS if k in m):
+        if not (re.fullmatch(r"match/[a-z0-9-]+\.webp", n) and (folder / n).is_file()):
+            return f"match: there is no file {n}"
+        with Image.open(folder / n) as im:
+            if im.format != "WEBP" or im.size != (SIDE, SIDE):
+                return f"match: {n} has to be WebP, {SIDE} by {SIDE}"
+        if (folder / n).stat().st_size > MOST_ONE:
+            return f"match: {n} is more than {MOST_ONE} bytes"
+
+
 def check(sets, d):
     wrong, numbers, jobs = [], {}, []
     need = lambda ok, why: ok or wrong.append(why) or False
@@ -213,6 +228,10 @@ def check(sets, d):
              f"{w}: a set of dots says how many, a whole number of times in {SIDE}, needs 2, and has pictures without a halo")
         for part in ("day", "night"):
             s = o[part]
+            if "match" in s:
+                bad = "drawn" not in s and "only a set of pictures has a match" or match_wrong(folder, s["match"])
+                need(not bad, f"{w}: {part}: {bad}")
+                s = {k: v for k, v in s.items() if k != "match"}
             if not need(s.keys() in ({"look"}, {"drawn"}, {"drawn", "halo"}), f"{w}: {part} has either a look or pictures, and only pictures may have a halo"):
                 continue
             h = s.get("halo")
@@ -303,6 +322,10 @@ def pictures(sets, d, again):
             im.save(p, "WEBP", quality=86, method=6)
 
 
+def layers_of(s):
+    return [s["match"][k] for k in LAYERS if k in s.get("match", {})]
+
+
 def entry(p):
     b = p.read_bytes()
     return {"path": p.relative_to(ROOT).as_posix(), "bytes": len(b), "sha256": hashlib.sha256(b).hexdigest()}
@@ -314,7 +337,7 @@ def listed(sets):
         folder = ICONS / o["id"]; x = {k: o[k] for k in ("id", "name", "about", "tags", "by", "license", "added", "colors")}
         x["needs"] = o.get("needs", 1); x |= {"dots": o["dots"]} if "dots" in o else {}; x["preview"] = {p: entry(folder / "preview" / f"{p}.webp") for p in ("day", "night")}
         drawn = "drawn" in o["day"]
-        x["files"] = {n: entry(folder / n) for p in ("day", "night") for n in files_of(o[p]).values()} if drawn else {}
+        x["files"] = {n: entry(folder / n) for p in ("day", "night") for n in [*files_of(o[p]).values(), *layers_of(o[p])]} if drawn else {}
         x["bytes"] = sum(f["bytes"] for f in x["files"].values())
         x["day"], x["night"] = ({**o[p], "drawn": files_of(o[p])} if "drawn" in o[p] else o[p] for p in ("day", "night"))
         out.append(x)

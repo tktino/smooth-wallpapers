@@ -7146,9 +7146,19 @@
      "path": "icons/neon/work.webp",
      "bytes": 13734,
      "sha256": "a4363fd80cef96599f0d2cac6a21c246c675ab41e007ac548343acc97b5920d4"
+    },
+    "match/under.webp": {
+     "path": "icons/neon/match/under.webp",
+     "bytes": 36850,
+     "sha256": "1d42d6656b59f12d25e9daf1c38047203514b2d6bb10580499346e751024cba6"
+    },
+    "match/face.webp": {
+     "path": "icons/neon/match/face.webp",
+     "bytes": 5454,
+     "sha256": "5d963a8357ed670ec703b88925b30d7a918afc97a33645e1395b09213f309e7c"
     }
    },
-   "bytes": 1164844,
+   "bytes": 1207148,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -7212,6 +7222,11 @@
      "wallet": "wallet.webp",
      "weather": "weather.webp",
      "work": "work.webp"
+    },
+    "match": {
+     "finish": "glow",
+     "under": "match/under.webp",
+     "face": "match/face.webp"
     }
    },
    "night": {
@@ -7277,6 +7292,11 @@
      "wallet": "wallet.webp",
      "weather": "weather.webp",
      "work": "work.webp"
+    },
+    "match": {
+     "finish": "glow",
+     "under": "match/under.webp",
+     "face": "match/face.webp"
     }
    }
   },
@@ -30296,9 +30316,24 @@
      "path": "icons/iced-cookies/work.webp",
      "bytes": 24576,
      "sha256": "0e7e28eb8e7838f8047a58530a0ef9c7f9df5e495cd92452416f1afa9cbc00fd"
+    },
+    "match/under.webp": {
+     "path": "icons/iced-cookies/match/under.webp",
+     "bytes": 61820,
+     "sha256": "6bb9c4da98b486e3dc89e1ae3d0bbbe4f2aaf9134a6167b6c68740cd80d09cd0"
+    },
+    "match/face.webp": {
+     "path": "icons/iced-cookies/match/face.webp",
+     "bytes": 11432,
+     "sha256": "58304086f027152d9a26a78b258b678dade71d207160e0848f9a9effa878dab9"
+    },
+    "match/over.webp": {
+     "path": "icons/iced-cookies/match/over.webp",
+     "bytes": 14652,
+     "sha256": "e5fd9ec6fa030baacbd978f088d92584936aa0264e596d17277e240b6e501fc6"
     }
    },
-   "bytes": 1539694,
+   "bytes": 1627598,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -30366,6 +30401,12 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "icing",
+     "under": "match/under.webp",
+     "face": "match/face.webp",
+     "over": "match/over.webp"
     }
    },
    "night": {
@@ -30435,6 +30476,12 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "icing",
+     "under": "match/under.webp",
+     "face": "match/face.webp",
+     "over": "match/over.webp"
     }
    }
   },
@@ -34142,9 +34189,19 @@
      "path": "icons/inlaid-wood/work.webp",
      "bytes": 20660,
      "sha256": "994d73473223a4b1656e951bfe9b4668106ab44ec74f418e9b04207ebd7a327c"
+    },
+    "match/under.webp": {
+     "path": "icons/inlaid-wood/match/under.webp",
+     "bytes": 72518,
+     "sha256": "373e31085ba8876113ced4c997eb7e908353fc05bb6482ae6da4930cf750ed54"
+    },
+    "match/face.webp": {
+     "path": "icons/inlaid-wood/match/face.webp",
+     "bytes": 41470,
+     "sha256": "33383aa3c4fcf1df60331e3a53bd850d56e8a379281bd8bee0d3ca8838cd3404"
     }
    },
-   "bytes": 1252792,
+   "bytes": 1366780,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -34212,6 +34269,11 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "inlay",
+     "under": "match/under.webp",
+     "face": "match/face.webp"
     }
    },
    "night": {
@@ -34281,6 +34343,11 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "inlay",
+     "under": "match/under.webp",
+     "face": "match/face.webp"
     }
    }
   },
@@ -35585,9 +35652,19 @@
      "path": "icons/felt/work.webp",
      "bytes": 20702,
      "sha256": "c8ed00e3a94da1c8d4fdc8c7d77aafd79bc8c75ae2fac9dde75cfbd834ff9232"
+    },
+    "match/face.webp": {
+     "path": "icons/felt/match/face.webp",
+     "bytes": 49602,
+     "sha256": "e842668ec21c441e8a15b8c35a56a6c05b51b94a0e37e3ac9642a5dbbb7a17a2"
+    },
+    "match/over.webp": {
+     "path": "icons/felt/match/over.webp",
+     "bytes": 2964,
+     "sha256": "367f3b21721c58964d5262604ad776c6f8e2b2f44f83f42e27e520bbd891e31b"
     }
    },
-   "bytes": 2318830,
+   "bytes": 2371396,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -35655,6 +35732,11 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "stitched",
+     "face": "match/face.webp",
+     "over": "match/over.webp"
     }
    },
    "night": {
@@ -35724,6 +35806,11 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "stitched",
+     "face": "match/face.webp",
+     "over": "match/over.webp"
     }
    }
   },
@@ -37028,9 +37115,24 @@
      "path": "icons/realistic/work.webp",
      "bytes": 42200,
      "sha256": "ac5d04953f38ce64b834619c9e0d1ad853da72592c329c116e7da5b1120cdc4b"
+    },
+    "match/under.webp": {
+     "path": "icons/realistic/match/under.webp",
+     "bytes": 36804,
+     "sha256": "6fe1061449b490652d5564366524bf86c30769731fabe7debf7122e4cdd1c689"
+    },
+    "match/face.webp": {
+     "path": "icons/realistic/match/face.webp",
+     "bytes": 21844,
+     "sha256": "10b90798b65dad6aa2c06d529ea75f759dae2ae8c46e3736a95a8e1013d2bde4"
+    },
+    "match/over.webp": {
+     "path": "icons/realistic/match/over.webp",
+     "bytes": 5402,
+     "sha256": "c4d683d0e1de9cea5c2ee57e61f72dc4e1da514a3ea2f18480bffc4c2b7c48d9"
     }
    },
-   "bytes": 1663130,
+   "bytes": 1727180,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -37098,6 +37200,12 @@
     "halo": {
      "width": 1.2,
      "solid": 0.75
+    },
+    "match": {
+     "finish": "enamel",
+     "under": "match/under.webp",
+     "face": "match/face.webp",
+     "over": "match/over.webp"
     }
    },
    "night": {
@@ -37167,6 +37275,12 @@
     "halo": {
      "width": 1.2,
      "solid": 0.75
+    },
+    "match": {
+     "finish": "enamel",
+     "under": "match/under.webp",
+     "face": "match/face.webp",
+     "over": "match/over.webp"
     }
    }
   },
@@ -37508,9 +37622,14 @@
      "path": "icons/crochet/work.webp",
      "bytes": 45950,
      "sha256": "55c3bfcd16cab9d9840458ebd064dd59fc7a61780bcb7da9a861f7f0c7541a34"
+    },
+    "match/face.webp": {
+     "path": "icons/crochet/match/face.webp",
+     "bytes": 54244,
+     "sha256": "04c7dbc71e04d471bb38a74d1b5bc1078363e1cd4bb3e5ece2be1ccc878adc46"
     }
    },
-   "bytes": 2415294,
+   "bytes": 2469538,
    "day": {
     "drawn": {
      "assistant": "assistant.webp",
@@ -37578,6 +37697,10 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "crochet",
+     "face": "match/face.webp"
     }
    },
    "night": {
@@ -37647,6 +37770,10 @@
     "halo": {
      "width": 1.2,
      "solid": 0.95
+    },
+    "match": {
+     "finish": "crochet",
+     "face": "match/face.webp"
     }
    }
   },
