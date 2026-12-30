@@ -236,12 +236,21 @@ def clock(folder):
     return wrong
 
 
+def offered(folder):
+    """A theme in the list has to stand on a wallpaper that the launcher takes from the list: it passes over one with "builtin", and such a theme never arrives."""
+    o = json.loads((folder / "theme.json").read_text()); w = ROOT / "wallpapers" / o.get("wallpaper", "") / "wallpaper.json"
+    if o.get("ready", True) and w.is_file() and "builtin" in json.loads(w.read_text()):
+        return [f"{folder.name}: its wallpaper {o['wallpaper']} is builtin, the launcher cannot put it on: say \"ready\": false"]
+    return []
+
+
 def main():
     only = "--check" in sys.argv
     folders = sorted(p.parent for p in ROOT.glob("themes/*/theme.json"))
     with ProcessPoolExecutor(4) as pool:
         wrong = [w for l in pool.map(check, folders) for w in l]
         wrong += [w for l in pool.map(clock, folders) for w in l]
+    wrong += [w for f in folders for w in offered(f)]
     if not wrong and "--from" in sys.argv:
         wrong += take(folders, pathlib.Path(sys.argv[sys.argv.index("--from") + 1]))
     if not wrong:                                                 # one that is not ready may still wait for its previews
