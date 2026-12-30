@@ -1,10 +1,11 @@
 """After You: a white duck and her three ducklings cross a wide wet street, in no hurry at all. The last one has stopped to look at itself.
 By day the sun comes in low from the far left; by night a warm light waits outside the picture, on the near left. Sketch, tall only.
   python3 -W ignore make.py <folder> [day|night] [dots per dot of the finished size, 1 = 1082 x 2342]"""
-import sys, pathlib
+import os, sys, pathlib
 import numpy as np
 from PIL import Image, ImageDraw
 F = np.float32
+SX = float(os.environ.get('SX', 1.7))                                          # how far her shadow leans to the right at night; 1.5 and 2.1 are still to be compared
 W, H = 1082, 2342
 ELEV, DIST, PX, AIM = np.radians(31.), 380., 8.05, (541., .352 * H)            # height of the eye, its distance in cm, dots to a cm where the ducks walk
 FW, UP, RT = np.array([0, np.cos(ELEV), -np.sin(ELEV)], F), np.array([0, np.sin(ELEV), np.cos(ELEV)], F), np.array([1, 0, 0], F)
@@ -97,14 +98,23 @@ class Duck:
             out[part] = r * r * (3 - 2 * r)
         return out
 
-FAMILY = [Duck((-20, 0), 192, 1.0, False, foot=1, swing=-6.5, lift=2.2, roll=7, look=(8, 3), seed=1),
-          Duck((13.2, 4), 190, .98, True, foot=-1, swing=3.2, lift=.9, roll=9, look=(-6, -6), seed=2),
-          Duck((27.6, 7), 197, .95, True, foot=1, swing=-2.6, lift=1.0, roll=9, look=(24, -2), seed=3),
-          Duck((50.5, 9), 206, .98, True, foot=1, swing=-.3, lift=.12, roll=0, look=(10, 40), stoop=13, seed=4)]
+def profile(d, G, throw, grow, soft):
+    """Her side view thrown on the street, as if cut from card: throw = where a cm of height lands. So the shadow has a head and a bill."""
+    if not hasattr(d, "card"):
+        x, z = np.meshgrid(np.arange(-26, 30, .25, dtype=F), np.arange(0, 40, .25, dtype=F)); m = np.full(x.shape, 9., F)
+        for y in np.arange(-8, 8.1, .5): p = np.stack([x, np.full_like(x, y), z], -1).reshape(-1, 3); m = np.minimum(m, d.dist((p * d.size) @ d.M.T + d.at).reshape(x.shape))
+        d.card = m
+    u = d.M[:, 0]; q = G - d.at; k = u[0] * throw[1] - u[1] * throw[0]; a = (q[:, 0] * throw[1] - q[:, 1] * throw[0]) / k; z = (u[0] * q[:, 1] - u[1] * q[:, 0]) / k; a = a / (1 + grow * np.clip(z, 0, 40)); i, j = (a + 26) * 4, z * 4; ok = (i > 0) & (i < d.card.shape[1] - 2) & (j > -3) & (j < d.card.shape[0] - 2); i, j = np.clip(i, 0, d.card.shape[1] - 2), np.clip(j, 0, d.card.shape[0] - 2)
+    i0, j0 = i.astype(int), j.astype(int); fx, fz = i - i0, j - j0; c = d.card; m = (c[j0, i0] * (1 - fx) + c[j0, i0 + 1] * fx) * (1 - fz) + (c[j0 + 1, i0] * (1 - fx) + c[j0 + 1, i0 + 1] * fx) * fz; return np.where(ok, step(-.5, .5, m / (.25 + soft * np.clip(z, 0, 40))), 1.)
 
-away = nrm(np.array([-.92, .30, .37], F)); lamp = np.array([-149, -84, 90], F)
-LOOK = {"day": dict(light=lambda P: (np.broadcast_to(away, P.shape), np.ones(P.shape[:-1], F)), sun=np.array([3.7, 2.35, 1.16], F) * 1.0, sky=np.array([.225, .335, .480], F), back=np.array([.16, .11, .07], F), soft=.045, road="#5B6672", paint="#D8D6CE", mirror=np.array([.13, .20, .28], F)),
-        "night": dict(light=lambda P: (nrm(lamp - P), 1 / (np.linalg.norm(lamp - P, axis=-1) / 178) ** 1.1), sun=np.array([1.72, 1.0, .41], F), sky=np.array([.018, .034, .080], F), back=np.array([.10, .055, .02], F), soft=.012, road="#525C6A", paint="#CFCDC6", mirror=np.array([.006, .014, .034], F))}
+FAMILY = [Duck((-25.5, 0), 192, 1.0, False, foot=1, swing=-6.5, lift=2.2, roll=7, look=(0, 3), seed=1),
+          Duck((8.9, 4), 190, .98, True, foot=-1, swing=3.2, lift=.9, roll=9, look=(-6, -6), seed=2),
+          Duck((25.6, 7), 197, .95, True, foot=1, swing=-2.6, lift=1.0, roll=9, look=(24, -2), seed=3),
+          Duck((47.6, 9), 206, .98, True, foot=1, swing=-.3, lift=.12, roll=0, look=(10, 40), stoop=13, seed=4)]
+
+away = nrm(np.array([-.92, .30, .37], F)); lamp = np.array([-130, -80, 82], F)
+LOOK = {"day": dict(light=lambda P: (np.broadcast_to(away, P.shape), np.ones(P.shape[:-1], F)), sun=np.array([4.5, 2.95, 1.55], F) * 1.0, sky=np.array([.45, .65, .90], F), shade=.62, back=np.array([.16, .11, .07], F), soft=.045, road="#5B6672", paint="#D8D6CE", mirror=np.array([.22, .33, .44], F)),
+        "night": dict(light=lambda P: (nrm(lamp - P), 1 / (np.linalg.norm(lamp - P, axis=-1) / 150) ** 1.1), sun=np.array([1.72, 1.0, .41], F), sky=np.array([.018, .034, .080], F), shade=1., back=np.array([.10, .055, .02], F), soft=.012, card=((SX, 1.5), .007, .035), road="#525C6A", paint="#CFCDC6", mirror=np.array([.006, .014, .034], F))}
 
 def coat(d, P, L_):
     """The light on a duck at the points P."""
@@ -117,6 +127,7 @@ def coat(d, P, L_):
         a = -p[:, 0]; z = p[:, 2] - 16.6 - .10 * a; row = np.clip((a + 1.2 * np.abs(z) - 1) / 3.6, 0, 5); on = step(5.2, 6.6, np.abs(p[:, 1]) + .25 * np.clip(a, 0, 12)) * step(-6, -1, a) * step(4.8, 3.6, np.abs(z)); base *= (1 - .36 * on * (row % 1) ** 5 * step(0, .4, row))[:, None]
         long = np.sin(z * 4.4); base *= (1 - .24 * on * step(6, 11, a) * np.clip(long, 0, 1) ** 4)[:, None]
     base[(what == 1) | (what == 2)] = orange; base[what == 3] = lin(hexa("#14100E")); w = np.where(fur, .32, .05); diff = np.clip((nl + w) / (1 + w), 0, None); up = .5 + .5 * N[:, 2]; near_ = np.clip(P[:, 2] / (4 if d.kid else 9), 0, 1)
+    L_ = dict(L_, sky=L_["sky"] * L_["shade"], sun=L_["sun"] * (.86 if L_["shade"] < 1 else 1))
     if d.kid: near_ = near_ * .9 + .1
     air = L_["sky"] * np.array([1.75, 1.0, .8], F) if d.kid else L_["sky"]                               # the yellow stays warm in the shade: down lets light through
     c = base * (L_["sun"] * (diff * veil * far)[:, None] + air * (.35 + .9 * up)[:, None] * (.35 + .65 * near_)[:, None] + L_["back"] * ((1 - up) * (1 - .4 * near_))[:, None])
@@ -156,12 +167,12 @@ def road(name, L_, k):
     w, h = int(W * k), int(H * k); yy, xx = np.mgrid[0:h, 0:w].astype(F); X, Y = (xx + .5) / k, (yy + .5) / k; D = ray(X, Y); t = -EYE[2] / D[..., 2]; G = EYE + t[..., None] * D; G[..., 2] = 0; gx, gy = G[..., 0], G[..., 1]; night = name == "night"; v = Y / H
     # stones of the asphalt, the paint over them, the water between them
     fade = np.clip(1.5 - t / 700, .25, 1); rx, ry = gx * .8 + gy * .6, gy * .8 - gx * .6; tall = .42 * noise(gx, gy, .42, 1) + .42 * noise(rx, ry, .71, 2) + .22 * noise(gx + ry * .3, gy, 1.7, 3) + .14 * noise(rx, ry, 6, 15); a = np.radians(66); s = gx * np.sin(a) - gy * np.cos(a) + .5 * noise(gx, gy, 9, 4); per, wide = 54., 27.; u = (s - PHASE) % per; end = 64 + 1.2 * noise(gx, gy, 5, 5) - gy
-    paint = step(-.35, .35, np.minimum(np.minimum(u, wide - u), end) + .5 * noise(gx, gy, 1.0, 6)); worn = step(.30, .85, .75 * tall + .60 * noise(rx, ry, 19, 7) + .35 * noise(gx, gy, 4, 8)); paint = paint * (1 - .60 * worn) * (1 - step(.455, .585, v + .015 * noise(gx, gy, 20, 14))); pud = step(-.10, .55, noise(gx, gy, 34, 9) + .35 * noise(gx, gy, 11, 10) + 1.5 * np.exp(-(((gx - 40) / 13) ** 2 + ((gy - 4) / 9) ** 2)) - .25) * step(.262, .30, v) * (1 - step(.50, .60, v))
+    paint = step(-.35, .35, np.minimum(np.minimum(u, wide - u), end) + .5 * noise(gx, gy, 1.0, 6)); worn = step(.30, .85, .75 * tall + .60 * noise(rx, ry, 19, 7) + .35 * noise(gx, gy, 4, 8)); paint = paint * (1 - .60 * worn) * (1 - step(.455, .585, v + .015 * noise(gx, gy, 20, 14))); pud = step(-.10, .55, noise(gx, gy, 34, 9) + .35 * noise(gx, gy, 11, 10) + 1.5 * np.exp(-(((gx - 37) / 13) ** 2 + ((gy - 4) / 9) ** 2)) - .25) * step(.262, .30, v) * (1 - step(.50, .60, v))
     bump = tall * (1 - .55 * paint) * (1 - .9 * pud); by, bx = np.gradient(bump); sc = k * PX * DIST / t; nx, ny = -bx * sc * .16, by * sc * .16 / np.sin(ELEV) * .6; N = nrm(np.stack([nx, ny, np.ones_like(nx)], -1))
     L, far = L_["light"](G); nl = np.clip(dot(N, L), 0, None); wet = .62 - .22 * pud; stone = lin(hexa(L_["road"])) * (1 + .38 * tall * (1 - .5 * pud) + .10 * noise(gx, gy, 60, 11))[..., None]; alb = stone * (wet * (1 - paint) )[..., None] + lin(hexa(L_["paint"])) * (paint * (.80 + .10 * tall - .18 * pud))[..., None]
     # where the light falls
     q = 3; g2 = G[::q, ::q].reshape(-1, 3); band = (v[::q, ::q] > .20) & (v[::q, ::q] < .62); veil = np.ones(len(g2), F); idx = np.flatnonzero(band.ravel())
-    for d in FAMILY: veil[idx] *= d.veil(g2[idx], L_["light"], L_["soft"])
+    for d in FAMILY: veil[idx] *= profile(d, g2[idx], *L_["card"]) if "card" in L_ and not d.kid else d.veil(g2[idx], L_["light"], L_["soft"])
     veil = np.asarray(Image.fromarray(veil.reshape(band.shape)).resize((w, h), Image.BICUBIC)).clip(0, 1)
     if night: r = np.hypot((gx + 14) / 125, (gy - 14) / 78); beam = np.exp(-r ** 2.4 * .8) * step(.238, .272, v + .006 * noise(gx, gy, 70, 12)); near = step(.62, .42, v); lit = beam * near
     else: edge_ = .012 * noise(gx, gy, 45, 13) + .02 * (X / W - .5); lit = step(.246, .325, v + edge_) * step(.62, .43, v - edge_)
@@ -178,7 +189,7 @@ def road(name, L_, k):
     for d in FAMILY: q_ = (G - d.at) @ d.M / d.size; r = (4.2, 3.) if d.kid else (10, 6); dark *= 1 - .42 * np.exp(-((q_[..., 0] / r[0]) ** 2 + (q_[..., 1] / r[1]) ** 2))
     return c * dark[..., None]
 
-PHASE = 6.
+PHASE = 3.4
 def paint(name, k=1.):
     L_ = LOOK[name]; c = road(name, L_, k); h, w = c.shape[:2]
     for x0, y0, a in ducks(L_, k):
