@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T05:50:22Z",
+ "at": "2026-12-30T07:10:20Z",
  "releases": [
   {
    "name": "1.52",
@@ -611,7 +611,7 @@
   {
    "name": "1.63.1",
    "title": "Devices that stay in step",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Syncing mends itself, and says so once if you have to sign in again",
@@ -624,8 +624,8 @@
      "who": "app"
     },
     {
-     "t": "Tests",
-     "s": "now",
+     "t": "Tests on a phone and an unfolded screen",
+     "s": "done",
      "who": "nvidia"
     }
    ]
@@ -633,7 +633,7 @@
   {
    "name": "1.64",
    "title": "The real sky",
-   "state": "next",
+   "state": "now",
    "items": [
     {
      "t": "The moon in its true phase, where it really stands at that hour",
@@ -647,7 +647,7 @@
     },
     {
      "t": "Battery measured, and tests on every screen shape",
-     "s": "next"
+     "s": "now"
     }
    ]
   },
