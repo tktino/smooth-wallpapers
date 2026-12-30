@@ -12,3 +12,5 @@
 - Overhead has faint added stars and a painted Milky Way; its firs are invented.
 - Planets from above: directions from the Sun are computed, distances and sizes are not to scale.
 - Meteor streaks in "Your sky now" show where a shower comes from, never how many or when one falls.
+- Highest constellation is chosen among figures with five or more drawn stars, and enlarged to fill about two thirds
+  of the width: it is not shown at its true size.
