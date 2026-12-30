@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T16:15:00Z",
+ "at": "2026-12-30T05:27:09Z",
  "releases": [
   {
    "name": "1.52",
@@ -533,113 +533,158 @@
    ]
   },
   {
-   "name": "1.61",
-   "title": "Every app matches",
-   "state": "next",
-   "items": [
-    {
-     "t": "Apps an icon set has no picture for get its look too, made on your phone",
-     "s": "next",
-     "who": "nvidia"
-    },
-    {
-     "t": "The first 101 pictures for single apps",
-     "s": "next",
-     "who": "nvidia"
-    },
-    {
-     "t": "Any app can keep its own icon, and one tap brings all back",
-     "s": "next",
-     "who": "nvidia"
-    }
-   ]
-  },
-  {
    "name": "1.62",
-   "title": "One place for wallpapers",
-   "state": "next",
+   "title": "Your photo, your notes, your list",
+   "state": "done",
    "items": [
     {
-     "t": "One gallery for all wallpapers, with your own photo first",
-     "s": "later",
+     "t": "Three new widgets you use right on home: a photo, notes, to-dos",
+     "s": "done",
+     "who": "app"
+    },
+    {
+     "t": "What you write stays on your device",
+     "s": "done",
      "who": "app"
     },
     {
      "t": "While a theme or icon set arrives, you see what is coming",
-     "s": "later",
+     "s": "done",
      "who": "app"
     },
     {
-     "t": "New settings for those who tune everything",
-     "s": "next",
-     "who": "signs"
+     "t": "Seven new settings for those who tune everything",
+     "s": "done",
+     "who": "app"
+    }
+   ]
+  },
+  {
+   "name": "1.62.1",
+   "title": "Your music, wearing its cover",
+   "state": "done",
+   "items": [
+    {
+     "t": "The album cover fills the Music card",
+     "s": "done",
+     "who": "app"
+    },
+    {
+     "t": "The letters in All apps keep your finger from the first one",
+     "s": "done",
+     "who": "app"
+    },
+    {
+     "t": "Apps grow out of their icon in one movement",
+     "s": "done",
+     "who": "app"
     }
    ]
   },
   {
    "name": "1.63",
-   "title": "Photo, notes and to-dos on home",
-   "state": "later",
+   "title": "Every app matches",
+   "state": "now",
    "items": [
     {
-     "t": "Three new widgets you can use right on home",
-     "s": "later",
-     "who": "signs"
+     "t": "Apps an icon set has no picture for get its look too, made on your phone",
+     "s": "done",
+     "who": "nvidia"
     },
     {
-     "t": "What you write stays on your device",
-     "s": "later",
+     "t": "Your home stays as it is until you say so, with one switch and Undo",
+     "s": "done",
      "who": "app"
+    },
+    {
+     "t": "When a time limit is reached, the ways to go on are always in sight",
+     "s": "done",
+     "who": "app"
+    },
+    {
+     "t": "The last tests on every screen shape",
+     "s": "now",
+     "who": "nvidia"
+    }
+   ]
+  },
+  {
+   "name": "1.63.1",
+   "title": "Devices that stay in step",
+   "state": "next",
+   "items": [
+    {
+     "t": "Syncing mends itself, and says so once if you have to sign in again",
+     "s": "done",
+     "who": "app"
+    },
+    {
+     "t": "Settings show when your devices were last in step",
+     "s": "done",
+     "who": "app"
+    },
+    {
+     "t": "Tests",
+     "s": "next",
+     "who": "nvidia"
     }
    ]
   },
   {
    "name": "1.64",
    "title": "The real sky",
-   "state": "later",
+   "state": "next",
    "items": [
     {
      "t": "The moon in its true phase, where it really stands at that hour",
-     "s": "later",
-     "who": "nvidia"
-    },
-    {
-     "t": "Saturn, Jupiter and the other bright planets in their place",
-     "s": "later",
-     "who": "nvidia"
-    },
-    {
-     "t": "In the wallpapers you have and in new ones, worked out on your phone",
-     "s": "later",
+     "s": "now",
      "who": "app"
     },
     {
-     "t": "Themes whose wallpaper moves",
-     "s": "later",
+     "t": "Saturn, Jupiter and the other bright planets in their place",
+     "s": "now",
+     "who": "app"
+    },
+    {
+     "t": "Battery measured, and tests on every screen shape",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "1.65",
+   "title": "A shorter welcome",
+   "state": "next",
+   "items": [
+    {
+     "t": "Set up in at most four steps",
+     "s": "now",
+     "who": "app"
+    },
+    {
+     "t": "One tap in Settings skips the rest",
+     "s": "next",
      "who": "app"
     }
    ]
   },
   {
-   "name": "2.0",
+   "name": "1.7",
    "title": "Your photo, your whole home",
    "state": "next",
    "items": [
     {
-     "t": "Being built: choose a photo, place it with a finger, and the home follows its colors",
+     "t": "Choose a photo, place it with a finger, and the home follows its colors",
      "s": "now",
-     "who": "nvidia"
+     "who": "lead"
     },
     {
-     "t": "Pick a photo, and wallpaper, icons, dock and clock match it in seconds",
-     "s": "next"
+     "t": "Back to the home you had with one tap",
+     "s": "next",
+     "who": "lead"
     },
     {
-     "t": "Another idea with one tap, every part yours to change",
-     "s": "next"
-    },
-    {
-     "t": "Widgets of your own: photos, albums, days until something",
+     "t": "Battery measured, and tests on every screen shape",
      "s": "next"
     }
    ]
@@ -703,7 +748,7 @@
      "who": "chrome"
     },
     {
-     "t": "Closed test with a small group: 1.57 passed the review and is out",
+     "t": "Closed test with a small group: 1.62.1 is with the testers",
      "s": "now"
     },
     {
