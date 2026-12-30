@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T17:49:46Z",
+ "at": "2026-12-30T18:09:49Z",
  "releases": [
   {
    "name": "1.52",
@@ -711,7 +711,7 @@
   {
    "name": "1.71",
    "title": "Tidier and brighter",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Pixel art moves out from under your widgets",
@@ -742,7 +742,7 @@
   {
    "name": "1.71.1",
    "title": "Three small mends",
-   "state": "next",
+   "state": "now",
    "items": [
     {
      "t": "A weather card gets its forecast by itself",
@@ -866,7 +866,7 @@
      "who": "chrome"
     },
     {
-     "t": "Closed test with a small group: 1.7 is with the testers",
+     "t": "Closed test with a small group: 1.7 is with the testers, 1.71 is with Google for review",
      "s": "now"
     },
     {
