@@ -29,14 +29,14 @@
       "border": "day/border.webp",
       "slice": 120,
       "corner": 12,
-      "inset": 21
+      "inset": 24
     },
     "dock": {
       "tile": "day/dock-tile.webp",
       "border": "day/dock.webp",
       "slice": 120,
       "corner": 96,
-      "inset": 21
+      "inset": 24
     }
   },
   "night": {
@@ -57,14 +57,14 @@
       "border": "night/border.webp",
       "slice": 120,
       "corner": 12,
-      "inset": 21
+      "inset": 24
     },
     "dock": {
       "tile": "night/dock-tile.webp",
       "border": "night/dock.webp",
       "slice": 120,
       "corner": 96,
-      "inset": 21
+      "inset": 24
     }
   }
 }

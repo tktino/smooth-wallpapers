@@ -296,15 +296,15 @@
    "preview": {
     "day": {
      "path": "themes/cobalt-room/preview/day.webp",
-     "bytes": 58830,
-     "sha256": "cf984473a8d18f70b63f36b3e1081750a346452c6c06d0ad8000a33d0c0074be",
+     "bytes": 58874,
+     "sha256": "fd86a923b4ac839c3feda3c87a9666c60c93d369376f9626236f77626fb55e2f",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/cobalt-room/preview/night.webp",
-     "bytes": 54408,
-     "sha256": "be09d5537a92298b5ded845c4231d20e8acc966a27cfe567937c1c8c8f2791d0",
+     "bytes": 54372,
+     "sha256": "057327399879a867cc4283b1759ee21ff13e5deb75c90e3c7b1df85c493da605",
      "w": 540,
      "h": 1170
     }
@@ -492,15 +492,15 @@
    "preview": {
     "day": {
      "path": "themes/sorbet-cutouts/preview/day.webp",
-     "bytes": 42320,
-     "sha256": "177bdec2b71620be28ce384d8ad3bd17c83211383813c91a5db15cb8f29801f3",
+     "bytes": 42658,
+     "sha256": "a2a7d4d113f83c22fd50ec788ab6e753aa1f078eacfabad2f24512c62fa27a63",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/sorbet-cutouts/preview/night.webp",
-     "bytes": 42950,
-     "sha256": "7a93acf7fc0a572e6e47e4b176f9d8af6b9a20061a81db25c14cdb4011fd41ac",
+     "bytes": 42850,
+     "sha256": "24b89f3705a27899d2ba75acea12436246a777890ef56a551033a4c701bae395",
      "w": 540,
      "h": 1170
     }
@@ -687,15 +687,15 @@
    "preview": {
     "day": {
      "path": "themes/rose-marble/preview/day.webp",
-     "bytes": 46732,
-     "sha256": "07b81f240b6f47b5af4d39ab7c5c5edad48e421d031d17b01c863634d6ea7399",
+     "bytes": 46698,
+     "sha256": "b3c1bcbd59152413d95f1656e80e701161a0595aab4c582b454407b04f08b60e",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/rose-marble/preview/night.webp",
-     "bytes": 48758,
-     "sha256": "e03893d57a31fcd42bf67710549dd6684698ed9ab3808519716fe128327d6371",
+     "bytes": 48834,
+     "sha256": "2a8e76bf14ae5800befd6d8a43ecab27697b6791eeca9f17587d3e73593c9ee4",
      "w": 540,
      "h": 1170
     }
@@ -882,15 +882,15 @@
    "preview": {
     "day": {
      "path": "themes/emerald-lounge/preview/day.webp",
-     "bytes": 48370,
-     "sha256": "eb7d4a6a1a34135a91f47dc4e0bf5a1c52c7f6b1a9957a4dd289a6313abb4fc4",
+     "bytes": 48458,
+     "sha256": "eb367f362ffe8484a6e234733cba604f1b557342b52562aa494bead9d788654c",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/emerald-lounge/preview/night.webp",
-     "bytes": 44500,
-     "sha256": "e0871459d8d5eb0d46308b91f82ed0d17b2038c0ac7aef1bac801e516bdb1273",
+     "bytes": 44994,
+     "sha256": "b949c16ba13debddf8afa0c7979f04157e8ccd03df971a9dea30fae53adcaae1",
      "w": 540,
      "h": 1170
     }
@@ -1078,15 +1078,15 @@
    "preview": {
     "day": {
      "path": "themes/oxblood/preview/day.webp",
-     "bytes": 49242,
-     "sha256": "b8af67bb30436d45aa41269a64e17cf292baac3439587757052bfe580e19ec73",
+     "bytes": 49228,
+     "sha256": "63d3e6674dfbcc63c136437c5b743e8c83fab21e49a41b65d9401d3accdb28c3",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/oxblood/preview/night.webp",
-     "bytes": 41272,
-     "sha256": "b6805e1f5f5d48373dc00bc40774f9f9078f801c3ca78413d15c62230dcdb3a6",
+     "bytes": 41144,
+     "sha256": "e00f63b70ad15c186880d239e7c679ab58c6f35509669127ed037efa1ff3e6c5",
      "w": 540,
      "h": 1170
     }
@@ -1274,15 +1274,15 @@
    "preview": {
     "day": {
      "path": "themes/quiet-arches/preview/day.webp",
-     "bytes": 42194,
-     "sha256": "96d62bd5d04a35ed577c570c23caba0b1d93320e5a0a6bf536f41277da6d5331",
+     "bytes": 42366,
+     "sha256": "f468d8d27088296f44f0a258b6ebcae0f7e40c5ca401640fc663a5c112ad5069",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/quiet-arches/preview/night.webp",
-     "bytes": 48524,
-     "sha256": "e891f69a269e39bf46cd4cb5f83a29313d41fdd10d49e217bd70abfe6e8756d9",
+     "bytes": 48370,
+     "sha256": "8655ef8bbfb3d98b4db43cb800bddac06efaf02908f61f332413e49718f6eebc",
      "w": 540,
      "h": 1170
     }
@@ -1469,15 +1469,15 @@
    "preview": {
     "day": {
      "path": "themes/butter-check/preview/day.webp",
-     "bytes": 50860,
-     "sha256": "402f428c42dc8499d1c39ec323c28c1d7395da75ea3ea5a65f66c67ee70f016e",
+     "bytes": 50828,
+     "sha256": "899aeb3e97bb389423d33dd1e33f6658f9056f370da17d3e94adbd317dd48d4a",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/butter-check/preview/night.webp",
-     "bytes": 47370,
-     "sha256": "9ff313a80583c8298a16d518fa3ce8682a7929dde8621e1174f1ab212a2b211b",
+     "bytes": 47564,
+     "sha256": "93b93e1cb0fb6968fe4f376dc1ec8a42e23668e0d576c5b740dc2585f025beea",
      "w": 540,
      "h": 1170
     }
@@ -1664,15 +1664,15 @@
    "preview": {
     "day": {
      "path": "themes/ombre-drape/preview/day.webp",
-     "bytes": 51670,
-     "sha256": "1d256eceb4fd6e771e15fc8337ff3190ac28f0ef7d324fd7ab6f471f6a46a83d",
+     "bytes": 52656,
+     "sha256": "36495258c460bb79f94521210baa1ad3e2e136e940e1b467e08119d6dc5721f3",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/ombre-drape/preview/night.webp",
-     "bytes": 47354,
-     "sha256": "c8a268f72bfa0357786bcf67b20bcc92b0103d163eaf501726e0b68c54fe714a",
+     "bytes": 47160,
+     "sha256": "1d23b82f84f3d1c6bb273a195990fb47b884b57dd100a413f0c54e8860d63d84",
      "w": 540,
      "h": 1170
     }
@@ -1860,15 +1860,15 @@
    "preview": {
     "day": {
      "path": "themes/seventies-swirl/preview/day.webp",
-     "bytes": 57548,
-     "sha256": "a5e9316e71c9aeb0a96bf961bf1cda95ba879bbc2343b5f9944490f0e55c7792",
+     "bytes": 57452,
+     "sha256": "2cb06303affa0533b5ea65c0c1aba2180300dec740cbf3d23081dd8a3e4b744c",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/seventies-swirl/preview/night.webp",
-     "bytes": 53960,
-     "sha256": "f5598b305c1598a63b5dd0ae81fd06b71317df01eb26f4563d124c87537f22c0",
+     "bytes": 54012,
+     "sha256": "368ea6530834ff082640267439cd69b9178932529e6ae6b96324a2e3a5307f4b",
      "w": 540,
      "h": 1170
     }
@@ -2034,15 +2034,15 @@
    "preview": {
     "day": {
      "path": "themes/liquid-chrome/preview/day.webp",
-     "bytes": 42696,
-     "sha256": "7ebeed601d7942fd91efcf04e4db4bf342f57ff1ccd134865c066a84305f162f",
+     "bytes": 42780,
+     "sha256": "9481f8518eff9b2aeb3fa77a2a1127bf0601337435b258d58a55591fcc9cac67",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/liquid-chrome/preview/night.webp",
-     "bytes": 41912,
-     "sha256": "bb879ff42cbf84bb7040e148def956998bc7a45aab1b01479f2dc5cfc5cb60c1",
+     "bytes": 41822,
+     "sha256": "521bdf0d14f848ba2ddd33e6ac6864819330e361c08cc74a1d70c243629e1650",
      "w": 540,
      "h": 1170
     }
@@ -2229,15 +2229,15 @@
    "preview": {
     "day": {
      "path": "themes/shell-room/preview/day.webp",
-     "bytes": 52252,
-     "sha256": "8259f2a3047bbe3b56885775b5096bef32661051bd71fee7232b1408a455b589",
+     "bytes": 52752,
+     "sha256": "84d8adbf15488c7d4a381f13cf8d89dd7d56452689b5de95701b0202ae6b34a7",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/shell-room/preview/night.webp",
-     "bytes": 50554,
-     "sha256": "e60c1db97d161d670a6be207dd8c611ca86c332a9843e780f24c568475365959",
+     "bytes": 50756,
+     "sha256": "4bf9dc3c9279e4e215c8c4e0f407e9be70e5376d6f3979e265fbeddaff3a97d0",
      "w": 540,
      "h": 1170
     }
@@ -2424,15 +2424,15 @@
    "preview": {
     "day": {
      "path": "themes/sunset-steps/preview/day.webp",
-     "bytes": 42758,
-     "sha256": "eff1e242398b4dffcae64b276d01b9948d043bccab6200da09ce60e080a2c8f1",
+     "bytes": 42762,
+     "sha256": "335bc64648598a6cfb8195be1209a7661aea827d68636e001ba7672812bd6135",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/sunset-steps/preview/night.webp",
-     "bytes": 41484,
-     "sha256": "e8838bbb5b6305aaeb5e94b0bb11dff3d8e3a874b68e5165070b40dbaa5e3df3",
+     "bytes": 41594,
+     "sha256": "e84bf402039cac23ddcfb5dc34cad5a138042d3f3e27c5d40db74efa45138c38",
      "w": 540,
      "h": 1170
     }
@@ -2620,15 +2620,15 @@
    "preview": {
     "day": {
      "path": "themes/olive-linen/preview/day.webp",
-     "bytes": 56782,
-     "sha256": "35d05cec3e5bed472a022438a46af4a821ab422e763ef70fa841c3c29268997f",
+     "bytes": 57024,
+     "sha256": "2391aef66887afab2d85d817acd65960578da6beea9f387abd7193276819103d",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/olive-linen/preview/night.webp",
-     "bytes": 51146,
-     "sha256": "92c662306836729c676603054f99d4a16052b26e25c0518b7e0abe4e9b15ebe7",
+     "bytes": 51954,
+     "sha256": "0bfc8366e3db66cb1444cd8d724e044e86bbb39d10d5cb08280252dc7d5e3a03",
      "w": 540,
      "h": 1170
     }
@@ -2816,15 +2816,15 @@
    "preview": {
     "day": {
      "path": "themes/amber-glass/preview/day.webp",
-     "bytes": 48956,
-     "sha256": "7aa152f2a94408e7d4863474894c52f54b09376d5404d4d482fb413344a060d8",
+     "bytes": 49032,
+     "sha256": "1f0d361fbf08c6a4c02437f7e82e0ed1f46e6f7f011f4dff4045aa2d9ffe7430",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/amber-glass/preview/night.webp",
-     "bytes": 46262,
-     "sha256": "67738c38c0518e480750d9d3895988af6b77d1f49feb88d4409debf600aca682",
+     "bytes": 46426,
+     "sha256": "2c3bc2c77e149e8537fd352c92d1f4a8066914512c9e69db7e32557e5e94dbd6",
      "w": 540,
      "h": 1170
     }
@@ -2990,15 +2990,15 @@
    "preview": {
     "day": {
      "path": "themes/lilac-squiggle/preview/day.webp",
-     "bytes": 43872,
-     "sha256": "450bd8109ed9d58ce43ef672a8f0a79fb3ad35174d92d1dec0c646136791a816",
+     "bytes": 44194,
+     "sha256": "21d08e474b3133b1c1cd90d62a7ba10a0a006cb6afe974fd5cf070d30e67637a",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/lilac-squiggle/preview/night.webp",
-     "bytes": 41540,
-     "sha256": "79febd8dd8d5793c6fc1cd7b003b3774a559ccb2dc42eea0d8a9c9d1fb2531ba",
+     "bytes": 41506,
+     "sha256": "f2c087e6bfb0cddb3f50e0fb565143af83d24847fbd258772d0da55a5708b75b",
      "w": 540,
      "h": 1170
     }
@@ -3185,15 +3185,15 @@
    "preview": {
     "day": {
      "path": "themes/onyx-glow/preview/day.webp",
-     "bytes": 59376,
-     "sha256": "99af6301e0a1427b744a78c424d048bdee9b6bf43811b28d9306cbee89f9b0a4",
+     "bytes": 60020,
+     "sha256": "d6ee367b881f617138ecb73eab2b077513320670518f94a3775bcc88524b9a6d",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/onyx-glow/preview/night.webp",
-     "bytes": 57366,
-     "sha256": "e00d10001857809ea762d6c5b270588688dcb4109685ae13c436742d88276de6",
+     "bytes": 57792,
+     "sha256": "bbc35224c4c4f8517edbdecb37e125d57d1d624d3ba9782b413c3bc2bad783f2",
      "w": 540,
      "h": 1170
     }
@@ -3380,15 +3380,15 @@
    "preview": {
     "day": {
      "path": "themes/pool-house/preview/day.webp",
-     "bytes": 48494,
-     "sha256": "79fa4af705ec8934b7b46c8440264d44c84389075d706a2c2be2893fc1dc46aa",
+     "bytes": 48356,
+     "sha256": "4221ac3a8cabde15d3fbaf0a4fa95746a1d671117f9b9f7bfd7e34fac45e45f2",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/pool-house/preview/night.webp",
-     "bytes": 47704,
-     "sha256": "7c97259528c39914db745e6bd1fcc978dd5eb9b5e505dcafd37827fe1a287ea8",
+     "bytes": 47720,
+     "sha256": "c56bf45a54f1cc939622c8bfbd85e39461ac44d71fc081bb7e0ad3e3675bdf33",
      "w": 540,
      "h": 1170
     }
@@ -3576,15 +3576,15 @@
    "preview": {
     "day": {
      "path": "themes/paper-moon/preview/day.webp",
-     "bytes": 52044,
-     "sha256": "97ec4e3980b97bccbd9b716e65f9147ebbe5b36a405d0c5936168e2764e48bda",
+     "bytes": 52102,
+     "sha256": "74cee8b22f1238c1e3700dc3a7e17b3a03d3769c51ca1495ceb93bc136d43086",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/paper-moon/preview/night.webp",
-     "bytes": 51392,
-     "sha256": "fc670d34abb6046ac828535db7fd17d484c6d45900bc8d1db9f243c17b1703e8",
+     "bytes": 51502,
+     "sha256": "0e573fa755490fead550645a602c620335c3a30f2f752c747569b47f96b2d5f5",
      "w": 540,
      "h": 1170
     }
@@ -3750,15 +3750,15 @@
    "preview": {
     "day": {
      "path": "themes/cloud-chair/preview/day.webp",
-     "bytes": 58394,
-     "sha256": "50920e1eabf8d1c8aa9e56a4d9587cc1c4108885efc7e3dab92f610f92178013",
+     "bytes": 58346,
+     "sha256": "5d445af02ed050d4a008f3cc00207b8bb7ec90b325010ade7cabdfc9a49d2cb9",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/cloud-chair/preview/night.webp",
-     "bytes": 65892,
-     "sha256": "f6c260f94a01706dd046793b1158df8daea3e78a9958098d04c8cb01ef4feb88",
+     "bytes": 65698,
+     "sha256": "4050936713833f9c2bf6c29515a9501719501c5bce02e969c37f218295e5b900",
      "w": 540,
      "h": 1170
     }
@@ -3924,15 +3924,15 @@
    "preview": {
     "day": {
      "path": "themes/burl-and-black/preview/day.webp",
-     "bytes": 62132,
-     "sha256": "7019bd50993ba0de76b1989753b6caaa63dfc1610b61e73f2bc0bb9d39476722",
+     "bytes": 62448,
+     "sha256": "c74383cb28aa45b553817642c9c8dc48ac1bc5dcb6ad93c5a5759d2c92086412",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/burl-and-black/preview/night.webp",
-     "bytes": 51606,
-     "sha256": "83722054f0a45a0378d6a0651f0c4239c4083abd75b42e45fafc3a7a711fa313",
+     "bytes": 51678,
+     "sha256": "67cbe72e4526080b97b0ae104da372fd4c96ed90af131b15a7552d2e23bb6b15",
      "w": 540,
      "h": 1170
     }
@@ -4120,15 +4120,15 @@
    "preview": {
     "day": {
      "path": "themes/plum-theater/preview/day.webp",
-     "bytes": 49924,
-     "sha256": "1b0278368d0e46577a040e66156be2521d4e764400e286d75ef917b6bfd19916",
+     "bytes": 50360,
+     "sha256": "8608c86a16df8db4cc2cdc30e6ee77841491ac2abd8d918155169f03486668df",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/plum-theater/preview/night.webp",
-     "bytes": 47676,
-     "sha256": "f56120664604c8d02e0c0cf9ec90858c78deacfb61917cd338000a654347aced",
+     "bytes": 47646,
+     "sha256": "8a1ac06db7970b6336b2490f31cb53052a2287b7b6c61847ffffe2f874e9d255",
      "w": 540,
      "h": 1170
     }
@@ -4316,15 +4316,15 @@
    "preview": {
     "day": {
      "path": "themes/stripe-pop/preview/day.webp",
-     "bytes": 43852,
-     "sha256": "3e457e8d72a69d8c18c16a69ff5a43d465c3f91470444ec47ef9c229d86f3e68",
+     "bytes": 43918,
+     "sha256": "2a282f7ba695361e49501124b92dca3e4fb7d1812b03106225bfa53be4c5d9fd",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/stripe-pop/preview/night.webp",
-     "bytes": 42784,
-     "sha256": "a310e47bf0f2999eb3ebc115277bfcc227bf2ba1b7a9bf0943e1e881cbd3b8e4",
+     "bytes": 42650,
+     "sha256": "57f591deead19bf22ac6ca96849275e1401fb26e8f519e54ab028e6cab7e0ab6",
      "w": 540,
      "h": 1170
     }
@@ -4512,15 +4512,15 @@
    "preview": {
     "day": {
      "path": "themes/glass-block/preview/day.webp",
-     "bytes": 64946,
-     "sha256": "0ee3ff578a69f80aef360d29f11c83a13f0a37e36739fc509683159d6b403e20",
+     "bytes": 64864,
+     "sha256": "d21feb111a79ae9df5c506651b1690eff21e4f856a240b4a68618ea162fc641c",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/glass-block/preview/night.webp",
-     "bytes": 67154,
-     "sha256": "6cb531710fcf8f91a41d978a045a2f87defd902d551b2f5e33125edf89d0429f",
+     "bytes": 67140,
+     "sha256": "537021ecbfb06fd33b07099167a55c145e271a0693538458567c63eba73735f0",
      "w": 540,
      "h": 1170
     }
@@ -4686,15 +4686,15 @@
    "preview": {
     "day": {
      "path": "themes/mint-terrazzo/preview/day.webp",
-     "bytes": 66334,
-     "sha256": "2df70d61b29cfc21db456c4c5327bbfcf358ad91a86d84f65aecccb5c13f92f2",
+     "bytes": 66312,
+     "sha256": "1400f2c6f093fb2337ce0fc059c4ee19a695ef3926008a140588f6bd64ac70e3",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/mint-terrazzo/preview/night.webp",
-     "bytes": 69974,
-     "sha256": "49464dd0c2d193d5c03873d292adb015f5aa32d2a40be78af41f4b9fe9ce0bda",
+     "bytes": 69980,
+     "sha256": "d2f7ffdcfb6d98ea4410e09bf6165cf6fbc2ca414e45fbba24b86c94e1ae55b2",
      "w": 540,
      "h": 1170
     }
@@ -4860,15 +4860,15 @@
    "preview": {
     "day": {
      "path": "themes/front-desk/preview/day.webp",
-     "bytes": 51900,
-     "sha256": "b9bd912e19fa5795483f80baba76246482dddfb5ea907f8a88ad6e907fe95156",
+     "bytes": 52066,
+     "sha256": "90f3bfb74b179fcea37f5631460f1e8c02659bbdb39dcc31cb853745ced9114e",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/front-desk/preview/night.webp",
-     "bytes": 42440,
-     "sha256": "c1a27f37e6e0573ffffb11ef500735dce2608d05a5eab94ff5e6833e2e508399",
+     "bytes": 42636,
+     "sha256": "05f85ca7b92374238f34d94e97b4edf264f6064700ff6a3d09ed30cd1014e6b8",
      "w": 540,
      "h": 1170
     }
@@ -5034,15 +5034,15 @@
    "preview": {
     "day": {
      "path": "themes/golden-fan/preview/day.webp",
-     "bytes": 60418,
-     "sha256": "b5028dd123dab68194362ff4e8a870b5cb55e5ed390cd9d3393a0c99b1885e27",
+     "bytes": 60472,
+     "sha256": "09a2f3d5e2f4be4bfa1e6c9122c0f91599b8246a17d7dc48c65348cef3671190",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/golden-fan/preview/night.webp",
-     "bytes": 59498,
-     "sha256": "1f27d5d3648ef93dfb1dfbee5c91801de3831061c9ee215c167979df8eb5ced3",
+     "bytes": 59892,
+     "sha256": "206d27169a55899a4fcbcc78da0fc853c71956cfc37da8e4466a36e14c66248c",
      "w": 540,
      "h": 1170
     }
@@ -5208,15 +5208,15 @@
    "preview": {
     "day": {
      "path": "themes/one-sun/preview/day.webp",
-     "bytes": 46958,
-     "sha256": "21f6cd13cb0a00c60deca81278394b8713fc1b1744db883edf459ea724edc98f",
+     "bytes": 47050,
+     "sha256": "75986258bd916cb6bef5e4190432151f4c91987191340b3891602565fb1c8c64",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/one-sun/preview/night.webp",
-     "bytes": 46278,
-     "sha256": "cb2c816d3bfaab58bca64d35cc22eebb252eabfd9c7aedb691e8ba6ad8702e0c",
+     "bytes": 46860,
+     "sha256": "996946538278ae5913e37babbf7bce52fc6c28004cf140949953ed383c8e9ba3",
      "w": 540,
      "h": 1170
     }
@@ -5403,15 +5403,15 @@
    "preview": {
     "day": {
      "path": "themes/scrap-light/preview/day.webp",
-     "bytes": 68258,
-     "sha256": "70f475c330e4dca8aa4863bba51c33b16d7d238eb0ada68d9abeff8f2b2a15d1",
+     "bytes": 68186,
+     "sha256": "c338f794ee03a34cc9bdc6f665b20d3db09ad7c50746a0ebe7105b92ff1819a7",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/scrap-light/preview/night.webp",
-     "bytes": 62924,
-     "sha256": "2f68e9a5559a994f33b3eebff1998b5bc041709400e6de9dd5ebb4527831010e",
+     "bytes": 62972,
+     "sha256": "9bc43a5d9c104a4cccbb184e142a5f73fe126de5c48697b88857f5c221ee7b81",
      "w": 540,
      "h": 1170
     }
@@ -5637,15 +5637,15 @@
    "preview": {
     "day": {
      "path": "themes/white-thread/preview/day.webp",
-     "bytes": 159284,
-     "sha256": "1183a40ee6a778184c5e90cbf2ad72fec408e3494b144dde9b1e9065c4151074",
+     "bytes": 159524,
+     "sha256": "e50ddb5fcb4480b51e8847d53e2766c836b65c4f0f2a5218b7d33c2856fe73a0",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/white-thread/preview/night.webp",
-     "bytes": 111212,
-     "sha256": "6264bf4fc6e35e3687ff257c90587a1dd267c76efeafa4aefd8c5c89fd9264a6",
+     "bytes": 112282,
+     "sha256": "1f8790f147d2719dd00b434d1f471c8b915a0d6241fef0a2ab3705606adc6100",
      "w": 540,
      "h": 1170
     }
@@ -5878,15 +5878,15 @@
    "preview": {
     "day": {
      "path": "themes/tile-street/preview/day.webp",
-     "bytes": 135022,
-     "sha256": "561a93510f69465fdd41e6f9e663d621a4d77fb9fd23c4c70597d092cb21098c",
+     "bytes": 135074,
+     "sha256": "cc7c97d989ef938088bcfe6e64d9de6f91574e7d683e8ee48d56bfcd704676a4",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/tile-street/preview/night.webp",
-     "bytes": 116696,
-     "sha256": "b29a12159e335ea2d8557c960625627ea2782116574edcd558cb4f43c5a73ab6",
+     "bytes": 116894,
+     "sha256": "fafa01831c0ae88fd5ba797193d024d4327d272ed0ced8ae1ed0691a9e5d7af6",
      "w": 540,
      "h": 1170
     }
@@ -6090,15 +6090,15 @@
    "preview": {
     "day": {
      "path": "themes/after-the-shears/preview/day.webp",
-     "bytes": 111784,
-     "sha256": "78e014f922b98885fdcd39e74aff5f40fa61cc273cd1bd1f10e9914363ce2993",
+     "bytes": 111836,
+     "sha256": "f013fb1effa5b28877a9bdcd15d3b0698e75e00b975035cb074e44c52873a67a",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/after-the-shears/preview/night.webp",
-     "bytes": 94282,
-     "sha256": "218121b03360729b3d17fe521efc6b7232009c16b37e08c035463e063af9b0d4",
+     "bytes": 94426,
+     "sha256": "cbb36e3193675607b59fddb46b8ff442c1ae3a3194b3546cd6c72f96e10882c8",
      "w": 540,
      "h": 1170
     }
@@ -6264,15 +6264,15 @@
    "preview": {
     "day": {
      "path": "themes/an-evening-in/preview/day.webp",
-     "bytes": 50790,
-     "sha256": "e1fdeb7b2da8409a90f5e16e58a6801eeb8ed41a5c37fab71386e0100f8ad1f1",
+     "bytes": 50842,
+     "sha256": "e038d50ebe0a1846023e9d1a5011f8bf11dc0c4d1ce33316c851e4266cfe1ac7",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/an-evening-in/preview/night.webp",
-     "bytes": 51934,
-     "sha256": "88b570b124f8023d7eb61f8e5246792c9b103452a5bcd694711458ad9b3dcdf6",
+     "bytes": 52222,
+     "sha256": "75ef1b3567f82277e20be658b73c10802d0f74f7be02de58037922692130048b",
      "w": 540,
      "h": 1170
     }
@@ -6438,15 +6438,15 @@
    "preview": {
     "day": {
      "path": "themes/before-the-tide/preview/day.webp",
-     "bytes": 64446,
-     "sha256": "99c78cd727456cf03b71e700845acd7d2355826d306ca9fc3486fe29804ee482",
+     "bytes": 64480,
+     "sha256": "ddfc75b141173b18ea9bd829e65ace9434b7b74729ba20ff208bb7e9f05bd2a7",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/before-the-tide/preview/night.webp",
-     "bytes": 67222,
-     "sha256": "c5144fd3308bda38439b96ab29a77d07094cc75771490e005dcb6f852c7bd7dd",
+     "bytes": 66410,
+     "sha256": "e84df714909b0d776288f2d4968b6e2b3240f554c7af3c28ea15516d0a1ea0cf",
      "w": 540,
      "h": 1170
     }
@@ -6612,15 +6612,15 @@
    "preview": {
     "day": {
      "path": "themes/behind-the-dial/preview/day.webp",
-     "bytes": 78992,
-     "sha256": "01c1621af6ad3ed6e171836ae0f5852274d2081c0e70a5a6a9e9818c3be8ce36",
+     "bytes": 79054,
+     "sha256": "766e03a178f541f4751fd8f0f99907fb816120a961c1fe5bcf216baa295776c1",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/behind-the-dial/preview/night.webp",
-     "bytes": 69940,
-     "sha256": "187d9843b210e196c5be24b1ce85465ad7bd11046c609c87ff3686e6c3262aaf",
+     "bytes": 70028,
+     "sha256": "4ca928e8fc30093b4a693eff9b1c20cce906e85489de9301053f4e5ae315c425",
      "w": 540,
      "h": 1170
     }
@@ -6786,15 +6786,15 @@
    "preview": {
     "day": {
      "path": "themes/blue-cup/preview/day.webp",
-     "bytes": 57606,
-     "sha256": "8c7beaf46ea6b35aa4d6fc99ee81f32ec55418cccd2cea6b10e3331688486e20",
+     "bytes": 58234,
+     "sha256": "161b95fb5d966a48bfbce0dbdac557cc09a46c47871c4bc6e5acfc0881f5904a",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/blue-cup/preview/night.webp",
-     "bytes": 53114,
-     "sha256": "ac759cbfb132cbfd9786fbfce487205277891fbb0a87f72599db337dbe94c9cd",
+     "bytes": 53324,
+     "sha256": "3cc9f7e027f26bfa46ad0320fbcf25dc7838be59fdf6ced6b07533c67ae43cf1",
      "w": 540,
      "h": 1170
     }
@@ -6960,15 +6960,15 @@
    "preview": {
     "day": {
      "path": "themes/boots-by-the-door/preview/day.webp",
-     "bytes": 81060,
-     "sha256": "a18b9f1905ba613dd1bc1e5a693953c30c69b455d7de1d18550c4c9e85a7b642",
+     "bytes": 80948,
+     "sha256": "29740d34f1bfa267f8d6db46d9da729c779075a438736f8f432c3b8db07cdfd6",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/boots-by-the-door/preview/night.webp",
-     "bytes": 62106,
-     "sha256": "cf71fd9045810eecf25629dd97f2f01f0737ac57f2d32b0a0db32d6b97047d91",
+     "bytes": 61992,
+     "sha256": "0b7b7e4d553e6564d9d2adcdb95465d0c1a3d88fc3f34f41ed472b2cc7c25864",
      "w": 540,
      "h": 1170
     }
@@ -7134,15 +7134,15 @@
    "preview": {
     "day": {
      "path": "themes/clear-desk/preview/day.webp",
-     "bytes": 48522,
-     "sha256": "a20d5f53714a64201ce0ee5976907d1a3257a9167a5e2f18b17c9d4c64776699",
+     "bytes": 48434,
+     "sha256": "00a7c31550a3ac520212452f137496894dc6bfe0382062679bea1afa9134a26f",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/clear-desk/preview/night.webp",
-     "bytes": 44002,
-     "sha256": "61293505d9452e00ef0c045931bb32a9152ff76dd9631102d0ebe8e982d1e1ce",
+     "bytes": 44486,
+     "sha256": "adcd499c569c8269555207cd6dbb452c1dd844d9a6cdb85ee36fc0b837ea18b8",
      "w": 540,
      "h": 1170
     }
@@ -7308,15 +7308,15 @@
    "preview": {
     "day": {
      "path": "themes/curled-garden/preview/day.webp",
-     "bytes": 85886,
-     "sha256": "8f4e3e8bbb42cd0064ec0394da583aa9b6fa617a9df01de6be01e5bc466511bd",
+     "bytes": 85808,
+     "sha256": "3c8c2c96cdb857adefafb9fd252fd4c6c9e784bc8145cdc40a3a704f1adae16c",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/curled-garden/preview/night.webp",
-     "bytes": 79446,
-     "sha256": "fa10935af471a1e7afb622547f658f73553bb42328364964daa715b97e3bfd11",
+     "bytes": 79350,
+     "sha256": "983122a041d17f37e22505274acfd00a9d35d2d9836ea2129daa9c25c2f1fd22",
      "w": 540,
      "h": 1170
     }
@@ -7482,15 +7482,15 @@
    "preview": {
     "day": {
      "path": "themes/down-to-the-bay/preview/day.webp",
-     "bytes": 61490,
-     "sha256": "368dbd5742edc9a0ef315a081653ce3a30dec4a70790206655385d352e26ad57",
+     "bytes": 61578,
+     "sha256": "b9f7fded94de95de35a6b0f5300c2aeec064e509021ecb65cf043c869385b350",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/down-to-the-bay/preview/night.webp",
-     "bytes": 42056,
-     "sha256": "bd5773472d4f68c0ac12094dbdd887832c2cdae4248385bbabe0d2d1613fb1f5",
+     "bytes": 42498,
+     "sha256": "03fdb265b436326761c319f8f94226d5850f014be2b4266c774817297cb90e9d",
      "w": 540,
      "h": 1170
     }
@@ -7656,15 +7656,15 @@
    "preview": {
     "day": {
      "path": "themes/drawbridge-down/preview/day.webp",
-     "bytes": 84646,
-     "sha256": "5165e0dc4b1d8cb102b85f9e241ace361136abdfa4a9e224c64d8f9021b8dc9b",
+     "bytes": 83850,
+     "sha256": "cf557f42666f5a318d9cc049c07898e2e4d849428f386996b566b71cc786e559",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/drawbridge-down/preview/night.webp",
-     "bytes": 73024,
-     "sha256": "a97d2341275936d093bf13a1dce6d0273b4db4eb968715cb76da907568db5a14",
+     "bytes": 72826,
+     "sha256": "6644ecfe91b095e42457aeaf5e9a0e698ea62a346bed2e1369fcca30e72e5911",
      "w": 540,
      "h": 1170
     }
@@ -7830,15 +7830,15 @@
    "preview": {
     "day": {
      "path": "themes/eiderdown-hills/preview/day.webp",
-     "bytes": 84562,
-     "sha256": "5201075f95b21d56fc15da3ac5ef9c2ca3ae7893fdb4e9c070385e3e0931cc4e",
+     "bytes": 84660,
+     "sha256": "ab8106156408b5259adb0e54ecfb3014a6dc4d5efe3fbc0bc3f907d260342c6a",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/eiderdown-hills/preview/night.webp",
-     "bytes": 66290,
-     "sha256": "614fc1ba98dbf25753101390d80c6b047a3fa4a76bc9f4b878818fb3e0f15951",
+     "bytes": 66148,
+     "sha256": "b7b48e5aac5edd68f8a9ff8175d21595a30e974f3793586edd8585f8a113bdca",
      "w": 540,
      "h": 1170
     }
@@ -8004,15 +8004,15 @@
    "preview": {
     "day": {
      "path": "themes/felt-garden/preview/day.webp",
-     "bytes": 124946,
-     "sha256": "e7320abfc3a9c456ef488a30a31cc4b426b8691b0ebd6041c1f3c8ebe0c68411",
+     "bytes": 124770,
+     "sha256": "1470bc416b3960a7331b40621f580e55e46ba993ce36dc12b043e8eebadca2bc",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/felt-garden/preview/night.webp",
-     "bytes": 85618,
-     "sha256": "d96043f512488ea009adf18756f1f6d3a65c7bb976da23497191ff0d543fb55e",
+     "bytes": 85588,
+     "sha256": "6dffc4ce055bb327a3c22fc8c630df92fd861aed2e0ca0a7627e33a65edb6be5",
      "w": 540,
      "h": 1170
     }
@@ -8178,15 +8178,15 @@
    "preview": {
     "day": {
      "path": "themes/first-lesson/preview/day.webp",
-     "bytes": 83188,
-     "sha256": "94e62cfddaae3a2e2bcfc85091b31143ee09b2f9e51c5cb2f60396c34020ba45",
+     "bytes": 83048,
+     "sha256": "8a6cebe7d2b8f1de3787e1f7eef218e33f7ae6e2e2759405e5681b7a8de1f6d4",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/first-lesson/preview/night.webp",
-     "bytes": 80774,
-     "sha256": "07840dfc1334ac4cb8b023f52de418b314066c1f8a8fa8f6e300b893c835acb4",
+     "bytes": 80744,
+     "sha256": "d53364c95a4c2b7efa3fabf073661bb99a1029ffc6777948b4075ea53b1b747d",
      "w": 540,
      "h": 1170
     }
@@ -8352,15 +8352,15 @@
    "preview": {
     "day": {
      "path": "themes/hilltop-watch/preview/day.webp",
-     "bytes": 66432,
-     "sha256": "972214cbadf898f4ee658b6e7b78c457d3ac906f85ee606666d68621c6974b2b",
+     "bytes": 66524,
+     "sha256": "8437e2cf7dd8604861c7f974010c7bc1454bf0a8845ace545da290e3ce67c050",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/hilltop-watch/preview/night.webp",
-     "bytes": 62820,
-     "sha256": "9b79af65cf243c9d32a31090e73ee3c012089d932f8d67bee9fc0a2065694747",
+     "bytes": 62780,
+     "sha256": "35c0e1030562ba099fca0086d70938dacae96655cc21cba104b86f5b6d1cf527",
      "w": 540,
      "h": 1170
     }
@@ -8526,15 +8526,15 @@
    "preview": {
     "day": {
      "path": "themes/hive-hour/preview/day.webp",
-     "bytes": 89622,
-     "sha256": "a6170ac36bf9115466e20a291848865cfb1fb1a93c15d0c6331fe1eec6676d6a",
+     "bytes": 89554,
+     "sha256": "bdd74c4eb68f54c84511c4dec5990a33acea00c6fbb7950e8451d9bc293c2bcc",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/hive-hour/preview/night.webp",
-     "bytes": 72988,
-     "sha256": "b250b38d6b429c1d7aaf94f2ec57284c4ea61d79d3aef7dd1e561d1bb5d9827e",
+     "bytes": 72890,
+     "sha256": "fcf6a078a896068b8bb963c27970455d5106ee2ce0ec421cd06500f976956679",
      "w": 540,
      "h": 1170
     }
@@ -8700,15 +8700,15 @@
    "preview": {
     "day": {
      "path": "themes/icing/preview/day.webp",
-     "bytes": 65450,
-     "sha256": "886cebccd2742d80fd888520dc6337085dec7b98b12727a7dc8144f48edc66f9",
+     "bytes": 65310,
+     "sha256": "d760075c055cd8fe46fd869b8932361e2ab4e5eb235550381613291b12b01658",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/icing/preview/night.webp",
-     "bytes": 63202,
-     "sha256": "ca70d491e680a5328a4e173a9525db51382d8a1fd156e23f7cadba518d1b43bc",
+     "bytes": 63276,
+     "sha256": "f5d495ad09e2e47d3d2c680d35222794df395976bb636adc95ecf6c649a3b3fc",
      "w": 540,
      "h": 1170
     }
@@ -8874,15 +8874,15 @@
    "preview": {
     "day": {
      "path": "themes/inlaid-sky/preview/day.webp",
-     "bytes": 75984,
-     "sha256": "d1247760007a2a50e9a3eacec438c5239fbd389156c7cbf72d262a4dab14e37d",
+     "bytes": 76020,
+     "sha256": "fc6d5b05f192724911ede0be1251b3671071d03cd12fa10cf328d9838e7a0709",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/inlaid-sky/preview/night.webp",
-     "bytes": 64708,
-     "sha256": "aa256e1b54eff95227c38227cfa8973de376c815485bf3441c346a3b8c07f8d2",
+     "bytes": 64576,
+     "sha256": "6984d5fe2c1d20bf14013f45a8b050199a329584a31a6e4a374dde20fa2250d8",
      "w": 540,
      "h": 1170
     }
@@ -9048,15 +9048,15 @@
    "preview": {
     "day": {
      "path": "themes/into-the-wind/preview/day.webp",
-     "bytes": 54992,
-     "sha256": "2f49fc0f42aa4e870e2751bcc7296cbc0ca263409ce6c908b8cd228ae6712ebb",
+     "bytes": 55062,
+     "sha256": "4a9e408df80073838776a92c1729cea1f798d5f5d754b2512f9a58ccf7f24da2",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/into-the-wind/preview/night.webp",
-     "bytes": 54372,
-     "sha256": "1b0457bab777dc9095130baa43b9b5188781f9025de375f55a0bbb31f686c48f",
+     "bytes": 54418,
+     "sha256": "3fecc07432ac07f4bfe344fe434c528be71c922bf0bbfbf612887db1819518aa",
      "w": 540,
      "h": 1170
     }
@@ -9222,15 +9222,15 @@
    "preview": {
     "day": {
      "path": "themes/jean-jacket/preview/day.webp",
-     "bytes": 111208,
-     "sha256": "3369da85669ea1593c99d20fdbc8a4866492f865f10fb748e2f41eee60aab7aa",
+     "bytes": 111238,
+     "sha256": "37412d319ccd16a58b6dbf6d2c31129b9e6470548c2303070b27d5d04bf02c33",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/jean-jacket/preview/night.webp",
-     "bytes": 89032,
-     "sha256": "39073c4dcb5807e375be9eb38566d4332197d4f58d65e962a8633c7761712585",
+     "bytes": 89004,
+     "sha256": "15c41991079c73bc17b381377b80dbb19b82516d2ca380454b4ee813ef9a1b4b",
      "w": 540,
      "h": 1170
     }
@@ -9396,15 +9396,15 @@
    "preview": {
     "day": {
      "path": "themes/kidney-table/preview/day.webp",
-     "bytes": 76178,
-     "sha256": "a31454f14b04ee43b2fa7c473e14e07dbd7d79e7f03e7695b8a5cdbd7f053b20",
+     "bytes": 76126,
+     "sha256": "fcddbca4238c7ae8d785e170f72f18274564686ad98c8804a3cf2d8ee96897f2",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/kidney-table/preview/night.webp",
-     "bytes": 75026,
-     "sha256": "b99c7089d8adb905190d2c23f62d27ee66d3d5c7d79cbb2c3860399b5052c092",
+     "bytes": 73916,
+     "sha256": "97575acc1ddb5b8eedaac03f9242cfdd45d00600ae03ad90c99e651115d86dd7",
      "w": 540,
      "h": 1170
     }
@@ -9570,15 +9570,15 @@
    "preview": {
     "day": {
      "path": "themes/kingfisher/preview/day.webp",
-     "bytes": 80904,
-     "sha256": "0ef12cbd5b6ad2119d2427546031bc15d233e6082b560a85d1a28b49a3996ffe",
+     "bytes": 80940,
+     "sha256": "f669dcc24e4ae1a7f3f99323b957c64768da395038a18bf0034baf4cc5822f9a",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/kingfisher/preview/night.webp",
-     "bytes": 65598,
-     "sha256": "e0913e1a47ae88f1500e9dfbd45b96feecc698971413dbd4b5e9bbf809a95510",
+     "bytes": 65708,
+     "sha256": "f33c1f23aaa95a9e1f99d824cce35f5e77aea5b29ab9b08a762b730b2f0ab27b",
      "w": 540,
      "h": 1170
     }
@@ -9744,15 +9744,15 @@
    "preview": {
     "day": {
      "path": "themes/lamplit-landing/preview/day.webp",
-     "bytes": 65466,
-     "sha256": "33911a435e58a76d184b59a9270a62d301b2e2352e3903b57f056cf4c4553561",
+     "bytes": 65374,
+     "sha256": "e4133b327b0cd30c123963ba95785ed36ea30df2013cba9697c0a32f1c6c5670",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/lamplit-landing/preview/night.webp",
-     "bytes": 60974,
-     "sha256": "316ab462a8a77fd323b74297232ccd21f8653f3aa5fb03adb07e26a975bda4bc",
+     "bytes": 60958,
+     "sha256": "51ce96db3bd82c527950e56176d84cb71f8ea5b7f36612a318ba778a9338a29b",
      "w": 540,
      "h": 1170
     }
@@ -9919,14 +9919,14 @@
     "day": {
      "path": "themes/leaded-hills/preview/day.webp",
      "bytes": 79058,
-     "sha256": "98554bea58b924b9dc556a79a9e4f7ea8fcf1d7fbdd8ca8c2c1d57be3f8a9e83",
+     "sha256": "db119d52d28fd8f731b35d36354a58eb6a62594c46ee49d458c4fc20d921bc69",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/leaded-hills/preview/night.webp",
-     "bytes": 69356,
-     "sha256": "52e75704c45c1c53481df7cc77d05bf21cd43a6f27dd8e063aa574f160dfe99a",
+     "bytes": 70214,
+     "sha256": "c32242a24ed2ffed0cb9b8be97578c2d2a1139ecf7be75c462a118d5f517710b",
      "w": 540,
      "h": 1170
     }
@@ -10092,15 +10092,15 @@
    "preview": {
     "day": {
      "path": "themes/let-go/preview/day.webp",
-     "bytes": 65136,
-     "sha256": "ddc010346cbc1aa636c69be2ad8f43e558d58c315038043985d2cd34d1cf4e05",
+     "bytes": 65796,
+     "sha256": "be735f21f58ae295594f3dcdad1dd189faf3f126883c70e51a4a518ff658e2d1",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/let-go/preview/night.webp",
-     "bytes": 60422,
-     "sha256": "c6291c02f1227f86522919bf73f1851d562bd88d4694a944c66842c2ab7b3a40",
+     "bytes": 60220,
+     "sha256": "9ed3b3f4897b9d61015722f7af07e7e9f6e1c150bc4f22d754f51392bd310382",
      "w": 540,
      "h": 1170
     }
@@ -10266,15 +10266,15 @@
    "preview": {
     "day": {
      "path": "themes/light-left-on/preview/day.webp",
-     "bytes": 78712,
-     "sha256": "d588f22c12021ab970dfe3063631f2e15be78ac4c79965fb638c922582fcde7f",
+     "bytes": 78832,
+     "sha256": "5806a5e326b08ddc3572eea6874b4b00387deb40f562a1a7e81de4044761745e",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/light-left-on/preview/night.webp",
-     "bytes": 68272,
-     "sha256": "e2ec022e87c1e51511990b03ba54f826746d61fb2c29b6a82e73f43c7b53b22f",
+     "bytes": 68570,
+     "sha256": "dca36ed29111b165f50237f01be5fb7815f6ababd0617e91d77a4ae8dc1f94ae",
      "w": 540,
      "h": 1170
     }
@@ -10440,15 +10440,15 @@
    "preview": {
     "day": {
      "path": "themes/long-shadow/preview/day.webp",
-     "bytes": 67492,
-     "sha256": "13a0ab720ebce6f29a953b19037c17a99d0db6b12984b519d609acfab19c8263",
+     "bytes": 67594,
+     "sha256": "52543583852eab19a24ba301e8c039f6c809bb5994fbf9a4af1abd905efb64c4",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/long-shadow/preview/night.webp",
-     "bytes": 62782,
-     "sha256": "ad13bbb575248ce372025721243ec11c14a274feb3fb6661b801d75253af0675",
+     "bytes": 62944,
+     "sha256": "3334b13d06c43219b76d6f3d79535b22e2cbe56e66b95cab80486cb7ece9bb41",
      "w": 540,
      "h": 1170
     }
@@ -10614,15 +10614,15 @@
    "preview": {
     "day": {
      "path": "themes/long-way-round/preview/day.webp",
-     "bytes": 52652,
-     "sha256": "4266d2f12d293400f752f31c0c05f46b2b5db7c42ef95aec81904d29a325ddeb",
+     "bytes": 52702,
+     "sha256": "1a7ffcda326cd1e751d82d896bdff2c51511567eb1299c2949d2057fb5b3df26",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/long-way-round/preview/night.webp",
-     "bytes": 48778,
-     "sha256": "a0804396df5eeff346dca77e13485df78720e2b7ad000ac721c21c930b86b756",
+     "bytes": 48930,
+     "sha256": "914ea942dc61f55c6cebc9b81a9c8d1c6eedac91f382d0b6c5fe58b86179ff9a",
      "w": 540,
      "h": 1170
     }
@@ -10788,15 +10788,15 @@
    "preview": {
     "day": {
      "path": "themes/low-tide/preview/day.webp",
-     "bytes": 75480,
-     "sha256": "e013f582ef19f4aa9e9c96d7f281e0fe1382497bb7fc80981ee1bcb8fc60ebbf",
+     "bytes": 75606,
+     "sha256": "a24abcea7d0729d644960d9fa4909922a14f5c677166de4ba361cdbe2e2e4921",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/low-tide/preview/night.webp",
-     "bytes": 68480,
-     "sha256": "1a8ed6b9db3ca437be1da000eaf9309a069c6c6533fed0bb471fec76e8d6266c",
+     "bytes": 68548,
+     "sha256": "b8fb5c24f563873147bb8735c997e0b73556017b10a5d887a5ca63f855dc401d",
      "w": 540,
      "h": 1170
     }
@@ -10962,15 +10962,15 @@
    "preview": {
     "day": {
      "path": "themes/office-blue/preview/day.webp",
-     "bytes": 58680,
-     "sha256": "35d0bbadcacbd43eb35c820b1bf214773f470bf47ea14f1371fc92a8453d92b0",
+     "bytes": 58734,
+     "sha256": "718d2630dafc66377196170ef6cf92c9efed970445dde3affbb8d9144a129fb2",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/office-blue/preview/night.webp",
-     "bytes": 53520,
-     "sha256": "56417a536dd92c2ca5284d33f77516750550a50144c7b0bd292df89e0dadf047",
+     "bytes": 53404,
+     "sha256": "15b063f1fd8a00acab736346d2dbf2b454748ff3845f9b62d6d694ef9d17bd33",
      "w": 540,
      "h": 1170
     }
@@ -11080,14 +11080,14 @@
      "border": "day/border.webp",
      "slice": 120,
      "corner": 24,
-     "inset": 20
+     "inset": 23
     },
     "dock": {
      "tile": "day/tile.webp",
      "border": "day/dock.webp",
      "slice": 120,
      "corner": 96,
-     "inset": 20
+     "inset": 23
     }
    },
    "night": {
@@ -11108,14 +11108,14 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 24,
-     "inset": 20
+     "inset": 23
     },
     "dock": {
      "tile": "night/tile.webp",
      "border": "night/dock.webp",
      "slice": 120,
      "corner": 96,
-     "inset": 20
+     "inset": 23
     }
    }
   },
@@ -11136,15 +11136,15 @@
    "preview": {
     "day": {
      "path": "themes/old-spines/preview/day.webp",
-     "bytes": 85056,
-     "sha256": "7014c6929884931e369d308993a131483d5d1f0e5164bdeeab1acbfcfed88f3c",
+     "bytes": 84920,
+     "sha256": "03fc521b87065e56de160a419912f71596fe7d78596be54b25639eca11e3bfa3",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/old-spines/preview/night.webp",
-     "bytes": 72212,
-     "sha256": "babfa58421c2dd31af6821f5e5ec7fc864aec82933d2fadbf8cb73cd62fe050e",
+     "bytes": 72194,
+     "sha256": "3a782070f8c0bde9cf7de4ed50650f98d7d9e2df6a398a5d5009486b812c78f1",
      "w": 540,
      "h": 1170
     }
@@ -11310,15 +11310,15 @@
    "preview": {
     "day": {
      "path": "themes/one-gold-seam/preview/day.webp",
-     "bytes": 42380,
-     "sha256": "6b572570fe0c7af0c70bda876ca6201a3be3464b9a89387e3e36a8e08e7dbcdd",
+     "bytes": 42494,
+     "sha256": "942b074b3671696012c05201b8be9475c0f8fea302be74a603a44a6023cad8bb",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/one-gold-seam/preview/night.webp",
-     "bytes": 42384,
-     "sha256": "c966786ea27a5de5afb2b7934563a464681d120e052d0cd0da428c27fd818819",
+     "bytes": 42502,
+     "sha256": "522e84bf78f819d29e4f77b626ed021db150f753e090decf8a2a14f2d05cf061",
      "w": 540,
      "h": 1170
     }
@@ -11484,15 +11484,15 @@
    "preview": {
     "day": {
      "path": "themes/one-leg-up/preview/day.webp",
-     "bytes": 69576,
-     "sha256": "00057b4cf68920c46999cebdcb1f02b65a3e92b05b894a024fb35ef1a46be112",
+     "bytes": 69546,
+     "sha256": "074c346049256f411299c81ebeb2eb566a0b8bb013851f60c8787564839599f2",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/one-leg-up/preview/night.webp",
-     "bytes": 61654,
-     "sha256": "1fdf87f23e978683ee576f76d55dfd887bdf596f1ee98e955626cf87fa84f93d",
+     "bytes": 61470,
+     "sha256": "dc76bcaa92601208da6797368c7cee090e555eb5951b92a471f0336ce953301a",
      "w": 540,
      "h": 1170
     }
@@ -11658,15 +11658,15 @@
    "preview": {
     "day": {
      "path": "themes/one-more-flight/preview/day.webp",
-     "bytes": 59752,
-     "sha256": "ae2a228e2706e674eb02d1c19320bb1c44e9fc9c7807e1b19596662b03c8a693",
+     "bytes": 59758,
+     "sha256": "793d3a45bccae019c72614b3e12ec229fbfd0eae1b59b0d9797fdbee4ca352ce",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/one-more-flight/preview/night.webp",
-     "bytes": 57336,
-     "sha256": "73925fec62db29ded323e08a112b656e2f0be21be70b6f6b1e87f026487a1a03",
+     "bytes": 57318,
+     "sha256": "b7f1e0ff8dbd1ad8b5ae5d51939aee7943d3cfe498e5f75d10afd0ebca78c4d7",
      "w": 540,
      "h": 1170
     }
@@ -11832,15 +11832,15 @@
    "preview": {
     "day": {
      "path": "themes/one-quiet-lily/preview/day.webp",
-     "bytes": 59544,
-     "sha256": "2f82215ca73923887302bdcc05016a581a41d52b6caf7360c6a02b7ebc6a5c9a",
+     "bytes": 59432,
+     "sha256": "22e3f30965b17161ab9b5391322aee4eaa5d6910e9c3b49e2f3551fcce1b31a6",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/one-quiet-lily/preview/night.webp",
-     "bytes": 51678,
-     "sha256": "8b219750c4166ad0f65620883624dc99143ac8f28a33da454f06843ca640059d",
+     "bytes": 52200,
+     "sha256": "0e81f26d5b078ab00337e1f3167bebc29a93b5be44f726b9ef4a85cbab1ea04d",
      "w": 540,
      "h": 1170
     }
@@ -12006,15 +12006,15 @@
    "preview": {
     "day": {
      "path": "themes/paper-fleet/preview/day.webp",
-     "bytes": 69174,
-     "sha256": "8d166a9a49ed951987d8473b303e3da0ee06a46bcc4db6e7bf3dd2e89fb12669",
+     "bytes": 69164,
+     "sha256": "637ebbf18a363085133d2ba98d7ba291a590d8033bf53e4d9fb3b70e0b87dc38",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/paper-fleet/preview/night.webp",
-     "bytes": 60776,
-     "sha256": "971c30f315aa9400753992700028c0be6fdf3f7484090792d8824d08b027be42",
+     "bytes": 60650,
+     "sha256": "80edb3236a58a9b2489226e66473c6c83f7f612b6574d94fca9d6ae057f59b68",
      "w": 540,
      "h": 1170
     }
@@ -12180,15 +12180,15 @@
    "preview": {
     "day": {
      "path": "themes/past-bedtime/preview/day.webp",
-     "bytes": 86296,
-     "sha256": "b03fb693b0cd63f28a20ed988e585ae6dfc74484c8a7beb18b257459291be649",
+     "bytes": 86418,
+     "sha256": "23f0aa4edd084fe4ed1e4ff21c6d4bdf2b0e4b8bbd1913bf1b6c9837c58d605d",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/past-bedtime/preview/night.webp",
-     "bytes": 91680,
-     "sha256": "6af181bbcaef39822de18911d647cec6b6f8379e0fa2940a6071721bc6a792f4",
+     "bytes": 91858,
+     "sha256": "6d67cde1635d89c26ef9458d0ab9c43754a7ad806fb9eb89762d92d0a050c1ac",
      "w": 540,
      "h": 1170
     }
@@ -12196,8 +12196,8 @@
    "files": {
     "day/border.webp": {
      "path": "themes/past-bedtime/day/border.webp",
-     "bytes": 146,
-     "sha256": "2dc35c33425c33b5badc65b18ec1ffeec9986b70415a3d88287d749f582bb588",
+     "bytes": 148,
+     "sha256": "2f360863e039fb32a18126710ba1a79306fac85fdb9fb397e1a745cad6dea225",
      "w": 312,
      "h": 312
     },
@@ -12245,8 +12245,8 @@
     },
     "night/border.webp": {
      "path": "themes/past-bedtime/night/border.webp",
-     "bytes": 152,
-     "sha256": "2883fd9476ef33e4850b2759d73b176dc1fb6eaa29fbbea6dc28c062a79fa19e",
+     "bytes": 154,
+     "sha256": "f4577ef15f029bf5535b64fbf0d562546f83180ea0f242b4a51035ec14c24960",
      "w": 312,
      "h": 312
     },
@@ -12293,7 +12293,7 @@
      "h": 48
     }
    },
-   "bytes": 1548,
+   "bytes": 1552,
    "day": {
     "ink": "#000000",
     "panel": "#FFFFFF",
@@ -12312,14 +12312,14 @@
      "border": "day/border.webp",
      "slice": 120,
      "corner": 12,
-     "inset": 21
+     "inset": 24
     },
     "dock": {
      "tile": "day/dock-tile.webp",
      "border": "day/dock.webp",
      "slice": 120,
      "corner": 96,
-     "inset": 21
+     "inset": 24
     }
    },
    "night": {
@@ -12340,14 +12340,14 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 12,
-     "inset": 21
+     "inset": 24
     },
     "dock": {
      "tile": "night/dock-tile.webp",
      "border": "night/dock.webp",
      "slice": 120,
      "corner": 96,
-     "inset": 21
+     "inset": 24
     }
    }
   },
@@ -12368,15 +12368,15 @@
    "preview": {
     "day": {
      "path": "themes/pastel-street/preview/day.webp",
-     "bytes": 69652,
-     "sha256": "b43bd57831551f088eef44c2d1999a2ca98917662b77b4701ac7e6393d678a8d",
+     "bytes": 69840,
+     "sha256": "3d7feee2490fb2d49c1711856d906fd77cbb0c6184ae142fbca50bdbe5a734ac",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/pastel-street/preview/night.webp",
-     "bytes": 62782,
-     "sha256": "4225c7897a2f16181b519b901d6dbed2f728b2a72ed3f644ba21441d184ce2a7",
+     "bytes": 62666,
+     "sha256": "8dad2a6eea1ce9dacb09241c283e012866c9512c72f777a0b27f76565af10ea7",
      "w": 540,
      "h": 1170
     }
@@ -12543,14 +12543,14 @@
     "day": {
      "path": "themes/pearl-rising/preview/day.webp",
      "bytes": 44996,
-     "sha256": "6de6ac3d33f4f31fe43df213a714dfd984f8cd83d12b875526cbf06305e18e79",
+     "sha256": "8d8d7fee6fc1cf92b3a17e2c51b041817bb3ba794ad31e39ee419334bb0c4316",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/pearl-rising/preview/night.webp",
-     "bytes": 44494,
-     "sha256": "eb6d1b3675773faa60b0d04bb7e8d7bdbbca18931eb214956e1ea43e7f59f145",
+     "bytes": 44570,
+     "sha256": "8af11acffe25280e44970e1c7866a50b2cd169b91d0f452305e5c4e180836199",
      "w": 540,
      "h": 1170
     }
@@ -12716,15 +12716,15 @@
    "preview": {
     "day": {
      "path": "themes/pebble-fish/preview/day.webp",
-     "bytes": 99712,
-     "sha256": "b59403c93605b3a7ce541600d1bf7b1f3ce8ca2dad137d6c8f3e253e1f07d2e1",
+     "bytes": 99150,
+     "sha256": "dbd576ef5e8ecfa040c45e89640e292877d7124217328e581b6feae236f24fdc",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/pebble-fish/preview/night.webp",
-     "bytes": 93192,
-     "sha256": "a15743dabfc38440deedf6e7dcd4f44d51f101a789384c3c21128aa1d978778d",
+     "bytes": 93210,
+     "sha256": "55b643f55b3d222851a5ac48dab66cb5f5816c37adc43a2f30017bf8141c6ef6",
      "w": 540,
      "h": 1170
     }
@@ -12890,15 +12890,15 @@
    "preview": {
     "day": {
      "path": "themes/plant-press/preview/day.webp",
-     "bytes": 71184,
-     "sha256": "a053d2cfb17559fc00c3f4b5acc27baa74502e45c2443bffba9f2a9cde6add5c",
+     "bytes": 72012,
+     "sha256": "cf8ba81aafd935e7c916ce3ce3fb59939ca03c5a794f9b7187c24c62faefa058",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/plant-press/preview/night.webp",
-     "bytes": 62944,
-     "sha256": "c76bb253a50d1fdfba01e69b65d9906543cdc09a8acd07afb42897ce3757c8b3",
+     "bytes": 63028,
+     "sha256": "cf8ae9359eee7c80785b92ba012279ba1b9daa1d58aa3a52872d606affcfc651",
      "w": 540,
      "h": 1170
     }
@@ -13064,15 +13064,15 @@
    "preview": {
     "day": {
      "path": "themes/quiet-firs/preview/day.webp",
-     "bytes": 69930,
-     "sha256": "deaf9ac5ec44130058ced35af2618d5911a8ddfc807196159124a72fa6dd676e",
+     "bytes": 69812,
+     "sha256": "73f77c546adecc92b21905037a22076889cf37dd963ca0a84bace1d79ba33cba",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/quiet-firs/preview/night.webp",
-     "bytes": 68442,
-     "sha256": "6fb80546d352030a4b887b0ef9d4458a2e6446f8eafacb6ec02fb6662b83304b",
+     "bytes": 68396,
+     "sha256": "026f04992082afd882d34c6f1cb80d36fd20413aff2686a9f2378ed8531319d5",
      "w": 540,
      "h": 1170
     }
@@ -13238,15 +13238,15 @@
    "preview": {
     "day": {
      "path": "themes/red-rowboat/preview/day.webp",
-     "bytes": 95686,
-     "sha256": "9dccfc25c3c2dde47320f52b3a705ef4eacb315d62dcee3244e8e4c183eecfbd",
+     "bytes": 97134,
+     "sha256": "7ebf75df0acb94f6e4a258aa7c387c6be5f7ebd358dc57536537d2341ef82d56",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/red-rowboat/preview/night.webp",
-     "bytes": 81056,
-     "sha256": "eb489e286740634977844c0a15b27bbf4eee7d99cac7e1775bb5460c7bcbed99",
+     "bytes": 81224,
+     "sha256": "b660110836133d64b01d78139edacc1b9ee28e1bd8ce56e59b91465f89871dce",
      "w": 540,
      "h": 1170
     }
@@ -13412,15 +13412,15 @@
    "preview": {
     "day": {
      "path": "themes/reed-lake/preview/day.webp",
-     "bytes": 84414,
-     "sha256": "bf535847fcff709b3af558a0a814732b20ff13703d9d4e1dc513e638c9784077",
+     "bytes": 86390,
+     "sha256": "46ca548564fad945a508d081085afda1f1b3e8b2baebe18afc6b793d31c62bf8",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/reed-lake/preview/night.webp",
-     "bytes": 61270,
-     "sha256": "bbc6f0f2ece1e417119d66e6317d4676130c5e26b496705f88d49468cdb79cb6",
+     "bytes": 61376,
+     "sha256": "9127d2036911f4a8ac558917a2d4869266781bdb5e809566f0bf74ed949a9e6f",
      "w": 540,
      "h": 1170
     }
@@ -13586,15 +13586,15 @@
    "preview": {
     "day": {
      "path": "themes/ripple-pond/preview/day.webp",
-     "bytes": 117614,
-     "sha256": "aec9ba9d5d5a30c11f875de7e8b17a8c1b019c90dbad591a6daf4467df4128f9",
+     "bytes": 117496,
+     "sha256": "635d0dbd76f68c8ba65ad857e6aec0d9912cc41688abebc994230797bd98cbc2",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/ripple-pond/preview/night.webp",
-     "bytes": 92548,
-     "sha256": "b32d8b0a4221be683721578731343cf9b54513a8391fb28f822b4a378211e6f9",
+     "bytes": 93394,
+     "sha256": "97a383f3bd82d32bc549e8d2bcc0a8472286136eb7eefe9338230bd87b467f9c",
      "w": 540,
      "h": 1170
     }
@@ -13760,15 +13760,15 @@
    "preview": {
     "day": {
      "path": "themes/rooftop-leap/preview/day.webp",
-     "bytes": 93262,
-     "sha256": "aa4fc2f66fd21d376d696876ffdd601362b378fc6557ccc3039b98e67ee994d3",
+     "bytes": 93250,
+     "sha256": "e89059a25d7be0a5766d10401629023adfbce05c7f8f43e92c43d9b98649bd78",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/rooftop-leap/preview/night.webp",
-     "bytes": 80896,
-     "sha256": "8e3790332bd3e07aca12f3f0e28927d8b7c1d47168eee30c56e9c9f6c81cda5e",
+     "bytes": 80816,
+     "sha256": "ecfa26555c9020d2e2d4c113852b754d8cfdbf003fa6c04f4409b19912757211",
      "w": 540,
      "h": 1170
     }
@@ -13934,15 +13934,15 @@
    "preview": {
     "day": {
      "path": "themes/satin-dusk/preview/day.webp",
-     "bytes": 45406,
-     "sha256": "ef785a352e11a01ffcf6484552303851710fa5faf5f3acbe5a388f067eb33c91",
+     "bytes": 45642,
+     "sha256": "d5f1c9b98a43914a7212be592b8e59612d950b3063b4e3af963c02b0e8c4cf0c",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/satin-dusk/preview/night.webp",
-     "bytes": 41952,
-     "sha256": "d9652bdbadb1135b872a2dc69fbfb037cf91c92b2b427a5a1c0b6ce0e29d031e",
+     "bytes": 42074,
+     "sha256": "ee38cf841535aad2540c5f7ad6632605686c4e49e63f2805b6b073e97bb5c980",
      "w": 540,
      "h": 1170
     }
@@ -14108,15 +14108,15 @@
    "preview": {
     "day": {
      "path": "themes/shingle-bay/preview/day.webp",
-     "bytes": 113994,
-     "sha256": "a23b63ac3c30dfbe2e95d04e41f7d910b6b5b34023dc1934d1ebbdfbc3f4a61a",
+     "bytes": 113846,
+     "sha256": "f37538d23ed782da7dde296ba11782fe942fcb51d0303be4b79e67ac74eda088",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/shingle-bay/preview/night.webp",
-     "bytes": 81086,
-     "sha256": "022a400e430a1a4aa2b520a6c3fa6781c05a2aa00376c45ecd7286fca98acabd",
+     "bytes": 81278,
+     "sha256": "3bacdb31f05c4a3c6c132bcdfec26de4e810c6078d3f3cee8f99a792fe6e803e",
      "w": 540,
      "h": 1170
     }
@@ -14282,15 +14282,15 @@
    "preview": {
     "day": {
      "path": "themes/sixteen-colors/preview/day.webp",
-     "bytes": 58220,
-     "sha256": "9b01e522c9fd9c03d52d39fdc8665b9845bf2eb48f0f0376af1b6af719801d61",
+     "bytes": 58336,
+     "sha256": "5f148e2f84b40f1b9dd6a34ae1bc9e1d874ee976275f780431c1a75c2e70a19c",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/sixteen-colors/preview/night.webp",
-     "bytes": 44232,
-     "sha256": "1e84087bbd1b578daa706c6da5cb22ff5e41d669436a3b8d147dffaf4fafe5b9",
+     "bytes": 44888,
+     "sha256": "09bfa39ca9f1925e91516a40ca0fd9e5fbfac867ef33db31608ebbf02ed8f817",
      "w": 540,
      "h": 1170
     }
@@ -14456,15 +14456,15 @@
    "preview": {
     "day": {
      "path": "themes/slow-parade/preview/day.webp",
-     "bytes": 78814,
-     "sha256": "fabf9a3249d675b24083556a2393f3c82fcc81f2d1e331f266b338b1c1b37369",
+     "bytes": 78718,
+     "sha256": "831e9bacd17ebd46b55cef80c02b440299d16a7928486061f9b6757ded98cc10",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/slow-parade/preview/night.webp",
-     "bytes": 69276,
-     "sha256": "9356bb0af98918986868a48c0cc0a5e38b67f007ba102baa5d884adb4e22e74d",
+     "bytes": 69346,
+     "sha256": "84949cf34be27b69a87ce247116cdc4a5dc4319ebf4640f011a6841c5f680a4b",
      "w": 540,
      "h": 1170
     }
@@ -14630,15 +14630,15 @@
    "preview": {
     "day": {
      "path": "themes/somebody-has-to/preview/day.webp",
-     "bytes": 57812,
-     "sha256": "8e07c5390c0e1bc880a3d4678c8ccd19c6068c2c1b622d3fe847aacda9207914",
+     "bytes": 58092,
+     "sha256": "c277ff7b8b3f1fa8b823e8108dc790cabcf7b6b8ab958e654f91c94f6bc177bb",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/somebody-has-to/preview/night.webp",
-     "bytes": 50560,
-     "sha256": "c0240ed3448e78d5dba75ada1321cbfd4b094934bf52ae24f2218c92ff30d41d",
+     "bytes": 50650,
+     "sha256": "d204de2181051452104acf2b2eaf5fac08545c7f637f7c992253a6aab0545d61",
      "w": 540,
      "h": 1170
     }
@@ -14804,15 +14804,15 @@
    "preview": {
     "day": {
      "path": "themes/spilled-sweets/preview/day.webp",
-     "bytes": 78266,
-     "sha256": "f68e653a2df3f9b605e0bfb7e0cd377183ca9599cb6d30a20884df04ff0403f5",
+     "bytes": 78378,
+     "sha256": "0fa958c8e81bc481a73d4c3635a2eef7acc6e4cac84dc71a239f730990299d54",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/spilled-sweets/preview/night.webp",
-     "bytes": 70842,
-     "sha256": "32c3b30d9ddefb30696ca3047549f775543621b6484d8a97fc1f657071112fc0",
+     "bytes": 70858,
+     "sha256": "257b9c87d8f4a11e646dc266de0965d3fe1166dd2f105949a924a9a6dd4d452a",
      "w": 540,
      "h": 1170
     }
@@ -14978,15 +14978,15 @@
    "preview": {
     "day": {
      "path": "themes/stay-a-little-longer/preview/day.webp",
-     "bytes": 49706,
-     "sha256": "eee92c498756242f620d3d2c4f4070c356685ceb25f0df875deb6c978e1a395e",
+     "bytes": 49648,
+     "sha256": "bc87a6c869d8bb81f2595cd159dec32f5b2b1723817ec5691202f41f1376fec1",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/stay-a-little-longer/preview/night.webp",
-     "bytes": 47534,
-     "sha256": "afed27bd84d36b73dcc24df2e33e85a90bad45e287cee0aaab16747ca6791e08",
+     "bytes": 47480,
+     "sha256": "efd200ec11b5d7b18416f0e7e9ae6c5e9b88280fe4bb6f44f087fbc9e9b346d6",
      "w": 540,
      "h": 1170
     }
@@ -15152,15 +15152,15 @@
    "preview": {
     "day": {
      "path": "themes/the-garden-kiln/preview/day.webp",
-     "bytes": 66086,
-     "sha256": "7237e84bc5fde823c1b7d67d87c7eb6934fc8752fc1d391d5705292dffda2d16",
+     "bytes": 65942,
+     "sha256": "caa235e32e97ffdb3fe72a1b863b071b873b549431acaa105e2fc38bb5f4042e",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/the-garden-kiln/preview/night.webp",
-     "bytes": 56082,
-     "sha256": "09e9e9d4c7b3b8cd58fb970f1638e4a0cac6905a4477acaf071c38a13d4ffc12",
+     "bytes": 56090,
+     "sha256": "bea1347d5ed1af9de4a6b8b3872b8829c4af14612c06486478e9047213a005e4",
      "w": 540,
      "h": 1170
     }
@@ -15326,15 +15326,15 @@
    "preview": {
     "day": {
      "path": "themes/the-way-over/preview/day.webp",
-     "bytes": 60340,
-     "sha256": "5546e56d113e4a07ccedae0e5f7c8b96918db8369054d5e826f41bc18680dc24",
+     "bytes": 60446,
+     "sha256": "6e7c2894ff724145000254e48c917c768ac8512a9078851d1977da6e4e77930e",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/the-way-over/preview/night.webp",
-     "bytes": 54084,
-     "sha256": "170210d5c71f408c1f2eec55b5629649d1b9d81de4522c3fa8022db7d4f89d76",
+     "bytes": 54256,
+     "sha256": "f6ce391e015546b61e54a3d35bdb6868f6957afaee0826c3d6929fe83e774d97",
      "w": 540,
      "h": 1170
     }
@@ -15500,15 +15500,15 @@
    "preview": {
     "day": {
      "path": "themes/tin-fairground/preview/day.webp",
-     "bytes": 76448,
-     "sha256": "422f5006958aba6aae923b8ee59aee6a3453d04f2efbf43f3660cf108fc3c56b",
+     "bytes": 76402,
+     "sha256": "6f0bc0e9352d1776847f8505a16cdf1854302c05e4ce314d515f1896ccec712f",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/tin-fairground/preview/night.webp",
-     "bytes": 66456,
-     "sha256": "040018e66e93f98e48e8ffd22649d5930b3d89a8c22cb321569d7ee320090ba7",
+     "bytes": 66664,
+     "sha256": "8bfc41c64f46e770a86c4f60b9d0427fbb32ac2561d291cfe2957cadfe0fb60b",
      "w": 540,
      "h": 1170
     }
@@ -15674,15 +15674,15 @@
    "preview": {
     "day": {
      "path": "themes/uncharted-island/preview/day.webp",
-     "bytes": 84920,
-     "sha256": "e96eb275101262340c8da11d4b2ab29df5ee589f1bb313b3cbfaf5f9d2280c8d",
+     "bytes": 85006,
+     "sha256": "de9873afe11d54fa31546aa1b683aefa118a47a10c14c797f0ecd320548883fa",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/uncharted-island/preview/night.webp",
-     "bytes": 77720,
-     "sha256": "46e4d9a4acef2cd95e360c136734eb10ece199ef81848be80fbb0e8b2cfb3240",
+     "bytes": 77094,
+     "sha256": "e7b4d5c54b68964e13882dff2c1908e144398db7f9c245f800533011c39f388c",
      "w": 540,
      "h": 1170
     }
@@ -15848,15 +15848,15 @@
    "preview": {
     "day": {
      "path": "themes/warm-inside/preview/day.webp",
-     "bytes": 56356,
-     "sha256": "bdbf53828e3069ea47ee0d83b211ae0ce404327ae9c4f68a7b14877720fb1d66",
+     "bytes": 56302,
+     "sha256": "20273c83d4b00b359ca4576221735cf52e7e25c25ef63a3e228937967972c794",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/warm-inside/preview/night.webp",
-     "bytes": 53328,
-     "sha256": "150ea14a87a6240eb222c131324dc90456a7850d7da40fd1e5da649620930b66",
+     "bytes": 53170,
+     "sha256": "cd96b9246e73547de183757bf0cc273e542e9b5e03406e4d9e577202c56567c1",
      "w": 540,
      "h": 1170
     }
@@ -16022,15 +16022,15 @@
    "preview": {
     "day": {
      "path": "themes/whale-town/preview/day.webp",
-     "bytes": 90990,
-     "sha256": "e7a35d5a3e14b726dc41622567e0a52da6a46cb6341964b446266c2ca045938b",
+     "bytes": 90852,
+     "sha256": "a429d52d5a01397b6352f09ff80f7f2a869cdb659d23309da8038a6c87f07fd1",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/whale-town/preview/night.webp",
-     "bytes": 85604,
-     "sha256": "14f4496932f92c1906a360e4fb632ffbe3f9569b1008df32e07e71e7e6eabe32",
+     "bytes": 85512,
+     "sha256": "f9dfa653b522657c941ae79922ecd1e66418119c5840557c60190d7af414efbe",
      "w": 540,
      "h": 1170
     }
@@ -16196,15 +16196,15 @@
    "preview": {
     "day": {
      "path": "themes/what-the-stone-kept/preview/day.webp",
-     "bytes": 60916,
-     "sha256": "1ffe67d7a450dee435561d9ae1791b6ada0852130a9cf3c59e85a23d57906ed6",
+     "bytes": 61142,
+     "sha256": "f03d387cab63c58e1997750bfc5ea1b8f0d6d15fcf6dacd9e3b07b2517cb7bdc",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/what-the-stone-kept/preview/night.webp",
-     "bytes": 50876,
-     "sha256": "ac86dbe4151faf5be41e992000b43c618896abb72ce40df758c55f1167f83aa3",
+     "bytes": 50752,
+     "sha256": "2cff0dc3c49317fd772404065b55b012a89cd91f509d37b66785f8366905eb3b",
      "w": 540,
      "h": 1170
     }
@@ -16370,15 +16370,15 @@
    "preview": {
     "day": {
      "path": "themes/wire-wings/preview/day.webp",
-     "bytes": 82934,
-     "sha256": "d71b8909ef7aa81688474fda9308ad09750552d74c1122997f528047fe21dbe5",
+     "bytes": 82866,
+     "sha256": "8c7edbe5e487b90f6538e2df5b2ca7d138029f2b305a6c7448fd809662fe45b8",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/wire-wings/preview/night.webp",
-     "bytes": 71998,
-     "sha256": "f3db949f1660c0773e445f9e61e0e7548dee22827e27dbaa15f54b3de9173f2c",
+     "bytes": 72108,
+     "sha256": "f9b62223b723e1715e223b4d0b879637495d1a3f48b8c4ca8cda9351150cc4cf",
      "w": 540,
      "h": 1170
     }
@@ -16544,15 +16544,15 @@
    "preview": {
     "day": {
      "path": "themes/ridge/preview/day.webp",
-     "bytes": 67052,
-     "sha256": "01dfda8d33158da6719359bd49b1d4b0b8be228a8228002d3d739ff2cee34400",
+     "bytes": 67222,
+     "sha256": "d671a5745a05b92d4456014a2eb9e1dc501c96a1c2500fa24a89b3eba4e886d8",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/ridge/preview/night.webp",
-     "bytes": 67336,
-     "sha256": "d3ab995e57a703d128d5b387317759a9b87c3c96f8a997f231fb6c278b856b44",
+     "bytes": 67398,
+     "sha256": "3b48882faa36c119be4d5c7c6bd582649cdf78973fd97482bdb85360c1afccb4",
      "w": 540,
      "h": 1170
     }
@@ -16718,15 +16718,15 @@
    "preview": {
     "day": {
      "path": "themes/wave/preview/day.webp",
-     "bytes": 53924,
-     "sha256": "e19dad24610d806af1f9a3441bbca552dc323c896fb5df9f192ad188f2885731",
+     "bytes": 54018,
+     "sha256": "879ef6814cf35b7993bc13d3fbabf90e6785d8382d39515cc144fdf8f4f3ec57",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/wave/preview/night.webp",
-     "bytes": 50090,
-     "sha256": "8ff2518d3f7a938ffab86af2b55245703d29d91484dd85c0a95a91939f056af2",
+     "bytes": 50326,
+     "sha256": "7f1baef11f211b40e69e409890d56858ff67a6b1c3bc16596a50bd06af1e233c",
      "w": 540,
      "h": 1170
     }
@@ -16892,15 +16892,15 @@
    "preview": {
     "day": {
      "path": "themes/orbit/preview/day.webp",
-     "bytes": 52872,
-     "sha256": "c6c52964e8729284bca5c540f32e8a89c9aa5d858a70c9a98618b34814cae546",
+     "bytes": 52854,
+     "sha256": "a5594beba2eb0f0375a4b0a11e6379726c844b2e06f8a79f0c268ed61a7b1fdc",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/orbit/preview/night.webp",
-     "bytes": 52438,
-     "sha256": "7b25ffa214df9a497baf130555d560fba91b2ec2f2310ba1b95ae905284aad29",
+     "bytes": 52682,
+     "sha256": "249f0a9dc287d49a2124422ce690649be4d995f9841f268edd0e8f53cfd2bd1f",
      "w": 540,
      "h": 1170
     }
@@ -17066,15 +17066,15 @@
    "preview": {
     "day": {
      "path": "themes/dunes/preview/day.webp",
-     "bytes": 59566,
-     "sha256": "48ab483a185456fe87a9cf867c0cc78963e2a8d7e8d55254701f84f8716e11d2",
+     "bytes": 59574,
+     "sha256": "2157593e3edb64d3994d5230ee4c31aa0851b28f2e25459777b362235d4d62bc",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/dunes/preview/night.webp",
-     "bytes": 55796,
-     "sha256": "a9923700b8bd0ec61433fa50a8b8e02611a351fbda9a2cc6c3eca4dc8f74c61e",
+     "bytes": 56104,
+     "sha256": "86b1e7623c7ec1d8b4a36785cee97937a85317e483e75076b81db719397ebca2",
      "w": 540,
      "h": 1170
     }
@@ -17240,15 +17240,15 @@
    "preview": {
     "day": {
      "path": "themes/islands/preview/day.webp",
-     "bytes": 81464,
-     "sha256": "ac144f9daac76266e4973cd32b4c9b5af15ba88cc59747fc4cba2ad9470365e6",
+     "bytes": 81542,
+     "sha256": "ac15c835169f8ac913d758c36a3e1c0ae004d5219aa759e5cc383ab02607d1ee",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/islands/preview/night.webp",
-     "bytes": 71460,
-     "sha256": "f6035d356f95a3ed1ea9f70291401bfc63eb67cca7bb6f2df057ec5852681415",
+     "bytes": 71624,
+     "sha256": "e8585d02f323b44c24a5f539a2619e0ad86a473e8bde2143c9d084280a7fffef",
      "w": 540,
      "h": 1170
     }
@@ -17358,14 +17358,14 @@
      "border": "day/border.webp",
      "slice": 120,
      "corner": 84,
-     "inset": 20
+     "inset": 22
     },
     "dock": {
      "tile": "day/tile.webp",
      "border": "day/dock.webp",
      "slice": 120,
      "corner": 96,
-     "inset": 20
+     "inset": 22
     }
    },
    "night": {
@@ -17386,14 +17386,14 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 84,
-     "inset": 20
+     "inset": 22
     },
     "dock": {
      "tile": "night/tile.webp",
      "border": "night/dock.webp",
      "slice": 120,
      "corner": 96,
-     "inset": 20
+     "inset": 22
     }
    }
   },
@@ -17414,15 +17414,15 @@
    "preview": {
     "day": {
      "path": "themes/canyon/preview/day.webp",
-     "bytes": 70680,
-     "sha256": "45fd74c5abdc7932d39bd74caaf27cb5a701fd619fd5e5b708ce457a25d754ab",
+     "bytes": 70674,
+     "sha256": "ca6273f12e58e36ff8a6682d26be34dcdaf9c5e735bb20dddc73ab64b56d81bf",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/canyon/preview/night.webp",
-     "bytes": 61816,
-     "sha256": "82314300fa918bbbade631c37cd672721d7d7b0f4b5269a16419eb82aaeeda2d",
+     "bytes": 61856,
+     "sha256": "8419e08a635937444a151e815639f6220a0f5660c53aca9f8576eb79b0bf62c4",
      "w": 540,
      "h": 1170
     }
@@ -17532,14 +17532,14 @@
      "border": "day/border.webp",
      "slice": 120,
      "corner": 42,
-     "inset": 21
+     "inset": 23
     },
     "dock": {
      "tile": "day/tile.webp",
      "border": "day/dock.webp",
      "slice": 120,
      "corner": 96,
-     "inset": 21
+     "inset": 23
     }
    },
    "night": {
@@ -17560,14 +17560,14 @@
      "border": "night/border.webp",
      "slice": 120,
      "corner": 42,
-     "inset": 21
+     "inset": 23
     },
     "dock": {
      "tile": "night/tile.webp",
      "border": "night/dock.webp",
      "slice": 120,
      "corner": 96,
-     "inset": 21
+     "inset": 23
     }
    }
   },
@@ -17588,15 +17588,15 @@
    "preview": {
     "day": {
      "path": "themes/moon-over-dunes/preview/day.webp",
-     "bytes": 49790,
-     "sha256": "2630a6b05ca5df4face69503d1b49bb5bb1d33a6be9d59cc79a96389fd87e0c3",
+     "bytes": 49780,
+     "sha256": "5a372e3d21cc2ef38aff99070f4ae64390aba0213b019a03ac828cc6168efc0b",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/moon-over-dunes/preview/night.webp",
-     "bytes": 46158,
-     "sha256": "280e6fd6f45e1f75f135d1d86fb1915662a56c86b620ca475901d092729097e4",
+     "bytes": 46126,
+     "sha256": "840501c7e093b0079f2492b4212634af57a94c586f97a80f0ebbd382e2fcdf62",
      "w": 540,
      "h": 1170
     }
@@ -17762,15 +17762,15 @@
    "preview": {
     "day": {
      "path": "themes/glass-street/preview/day.webp",
-     "bytes": 59484,
-     "sha256": "64b0b6f3d12033ae47fcaca10c11558a3d92b9212fbf52f6972344c395c6cd18",
+     "bytes": 59190,
+     "sha256": "4244090db077b013e5220888033a6ca156458f848a2d2d10ae0a65dc0894ab2f",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/glass-street/preview/night.webp",
-     "bytes": 63488,
-     "sha256": "f5008e86545fb0d9ae4e34d7ec7caf2f0f794201f0e74e9fdff9bf4c3d0b74dd",
+     "bytes": 63310,
+     "sha256": "325a115280d9c4d857d4ce930aebc506ce4d0ec0805897a1b312638800ab0d31",
      "w": 540,
      "h": 1170
     }

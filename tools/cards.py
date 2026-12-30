@@ -744,8 +744,8 @@ def window(s, night, dock):
     k = np.floor(s.e / 2); lit = s.x + s.y < 104; hi, face, low = ("#FFFFFF", "#C0C0C0", "#808080") if not night else ("#9A9AA6", "#4A4A54", "#26262E"); X, Y = np.floor(s.x / 2), np.floor(s.y / 2)
     if dock: s.lay(face, k >= 0)
     else:
-        list_ = (X >= 5) & (X <= 46) & (Y >= 10) & (Y <= 46); s.lay(face, (k >= 0) & ~list_); s.lay("#000080" if not night else "#1C1C9C", (X >= 3) & (X <= 48) & (Y >= 3) & (Y <= 7))
-        s.lay(low, (X >= 3) & (X <= 48) & (Y >= 8) & (Y <= 48) & ~((X >= 4) & (Y >= 9))); s.lay("#000000", (X >= 4) & (X <= 47) & (Y >= 9) & (Y <= 47) & ~list_ & ((X == 4) | (Y == 9))); s.lay(hi, ((X == 48) & (Y >= 8) & (Y <= 48)) | ((Y == 48) & (X >= 3) & (X <= 48)))
+        list_ = (X >= 5) & (X <= 46) & (Y >= 7) & (Y <= 46); s.lay(face, (k >= 0) & ~list_); s.lay("#000080" if not night else "#1C1C9C", (X >= 2) & (X <= 49) & (Y >= 2) & (Y <= 4))
+        s.lay(low, (X >= 3) & (X <= 48) & (Y >= 5) & (Y <= 48) & ~((X >= 4) & (Y >= 6))); s.lay("#000000", (X >= 4) & (X <= 47) & (Y >= 6) & (Y <= 47) & ~list_ & ((X == 4) | (Y == 6))); s.lay(hi, ((X == 48) & (Y >= 5) & (Y <= 48)) | ((Y == 48) & (X >= 3) & (X <= 48)))
     s.lay(hi, (k == 0) & lit); s.lay("#000000", (k == 0) & ~lit); s.lay(low, (k == 1) & ~lit)
 
 
@@ -779,8 +779,8 @@ OF = {
     "glass-street": ("frosted-glass", pane, 0, 30, 18, "Inter", "Smooth", "Glass Street", "Everybody can look in, and nobody minds.", ("#0F3A4A", "#E8F7F9", "#0B6A7D"), ("#E9FBFF", "#12303F", "#7CEBFF")),
     "glass-block": ("lit-tiles", bricks, 0, 18, 22, "Inter", "Soft", "Glass Block", "The evening sun, in many small windows.", ("#2C2440", "#FFF4F0", "#B4412C"), ("#FFEFEA", "#26203C", "#FF9A7E"), "room"),
     "mint-terrazzo": ("fruit-stand", chips, 0, 24, 22, "Nunito", "Smooth", "Mint Terrazzo", "One orange juice, please, with everything.", ("#17392E", "#F3FAF4", "#B2481F"), ("#E6F7EE", "#17302A", "#FFAB82"), "room"),
-    "canyon": ("two-inks", strata, 0, 14, 21, "Lora", "Square", "Canyon", "The river took its time. So can you.", ("#3E1A12", "#FFF2E2", "#1F4FA8"), ("#FBE9E2", "#2C1A34", "#FFA07C")),
-    "islands": ("filled-outline", tide, 0, 28, 20, "Nunito", "Smooth", "Islands", "No ferry before Monday. What a pity.", ("#0E3A48", "#EFFBFA", "#0B6E86"), ("#E4F8FA", "#10293E", "#7FDCE8")),
+    "canyon": ("two-inks", strata, 0, 14, 23, "Lora", "Square", "Canyon", "The river took its time. So can you.", ("#3E1A12", "#FFF2E2", "#1F4FA8"), ("#FBE9E2", "#2C1A34", "#FFA07C")),
+    "islands": ("filled-outline", tide, 0, 28, 22, "Nunito", "Smooth", "Islands", "No ferry before Monday. What a pity.", ("#0E3A48", "#EFFBFA", "#0B6E86"), ("#E4F8FA", "#10293E", "#7FDCE8")),
     "dunes": ("linocut", ripples, 0, 20, 21, "Lora", "Pebble", "Dunes", "The wind draws it new every night.", ("#48260F", "#FFF5E2", "#A8361C"), ("#F6E9D4", "#23234A", "#FFB48A")),
     "one-sun": ("night-tiles", lacquer, 0, 22, 21, "Space Grotesk", "Smooth", "One Sun", "One yellow thing, and nothing else.", ("#F6F1E4", "#24221F", "#F5C63C"), ("#F6F1E4", "#151412", "#F5C63C"), "room"),
     "golden-fan": ("big-and-clear", deco, 0, 8, 21, "Lora", "Hexagon", "Golden Fan", "Doors open at eight. Wear something green.", ("#123528", "#F8F3E2", "#7E5510"), ("#F8EBC8", "#131A20", "#F0C560"), "room"),
@@ -822,7 +822,7 @@ OF = {
     "into-the-wind": ("hammered-copper", riveted, 0, 24, 24, "Lora", "Soft", "Into the Wind", "Beaten copper, green with weather, above the evening clouds.", ("#2A1A18", "#FAEFE2", "#A5421B"), ("#F6ECDD", "#17223F", "#F0A070")),
     "clear-desk": ("paper-and-steel", clear, 0, 20, 20, "Inter", "Soft", "Clear Desk", "Everything is put away, and the sun is still out.", ("#1E2A36", "#E9ECEE", "#941C12"), ("#EEF2F7", "#1B2129", "#FFB86B")),
     "long-way-round": ("blown-glass", glassrod, 0, 24, 24, "Lora", "Soft", "Long Way Round", "Clear glass, deep color and the last light on wet sand.", ("#1C2A2C", "#F6F1E8", "#0E6F62"), ("#EAF3F0", "#10243A", "#7FD9C2")),
-    "past-bedtime": ("dial-up-tunes", window, 6, 4, 21, "Inter", "Square", "Past Bedtime", "The house is asleep, and one song is still on its way.", ("#000000", "#FFFFFF", "#000080"), ("#F4F4F0", "#14141C", "#FFD800")),
+    "past-bedtime": ("dial-up-tunes", window, 6, 4, 24, "Inter", "Square", "Past Bedtime", "The house is asleep, and one song is still on its way.", ("#000000", "#FFFFFF", "#000080"), ("#F4F4F0", "#14141C", "#FFD800")),
     "warm-inside": ("puffer", quilted, 0, 24, 24, "Nunito", "Soft", "Warm Inside", "Plump quilted nylon, and a lit tent in the snow.", ("#1D2740", "#F8F0E3", "#C2470C"), ("#F6ECDD", "#16213F", "#FFA25C")),
     "light-left-on": ("palette-knife", impasto, 0, 24, 24, "Lora", "Soft", "Light Left On", "Thick paint, long furrows and one window that waits for you.", ("#2A1D22", "#FBF1DD", "#B23A1C"), ("#F6ECDD", "#1A1D42", "#F5B84A")),
     "boots-by-the-door": ("forest-finds", birchen, 0, 24, 24, "Nunito", "Soft", "Boots by the Door", "Full pockets, muddy boots, a good day.", ("#26301A", "#F5EEDC", "#A82C1E"), ("#F0EAD8", "#142420", "#F0B94A")),
@@ -842,7 +842,7 @@ OF = {
     "the-way-over": ("clay-and-paper", snips, 0, 24, 24, "Lora", "Pebble", "The Way Over", "A few sheets of warm paper, one brush, no hurry.", ("#33251D", "#F6EBD3", "#A6401F"), ("#F3E8D2", "#2A2023", "#E9A05F")),
     "hive-hour": ("woven-willow", plait, 0, 24, 24, "Nunito", "Circle", "Hive Hour", "An orchard, a basket of apples, and the bees on their way home.", ("#33221A", "#FBF1D9", "#1F569E"), ("#F6ECD4", "#17251F", "#EDB24A")),
     "drawbridge-down": ("cardboard", board, 0, 24, 24, "Nunito", "Soft", "Drawbridge Down", "The best toy of the year came in the box around it.", ("#2E2018", "#FBF0DA", "#B52A1E"), ("#F8EDD6", "#1A2138", "#F2C04A")),
-    "office-blue": ("office-blue", stepped, 6, 8, 20, "Inter", "Soft", "Office Blue", "The meeting is over. The sea is still there.", ("#16294F", "#F1F5FA", "#1F4F9C"), ("#EAF1FC", "#13224A", "#FFD98A")),
+    "office-blue": ("office-blue", stepped, 6, 8, 23, "Inter", "Soft", "Office Blue", "The meeting is over. The sea is still there.", ("#16294F", "#F1F5FA", "#1F4F9C"), ("#EAF1FC", "#13224A", "#FFD98A")),
 }
 
 TILE = {"past-bedtime": (("#FFFFFF", "#C0C0C0"), ("#14141C", "#4A4A54"))}          # card, and dock with plates, by day and at night, where the two differ

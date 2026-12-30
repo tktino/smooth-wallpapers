@@ -7,7 +7,7 @@
   python3 tools/preview.py --clock               takes the digits and the date once more out of previews from the real home (tools/clock/)
 
 A preview from the real home is always better and may replace one of these at any time. The digits are the launcher's own, taken out of such pictures."""
-import json, os, pathlib, sys, tempfile
+import json, math, os, pathlib, sys, tempfile
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
@@ -76,8 +76,41 @@ def feet(o, part):
     hide = np.asarray(front.getchannel("A").resize((540, 1170), Image.LANCZOS), float)[b - 6:b] > 127; return [float(hide[:, i:j][ink[:, i:j]].mean()) if ink[:, i:j].any() else 0.0 for i, j in ((0, 160), (160, 262), (290, 400), (400, 540))]
 
 
-def words(q, x, y, s, color, name, size, weight, anchor="lm"):
-    q.text((x, y), s, color, font(name, size * U, weight), anchor)
+def air(r, side=16):
+    """How far in the words of a card begin, in dp: as far from the round corner as from the sides. The launcher takes this or the theme's own inset, whichever is larger."""
+    e = r * 1.335; a = [math.pi / 2 * i / 48 for i in range(49)]; curve = [(e * (1 - math.sin(t) ** (2 / 2.8)), e * (1 - max(math.cos(t), 0) ** (2 / 2.8))) for t in a]; d = side
+    while any(math.hypot(x - d, y - d) < side for x, y in curve) and d < 3 * side: d += .05
+    return d
+
+
+SCALE = .925 * U                                                      # home draws a square widget a little smaller than its own units, Tiles.kt
+
+
+class Card:
+    """The words of a square widget in the launcher's own units, as Tiles.kt has them. y is the top of the capitals, 16 is where words begin."""
+    def __init__(s, card, inset, p, name):
+        s.card, s.name, s.q = card, name, ImageDraw.Draw(card); s.pad = inset - 16; s.w = card.width / SCALE - 2 * s.pad; s.soft = tuple(round(.85 * a + .15 * b) for a, b in zip(hexes(p["ink"])[:3], hexes(p["panel"])[:3])) + (255,)
+    def px(s, v): return (v + s.pad) * SCALE
+    def wide(s, t, size, weight): return s.q.textlength(t, font(s.name, size * SCALE, weight)) / SCALE
+    def line(s, t, x, y, size, weight, color): s.q.text((s.px(x), s.px(y + size * .73)), t, color, font(s.name, size * SCALE, weight), "ls")
+    def big(s, t, y, size, color):
+        """Big figures carry empty space on their left, it is taken away. Returns where they end."""
+        x = 16 - font(s.name, size * SCALE, 500).getbbox(t, anchor="ls")[0] / SCALE; s.line(t, x, y, size, 500, color); return x + s.wide(t, size, 500)
+    def two(s, x, a, b, ink): foot = s.w - 16 - 15 * .73; s.line(a, x, foot - 20, 15, 700, ink); s.line(b, x, foot, 15, 500, s.soft)
+
+
+def date(card, inset, p, name, part):
+    s = Card(card, inset, p, name); s.line("Sunday", 16, 17, 15, 700, p["accent"]); s.big("27", 38, 48, p["ink"])
+    s.q.rounded_rectangle((s.px(16), s.px(s.w - 49), s.px(20), s.px(s.w - 16)), 2 * SCALE, p["accent"]); s.two(28, *(("Lunch, Mina", "13:00") if part == "day" else ("Breakfast", "Tomorrow")), p["ink"])
+
+
+def battery(card, inset, p, name, part, level=82):
+    """The number has the room that the ring and the percent sign leave, less 14, and becomes smaller until it fits."""
+    s = Card(card, inset, p, name); t = str(level); room = s.w - 88 - s.wide("%", 17, 600); size = 48 * min(1, room / s.wide(t, 48, 500)); end = s.big(t, 19, size, p["ink"]); s.line("%", end + 2, 19, 17, 600, p["ink"])
+    z = 4; im = Image.new("RGBA", (card.width * z, card.height * z)); f = ImageDraw.Draw(im); a, b, y0, y1 = (s.px(v) * z for v in (s.w - 56, s.w - 16, 16, 56)); r = 3.5 * SCALE * z; n = round(7 * SCALE * z)
+    f.ellipse((a, y0, b, y1), outline=hexes(p["ink"], 61), width=n); arc = Image.new("RGBA", im.size); g = ImageDraw.Draw(arc); g.arc((a, y0, b, y1), -90, -90 + 3.6 * level, p["accent"], n)
+    for w in (-90, -90 + 3.6 * level): x = (a + b) / 2 + ((b - a) / 2 - r) * math.cos(math.radians(w)); y = (y0 + y1) / 2 + ((b - a) / 2 - r) * math.sin(math.radians(w)); g.ellipse((x - r, y - r, x + r, y + r), fill=p["accent"])
+    im.paste(arc, (0, 0), arc); card.alpha_composite(im.resize(card.size, Image.LANCZOS)); s.two(16, "Battery", "Good to go", p["ink"]); return size
 
 
 def draw(t, part):
@@ -86,20 +119,8 @@ def draw(t, part):
     if front is not None:
         im.alpha_composite(front)
     im.alpha_composite(low); bare = im.copy()
-    fade = tuple(round(.8 * a + .2 * b) for a, b in zip(hexes(ink)[:3], hexes(p["panel"])[:3])) + (255,)
-    c = 422
     for i, x in enumerate((78, 579)):
-        card = d.card(c, c, round(o["corner"] * U), U); q = ImageDraw.Draw(card); e = round(p["card"].get("inset", 16) * U)
-        if i == 0:
-            words(q, e, e + 14, "Sunday", p["accent"], name, 14.8, 640); words(q, e - 3, e + 101, "27", ink, name, 41, 560)
-            q.rounded_rectangle((e, c - e - 87, e + 9, c - e + 5), 4, p["accent"]); at = e + 31
-            words(q, at, c - e - 61, "Lunch, Mina" if part == "day" else "Breakfast", ink, name, 13.8, 680); words(q, at, c - e - 9, "13:00" if part == "day" else "Tomorrow", fade, name, 13.8, 480)
-        else:
-            words(q, e - 3, e + 53, "82", ink, name, 39, 540); w = q.textlength("82", font(name, 39 * U, 540)); words(q, e + w + 6, e + 24, "%", ink, name, 14.6, 540)
-            r, cx, cy = 53, c - e - 53, e + 51; faint = Image.new("RGBA", (c * 2, c * 2)); f = ImageDraw.Draw(faint)
-            f.ellipse([2 * v for v in (cx - r, cy - r, cx + r, cy + r)], outline=hexes(ink, 56), width=33); f.arc([2 * v for v in (cx - r, cy - r, cx + r, cy + r)], -90, 205, p["accent"], 33); card.alpha_composite(faint.resize((c, c), Image.LANCZOS))
-            words(q, e, c - e - 61, "Battery", ink, name, 13.8, 680); words(q, e, c - e - 9, "Good to go", fade, name, 13.8, 480)
-        under(im, card, x, 940, U, .3, 4)
+        c = d.card(422, 422, round(o["corner"] * U), U); (date if i == 0 else battery)(c, max(p["card"].get("inset", 16), air(o["corner"])), p, name, part); under(im, c, x, 940, U, .3, 4)
     side = 169; dim = lambda q: float(light(q.convert("RGB")).mean()) < .11; behind = dim(im.crop((70, 1440, W - 70, 1960)))
     def one(job, dark):
         if d.set: return d.drawn(job, side, dark)
