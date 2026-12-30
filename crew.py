@@ -7,7 +7,8 @@
   python3 crew.py --halt "All work has stopped for now"
 
 --set ROLE STATE TIME TEXT: STATE is working, waiting, done or keep. TIME is when it was so: now, HH:MM (UTC)
-or a full time such as 2026-12-30T05:35:00Z. TEXT "-" keeps the last one. The page is PUBLIC: write only what
+a full time such as 2026-12-30T05:35:00Z, or - to change only the
+STATE (no new report). TEXT "-" keeps the last one. The page is PUBLIC: write only what
 you have checked, without code, plans, addresses or names of machines. Nothing from the private repository is
 copied by itself; only the time and the author of a talk line are used.
 It writes the branch live-crew (one commit, replaced) and nothing else."""
@@ -82,7 +83,9 @@ def main():
             sys.exit(f"Unknown role or state: {role} {state}")
         if len(text) > 140 or FORBIDDEN.search(text):
             sys.exit("Too long, or not for a public page: " + text)
-        sets.append((role, state, when(t), None if text == "-" else text))
+        if t == "-" and text != "-":
+            sys.exit("A new TEXT needs its TIME: " + role)
+        sets.append((role, state, None if t == "-" else when(t), None if text == "-" else text))
     if o.halt and (len(o.halt) > 140 or FORBIDDEN.search(o.halt)):
         sys.exit("Too long, or not for a public page: " + o.halt)
 
@@ -104,9 +107,12 @@ def main():
             r["seen"] = max(t, r.get("seen", ""))
         for role, state, t, text in sets:
             r = s["roles"].setdefault(role, {})
-            r["seen"] = max(t, r.get("seen", ""))
+            if t:
+                r["seen"] = max(t, r.get("seen", ""))
             if state != "keep":
-                r["state"], r["at"] = state, t
+                r["state"] = state
+                if t:
+                    r["at"] = t
             if text:
                 r["log"] = ([{"at": t, "what": text}] + r.get("log", []))[:6]
         if o.halt:
