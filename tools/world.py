@@ -12,7 +12,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 # From the horizon up, and the light of the sun or the moon
 SKY = {"dawn": ("#FFD2A8", "#F2AFB4", "#93A0D6", "#5475BC"), "day": ("#CBE8F8", "#94CBF0", "#4F9BDF", "#2C74C4"), "dusk": ("#FFB868", "#E8748A", "#7A55A2", "#33306E"), "night": ("#33457E", "#1C2C62", "#0E1A44", "#070D2A")}
 LIGHT = {"dawn": dict(sun=(-0.75, 0.34, 0.50), warm="#FFC09A", bright=1.00, cool="#8E9ADC", dim=0.66), "day": dict(sun=(-0.48, 0.66, 0.56), warm="#FFF2DA", bright=1.32, cool="#9CC2F2", dim=0.74),
-         "dusk": dict(sun=(0.78, 0.30, 0.46), warm="#FF9E60", bright=1.06, cool="#7C6CC0", dim=0.62), "night": dict(sun=(-0.42, 0.62, 0.60), warm="#B8CEFF", bright=0.50, cool="#4458B4", dim=0.40)}
+         "dusk": dict(sun=(0.78, 0.30, 0.46), warm="#FF9E60", bright=1.06, cool="#7C6CC0", dim=0.62), "night": dict(sun=(-0.42, 0.62, 0.60), warm="#B8CEFF", bright=0.50, cool="#4458B4", dim=0.40, lift=0.72, pane=1.25)}
 LAMPS = {"dawn": 0.55, "day": 0.0, "dusk": 0.9, "night": 1.0}    # how bright windows and lamps are
 
 

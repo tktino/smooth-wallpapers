@@ -8,6 +8,48 @@ Every live one is a perfect loop: it ends exactly where it began, so it never ju
 
 <!-- gallery: tools/build.py writes this part -->
 
+### Made by hand
+
+One place, one craft, and the light it was made for.
+
+| **After the Shears** | **An Evening In** | **Before the Tide** | **Boots by the Door** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/an-evening-in/preview/tall.webp" width="200" alt="An Evening In"> | <img src="wallpapers/before-the-tide/preview/tall.webp" width="200" alt="Before the Tide"> | <img src="wallpapers/boots-by-the-door/preview/tall.webp" width="200" alt="Boots by the Door"> |
+| A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns. | A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside. | A low door in an old oak, a hand's width open, muddy boots beside it. By night its light falls over the moss. |
+
+[See all 60](gallery/made-by-hand.md)
+
+### Modern rooms
+
+One color, one large shape, and light that moves through the day.
+
+| **Front Desk** | **Cobalt Room** | **Sorbet Cutouts** | **Rose Marble** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/front-desk/preview/tall.webp" width="200" alt="Front Desk"> | <img src="wallpapers/cobalt-room/preview/tall.webp" width="200" alt="Cobalt Room"> | <img src="wallpapers/sorbet-cutouts/preview/tall.webp" width="200" alt="Sorbet Cutouts"> | <img src="wallpapers/rose-marble/preview/tall.webp" width="200" alt="Rose Marble"> |
+| A black desk with a line of blue light under its steel edge. | A room in one blue, with a large orange lamp in its doorway. | Mint, raspberry and blue, cut out large and left standing in the sun. | A kitchen of pink and marble. The red lamp is the only one who is loud. |
+
+[See all 26](gallery/modern-rooms.md)
+
+### Day and night
+
+One place that follows the light, from morning to night.
+
+| **Moon over Dunes** | **Glass Street** | **Lamp in the Wave** | **Ridge** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/moon-over-dunes/preview/tall.webp" width="200" alt="Moon over Dunes"> | <img src="wallpapers/glass-street/preview/tall.webp" width="200" alt="Glass Street"> | <img src="wallpapers/lamp-in-the-wave/preview/tall.webp" width="200" alt="Lamp in the Wave"> | <img src="wallpapers/ridge/preview/tall.webp" width="200" alt="Ridge"> |
+| A warm light in a ball of glass, floating over violet dunes. | Glass houses by the water, and somebody is home. | A round lamp rests in a curl of thick glass, and its light runs along the wave. | A mountain by a lake, from first light to a night of stars. |
+
+[See all 10](gallery/day-and-night.md)
+
+### Pictures with depth
+
+Still pictures the clock can stand in.
+
+| **Marble** | **Paper Cut** | **Spheres** | **Halo** |
+| :---: | :---: | :---: | :---: |
+| <img src="wallpapers/marble/preview/tall.webp" width="200" alt="Marble"> | <img src="wallpapers/papercut/preview/tall.webp" width="200" alt="Paper Cut"> | <img src="wallpapers/spheres/preview/tall.webp" width="200" alt="Spheres"> | <img src="wallpapers/halo/preview/tall.webp" width="200" alt="Halo"> |
+| Teal ink, ivory and veins of gold. | A valley cut from sheets of paper, each with its own shade. | Glazed spheres in every size, in the light of one window. | A planet that throws its shade on its own rings. |
+
 ### Living world
 
 Places that follow your season, your time of day and your weather.
@@ -270,48 +312,6 @@ Not much to look at, and hard to stop looking.
 | <img src="wallpapers/passing-lights/preview/thumb-day.webp" width="100" alt="Passing Lights, day"> |  | <img src="wallpapers/slow-gloss/preview/thumb-night.webp" width="100" alt="Slow Gloss, night"> |  |
 
 [See all 10](gallery/calm.md)
-
-### Day and night
-
-One place that follows the light, from morning to night.
-
-| **Moon over Dunes** | **Glass Street** | **Lamp in the Wave** | **Ridge** |
-| :---: | :---: | :---: | :---: |
-| <img src="wallpapers/moon-over-dunes/preview/tall.webp" width="200" alt="Moon over Dunes"> | <img src="wallpapers/glass-street/preview/tall.webp" width="200" alt="Glass Street"> | <img src="wallpapers/lamp-in-the-wave/preview/tall.webp" width="200" alt="Lamp in the Wave"> | <img src="wallpapers/ridge/preview/tall.webp" width="200" alt="Ridge"> |
-| A warm light in a ball of glass, floating over violet dunes. | Glass houses by the water, and somebody is home. | A round lamp rests in a curl of thick glass, and its light runs along the wave. | A mountain by a lake, from first light to a night of stars. |
-
-[See all 10](gallery/day-and-night.md)
-
-### Modern rooms
-
-One color, one large shape, and light that moves through the day.
-
-| **Front Desk** | **Cobalt Room** | **Sorbet Cutouts** | **Rose Marble** |
-| :---: | :---: | :---: | :---: |
-| <img src="wallpapers/front-desk/preview/tall.webp" width="200" alt="Front Desk"> | <img src="wallpapers/cobalt-room/preview/tall.webp" width="200" alt="Cobalt Room"> | <img src="wallpapers/sorbet-cutouts/preview/tall.webp" width="200" alt="Sorbet Cutouts"> | <img src="wallpapers/rose-marble/preview/tall.webp" width="200" alt="Rose Marble"> |
-| A black desk with a line of blue light under its steel edge. | A room in one blue, with a large orange lamp in its doorway. | Mint, raspberry and blue, cut out large and left standing in the sun. | A kitchen of pink and marble. The red lamp is the only one who is loud. |
-
-[See all 26](gallery/modern-rooms.md)
-
-### Made by hand
-
-One place, one craft, and the light it was made for.
-
-| **After the Shears** | **An Evening In** | **Before the Tide** | **Boots by the Door** |
-| :---: | :---: | :---: | :---: |
-| <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/an-evening-in/preview/tall.webp" width="200" alt="An Evening In"> | <img src="wallpapers/before-the-tide/preview/tall.webp" width="200" alt="Before the Tide"> | <img src="wallpapers/boots-by-the-door/preview/tall.webp" width="200" alt="Boots by the Door"> |
-| A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns. | A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside. | A low door in an old oak, a hand's width open, muddy boots beside it. By night its light falls over the moss. |
-
-[See all 60](gallery/made-by-hand.md)
-
-### Pictures with depth
-
-Still pictures the clock can stand in.
-
-| **Marble** | **Paper Cut** | **Spheres** | **Halo** |
-| :---: | :---: | :---: | :---: |
-| <img src="wallpapers/marble/preview/tall.webp" width="200" alt="Marble"> | <img src="wallpapers/papercut/preview/tall.webp" width="200" alt="Paper Cut"> | <img src="wallpapers/spheres/preview/tall.webp" width="200" alt="Spheres"> | <img src="wallpapers/halo/preview/tall.webp" width="200" alt="Halo"> |
-| Teal ink, ivory and veins of gold. | A valley cut from sheets of paper, each with its own shade. | Glazed spheres in every size, in the light of one window. | A planet that throws its shade on its own rings. |
 
 <!-- end of gallery -->
 

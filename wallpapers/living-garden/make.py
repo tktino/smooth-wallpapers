@@ -130,7 +130,7 @@ def view(season, part):
         emit = np.where(f[:, None], rgb("#FFC868") * (1.4 * on_) + rgb("#3A3A40") * 0.4 * (on_ == 0), emit)
         if snow:
             base = np.where((~(g | f))[:, None], snowy(base, n, p, 0.95), base)
-        return dict(base=base, emit=emit, thin=(l | h) * 0.35)
+        return dict(base=base, emit=emit, thin=(l | h) * 0.35, lamp=np.where(np.isin(m, (WALL_, PAPER, ROOF)), 0.15, 1.0))
 
     lamps = [((1.6, 1.6, -2.3), "#FFB45A", 1.7 * on_), ((3.15, 1.2, 0.5), "#FFB45A", 1.0 * on_)] if on_ else []
     scene = Scene(parts, surface, [((-14, -1.1, -11), (14, 0.7, 12.5)), ((-10, 0, -9), (10.5, 5.7, 3.2))], heaven(part), lamps=lamps, water=0.0, deep={"dawn": "#46608A", "day": "#1C6470", "dusk": "#46386A", "night": "#0A1836"}[part], ripple=0.45, airy=(9,), **LIGHT[part])

@@ -4,6 +4,26 @@
  "updated": "2026-12-29",
  "categories": [
   {
+   "id": "made-by-hand",
+   "name": "Made by hand",
+   "about": "One place, one craft, and the light it was made for"
+  },
+  {
+   "id": "modern-rooms",
+   "name": "Modern rooms",
+   "about": "One color, one large shape, and light that moves through the day"
+  },
+  {
+   "id": "day-and-night",
+   "name": "Day and night",
+   "about": "One place that follows the light, from morning to night"
+  },
+  {
+   "id": "depth",
+   "name": "Pictures with depth",
+   "about": "Still pictures the clock can stand in"
+  },
+  {
    "id": "living",
    "name": "Living world",
    "about": "Places that follow your season, your time of day and your weather"
@@ -107,26 +127,6 @@
    "id": "calm",
    "name": "Shapes and calm",
    "about": "Not much to look at, and hard to stop looking"
-  },
-  {
-   "id": "day-and-night",
-   "name": "Day and night",
-   "about": "One place that follows the light, from morning to night"
-  },
-  {
-   "id": "modern-rooms",
-   "name": "Modern rooms",
-   "about": "One color, one large shape, and light that moves through the day"
-  },
-  {
-   "id": "made-by-hand",
-   "name": "Made by hand",
-   "about": "One place, one craft, and the light it was made for"
-  },
-  {
-   "id": "depth",
-   "name": "Pictures with depth",
-   "about": "Still pictures the clock can stand in"
   }
  ],
  "weather": [
@@ -17148,8 +17148,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-lake/scenes/spring-night.json",
-      "bytes": 190464,
-      "sha256": "77ba8c968abf0761e091ffdc69f0d89137418d3ac57acbdb8495bc4f5e8595d0"
+      "bytes": 190506,
+      "sha256": "81cb1eb099c8b7bf323ff952184cb8efceeb6944650b0d888628465f76704171"
      }
     },
     {
@@ -17184,8 +17184,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-lake/scenes/summer-night.json",
-      "bytes": 189319,
-      "sha256": "6711304ebc964b3ce3a080a10d0eb951a84d0d6e9bd425537755e433650a641e"
+      "bytes": 189487,
+      "sha256": "de2eafe00fc7ce2cf3d5a64b8acdf4cde7a70be1719af54b45ea1b4ebdf6e328"
      }
     },
     {
@@ -17220,8 +17220,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-lake/scenes/autumn-night.json",
-      "bytes": 190488,
-      "sha256": "4b3b958b13ccc8a87e027190bcd1768f9d2e7a6540b35038eaba47a3cc94c46a"
+      "bytes": 190768,
+      "sha256": "08f69311c0ae296acbe9df1a5fc41a1ca90961bb7f935f098ecbb510ab555751"
      }
     },
     {
@@ -17256,8 +17256,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-lake/scenes/winter-night.json",
-      "bytes": 187969,
-      "sha256": "260a28e1c9c67a91bf9637c21840b507098650df0292b9fcf08b695131071bf6"
+      "bytes": 187214,
+      "sha256": "7c1be800e411f36d610b3730dcee96c79138a202564ce44dd4d59aec4bcff3de"
      }
     }
    ],
@@ -17647,8 +17647,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-oak/scenes/spring-night.json",
-      "bytes": 140604,
-      "sha256": "b290db3abeb9240dcb6b3ce99862ad7f0fa274d10a6d3de04fa3944f1b9fa195"
+      "bytes": 140352,
+      "sha256": "5a044947d7eebc88ac250a9aac8da939c5a3477bebf74373f81e977fd7998f84"
      }
     },
     {
@@ -17683,8 +17683,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-oak/scenes/summer-night.json",
-      "bytes": 139432,
-      "sha256": "1a6f39a2ad81f0537f37014d51e0b9420290eb605fa1b88ceb14819a20f64b7b"
+      "bytes": 139306,
+      "sha256": "12e2314ae03d8d8ca59119dcb192978bd7d51d98a8751dd4b35d55b835b08827"
      }
     },
     {
@@ -17719,8 +17719,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-oak/scenes/autumn-night.json",
-      "bytes": 140460,
-      "sha256": "9d5fae8c61f3b88ccbf2e4823c16b4691f9077962443582cffc793590d1c0e17"
+      "bytes": 140236,
+      "sha256": "a6cdcde13a1818a4f000efd1c0f23e7c4848fd79a30eda040b1a1609303f6c11"
      }
     },
     {
@@ -17755,8 +17755,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-oak/scenes/winter-night.json",
-      "bytes": 138056,
-      "sha256": "c8a9fe8e4c97238b34609a96caf0f8198dea960c4fcdef6945909ec72ea06c01"
+      "bytes": 138070,
+      "sha256": "c32af323d7fd71fb9f71fab6a2ef0a65fc9890716bc734c20a07b645a0d430c9"
      }
     }
    ],
@@ -18377,8 +18377,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-windmill/scenes/spring-night.json",
-      "bytes": 143800,
-      "sha256": "5f80953a6a0db8a67027d79adda5e90b7ed7637bdb55555d5aa14b9ce2862776"
+      "bytes": 143618,
+      "sha256": "e98eb5b2479c909c13aea33f944a89b2cbc11e362e80e367b2542aac8279d079"
      }
     },
     {
@@ -18413,8 +18413,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-windmill/scenes/summer-night.json",
-      "bytes": 142837,
-      "sha256": "d0ff2c3823a9876b042ae8420f8bea295779d91c62dc12668d046199ab5486c7"
+      "bytes": 142753,
+      "sha256": "d022b397926e5c6c9734d454739f6741dc3ca7f56dde932ce49692bae108cf23"
      }
     },
     {
@@ -18449,8 +18449,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-windmill/scenes/autumn-night.json",
-      "bytes": 144244,
-      "sha256": "24fad4f0f1df3678618305b12de793f5dd01b8cb09b24f7478fb6386c6918acd"
+      "bytes": 144020,
+      "sha256": "59bdad62a43a330dfb1fbe5d3c06aabfa253d6e199bb893dced9559c669d86a1"
      }
     },
     {
@@ -18485,8 +18485,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-windmill/scenes/winter-night.json",
-      "bytes": 139117,
-      "sha256": "8fc5eff0edbc251471a4b4600ceb3508438660a21fc6b6291b3eb52fb0bb1afd"
+      "bytes": 139187,
+      "sha256": "449c50f59cdde9bb5575ad2558e09b68fbbaae6e10eaec5cb8bd8988ddc4a406"
      }
     }
    ],
@@ -19211,8 +19211,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-lighthouse/scenes/spring-night.json",
-      "bytes": 175018,
-      "sha256": "5dc3acb2ddb7ed31ee5ea8a0b1da4758c57f8bf06b0e5331f189a213599c9db4"
+      "bytes": 175060,
+      "sha256": "692b31a08efe1804c467919867779d71d1974bfb96234e1184ef6e0748b08f40"
      }
     },
     {
@@ -19247,8 +19247,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-lighthouse/scenes/summer-night.json",
-      "bytes": 175088,
-      "sha256": "7014f10fe95819558cb604729ab3803fe31b5df21d43dd4d624e38ed2e0c25b7"
+      "bytes": 175130,
+      "sha256": "c0857d672c2689d47d7f1478529cd20ce891595ff200dae7dcdbfca52dc6bd5d"
      }
     },
     {
@@ -19283,8 +19283,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-lighthouse/scenes/autumn-night.json",
-      "bytes": 174976,
-      "sha256": "8bf4292d15f2aa05e5322e15ee2a9f064df76392601b1c006110c1fd072219b3"
+      "bytes": 175088,
+      "sha256": "f52f1bb4dd5448d02b559c7731f8ec666bf7ddb38640f8c068df11434b734bec"
      }
     },
     {
@@ -19320,7 +19320,7 @@
      "scene": {
       "path": "wallpapers/living-lighthouse/scenes/winter-night.json",
       "bytes": 175116,
-      "sha256": "8ff2b9762dc161c59daadf8b5fa48caa01be4b3b5f8878275f27cd9487374655"
+      "sha256": "7ad04ba0f28a819080876dfd0070b7fa047f973e5e56e3f3b2104d2d81cb5daa"
      }
     }
    ],
@@ -20044,8 +20044,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-cafe/scenes/spring-night.json",
-      "bytes": 146050,
-      "sha256": "76b7b05f43216659ed52581bf29de8c62430770356b3a95c1b11f14c9822b1b3"
+      "bytes": 146094,
+      "sha256": "a08d5e1f7ed83392f5c63deb8c3d44f26d70b2bc895caa401eae15fcd8ad6ca3"
      }
     },
     {
@@ -20080,8 +20080,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-cafe/scenes/summer-night.json",
-      "bytes": 144961,
-      "sha256": "b055e0d8dd794a5e6986fa093da5db2041c38801f88163616f480ebfc82d55ea"
+      "bytes": 144851,
+      "sha256": "4de7f9135641f6dc88db4e754bf78ab66ccd82d24c858efeef3a8b8c6e845bd8"
      }
     },
     {
@@ -20116,8 +20116,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-cafe/scenes/autumn-night.json",
-      "bytes": 146256,
-      "sha256": "5f05934feb4aeb6c90e087dd1753b7ad1c8d19912f47f5cf48be378e53a987c2"
+      "bytes": 146286,
+      "sha256": "a48d67ad2000721a134958d37a71930338a9bc5c7979bc90001ff2bbb1f70659"
      }
     },
     {
@@ -20152,8 +20152,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-cafe/scenes/winter-night.json",
-      "bytes": 141778,
-      "sha256": "8adfefcbf6dde79411ff853615c25d0847f8f11fd1b94347e15b8816d2ab8e71"
+      "bytes": 141766,
+      "sha256": "95d1348896d87ed12c909b10d1f2c637d942091157b041a612f91c54fe618193"
      }
     }
    ],
@@ -20672,8 +20672,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-garden/scenes/spring-night.json",
-      "bytes": 162976,
-      "sha256": "7215549af21c08ec6bdf96b8104cb3f9a2d6d55cd4e95277d3e75b2423c2d90e"
+      "bytes": 163060,
+      "sha256": "ddc39f6baacfc26db255b1dcf5586c6888319fdcb34e5001c6c40354c8a56d49"
      }
     },
     {
@@ -20708,8 +20708,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-garden/scenes/summer-night.json",
-      "bytes": 161999,
-      "sha256": "0cdabdf590417db3024e93b67ee726bb25fa182a9a2052ae15f190c29c4883b4"
+      "bytes": 161957,
+      "sha256": "8b46135be0c8b73a6da60eb7c2006ca732e4304e93579e9a426ccfdea981676e"
      }
     },
     {
@@ -20744,8 +20744,8 @@
      "part": "night",
      "scene": {
       "path": "wallpapers/living-garden/scenes/autumn-night.json",
-      "bytes": 162776,
-      "sha256": "318f9ea9b18247c28e1e1536f3a07b6f342d3be18a99b7431d3a5aebd391bdf0"
+      "bytes": 162874,
+      "sha256": "e08103b4ae4053597e7326e44b1ea86ce88040e8302bf1e114093ae7bf7f45f1"
      }
     },
     {
@@ -20781,7 +20781,7 @@
      "scene": {
       "path": "wallpapers/living-garden/scenes/winter-night.json",
       "bytes": 148638,
-      "sha256": "f1c6add8d2299a4928b7b6dc128f80e4e95b39f88a6f1585a880e545ade24f70"
+      "sha256": "a317ea9067c0321c6f59b8aa6b333cbda11124e5c60004172d36865419443462"
      }
     }
    ],

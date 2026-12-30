@@ -1,5 +1,25 @@
 [
   {
+    "id": "made-by-hand",
+    "name": "Made by hand",
+    "about": "One place, one craft, and the light it was made for"
+  },
+  {
+    "id": "modern-rooms",
+    "name": "Modern rooms",
+    "about": "One color, one large shape, and light that moves through the day"
+  },
+  {
+    "id": "day-and-night",
+    "name": "Day and night",
+    "about": "One place that follows the light, from morning to night"
+  },
+  {
+    "id": "depth",
+    "name": "Pictures with depth",
+    "about": "Still pictures the clock can stand in"
+  },
+  {
     "id": "living",
     "name": "Living world",
     "about": "Places that follow your season, your time of day and your weather"
@@ -103,25 +123,5 @@
     "id": "calm",
     "name": "Shapes and calm",
     "about": "Not much to look at, and hard to stop looking"
-  },
-  {
-    "id": "day-and-night",
-    "name": "Day and night",
-    "about": "One place that follows the light, from morning to night"
-  },
-  {
-    "id": "modern-rooms",
-    "name": "Modern rooms",
-    "about": "One color, one large shape, and light that moves through the day"
-  },
-  {
-    "id": "made-by-hand",
-    "name": "Made by hand",
-    "about": "One place, one craft, and the light it was made for"
-  },
-  {
-    "id": "depth",
-    "name": "Pictures with depth",
-    "about": "Still pictures the clock can stand in"
   }
 ]

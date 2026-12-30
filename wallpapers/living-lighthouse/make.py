@@ -93,7 +93,7 @@ def view(season, part):
         if snow:
             keep = gl | (t & (n[:, 1] < 0.5))
             base = np.where(keep[:, None], base, snowy(base, n, p, 0.92 * np.clip((y - 0.05) * 6, 0, 1)))
-        return dict(base=base, emit=emit, gloss=(m == GLASS) * 0.8)
+        return dict(base=base, emit=emit, gloss=(m == GLASS) * 0.8, lamp=np.where(np.isin(m, (TOWER, WALL_, ROOF)), 0.15, 1.0))
 
     lamps = [((-0.45, 1.5, -1.6), "#FFB45A", 1.7 * on_)] if on_ else []
     lamps += [((2.5, 5.2, -1.9), "#FFE9A0", 1.2 * night_light)] if part != "day" else []
