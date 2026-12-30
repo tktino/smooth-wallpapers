@@ -12,8 +12,8 @@ K, O = 8, 12                                                                    
 W = 108 + 2 * O; G = W * K
 SUN = np.array([-.42, -.60, .68]); SUN = SUN / np.linalg.norm(SUN)
 LAMP = (.62, .78)                                                                 # the way the light takes through the stone: the lamp stands behind it, at the upper left
-DAY = dict(stone=((0, .3, .62, 1), "#E4DACA #EFD8AF #EDB662 #DB8C2A"), hollow=((-1, -.35, .35, 1), "#B66C1E #DC9034 #F2B24E #FFD488"), milk="#FFFDF9", honey="#C8975A", edge="#A2621A", polish=.10)      # how much warm light comes through, and the color it gives
-NIGHT = dict(stone=((0, .3, .62, 1), "#FFF1D4 #FFDFA2 #FBB454 #E48826"), hollow=((-1, -.35, .35, 1), "#C06A1A #EE9430 #FFB850 #FFDC92"), milk="#FFFDF4", honey="#EDB05C", edge="#A8661C", polish=.05)
+DAY = dict(stone=((0, .3, .62, 1), "#E4DACA #EFD8AF #EDB662 #DB8C2A"), hollow=((-1, -.35, .35, 1), "#B66C1E #DC9034 #F2B24E #FFD488"), milk="#FFFDF9", honey="#C8975A", edge="#A2621A", dark="#6A380C", polish=.10)      # how much warm light comes through, and the color it gives
+NIGHT = dict(stone=((0, .3, .62, 1), "#FFF1D4 #FFDFA2 #FBB454 #E48826"), hollow=((-1, -.35, .35, 1), "#C06A1A #EE9430 #FFB850 #FFDC92"), milk="#FFFDF4", honey="#EDB05C", edge="#A8661C", dark="#6A380C", polish=.05)
 
 
 def soft(x, y, w, h, r=10): return _soft(x, y, w, h, r, 24)
@@ -93,7 +93,7 @@ def carve(job, night=False):
     out = col * k[..., None] * (lin("#FFFFFF") * (1 - .5 * shade[..., None]) + lin("#F2CC98") * (.5 * shade[..., None])) + (c["polish"] * gl)[..., None]
     pit = _pick(V, c["hollow"]); out = out * (1 - C[..., None]) + pit * C[..., None]
     out = out + (lin(c["edge"]) - out) * (S * (1 - C))[..., None]
-    line = _smooth(.985, .955, _blur(on.astype(F), .8))[..., None]; out = out * (1 - line) + lin(c["edge"]) * line      # a thin, crisp line of dark honey, 1.5 units wide, so that cream can stand on cream. It has to be in the picture: the rim that the launcher lays outside is dark blue or white, and on cream it turns gray, so that one stays weak
+    far = _blur(_smooth(-1, .05, away), 1.0)[..., None]; line = _smooth(.975, .93, _blur(on.astype(F), .8))[..., None] * (.5 + .5 * far); out = out * (1 - line) + (lin(c["edge"]) * (1 - far) + lin(c["dark"]) * far) * line      # a thin line, so that cream can stand on cream: faint honey toward the lamp, dark on the far side. Even all around it would read as an outline. It has to be in the picture: the rim that the launcher lays outside is dark blue or white, and on cream it turns gray
     A = np.clip((_blur(on.astype(F), .07) - .5) * 2.2 + .5, 0, 1); w = _blur(on.astype(F), .12)[..., None]; fill = np.stack([_blur(out[..., i] * on, .12) for i in range(3)], -1) / np.maximum(w, 1e-3); out = np.where(on[..., None], out, fill)
     s = np.clip(out, 0, 1); s = np.where(s <= .0031308, 12.92 * s, 1.055 * s ** (1 / 2.4) - .055); return Image.fromarray((np.concatenate([s, A[..., None]], -1) * 255 + .5).astype(np.uint8), "RGBA")
 
