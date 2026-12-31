@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T16:49:50Z",
+ "at": "2026-12-31T18:09:56Z",
  "releases": [
   {
    "name": "1.52",
@@ -891,7 +891,18 @@
    ]
   },
   {
-   "name": "After 1.74",
+   "name": "1.75",
+   "title": "The rest of the settings show themselves",
+   "state": "next",
+   "items": [
+    {
+     "t": "Search settings show their results on small screens too",
+     "s": "now"
+    }
+   ]
+  },
+  {
+   "name": "After 1.75",
    "title": "Live sky wallpapers",
    "state": "later",
    "items": [
