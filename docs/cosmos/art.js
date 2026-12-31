@@ -203,9 +203,9 @@ if (typeof document !== 'undefined') {
   const times = (q.get('at') || '').split(',').filter(Boolean);
   const list = times.length ? times.flatMap(at => ART.map(a => [a, at])) : ART.map(a => [a, null]).concat([[ART[2], 'noon']]);
   const tiles = list.map(([[name, draw], at]) => { const f = document.createElement('figure'), c = document.createElement('canvas'), cap = document.createElement('figcaption'); cap.textContent = name + (at === 'noon' ? ' (at noon)' : ''); f.append(c, cap); $('grid').append(f); c.onclick = () => { open = tiles.find(x => x.c === c); $('full').style.display = 'flex'; frame(); }; return { c, draw, at, keep: {} }; });
-  if (q.has('measure')) { const out = []; for (const [name, draw] of ART) { const c = document.createElement('canvas'); c.width = 1080; c.height = 2340; const g = c.getContext('2d'); g.setTransform(3, 0, 0, 3, 0, 0); const o = { k: 3, date: new Date(q.get('at')), place, oled: false, words: false };
+  if (q.has('measure')) EARTHREADY.then(() => { const out = []; for (const [name, draw] of ART) { const c = document.createElement('canvas'); c.width = 1080; c.height = 2340; const g = c.getContext('2d'); g.setTransform(3, 0, 0, 3, 0, 0); const o = { k: 3, date: new Date(q.get('at')), place, oled: false, words: false };
       const x = { draw }, run = () => { const a = performance.now(); if (q.has('pixel')) pixels(c, g, x, o, 1080, 2340); else draw(g, o, 0, 780); g.getImageData(0, 0, 1, 1); return Math.round(performance.now() - a); }; const first = run(), again = run(); const kept = q.has('pixel') ? x.pkeep.img : o.img; out.push([name, first, again, kept ? kept.width + ' x ' + kept.height : 'none']); }
-    document.title = 'MEASURE ' + JSON.stringify(out); }
+    document.title = 'MEASURE ' + JSON.stringify(out); });
   let open = null; $('full').onclick = () => { $('full').style.display = 'none'; open = null; frame(); };
   const noon = () => { const d = new Date(); d.setHours(12, 0, 0, 0); return d; };
   function paint(c, x, H) { const px = $('pixel').checked, full = c.parentNode.id === 'full', ratio = devicePixelRatio; c.style.width = c.style.height = '';

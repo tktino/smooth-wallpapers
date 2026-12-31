@@ -65,3 +65,13 @@ graphics chip off, three runs.
   Sun at the place, so a time zone that does not match cannot split it.
 - By day Highest constellation shows the coming night's and says its time.
 - Meteor showers are part of "Your sky now": on a shower's nights, five streaks away from its radiant.
+
+## Earth now (earth.js, earth-tex.js)
+- A globe seen from straight above the person's place; the Sun's place (planet('sun') and sidereal) decides day,
+  night and twilight. City lights on the night side. A ring marks the person.
+- Repaint every 2 minutes (the day line moves half a degree in that time). Painted: the globe is at most 670 dots
+  across; pixel: 134. Desktop first paint 99 ms and again 7 ms (pixel 11 and 4), after the two pictures are read.
+- Read the two pictures once: 2048 x 1024 each, about 16 MB of memory unpacked. Ship them as two JPEG files
+  (about 220 KB and 130 KB), not as text, and show "Earth pictures: NASA Earth Observatory" in the credits.
+- Not measured on a phone.
+
