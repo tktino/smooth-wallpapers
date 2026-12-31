@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T11:29:47Z",
+ "at": "2026-12-31T11:49:47Z",
  "releases": [
   {
    "name": "1.52",
@@ -870,6 +870,10 @@
    "items": [
     {
      "t": "What a page covers completely stands still",
+     "s": "now"
+    },
+    {
+     "t": "Every settings change can be seen, on small screens too",
      "s": "now"
     }
    ]
