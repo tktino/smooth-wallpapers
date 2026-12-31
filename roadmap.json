@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T22:09:54Z",
+ "at": "2026-12-31T23:09:54Z",
  "releases": [
   {
    "name": "1.52",
@@ -901,16 +901,20 @@
   },
   {
    "name": "1.76",
-   "title": "Prism lying down, and a record that winds back",
-   "state": "later",
+   "title": "Prism lying down, and search on the full screen",
+   "state": "next",
    "items": [
     {
-     "t": "A phone turned on its side, first for those who choose it",
-     "s": "next"
+     "t": "A phone turned on its side, with a home arrangement of its own",
+     "s": "now"
     },
     {
      "t": "Turning the record takes the song's time along",
      "s": "now"
+    },
+    {
+     "t": "Search opens full screen, the same as All apps",
+     "s": "next"
     }
    ]
   },
