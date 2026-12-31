@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T08:52:40Z",
+ "at": "2026-12-31T10:49:46Z",
  "releases": [
   {
    "name": "1.52",
@@ -839,22 +839,26 @@
     },
     {
      "t": "A number on a folder or icon goes once you have opened the app",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Icons no longer stay dark after you set the hour the light changes",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "On a full phone, what was there stays and Prism says why",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Home stays up when the system colors change",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "The question about a wallpaper set by another app is no longer lost",
+     "s": "done"
+    },
+    {
+     "t": "Tests on nine screen shapes",
      "s": "now"
     }
    ]
