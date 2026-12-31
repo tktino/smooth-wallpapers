@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T19:09:54Z",
+ "at": "2026-12-31T00:29:49Z",
  "releases": [
   {
    "name": "1.52",
@@ -765,7 +765,7 @@
   {
    "name": "1.72",
    "title": "Your dock, and light by day",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "A dock of your own: glass, frosted, solid or none, in any color",
@@ -789,12 +789,35 @@
     },
     {
      "t": "Tested on nine screens",
+     "s": "done"
+    }
+   ]
+  },
+  {
+   "name": "1.72.1",
+   "title": "A few more mends",
+   "state": "now",
+   "items": [
+    {
+     "t": "A full home page stays clear of the time on small and narrow screens",
+     "s": "done"
+    },
+    {
+     "t": "The offer to replace the old wallpaper also comes after your own photo, and once more if unanswered",
+     "s": "done"
+    },
+    {
+     "t": "A notice shows the page under it",
+     "s": "done"
+    },
+    {
+     "t": "Tests on five screen shapes",
      "s": "now"
     }
    ]
   },
   {
-   "name": "After 1.72",
+   "name": "1.73",
    "title": "Real weather on home",
    "state": "next",
    "items": [
@@ -813,7 +836,7 @@
    ]
   },
   {
-   "name": "1.73",
+   "name": "After 1.73",
    "title": "Live sky wallpapers",
    "state": "later",
    "items": [
@@ -897,7 +920,7 @@
      "who": "chrome"
     },
     {
-     "t": "Closed test with a small group: 1.7 is with the testers, newer versions are with Google for review",
+     "t": "Closed test with a small group: newer versions are on the way through Google's review",
      "s": "now"
     },
     {
