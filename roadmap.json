@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T18:51:36Z",
+ "at": "2026-12-31T20:29:52Z",
  "releases": [
   {
    "name": "1.52",
@@ -881,7 +881,7 @@
   },
   {
    "name": "1.75",
-   "title": "The rest of the settings show themselves",
+   "title": "Settings that show themselves, and every recent app",
    "state": "next",
    "items": [
     {
@@ -891,11 +891,34 @@
     {
      "t": "The last settings that showed nothing show themselves",
      "s": "now"
+    },
+    {
+     "t": "Glass over moving wallpapers takes less work",
+     "s": "now"
+    },
+    {
+     "t": "The list of recent apps counts every app Prism opens, and shows all",
+     "s": "now"
+    },
+    {
+     "t": "Lines break where the words allow it",
+     "s": "now"
     }
    ]
   },
   {
-   "name": "After 1.75",
+   "name": "1.76",
+   "title": "Prism lying down",
+   "state": "later",
+   "items": [
+    {
+     "t": "A phone turned on its side, first for those who choose it",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "After 1.76",
    "title": "Live sky wallpapers",
    "state": "later",
    "items": [
