@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T18:09:56Z",
+ "at": "2026-12-31T18:29:59Z",
  "releases": [
   {
    "name": "1.52",
@@ -821,8 +821,8 @@
    ]
   },
   {
-   "name": "1.73",
-   "title": "Real weather on home",
+   "name": "1.74",
+   "title": "Real weather on home, and search that keeps your apps",
    "state": "now",
    "items": [
     {
@@ -862,17 +862,6 @@
      "s": "done"
     },
     {
-     "t": "Tests on nine screen shapes",
-     "s": "now"
-    }
-   ]
-  },
-  {
-   "name": "1.74",
-   "title": "Search without losing your apps",
-   "state": "next",
-   "items": [
-    {
      "t": "What a page covers completely stands still",
      "s": "done"
     },
@@ -885,8 +874,8 @@
      "s": "done"
     },
     {
-     "t": "Tests on nine screen shapes, after 1.73",
-     "s": "next"
+     "t": "Tests on nine screen shapes",
+     "s": "now"
     }
    ]
   },
