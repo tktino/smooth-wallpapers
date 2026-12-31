@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T06:31:34Z",
+ "at": "2026-12-31T08:49:50Z",
  "releases": [
   {
    "name": "1.52",
@@ -796,7 +796,7 @@
   {
    "name": "1.72.1",
    "title": "A few more mends",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "A full home page stays clear of the time on small and narrow screens",
@@ -815,15 +815,15 @@
      "s": "done"
     },
     {
-     "t": "Tests on five screen shapes",
-     "s": "now"
+     "t": "Tested on nine screen shapes",
+     "s": "done"
     }
    ]
   },
   {
    "name": "1.73",
    "title": "Real weather on home",
-   "state": "next",
+   "state": "now",
    "items": [
     {
      "t": "How much rain and snow is falling",
@@ -847,6 +847,14 @@
     },
     {
      "t": "On a full phone, what was there stays and Prism says why",
+     "s": "now"
+    },
+    {
+     "t": "Home stays up when the system colors change",
+     "s": "now"
+    },
+    {
+     "t": "The question about a wallpaper set by another app is no longer lost",
      "s": "now"
     }
    ]
