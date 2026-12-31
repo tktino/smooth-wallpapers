@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T01:11:28Z",
+ "at": "2026-12-31T05:49:50Z",
  "releases": [
   {
    "name": "1.52",
@@ -836,6 +836,10 @@
     {
      "t": "Snow that stays",
      "s": "done"
+    },
+    {
+     "t": "A number on a folder or icon goes once you have opened the app",
+     "s": "now"
     }
    ]
   },
