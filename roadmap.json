@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T18:29:59Z",
+ "at": "2026-12-31T18:51:36Z",
  "releases": [
   {
    "name": "1.52",
@@ -886,6 +886,10 @@
    "items": [
     {
      "t": "Search settings show their results on small screens too",
+     "s": "now"
+    },
+    {
+     "t": "The last settings that showed nothing show themselves",
      "s": "now"
     }
    ]
