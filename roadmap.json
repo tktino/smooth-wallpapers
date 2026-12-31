@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T11:49:47Z",
+ "at": "2026-12-31T12:29:51Z",
  "releases": [
   {
    "name": "1.52",
@@ -866,7 +866,7 @@
   {
    "name": "1.74",
    "title": "Still under pages",
-   "state": "next",
+   "state": "now",
    "items": [
     {
      "t": "What a page covers completely stands still",
@@ -874,6 +874,10 @@
     },
     {
      "t": "Every settings change can be seen, on small screens too",
+     "s": "now"
+    },
+    {
+     "t": "Live skies, first four: Earth, Moon, your sky and the Sun today (may come one version later)",
      "s": "now"
     }
    ]
