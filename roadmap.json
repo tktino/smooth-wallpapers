@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T10:49:46Z",
+ "at": "2026-12-31T11:29:47Z",
  "releases": [
   {
    "name": "1.52",
@@ -859,6 +859,17 @@
     },
     {
      "t": "Tests on nine screen shapes",
+     "s": "now"
+    }
+   ]
+  },
+  {
+   "name": "1.74",
+   "title": "Still under pages",
+   "state": "next",
+   "items": [
+    {
+     "t": "What a page covers completely stands still",
      "s": "now"
     }
    ]
