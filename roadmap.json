@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T00:49:45Z",
+ "at": "2026-12-31T01:11:28Z",
  "releases": [
   {
    "name": "1.52",
@@ -812,7 +812,7 @@
     },
     {
      "t": "No more dark blink on the way home with a moving wallpaper",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Tests on five screen shapes",
