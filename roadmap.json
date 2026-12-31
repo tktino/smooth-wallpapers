@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T20:29:52Z",
+ "at": "2026-12-31T21:49:49Z",
  "releases": [
   {
    "name": "1.52",
@@ -821,8 +821,8 @@
    ]
   },
   {
-   "name": "1.74",
-   "title": "Real weather on home, and search that keeps your apps",
+   "name": "1.75",
+   "title": "Weather you can see",
    "state": "now",
    "items": [
     {
@@ -874,35 +874,28 @@
      "s": "done"
     },
     {
-     "t": "Tests on nine screen shapes",
-     "s": "now"
-    }
-   ]
-  },
-  {
-   "name": "1.75",
-   "title": "Settings that show themselves, and every recent app",
-   "state": "next",
-   "items": [
-    {
      "t": "Search settings show their results on small screens too",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "The last settings that showed nothing show themselves",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Glass over moving wallpapers takes less work",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "The list of recent apps counts every app Prism opens, and shows all",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Lines break where the words allow it",
-     "s": "now"
+     "s": "done"
+    },
+    {
+     "t": "Tests on nine screen shapes",
+     "s": "next"
     }
    ]
   },
