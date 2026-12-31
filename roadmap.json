@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T00:29:49Z",
+ "at": "2026-12-31T00:49:45Z",
  "releases": [
   {
    "name": "1.52",
@@ -809,6 +809,10 @@
     {
      "t": "A notice shows the page under it",
      "s": "done"
+    },
+    {
+     "t": "No more dark blink on the way home with a moving wallpaper",
+     "s": "now"
     },
     {
      "t": "Tests on five screen shapes",
