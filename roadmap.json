@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T21:49:49Z",
+ "at": "2026-12-31T22:09:54Z",
  "releases": [
   {
    "name": "1.52",
@@ -901,12 +901,16 @@
   },
   {
    "name": "1.76",
-   "title": "Prism lying down",
+   "title": "Prism lying down, and a record that winds back",
    "state": "later",
    "items": [
     {
      "t": "A phone turned on its side, first for those who choose it",
      "s": "next"
+    },
+    {
+     "t": "Turning the record takes the song's time along",
+     "s": "now"
     }
    ]
   },
