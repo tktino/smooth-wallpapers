@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T12:29:51Z",
+ "at": "2026-12-31T13:29:48Z",
  "releases": [
   {
    "name": "1.52",
@@ -855,6 +855,10 @@
     },
     {
      "t": "The question about a wallpaper set by another app is no longer lost",
+     "s": "done"
+    },
+    {
+     "t": "The gray lines in the settings list are readable over a wallpaper at night",
      "s": "done"
     },
     {
