@@ -19,7 +19,7 @@ python3 tools/themes.py --check       change nothing, fail when something is wro
 
 ## themes.json
 
-`format` is 1. A launcher that does not know the number leaves the list alone. `updated` is the day of the newest theme. `shelves` are the rows of the store, in their order: `id`, `name`, `about` and the ids of its `themes`. They are written in `themes/shelves.json`, where a shelf names its themes or takes all of one `kind`. A theme may stand on several and stands on one at least. Everything on them is free: there is no price in this format and no place for one. `themes` holds what is in every `theme.json`, and `preview` (`day`, `night`), `files` (`path`, `bytes`, `sha256`, `w`, `h` for every picture) and `bytes`, all of them together. `needs` is the version of this format that a theme needs.
+`format` is 1. A launcher that does not know the number leaves the list alone. `updated` is the day of the newest theme. `shelves` are the rows of the store, in their order: `id`, `name`, `about` and the ids of its `themes`. They are written in `themes/shelves.json`, where a shelf names its themes or takes all of one `kind`. A theme may stand on several and stands on one at least. The shelf `new` holds every theme, the newest first, so a new theme goes to its front. Everything on them is free: there is no price in this format and no place for one. `themes` holds what is in every `theme.json`, and `preview` (`day`, `night`), `files` (`path`, `bytes`, `sha256`, `w`, `h` for every picture) and `bytes`, all of them together. `needs` is the version of this format that a theme needs.
 
 ## theme.json
 

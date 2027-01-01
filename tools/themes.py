@@ -218,6 +218,10 @@ def shelves(l, need):
         t = s.get("themes") or [x["id"] for x in l if x["kind"] == s.get("kind")]
         need(t and len(set(t)) == len(t) and set(t) <= set(ids), f"shelves.json: {s['id']} is empty, says one twice or names {sorted(set(t) - set(ids))}")
         out.append({"id": s["id"], "name": s["name"], "about": s["about"], "themes": t})
+        if s["id"] == "new":  # every theme, the newest first. A new one goes to the front
+            day = {x["id"]: x["added"] for x in l}
+            need(set(t) == set(ids), f"shelves.json: new lacks {sorted(set(ids) - set(t))}, put them at its front")
+            need([day.get(i, "") for i in t] == sorted((day.get(i, "") for i in t), reverse=True), "shelves.json: new does not go from the newest to the oldest")
     need(len({s["id"] for s in out}) == len(out), "shelves.json: two shelves with one id")
     need(set(ids) == {t for s in out for t in s["themes"]}, "shelves.json: a theme stands on no shelf")
     return out
