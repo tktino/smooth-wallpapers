@@ -1,0 +1,21 @@
+{
+  "id": "ink-lanterns",
+  "name": "Ink Lanterns",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Paper lanterns rising over the water at night.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "lantern",
+    "festival"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

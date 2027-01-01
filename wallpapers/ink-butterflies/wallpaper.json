@@ -1,0 +1,21 @@
+{
+  "id": "ink-butterflies",
+  "name": "Ink Butterflies",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Butterflies over a field of flowers.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "butterfly",
+    "flowers"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ink-city-rain",
+  "name": "Ink City Rain",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Rain over a city, windows going on and off.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "city",
+    "rain"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

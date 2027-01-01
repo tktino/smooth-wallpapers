@@ -1,0 +1,22 @@
+{
+  "id": "ink-pond",
+  "name": "Ink Pond",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Rain on a pond, rings opening on the water.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "rain",
+    "pond",
+    "water"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

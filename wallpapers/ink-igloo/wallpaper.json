@@ -1,0 +1,21 @@
+{
+  "id": "ink-igloo",
+  "name": "Ink Igloo",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A warm light in an igloo, snow coming down.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "igloo",
+    "arctic"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

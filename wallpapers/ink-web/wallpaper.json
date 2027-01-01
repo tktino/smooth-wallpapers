@@ -1,0 +1,21 @@
+{
+  "id": "ink-web",
+  "name": "Ink Web",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A spider web with the dew still on it.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "spider",
+    "web"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

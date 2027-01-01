@@ -1,0 +1,21 @@
+{
+  "id": "ink-lava",
+  "name": "Ink Lamp",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A lamp whose slow drops rise and fall.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "lamp",
+    "room"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

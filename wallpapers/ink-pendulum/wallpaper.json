@@ -1,0 +1,21 @@
+{
+  "id": "ink-pendulum",
+  "name": "Ink Pendulum",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A tall clock whose pendulum keeps time.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "clock",
+    "room"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

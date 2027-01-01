@@ -1,0 +1,21 @@
+{
+  "id": "ink-candle",
+  "name": "Ink Candle",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A candle on a desk with a stack of books.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "candle",
+    "books"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

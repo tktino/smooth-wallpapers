@@ -1,0 +1,21 @@
+{
+  "id": "ink-waterfall",
+  "name": "Ink Falls",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Water falling between two cliffs into a pool.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "waterfall",
+    "cliffs"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ink-lighthouse",
+  "name": "Ink Lighthouse",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A lighthouse on its rock, the sea moving and gulls going by; at night the light comes round.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "lighthouse",
+    "sea"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

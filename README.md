@@ -269,13 +269,13 @@ Soft colors, loose strokes and slow skies.
 
 Small pictures of big pixels, always moving.
 
-| **Far Light** | **Turning Light** | **Campfire** | **Ramen Stand** |
+| **Ink Airship** | **Ink Aurora** | **Ink Balloon** | **Ink Bamboo** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/far-light/preview/tall.webp" width="200" alt="Far Light"> | <img src="wallpapers/turning-light/preview/motion.webp" width="200" alt="Turning Light"> | <img src="wallpapers/campfire/preview/motion.webp" width="200" alt="Campfire"> | <img src="wallpapers/ramen/preview/motion.webp" width="200" alt="Ramen Stand"> |
-| A wide bay in small square dots, one sail, and a lighthouse that wakes up at night. It moves in Turning Light. | The bay of Far Light: the boat rocks by day, and at night the lighthouse turns. | A fire, a tent and more stars than you can count. | Rain on the roof, soup on the counter. |
-|  | <img src="wallpapers/turning-light/preview/thumb-night.webp" width="100" alt="Turning Light, night"> | <img src="wallpapers/campfire/preview/thumb-day.webp" width="100" alt="Campfire, day"> | <img src="wallpapers/ramen/preview/thumb-day.webp" width="100" alt="Ramen Stand, day"> |
+| <img src="wallpapers/ink-airship/preview/motion.webp" width="200" alt="Ink Airship"> | <img src="wallpapers/ink-aurora/preview/motion.webp" width="200" alt="Ink Aurora"> | <img src="wallpapers/ink-balloon/preview/motion.webp" width="200" alt="Ink Balloon"> | <img src="wallpapers/ink-bamboo/preview/motion.webp" width="200" alt="Ink Bamboo"> |
+| An airship drifting over the roofs. | Northern lights over a cabin by a frozen lake. | A balloon crossing the hills on a still morning. | Bamboo moving in a light wind. |
+| <img src="wallpapers/ink-airship/preview/thumb-night.webp" width="100" alt="Ink Airship, night"> | <img src="wallpapers/ink-aurora/preview/thumb-night.webp" width="100" alt="Ink Aurora, night"> | <img src="wallpapers/ink-balloon/preview/thumb-night.webp" width="100" alt="Ink Balloon, night"> | <img src="wallpapers/ink-bamboo/preview/thumb-night.webp" width="100" alt="Ink Bamboo, night"> |
 
-[See all 13](gallery/live-pixels.md)
+[See all 88](gallery/live-pixels.md)
 
 ### Nature
 

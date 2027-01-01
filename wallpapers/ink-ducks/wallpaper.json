@@ -1,0 +1,21 @@
+{
+  "id": "ink-ducks",
+  "name": "Ink Ducklings",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A duck leading her ducklings across the pond.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "duck",
+    "pond"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

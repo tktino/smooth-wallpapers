@@ -1,0 +1,21 @@
+{
+  "id": "ink-submarine",
+  "name": "Ink Submarine",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A small submarine looking around with its light.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "submarine",
+    "sea"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

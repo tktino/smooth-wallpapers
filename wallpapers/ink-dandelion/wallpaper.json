@@ -1,0 +1,21 @@
+{
+  "id": "ink-dandelion",
+  "name": "Ink Dandelion",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A dandelion giving its seeds to the wind.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "meadow",
+    "flower"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

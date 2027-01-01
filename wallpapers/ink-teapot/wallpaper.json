@@ -1,0 +1,21 @@
+{
+  "id": "ink-teapot",
+  "name": "Ink Teapot",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A pot and two cups, steam rising.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "tea",
+    "still life"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

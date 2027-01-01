@@ -1,0 +1,21 @@
+{
+  "id": "ink-dragonfly",
+  "name": "Ink Dragonfly",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Dragonflies hovering over the reeds.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "dragonfly",
+    "reeds"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

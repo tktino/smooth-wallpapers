@@ -1,0 +1,21 @@
+{
+  "id": "ink-swan",
+  "name": "Ink Swan",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A swan gliding past the reeds.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "swan",
+    "lake"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

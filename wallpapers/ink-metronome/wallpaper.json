@@ -1,0 +1,21 @@
+{
+  "id": "ink-metronome",
+  "name": "Ink Metronome",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A metronome keeping a slow time on top of a piano.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "music",
+    "still life"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

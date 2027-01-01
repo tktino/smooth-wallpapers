@@ -1,0 +1,21 @@
+{
+  "id": "ink-meteors",
+  "name": "Ink Meteors",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Shooting stars over somebody watching from a hill.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "stars",
+    "meteor"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

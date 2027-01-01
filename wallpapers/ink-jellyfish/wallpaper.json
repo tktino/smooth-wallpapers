@@ -1,0 +1,21 @@
+{
+  "id": "ink-jellyfish",
+  "name": "Ink Jellyfish",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Jellyfish rising slowly in dark water.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "jellyfish",
+    "sea"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

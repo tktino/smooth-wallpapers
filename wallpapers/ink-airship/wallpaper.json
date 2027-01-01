@@ -1,0 +1,21 @@
+{
+  "id": "ink-airship",
+  "name": "Ink Airship",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "An airship drifting over the roofs.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "airship",
+    "city"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

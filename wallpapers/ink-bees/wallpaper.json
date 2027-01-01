@@ -1,0 +1,21 @@
+{
+  "id": "ink-bees",
+  "name": "Ink Hive",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Bees coming and going from a hive in the orchard.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "bees",
+    "garden"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

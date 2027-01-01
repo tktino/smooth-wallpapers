@@ -1,0 +1,21 @@
+{
+  "id": "ink-octopus",
+  "name": "Ink Octopus",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "An octopus curling and uncurling on the sea floor.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "octopus",
+    "sea"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ink-hourglass",
+  "name": "Ink Hourglass",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Sand running through a glass.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "time",
+    "still life"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}
