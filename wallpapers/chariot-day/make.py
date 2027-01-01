@@ -67,8 +67,7 @@ def parts(x, y, z):
         g = np.minimum(g, box(X, Y - 1.95, Z, 1.80, 0.045, 1.86, 0.01))
         g = np.minimum(g, box(X, Y - 4.05, Z, 1.52, 0.05, 1.52, 0.01))
         go = low(go, g * s)
-        w = 0.05 * np.sin(X * 9)
-        fl = low(fl, np.minimum(np.maximum(np.hypot(X, Z) - 0.018, np.abs(Y - 8.85) - 0.6), np.maximum(np.maximum(np.abs(Z - w) - 0.016, np.abs(Y - 9.18) - 0.24 * np.clip(1 - (X - 0.0) / 0.9, 0, 1)), np.maximum(-X, X - 0.86))) * s * 0.7)
+        fl = low(fl, np.maximum(np.hypot(X, Z) - 0.018, np.abs(Y - 8.85) - 0.6) * s * 0.7)
         # four wooden horses in front
         for i in (-1.05, -0.35, 0.35, 1.05):
             U, V_ = X - i, Z - 2.55
@@ -182,4 +181,60 @@ def blow(n_, colors, top, low, way=1, seed=2.0, fall_=0):
     return out
 
 petals = blow(20, ("#FF9A20", "#FFD040", "#FF6A7A", "#FFFFFF"), -250, 70, seed=6.0, fall_=60)
-write(__file__, [*layers, *petals, shot.under("#C8A878")], ["#328AD0", "#78C0E8", "#CCE6EE", "#FFF0D0"], [0, 0.36, 0.60, 0.72], L, still=3)
+
+
+def flag(car, phase):
+    """A long pennant in the wind: four pictures of one wave that runs from the pole to the tip."""
+    a, b, s = car[:3]
+    x, y = shot.spot(a, 9.40 * s, b)
+    long_, high = int(round(shot.spot(a + 1.7 * s, 9.40 * s, b)[0] - x) / shot.cell), int(round(30 * s * s) / shot.cell)
+    pics, amp = [], max(2.0, high * 0.28)
+    for f in range(4):
+        g = Grid(long_, high + int(amp) * 2 + 2)
+        for u in range(long_):
+            k = u / long_
+            mid = high / 2 + amp + amp * k * math.sin(6.28319 * (k * 1.3 - f / 4))
+            half = high / 2 * (1 - 0.86 * k)
+            slope = math.cos(6.28319 * (k * 1.3 - f / 4))
+            for v in range(int(round(mid - half)), int(round(mid + half)) + 1):
+                g.dot(u, v, "g" if abs(v - mid) > half - 1 and u % 3 < 2 else "d" if slope < -0.35 else "r")
+        pics.append(g.rows)
+    return frames(pics, {"r": "#E02A34", "d": "#B01828", "g": "#F8C840"}, shot.cell, 1.2, 0.72, shot.at, (x, y), (0, (amp + 0.5) / (high + int(amp) * 2 + 2)), phase=phase)
+
+
+def cloud(off_y, puffs, seed, alpha):
+    """One cloud of uneven heaps to every repeat of the sky; it drifts by one repeat in a loop."""
+    g = Grid(232, 30)
+    for i, (cx, up, r) in enumerate(puffs):
+        g.disc(cx, up, r * 1.5, r, "a")
+    lo, hi = min(c - r for c, _, r in puffs), max(c + r for c, _, r in puffs)
+    g.box(lo, 21, hi - lo, 3, "a")
+    rows = ["".join("." if y > 23 else "b" if c == "a" and (y > 20 or y > 17 and (x + y) % 2 == 0) else c for x, c in enumerate(r)) for y, r in enumerate(g.rows)]
+    return pixels(rows, {"a": "#F4FAFF", "b": "#C4DEF2"}, shot.cell, 0.05, (0.5, shot.at[1]), (0, off_y), (0.5, 0.5), alpha=alpha, tile=True, moves=[move("x", 24, 0, 232 * shot.cell, ease="line", phase=seed)])
+
+
+def flock(off_y, places, seconds, phase, way):
+    pics = []
+    for up in (True, False):
+        g = Grid(52, 26)
+        for x, y in places:
+            for i in range(1, 5):
+                h = y + (-((i + 1) // 2) if up else (i + 1) // 2) + (1 if i == 4 and up else 0)
+                g.dot(x - i, h, "a"); g.dot(x + i, h, "a")
+            g.dot(x, y, "a"); g.dot(x, y + 1, "a")
+        pics.append(g.rows)
+    return frames(pics, {"a": "#2A3048"}, shot.cell, 0.8, 0.3, shot.at, (0, off_y), moves=[move("x", seconds, -520 * way, 520 * way, phase=phase, ease="line"), move("y", 8, 0, -8, 0, phase=phase)])
+
+
+def dust(i):
+    """Dust that the wind lifts off the road and lays down again."""
+    a, b = float(chance(i, 11.0)), float(chance(i, 12.0))
+    rows = ([".aa.", "aaaa", ".aa."], ["aa.", ".aa"], [".a.", "aaa"])[i % 3]
+    t = (6, 8, 12)[i % 3]
+    return pixels(rows, {"a": ("#F0DCB4", "#FFF0D4")[i % 2]}, shot.cell, 0.8, shot.at, (-170 + 340 * a, 4 + 100 * b), moves=[move("x", t, 0, 70, phase=a, ease="line"), move("y", t, 0, -16, 0, phase=a), move("alpha", t, 0, 0.95, 0, phase=a)])
+
+
+clouds = [cloud(-318, [(30, 20, 4), (42, 15, 7), (55, 12, 9), (70, 17, 6), (82, 20, 4)], 0.05, 0.85), cloud(-168, [(150, 20, 4), (163, 16, 6), (176, 19, 5), (196, 21, 3)], 0.40, 0.7)]
+birds = [] if MOOD == "night" else flock(-352, [(8, 9), (22, 5), (34, 13), (46, 8)], 24, 0.25, 1) + flock(-258, [(14, 8), (30, 14)], 24, 0.75, -1)
+flags = [l for car, ph in zip(CARS, (0.0, 0.35, 0.65)) for l in flag(car, ph)]
+write(__file__, [*clouds, *birds, *layers, *flags, *[dust(i) for i in range(12)], *petals, shot.under("#C8A878")], ["#328AD0", "#78C0E8", "#CCE6EE", "#FFF0D0"], [0, 0.36, 0.60, 0.72], L, still=3)
