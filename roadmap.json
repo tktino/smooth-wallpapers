@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T15:29:47Z",
+ "at": "2027-01-01T15:49:51Z",
  "releases": [
   {
    "name": "1.52",
@@ -933,6 +933,10 @@
    "items": [
     {
      "t": "Stacks in the dock hold only your apps",
+     "s": "now"
+    },
+    {
+     "t": "A tall stack of apps rolls down to within reach of your thumb",
      "s": "now"
     },
     {
