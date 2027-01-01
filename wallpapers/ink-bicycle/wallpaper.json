@@ -1,0 +1,21 @@
+{
+  "id": "ink-bicycle",
+  "name": "Ink Bicycle",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A bicycle by a lamp post while the leaves come down.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "bicycle",
+    "autumn"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ink-frog",
+  "name": "Ink Frog",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A frog on a lily pad, waiting for something to fly by.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "frog",
+    "pond"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

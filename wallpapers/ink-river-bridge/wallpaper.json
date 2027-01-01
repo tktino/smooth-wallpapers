@@ -1,0 +1,21 @@
+{
+  "id": "ink-river-bridge",
+  "name": "Ink Bridge",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "An old bridge over a slow river, a paper boat going under.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "bridge",
+    "river"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

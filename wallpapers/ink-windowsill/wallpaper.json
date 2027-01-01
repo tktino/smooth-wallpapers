@@ -1,0 +1,22 @@
+{
+  "id": "ink-windowsill",
+  "name": "Ink Windowsill",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A cat on the sill, its tail swinging, snow outside.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "cat",
+    "window",
+    "snow"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ink-ferris",
+  "name": "Ink Wheel",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A big wheel turning above the fairground.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "fair",
+    "wheel"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

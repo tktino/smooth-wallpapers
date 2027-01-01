@@ -1,0 +1,21 @@
+{
+  "id": "ink-observatory",
+  "name": "Ink Observatory",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A telescope looking out from its dome.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "observatory",
+    "stars"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ink-snail",
+  "name": "Ink Snail",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A snail on its long way past the toadstools.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "snail",
+    "forest"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

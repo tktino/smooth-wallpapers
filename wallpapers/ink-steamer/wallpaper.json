@@ -1,0 +1,21 @@
+{
+  "id": "ink-steamer",
+  "name": "Ink Steamer",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "An old steamer on the horizon, trailing smoke.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "ship",
+    "sea"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

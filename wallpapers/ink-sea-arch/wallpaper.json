@@ -1,0 +1,21 @@
+{
+  "id": "ink-sea-arch",
+  "name": "Ink Arch",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Waves running through an arch of rock.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "coast",
+    "arch"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

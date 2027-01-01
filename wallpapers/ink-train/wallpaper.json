@@ -1,0 +1,21 @@
+{
+  "id": "ink-train",
+  "name": "Ink Viaduct",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A train crossing a viaduct of stone arches.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "train",
+    "bridge"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

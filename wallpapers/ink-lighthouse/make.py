@@ -4,13 +4,16 @@ import pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
 from inklive import *
 
+Y, X = fine()                                                    # the finer dot
+
+
 def paint(p):
     n = p.night
     v = np.clip((34 - Y) / 34, 0, 1) + .04 if not n else 0 * Y
     if n:
         r = np.random.default_rng(2)
         for _ in range(70):
-            v[int(r.integers(4, 80)), int(r.integers(W))] = 1
+            v[ellipse(r.uniform(0, W), r.uniform(4, 80), .6, .6)] = 1
     sea = Y >= 96
     v = np.where(sea, (.34 + .3 * np.clip((Y - 96) / 54, 0, 1)) * (1 if not n else .25), v)
     v = np.where((Y >= 96) & (Y < 97), 1 if not n else .6, v)
@@ -44,17 +47,19 @@ def paint(p):
             p.over(light, None, 141 - 71 if side < 0 else 154, 33 - 30, turns(8, 8, q))
     # the swell: two rows of crests that roll past each other
     for row, step, every, seed in ((100, 64, 8, 1), (117, 64, 6, 2), (137, 64, 4, 3)):
-        y, x = grid(9, 256)
+        y, x = strip(9)
+        x = x / 2
         crest = (np.abs(y - 5 + 3.4 * np.abs(np.sin((x + seed * 11) * np.pi / 32)) ** .6 - 1) < .8) & (np.sin((x + seed * 23) * np.pi / 16) > -.35)
-        shift = [round(step * i / (every * 4)) * (1 if seed % 2 else -1) for i in range(every * 4)]
+        shift = [round(step * i / (every * 4)) * 5 / 9 * (1 if seed % 2 else -1) for i in range(every * 4)]
         p.over(crest, grow(crest) & ~crest if not n else None, 0, row - 5, [steps("x", every, shift)], tile=True)
     if not n:
         for q in range(1):
-            y, x = grid(34, 256)
+            y, x = strip(34)
+            x = x / 1.8
             lift = 3 if q == 0 else -2
             m = np.zeros(y.shape, bool)
             for cx, cy in ((60, 8), (88, 24), (210, 6)):
                 m |= seg(cx, cy, cx - 4, cy - lift, .8, y, x) | seg(cx - 4, cy - lift, cx - 7, cy + 1 - lift, .6, y, x) | seg(cx, cy, cx + 4, cy - lift, .8, y, x) | seg(cx + 4, cy - lift, cx + 7, cy + 1 - lift, .6, y, x)
-            p.over(m, None, 0, 34, glide("x", 24, 256), tile=True, depth=.8, halo=1)
+            p.over(m, None, 0, 34, glide("x", 24, 256 * 5 / 9), tile=True, depth=.8, halo=1)
 
 write(__file__, 'Ink Lighthouse', 'A lighthouse on its rock, the sea moving and gulls going by; at night the light comes round.', ['lighthouse', 'sea'], paint, 24)

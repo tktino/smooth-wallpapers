@@ -1,0 +1,21 @@
+{
+  "id": "ink-kite",
+  "name": "Ink Kite",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A kite tugging above the hills.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "kite",
+    "wind"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

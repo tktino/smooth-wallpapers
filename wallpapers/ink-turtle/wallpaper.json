@@ -1,0 +1,21 @@
+{
+  "id": "ink-turtle",
+  "name": "Ink Turtle",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A sea turtle rowing slowly through the water.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "turtle",
+    "sea"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

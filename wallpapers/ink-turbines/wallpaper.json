@@ -1,0 +1,21 @@
+{
+  "id": "ink-turbines",
+  "name": "Ink Turbines",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Wind turbines turning on the ridges.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "wind",
+    "hills"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

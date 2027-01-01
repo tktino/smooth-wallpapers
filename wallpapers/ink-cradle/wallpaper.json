@@ -1,0 +1,21 @@
+{
+  "id": "ink-cradle",
+  "name": "Ink Cradle",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Five steel balls clicking back and forth.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "physics",
+    "still life"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

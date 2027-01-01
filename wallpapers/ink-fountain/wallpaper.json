@@ -1,0 +1,21 @@
+{
+  "id": "ink-fountain",
+  "name": "Ink Fountain",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A fountain playing in a quiet square.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "fountain",
+    "square"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

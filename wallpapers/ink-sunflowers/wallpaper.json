@@ -1,0 +1,21 @@
+{
+  "id": "ink-sunflowers",
+  "name": "Ink Sunflowers",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Sunflowers nodding in a field.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "sunflower",
+    "summer"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

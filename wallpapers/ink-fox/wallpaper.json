@@ -1,0 +1,21 @@
+{
+  "id": "ink-fox",
+  "name": "Ink Fox",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A fox sitting in the snow, its tail keeping warm.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "fox",
+    "winter"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

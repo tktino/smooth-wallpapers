@@ -269,13 +269,13 @@ Soft colors, loose strokes and slow skies.
 
 Small pictures of big pixels, always moving.
 
-| **Ink Koi** | **Ink Lighthouse** | **Ink Mill** | **Ink Pines** |
+| **Ink Airship** | **Ink Aurora** | **Ink Balloon** | **Ink Bamboo** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/ink-koi/preview/motion.webp" width="200" alt="Ink Koi"> | <img src="wallpapers/ink-lighthouse/preview/motion.webp" width="200" alt="Ink Lighthouse"> | <img src="wallpapers/ink-mill/preview/motion.webp" width="200" alt="Ink Mill"> | <img src="wallpapers/ink-pines/preview/motion.webp" width="200" alt="Ink Pines"> |
-| Two koi circling each other under still water. | A lighthouse on its rock, the sea moving and gulls going by; at night the light comes round. | A windmill turning on its hill under drifting clouds. | Snow over a cabin in the pines, smoke rising. |
-| <img src="wallpapers/ink-koi/preview/thumb-night.webp" width="100" alt="Ink Koi, night"> | <img src="wallpapers/ink-lighthouse/preview/thumb-night.webp" width="100" alt="Ink Lighthouse, night"> | <img src="wallpapers/ink-mill/preview/thumb-night.webp" width="100" alt="Ink Mill, night"> | <img src="wallpapers/ink-pines/preview/thumb-night.webp" width="100" alt="Ink Pines, night"> |
+| <img src="wallpapers/ink-airship/preview/motion.webp" width="200" alt="Ink Airship"> | <img src="wallpapers/ink-aurora/preview/motion.webp" width="200" alt="Ink Aurora"> | <img src="wallpapers/ink-balloon/preview/motion.webp" width="200" alt="Ink Balloon"> | <img src="wallpapers/ink-bamboo/preview/motion.webp" width="200" alt="Ink Bamboo"> |
+| An airship drifting over the roofs. | Northern lights over a cabin by a frozen lake. | A balloon crossing the hills on a still morning. | Bamboo moving in a light wind. |
+| <img src="wallpapers/ink-airship/preview/thumb-night.webp" width="100" alt="Ink Airship, night"> | <img src="wallpapers/ink-aurora/preview/thumb-night.webp" width="100" alt="Ink Aurora, night"> | <img src="wallpapers/ink-balloon/preview/thumb-night.webp" width="100" alt="Ink Balloon, night"> | <img src="wallpapers/ink-bamboo/preview/thumb-night.webp" width="100" alt="Ink Bamboo, night"> |
 
-[See all 19](gallery/live-pixels.md)
+[See all 88](gallery/live-pixels.md)
 
 ### Nature
 

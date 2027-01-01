@@ -1,0 +1,21 @@
+{
+  "id": "ink-bats",
+  "name": "Ink Castle",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Bats leaving the towers of an old castle.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "castle",
+    "bats"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

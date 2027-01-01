@@ -1,0 +1,21 @@
+{
+  "id": "ink-rowing",
+  "name": "Ink Rowing",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A rower crossing a misty lake.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "lake",
+    "boat"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}
