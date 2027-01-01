@@ -1684,6 +1684,33 @@
    }
   },
   {
+   "id": "dot-matrix",
+   "name": "Dot Matrix",
+   "about": "Every sign on a grid of 36 dots, as a reading screen would show it.",
+   "tags": [
+    "e-paper",
+    "dots",
+    "black and white",
+    "minimal",
+    "pixel"
+   ],
+   "colors": [
+    "#1A1A1B",
+    "#E8E8E2"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2027-01-01",
+   "dots": 36,
+   "needs": 2,
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "night"
+   }
+  },
+  {
    "id": "folder-for-each",
    "name": "A Folder for Each",
    "about": "The same pale blue folder for every app, with its sign cut into the corner.",

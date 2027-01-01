@@ -1,0 +1,64 @@
+{
+  "id": "quiet-page",
+  "name": "Quiet Page",
+  "kind": "scene",
+  "about": "Ink on paper, like a reading screen. By night the page turns black.",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "added": "2027-01-01",
+  "wallpaper": "quiet-page",
+  "icons": "dot-matrix",
+  "shape": "Soft",
+  "font": "Lora",
+  "corner": 10,
+  "day": {
+    "ink": "#1A1A1B",
+    "panel": "#F1EFE8",
+    "accent": "#4A4A4D",
+    "plates": [
+      "day/plate-0.webp"
+    ],
+    "sign": {
+      "color": "#1A1A1B"
+    },
+    "card": {
+      "tile": "day/tile.webp",
+      "border": "day/border.webp",
+      "slice": 120,
+      "corner": 30,
+      "inset": 18
+    },
+    "dock": {
+      "tile": "day/tile.webp",
+      "border": "day/dock.webp",
+      "slice": 120,
+      "corner": 60,
+      "inset": 18
+    }
+  },
+  "night": {
+    "ink": "#E4E4DE",
+    "panel": "#1A1A1C",
+    "accent": "#B4B4AE",
+    "plates": [
+      "night/plate-0.webp"
+    ],
+    "sign": {
+      "color": "#E4E4DE"
+    },
+    "card": {
+      "tile": "night/tile.webp",
+      "border": "night/border.webp",
+      "slice": 120,
+      "corner": 30,
+      "inset": 18
+    },
+    "dock": {
+      "tile": "night/tile.webp",
+      "border": "night/dock.webp",
+      "slice": 120,
+      "corner": 60,
+      "inset": 18
+    }
+  }
+}

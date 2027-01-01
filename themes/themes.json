@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-28",
+ "updated": "2027-01-01",
  "shelves": [
   {
    "id": "front",
@@ -150,7 +150,8 @@
     "one-quiet-lily",
     "clear-desk",
     "down-to-the-bay",
-    "still-turning"
+    "still-turning",
+    "quiet-page"
    ]
   },
   {
@@ -13215,6 +13216,146 @@
      "slice": 120,
      "corner": 96,
      "inset": 24
+    }
+   }
+  },
+  {
+   "id": "quiet-page",
+   "name": "Quiet Page",
+   "kind": "scene",
+   "about": "Ink on paper, like a reading screen. By night the page turns black.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2027-01-01",
+   "wallpaper": "quiet-page",
+   "icons": "dot-matrix",
+   "shape": "Soft",
+   "font": "Lora",
+   "corner": 10,
+   "needs": 1,
+   "preview": {
+    "day": {
+     "path": "themes/quiet-page/preview/day.webp",
+     "bytes": 104790,
+     "sha256": "a3c871809956ec2bd1eebdb4ec80afee2d909437e0e0a2706525316d9b2a794d",
+     "w": 540,
+     "h": 1170
+    },
+    "night": {
+     "path": "themes/quiet-page/preview/night.webp",
+     "bytes": 78334,
+     "sha256": "35f18dbefbb35bb5e49e873c2d0b5ff48ebebd37f8463b2f1f7a1bf5a2ece7fb",
+     "w": 540,
+     "h": 1170
+    }
+   },
+   "files": {
+    "day/border.webp": {
+     "path": "themes/quiet-page/day/border.webp",
+     "bytes": 304,
+     "sha256": "1c73b8a5217dfa3c2dfb9b44bcbaa7f151c75da792235ef90438dba911ccef2f",
+     "w": 360,
+     "h": 360
+    },
+    "day/dock.webp": {
+     "path": "themes/quiet-page/day/dock.webp",
+     "bytes": 380,
+     "sha256": "9136fc312a5b973114d486868ca29c44ccd6a9116780d7cbdc0a5523c3702c31",
+     "w": 360,
+     "h": 360
+    },
+    "day/plate-0.webp": {
+     "path": "themes/quiet-page/day/plate-0.webp",
+     "bytes": 1542,
+     "sha256": "68783b3cd4dc538bcdee2e8f2424e84c532fce68afa52e2abc1a30080694268c",
+     "w": 432,
+     "h": 432
+    },
+    "day/tile.webp": {
+     "path": "themes/quiet-page/day/tile.webp",
+     "bytes": 670,
+     "sha256": "ba90dd2c5f98073ee5ac5742c35f7fe4e57b7814a137cd009b3cbeb5ae16bc21",
+     "w": 192,
+     "h": 192
+    },
+    "night/border.webp": {
+     "path": "themes/quiet-page/night/border.webp",
+     "bytes": 304,
+     "sha256": "191b2fd8e7e1637dfaf775b8f7d9b6a16316dd2f4bdd08b436891031ea77f82b",
+     "w": 360,
+     "h": 360
+    },
+    "night/dock.webp": {
+     "path": "themes/quiet-page/night/dock.webp",
+     "bytes": 386,
+     "sha256": "8adffa05e85652ebff770184f8b59f2828f3045a44213ea19c39f1800efee344",
+     "w": 360,
+     "h": 360
+    },
+    "night/plate-0.webp": {
+     "path": "themes/quiet-page/night/plate-0.webp",
+     "bytes": 3654,
+     "sha256": "8674ae42c4cb1bc1ed2f2f8fcfd7229d3f1a8972110526a35b3a4d4688315d39",
+     "w": 432,
+     "h": 432
+    },
+    "night/tile.webp": {
+     "path": "themes/quiet-page/night/tile.webp",
+     "bytes": 836,
+     "sha256": "7b04c9a06641535518133b4e5a36b074f9a58e4a9530f2361325bfaaf48fca62",
+     "w": 192,
+     "h": 192
+    }
+   },
+   "bytes": 8076,
+   "day": {
+    "ink": "#1A1A1B",
+    "panel": "#F1EFE8",
+    "accent": "#4A4A4D",
+    "plates": [
+     "day/plate-0.webp"
+    ],
+    "sign": {
+     "color": "#1A1A1B"
+    },
+    "card": {
+     "tile": "day/tile.webp",
+     "border": "day/border.webp",
+     "slice": 120,
+     "corner": 30,
+     "inset": 18
+    },
+    "dock": {
+     "tile": "day/tile.webp",
+     "border": "day/dock.webp",
+     "slice": 120,
+     "corner": 60,
+     "inset": 18
+    }
+   },
+   "night": {
+    "ink": "#E4E4DE",
+    "panel": "#1A1A1C",
+    "accent": "#B4B4AE",
+    "plates": [
+     "night/plate-0.webp"
+    ],
+    "sign": {
+     "color": "#E4E4DE"
+    },
+    "card": {
+     "tile": "night/tile.webp",
+     "border": "night/border.webp",
+     "slice": 120,
+     "corner": 30,
+     "inset": 18
+    },
+    "dock": {
+     "tile": "night/tile.webp",
+     "border": "night/dock.webp",
+     "slice": 120,
+     "corner": 60,
+     "inset": 18
     }
    }
   },
