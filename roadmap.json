@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T18:29:49Z",
+ "at": "2027-01-01T19:09:50Z",
  "releases": [
   {
    "name": "1.52",
@@ -959,9 +959,13 @@
   },
   {
    "name": "1.77",
-   "title": "A page that stays white",
+   "title": "Search with your favorites first",
    "state": "next",
    "items": [
+    {
+     "t": "Search shows favorite people, favorite apps and quick actions before you type",
+     "s": "now"
+    },
     {
      "t": "A light theme can keep its page white, with dark names that stay readable",
      "s": "next"
