@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T19:09:50Z",
+ "at": "2027-01-01T19:49:49Z",
  "releases": [
   {
    "name": "1.52",
@@ -968,6 +968,25 @@
     },
     {
      "t": "A light theme can keep its page white, with dark names that stay readable",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "1.78",
+   "title": "Search that learns, and living skies",
+   "state": "next",
+   "items": [
+    {
+     "t": "Search learns what you pick",
+     "s": "next"
+    },
+    {
+     "t": "Skies that follow your time and place",
+     "s": "next"
+    },
+    {
+     "t": "The privacy page says what these keep, before they go out",
      "s": "next"
     }
    ]
