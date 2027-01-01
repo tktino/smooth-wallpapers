@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T20:29:51Z",
+ "at": "2027-01-01T20:49:48Z",
  "releases": [
   {
    "name": "1.52",
@@ -990,7 +990,7 @@
      "s": "next"
     },
     {
-     "t": "A clock drawn in dots",
+     "t": "A clock style for reading, like print on e-paper",
      "s": "next"
     },
     {
