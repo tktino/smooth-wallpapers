@@ -140,13 +140,36 @@ def grid(h, w):
     return np.mgrid[0:h, 0:w].astype(float) if K == 1 else (np.mgrid[0:round(h * K), 0:round(w * K)] + .5) / K - .5
 
 
+def best_second(layers, loop):
+    """The second for the preview: when what crosses or rises through the picture is in view."""
+    from smooth_live import moved
+    movers = []
+    for n in layers:
+        far = [abs(k[1]) for m in n.get("moves", []) if m["what"] in "xy" and m.get("ease") == "line" for k in m["keys"]]
+        if not n.get("tile") and far and max(far) > 120:
+            movers.append((n, sum(c != "." for r in n["rows"] for c in r) * n["cell"] ** 2, len(n["rows"][0]) * n["cell"]))
+
+    def seen(t):
+        total = 0.0
+        for n, area, wide in movers:
+            m = moved(n, t)
+            x = n["off"][0] + m["x"]
+            inside = max(0.0, min(x + wide / 2, 170) - max(x - wide / 2, -170)) / min(wide, 340)
+            total += area * inside * m["alpha"]
+        return total
+
+    if not movers:
+        return 2.0
+    return max((i / 2 for i in range(2, loop * 2 - 1)), key=lambda t: (round(seen(t)), -abs(t - 2)))
+
+
 def write(here, name, about, tags, paint, loop):
     here = pathlib.Path(here).resolve().parent
     for night in (False, True):
         p = Picture(night)
         paint(p)
         top, low = (DAY["i"], DAY["p"]) if not night else (NIGHT["p"], NIGHT["p"])
-        live = {"format": 1, "loop": loop, "fps": 12, "clock": 1.0, "still": 2.0,
+        live = {"format": 1, "loop": loop, "fps": 12, "clock": 1.0, "still": best_second(p.layers, loop),
                 "ground": {"colors": [top, top, low, low], "at": [0, .6, .601, 1]}, "layers": p.layers}
         (here / ("live-night.json" if night else "live.json")).write_text(json.dumps(live, separators=(",", ":")) + "\n")
         print(here.name, "night" if night else "day", len(p.layers), "layers", len(json.dumps(live)) // 1024, "KB")
