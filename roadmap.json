@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T21:29:49Z",
+ "at": "2027-01-01T21:49:59Z",
  "releases": [
   {
    "name": "1.52",
@@ -959,47 +959,24 @@
   },
   {
    "name": "1.77",
-   "title": "Search with your favorites first",
+   "title": "Folder colors and a white page",
    "state": "now",
    "items": [
     {
-     "t": "Search shows favorite people, favorite apps and quick actions before you type",
+     "t": "A color of its own for each folder",
      "s": "now"
     },
     {
      "t": "A light theme can keep its page white, with dark names that stay readable",
-     "s": "next"
-    },
-    {
-     "t": "A color of its own for each folder",
      "s": "now"
-    }
-   ]
-  },
-  {
-   "name": "1.78",
-   "title": "Search that learns, and living skies",
-   "state": "next",
-   "items": [
-    {
-     "t": "Search learns what you pick",
-     "s": "next"
     },
     {
-     "t": "Skies that follow your time and place",
-     "s": "next"
+     "t": "Check for updates says you have the newest only after an answer",
+     "s": "now"
     },
     {
-     "t": "A clock style for reading, like print on e-paper",
-     "s": "next"
-    },
-    {
-     "t": "Looks that bring their own fonts",
-     "s": "next"
-    },
-    {
-     "t": "The privacy page says what these keep, before they go out",
-     "s": "next"
+     "t": "Tests on nine screen shapes",
+     "s": "now"
     }
    ]
   },
@@ -1022,6 +999,26 @@
     },
     {
      "t": "A theme's page says what changed in it",
+     "s": "next"
+    },
+    {
+     "t": "Looks that bring their own fonts",
+     "s": "next"
+    },
+    {
+     "t": "Search shows favorite people, favorite apps and quick actions before you type",
+     "s": "next"
+    },
+    {
+     "t": "The dock stays above the keyboard",
+     "s": "next"
+    },
+    {
+     "t": "Search learns what you pick",
+     "s": "next"
+    },
+    {
+     "t": "Skies that follow your time and place",
      "s": "next"
     }
    ]
