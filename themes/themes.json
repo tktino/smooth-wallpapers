@@ -107,6 +107,26 @@
    ]
   },
   {
+   "id": "updated",
+   "name": "Updated",
+   "about": "",
+   "themes": [
+    "quiet-arches",
+    "rose-marble",
+    "emerald-lounge",
+    "butter-check",
+    "liquid-chrome",
+    "shell-room",
+    "olive-linen",
+    "pool-house",
+    "stripe-pop",
+    "pebble-fish",
+    "cobalt-room",
+    "onyx-glow",
+    "plum-theater"
+   ]
+  },
+  {
    "id": "front",
    "name": "Start here",
    "about": "Homes to fall for",
@@ -389,6 +409,13 @@
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
+   "updated": "2026-12-28",
+   "changes": [
+    {
+     "day": "2026-12-28",
+     "what": "The room is drawn anew, with calmer walls behind the clock."
+    }
+   ],
    "wallpaper": "cobalt-room",
    "icons": "drawn-color",
    "shape": "Smooth",
@@ -780,6 +807,17 @@
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
+   "updated": "2026-12-29",
+   "changes": [
+    {
+     "day": "2026-12-29",
+     "what": "Every icon is drawn anew in kitchen enamel."
+    },
+    {
+     "day": "2026-12-28",
+     "what": "The room is drawn anew, with calmer walls behind the clock."
+    }
+   ],
    "wallpaper": "rose-marble",
    "icons": "enamel",
    "shape": "Soft",
@@ -975,6 +1013,17 @@
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
+   "updated": "2026-12-29",
+   "changes": [
+    {
+     "day": "2026-12-29",
+     "what": "New icons: green velvet cushions in brass frames."
+    },
+    {
+     "day": "2026-12-28",
+     "what": "The room is drawn anew, with calmer walls behind the clock."
+    }
+   ],
    "wallpaper": "emerald-lounge",
    "icons": "velvet-and-brass",
    "shape": "Circle",
@@ -1367,6 +1416,17 @@
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
+   "updated": "2026-12-30",
+   "changes": [
+    {
+     "day": "2026-12-30",
+     "what": "New icons: small things carved of alabaster, lit from behind."
+    },
+    {
+     "day": "2026-12-28",
+     "what": "The room is drawn anew, with calmer walls behind the clock."
+    }
+   ],
    "wallpaper": "quiet-arches",
    "icons": "alabaster",
    "shape": "Arch",
@@ -1562,6 +1622,13 @@
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
+   "updated": "2026-12-29",
+   "changes": [
+    {
+     "day": "2026-12-29",
+     "what": "New icons: things stacked from black and white rings."
+    }
+   ],
    "wallpaper": "butter-check",
    "icons": "balancing-act",
    "shape": "Circle",
@@ -2127,6 +2194,13 @@
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
+   "updated": "2026-12-29",
+   "changes": [
+    {
+     "day": "2026-12-29",
+     "what": "New icons: small things of polished metal."
+    }
+   ],
    "wallpaper": "liquid-chrome",
    "icons": "bright-metal",
    "shape": "Circle",
@@ -2322,6 +2396,17 @@
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
+   "updated": "2026-12-29",
+   "changes": [
+    {
+     "day": "2026-12-29",
+     "what": "Every icon is drawn anew, carved from soap."
+    },
+    {
+     "day": "2026-12-28",
+     "what": "The room is drawn anew, with calmer walls behind the clock."
+    }
+   ],
    "wallpaper": "shell-room",
    "icons": "pastel-shelf",
    "shape": "Flower",
@@ -2713,6 +2798,17 @@
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
+   "updated": "2026-12-29",
+   "changes": [
+    {
+     "day": "2026-12-29",
+     "what": "New icons: real things, like a red telephone and old keys."
+    },
+    {
+     "day": "2026-12-28",
+     "what": "The room is drawn anew, with calmer walls behind the clock."
+    }
+   ],
    "wallpaper": "olive-linen",
    "icons": "realistic",
    "shape": "Soft",
@@ -3278,6 +3374,13 @@
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
+   "updated": "2026-12-28",
+   "changes": [
+    {
+     "day": "2026-12-28",
+     "what": "The stone and the plaster are drawn finer."
+    }
+   ],
    "wallpaper": "onyx-glow",
    "icons": "drawn-night",
    "shape": "Circle",
@@ -3473,6 +3576,13 @@
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
+   "updated": "2026-12-29",
+   "changes": [
+    {
+     "day": "2026-12-29",
+     "what": "New icons: little plaster walls and steps in low sun."
+    }
+   ],
    "wallpaper": "pool-house",
    "icons": "pink-plaster",
    "shape": "Smooth",
@@ -4213,6 +4323,13 @@
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
+   "updated": "2026-12-28",
+   "changes": [
+    {
+     "day": "2026-12-28",
+     "what": "The room is drawn anew, with calmer walls behind the clock."
+    }
+   ],
    "wallpaper": "plum-theater",
    "icons": "glass-shelf",
    "shape": "Circle",
@@ -4409,6 +4526,13 @@
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-27",
+   "updated": "2026-12-29",
+   "changes": [
+    {
+     "day": "2026-12-29",
+     "what": "New icons: flat blocks with one fine thread."
+    }
+   ],
    "wallpaper": "stripe-pop",
    "icons": "blocks-and-thread",
    "shape": "Circle",
@@ -12809,6 +12933,13 @@
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2026-12-28",
+   "updated": "2026-12-29",
+   "changes": [
+    {
+     "day": "2026-12-29",
+     "what": "Every icon is drawn anew from beach finds."
+    }
+   ],
    "wallpaper": "pebble-fish",
    "icons": "little-stones",
    "shape": "Soft",

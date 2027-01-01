@@ -6,6 +6,8 @@
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",
   "added": "2026-12-27",
+ "updated": "2026-12-29",
+ "changes": [{"day": "2026-12-29", "what": "Every icon is drawn anew, carved from soap."}, {"day": "2026-12-28", "what": "The room is drawn anew, with calmer walls behind the clock."}],
   "wallpaper": "shell-room",
   "icons": "pastel-shelf",
   "shape": "Flower",

@@ -6,6 +6,8 @@
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",
   "added": "2026-12-27",
+ "updated": "2026-12-29",
+ "changes": [{"day": "2026-12-29", "what": "New icons: flat blocks with one fine thread."}],
   "wallpaper": "stripe-pop",
   "icons": "blocks-and-thread",
   "shape": "Circle",

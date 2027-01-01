@@ -22,7 +22,7 @@ SHAPES = ["Smooth", "Circle", "Soft", "Square", "Pebble", "Leaf", "Drop", "Arch"
 FONTS = ["Inter", "Nunito", "Lora", "Space Grotesk"]
 HEX = re.compile(r"#[0-9A-F]{6}$")
 FIELDS = {
-    "theme": ({"id", "name", "about", "by", "license", "added", "wallpaper", "shape", "font", "corner", "day", "night"}, {"needs", "kind", "ready", "icons", "place", "craft", "story", "sources"}),
+    "theme": ({"id", "name", "about", "by", "license", "added", "wallpaper", "shape", "font", "corner", "day", "night"}, {"needs", "kind", "ready", "updated", "changes", "icons", "place", "craft", "story", "sources"}),
     "light": ({"ink", "panel", "accent", "plates", "sign", "card"}, {"dock", "names"}),
     "sign": ({"color"}, {"image", "grid", "edge", "shadow", "dark", "rim"}),
     "card": ({"tile"}, {"border", "slice", "corner", "inset"})}
@@ -93,6 +93,10 @@ def check(folder):
         need(len(o["sources"]) >= 2 and all(s["url"].startswith("https://") and s["name"] for s in o["sources"]), "two sources at least, with name and https address")
     need(o["shape"] in SHAPES and o["font"] in FONTS and 0 <= o["corner"] <= 40, "shape, font or corner is not one the launcher has")
     need(o.get("ready") in (None, False), "ready is false, or left out")
+    if "updated" in o or "changes" in o:
+        c = o.get("changes") or []; days = [x.get("day", "") for x in c]
+        need(c and all(x.keys() == {"day", "what"} and re.fullmatch(r"\d{4}-\d\d-\d\d", x["day"]) and 0 < len(x["what"]) <= 90 for x in c), "changes: each has a day and one short sentence, 90 letters at most")
+        need(days == sorted(days, reverse=True) and bool(days) and o.get("updated") == days[0] and days[-1] > o["added"], "changes go from the newest to the oldest, all after the day it was added, and updated is the newest of them")
     need("icons" not in o or o["icons"] in {x["id"] for x in json.loads((ROOT / "icons/sets.json").read_text())["sets"]}, f"there is no icon set {o.get('icons')}")
     need((ROOT / "wallpapers" / o["wallpaper"] / "wallpaper.json").exists(), f"there is no wallpaper {o['wallpaper']}")
     for part in ("day", "night"):
@@ -200,7 +204,7 @@ def current(folder):
 def describe(folder):
     o = json.loads((folder / "theme.json").read_text())
     all_ = sorted(set(files(o, "day") + files(o, "night")))
-    x = {k: o[k] for k in ("id", "name", "kind", "place", "craft", "about", "story", "sources", "by", "license", "added", "wallpaper", "icons", "shape", "font", "corner") if k in o}
+    x = {k: o[k] for k in ("id", "name", "kind", "place", "craft", "about", "story", "sources", "by", "license", "added", "updated", "changes", "wallpaper", "icons", "shape", "font", "corner") if k in o}
     x["kind"] = o.get("kind", "craft")
     x["needs"] = o.get("needs", 1)
     x["preview"] = {p: entry(folder / "preview" / f"{p}.webp") for p in ("day", "night")}
@@ -222,6 +226,10 @@ def shelves(l, need):
             day = {x["id"]: x["added"] for x in l}
             need(set(t) == set(ids), f"shelves.json: new lacks {sorted(set(ids) - set(t))}, put them at its front")
             need([day.get(i, "") for i in t] == sorted((day.get(i, "") for i in t), reverse=True), "shelves.json: new does not go from the newest to the oldest")
+    need(not any(s["id"] == "updated" for s in out), "shelves.json: updated is made from the themes, do not write it")
+    changed = sorted((x for x in l if "updated" in x), key=lambda x: x["updated"], reverse=True)
+    if changed:                                                   # after New, the latest change first; no empty shelf
+        out.insert(next((i + 1 for i, s in enumerate(out) if s["id"] == "new"), 0), {"id": "updated", "name": "Updated", "about": "", "themes": [x["id"] for x in changed]})
     need(len({s["id"] for s in out}) == len(out), "shelves.json: two shelves with one id")
     need(set(ids) == {t for s in out for t in s["themes"]}, "shelves.json: a theme stands on no shelf")
     return out
@@ -264,7 +272,7 @@ def main():
         turn = lambda x: json.loads((ROOT / "wallpapers" / x["wallpaper"] / "wallpaper.json").read_text()).get("order", 99)
         done = [f for f in folders if json.loads((f / "theme.json").read_text()).get("ready", True)]      # one that is not ready is checked, and stands in no list
         l = sorted((describe(f) for f in done), key=lambda x: (x["kind"] != "room", turn(x), x["id"]))
-        text = json.dumps({"format": FORMAT, "updated": max(x["added"] for x in l), "shelves": shelves(l, lambda ok, why: ok or wrong.append(why)), "themes": l}, indent=1, ensure_ascii=False) + "\n"
+        text = json.dumps({"format": FORMAT, "updated": max(x.get("updated", x["added"]) for x in l), "shelves": shelves(l, lambda ok, why: ok or wrong.append(why)), "themes": l}, indent=1, ensure_ascii=False) + "\n"
         f = ROOT / "themes/themes.json"
         if wrong:
             pass

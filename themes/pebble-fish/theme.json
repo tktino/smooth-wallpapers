@@ -6,6 +6,8 @@
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",
   "added": "2026-12-28",
+ "updated": "2026-12-29",
+ "changes": [{"day": "2026-12-29", "what": "Every icon is drawn anew from beach finds."}],
   "wallpaper": "pebble-fish",
   "icons": "little-stones",
   "shape": "Soft",

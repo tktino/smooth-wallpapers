@@ -6,6 +6,8 @@
   "by": "Smooth Launcher",
   "license": "LicenseRef-Smooth-Wallpapers",
   "added": "2026-12-27",
+ "updated": "2026-12-29",
+ "changes": [{"day": "2026-12-29", "what": "New icons: small things of polished metal."}],
   "wallpaper": "liquid-chrome",
   "icons": "bright-metal",
   "shape": "Circle",
