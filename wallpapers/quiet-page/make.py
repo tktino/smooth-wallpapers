@@ -17,7 +17,7 @@ def lin(v):
     return np.where(v < .04045, v / 12.92, ((v + .055) / 1.055) ** 2.4)
 
 
-CELL = 6                                                         # pixels to a dot: 180 dots across a phone
+CELL = 3                                                         # pixels to a dot: 180 dots across a phone
 
 
 def paint(name, i, over):
@@ -26,7 +26,7 @@ def paint(name, i, over):
     w, h = -(-W // CELL), -(-H // CELL)                          # the picture is worked out dot by dot
     yy, xx = np.mgrid[0:h, 0:w]
     y, x = (yy + .5) * CELL / H, (xx + .5 - w / 2) * CELL / H
-    top, night, one = PEAK[name], i == 3, CELL / H
+    top, night, one = PEAK[name], i == 3, 6 / H
     rng = np.random.default_rng(4)
 
     def wave(seed, length, t):                                   # smooth noise along a line
@@ -80,7 +80,7 @@ def paint(name, i, over):
     shore = water + .004 * wave(23, .4, x)
     below = y - shore
     mirror = water + (water - peak) * .55
-    row = (yy % 2 == 0)
+    row = ((yy // 2) % 2 == 0)
     dash = .80 * np.clip(1 - below / .14, 0, 1) * (y < mirror) * row * (np.sin((x + .006 * wave(25, .02, y)) * 190 + yy * 1.05) > -.4)
     for k in range(22):
         ly = water + .014 + .21 * (k / 22) ** 1.5 + rng.uniform(-.004, .004)

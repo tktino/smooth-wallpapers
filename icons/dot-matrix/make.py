@@ -6,10 +6,10 @@ import numpy as np
 from PIL import Image
 
 HERE = pathlib.Path(__file__).resolve().parent
-N, G, SIZE = 72, 24, 432
-FINE = 2                                                          # dots to a unit of the drawing
+N, G, SIZE = 54, 24, 432
+FINE = 1.5                                                          # dots to a unit of the drawing
 DARK, LIGHT = (26, 26, 27), (232, 232, 226)
-Y, X = (np.mgrid[0:G * FINE, 0:G * FINE] + .5) / FINE             # the middles of the dots, in units
+Y, X = (np.mgrid[0:int(G * FINE), 0:int(G * FINE)] + .5) / FINE             # the middles of the dots, in units
 
 
 def RR(x, y, w, h, r=2):                                          # a filled box with soft corners
@@ -112,8 +112,8 @@ def tile(sign, ink, paper):
     soft = lambda k: np.abs(x / k) ** 5 + np.abs(y / k) ** 5 <= 1
     a = np.zeros((N, N, 4), np.uint8)
     a[soft(1)], a[soft(1 - 2 / N)], a[soft(1 - 6 / N)] = (*ink, 255), (*paper, 255), (*ink, 255)   # a hair line, a ring of paper, the tile
-    m = (N - G * FINE) // 2
-    a[m:m + G * FINE, m:m + G * FINE][sign] = (*paper, 255)
+    m = int(N - G * FINE) // 2
+    a[m:m + int(G * FINE), m:m + int(G * FINE)][sign] = (*paper, 255)
     return Image.fromarray(a.repeat(SIZE // N, 0).repeat(SIZE // N, 1), "RGBA")
 
 

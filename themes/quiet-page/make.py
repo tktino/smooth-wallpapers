@@ -8,7 +8,7 @@ import sys
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1] / "tools"))
 from eink import dots
-CELL = 6
+CELL = 3
 LOOKS = {"day": ("#F1EFE8", "#1A1A1B"), "night": ("#1A1A1C", "#C9C9C3")}
 
 
