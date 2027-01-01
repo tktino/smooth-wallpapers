@@ -13236,15 +13236,15 @@
    "preview": {
     "day": {
      "path": "themes/quiet-page/preview/day.webp",
-     "bytes": 104790,
-     "sha256": "a3c871809956ec2bd1eebdb4ec80afee2d909437e0e0a2706525316d9b2a794d",
+     "bytes": 100204,
+     "sha256": "92b06c227bbb39ae4ac6751d5481bc62833173ddc52d9d7ba6fad5990db399f7",
      "w": 540,
      "h": 1170
     },
     "night": {
      "path": "themes/quiet-page/preview/night.webp",
-     "bytes": 78334,
-     "sha256": "35f18dbefbb35bb5e49e873c2d0b5ff48ebebd37f8463b2f1f7a1bf5a2ece7fb",
+     "bytes": 72396,
+     "sha256": "65989e59cff75a1b66ece0880fbb1c447d6c4d244829fe324fe98b07452617d7",
      "w": 540,
      "h": 1170
     }
@@ -13331,7 +13331,8 @@
      "slice": 120,
      "corner": 60,
      "inset": 18
-    }
+    },
+    "names": "dark"
    },
    "night": {
     "ink": "#E4E4DE",

@@ -39,18 +39,19 @@ def paint(name, i, over):
 
     far = np.minimum(ridge(.405, -.20, .34, .30, 2, .016), ridge(.425, .30, .42, .25, 5, .018))
     peak = ridge(top, .045, .78, .70, 7, .012)
-    water = .545 if name == "tall" else .70
+    water = .545 if name == "tall" else .72
     if name == "wide":
-        far, peak = far + .04, ridge(top, .03, .52, .47, 7, .012)
+        far, peak = far + .09, ridge(top + .065, .03, .52, .47, 7, .012)              # on a wide screen the mountain stays under the clock
     # ---- the tones: 0 paper, 1 ink
     if not night:
-        tone = np.where(y < .285, 1.0, np.clip((.52 - y) / .235, 0, 1) ** 1.5)
+        sky = .285 if name == "tall" else .35
+        tone = np.where(y < sky, 1.0, np.clip((sky + .235 - y) / .235, 0, 1) ** 1.5)
     else:
         tone = .16 * np.clip((y - .30) / .22, 0, 1) * (y < water)
         for _ in range(90):
             sx, sy = rng.uniform(x.min(), x.max()), rng.uniform(.01, .40)
             tone = np.where(np.hypot(x - sx, y - sy) < one * .6, 1.0, tone)
-    mx, my, mr = (.185, .318, .034) if name == "tall" else (.36, .36, .045)
+    mx, my, mr = (.185, .318, .034) if name == "tall" else (.36, .43, .045)
     d = np.hypot(x - mx, y - my) - mr
     if not night:                                                # the sun: bare paper with a ring
         tone = np.where(d < one * 1.5, 0.0, tone)
@@ -90,7 +91,7 @@ def paint(name, i, over):
     paper, black = (np.array([14, 14, 15]), np.array([200, 200, 194])) if night else (np.array([233, 231, 223]), np.array([22, 22, 23]))
     ink = dots(dithered(np.clip(tone, 0, 1)), CELL, W, H)
     if not night:                                                # where every dot is ink the screen is one black: nothing flickers behind the clock
-        ink = np.where(((np.arange(H) + .5) / H < .285)[:, None], 1.0, ink)
+        ink = np.where(((np.arange(H) + .5) / H < (.285 if name == "tall" else .35))[:, None], 1.0, ink)
     grain = np.random.default_rng(1).normal(0, 1.0 if night else 1.8, (H, W)) * (1 - ink)
     c = (paper + (black - paper) * ink[..., None] + grain[..., None]) / 255
     big = lambda a: a[(np.arange(H) // CELL)[:, None], (np.arange(W) // CELL)[None, :]]

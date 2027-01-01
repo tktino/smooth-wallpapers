@@ -1686,7 +1686,7 @@
   {
    "id": "dot-matrix",
    "name": "Dot Matrix",
-   "about": "Every sign on a grid of 36 dots, as a reading screen would show it.",
+   "about": "One soft black tile, one plain symbol, drawn dot by dot for a reading screen.",
    "tags": [
     "e-paper",
     "dots",
@@ -1701,13 +1701,13 @@
    "by": "Smooth Launcher",
    "license": "LicenseRef-Smooth-Wallpapers",
    "added": "2027-01-01",
-   "dots": 36,
+   "dots": 72,
    "needs": 2,
    "day": {
     "drawn": "all"
    },
    "night": {
-    "drawn": "night"
+    "drawn": "all"
    }
   },
   {

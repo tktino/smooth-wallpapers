@@ -34,7 +34,8 @@
       "slice": 120,
       "corner": 60,
       "inset": 18
-    }
+    },
+    "names": "dark"
   },
   "night": {
     "ink": "#E4E4DE",
