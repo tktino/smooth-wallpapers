@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T13:09:47Z",
+ "at": "2027-01-01T13:49:51Z",
  "releases": [
   {
    "name": "1.52",
@@ -902,7 +902,7 @@
   {
    "name": "1.76",
    "title": "Prism lying down, and search on the full screen",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "A phone turned on its side, with a home arrangement of its own",
