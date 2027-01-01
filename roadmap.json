@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T21:09:48Z",
+ "at": "2027-01-01T21:29:49Z",
  "releases": [
   {
    "name": "1.52",
@@ -1018,6 +1018,10 @@
     },
     {
      "t": "New themes, each with fonts of its own",
+     "s": "next"
+    },
+    {
+     "t": "A theme's page says what changed in it",
      "s": "next"
     }
    ]
