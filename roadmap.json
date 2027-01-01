@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T19:49:49Z",
+ "at": "2027-01-01T20:09:50Z",
  "releases": [
   {
    "name": "1.52",
@@ -969,6 +969,10 @@
     {
      "t": "A light theme can keep its page white, with dark names that stay readable",
      "s": "next"
+    },
+    {
+     "t": "A color of its own for each folder",
+     "s": "now"
     }
    ]
   },
