@@ -12,12 +12,12 @@ Every live one is a perfect loop: it ends exactly where it began, so it never ju
 
 One place, one craft, and the light it was made for.
 
-| **After the Shears** | **An Evening In** | **Before the Tide** | **Boots by the Door** |
+| **Quiet Page** | **After the Shears** | **An Evening In** | **Before the Tide** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/an-evening-in/preview/tall.webp" width="200" alt="An Evening In"> | <img src="wallpapers/before-the-tide/preview/tall.webp" width="200" alt="Before the Tide"> | <img src="wallpapers/boots-by-the-door/preview/tall.webp" width="200" alt="Boots by the Door"> |
-| A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns. | A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside. | A low door in an old oak, a hand's width open, muddy boots beside it. By night its light falls over the moss. |
+| <img src="wallpapers/quiet-page/preview/tall.webp" width="200" alt="Quiet Page"> | <img src="wallpapers/after-the-shears/preview/tall.webp" width="200" alt="After the Shears"> | <img src="wallpapers/an-evening-in/preview/tall.webp" width="200" alt="An Evening In"> | <img src="wallpapers/before-the-tide/preview/tall.webp" width="200" alt="Before the Tide"> |
+| A mountain drawn dot by dot, as a reading screen would: dark on paper by day, pale on black at night. | A clipped hare and a wren on an old hedge, and the shears left behind. The moon rises at night. | A thick candle on an old windowsill, rain on the pane behind it. By day it has just been blown out; by night it burns. | A small sandcastle with a red flag. The first thin wave has just reached it, and at night a light is on inside. |
 
-[See all 60](gallery/made-by-hand.md)
+[See all 61](gallery/made-by-hand.md)
 
 ### Modern rooms
 

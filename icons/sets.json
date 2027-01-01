@@ -1684,6 +1684,31 @@
    }
   },
   {
+   "id": "dot-matrix",
+   "name": "Dot Matrix",
+   "about": "One soft black tile, one plain symbol, drawn dot by dot for a reading screen.",
+   "tags": [
+    "e-paper",
+    "dots",
+    "black and white",
+    "minimal",
+    "pixel"
+   ],
+   "colors": [
+    "#1A1A1B",
+    "#E8E8E2"
+   ],
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2027-01-01",
+   "day": {
+    "drawn": "all"
+   },
+   "night": {
+    "drawn": "all"
+   }
+  },
+  {
    "id": "folder-for-each",
    "name": "A Folder for Each",
    "about": "The same pale blue folder for every app, with its sign cut into the corner.",

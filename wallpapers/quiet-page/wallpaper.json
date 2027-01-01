@@ -1,0 +1,49 @@
+{
+  "id": "quiet-page",
+  "name": "Quiet Page",
+  "kind": "scene",
+  "category": "made-by-hand",
+  "about": "A mountain drawn dot by dot, as a reading screen would: dark on paper by day, pale on black at night.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "paper",
+    "ink",
+    "black and white",
+    "dot matrix",
+    "mountain",
+    "calm",
+    "minimal",
+    "day and night"
+  ],
+  "lights": [
+    {
+      "at": 1,
+      "tall": "tall-1.webp",
+      "wide": "wide-1.webp",
+      "frontTall": "front-tall-1.webp",
+      "frontWide": "front-wide-1.webp"
+    },
+    {
+      "at": 3,
+      "tall": "tall-3.webp",
+      "wide": "wide-3.webp",
+      "frontTall": "front-tall-3.webp",
+      "frontWide": "front-wide-3.webp"
+    }
+  ],
+  "peak": {
+    "tall": [
+      0.5,
+      0.27
+    ],
+    "wide": [
+      0.5,
+      0.3
+    ]
+  },
+  "depthTall": "depth-tall.webp",
+  "depthWide": "depth-wide.webp",
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers"
+}

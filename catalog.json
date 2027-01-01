@@ -1,7 +1,7 @@
 {
  "format": 1,
  "home": "https://raw.githubusercontent.com/tktino/smooth-wallpapers/main/",
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "categories": [
   {
    "id": "made-by-hand",
@@ -348,6 +348,147 @@
   }
  ],
  "wallpapers": [
+  {
+   "id": "quiet-page",
+   "name": "Quiet Page",
+   "kind": "scene",
+   "category": "made-by-hand",
+   "about": "A mountain drawn dot by dot, as a reading screen would: dark on paper by day, pale on black at night.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2027-01-01",
+   "tags": [
+    "e-paper",
+    "paper",
+    "ink",
+    "black and white",
+    "dot matrix",
+    "mountain",
+    "calm",
+    "minimal",
+    "day and night"
+   ],
+   "needs": 1,
+   "colors": [
+    "#E8E7DE",
+    "#1F1F1E",
+    "#ACACA5",
+    "#696964"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/quiet-page/preview/thumb.webp",
+     "bytes": 13088,
+     "sha256": "3e58f2d09f913545dde7356bf28a7e66e36acedd0ef9f8568851f4a984d0ef56",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/quiet-page/preview/tall.webp",
+     "bytes": 69166,
+     "sha256": "ea231773cae9195bfe1f249babf789dd3ce3522ff1e5a93ad551a06107882cfa",
+     "w": 540,
+     "h": 1170
+    },
+    "wide": {
+     "path": "wallpapers/quiet-page/preview/wide.webp",
+     "bytes": 82446,
+     "sha256": "1368f99a14ad34f391a904fe3bd317e62cf922104d3cc754448261f7eedd8d03",
+     "w": 880,
+     "h": 560
+    }
+   },
+   "lights": [
+    {
+     "at": 1,
+     "tall": {
+      "path": "wallpapers/quiet-page/tall-1.webp",
+      "bytes": 473996,
+      "sha256": "e197f3d5e96bdf25bec4fcfd42c7ae2e21aa9681e4d7286e775dd56fbabf2469",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/quiet-page/wide-1.webp",
+      "bytes": 690404,
+      "sha256": "a757bfa758916a19b6614219252653bc4934e409f7fe0eaf8f4801f17af96a45",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/quiet-page/front-tall-1.webp",
+      "bytes": 187410,
+      "sha256": "ac397faca6a5ccec381080a9cc0e5252093e88ede0664e1b11f8b1bfc9e9fd81",
+      "w": 1082,
+      "h": 1218
+     },
+     "frontWide": {
+      "path": "wallpapers/quiet-page/front-wide-1.webp",
+      "bytes": 73440,
+      "sha256": "20245b215561f03dd0f8798a080104eb0968d7d89ce5f617ebb93a166cd039d4",
+      "w": 2200,
+      "h": 770
+     }
+    },
+    {
+     "at": 3,
+     "tall": {
+      "path": "wallpapers/quiet-page/tall-3.webp",
+      "bytes": 221890,
+      "sha256": "2d36050690aaf5730fc480456c6160d6bd381d2c30d3aa3647430097814a5567",
+      "w": 1082,
+      "h": 2342
+     },
+     "wide": {
+      "path": "wallpapers/quiet-page/wide-3.webp",
+      "bytes": 406174,
+      "sha256": "38c6c285dc3a0fbf321b05d0e791a2cf1db9585c98a1b8db411159f07ce81d3c",
+      "w": 2200,
+      "h": 1400
+     },
+     "frontTall": {
+      "path": "wallpapers/quiet-page/front-tall-3.webp",
+      "bytes": 105456,
+      "sha256": "b21975329b9fd7d28e1d77e256e043ff46294c6dfeb56f8263e936126bc35436",
+      "w": 1082,
+      "h": 1218
+     },
+     "frontWide": {
+      "path": "wallpapers/quiet-page/front-wide-3.webp",
+      "bytes": 45364,
+      "sha256": "71288e4e352f4a3c557740c91b12b3a0c7ee1dd6a984a84054d1cefab1c07cd5",
+      "w": 2200,
+      "h": 770
+     }
+    }
+   ],
+   "files": {
+    "depthTall": {
+     "path": "wallpapers/quiet-page/depth-tall.webp",
+     "bytes": 856,
+     "sha256": "3b9770bfe634d7ed4eacbfc933da89a3d62850e3a9f91a0e77df2584a8bcb022",
+     "w": 207,
+     "h": 448
+    },
+    "depthWide": {
+     "path": "wallpapers/quiet-page/depth-wide.webp",
+     "bytes": 1622,
+     "sha256": "be8cdd8b2ff4c1cf119c7375ee42f23049b8c59f0d79c2fb2ff3fb0a679abcbc",
+     "w": 448,
+     "h": 285
+    }
+   },
+   "peak": {
+    "tall": [
+     0.5,
+     0.27
+    ],
+    "wide": [
+     0.5,
+     0.3
+    ]
+   }
+  },
   {
    "id": "clownfish",
    "name": "At Home in the Anemone",

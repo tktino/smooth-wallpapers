@@ -52,6 +52,8 @@ One light:
 | `card` | What widgets are made of |
 | `dock` | The same for the dock. Left out, the dock is made like a card. |
 
+A light may also say `"names": "dark"`: app names are dark there and the wallpaper under them is not darkened. A launcher that does not know it writes them white.
+
 **`sign`** has a `color`, and may have `image` (a material, stretched over the whole icon and seen only where the sign is), `grid` (`[across, down]`: the sign is set on a grid first, as in embroidery), `edge` (light on its upper edge, below 0 for one that is pressed in), `shadow` (how dark, 0 to 1) and `dark` (its color), and `rim` (`color` and `width`: a line around it).
 
 **`card`** has a `tile`, a picture that repeats without a seam, 3 pixels for one dp. It may have a `border` in nine parts: a square picture whose corners are `slice` pixels large. The parts between the corners repeat a whole number of times and are stretched a little to fit. `corner` is how round the picture is, in pixels, and the border is made larger or smaller until that is as round as the widget. `inset` is how far words stay from the edge, in dp. The launcher keeps words as far from a round corner as from the sides, so it takes `inset` or what the corner needs, whichever is larger: about 18 at a corner of 24, 20 at 28, 22 at 36. A card without a border has 15 dp of air at its sides; leave a border at least 8 between its innermost line and the words, better 13, on all four sides. The number of the battery becomes smaller by itself when room is short.

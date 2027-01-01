@@ -23,7 +23,7 @@ FONTS = ["Inter", "Nunito", "Lora", "Space Grotesk"]
 HEX = re.compile(r"#[0-9A-F]{6}$")
 FIELDS = {
     "theme": ({"id", "name", "about", "by", "license", "added", "wallpaper", "shape", "font", "corner", "day", "night"}, {"needs", "kind", "ready", "icons", "place", "craft", "story", "sources"}),
-    "light": ({"ink", "panel", "accent", "plates", "sign", "card"}, {"dock"}),
+    "light": ({"ink", "panel", "accent", "plates", "sign", "card"}, {"dock", "names"}),
     "sign": ({"color"}, {"image", "grid", "edge", "shadow", "dark", "rim"}),
     "card": ({"tile"}, {"border", "slice", "corner", "inset"})}
 
@@ -101,6 +101,7 @@ def check(folder):
             continue
         need(all(HEX.match(p[k]) for k in ("ink", "panel", "accent")) and HEX.match(p["sign"]["color"]), f"{part}: colors are #RRGGBB, in capitals")
         need(1 <= len(p["plates"]) <= 6, f"{part}: 1 to 6 plates")
+        need(p.get("names", "dark") == "dark", f"{part}: names is \"dark\", or left out")
         missing = [f for f in files(o, part) if not (folder / f).is_file() or not re.fullmatch(r"[a-z0-9/-]+\.webp", f)]
         if not need(not missing, f"{part}: no such file {missing}"):
             continue
