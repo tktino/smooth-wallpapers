@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T23:09:50Z",
+ "at": "2027-01-01T23:49:49Z",
  "releases": [
   {
    "name": "1.52",
@@ -1034,6 +1034,10 @@
     },
     {
      "t": "Skies that follow your time and place",
+     "s": "next"
+    },
+    {
+     "t": "Themes give many more apps an icon of their own",
      "s": "next"
     }
    ]
