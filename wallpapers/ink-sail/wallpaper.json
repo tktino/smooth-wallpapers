@@ -1,0 +1,22 @@
+{
+  "id": "ink-sail",
+  "name": "Ink Sail",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A little boat riding the swell while clouds go by.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "boat",
+    "sea",
+    "clouds"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

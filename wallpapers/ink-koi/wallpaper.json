@@ -1,0 +1,22 @@
+{
+  "id": "ink-koi",
+  "name": "Ink Koi",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Two koi circling each other under still water.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "koi",
+    "fish",
+    "water"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

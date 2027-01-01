@@ -1,7 +1,7 @@
 {
  "format": 1,
  "home": "https://raw.githubusercontent.com/tktino/smooth-wallpapers/main/",
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "categories": [
   {
    "id": "made-by-hand",
@@ -348,6 +348,639 @@
   }
  ],
  "wallpapers": [
+  {
+   "id": "ink-koi",
+   "name": "Ink Koi",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "Two koi circling each other under still water.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2027-01-01",
+   "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "koi",
+    "fish",
+    "water"
+   ],
+   "needs": 1,
+   "colors": [
+    "#171716",
+    "#E5E4DD",
+    "#EAE9E2",
+    "#16160F"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/ink-koi/preview/thumb.webp",
+     "bytes": 17550,
+     "sha256": "446db95ab1d4c2583702d25cf825bb42468227375f9ade059a75d5b379b7687f",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/ink-koi/preview/tall.webp",
+     "bytes": 43856,
+     "sha256": "d3ba547fd6a1c123d5261f732db2ebd6e272813dbf530041b16912ff4e4ede46",
+     "w": 648,
+     "h": 1404
+    },
+    "wide": {
+     "path": "wallpapers/ink-koi/preview/wide.webp",
+     "bytes": 45382,
+     "sha256": "c4c6c9e967d3aaec80e1f0244a147d9c580e248b992bf7450c7761ce296d72e9",
+     "w": 1018,
+     "h": 648
+    },
+    "motion": {
+     "path": "wallpapers/ink-koi/preview/motion.webp",
+     "bytes": 336426,
+     "sha256": "19ec4c23b763cd03618b34a81c2b8ff93e52dc8bc2ccc854c2330112a0f5d2e9",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/ink-koi/live-night.json",
+      "bytes": 232433,
+      "sha256": "ee003ee510741660f9000c3b664b7d699fa689d515a967c88f0b2b4179dc0d11"
+     },
+     "thumb": {
+      "path": "wallpapers/ink-koi/preview/thumb-night.webp",
+      "bytes": 5076,
+      "sha256": "449aa4a4f17c4d28cce76913705e60e680480a4f1a8d5b191fb4231f4e28070e",
+      "w": 216,
+      "h": 468
+     },
+     "tall": {
+      "path": "wallpapers/ink-koi/preview/tall-night.webp",
+      "bytes": 14406,
+      "sha256": "c2d4b6961acc6b21e302138f79e32fc79250ddac821892f1bfdca4ca322caa23",
+      "w": 648,
+      "h": 1404
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/ink-koi/live.json",
+     "bytes": 232433,
+     "sha256": "ad9c8a4b8a243996504c997eff287be3c469feda9cfa5945133d9f3ca4a0ec3e"
+    },
+    "tall": {
+     "path": "wallpapers/ink-koi/still-tall.webp",
+     "bytes": 71698,
+     "sha256": "1789e48ae7560108e27aebd8d9a97cfc6c2994951e339e2e623ebe0cd88be507",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/ink-koi/still-wide.webp",
+     "bytes": 140324,
+     "sha256": "41a0fed5d5db4479f0d0401a6624834a37dc68d4752f8a1d07449fe564ec7b0b",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "ink-lighthouse",
+   "name": "Ink Lighthouse",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "A lighthouse on its rock, the sea moving and gulls going by; at night the light comes round.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2027-01-01",
+   "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "lighthouse",
+    "sea"
+   ],
+   "needs": 1,
+   "colors": [
+    "#171716",
+    "#E7E7E0",
+    "#151510",
+    "#11110C"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/ink-lighthouse/preview/thumb.webp",
+     "bytes": 14380,
+     "sha256": "6d8676439cd66cfe3663eb54188245f15dee12b8da1bbdf066c1fb481368d57c",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/ink-lighthouse/preview/tall.webp",
+     "bytes": 44374,
+     "sha256": "069e44e3ba737d9d35aa06027c567fa2dbc4feed8ced60a34e7b3f0924af1059",
+     "w": 648,
+     "h": 1404
+    },
+    "wide": {
+     "path": "wallpapers/ink-lighthouse/preview/wide.webp",
+     "bytes": 37012,
+     "sha256": "80f030f5191315775c1abd6232942cc790fc88363f0d504525f7f541ee77df1c",
+     "w": 1018,
+     "h": 648
+    },
+    "motion": {
+     "path": "wallpapers/ink-lighthouse/preview/motion.webp",
+     "bytes": 851932,
+     "sha256": "b3fc90024a88bf4eab46e1a9edc2c77479d3d3737b5d464d351ed524554c5ca9",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/ink-lighthouse/live-night.json",
+      "bytes": 96203,
+      "sha256": "2b6bea32ed7f4629f837f31f1a1703f5b1a69497bd4a81ccf31103ff708def93"
+     },
+     "thumb": {
+      "path": "wallpapers/ink-lighthouse/preview/thumb-night.webp",
+      "bytes": 7424,
+      "sha256": "e6a9a1c937915ad188fad96d599d91ed4833b093706d1945d9c6f8e734397b92",
+      "w": 216,
+      "h": 468
+     },
+     "tall": {
+      "path": "wallpapers/ink-lighthouse/preview/tall-night.webp",
+      "bytes": 18546,
+      "sha256": "6fe4b154aaa21e9d11a9d2bb24ce618f9d807b63c27a6be2d77ccbfd867fe654",
+      "w": 648,
+      "h": 1404
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/ink-lighthouse/live.json",
+     "bytes": 60495,
+     "sha256": "8db8d1f75886ead2f9d9d25b8ef3f72f991b52713e45acc7b0bf947f83ec0a08"
+    },
+    "tall": {
+     "path": "wallpapers/ink-lighthouse/still-tall.webp",
+     "bytes": 71700,
+     "sha256": "ee25336585fd9da19e1b723a7c3866d4f53fa550e80cca5a263ff83327510f0f",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/ink-lighthouse/still-wide.webp",
+     "bytes": 112020,
+     "sha256": "16b560556fc965115a143bf64f5054ce411eef721aa122a02eaccdb6772016c6",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "ink-mill",
+   "name": "Ink Mill",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "A windmill turning on its hill under drifting clouds.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2027-01-01",
+   "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "windmill",
+    "hills",
+    "clouds"
+   ],
+   "needs": 1,
+   "colors": [
+    "#E8E7E0",
+    "#171716",
+    "#161610",
+    "#11110A"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/ink-mill/preview/thumb.webp",
+     "bytes": 14388,
+     "sha256": "ec82b89c2d319e6eb13e570e462396fa00727c16444d550a6ea2fb09f0147b3e",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/ink-mill/preview/tall.webp",
+     "bytes": 39708,
+     "sha256": "885d3b96ada3522fdd7c5aa6c075ea3f35d9342d9b852f57d058b41d1218373a",
+     "w": 648,
+     "h": 1404
+    },
+    "wide": {
+     "path": "wallpapers/ink-mill/preview/wide.webp",
+     "bytes": 37326,
+     "sha256": "a9a35691927a5d74f16d2fa273cb6a6556ddf2d6eb938d139c28c849364fb914",
+     "w": 1018,
+     "h": 648
+    },
+    "motion": {
+     "path": "wallpapers/ink-mill/preview/motion.webp",
+     "bytes": 1149572,
+     "sha256": "547af522f9268571b9c9c86b2c228dd07c3e37bcbe88ab89cc0b24a624ad0168",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 48,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/ink-mill/live-night.json",
+      "bytes": 139603,
+      "sha256": "455e8030c8ce04bda4895c00eb89635b81edd5444a5a9c826eae0c9800f16d4a"
+     },
+     "thumb": {
+      "path": "wallpapers/ink-mill/preview/thumb-night.webp",
+      "bytes": 5728,
+      "sha256": "617ff42826ad5a81fc38fe1c19f6e9293ef3985d29f5826beb1565ebda9eafdc",
+      "w": 216,
+      "h": 468
+     },
+     "tall": {
+      "path": "wallpapers/ink-mill/preview/tall-night.webp",
+      "bytes": 13972,
+      "sha256": "7634b7a51b5f1d7c47caff1bdaada1ec2375699725c4e7c6dd764d941ae95a3f",
+      "w": 648,
+      "h": 1404
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/ink-mill/live.json",
+     "bytes": 139603,
+     "sha256": "ec19b77c38cb92ac24c13b041e05932eba95d45e201da58c262493aa84ddb4a8"
+    },
+    "tall": {
+     "path": "wallpapers/ink-mill/still-tall.webp",
+     "bytes": 64442,
+     "sha256": "a07c37b5224565f862202da5d7584ed286fc59a64137f692b4f97f561df4f0b3",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/ink-mill/still-wide.webp",
+     "bytes": 109944,
+     "sha256": "2c09c06a9a38f3d5231c40a7faa8b3c10bfaaf30bc8fe879a63aebab1aadd37d",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "ink-pines",
+   "name": "Ink Pines",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "Snow over a cabin in the pines, smoke rising.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2027-01-01",
+   "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "snow",
+    "winter",
+    "forest"
+   ],
+   "needs": 1,
+   "colors": [
+    "#171716",
+    "#E8E7E0",
+    "#13130E"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/ink-pines/preview/thumb.webp",
+     "bytes": 10858,
+     "sha256": "30f3e139dd36aeafd814745fccd9124e9f3d46ab930b5b8e33dd051ad716055b",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/ink-pines/preview/tall.webp",
+     "bytes": 31580,
+     "sha256": "8b760087a974370e3640b4679489153a1230fe1e5383d6233a31e45f7db30657",
+     "w": 648,
+     "h": 1404
+    },
+    "wide": {
+     "path": "wallpapers/ink-pines/preview/wide.webp",
+     "bytes": 48050,
+     "sha256": "c0d8073a138cfd72ae717d0e84c6a94545fd9bba6f349b36ade9fb987786c64e",
+     "w": 1018,
+     "h": 648
+    },
+    "motion": {
+     "path": "wallpapers/ink-pines/preview/motion.webp",
+     "bytes": 550052,
+     "sha256": "83aab69d376a5e61e84526ab5ae2266efde3f340f475d002ff463690cb7cfe71",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/ink-pines/live-night.json",
+      "bytes": 181964,
+      "sha256": "ee2fb5ae5e666b5e374281b8abfe29d98cdda7923dbd2f63da5c42901f8e5966"
+     },
+     "thumb": {
+      "path": "wallpapers/ink-pines/preview/thumb-night.webp",
+      "bytes": 9716,
+      "sha256": "b95b7318051524aeeb43130ceabda6caeaaebb265789b17713a75d438b227c01",
+      "w": 216,
+      "h": 468
+     },
+     "tall": {
+      "path": "wallpapers/ink-pines/preview/tall-night.webp",
+      "bytes": 22634,
+      "sha256": "e51daaf2d2a9b94b5a087b5c75bb170935b93ace1ebd978a51d02082eb902c87",
+      "w": 648,
+      "h": 1404
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/ink-pines/live.json",
+     "bytes": 182300,
+     "sha256": "f8ddc03d17c22454addc21b9d6e25e6c3c955880213216418531569b8fb140dc"
+    },
+    "tall": {
+     "path": "wallpapers/ink-pines/still-tall.webp",
+     "bytes": 51696,
+     "sha256": "2adf795d1b52574603dcc876f19980dd9c58301e67e6eaea00e9fa980f6701d8",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/ink-pines/still-wide.webp",
+     "bytes": 125740,
+     "sha256": "6804347383d05e3e9e56a4da34c682d61aa4eec7c797e777850d3e600917846f",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "ink-pond",
+   "name": "Ink Pond",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "Rain on a pond, rings opening on the water.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2027-01-01",
+   "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "rain",
+    "pond",
+    "water"
+   ],
+   "needs": 1,
+   "colors": [
+    "#171716",
+    "#E7E7E0",
+    "#161610",
+    "#12110B"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/ink-pond/preview/thumb.webp",
+     "bytes": 15414,
+     "sha256": "a950ef4fb3bbd15bedc625758a50af34cea03ce5ddf27677f59a4f81f9622e52",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/ink-pond/preview/tall.webp",
+     "bytes": 43506,
+     "sha256": "0976f3fa4dc73346ac4e5859651bed4f2a6c9663eb873463f5f74562da151229",
+     "w": 648,
+     "h": 1404
+    },
+    "wide": {
+     "path": "wallpapers/ink-pond/preview/wide.webp",
+     "bytes": 50026,
+     "sha256": "b104f21b5d3a133e25b2c15efba75305f55baf4ed049d5d5d55a225b89b80caf",
+     "w": 1018,
+     "h": 648
+    },
+    "motion": {
+     "path": "wallpapers/ink-pond/preview/motion.webp",
+     "bytes": 1305272,
+     "sha256": "ceb78d00172e544ea7012f2223183902d7bfe6c1b944e2698412744020f401cc",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 24,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/ink-pond/live-night.json",
+      "bytes": 130592,
+      "sha256": "f856a06f555e26a2255de67e2f160a9c7b8a980c0f24e5d42fc36bab1eb13902"
+     },
+     "thumb": {
+      "path": "wallpapers/ink-pond/preview/thumb-night.webp",
+      "bytes": 8494,
+      "sha256": "b865c472c7e69e25b74609e489a1455a5a232f951be6e5260973a425a752d599",
+      "w": 216,
+      "h": 468
+     },
+     "tall": {
+      "path": "wallpapers/ink-pond/preview/tall-night.webp",
+      "bytes": 21112,
+      "sha256": "c7587c0e47372b2d92978353b612e395e449c35fbea3881378012fedc055f359",
+      "w": 648,
+      "h": 1404
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/ink-pond/live.json",
+     "bytes": 130704,
+     "sha256": "1f79066d91646bc2e5c7b56cd0815857ec147ef5d922efe191330c1a810144b3"
+    },
+    "tall": {
+     "path": "wallpapers/ink-pond/still-tall.webp",
+     "bytes": 70408,
+     "sha256": "24cbf7cefb3ec45bae293e062f9dc9f2a03c389bee27d50ffcbe83fe3dd8cb3b",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/ink-pond/still-wide.webp",
+     "bytes": 146690,
+     "sha256": "44b8472d40fdd5de2364321b406fa7e1911b3c4f7d0a2d8f268b3bb60b6006db",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
+  {
+   "id": "ink-sail",
+   "name": "Ink Sail",
+   "kind": "live",
+   "category": "live-pixels",
+   "about": "A little boat riding the swell while clouds go by.",
+   "by": "Smooth Launcher",
+   "license": "LicenseRef-Smooth-Wallpapers",
+   "added": "2027-01-01",
+   "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "boat",
+    "sea",
+    "clouds"
+   ],
+   "needs": 1,
+   "colors": [
+    "#171716",
+    "#E8E7E0",
+    "#14130E"
+   ],
+   "preview": {
+    "thumb": {
+     "path": "wallpapers/ink-sail/preview/thumb.webp",
+     "bytes": 14668,
+     "sha256": "25e02071ce73ddb4499c39dafe7940602fd3770a2e6b1c674292d520911fdc65",
+     "w": 216,
+     "h": 468
+    },
+    "tall": {
+     "path": "wallpapers/ink-sail/preview/tall.webp",
+     "bytes": 43392,
+     "sha256": "d9ae897f768bb7fcdb0e2b43bae6bd37d7b891e6db1d55e8a7e48d48d1a3c007",
+     "w": 648,
+     "h": 1404
+    },
+    "wide": {
+     "path": "wallpapers/ink-sail/preview/wide.webp",
+     "bytes": 38820,
+     "sha256": "7d48bebe12340c9d300f566814c09c725bdba2d30cce39c0890e22789de45afd",
+     "w": 1018,
+     "h": 648
+    },
+    "motion": {
+     "path": "wallpapers/ink-sail/preview/motion.webp",
+     "bytes": 1627146,
+     "sha256": "ff4c11935f3f6745e0886089e0081e22dfe65bb1fb2df3c7c4b97c20a7c91a14",
+     "w": 216,
+     "h": 468
+    }
+   },
+   "loop": 48,
+   "light": "day",
+   "versions": [
+    {
+     "when": {
+      "light": "night"
+     },
+     "live": {
+      "path": "wallpapers/ink-sail/live-night.json",
+      "bytes": 66461,
+      "sha256": "bf3211fef91175523bd535af12275c9bcb40fea6c227c88deda24e5da8905908"
+     },
+     "thumb": {
+      "path": "wallpapers/ink-sail/preview/thumb-night.webp",
+      "bytes": 6986,
+      "sha256": "94470060dfcf0580413670f85ce265730f7a8b8cf7420f11681bbb02403f1963",
+      "w": 216,
+      "h": 468
+     },
+     "tall": {
+      "path": "wallpapers/ink-sail/preview/tall-night.webp",
+      "bytes": 17366,
+      "sha256": "3fd32aa9edb676d7936e18921a68666dd29101a775da97d1c45244b216f84ad7",
+      "w": 648,
+      "h": 1404
+     }
+    }
+   ],
+   "files": {
+    "live": {
+     "path": "wallpapers/ink-sail/live.json",
+     "bytes": 66517,
+     "sha256": "39978f0a25a997a1cd73941eabc1b64a8968f46d9c54784999abef6103aff5c1"
+    },
+    "tall": {
+     "path": "wallpapers/ink-sail/still-tall.webp",
+     "bytes": 70984,
+     "sha256": "bf75534e42e3d0afbd12956927e0a7248d7828df5d4b94af2c227e93b8f827a2",
+     "w": 1440,
+     "h": 3120
+    },
+    "wide": {
+     "path": "wallpapers/ink-sail/still-wide.webp",
+     "bytes": 117010,
+     "sha256": "52e32b3ce549ed5c91f190a78daae007f4fb54e3c3a8f1e51a4c3bd016787aae",
+     "w": 2560,
+     "h": 1600
+    }
+   }
+  },
   {
    "id": "clownfish",
    "name": "At Home in the Anemone",

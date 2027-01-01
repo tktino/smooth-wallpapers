@@ -269,13 +269,13 @@ Soft colors, loose strokes and slow skies.
 
 Small pictures of big pixels, always moving.
 
-| **Far Light** | **Turning Light** | **Campfire** | **Ramen Stand** |
+| **Ink Koi** | **Ink Lighthouse** | **Ink Mill** | **Ink Pines** |
 | :---: | :---: | :---: | :---: |
-| <img src="wallpapers/far-light/preview/tall.webp" width="200" alt="Far Light"> | <img src="wallpapers/turning-light/preview/motion.webp" width="200" alt="Turning Light"> | <img src="wallpapers/campfire/preview/motion.webp" width="200" alt="Campfire"> | <img src="wallpapers/ramen/preview/motion.webp" width="200" alt="Ramen Stand"> |
-| A wide bay in small square dots, one sail, and a lighthouse that wakes up at night. It moves in Turning Light. | The bay of Far Light: the boat rocks by day, and at night the lighthouse turns. | A fire, a tent and more stars than you can count. | Rain on the roof, soup on the counter. |
-|  | <img src="wallpapers/turning-light/preview/thumb-night.webp" width="100" alt="Turning Light, night"> | <img src="wallpapers/campfire/preview/thumb-day.webp" width="100" alt="Campfire, day"> | <img src="wallpapers/ramen/preview/thumb-day.webp" width="100" alt="Ramen Stand, day"> |
+| <img src="wallpapers/ink-koi/preview/motion.webp" width="200" alt="Ink Koi"> | <img src="wallpapers/ink-lighthouse/preview/motion.webp" width="200" alt="Ink Lighthouse"> | <img src="wallpapers/ink-mill/preview/motion.webp" width="200" alt="Ink Mill"> | <img src="wallpapers/ink-pines/preview/motion.webp" width="200" alt="Ink Pines"> |
+| Two koi circling each other under still water. | A lighthouse on its rock, the sea moving and gulls going by; at night the light comes round. | A windmill turning on its hill under drifting clouds. | Snow over a cabin in the pines, smoke rising. |
+| <img src="wallpapers/ink-koi/preview/thumb-night.webp" width="100" alt="Ink Koi, night"> | <img src="wallpapers/ink-lighthouse/preview/thumb-night.webp" width="100" alt="Ink Lighthouse, night"> | <img src="wallpapers/ink-mill/preview/thumb-night.webp" width="100" alt="Ink Mill, night"> | <img src="wallpapers/ink-pines/preview/thumb-night.webp" width="100" alt="Ink Pines, night"> |
 
-[See all 13](gallery/live-pixels.md)
+[See all 19](gallery/live-pixels.md)
 
 ### Nature
 

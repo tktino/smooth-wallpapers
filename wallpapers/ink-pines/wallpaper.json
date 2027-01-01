@@ -1,0 +1,22 @@
+{
+  "id": "ink-pines",
+  "name": "Ink Pines",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "Snow over a cabin in the pines, smoke rising.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "snow",
+    "winter",
+    "forest"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}

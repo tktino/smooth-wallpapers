@@ -1,0 +1,22 @@
+{
+  "id": "ink-mill",
+  "name": "Ink Mill",
+  "kind": "live",
+  "category": "live-pixels",
+  "order": 130,
+  "about": "A windmill turning on its hill under drifting clouds.",
+  "added": "2027-01-01",
+  "tags": [
+    "e-paper",
+    "black and white",
+    "dot matrix",
+    "day and night",
+    "calm",
+    "windmill",
+    "hills",
+    "clouds"
+  ],
+  "by": "Smooth Launcher",
+  "license": "LicenseRef-Smooth-Wallpapers",
+  "light": "day"
+}
