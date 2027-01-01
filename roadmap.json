@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T21:49:59Z",
+ "at": "2027-01-01T22:09:49Z",
  "releases": [
   {
    "name": "1.52",
@@ -981,6 +981,21 @@
    ]
   },
   {
+   "name": "1.77.1",
+   "title": "The dock above the keyboard",
+   "state": "next",
+   "items": [
+    {
+     "t": "The dock over other apps stands above the keyboard, and can be moved up and down",
+     "s": "now"
+    },
+    {
+     "t": "Tests on nine screen shapes",
+     "s": "next"
+    }
+   ]
+  },
+  {
    "name": "1.79",
    "title": "Your fonts",
    "state": "next",
@@ -1007,10 +1022,6 @@
     },
     {
      "t": "Search shows favorite people, favorite apps and quick actions before you type",
-     "s": "next"
-    },
-    {
-     "t": "The dock stays above the keyboard",
      "s": "next"
     },
     {
