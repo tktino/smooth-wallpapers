@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T15:49:51Z",
+ "at": "2027-01-01T18:29:49Z",
  "releases": [
   {
    "name": "1.52",
@@ -953,6 +953,17 @@
     },
     {
      "t": "Tests on nine screen shapes",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "1.77",
+   "title": "A page that stays white",
+   "state": "next",
+   "items": [
+    {
+     "t": "A light theme can keep its page white, with dark names that stay readable",
      "s": "next"
     }
    ]
