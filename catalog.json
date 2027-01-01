@@ -28476,37 +28476,37 @@
    ],
    "needs": 1,
    "colors": [
-    "#C1A17A",
-    "#4C9ED9",
-    "#85C4E7",
-    "#6D3B2D"
+    "#C2A17A",
+    "#50A2DA",
+    "#703B2D",
+    "#93CAE7"
    ],
    "preview": {
     "thumb": {
      "path": "wallpapers/chariot-day/preview/thumb.webp",
-     "bytes": 15838,
-     "sha256": "2b6c2831905628295199482563d73788782720d062a403d8b7a1a893b3114b0a",
+     "bytes": 16964,
+     "sha256": "ca622f3b98b48b96e818d4055a9949f6a4bfb70edd2c73f9a266d8a7512b37a9",
      "w": 216,
      "h": 468
     },
     "tall": {
      "path": "wallpapers/chariot-day/preview/tall.webp",
-     "bytes": 79808,
-     "sha256": "5f34a16cd13c094177e261ea54c5eb7bc1c976b014b7f34388c644484bd879c2",
+     "bytes": 84502,
+     "sha256": "257dc235dad170432a220ca710e1d7452a6119eaf4ccfe6c08444a57e9bbac15",
      "w": 648,
      "h": 1404
     },
     "wide": {
      "path": "wallpapers/chariot-day/preview/wide.webp",
-     "bytes": 78526,
-     "sha256": "942aa06a0eed665f09ac91123a9b006dcb3b5b24941f98c5dda86e11d0a8a80f",
+     "bytes": 80618,
+     "sha256": "8f83ccccffa0750e7459dd26251758650a9fe8dea014b505fd46a907c1b604c6",
      "w": 1018,
      "h": 648
     },
     "motion": {
      "path": "wallpapers/chariot-day/preview/motion.webp",
-     "bytes": 892314,
-     "sha256": "b5c9246578001ca389723fa501156953aaaf0f9e3e5bf2948970324c0106f302",
+     "bytes": 1033992,
+     "sha256": "1c544de854cd4eab87d8433fccd8988cbb9105e5ed44c794d42ef469191f5f07",
      "w": 216,
      "h": 468
     }
@@ -28520,20 +28520,20 @@
      },
      "live": {
       "path": "wallpapers/chariot-day/live-night.json",
-      "bytes": 158323,
-      "sha256": "6b2c9b84159d2cd79306e6f1368fd91306098b5c5c820ec1be68437e5211dfaa"
+      "bytes": 193226,
+      "sha256": "49c8dfb8f4019d411d9b327089b4a46cee4992ab461a3aefffe3771fa5fc88c6"
      },
      "thumb": {
       "path": "wallpapers/chariot-day/preview/thumb-night.webp",
-      "bytes": 12142,
-      "sha256": "3701a7698517b6cfed03fc9bb1b73cedd775ec0f99edaf9d58498d23023ab58f",
+      "bytes": 12682,
+      "sha256": "fd74c43b1abdc6f7250886cf51a91d2d74a64fb89da04fd56b0b83f9d45884e8",
       "w": 216,
       "h": 468
      },
      "tall": {
       "path": "wallpapers/chariot-day/preview/tall-night.webp",
-      "bytes": 61060,
-      "sha256": "22d6b16e12864c12b81b478d23460c1da00fce33f67325c4f46fbf10a8755b5b",
+      "bytes": 63744,
+      "sha256": "8e3ba18726592145359733a87f64626dfcabc20d16f78a7d3df7263e2d889d24",
       "w": 648,
       "h": 1404
      }
@@ -28542,20 +28542,20 @@
    "files": {
     "live": {
      "path": "wallpapers/chariot-day/live.json",
-     "bytes": 157863,
-     "sha256": "36bd65b82bf10793a7a8c583db3b6f29bdf3312175df1e0ea0e768ebeeb7080a"
+     "bytes": 199962,
+     "sha256": "0cd98cc125f9cadfd00218aabc0659fb23ccc7011c8f026011a18b5b41b518e2"
     },
     "tall": {
      "path": "wallpapers/chariot-day/still-tall.webp",
-     "bytes": 282894,
-     "sha256": "67151acbd05de7ab06729ad8971d2d9f93aefdb039f7e2e99108a9714bc123c3",
+     "bytes": 292130,
+     "sha256": "323b810728c75cf6f0cd99421e23e081cbc611cabc881ec3f8f79ae4763fc5d2",
      "w": 1440,
      "h": 3120
     },
     "wide": {
      "path": "wallpapers/chariot-day/still-wide.webp",
-     "bytes": 81382,
-     "sha256": "37f5f29f570749c22f38e1753a4eda450e07908c3240f6ea885989a96c2052da",
+     "bytes": 81886,
+     "sha256": "6802ae979428b90fecd40975ed6d7d290668a6b8fb8c9fa86d59b60f6ad8fbda",
      "w": 2560,
      "h": 1600
     }
