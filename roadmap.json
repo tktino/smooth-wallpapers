@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T20:09:50Z",
+ "at": "2027-01-01T20:29:51Z",
  "releases": [
   {
    "name": "1.52",
@@ -929,38 +929,38 @@
   {
    "name": "1.76.1",
    "title": "Small mends after 1.76",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "Stacks in the dock hold only your apps",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "A tall stack of apps rolls down to within reach of your thumb",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Tips for new users leave the clock free on a phone on its side",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "The word Search stays readable with the largest letters",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "The Play edition is updated by Google Play alone",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Tests on nine screen shapes",
-     "s": "next"
+     "s": "done"
     }
    ]
   },
   {
    "name": "1.77",
    "title": "Search with your favorites first",
-   "state": "next",
+   "state": "now",
    "items": [
     {
      "t": "Search shows favorite people, favorite apps and quick actions before you type",
@@ -987,6 +987,10 @@
     },
     {
      "t": "Skies that follow your time and place",
+     "s": "next"
+    },
+    {
+     "t": "A clock drawn in dots",
      "s": "next"
     },
     {
