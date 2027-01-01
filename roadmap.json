@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T05:09:49Z",
+ "at": "2027-01-01T05:29:51Z",
  "releases": [
   {
    "name": "1.52",
@@ -823,7 +823,7 @@
   {
    "name": "1.75",
    "title": "Weather you can see",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "How much rain and snow is falling",
@@ -902,22 +902,26 @@
   {
    "name": "1.76",
    "title": "Prism lying down, and search on the full screen",
-   "state": "next",
+   "state": "now",
    "items": [
     {
      "t": "A phone turned on its side, with a home arrangement of its own",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Turning the record takes the song's time along",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Search opens full screen, the same as All apps",
-     "s": "next"
+     "s": "done"
     },
     {
      "t": "The handle of the dock over other apps can be moved and styled",
+     "s": "done"
+    },
+    {
+     "t": "Tests on nine screen shapes",
      "s": "now"
     }
    ]
@@ -1011,7 +1015,7 @@
      "who": "chrome"
     },
     {
-     "t": "Closed test with a small group: 1.72 is with the testers, 1.72.1 is with Google for review",
+     "t": "Closed test with a small group: 1.75 is with Google for review",
      "s": "now"
     },
     {
