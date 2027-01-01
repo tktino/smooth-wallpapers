@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T20:49:48Z",
+ "at": "2027-01-01T21:09:48Z",
  "releases": [
   {
    "name": "1.52",
@@ -994,7 +994,30 @@
      "s": "next"
     },
     {
+     "t": "Looks that bring their own fonts",
+     "s": "next"
+    },
+    {
      "t": "The privacy page says what these keep, before they go out",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "1.79",
+   "title": "Your fonts",
+   "state": "next",
+   "items": [
+    {
+     "t": "Find more fonts, with search and filters",
+     "s": "next"
+    },
+    {
+     "t": "Three fonts for titles, names and small details, yours to change",
+     "s": "next"
+    },
+    {
+     "t": "New themes, each with fonts of its own",
      "s": "next"
     }
    ]
@@ -1088,7 +1111,7 @@
      "who": "chrome"
     },
     {
-     "t": "Closed test with a small group: 1.76 is with the testers",
+     "t": "Closed test with a small group: 1.76.1 is with the testers",
      "s": "now"
     },
     {
