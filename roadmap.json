@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T23:09:54Z",
+ "at": "2027-01-01T01:09:51Z",
  "releases": [
   {
    "name": "1.52",
@@ -915,6 +915,10 @@
     {
      "t": "Search opens full screen, the same as All apps",
      "s": "next"
+    },
+    {
+     "t": "The handle of the dock over other apps can be moved and styled",
+     "s": "now"
     }
    ]
   },
