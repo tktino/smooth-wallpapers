@@ -26152,8 +26152,7 @@
     "#1A1A1B",
     "#E8E8E2"
    ],
-   "needs": 2,
-   "dots": 54,
+   "needs": 1,
    "preview": {
     "day": {
      "path": "icons/dot-matrix/preview/day.webp",

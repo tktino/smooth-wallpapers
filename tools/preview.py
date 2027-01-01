@@ -118,7 +118,10 @@ def draw(t, part):
     im, front = wall(o, part); high, low = shade(im); im.alpha_composite(high)
     if front is not None:
         im.alpha_composite(front)
-    im.alpha_composite(low); bare = im.copy()
+    dark_names = p.get("names") == "dark"                        # such a light keeps its page as it is, and writes app names in ink
+    if not dark_names:
+        im.alpha_composite(low)
+    bare = im.copy()
     for i, x in enumerate((78, 579)):
         c = d.card(422, 422, round(o["corner"] * U), U); (date if i == 0 else battery)(c, max(p["card"].get("inset", 16), air(o["corner"])), p, name, part); under(im, c, x, 940, U, .3, 4)
     side = 169; dim = lambda q: float(light(q.convert("RGB")).mean()) < .11; behind = dim(im.crop((70, 1440, W - 70, 1960)))
@@ -131,8 +134,8 @@ def draw(t, part):
         for x, job in zip(X, row):
             under(im, one(job, behind), x - side // 2, y - side // 2, U, .3, 3)
             s = job.capitalize(); ft = font("Inter", 12.6 * U, 580); w = ImageDraw.Draw(im).textlength(s, ft); at = (round(x - w / 2 - 19), y + 95, round(x + w / 2 + 19), y + 143)
-            back = np.asarray(bare.crop(at).convert("RGB"), float).reshape(-1, 3) / 255; k = 0 if 1.05 / (np.percentile(lum(back), 95) + .05) >= 4.5 else 120
-            tag = Image.new("RGBA", (at[2] - at[0], 48)); ImageDraw.Draw(tag).rounded_rectangle((0, 0, tag.width - 1, 47), 23, (18, 20, 28, k)); im.alpha_composite(tag, at[:2]); ImageDraw.Draw(im).text((x, y + 119), s, "white", ft, "mm")
+            back = np.asarray(bare.crop(at).convert("RGB"), float).reshape(-1, 3) / 255; k = 0 if dark_names or 1.05 / (np.percentile(lum(back), 95) + .05) >= 4.5 else 120
+            tag = Image.new("RGBA", (at[2] - at[0], 48)); ImageDraw.Draw(tag).rounded_rectangle((0, 0, tag.width - 1, 47), 23, (18, 20, 28, k)); im.alpha_composite(tag, at[:2]); ImageDraw.Draw(im).text((x, y + 119), s, ink if dark_names else "white", ft, "mm")
     q = ImageDraw.Draw(im); tag = Image.new("RGBA", (122, 48)); ImageDraw.Draw(tag).rounded_rectangle((0, 0, 121, 47), 23, (18, 20, 28, 110)); im.alpha_composite(tag, (479, 1932))
     q.ellipse((501, 1944, 521, 1964), outline="white", width=4); q.line((518, 1961, 525, 1968), "white", 4); q.rounded_rectangle((545, 1946, 587, 1966), 10, "white")
     dock = d.card(992, 240, BEND.get(o["shape"], 90), U, "dock"); under(im, dock, 44, 2002, U, .3, 4); behind = dim(dock.crop((120, 60, 872, 180)))

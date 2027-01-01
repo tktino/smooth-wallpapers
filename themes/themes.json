@@ -13232,12 +13232,12 @@
    "shape": "Soft",
    "font": "Lora",
    "corner": 10,
-   "needs": 1,
+   "needs": 4,
    "preview": {
     "day": {
      "path": "themes/quiet-page/preview/day.webp",
-     "bytes": 108184,
-     "sha256": "7e4b29812ca0bc7be3b8bfc36d25844a1cfd64d2f2a7d487e43412ebf3e8e9a6",
+     "bytes": 113082,
+     "sha256": "43008b80d2a2a9db8decee6cf84e7c251572f496c520e2f34a720d544651c25c",
      "w": 540,
      "h": 1170
     },
