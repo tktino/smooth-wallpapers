@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T14:49:49Z",
+ "at": "2027-01-01T15:29:47Z",
  "releases": [
   {
    "name": "1.52",
@@ -923,6 +923,33 @@
     {
      "t": "Tests on nine screen shapes",
      "s": "done"
+    }
+   ]
+  },
+  {
+   "name": "1.76.1",
+   "title": "Small mends after 1.76",
+   "state": "now",
+   "items": [
+    {
+     "t": "Stacks in the dock hold only your apps",
+     "s": "now"
+    },
+    {
+     "t": "Tips for new users leave the clock free on a phone on its side",
+     "s": "now"
+    },
+    {
+     "t": "The word Search stays readable with the largest letters",
+     "s": "now"
+    },
+    {
+     "t": "The Play edition is updated by Google Play alone",
+     "s": "now"
+    },
+    {
+     "t": "Tests on nine screen shapes",
+     "s": "next"
     }
    ]
   },
