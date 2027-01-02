@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T09:09:49Z",
+ "at": "2027-01-02T10:09:57Z",
  "releases": [
   {
    "name": "1.52",
@@ -1046,7 +1046,7 @@
     },
     {
      "t": "Tests on nine screen shapes",
-     "s": "now"
+     "s": "done"
     }
    ]
   },
