@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T10:51:31Z",
+ "at": "2027-01-02T13:09:57Z",
  "releases": [
   {
    "name": "1.52",
@@ -1052,24 +1052,12 @@
   },
   {
    "name": "1.80",
-   "title": "Matching icons, a player and quicker search",
+   "title": "A new player and quicker search",
    "state": "next",
    "items": [
     {
-     "t": "Apps a theme has no icon for get one made to match, yours to adjust in the Icon Studio",
-     "s": "now"
-    },
-    {
      "t": "A player with a pile of covers and a queue",
      "s": "now"
-    },
-    {
-     "t": "Find more fonts, with search and filters",
-     "s": "next"
-    },
-    {
-     "t": "A theme's page says what changed in it",
-     "s": "next"
     },
     {
      "t": "Search opens by swiping halfway up",
@@ -1081,6 +1069,17 @@
     },
     {
      "t": "A dark clock for themes with white pages",
+     "s": "now"
+    }
+   ]
+  },
+  {
+   "name": "1.81",
+   "title": "Matching icons",
+   "state": "next",
+   "items": [
+    {
+     "t": "Apps a theme has no icon for get one made to match, yours to adjust in the Icon Studio",
      "s": "now"
     }
    ]
@@ -1241,6 +1240,14 @@
    "title": "On the list, no date",
    "state": "later",
    "items": [
+    {
+     "t": "Find more fonts, with search and filters",
+     "s": "next"
+    },
+    {
+     "t": "A theme's page says what changed in it",
+     "s": "next"
+    },
     {
      "t": "Icons that move when you touch them",
      "s": "next"
