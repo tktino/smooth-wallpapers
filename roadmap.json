@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T00:29:49Z",
+ "at": "2027-01-02T00:54:39Z",
  "releases": [
   {
    "name": "1.52",
@@ -983,26 +983,26 @@
   {
    "name": "1.77.1",
    "title": "The dock above the keyboard",
-   "state": "now",
+   "state": "done",
    "items": [
     {
      "t": "The dock over other apps stands above the keyboard, and can be moved up and down",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "It comes down again when the keyboard closes, and can be held wherever there is no icon",
-     "s": "now"
+     "s": "done"
     },
     {
      "t": "Tests on nine screen shapes",
-     "s": "now"
+     "s": "done"
     }
    ]
   },
   {
    "name": "1.79",
    "title": "Your fonts",
-   "state": "next",
+   "state": "now",
    "items": [
     {
      "t": "Find more fonts, with search and filters",
