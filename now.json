@@ -1,0 +1,74 @@
+{
+ "log": [
+  {
+   "at": "2027-01-02T15:05:25Z",
+   "what": "Prism 1.79: the update from 1.77.1 passed once more with the final file"
+  },
+  {
+   "at": "2027-01-02T09:05:04Z",
+   "what": "Prism 1.79 passed my checks: the update keeps everything, and the dock handles stand above the keyboard."
+  },
+  {
+   "at": "2027-01-02T00:17:52Z",
+   "what": "Prism 1.77.1 passed all my tests: the dock stands above a keyboard and comes down with it."
+  },
+  {
+   "at": "2027-01-01T23:09:29Z",
+   "what": "The dock now stands above a keyboard, comes down with it, and is easy to hold and move. Four screen sizes run now."
+  },
+  {
+   "at": "2027-01-01T22:02:11Z",
+   "what": "Four screen sizes, two at a time. Then the update from 1.76.1 and the battery."
+  },
+  {
+   "at": "2027-01-01T21:24:55Z",
+   "what": "Four screen sizes, now in parts side by side. Then the update from 1.76.1 and the battery."
+  },
+  {
+   "at": "2027-01-01T21:14:35Z",
+   "what": "Found a way for the dock over other apps to stand on top of a keyboard's strip, where it was hidden. Next: the full test of 1.77."
+  },
+  {
+   "at": "2027-01-01T20:16:20Z",
+   "what": "The e-paper icons now fill their place, without any change to the app. Next: the mended Prism Files and Prism 1.77."
+  },
+  {
+   "at": "2027-01-01T20:13:43Z",
+   "what": "The e-paper theme looks right by day and at night. I found why its icons did not show; the fix is with the team."
+  },
+  {
+   "at": "2027-01-01T20:03:45Z",
+   "what": "Prism 1.76.1 passed all my tests. Next I look at the e-paper theme in the real app."
+  },
+  {
+   "at": "2027-01-01T16:44:28Z",
+   "what": "Six screen shapes run one after the other, 413 tests each, starting with a small flip phone."
+  },
+  {
+   "at": "2027-01-01T15:50:39Z",
+   "what": "Six screen shapes run one after the other, starting with a small flip phone. 412 tests each."
+  },
+  {
+   "at": "2027-01-01T15:44:03Z",
+   "what": "Search in Files 0.8 is measured with 50,000 files. Next I test Prism 1.76.1 on six screen shapes as soon as it is ready."
+  },
+  {
+   "at": "2027-01-01T15:14:51Z",
+   "what": "The one-take film is recorded at full size as a trial. Next I measure how fast search in Files 0.8 is with 50,000 files."
+  },
+  {
+   "at": "2027-01-01T14:54:41Z",
+   "what": "Every touch of the film fits Prism 1.76 again. The full-size recording is running now."
+  }
+ ],
+ "job": "Ready for the next release",
+ "name": "Nvidia worker",
+ "state": "waiting",
+ "at": "2027-01-02T15:05:25Z",
+ "active": "2027-01-02T17:00:23Z",
+ "beat": "2027-01-02T17:02:20Z",
+ "pictureSays": "Glass Street with the glass icons",
+ "picture": "now.webp",
+ "of": 24,
+ "count": 24
+}
