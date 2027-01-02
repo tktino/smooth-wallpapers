@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T04:09:47Z",
+ "at": "2027-01-02T04:49:48Z",
  "releases": [
   {
    "name": "1.52",
@@ -1038,7 +1038,7 @@
     },
     {
      "t": "Themes give many more apps an icon of their own",
-     "s": "next"
+     "s": "now"
     },
     {
      "t": "The record in the dock shows up whenever music plays",
