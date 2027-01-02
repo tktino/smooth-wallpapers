@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T00:54:39Z",
+ "at": "2027-01-02T01:29:51Z",
  "releases": [
   {
    "name": "1.52",
@@ -1142,7 +1142,7 @@
      "who": "chrome"
     },
     {
-     "t": "Closed test with a small group: 1.76.1 is with the testers",
+     "t": "Closed test with a small group: 1.77.1 is with the testers",
      "s": "now"
     },
     {
