@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T08:09:47Z",
+ "at": "2027-01-02T09:09:49Z",
  "releases": [
   {
    "name": "1.52",
@@ -1057,7 +1057,7 @@
    "items": [
     {
      "t": "Apps a theme has no icon for get one made to match, yours to adjust in the Icon Studio",
-     "s": "next"
+     "s": "now"
     },
     {
      "t": "A player with a pile of covers and a queue",
@@ -1073,7 +1073,7 @@
     },
     {
      "t": "Search opens by swiping halfway up",
-     "s": "next"
+     "s": "now"
     },
     {
      "t": "In the list view, the list itself is the search",
