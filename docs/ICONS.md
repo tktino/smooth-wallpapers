@@ -195,3 +195,7 @@ Toy Shelf, Pastel Shelf, Glass Shelf, Front Desk, Soft Glow, Blue Studio, Fruit 
 **Cozy Magic** has the first 20: phone, messages, mail, camera, photos, browser, calendar, clock, calculator, maps, music, settings, files, notes, contacts, store, weather, video, health, games.
 
 The set rests at 20 until Prism is public: it takes about 60 to be of use on a home screen. Which app gets which picture is up to the launcher, and not part of this repository yet.
+
+## The launcher's own two
+
+Beside the 61 jobs every set has `apps` (all apps and the folder of apps) and `recents`. A launcher that does not know them passes over them. `python3 tools/own.py` puts them together from a set's own pictures; a set with a `make.py` draws them itself, and the drawn looks have them in `drawings.json`.

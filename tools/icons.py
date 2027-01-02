@@ -18,6 +18,7 @@ FORMAT, SIDE, MOST_ONE, MOST_SET = 1, 432, 128 * 1024, 4 * 1024 * 1024
 JOBS = """phone messages mail camera photos maps calendar clock music video browser files weather settings store notes calculator games health contacts
 wallet bank shopping food flights travel car train fitness news books recorder podcasts radio tv translate school drawing recipes coffee tickets
 flashlight compass scanner passwords security assistant search downloads cloud home people pets plants sleep calm sports work gifts tasks meetings""".split()
+OWN = ["apps", "recents"]      # the launcher's own two: all apps and the folder of apps, and what was used last
 MUST = {"id", "name", "about", "tags", "colors", "by", "license", "added", "day", "night"}
 FINISHES, LAYERS = ("stitched", "icing", "inlay", "crochet", "enamel", "glow"), ("under", "face", "over")   # as in Finish.kt of the launcher
 GROUNDS = {"light": (247, 247, 245), "middle": (122, 122, 122), "dark": (10, 13, 22)}
@@ -194,6 +195,8 @@ def sum_of(folder):
     """One sum over all pictures of a set, in the order of their names."""
     h = hashlib.sha256()
     for p in sorted(folder.glob("*.webp")):
+        if p.stem in OWN:
+            continue                                            # put together from pictures that are in the sum already
         h.update(p.read_bytes())
     return h.hexdigest()
 
@@ -216,7 +219,7 @@ def check(sets, d):
     wrong, numbers, jobs = [], {}, []
     need = lambda ok, why: ok or wrong.append(why) or False
     need(len(JOBS) == 61 == len(set(JOBS)), "JOBS has to name 61 different jobs")
-    need(set(d.jobs) == set(JOBS), f"drawings.json: missing {sorted(set(JOBS) - set(d.jobs))}, not known {sorted(set(d.jobs) - set(JOBS))}")
+    need(set(d.jobs) == set(JOBS + OWN), f"drawings.json: missing {sorted(set(JOBS + OWN) - set(d.jobs))}, not known {sorted(set(d.jobs) - set(JOBS + OWN))}")
     need(all(0 < len(j["name"]) <= 24 for j in d.jobs.values()), "drawings.json: a name is 1 to 24 letters")
     for o in sets:
         w = o.get("id", "?"); folder = ICONS / w
@@ -239,14 +242,14 @@ def check(sets, d):
                 continue
             if "look" in s:
                 if need(s["look"] in d.looks, f"{w}: there is no look {s['look']}"):
-                    jobs += [("look", s["look"], j) for j in JOBS if j in d.jobs]
+                    jobs += [("look", s["look"], j) for j in JOBS + OWN if j in d.jobs]
             else:
                 if not need(s["drawn"] == "all" or part == "night" and s["drawn"] == "night", f"{w}: {part} is drawn all, and only the night may have pictures of its own"):
                     continue
                 own = folder / "night" if s["drawn"] == "night" else folder; files = {p.stem for p in own.glob("*.webp")}
-                need(files == set(JOBS), f"{w}: {part}: missing {sorted(set(JOBS) - files)}, not known {sorted(files - set(JOBS))}")
+                need(files == set(JOBS + OWN), f"{w}: {part}: missing {sorted(set(JOBS + OWN) - files)}, not known {sorted(files - set(JOBS + OWN))}")
                 need(sum(p.stat().st_size for p in own.glob("*.webp")) <= MOST_SET, f"{w}: more than {MOST_SET} bytes")
-                jobs += [("picture", own.relative_to(ICONS).as_posix(), j) for j in JOBS if j in files]
+                jobs += [("picture", own.relative_to(ICONS).as_posix(), j) for j in JOBS + OWN if j in files]
     need(len({o.get("id") for o in sets}) == len(sets), "two sets with one id")
     jobs = list(dict.fromkeys(jobs)); soft = {o.get("id"): o.get("day", {}).get("halo") for o in sets}; dots = {o.get("id"): o.get("dots") for o in sets}
     seen_by_eye = {i for i, was in BY_EYE.items() if sum_of(ICONS / i) == was}
@@ -274,7 +277,7 @@ def check(sets, d):
 # ---- Pictures to look at
 def files_of(s):
     """Each job and its file: the night may have pictures of its own, in the folder night."""
-    return {j: ("night/" if s["drawn"] == "night" else "") + f"{j}.webp" for j in sorted(JOBS)}
+    return {j: ("night/" if s["drawn"] == "night" else "") + f"{j}.webp" for j in sorted(JOBS + OWN)}
 
 
 def icon(o, part, job, px, d):
