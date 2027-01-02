@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T05:49:48Z",
+ "at": "2027-01-02T06:49:49Z",
  "releases": [
   {
    "name": "1.52",
@@ -1037,6 +1037,10 @@
      "s": "now"
     },
     {
+     "t": "The dock's handles stay in reach over a keyboard",
+     "s": "now"
+    },
+    {
      "t": "Tests on nine screen shapes",
      "s": "now"
     }
@@ -1069,10 +1073,6 @@
     },
     {
      "t": "In the list view, the list itself is the search",
-     "s": "next"
-    },
-    {
-     "t": "The dock's handles stay in reach over a keyboard",
      "s": "next"
     },
     {
