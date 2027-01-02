@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T07:29:47Z",
+ "at": "2027-01-02T08:09:47Z",
  "releases": [
   {
    "name": "1.52",
@@ -1041,6 +1041,10 @@
      "s": "now"
     },
     {
+     "t": "Music in the dock asks for the access it needs, and says when it is refused",
+     "s": "now"
+    },
+    {
      "t": "Tests on nine screen shapes",
      "s": "now"
     }
@@ -1074,10 +1078,6 @@
     {
      "t": "In the list view, the list itself is the search",
      "s": "now"
-    },
-    {
-     "t": "Music in the dock asks for the access it needs, and says when it is refused",
-     "s": "next"
     }
    ]
   },
