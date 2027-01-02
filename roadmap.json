@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T23:49:49Z",
+ "at": "2027-01-02T00:29:49Z",
  "releases": [
   {
    "name": "1.52",
@@ -1038,6 +1038,17 @@
     },
     {
      "t": "Themes give many more apps an icon of their own",
+     "s": "next"
+    }
+   ]
+  },
+  {
+   "name": "1.80",
+   "title": "Icons that match your theme",
+   "state": "next",
+   "items": [
+    {
+     "t": "Apps a theme has no icon for get one made to match, yours to adjust in the Icon Studio",
      "s": "next"
     }
    ]
