@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T10:09:57Z",
+ "at": "2027-01-02T10:51:31Z",
  "releases": [
   {
    "name": "1.52",
@@ -1077,6 +1077,10 @@
     },
     {
      "t": "In the list view, the list itself is the search",
+     "s": "now"
+    },
+    {
+     "t": "A dark clock for themes with white pages",
      "s": "now"
     }
    ]
