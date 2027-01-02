@@ -1,0 +1,507 @@
+{
+ "roles": {
+  "app": {
+   "seen": "2027-01-02T16:48:00Z",
+   "state": "working",
+   "at": "2027-01-02T16:48:00Z",
+   "log": [
+    {
+     "at": "2027-01-02T16:48:00Z",
+     "what": "Fixed: the keyboard for search in list view; it is tested next"
+    },
+    {
+     "at": "2027-01-02T16:24:00Z",
+     "what": "1.80 now holds all of 1.79; preparing it for its full tests"
+    },
+    {
+     "at": "2027-01-02T15:01:00Z",
+     "what": "The signed files of 1.79 are built; it goes out once the tests are done"
+    },
+    {
+     "at": "2027-01-02T14:45:00Z",
+     "what": "Building the signed files of 1.79 with the new privacy sentence"
+    },
+    {
+     "at": "2027-01-02T13:07:00Z",
+     "what": "1.80 waits for its full tests; matching icons are built for 1.81"
+    },
+    {
+     "at": "2027-01-02T12:01:00Z",
+     "what": "The dark clock for white themes is built, beside the matching icons"
+    }
+   ]
+  },
+  "files": {
+   "seen": "2027-01-01T15:44:00Z",
+   "state": "waiting",
+   "at": "2027-01-01T15:44:00Z",
+   "log": [
+    {
+     "at": "2027-01-01T15:44:00Z",
+     "what": "Before 0.8 goes out, search must ask for access rather than say nothing was found"
+    },
+    {
+     "at": "2026-12-30T13:10:00Z",
+     "what": "0.7.6 is out on Google's internal test; one small fault goes into 0.8"
+    },
+    {
+     "at": "2026-12-30T13:08:00Z",
+     "what": "0.7.6 passed all six checks on a device; one small fault to mend"
+    },
+    {
+     "at": "2026-12-30T10:22:00Z",
+     "what": "0.7.5 is on the internal test; 0.7.6 waits to be tried on a device"
+    },
+    {
+     "at": "2026-12-30T10:22:00Z",
+     "what": "0.7.5 is on the internal test; 0.7.6 waits to be tried on a device"
+    },
+    {
+     "at": "2026-12-30T09:53:00Z",
+     "what": "0.7.5 is nearly accepted; two small things before it goes to the internal test"
+    }
+   ]
+  },
+  "tests": {
+   "seen": "2027-01-02T16:46:00Z",
+   "state": "working",
+   "at": "2027-01-02T16:46:00Z",
+   "log": [
+    {
+     "at": "2027-01-02T16:46:00Z",
+     "what": "Testing 1.80 found that search in list view brought no keyboard; it is not going out like that"
+    },
+    {
+     "at": "2027-01-02T16:20:00Z",
+     "what": "Last 1.79: all nine screen shapes passed all 442 tests"
+    },
+    {
+     "at": "2027-01-02T16:03:00Z",
+     "what": "Last 1.79: eight of nine screen shapes passed all 442 tests; only one is left"
+    },
+    {
+     "at": "2027-01-02T15:46:00Z",
+     "what": "Last 1.79: seven of nine screen shapes passed all 442 tests; two are left"
+    },
+    {
+     "at": "2027-01-02T15:25:00Z",
+     "what": "Last 1.79: four of nine screen shapes passed all 442 tests; the others run"
+    },
+    {
+     "at": "2027-01-02T15:08:00Z",
+     "what": "Last 1.79: the update keeps everything; the first two of nine screen shapes passed, the rest run"
+    }
+   ]
+  },
+  "lead": {
+   "seen": "2027-01-02T16:46:00Z",
+   "state": "working",
+   "at": "2027-01-02T16:46:00Z",
+   "log": [
+    {
+     "at": "2027-01-02T16:46:00Z",
+     "what": "1.80 waits for a fix: search in list view must bring the keyboard"
+    },
+    {
+     "at": "2027-01-02T16:26:00Z",
+     "what": "1.79 is out; 1.80 is next for the full tests"
+    },
+    {
+     "at": "2027-01-02T16:03:00Z",
+     "what": "1.79 has passed eight of nine screen shapes in its last run; only one is left"
+    },
+    {
+     "at": "2027-01-02T15:46:00Z",
+     "what": "1.79 is in its last test run; seven of nine screen shapes have passed"
+    },
+    {
+     "at": "2027-01-02T15:25:00Z",
+     "what": "1.79 is in its last test run; four of nine screen shapes have passed"
+    },
+    {
+     "at": "2027-01-02T15:08:00Z",
+     "what": "1.79 is in its last test run before it goes out"
+    }
+   ]
+  },
+  "themes": {
+   "seen": "2027-01-02T00:47:00Z",
+   "state": "waiting",
+   "at": "2027-01-02T00:47:00Z",
+   "log": [
+    {
+     "at": "2027-01-02T00:47:00Z",
+     "what": "New signs for Recents and All apps are accepted and wait for the next library upload"
+    },
+    {
+     "at": "2027-01-01T23:48:00Z",
+     "what": "Drawing more icons, so that themes cover many more apps"
+    },
+    {
+     "at": "2027-01-01T21:37:00Z",
+     "what": "Quiet Page, Dot Matrix, reading-screen pictures and shelves for new and updated themes are out"
+    },
+    {
+     "at": "2027-01-01T21:23:00Z",
+     "what": "New themes and a New shelf are being readied for the library"
+    },
+    {
+     "at": "2027-01-01T19:00:00Z",
+     "what": "A paper-white theme is updated and waits"
+    },
+    {
+     "at": "2027-01-01T18:45:00Z",
+     "what": "Finishing a paper-white theme"
+    }
+   ]
+  },
+  "store": {
+   "seen": "2026-12-30T07:11:00Z",
+   "state": "done",
+   "at": "2026-12-30T07:11:00Z",
+   "log": [
+    {
+     "at": "2026-12-30T07:11:00Z",
+     "what": "A new first picture and banner for Prism's store page are saved as a draft"
+    },
+    {
+     "at": "2026-12-30T06:27:00Z",
+     "what": "Store pages of Prism Files and Studio are saved as drafts; nothing is sent to review yet"
+    },
+    {
+     "at": "2026-12-30T06:05:00Z",
+     "what": "Store pictures and banners for Prism Files and Prism Studio are built"
+    },
+    {
+     "at": "2026-12-30T05:34:00Z",
+     "what": "Listed what the store pages of Prism Files and Prism Studio still need"
+    }
+   ]
+  },
+  "releases": {
+   "seen": "2027-01-02T16:23:00Z",
+   "state": "working",
+   "at": "2027-01-02T16:23:00Z",
+   "log": [
+    {
+     "at": "2027-01-02T16:23:00Z",
+     "what": "1.79 is out for the internal test: six fonts, search that starts with you, skies over your place"
+    },
+    {
+     "at": "2027-01-02T01:13:00Z",
+     "what": "1.77.1 is with the closed testers: the dock stands above the keyboard"
+    },
+    {
+     "at": "2027-01-02T00:51:00Z",
+     "what": "1.77.1 is out on the internal test and GitHub: the dock stands above the keyboard"
+    },
+    {
+     "at": "2027-01-01T23:24:00Z",
+     "what": "1.77 is out on the internal test and GitHub; Google is reviewing it for the closed test"
+    },
+    {
+     "at": "2027-01-01T22:59:00Z",
+     "what": "1.77 is out on the internal test and GitHub; the closed test has 1.76.1"
+    },
+    {
+     "at": "2027-01-01T21:02:00Z",
+     "what": "1.76.1 is with the closed testers"
+    }
+   ]
+  },
+  "library": {
+   "seen": "2027-01-01T22:33:00Z",
+   "state": "done",
+   "at": "2027-01-01T22:33:00Z",
+   "log": [
+    {
+     "at": "2027-01-01T22:33:00Z",
+     "what": "Chariot Day moves more now and is out in the library"
+    },
+    {
+     "at": "2027-01-01T07:54:00Z",
+     "what": "Chariot Day moves more now and passed its checks; it waits to be published"
+    },
+    {
+     "at": "2027-01-01T07:54:00Z",
+     "what": "Chariot Day moves more now; the change is ready to be published"
+    },
+    {
+     "at": "2027-01-01T07:42:00Z",
+     "what": "Giving the Chariot Day wallpaper more movement"
+    },
+    {
+     "at": "2026-12-30T07:01:00Z",
+     "what": "Three themes that could not be put on are off the list for now; 96 themes are out"
+    },
+    {
+     "at": "2026-12-30T06:43:00Z",
+     "what": "Alabaster, a new icon set, is out: 110 icon sets now"
+    }
+   ]
+  },
+  "photo": {
+   "seen": "2026-12-30T08:12:00Z",
+   "state": "done",
+   "at": "2026-12-30T08:12:00Z",
+   "log": [
+    {
+     "at": "2026-12-30T08:12:00Z",
+     "what": "The photo part is joined into 1.7"
+    },
+    {
+     "at": "2026-12-30T07:47:00Z",
+     "what": "The photo part of 1.7 is done, with the mends from its review"
+    },
+    {
+     "at": "2026-12-30T07:16:00Z",
+     "what": "Mending the shade under the clock on the photo home"
+    },
+    {
+     "at": "2026-12-30T07:00:00Z",
+     "what": "A hard review of the photo home is done; its mends are in the line for 1.7"
+    },
+    {
+     "at": "2026-12-30T06:24:00Z",
+     "what": "An upright photo stays in the middle on all nine screen shapes; lined up as 1.7"
+    },
+    {
+     "at": "2026-12-30T06:13:00Z",
+     "what": "The home from your photo has a way in, in five languages; it is in no released version yet"
+    }
+   ]
+  },
+  "video": {
+   "seen": "2027-01-01T14:54:00Z",
+   "state": "waiting",
+   "at": "2027-01-01T14:54:00Z",
+   "log": [
+    {
+     "at": "2027-01-01T14:54:00Z",
+     "what": "A rehearsal of the film ran through in one take on 1.76; the real take comes later"
+    },
+    {
+     "at": "2026-12-31T10:08:00Z",
+     "what": "A rehearsal of the film ran in one take; the real take comes later"
+    },
+    {
+     "at": "2026-12-30T15:40:00Z",
+     "what": "The film is being remade as one take of the app in natural use"
+    },
+    {
+     "at": "2026-12-30T15:10:00Z",
+     "what": "The story film is made from the 1.7 takes, in a long and a 30-second cut"
+    },
+    {
+     "at": "2026-12-30T14:41:00Z",
+     "what": "The whole film is recorded on Prism 1.7, from one install"
+    },
+    {
+     "at": "2026-12-30T07:46:00Z",
+     "what": "The film will come from one version only, 1.7; a rough cut of its opening exists"
+    }
+   ]
+  },
+  "dev": {
+   "seen": "2027-01-02T16:49:48Z",
+   "state": "working",
+   "at": "2027-01-02T16:49:48Z",
+   "log": [
+    {
+     "at": "2027-01-02T16:49:48Z",
+     "what": "Checked the reports and posted what is new"
+    },
+    {
+     "at": "2027-01-02T16:30:00Z",
+     "what": "Checked the reports and posted what is new"
+    },
+    {
+     "at": "2027-01-02T16:09:45Z",
+     "what": "Checked the reports and posted what is new"
+    },
+    {
+     "at": "2027-01-02T15:49:46Z",
+     "what": "Checked the reports and posted what is new"
+    },
+    {
+     "at": "2027-01-02T15:29:47Z",
+     "what": "Checked the reports and posted what is new"
+    },
+    {
+     "at": "2027-01-02T15:09:48Z",
+     "what": "Checked the reports and posted what is new"
+    }
+   ]
+  },
+  "craft": {
+   "seen": "2026-12-30T06:10:00Z",
+   "state": "done",
+   "at": "2026-12-30T06:10:00Z",
+   "log": [
+    {
+     "at": "2026-12-30T06:10:00Z",
+     "what": "Looked at the Google Play pages and listed what to change"
+    }
+   ]
+  },
+  "weather": {
+   "seen": "2026-12-31T09:40:00Z",
+   "state": "done",
+   "at": "2026-12-31T09:40:00Z",
+   "log": [
+    {
+     "at": "2026-12-31T09:40:00Z",
+     "what": "Its session has ended; real weather is now with the app worker for 1.73"
+    },
+    {
+     "at": "2026-12-31T06:55:00Z",
+     "what": "Real weather can now be joined with the work for 1.73, before its tests"
+    },
+    {
+     "at": "2026-12-30T21:50:00Z",
+     "what": "Real weather still has to be brought up to date with 1.72 before its tests"
+    },
+    {
+     "at": "2026-12-30T09:16:00Z",
+     "what": "All three steps of real weather are done and accepted, for 1.72"
+    },
+    {
+     "at": "2026-12-30T08:48:00Z",
+     "what": "A third step is built: the wind on home; for after 1.7"
+    },
+    {
+     "at": "2026-12-30T08:02:00Z",
+     "what": "A second step is built: snow that stays"
+    }
+   ]
+  },
+  "place": {
+   "seen": "2026-12-30T07:41:00Z",
+   "state": "done",
+   "at": "2026-12-30T07:41:00Z",
+   "log": [
+    {
+     "at": "2026-12-30T07:41:00Z",
+     "what": "The town of your weather holds still; now part of 1.7"
+    },
+    {
+     "at": "2026-12-30T07:33:00Z",
+     "what": "The town of your weather now holds still; ready for 1.7"
+    }
+   ]
+  },
+  "view": {
+   "seen": "2026-12-30T09:18:00Z",
+   "state": "done",
+   "at": "2026-12-30T09:18:00Z",
+   "log": [
+    {
+     "at": "2026-12-30T09:18:00Z",
+     "what": "Keeping pictures clear of widgets is accepted for 1.71; brighter nights follow 1.7"
+    },
+    {
+     "at": "2026-12-30T09:18:00Z",
+     "what": "Keeping pictures clear of widgets is accepted for 1.71; brighter nights follow 1.7"
+    },
+    {
+     "at": "2026-12-30T09:02:00Z",
+     "what": "Where the library names a wallpaper's subject, that place now wins; for after 1.7"
+    },
+    {
+     "at": "2026-12-30T08:50:00Z",
+     "what": "Wallpapers now ease out from under widgets; for a version after 1.7"
+    },
+    {
+     "at": "2026-12-30T08:25:00Z",
+     "what": "Finer pixel art goes into 1.7; keeping pictures clear of widgets follows later"
+    },
+    {
+     "at": "2026-12-30T07:47:00Z",
+     "what": "Pixel art is drawn finer now; meant for a version after 1.7"
+    }
+   ]
+  },
+  "handles": {
+   "seen": "2026-12-30T08:03:00Z",
+   "state": "done",
+   "at": "2026-12-30T08:03:00Z",
+   "log": [
+    {
+     "at": "2026-12-30T08:03:00Z",
+     "what": "The short dock handles are cleared and joined into 1.7"
+    },
+    {
+     "at": "2026-12-30T07:37:00Z",
+     "what": "The dock handles are now a short line level with Android's bar, meant for 1.7"
+    },
+    {
+     "at": "2026-12-30T07:34:19Z",
+     "what": "Making the handles of the dock in other apps smaller and truer"
+    }
+   ]
+  },
+  "touch": {
+   "seen": "2026-12-30T12:34:00Z",
+   "state": "done",
+   "at": "2026-12-30T12:34:00Z",
+   "log": [
+    {
+     "at": "2026-12-30T12:34:00Z",
+     "what": "Its text mends for 1.71 are accepted"
+    },
+    {
+     "at": "2026-12-30T12:22:00Z",
+     "what": "For 1.71: time away reads right in every language, and German speech is German all through"
+    },
+    {
+     "at": "2026-12-30T11:40:00Z",
+     "what": "Names stay as written in the dock's fans and on shortcuts too; for 1.71"
+    },
+    {
+     "at": "2026-12-30T11:18:00Z",
+     "what": "Cards now keep people's own words as written, too; for 1.71"
+    },
+    {
+     "at": "2026-12-30T10:58:00Z",
+     "what": "Names from people, apps and files now show as they were written; for 1.71"
+    },
+    {
+     "at": "2026-12-30T10:35:00Z",
+     "what": "Search in Settings now finds every setting, in all languages; for 1.71"
+    }
+   ]
+  },
+  "preview": {
+   "seen": "2026-12-30T19:49:00Z",
+   "state": "done",
+   "at": "2026-12-30T19:35:00Z",
+   "log": [
+    {
+     "at": "2026-12-30T19:35:00Z",
+     "what": "The two settings faults were timing only; the test is mended"
+    },
+    {
+     "at": "2026-12-30T19:29:00Z",
+     "what": "Finding out whether two faults in 1.72's settings previews are real"
+    },
+    {
+     "at": "2026-12-30T19:03:00Z",
+     "what": "The settings tests of 1.72 are green"
+    },
+    {
+     "at": "2026-12-30T18:46:00Z",
+     "what": "Mending the settings tests so that falling snow and notices do not trip them"
+    },
+    {
+     "at": "2026-12-30T18:10:00Z",
+     "what": "The settings tests no longer fill the memory and fail only for new faults"
+    },
+    {
+     "at": "2026-12-30T17:45:00Z",
+     "what": "Found why the test run of 1.72 ran out of memory, mostly in the tests themselves"
+    }
+   ]
+  }
+ },
+ "checked": "2027-01-02T16:49:49Z"
+}
