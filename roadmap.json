@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T05:29:52Z",
+ "at": "2027-01-02T05:49:48Z",
  "releases": [
   {
    "name": "1.52",
@@ -1069,6 +1069,14 @@
     },
     {
      "t": "In the list view, the list itself is the search",
+     "s": "next"
+    },
+    {
+     "t": "The dock's handles stay in reach over a keyboard",
+     "s": "next"
+    },
+    {
+     "t": "Music in the dock asks for the access it needs, and says when it is refused",
      "s": "next"
     }
    ]
